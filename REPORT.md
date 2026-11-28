@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**107 jobs**, newest first. Updated Sat Nov 28, 10:42 AM CST from 12,580 company job boards and other sources.
+**105 jobs**, newest first. Updated Sat Nov 28, 11:07 AM CST from 12,535 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 106 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (17)](#wednesday-nov-25-17) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (33)](#monday-nov-23-33) · [Sun 22 (4)](#sunday-nov-22-4) · [Sat 21 (2)](#saturday-nov-21-2)
+Coverage check: of 3,419 matching jobs that job sites and feeds listed this week, 2,224 (65%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (17)](#wednesday-nov-25-17) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (33)](#monday-nov-23-33) · [Sun 22 (4)](#sunday-nov-22-4)
 
 ## Friday, Nov 27 (8)
 
@@ -143,19 +145,14 @@ Jump to: [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [
 | date only | [DevOps Development Engineer](https://appliedmaterials.eightfold.ai/careers/job/790318800523) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 70 |  |
 | 12:02 AM | [Senior QA Automation Engineer (Platform)](https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform) | Upgrade | Remote, US (Anywhere in the World) (remote) | 30 | senior title, years not stated |
 
-## Saturday, Nov 21 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2029632EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 70 | 2+ yrs exp |
-| date only | [AI Platform Developer - MCP & Agentic Infrastructure](https://jobs.adidas-group.com/job/Zaragoza-AI-Platform-Developer-MCP-&-Agentic-Infrastructure-Aragon/1459256433/) | Adidas |  | 43 | 3+ yrs exp; location unclear |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (193)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (195)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:10 AM | [Platform Engineer, Kubernetes](https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
+| 11:05 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/f0b87974-07a5-4e48-9868-cc52e99183a7) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | 10:30 PM | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120849-copy-of-copy-of-network-engineer) | Jobs for Humanity | Omaha, NE, United States (hybrid) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:29 PM | [Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120809-copy-of-network-engineer) | Jobs for Humanity | Las Vegas, NV, United States (hybrid) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
