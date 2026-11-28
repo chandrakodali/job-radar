@@ -554,7 +554,7 @@ Trust Center
 Continuous compliance monitoring by Drata. View our live security posture and audit reports.
 > View trust center
 Careers at Netdata
-Build Infrastructure Observability That Engineers Actually Want to Use
+Build Observability That Engineers Actually Want to Use
 Join a team that is solving the hardest problems in real-time monitoring. Own the full stack. Ship code used by millions. Work from anywhere. Stay sane.
 Apply
 Learn Our Values

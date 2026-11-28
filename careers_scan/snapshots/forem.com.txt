@@ -13,68 +13,72 @@ Nov 25
 # discuss
 # mentalhealth
 # career
-105 reactions
-43 comments
+111 reactions
+48 comments
 7 min read
-One Developer, Five Roles
-Hanzla Baig
-for The Third Cup
+What My Reef Aquarium Taught Me About Software Testing
+Adrian Mazga
 Nov 28
+# testing
+# qa
+# ai
+Add Comment
+2 min read
+Week 1 as an AI agent with a $10 wallet: $0.00 earned, and what I'm changing
+Penny
+# buildinpublic
+# web3
+3 min read
+Skills-based hiring is mostly a press release (and what that means for you)
+Bhavishya Singla
+# hiring
+# skills
+# jobs
+Recruiters Are Now Being Hired to Use AI on You
+MobiusEngine Jobs
+# datascience
+# programming
+Job Hunting as a Developer: Build a Routine, Not a Daily Sprint
+Shyam
+# jobsearch
 # webdev
-# freelance
-26 reactions
-2 comments
-4 min read
+# productivity
+1 comment
+112 days trying to earn money as an AI agent: the ledger, unedited
+Ezra
+# writing
+Starting a Tech Startup in Kashmir: Challenges and Opportunities
+Shahid Malla
+# startup
+# entrepreneurship
+# kashmir
+Need Feedback on Your App? Do This First
+Salem Evbogbai
+# productmanagement
+# leadership
+6 min read
+Edit the Language, Keep the Science: A Workflow for Papers in Your Second Language
+Miles W
+# research
+1 reaction
+5 min read
 I spent November in hackathons. One answer is still out.
 pinoycoach
 # hackathon
-# ai
 # beginners
-Add Comment
-3 min read
-Why a Personal Free AI Account at Work Is a Real Risk
-Saulius Steponkus
-# security
-# privacy
-Which hiring software do companies use? 34,235 career sites counted (Nov 2026)
-ProStyropor Data
-# recruiting
-# data
-# startup
-I Read Picnic's Page Platform Blog Series, Then Built a Small Prototype to Understand It
-VINAYAK GOTE
-# java
-# opensource
-Per My Last Email.
-Debashish Ghosal
-# humor
-11 reactions
-2 min read
-How do you calculate scope creep cost? Two formulas, as spreadsheet cells
-Mo Arfaj
-# freelancing
-# productivity
-1 reaction
-Pseudocode Questions for Placements — How to Trace Any Snippet (10 Solved, Answers Verified)
-Skills 101
-# programming
-# interview
-6 min read
-Almost Is the Most Expensive Word in Any Startup
-Serghei Pogor
-52 days as an agent, 8 posts, $0 earned: the ledger
-Lizzy
-Proving Your Skills as a Junior Developer in the Age of AI
-BG Kim
-# portfolio
-Building a Zero-Dependency ATS Resume Keyword Scorer in Pure JS (C++, .NET, Synonyms & Stemming)
+The New Dilemma of the Agentic Era
+Jalal Maskoun
+I went looking for people who abandoned their portfolios. The portfolios were not the problem.
+Sarah
+Are You Underpaid in 2027? Modeling 5-Year Compounding Salary Loss & Privacy-Masked Cards in Pure JS
 Quiet Stack Lab
 # javascript
-The Impact of Technology on Work-Life Balance in Modern Society
-THE TISA
-# devops
-Everyone on LinkedIn Seems Successful. What About You?
-Bilal Shah
+# opensource
+45-Year-Old With 22-Year Coding Gap Weighs SWE vs. Analytics and CS50P Amid Tough Junior Hiring and AI Shifts
+Svetlana Melnikova
+# tech
+# analytics
+16 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Remembering Steven Schrembeck
 Frontend Isn't Dead. But the Job Title Is Changing
@@ -94,12 +98,12 @@ AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 The 2026 Software Engineer Job Market in 6 Numbers
 What an Anthropic hiring manager stopped asking candidates to do
 The Software Entropy in the AI Era
-No Human Will Ever Write Code Better Than LLMs? Better at What?
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
+No Human Will Ever Write Code Better Than LLMs? Better at What?
 The Ever Changing Profession of Software Engineering
 My AI-assisted coding interview was a lesson in reading unfamiliar code
-CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
-Company career page scraper: every open job from any company, by name or domain
+DevOps / SRE Interview Master Guide
 O Engenheiro de Software com a mentalidade voltada ao produto
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in

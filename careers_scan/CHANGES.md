@@ -1,197 +1,240 @@
 # Careers page changes
 
-Checked 2026-11-28 09:31 UTC: 1757 pages, 20 changed, 6 look like new postings.
+Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 
-## [Andon Labs](https://andonlabs.com/join)
+## [Employment Hero](https://employmenthero.com/jobs/)
 
-- added: We're looking for research scientists, research engineers, software engineers, design engineers,
-- added: and operations staff to build this future. Things move fast, which makes specifying the exact
-- added: responsibilities of roles hard. Below are the five areas of work we are currently most
-- added: Member of operations staff
-- added: We’re hiring a member of our operations staff to make sure Andon runs smoothly day to day. You
-- added: will be responsible for ensuring contracts get sent and signed, customers are billed, expenses
-- added: are paid, keeping the office well-stocked, and more.
-- added: A large part of your daily work will involve working with and managing AI agents responsible for
-- added: carrying out tasks at Andon, setting direction, and helping them when they get stuck.
-- added: Compensation: $120k–$230k salary and $300k–$900k in equity for research and engineering
-- added: roles, and $100k–$160k salary and $200k–$600k in equity for operations.
-- removed: We're looking for research scientists, research engineers, software engineers, and design
-- removed: engineers to build this future. Things move fast, which makes specifying the exact
-- removed: responsibilities of roles hard. Below are the four areas of work we are currently most
-- removed: Compensation: $120k–$230k salary and $300k–$900k in equity.
-
-## [Cognizant](https://careers.cognizant.com/india-en/)
-
-- added: Frontier Engineer
-- removed: GeoSpatial Sr.Analyst MAP
-
-## [Entocycle](https://entocycle.com/careers)
-
-- added: Be Responsible
-- added: Take responsibility and try to leave things better than when you find them – whether that’s the planet, our office environment or a conversation with a teammate.
-- added: Listen More
-- added: Don’t react too quickly or make assumptions. Listen first, then respond – whether to teammates or customers. Be open with one another and honest with feedback.
-- added: Find A Better Way
-- added: Try new approaches and strive to continuously improve outcomes. Better to try and fail (and learn) than not to try at all.
-- added: No Egos
-- added: No matter your role, no one is too busy or important to pick up a broom when needed. Treat everyone with respect – the way you would want to be treated.
-- added: Hunt As A Pack
-- added: Ruthlessly focus as a team on the company’s objectives. Avoid working in silos, branch out for help and support. We’re one team, we eat and win together.
-- added: Life at Entocycle
-- added: Why work at Entocycle? We’re a passionate group of individuals who all care deeply about Entocycle’s mission and vision.
-- added: Our collective expertise, technical depth and commercial focus underpins everything we do, enabling us to deliver impactful solutions that are pushing the alternative protein sector forward.
-- added: As the saying goes - we work hard, but we certainly play hard too. With regular sporting events and socials in our calendar, we’re a close-knit bunch who are not only a pleasure to work with, but genu
-- added: “If you want to play a positive part in the future of our planet, look no further than Entocycle”
+- added: Kitchen Hand
+- added: Liverpool, New South Wales 2170
+- added: Posted 11 hours ago
+- added: Site Training Officer
+- added: Heritage Minerals Pty Ltd
+- added: Mount Morgan, Queensland 4714
+- added: Commercial Sales, Leasing & Asset Management Manager
+- added: Harris Real Estate
+- added: Hayborough, South Australia 5211
+- added: Experienced
+- added: Posted 12 hours ago
+- added: Assistant Restaurant Manager
+- added: Maroubra, New South Wales 2035
+- added: • A$70k – A$85k
+- added: Bookkeeper
+- removed: Youth Specialists
+- removed: Save The Children
+- removed: Logan, Victoria 3475
+- removed: Posted 3 hours ago
+- removed: Storeperson
 
 ## [Forem](https://dev.to/t/career)
 
-- added: 105 reactions
-- added: 43 comments
-- added: One Developer, Five Roles
-- added: Hanzla Baig
-- added: for The Third Cup
-- added: Nov 28
-- added: 26 reactions
-- added: 2 comments
-- added: I spent November in hackathons. One answer is still out.
-- added: pinoycoach
-- added: # hackathon
-- added: Why a Personal Free AI Account at Work Is a Real Risk
-- added: Saulius Steponkus
-- added: # security
-- added: # privacy
-- removed: 102 reactions
-- removed: 41 comments
-- removed: AI doesn't turn anyone into a developer
-- removed: JOÃO PSTER
-- removed: Nov 27
+- added: 111 reactions
+- added: 48 comments
+- added: What My Reef Aquarium Taught Me About Software Testing
+- added: Adrian Mazga
+- added: # testing
+- added: # qa
+- added: Week 1 as an AI agent with a $10 wallet: $0.00 earned, and what I'm changing
+- added: Penny
+- added: # buildinpublic
+- added: # web3
+- added: Skills-based hiring is mostly a press release (and what that means for you)
+- added: Bhavishya Singla
+- added: # hiring
+- added: # skills
+- added: # jobs
+- removed: 105 reactions
+- removed: 43 comments
+- removed: One Developer, Five Roles
+- removed: Hanzla Baig
+- removed: for The Third Cup
 
-## [Swadesi Way](https://swadesiway.com/explore)
+## [ownCloud](https://owncloud.com/career/)
 
-- added: Organic Potato
-- added: ₹ 75.00
-- added: Organic Potato quantity
-- added: Organic Lehsun/Garlic
-- added: Organic Lehsun/Garlic quantity
-- added: Organic Yellow Bell Pepper
-- added: Organic Yellow Bell Pepper quantity
-- added: Organic Brinjal – Small
-- added: Organic Brinjal - Small quantity
-- added: Organic Celery
-- added: Price range: ₹90.00 through ₹250.00
-- added: 750 g
-- added: Organic Celery quantity
-- added: About Us
-- added: Login
-- removed: Organic Tomato
-- removed: Price range: ₹70.00 through ₹130.00
-- removed: Organic Tomato quantity
-- removed: Desi Spinach (Palak) (with little holes & spots)
-- removed: Price range: ₹35.00 through ₹60.00
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 
+- added: Please send us your application via e-mail to moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 ow 1795881218 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795793269 uolcn 1795793269 wo@kr 1795793269 
+- removed: Please send us your application via e-mail to moc.d 1795793269 uolcn 1795793269 wo@kr 1795793269 ow 1795793269 – We will get back to you as soon as possible.
+
+## [pyannoteAI](https://www.pyannote.ai/)
+
+- added: Apply now
+- added: M a k e e v e r y c o n v e r s a t i o n
+- added: Up to 52% lower transcription error
+- added: 1B+ open-source downloads
+- added: 375k+ developers
+- added: 00:04-00:08
+- added: Happy
+- added: 00:13-00:15
+- added: Confident
+- added: 00:25-00:31
+- added: Enthusiasm
+- added: Speaker 1
+- added: Mark
+- added: 00:07-00:12
+- added: Worried
+- removed: Precision-3
+- removed: Try it now!
+- removed: M a k e s e v e r y c o n v e r s a t i o n
+- removed: No credit card required
+- removed: Choose a sample audio
+
+## [Saleor](https://saleor.io/)
+
+- added: 1,034,101
+- added: 1,134,361
+- added: Decomposable
+- added: 12 days ago 3.23.50
+- added: 3.23.50 12 days ago
+- removed: 643,307
+- removed: 1,270,911
+- removed: (De)composable
+- removed: 11 days ago 3.23.50
+- removed: 3.23.50 11 days ago
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: People once needed the pope’s permission to put butter in this beloved Christmas bread
-- added: Psychologist shares an easy way to reconnect with old friends without making things awkward
-- added: Nostalgia
-- added: A Sears customer could order a house by mail. In some attics, the lumber still has its address.
-- added: Janis Ian wrote about being 17. The letters that came back told her who had been listening.
-- added: Science
-- added: Two people had a conversation. Researchers asked each when they secretly wanted it to end.
-- added: Berlin is putting AI cameras on its streets. An artist made a brilliant shirt to outsmart it.
-- added: Adam Albright-Hanna
-- added: Almond milk is about 800 years old, and medieval cooks had a clever reason to make it
-- added: High tea is meant to be shared. Doing it alone in London taught me a profound life lesson.
-- added: Cecily Knobler
-- added: Mr. Feeny saved his goodbye for an empty classroom. William Daniels remembered filming it.
-- added: Evan Porter
-- removed: Family
-- removed: 4-year-olds and adults were given the same strange puzzle. The preschoolers won in a landslide.
-- removed: Her husband dreamed of making metal art full-time. So she built him a huge audience without telling him.
-- removed: Generations
-- removed: Artist shares 5 things he sees ‘differently’ after the age of 50
+- added: Family
+- added: 4-year-olds and adults were given the same strange puzzle. The preschoolers won in a landslide.
+- added: Her husband dreamed of making metal art full-time. So she built him a huge audience without telling him.
+- added: Generations
+- added: Artist shares 5 things he sees ‘differently’ after the age of 50
+- added: Michael J. Fox played a neurosurgeon on ‘Scrubs.’ One tiny gesture still says so much.
+- added: Skills
+- added: Women agree on the most attractive trait a man can have, and it has nothing to do with looks
+- added: Jane Austen’s daily piano warm-up may hold a surprisingly simple lesson about creativity
+- added: Nature
+- added: Sea urchins have a bizarre habit of wearing shells as hats. A fun video shows why they do it.
+- added: Charlie Chaplin noticed Sophia Loren’s one major flaw. His simple advice changed her life at 50.
+- added: Emily Shiffer
+- added: Social psychologist found a simple conversation habit that instantly makes people more likable
+- added: Tod Perry
+- removed: People once needed the pope’s permission to put butter in this beloved Christmas bread
+- removed: Psychologist shares an easy way to reconnect with old friends without making things awkward
+- removed: Nostalgia
+- removed: A Sears customer could order a house by mail. In some attics, the lumber still has its address.
+- removed: Janis Ian wrote about being 17. The letters that came back told her who had been listening.
+
+## [Zidisha](https://www.zidisha.org/careers.html)
+
+- added: 309,707
+- added: $21,493,838
+- added: 464,262
+- added: 4 % raised · $480 to go
+- added: Red and yellow pepper farming
+- added: Machakos County -syokimau, Kenya
+- added: By Edith Farming
+- added: 20 % raised · $19 to go
+- added: Felix farm yard
+- added: North Western Province, Zambia
+- added: By Felix Farming
+- added: 65 % raised · $12 to go
+- added: 0 % raised · $40 to go
+- added: Growing my farming project
+- added: By Florence Farming
+- removed: 309,706
+- removed: $21,493,714
+- removed: 464,251
+- removed: 1 % raised · $133 to go
+- removed: Fast foods sales
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-11-28T09:29:41.809Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-27T22:22:45.128Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-11-28T21:22:48.636Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-28T09:29:41.809Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: offsite data backup
-- added: remote backup
-- added: docker backup
-- removed: tape backup solution
-- removed: docker container backup
-- removed: veeam competitors
+- added: virtual machine backup tools
+- added: immutable backup
+- added: unitrends vs veeam
+- removed: offsite data backup
+- removed: remote backup
+- removed: docker backup
+
+## [Bristle](https://www.bristlehealth.com/pages/careers-1) (minor change)
+
+- added: $189.00
+- added: OUR CYBER MONDAY SALE IS LIVE | GET 15% OFF PROBIOTICS AND TESTS
+- removed: $119.00
+- removed: OUR BLACK FRIDAY SALE IS LIVE | CLICK HERE TO GET $50 OFF THE ORAL HEALTH TEST
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138005
-- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138003
+- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138085
+- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138005
 
-## [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/about-us/careers/current-openings/) (minor change)
+## [Cognizant](https://careers.cognizant.com/india-en/) (minor change)
 
-- removed: Assistant Director - Office of Finance and Procurement
-- removed: Nov. 27, 2026
+- added: Cards and Payment domain expert
+- added: Noida, Uttar Pradesh, India / Chennai, Tamil Nadu, India
+- removed: SPE-Policy Servicing
+- removed: Noida, Uttar Pradesh, India
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.0768 +191.00% BTW $1.42 +48.59% WLFI $0.0211 -48.43% BDX $0.0551 -17.28% VELVET $0.1072 +15.86% H $0.0102 -11.87% TRUMP $0.7684 -11.69% STABLE $0.024 -9.97% AKE $0.0₂100 -9.09% SKYAI $0.0366 +8
-- removed: REF $0.0768 +191.00% AKE $0.0₂108 -27.39% VELVET $0.1094 +19.73% PONS $0.1021 +16.70% BTW $1.15 +15.59% SKY $0.0537 +15.52% WLFI $0.0368 -13.16% XMR $406.54 -11.71% H $0.0104 -11.29% PEARL $1.73 -8.01
+- added: REF $0.2486 +353.53% WLFI $0.0171 -53.29% LAB $0.0361 +18.09% M $0.6963 -16.98% TRUMP $0.7567 -12.87% SKY $0.047 -10.03% AKE $0.0₂114 +9.58% VELVET $0.0984 -9.23% B $0.0908 -8.72% H $0.0₂939 -8.39% BT
+- removed: REF $0.0768 +191.00% BTW $1.42 +48.59% WLFI $0.0211 -48.43% BDX $0.0551 -17.28% VELVET $0.1072 +15.86% H $0.0102 -11.87% TRUMP $0.7684 -11.69% STABLE $0.024 -9.97% AKE $0.0₂100 -9.09% SKYAI $0.0366 +8
 
-## [Ligo Biosciences](https://www.ligo.bio/join.html) (minor change)
+## [Entocycle](https://entocycle.com/careers) (minor change)
 
-- added: biologist interested in the impact of frontier AI on biology, we would
-- added: like to hear from you
-- removed: We are building systems for programmable enzyme design across data,
-- removed: modeling, and experimental feedback.
-- removed: biologist interested in biology, enzymes, and building systems that
-- removed: design new enzymes on a weekly basis, we would like to hear from you
+- removed: Open Roles
+- removed: Available Roles:
 
-## [Ollie Order](https://ollieorder.com/) (minor change)
+## [Netdata](https://www.netdata.cloud/join-us/) (minor change)
 
-- added: Most reviewed craft beverage management software and ERP as of November 28, 2026
-- removed: Most reviewed craft beverage management software and ERP as of November 27, 2026
+- added: Build Observability That Engineers Actually Want to Use
+- removed: Build Infrastructure Observability That Engineers Actually Want to Use
+
+## [Petcube](https://petcube.com/careers/) (minor change)
+
+- added: Marketing 1 position
+- removed: Marketing 3 positions
+- removed: Senior User Acquisition Manager (Mobile, Subscription Apps) Ukraine, USA and worldwide UUaw
+- removed: User Acquisition Manager Remote R
+
+## [ProvenMetal](https://provenmetal.com/careers) (minor change)
+
+- added: San Francisco, CA On-site · Full-time
+- removed: San Francisco, CA · On-site · Full-time
 
 ## [Pulumi](https://www.pulumi.com/careers/) (minor change)
 
-- added: 25.9K
-- removed: 26K
+- added: 26K
+- removed: 25.9K
 
-## [Saleor](https://saleor.io/) (minor change)
+## [Revnu](https://revnu.com/careers) (minor change)
 
-- added: 643,307
-- added: 25 days ago 3.22.77
-- added: 3.22.77 25 days ago
-- removed: 1,216,120
-- removed: 24 days ago 3.22.77
-- removed: 3.22.77 24 days ago
+- added: If we hire someone you introduce, for any role on this page, the £4,000 is yours.
+- removed: Know someone who'd be excellent here? Introduce us. If we hire them, the £4,000 is yours. Any role on this page counts.
+
+## [SafeDep](https://safedep.io/) (minor change)
+
+- added: 2026-11-28
+- added: PolinRider now hides a 58-line Python loader in GitHub repositories. The loader reads JavaScript from the input data of an Ethereum transaction and runs it with Node. SafeDep found it in 375 repositor
+- removed: 2026-11-24
+- removed: PolinRider now hides a 58-line Python loader in GitHub repositories. The loader reads JavaScript from the input data of an Ethereum transaction and runs it with Node. SafeDep found it in 375 repositor
+
+## [Swadesi Way](https://swadesiway.com/explore) (minor change)
+
+- removed: Organic Mirch/Green Chilli
+- removed: ₹ 20.00
+- removed: Organic Mirch/Green Chilli quantity
+- removed: Organic Cabbage – Green
+- removed: ₹ 105.00
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 50 subscribed today
-- removed: 56 subscribed today
+- added: 42 subscribed today
+- removed: 50 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19419 Stars
-- removed: 19414 Stars
+- added: 19421 Stars
+- removed: 19419 Stars
 
-## [Vivo](https://vivo.gupy.io/) (minor change)
+## [You are launched](https://www.urlaunched.com/join-us) (minor change)
 
-- added: 87 jobs found for 0 filters applied
-- removed: 89 jobs found for 0 filters applied
-
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
-
-- added: 244
-- removed: 218
-
-## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
-
-- added: 39 % raised · $143 to go
-- removed: 30 % raised · $163 to go
+- removed: Android Developer
 
 ## Pages failing for 3+ checks
 
@@ -202,6 +245,7 @@ Checked 2026-11-28 09:31 UTC: 1757 pages, 20 changed, 6 look like new postings.
 - inpharmd.com: no readable text (JavaScript page?)
 - kaagaz.app: no readable text (JavaScript page?)
 - nuvocargo.com: failed (HTTP 404)
+- opencitylabs.it: failed (HTTP 401)
 - princeps.dev: failed (HTTP 404)
 - wherobots.com: no readable text (JavaScript page?)
 - ariglad.com: failed (HTTP 404)
@@ -339,6 +383,7 @@ Checked 2026-11-28 09:31 UTC: 1757 pages, 20 changed, 6 look like new postings.
 - forgeautomation.ca: no readable text (JavaScript page?)
 - forum.market: no readable text (JavaScript page?)
 - freeletics.com: no readable text (JavaScript page?)
+- front.page: failed (HTTP 404)
 - usefr.com: failed (HTTP 404)
 - galini.ai: no readable text (JavaScript page?)
 - general-instinct.com: no readable text (JavaScript page?)
@@ -453,7 +498,7 @@ Checked 2026-11-28 09:31 UTC: 1757 pages, 20 changed, 6 look like new postings.
 - redbrickai.com: no readable text (JavaScript page?)
 - reducer.co.uk: no readable text (JavaScript page?)
 - usereframe.ai: no readable text (JavaScript page?)
-- rejoyhealth.com: failed (robots)
+- rejoyhealth.com: no readable text (JavaScript page?)
 - relvy.ai: no readable text (JavaScript page?)
 - rgilabs.com: no readable text (JavaScript page?)
 - rio.dev: no readable text (JavaScript page?)
