@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**241 jobs**, newest first. Updated Sat Nov 28, 1:08 PM CST from 12,580 company job boards and other sources.
+**242 jobs**, newest first. Updated Sat Nov 28, 1:56 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 28 (3)](#saturday-nov-28-3) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (16)](#saturday-nov-21-16)
+Coverage check: of 5,453 matching jobs that job sites and feeds listed this week, 828 (15%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Nov 28 (3)
+Jump to: [Sat 28 (4)](#saturday-nov-28-4) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (16)](#saturday-nov-21-16)
+
+## Saturday, Nov 28 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:56 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 60 | entry level (from the text) |
 | 11:15 AM | [Automation Engineer, Dealership Integrations (Software Engineer)](https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905) | Clera | San Francisco (onsite) | 80 | entry level (from the text) |
 | 11:14 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a) | Clera | San Francisco (onsite) | 80 | entry level (from the text); repost |
 | date only | [Data Engineer I, SPIV Data Engineering](https://www.amazon.jobs/en/jobs/10616076/data-engineer-i-spiv-data-engineering) | Amazon.com Services LLC | Seattle, Washington, USA | 85 | entry-level title; 1+ yrs exp |
