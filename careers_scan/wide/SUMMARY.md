@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-11-27.
+Updated 2026-11-28.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
 
@@ -8,41 +8,41 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 
 ## By tier
 
-- 1: 22907
-- 2: 108354
-- 3: 303472
-- 4: 94582
-- 5: 32377
-- 9: 93602
+- 1: 21991
+- 2: 108392
+- 3: 304402
+- 4: 94619
+- 5: 32389
+- 9: 93501
 
 ## By category
 
-- unknown: 93602
-- ats: 44226
+- unknown: 93501
+- ats: 44234
 - blocked: 2798
-- careers_page_unclear: 282238
-- doc: 1298
-- email: 54216
-- external_board: 7291
-- form: 75747
-- js_only: 461
-- no_careers_page: 43065
-- no_openings: 21234
-- robots_disallowed: 8341
-- unreachable: 20777
+- careers_page_unclear: 283159
+- doc: 1293
+- email: 53845
+- external_board: 7292
+- form: 75245
+- js_only: 462
+- no_careers_page: 43093
+- no_openings: 21243
+- robots_disallowed: 8346
+- unreachable: 20783
 
 ## By us
 
-- unknown: 93602
-- non_us: 37179
-- unknown: 291159
-- us: 233354
+- unknown: 93501
+- non_us: 37183
+- unknown: 291533
+- us: 233077
 
 ## By via
 
-- unknown: 93602
-- archive: 43828
-- live: 517864
+- unknown: 93501
+- archive: 43850
+- live: 517943
 
 ## Tier 1 sites
 
@@ -80,14 +80,17 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
+- & Opportunities in Germany (holzerscientific.com)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
+- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (stmaryk12.net)
 - & Trades Resources (acementorla.org)
 - & volunteer opportunities (reusemn.org)
 - '58 Foundations & Waterproofing (58foundations.com)
 - (1SS&C) (1sourcesecurity.com)
 - (973) 763-6611 (uniontool-mold.com)
+- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
 - . (mcmastermse.com)
@@ -95,7 +98,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - . KB-12 (kb-12.com)
 - ... And We Were Heard (andwewereheard.org)
 - .:. Algo Brainz .:. (nvdatla.com)
-- .:: KSoft ::. (ksoftglobal.com)
 - .:: RnD4U ::. Ideas become reality (rnd4u.com)
 - .::. PowerWeb IT (powerwebit.com)
 - .::WELCOME TO TANA SYSTEMS::. (tanasystems.com)
@@ -111,7 +113,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 100% Free GST Billing Software For Every Businesses (gogstbill.com)
 - 101 Technologies (101tech.us)
 - 1040 Abroad (1040abroad.com)
-- 105.7 Lite FM (1057litefm.com)
 - 10bits / Software Development Company Texas (10bits.com)
 - 10Fold (10fold.com)
 - 10Pie (10pie.com)
@@ -122,7 +123,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 123AceTheTest (123acethetest.com)
 - 12nets Inc (12nets.com)
 - 14K Business Solutions (14kbsol.com)
-- 151 Kitchen / Bar (151elmhurst.com)
 - 16th Street Baptist Church (16thstreetbaptist.org)
 - 1800Esupply (1800esupply.com)
 - 1903 Design Studio (1903designstudio.com)
@@ -146,7 +146,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 20med (20medtx.com)
 - 21Twelve Interactive (21twelveinteractive.com)
 - 24 DATA, Inc. (24data.com)
-- 24/7 Pest Control Service 718 300 7943 (247pestcontrolservices.com)
 - 247 MEP Estimating (247mepestimating.com)
 - 24Bitgames (24bitgames.com)
 - 24HourBusiness.org (24houreconomy.org)
@@ -184,7 +183,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 361˚ Marketing (361degreesmarketing.com)
 - 39 AI (39-ai.com)
 - 3AT Dev (3atdev.com)
-- 3CX Phone System (ippbxhost.com)
 - 3D Architectural Visualization (yantramstudio.com)
 - 3D PLUS (3d-plus.com)
 - 3D Productions (3d-productions.net)
@@ -192,7 +190,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 3Di Systems - 3Di Systems (3disystems.com)
 - 3DII Industrial Imaging (3dii.net)
 - 3E Tech Corporation . . . Everybody Educates Everybody (3eweb.com)
-- 3Edgeusa (3edgeusa.com)
 - 3F Labs (3f.xyz)
 - 3G Associates (3gassociates.org)
 - 3hicm (3hicm.com)
@@ -200,7 +197,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 3Is (3is.co)
 - 3IS, Inc. (3iscorp.com)
 - 3LittleBirdsInteractive (3littlebirdsinteractive.com)
-- 3Lopez (3lopez.com)
 - 3P Services: Join Our Global Team (3p-services.com)
 - 3P Technology (3ptechnology.com)
 - 3PL Systems (3plsystems.com)
@@ -246,3 +242,7 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 4Team Corporation (4team.biz)
 - 4Trz (4trz.net)
 - 5 Points Realty (5pointsrealty.com)
+- 5 Stones (weare5stones.com)
+- 5 Values (weare5values.com)
+- 504ENSICS Labs (504ensics.com)
+- 587 on the Precision Federal Bench (precisionfederal.com)
