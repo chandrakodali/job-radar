@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1807 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **1808 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -9,12 +9,12 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | Embedded software | 948 jobs (52%) | 678 (38%) |
-| C++ | 823 jobs (46%) | 546 (30%) |
-| Python | 722 jobs (40%) | 452 (25%) |
+| C++ | 824 jobs (46%) | 547 (30%) |
+| Python | 723 jobs (40%) | 453 (25%) |
 | C | 607 jobs (34%) | 406 (22%) |
 | Controls/algorithms | 587 jobs (32%) | 282 (16%) |
 | CAN/CAN FD | 517 jobs (29%) | 280 (15%) |
-| Functional safety | 467 jobs (26%) | 201 (11%) |
+| Functional safety | 468 jobs (26%) | 202 (11%) |
 | Requirements engineering | 406 jobs (22%) | 133 (7%) |
 | MATLAB | 379 jobs (21%) | 211 (12%) |
 | Requirements-based testing | 330 jobs (18%) | 47 (3%) |
@@ -22,7 +22,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Automotive software | 309 jobs (17%) | 115 (6%) |
 | Git | 297 jobs (16%) | 174 (10%) |
 | Agile/Scrum/Jira | 286 jobs (16%) | 133 (7%) |
-| Jenkins/CI | 270 jobs (15%) | 124 (7%) |
+| Jenkins/CI | 271 jobs (15%) | 125 (7%) |
 | Code reviews | 258 jobs (14%) | 50 (3%) |
 | ADAS | 249 jobs (14%) | 110 (6%) |
 | ISO 26262 | 249 jobs (14%) | 126 (7%) |
@@ -40,7 +40,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| HIL testing | 467 jobs (26%) | 159 (9%) |
+| HIL testing | 468 jobs (26%) | 160 (9%) |
 | Hardware design (FPGA/PCB/analog) | 379 jobs (21%) | 210 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 349 jobs (19%) | 211 (12%) |
 | RTOS | 329 jobs (18%) | 209 (12%) |
