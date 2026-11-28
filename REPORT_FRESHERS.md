@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**241 jobs**, newest first. Updated Sat Nov 28, 12:06 PM CST from 12,580 company job boards and other sources.
+**241 jobs**, newest first. Updated Sat Nov 28, 12:55 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,328 matching jobs that job sites and feeds listed this week, 822 (15%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 28 (3)](#saturday-nov-28-3) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (16)](#saturday-nov-21-16)
 
@@ -295,6 +297,7 @@ Jump to: [Sat 28 (3)](#saturday-nov-28-3) · [Fri 27 (17)](#friday-nov-27-17) ·
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:15 PM | [Toolmaker/CNC Programmer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120757) | Howmet Aerospace | Hampton, VA, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:10 AM | [Platform Engineer, Kubernetes](https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:08 AM | [Machine Learning Engineer (Mid-Level)](https://jobs.ashbyhq.com/Clera/e1643c90-3582-4f2d-b33a-8f62137d659b) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:05 AM | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/08f6edf4-3314-4cb8-855f-f08b32fab0c8) | Clera | San Francisco +1 more (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -694,6 +697,5 @@ Jump to: [Sat 28 (3)](#saturday-nov-28-3) · [Fri 27 (17)](#friday-nov-27-17) ·
 | date only | [24502 - Full Stack Developer](https://careers.quality-ai.com/job/Petach-_-Tikva-24502-Full-Stack-Developer/61802544/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Photonics Solutions Engineer I](https://apply.workable.com/thorlabs/j/FE2FDA5C4A/) | Thorlabs | Newton, New Jersey, United States | 85 | rules: entry-level title; 2+ yrs exp; needs: Must be a US citizen |
 | date only | [Database Administrator SG25](https://jobs.paccar.com/job/Denton-Database-Administrator-SG25-TX-76207-2198/1460302833/) | Paccar | Denton, TX, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
-| date only | [QA Analyst](https://digitalunitedllc.applytojob.com/apply/WdcpxQF75k/QA-Analyst) | Digital United | Farmington, CT (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
