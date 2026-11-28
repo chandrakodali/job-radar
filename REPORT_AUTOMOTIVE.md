@@ -1,6 +1,6 @@
 # Auto Radar: latest matches
 
-Watching **12,622 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **12,671 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Sat Nov 28, 12:36 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
@@ -11,9 +11,9 @@ Last new match: **Sat Nov 28, 12:36 PM EST**. Score is 0–100 and uses no AI: t
 | 72 | [Senior Systems Engineer, Vehicle Security](https://careers.withwaymo.com/jobs?gh_jid=8422771) | Waymo | Mountain View, CA, USA | Nov 28 | AUTOSAR Classic, CAN/CAN FD, Embedded software, Automotive software | Cybersecurity (ISO 21434), UDS/diagnostics, LIN, FlexRay | 5+ yrs |
 | 64 | [Senior Robotics Software Engineer](https://jobs.ashbyhq.com/Clera/65bd0178-2849-4057-9691-8b074aa6e674) | Clera | San Francisco (onsite) | Nov 28 | Functional safety, C++, Jenkins/CI, Python | HIL testing, ROS | 4+ yrs |
 
-## Found in the last 60 days, posted earlier (1896)
+## Found in the last 60 days, posted earlier (1894)
 
-Showing the 400 best of 1896; the rest are in the full history file.
+Showing the 400 best of 1894; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -51,7 +51,6 @@ Showing the 400 best of 1896; the rest are in the full history file.
 | 85 | [Senior Embedded Software Engineer (C++) - Hardware Safety](https://job-boards.greenhouse.io/latitude/jobs/8395533) | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit,… (remote) | Nov 17 | ISO 26262, Functional safety, Requirements engineering, C, Embedded software, C++, ADAS, … | Microcontrollers, RTOS, Multicore/concurrency, Debugging ha… | 2+ yrs; sponsors visas |
 | 85 | [Sr. Embedded Software Validation Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9200922204508_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | Nov 23 | ISO 26262, Functional safety, Embedded software, C, CAN/CAN FD, Requirements-based testin… | HIL testing | 5+ yrs |
 | 85 | [Senior Systems Engineer, Propulsion System](https://lucidmotors.com/careers/search/5283899007?gh_jid=5283899007) | Lucid Motors | Newark, CA | Nov 23 | Model-based design, AUTOSAR Classic, ISO 26262, Functional safety, Requirements engineeri… | – | 4+ yrs |
-| 84 | [Senior Software Engineer](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Senior-Software-Engineer_R2026-3002) | BorgWarner | Auburn Hills - Michigan - USA | Jul 23 | Simulink, Embedded Coder, TargetLink, AUTOSAR Classic, MIL testing, SIL testing, Function… | dSPACE | 5+ yrs; open 127 days |
 | 84 | [Modeling & Simulation Engineer – Automotive](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211909007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | Simulink, Model-based design, ADAS, MATLAB, Jenkins/CI, Controls/algorithms, MIL testing,… | – | 3+ yrs; open 107 days |
 | 84 | [Embedded Software Engineer II](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Embedded-Software-Engineer-II_REQ026361-1) | Gentex | Zeeland, MI; Ottawa 25 | Oct 15 | Embedded software, Requirements engineering, C, Static analysis (QAC/Coverity/Klocwork), … | RTOS | 2+ yrs; E-Verify |
 | 84 | [Senior Controls Engineer – Powertrain Controls](https://lucidmotors.com/careers/search/5260924007?gh_jid=5260924007) | Lucid Motors | Southfield, MI | Oct 26 | Simulink, Stateflow, Model-based design, MATLAB, Embedded Coder, AUTOSAR Classic, ISO 262… | Powertrain/engine/transmission, Perception/computer vision,… | 4+ yrs |
@@ -119,7 +118,6 @@ Showing the 400 best of 1896; the rest are in the full history file.
 | 81 | [AI Control Systems Engineer](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-AI-Control-Systems-Engineer-MI-48198/1393620500/) | Hyundai Motor Group (HATCI / … | Superior Charter Township, MI, United S… | Oct 16 | Simulink, Stateflow, Model-based design, MATLAB, C, CAN/CAN FD, Embedded software, C++, E… | Automotive Ethernet/SOME-IP, Vector CANoe/CANalyzer, Calibr… | 1+ yrs |
 | 81 | [Senior Systems Integration Engineer, Simulation Platform](https://jobs.ashbyhq.com/rivianvw.tech/ee289eda-fcf3-4c44-b874-3723c82d5bdf) | Rivian and Volkswagen Group T… | Irvine, California; Palo Alto, Californ… (hybrid) | Oct 20 | AUTOSAR Classic, SIL testing, C, CAN/CAN FD, ECU software, SWC/RTE design, Embedded softw… | HIL testing | 5+ yrs |
 | 81 | [Embedded Software Test and Validation Engineer (Indefinite US Work Au…](https://us-careers.crown.com/job/New-Bremen-Embedded-Software-Test-and-Validation-Engineer-%28Indefinite-US-Work-Authorization-Required%29-OH-45869/1432696800/) | Crown Equipment | New Bremen, OH, United States | Oct 21 | MIL testing, SIL testing, Embedded software, Requirements engineering, Simulink, Function… | – | 6+ yrs |
-| 81 | [Electronics and Controls System Engineer](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Electronics-and-Controls-System-Engineer_R2026-3694) | BorgWarner | Arden - North Carolina - USA | Oct 21 | Simulink, ISO 26262, Requirements engineering, CAN/CAN FD, Controls/algorithms, Embedded … | – | 5+ yrs |
 | 81 | [Control System Engineer](https://jobs.paccar.com/job/Lewisville-Control-System-Engineer-TX-75067/1433568633/) | PACCAR | Lewisville, TX, United States | Oct 30 | Requirements engineering, IBM DOORS/DNG, CAN/CAN FD, Embedded software, ISO 26262, Contro… | Motor control, Microcontrollers, J1939 | 5+ yrs |
 | 81 | [Embedded Controls Engineer, Airborne Electronic Hardware](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4473656009) | Betatechnologiesinc | Raleigh, North Carolina, United States | Nov 02 | Simulink, Model-based design, Auto code generation, MATLAB, Embedded software, Controls/a… | Motor control, Inverter/power electronics, Microcontrollers | 3+ yrs; E-Verify |
 | 81 | [Embedded Software Engineer](https://johndeere.eightfold.ai/careers/job/137484268298) | John Deere | Urbandale, IA, US (onsite) | Nov 04 | Simulink, Embedded software, MATLAB, CAN/CAN FD, C++ | – | 2+ yrs |
@@ -417,6 +415,8 @@ Showing the 400 best of 1896; the rest are in the full history file.
 | 73 | [ADAS Warranty Acceleration Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211367007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | ADAS, Functional safety, CAN/CAN FD, Embedded software, ISO 26262, ASPICE, Software integ… | LIN | open 107 days |
 | 73 | [System Safety Engineer, Mining/Industrial](https://jobs.ashbyhq.com/applied/12fc5adf-1827-45d4-83d9-3856064dd25e) | Applied Intuition | Sunnyvale (onsite) | Aug 14 | ISO 26262, Steer-by-wire, Functional safety, ADAS, V-model, Controls/algorithms, Requirem… | – | 3+ yrs; open 106 days; contract |
 | 73 | [Embedded Software Engineer - New Grad (2027)](https://jobs.ashbyhq.com/applied/6971d533-1536-448b-96b8-544ad5383f44) | Applied Intuition | Sunnyvale (onsite) | Aug 14 | Functional safety, Embedded software, C, CAN/CAN FD, C++ | – | 1+ yrs; entry-level title; open 106 days; contract |
+| 73 | [Embedded Firmware Engineer](https://uscareeropenings-alliancelaundry.icims.com/jobs/12822/embedded-firmware-engineer/job) | Alliance Laundry Systems | Ripon, WI, United States | Aug 18 | C, Embedded software, Requirements-based testing, Controls/algorithms, Git | Motor control | 3+ yrs; open 102 days |
+| 73 | [V&V Engineer, Electrical](https://jobs.lever.co/waabi/c4309c3b-91a3-4415-b53b-2993937c88ce) | Waabi | Pittsburgh, PA (onsite) | Aug 18 | MIL testing, Functional safety, ISO 26262, CAN/CAN FD, Automotive software, Requirements … | HIL testing | 5+ yrs; stretch: senior-level title; open 102 days |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1088 in the last 60 days)
 
