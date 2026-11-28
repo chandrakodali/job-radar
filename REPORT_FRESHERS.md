@@ -1,17 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**239 jobs**, newest first. Updated Sat Nov 28, 11:05 AM CST from 12,580 company job boards and other sources.
+**241 jobs**, newest first. Updated Sat Nov 28, 11:54 AM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (16)](#saturday-nov-21-16)
+Coverage check: of 5,328 matching jobs that job sites and feeds listed this week, 822 (15%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Nov 28 (1)
+Jump to: [Sat 28 (3)](#saturday-nov-28-3) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (16)](#saturday-nov-21-16)
+
+## Saturday, Nov 28 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:15 AM | [Automation Engineer, Dealership Integrations (Software Engineer)](https://jobs.ashbyhq.com/Clera/153c509a-3507-412f-bbe8-6c8649354905) | Clera | San Francisco (onsite) | 80 | entry level (from the text) |
+| 11:14 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/5a972000-6f75-4e8b-9513-3e13aac3c83a) | Clera | San Francisco (onsite) | 80 | entry level (from the text); repost |
 | date only | [Data Engineer I, SPIV Data Engineering](https://www.amazon.jobs/en/jobs/10616076/data-engineer-i-spiv-data-engineering) | Amazon.com Services LLC | Seattle, Washington, USA | 85 | entry-level title; 1+ yrs exp |
 
 ## Friday, Nov 27 (17)
@@ -287,12 +291,15 @@ Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (17)](#friday-nov-27-17) ·
 | 5:29 PM | [Seasonal Fulfillment and Receiving Support Associate, Apache](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827063) | Macy's | Rochester, MN, United States | 75 | entry-level title |
 | 5:29 PM | [Seasonal Fulfillment and Receiving Support Associate, Mall at Robinso…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827106) | Macy's | Pittsburgh, PA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (824)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (826)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:10 AM | [Platform Engineer, Kubernetes](https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
+| 11:08 AM | [Machine Learning Engineer (Mid-Level)](https://jobs.ashbyhq.com/Clera/e1643c90-3582-4f2d-b33a-8f62137d659b) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:05 AM | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/08f6edf4-3314-4cb8-855f-f08b32fab0c8) | Clera | San Francisco +1 more (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 9:46 AM | [Ground Enterprise Systems Engineer](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5495903008) | Blue Sky Innovators | Chantilly, VA | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 5:33 AM | [Desktop Support Engineer, Family Justice Center](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119636-desktop-support-engineer-family-justice-center) | Cityofnewyork | Brooklyn, NY, United States | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 5:27 AM | [IT Project Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119361-it-project-specialist) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -315,7 +322,6 @@ Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (17)](#friday-nov-27-17) ·
 | 1:18 PM | [Controls & Automation Engineer](https://jobs.ashbyhq.com/limelight-steel/3c21344d-148c-4a16-ba2f-6e12e1ebf748) | Limelight Steel | Headquarters (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:08 PM | [Print Designer & Materials Developer](https://jobs.lever.co/bloom/92d2d8b8-f069-4632-b438-97da579beb68) | Bloom | Remote Role; Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:29 PM | [Business Analyst – Real-Time Payments](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796216) | JP Morgan Chase | Tampa, FL, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 12:03 PM | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/ead70504-5034-4724-81e8-dd66f85ade4b) | Clera | New York (remote) | 62 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 11:58 AM | [Solutions Engineer, Ledger](https://jobs.ashbyhq.com/formance/76495d1a-c109-47a9-9ca1-ff6bf603073f) | Formance | New York | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:52 AM | [Data Engineer (Natural Gas)](https://jobs.lever.co/kpler/e61ceaf6-c5b2-4eff-a38e-93922cc5d373) | Kpler | United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:36 AM | [Java Test Automation Engineer](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/214631) | Ebxr Fa Us2 Oraclecloud Com | Tampa, FL, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
@@ -390,7 +396,7 @@ Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (17)](#friday-nov-27-17) ·
 | 6:31 PM | [QA - Playwright Automation Engineer / Onshore](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27312) | Photon | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:30 PM | [AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027)](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) | Scout AI | Sunnyvale, CA (onsite) | 80 | rules: entry-level title; needs: security clearance |
 | 6:21 PM | [AI Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5330343c-20f8-4939-818b-05c605dedc1e&ccId=19000101_000001&jobId=9201015133623_99&lang=en_US) | 5330343C 20F8 4939 818B 05C60… | Otsego, MI | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 6:14 PM | [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/0a32c932-89f1-414a-8bac-cb74056dbd20) | Clera | United States +1 more (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 6:14 PM | [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/0a32c932-89f1-414a-8bac-cb74056dbd20) | Clera | United States (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 6:14 PM | [Community Support Specialist](https://jobs.ashbyhq.com/wynd-labs/22b5ea26-66e4-4afb-a279-cef4059c685a) | Wynd Labs | Remote | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:10 PM | [Fleet Support Engineer - Software Tooling](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5309887007) | ALTEN Technology | Foster City, CA | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 5:52 PM | [UKG Scheduling Systems Analyst](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5309883007) | ALTEN Technology | Foster City, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -691,7 +697,5 @@ Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (17)](#friday-nov-27-17) ·
 | date only | [Photonics Solutions Engineer I](https://apply.workable.com/thorlabs/j/FE2FDA5C4A/) | Thorlabs | Newton, New Jersey, United States | 85 | rules: entry-level title; 2+ yrs exp; needs: Must be a US citizen |
 | date only | [Database Administrator SG25](https://jobs.paccar.com/job/Denton-Database-Administrator-SG25-TX-76207-2198/1460302833/) | Paccar | Denton, TX, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | date only | [QA Analyst](https://digitalunitedllc.applytojob.com/apply/WdcpxQF75k/QA-Analyst) | Digital United | Farmington, CT (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Lab Tester 2, Billings Refinery](https://careers.phillips66.com/job/Billings-Lab-Tester-2%2C-Billings-Refinery-MT-59101/1453403500/) | Phillips 66 | Billings, MT, United States | 70 | rules: 1+ yrs exp; needs: must be a U.S. citizen |
-| date only | [Data Engineer (Databricks & AWS)](https://abstra.bamboohr.com/careers/246) | Abstra | Remote | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 
 </details>
