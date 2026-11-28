@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**242 jobs**, newest first. Updated Sat Nov 28, 2:15 PM CST from 12,580 company job boards and other sources.
+**242 jobs**, newest first. Updated Sat Nov 28, 3:00 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,453 matching jobs that job sites and feeds listed this week, 828 (15%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 28 (4)](#saturday-nov-28-4) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (16)](#saturday-nov-21-16)
 
@@ -290,12 +292,15 @@ Jump to: [Sat 28 (4)](#saturday-nov-28-4) · [Fri 27 (17)](#friday-nov-27-17) ·
 | 5:29 PM | [Seasonal Fulfillment and Receiving Support Associate, Apache](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827063) | Macy's | Rochester, MN, United States | 75 | entry-level title |
 | 5:29 PM | [Seasonal Fulfillment and Receiving Support Associate, Mall at Robinso…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827106) | Macy's | Pittsburgh, PA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (826)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (829)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://ford.eightfold.ai/careers/job/563568453688435) | Ford | Dearborn, MI, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69059) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:52 PM | [Technical Programmer](https://careers.united.com/us/en/job/UAIUADUSSFO00005506EXTERNALENUSTALEO) | United Airlines | San Francisco, California, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | 12:15 PM | [Toolmaker/CNC Programmer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120757) | Howmet Aerospace | Hampton, VA, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:10 AM | [Platform Engineer, Kubernetes](https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:08 AM | [Machine Learning Engineer (Mid-Level)](https://jobs.ashbyhq.com/Clera/e1643c90-3582-4f2d-b33a-8f62137d659b) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -693,8 +698,5 @@ Jump to: [Sat 28 (4)](#saturday-nov-28-4) · [Fri 27 (17)](#friday-nov-27-17) ·
 | date only | [RF & Channel Emulation Systems Engineer](https://qualcomm.eightfold.ai/careers/job/446718388725) | Qualcomm | Boulder, CO, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [AI Forward Deployed Engineer](https://apply.workable.com/tomorrow-hire/j/637DCE96E4/) | Tomorrow Hire | Richmond, Virginia, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Customer & Technical Support Specialist (Graveyard Coverage)](https://careers.itw.com/global/en/job/ITWITWUSJR11383EXTERNALENUS) | Illinois Tool Works | Vista, California, United States of Ame… | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [24502 - Full Stack Developer](https://careers.quality-ai.com/job/Petach-_-Tikva-24502-Full-Stack-Developer/61802544/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
-| date only | [Photonics Solutions Engineer I](https://apply.workable.com/thorlabs/j/FE2FDA5C4A/) | Thorlabs | Newton, New Jersey, United States | 85 | rules: entry-level title; 2+ yrs exp; needs: Must be a US citizen |
-| date only | [Database Administrator SG25](https://jobs.paccar.com/job/Denton-Database-Administrator-SG25-TX-76207-2198/1460302833/) | Paccar | Denton, TX, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 
 </details>
