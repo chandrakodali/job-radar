@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**103 jobs**, newest first. Updated Sun Nov 29, 1:51 PM CST from 12,580 company job boards and other sources.
+**103 jobs**, newest first. Updated Sun Nov 29, 2:07 PM CST from 12,535 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 106 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,474 matching jobs that job sites and feeds listed this week, 2,195 (63%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (17)](#wednesday-nov-25-17) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (33)](#monday-nov-23-33) · [Sun 22 (1)](#sunday-nov-22-1)
 
@@ -146,12 +148,13 @@ Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [
 |---|---|---|---|---:|---|
 | 2:07 PM (seen) | [Network Engineer - IT Infrastructure - United States](https://lifeattiktok.com/search/7706481808216688901) | TikTok | New York, New York, United States of Am… | 45 | no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (189)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (190)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:08 PM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/AbbVie/3743990017120936-site-reliability-engineer) | AbbVie | Houston, TX, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:10 AM | [Platform Engineer, Kubernetes](https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:05 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/f0b87974-07a5-4e48-9868-cc52e99183a7) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | 10:30 PM | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120849-copy-of-copy-of-network-engineer) | Jobs for Humanity | Omaha, NE, United States (hybrid) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
