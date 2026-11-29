@@ -1,12 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**41 jobs**, newest first. Updated Sun Nov 29, 10:33 AM CST from 12,580 company job boards and other sources.
+**41 jobs**, newest first. Updated Sun Nov 29, 11:20 AM CST from 12,535 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-104 repeat listings (same company and title in another place or on another source) are merged into one row.
+105 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (10)](#tuesday-nov-24-10) · [Mon 23 (14)](#monday-nov-23-14) · [Sun 22 (2)](#sunday-nov-22-2)
+Coverage check: of 4,682 matching jobs that job sites and feeds listed this week, 2,827 (60%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 29 (1)](#sunday-nov-29-1) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (10)](#tuesday-nov-24-10) · [Mon 23 (14)](#monday-nov-23-14) · [Sun 22 (1)](#sunday-nov-22-1)
+
+## Sunday, Nov 29 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 11:02 AM | [Asset & Wealth Management-Software Engineering-Associate-Richardson](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189477) | Goldman Sachs | Richardson, TX, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 
 ## Saturday, Nov 28 (2)
 
@@ -77,12 +85,11 @@ Jump to: [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [
 | 9:29 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000265833198/Junior-Java-Developer-ID101083) | Agileengine | San Francisco, United States +22 more | 60 | entry-level title |
 | 9:04 AM | [Software Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4321) | Akamai Technologies | United States (remote) | 52 | 2+ yrs exp; requires Java |
 
-## Sunday, Nov 22 (2)
+## Sunday, Nov 22 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Software Engineer](https://careers-cotiviti.icims.com/jobs/23986/software-engineer/job) | Cotiviti | Remote, United States | 45 | 3+ yrs exp; requires Java |
-| date only | [Associate Software Developer](https://dth.avature.net/en_US/careers/JobDetail/Associate-Software-Developer/27802) | Delta Global Technology Hub |  | 55 | entry-level title; location unclear; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (36)
 
