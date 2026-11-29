@@ -1,4 +1,4 @@
-NEW TrustGraph 2.10: SHACL-AF policy filtering for every graph query Read the changelog →
+NEW Take the Ontology Masterclass! Read or watch →
 Open-source ontology runtime
 Your ontology. Your agents. Your rules.
 The open-source ontology runtime for AI agents. Turn all your data, from documents and structured records to images, into ontology-grounded knowledge, and govern what every agent can see, on W3C standards you own.

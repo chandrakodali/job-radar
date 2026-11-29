@@ -56,9 +56,9 @@ Answers to common questions about Agency — who we are, how we work, and what a
 Read the FAQ
 More from Agency
 See it on the home page
-Pricing Express Comply Pricing Managed Comply Pricing SOC 2 without a platform Agency for Startups Cyber & Tech E&O Insurance
+Pricing Express Comply Pricing Managed Comply Pricing SOC 2 without a platform SOC 2 Cost Agency for Startups Cyber & Tech E&O Insurance
 Compare Agency vs GRC software Agency vs Vanta Compare GRC platforms Vanta vs Drata Best Vanta alternatives Vanta through Agency
-Guides & resources SOC 2 Compliance Roadmap SOC 2, run end-to-end Compliance as a service Virtual CISO SOC 2 before Series A SOC 2 bridge letter Questions Glossary GRC Platform & Virtual CISO FAQ
+Guides & resources SOC 2 Compliance Roadmap SOC 2, run end-to-end Compliance as a service Virtual CISO SOC 2 before Series A SOC 2 bridge letter SOC 2 Type 1 vs Type 2 How to choose a SOC 2 auditor Questions Glossary GRC Platform & Virtual CISO FAQ
 Company Careers Partnerships Request a demo
 AI-Powered
 Build a Security & Compliance Team Led by Your Own Virtual CISO

@@ -1,11 +1,11 @@
-Unleashing creativity and innovation in every creator _
+Unleashing creativity and innovation in every creator
 Software development transforms our everyday lives, shaped by the creativity and innovation of developers and the AI agents they work with. At Appwrite, we enable them to build products the world loves by removing technical barriers with our backend platform.
 Our mission
 Eliminate friction and abstract complexity for every creator. We build Appwrite for agents and developers, giving them the tools and experience they need to create and innovate without limits and with minimum concerns.
 What we build
 A complete development platform, backed by the open source community, built to keep teams efficient by cutting context switching and integration overhead. From auth, databases, storage, and functions to MCP servers, Skills, and agent integrations, everything lives in one place so Appwrite moves with you from ideation to scale.
 The open-source cloud for agents and developers
-Our story _
+Our story
 Appwrite began in 2019 as a founder-led open-source project built to give developers a consistent, predictable layer over cloud infrastructure. What started as a side project has grown into a platform used by hundreds of thousands of developers worldwide.
 2019
 September 2019
@@ -90,7 +90,7 @@ Appwrite 2.0 introduced a refreshed platform experience and stronger foundations
 September 2026
 Native PostgreSQL and MySQL
 Appwrite introduced native PostgreSQL and MySQL database solutions to the platform, giving teams dedicated relational engines for SQL workflows, portable schemas, and production workloads alongside Appwrite's managed data layer.
-Team Appwrite _
+Team Appwrite
 We are a remote-first, AI-native team built to stay lean. We recruit exceptional talent worldwide, communicate with clarity, and combine human judgment with AI to ship ambitious work at speed.
 15+
 Countries
@@ -121,14 +121,14 @@ Behind the scenes: reviewing takes on the first Init set in Prague
 Join a lean, AI-native team
 Explore open roles or learn how Appwriters join from the community.
 How we hire
-Founder _
+Founder
 Eldad Fux
 Founder & CEO
 Start small, build consistently, and give things enough time to become real.
 Eldad discovered programming at a young age and built his career through open source, learning from developers and maintainers around the world while contributing back to the community that helped shape him as an engineer.
 In 2019, he launched Appwrite as a way of giving back to that same community. Driven by the belief that software development should be dramatically easier, faster, and accessible to anyone with an idea, he set out to remove much of the complexity that stands between developers and the products they want to build. What began as a side project has since grown into a platform used by hundreds of thousands of developers worldwide.
 Before Appwrite, Eldad co-founded Careerpage and served as its CTO. He also spent more than a decade at Walla!, where he joined as a junior developer and eventually became CTO. Throughout his career, he has remained passionate about building developer tools, supporting open source, and helping teams move faster with better software.
-Backed by top investors _
+Backed by top investors
 Appwrite is proudly backed by some of the top investors in the industry.
 Angel Investors
 Aaron Applebaum
@@ -150,6 +150,6 @@ Heroku
 Uri Boness
 Co-Founder
 Elastic
-Open roles _
+Open roles
 Find your next career at Appwrite and join a remote team building the platform developers and agents rely on.
 No open roles right now.

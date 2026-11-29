@@ -12,9 +12,9 @@ Philippines 7
 Hong Kong 14
 Germany 9
 France 4
-Brazil 7
 Spain 6
 United States 22
+Brazil 7
 Luxembourg 3
 Indonesia 15
 Mexico 8
@@ -49,9 +49,9 @@ Philippines
 Hong Kong
 Germany
 France
-Brazil
 Spain
 United States
+Brazil
 Luxembourg
 Indonesia
 Mexico
@@ -104,9 +104,8 @@ Build and maintain relationships with multiple customers! We’ll train you on O
 Partner Account Executive, French
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
-Customer Success Manager, Indirect
-Sales / Indirect Customer Success
 Customer Success Manager, Direct
+Partner Account Executive, Dutch
 Job Events
 Discover and discuss the open positions at Odoo.
 Next events

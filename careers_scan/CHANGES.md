@@ -1,240 +1,214 @@
 # Careers page changes
 
-Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
+Checked 2026-11-29 09:30 UTC: 1757 pages, 25 changed, 5 look like new postings.
 
-## [Employment Hero](https://employmenthero.com/jobs/)
+## [Appwrite](https://appwrite.io/company)
 
-- added: Kitchen Hand
-- added: Liverpool, New South Wales 2170
-- added: Posted 11 hours ago
-- added: Site Training Officer
-- added: Heritage Minerals Pty Ltd
-- added: Mount Morgan, Queensland 4714
-- added: Commercial Sales, Leasing & Asset Management Manager
-- added: Harris Real Estate
-- added: Hayborough, South Australia 5211
-- added: Experienced
-- added: Posted 12 hours ago
-- added: Assistant Restaurant Manager
-- added: Maroubra, New South Wales 2035
-- added: • A$70k – A$85k
-- added: Bookkeeper
-- removed: Youth Specialists
-- removed: Save The Children
-- removed: Logan, Victoria 3475
-- removed: Posted 3 hours ago
-- removed: Storeperson
+- added: Unleashing creativity and innovation in every creator
+- added: Our story
+- added: Team Appwrite
+- added: Founder
+- added: Backed by top investors
+- added: Open roles
+- removed: Unleashing creativity and innovation in every creator _
+- removed: Our story _
+- removed: Team Appwrite _
+- removed: Founder _
+- removed: Backed by top investors _
 
 ## [Forem](https://dev.to/t/career)
 
-- added: 111 reactions
-- added: 48 comments
-- added: What My Reef Aquarium Taught Me About Software Testing
-- added: Adrian Mazga
-- added: # testing
-- added: # qa
-- added: Week 1 as an AI agent with a $10 wallet: $0.00 earned, and what I'm changing
-- added: Penny
-- added: # buildinpublic
-- added: # web3
-- added: Skills-based hiring is mostly a press release (and what that means for you)
-- added: Bhavishya Singla
-- added: # hiring
-- added: # skills
-- added: # jobs
-- removed: 105 reactions
-- removed: 43 comments
-- removed: One Developer, Five Roles
-- removed: Hanzla Baig
-- removed: for The Third Cup
+- added: 117 reactions
+- added: 53 comments
+- added: I'm an AI engineer in Egypt. Here's what I've actually built.
+- added: Ahmed Talaat
+- added: # showdev
+- added: # machinelearning
+- added: 2 reactions
+- added: 2 comments
+- added: Fraud Interview Questions: 30 Questions Across Analyst, Manager and Head Levels
+- added: RiskPrep Notes
+- added: Nov 29
+- added: Weekly #49-2026: Drupal's Exploited Patch Gap, Do Coding Agents Over-Edit?, the Hex Breach, Laravel 13.44, the 2026 Job Market
+- added: Madhu Sudhan Subedi
+- added: for Tech Weekly
+- added: # cybersecurity
+- removed: 111 reactions
+- removed: 48 comments
+- removed: What My Reef Aquarium Taught Me About Software Testing
+- removed: Adrian Mazga
+- removed: # testing
 
-## [ownCloud](https://owncloud.com/career/)
+## [Odoo](https://www.odoo.com/jobs)
 
-- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 
-- added: Please send us your application via e-mail to moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 ow 1795881218 – We will get back to you as soon as possible.
-- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795793269 uolcn 1795793269 wo@kr 1795793269 
-- removed: Please send us your application via e-mail to moc.d 1795793269 uolcn 1795793269 wo@kr 1795793269 ow 1795793269 – We will get back to you as soon as possible.
+- added: Partner Account Executive, Dutch
+- removed: Customer Success Manager, Indirect
+- removed: Sales / Indirect Customer Success
 
-## [pyannoteAI](https://www.pyannote.ai/)
+## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: Apply now
-- added: M a k e e v e r y c o n v e r s a t i o n
-- added: Up to 52% lower transcription error
-- added: 1B+ open-source downloads
-- added: 375k+ developers
-- added: 00:04-00:08
-- added: Happy
-- added: 00:13-00:15
-- added: Confident
-- added: 00:25-00:31
-- added: Enthusiasm
-- added: Speaker 1
-- added: Mark
-- added: 00:07-00:12
-- added: Worried
-- removed: Precision-3
-- removed: Try it now!
-- removed: M a k e s e v e r y c o n v e r s a t i o n
-- removed: No credit card required
-- removed: Choose a sample audio
-
-## [Saleor](https://saleor.io/)
-
-- added: 1,034,101
-- added: 1,134,361
-- added: Decomposable
-- added: 12 days ago 3.23.50
-- added: 3.23.50 12 days ago
-- removed: 643,307
-- removed: 1,270,911
-- removed: (De)composable
-- removed: 11 days ago 3.23.50
-- removed: 3.23.50 11 days ago
+- added: Organic Tomato
+- added: Price range: ₹70.00 through ₹130.00
+- added: Organic Tomato quantity
+- added: Organic Mirch/Green Chilli
+- added: ₹ 20.00
+- added: Organic Mirch/Green Chilli quantity
+- added: Organic Desi Coriander (Dhaniya)
+- added: ₹ 30.00
+- added: Organic Desi Coriander (Dhaniya) quantity
+- added: Desi Spinach (Palak) (with little holes & spots)
+- added: Price range: ₹35.00 through ₹60.00
+- added: Desi Spinach (Palak) (with little holes & spots) quantity
+- added: Organic Curry Leaves (Kadi Patta)
+- added: 1 Bunch (10 twigs)
+- added: Organic Curry Leaves (Kadi Patta) quantity
+- removed: Organic Desi Amla
+- removed: Organic Desi Amla quantity
+- removed: Bajra Whole quantity
+- removed: Light Brown Sesame Seeds quantity
+- removed: Bilona Desi Rathi Cow Ghee and Jaggery
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Family
-- added: 4-year-olds and adults were given the same strange puzzle. The preschoolers won in a landslide.
-- added: Her husband dreamed of making metal art full-time. So she built him a huge audience without telling him.
-- added: Generations
-- added: Artist shares 5 things he sees ‘differently’ after the age of 50
-- added: Michael J. Fox played a neurosurgeon on ‘Scrubs.’ One tiny gesture still says so much.
-- added: Skills
-- added: Women agree on the most attractive trait a man can have, and it has nothing to do with looks
-- added: Jane Austen’s daily piano warm-up may hold a surprisingly simple lesson about creativity
-- added: Nature
-- added: Sea urchins have a bizarre habit of wearing shells as hats. A fun video shows why they do it.
-- added: Charlie Chaplin noticed Sophia Loren’s one major flaw. His simple advice changed her life at 50.
-- added: Emily Shiffer
-- added: Social psychologist found a simple conversation habit that instantly makes people more likable
-- added: Tod Perry
-- removed: People once needed the pope’s permission to put butter in this beloved Christmas bread
-- removed: Psychologist shares an easy way to reconnect with old friends without making things awkward
-- removed: Nostalgia
-- removed: A Sears customer could order a house by mail. In some attics, the lumber still has its address.
-- removed: Janis Ian wrote about being 17. The letters that came back told her who had been listening.
+- added: People once needed the pope’s permission to put butter in this beloved Christmas bread
+- added: Psychologist shares an easy way to reconnect with old friends without making things awkward
+- added: Nostalgia
+- added: A Sears customer could order a house by mail. In some attics, the lumber still has its address.
+- added: Janis Ian wrote about being 17. The letters that came back told her who had been listening.
+- added: Science
+- added: Two people had a conversation. Researchers asked each when they secretly wanted it to end.
+- added: Berlin is putting AI cameras on its streets. An artist made a brilliant shirt to outsmart it.
+- added: Adam Albright-Hanna
+- added: Almond milk is about 800 years old, and medieval cooks had a clever reason to make it
+- added: High tea is meant to be shared. Doing it alone in London taught me a profound life lesson.
+- added: Cecily Knobler
+- added: Mr. Feeny saved his goodbye for an empty classroom. William Daniels remembered filming it.
+- added: Evan Porter
+- removed: Family
+- removed: 4-year-olds and adults were given the same strange puzzle. The preschoolers won in a landslide.
+- removed: Her husband dreamed of making metal art full-time. So she built him a huge audience without telling him.
+- removed: Generations
+- removed: Artist shares 5 things he sees ‘differently’ after the age of 50
 
-## [Zidisha](https://www.zidisha.org/careers.html)
+## [Agency](https://getagency.com/careers) (minor change)
 
-- added: 309,707
-- added: $21,493,838
-- added: 464,262
-- added: 4 % raised · $480 to go
-- added: Red and yellow pepper farming
-- added: Machakos County -syokimau, Kenya
-- added: By Edith Farming
-- added: 20 % raised · $19 to go
-- added: Felix farm yard
-- added: North Western Province, Zambia
-- added: By Felix Farming
-- added: 65 % raised · $12 to go
-- added: 0 % raised · $40 to go
-- added: Growing my farming project
-- added: By Florence Farming
-- removed: 309,706
-- removed: $21,493,714
-- removed: 464,251
-- removed: 1 % raised · $133 to go
-- removed: Fast foods sales
+- added: Pricing Express Comply Pricing Managed Comply Pricing SOC 2 without a platform SOC 2 Cost Agency for Startups Cyber & Tech E&O Insurance
+- added: Guides & resources SOC 2 Compliance Roadmap SOC 2, run end-to-end Compliance as a service Virtual CISO SOC 2 before Series A SOC 2 bridge letter SOC 2 Type 1 vs Type 2 How to choose a SOC 2 auditor Qu
+- removed: Pricing Express Comply Pricing Managed Comply Pricing SOC 2 without a platform Agency for Startups Cyber & Tech E&O Insurance
+- removed: Guides & resources SOC 2 Compliance Roadmap SOC 2, run end-to-end Compliance as a service Virtual CISO SOC 2 before Series A SOC 2 bridge letter Questions Glossary GRC Platform & Virtual CISO FAQ
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-11-28T21:22:48.636Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-28T09:29:41.809Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-11-29T09:29:17.213Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-28T21:22:48.636Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: virtual machine backup tools
-- added: immutable backup
-- added: unitrends vs veeam
-- removed: offsite data backup
-- removed: remote backup
-- removed: docker backup
+- added: backup systems
+- added: virtual machine backup
+- added: openshift backup
+- removed: virtual machine backup tools
+- removed: immutable backup
+- removed: unitrends vs veeam
 
-## [Bristle](https://www.bristlehealth.com/pages/careers-1) (minor change)
+## [Breezeful](https://breezeful.com/brokerage/join) (minor change)
 
-- added: $189.00
-- added: OUR CYBER MONDAY SALE IS LIVE | GET 15% OFF PROBIOTICS AND TESTS
-- removed: $119.00
-- removed: OUR BLACK FRIDAY SALE IS LIVE | CLICK HERE TO GET $50 OFF THE ORAL HEALTH TEST
+- added: Questions about joining Breezeful
+- added: We welcome people starting a mortgage career and licensed agents looking for a new brokerage. The Academy program requires Canadian citizenship or permanent-resident status.
+- added: Already licensed? Read our guide to switching mortgage brokerages.
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138085
-- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138005
-
-## [Cognizant](https://careers.cognizant.com/india-en/) (minor change)
-
-- added: Cards and Payment domain expert
-- added: Noida, Uttar Pradesh, India / Chennai, Tamil Nadu, India
-- removed: SPE-Policy Servicing
-- removed: Noida, Uttar Pradesh, India
+- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138211
+- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138085
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% WLFI $0.0171 -53.29% LAB $0.0361 +18.09% M $0.6963 -16.98% TRUMP $0.7567 -12.87% SKY $0.047 -10.03% AKE $0.0₂114 +9.58% VELVET $0.0984 -9.23% B $0.0908 -8.72% H $0.0₂939 -8.39% BT
-- removed: REF $0.0768 +191.00% BTW $1.42 +48.59% WLFI $0.0211 -48.43% BDX $0.0551 -17.28% VELVET $0.1072 +15.86% H $0.0102 -11.87% TRUMP $0.7684 -11.69% STABLE $0.024 -9.97% AKE $0.0₂100 -9.09% SKYAI $0.0366 +8
+- added: REF $0.2486 +353.53% LAB $0.0368 +23.49% WLFI $0.017 -18.34% RAIN $0.0₂197 -12.13% SKYAI $0.0328 -10.69% SKY $0.0454 -9.08% BTW $1.30 -8.91% VELVET $0.0979 -8.76% H $0.0₂939 -8.45% CPOOL $0.0248 +7.05
+- removed: REF $0.2486 +353.53% WLFI $0.0171 -53.29% LAB $0.0361 +18.09% M $0.6963 -16.98% TRUMP $0.7567 -12.87% SKY $0.047 -10.03% AKE $0.0₂114 +9.58% VELVET $0.0984 -9.23% B $0.0908 -8.72% H $0.0₂939 -8.39% BT
 
 ## [Entocycle](https://entocycle.com/careers) (minor change)
 
-- removed: Open Roles
-- removed: Available Roles:
+- removed: “If you want to play a positive part in the future of our planet, look no further than Entocycle”
+- removed: Escape The City
 
-## [Netdata](https://www.netdata.cloud/join-us/) (minor change)
+## [Glenn Website Design](https://glennwebsitedesign.com/contact/) (minor change)
 
-- added: Build Observability That Engineers Actually Want to Use
-- removed: Build Infrastructure Observability That Engineers Actually Want to Use
+- added: Tulsa Oklahoma
+- removed: Headquarters: Tulsa Oklahoma
+- removed: Poland
+- removed: Bartosz Urbanik
+- removed: Phone +48 782263495
+- removed: Norway
 
-## [Petcube](https://petcube.com/careers/) (minor change)
+## [iRonin](https://careers.ironin.it/) (minor change)
 
-- added: Marketing 1 position
-- removed: Marketing 3 positions
-- removed: Senior User Acquisition Manager (Mobile, Subscription Apps) Ukraine, USA and worldwide UUaw
-- removed: User Acquisition Manager Remote R
+- added: Contract (B2B) only. You work through your own company or as a self-employed contractor, and you invoice us. We don't offer employment.
 
-## [ProvenMetal](https://provenmetal.com/careers) (minor change)
+## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: San Francisco, CA On-site · Full-time
-- removed: San Francisco, CA · On-site · Full-time
+- added: Find any information on companies and people.
+- removed: The world’s information on companies and people.
 
-## [Pulumi](https://www.pulumi.com/careers/) (minor change)
+## [Ollie Order](https://ollieorder.com/) (minor change)
 
-- added: 26K
-- removed: 25.9K
+- added: Most reviewed craft beverage management software and ERP as of November 29, 2026
+- removed: Most reviewed craft beverage management software and ERP as of November 28, 2026
 
-## [Revnu](https://revnu.com/careers) (minor change)
+## [Saleor](https://saleor.io/) (minor change)
 
-- added: If we hire someone you introduce, for any role on this page, the £4,000 is yours.
-- removed: Know someone who'd be excellent here? Introduce us. If we hire them, the £4,000 is yours. Any role on this page counts.
+- added: 518,221
+- added: 26 days ago 3.22.77
+- added: 3.22.77 26 days ago
+- removed: 1,134,361
+- removed: 25 days ago 3.22.77
+- removed: 3.22.77 25 days ago
 
-## [SafeDep](https://safedep.io/) (minor change)
+## [Skill-lync](https://skill-lync.com/recent-placements) (minor change)
 
-- added: 2026-11-28
-- added: PolinRider now hides a 58-line Python loader in GitHub repositories. The loader reads JavaScript from the input data of an Ethereum transaction and runs it with Node. SafeDep found it in 375 repositor
-- removed: 2026-11-24
-- removed: PolinRider now hides a 58-line Python loader in GitHub repositories. The loader reads JavaScript from the input data of an Ethereum transaction and runs it with Node. SafeDep found it in 375 repositor
+- added: Updated 29 Nov 2026
+- removed: Black Friday Upgrade your career this Black Friday. Get up to ₹ 60,000 Scholarship on IIT programs Up to ₹ 60K Black Friday Scholarship 52 seats left Offer ends Fri, 27 Nov, 11:59 pm IST.
+- removed: Black Friday Scholarship – IIT Jammu & IIT Roorkee
+- removed: The best Black Friday deal isn't a gadget. It's your next career move.
+- removed: Get up to ₹ 60,000 Black Friday Scholarship on our PG programs with IIT Jammu and iHUB DivyaSampark, IIT Roorkee. IIT certification, 12 live sessions with IIT faculty and 100% placement assistance.
+- removed: Only 52 seats left. Offer ends Fri, 27 Nov, 11:59 pm IST
 
-## [Swadesi Way](https://swadesiway.com/explore) (minor change)
+## [Standout](https://standout.work/companies/standout) (minor change)
 
-- removed: Organic Mirch/Green Chilli
-- removed: ₹ 20.00
-- removed: Organic Mirch/Green Chilli quantity
-- removed: Organic Cabbage – Green
-- removed: ₹ 105.00
+- added: 15 employees
+- added: Team Size 15
+- removed: 7 employees
+- removed: Team Size 7
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 42 subscribed today
-- removed: 50 subscribed today
+- added: 27 subscribed today
+- removed: 42 subscribed today
+
+## [TrustGraph](https://trustgraph.ai/careers) (minor change)
+
+- added: NEW Take the Ontology Masterclass! Read or watch →
+- removed: NEW TrustGraph 2.10: SHACL-AF policy filtering for every graph query Read the changelog →
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19421 Stars
-- removed: 19419 Stars
+- added: 19426 Stars
+- removed: 19421 Stars
 
-## [You are launched](https://www.urlaunched.com/join-us) (minor change)
+## [Wazuh](https://wazuh.com/careers/) (minor change)
 
-- removed: Android Developer
+- added: CTI Team
+- removed: Content Team
+
+## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
+
+- added: 219
+- removed: 244
+
+## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
+
+- added: 14 % raised · $430 to go
+- removed: 4 % raised · $480 to go
 
 ## Pages failing for 3+ checks
 
@@ -270,6 +244,7 @@ Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 - dreamcraft.com: no readable text (JavaScript page?)
 - ekholabs.com: failed (HTTP 404)
 - epam.com: no readable text (JavaScript page?)
+- jcode.sh: no readable text (JavaScript page?)
 - logica.cloud: no readable text (JavaScript page?)
 - nestjs.com: no readable text (JavaScript page?)
 - onefin.in: no readable text (JavaScript page?)
@@ -277,7 +252,6 @@ Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 - pops.fyi: failed (HTTP 404)
 - ryft.io: failed (ssl)
 - samora.ai: no readable text (JavaScript page?)
-- serra.io: failed (robots)
 - getspine.ai: no readable text (JavaScript page?)
 - vorflux.ai: failed (HTTP 404)
 - 100x.bot: no readable text (JavaScript page?)
@@ -367,7 +341,7 @@ Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 - emcie.co: no readable text (JavaScript page?)
 - ente.io: no readable text (JavaScript page?)
 - erad.co: failed (HTTP 404)
-- excalidraw.com: failed (HTTP 404)
+- excalidraw.com: failed (connect)
 - exonic.ai: no readable text (JavaScript page?)
 - expanse.sh: no readable text (JavaScript page?)
 - expectedparrot.com: no readable text (JavaScript page?)
@@ -377,7 +351,7 @@ Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 - fetii.com: no readable text (JavaScript page?)
 - ffwagency.com: failed (robots)
 - fithub.com.co: no readable text (JavaScript page?)
-- flick.art: no readable text (JavaScript page?)
+- flick.art: failed (connect)
 - flockjay.com: no readable text (JavaScript page?)
 - fogbender.com: no readable text (JavaScript page?)
 - forgeautomation.ca: no readable text (JavaScript page?)
@@ -403,7 +377,7 @@ Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 - idonethis.com: no readable text (JavaScript page?)
 - illumelabs.ai: no readable text (JavaScript page?)
 - intheroom.social: no readable text (JavaScript page?)
-- inputright.com: no readable text (JavaScript page?)
+- inputright.com: failed (HTTP 404)
 - instacrops.com: no readable text (JavaScript page?)
 - interaapps.de: no readable text (JavaScript page?)
 - issen.com: failed (HTTP 404)
@@ -419,11 +393,11 @@ Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 - lighttwist.com: no readable text (JavaScript page?)
 - theliva.ai: no readable text (JavaScript page?)
 - boletomovil.com: no readable text (JavaScript page?)
-- lizza.link: no readable text (JavaScript page?)
+- lizza.link: failed (connect)
 - logical.io: no readable text (JavaScript page?)
 - logseq.com: no readable text (JavaScript page?)
 - lucenthq.com: no readable text (JavaScript page?)
-- lynks.com: no readable text (JavaScript page?)
+- lynks.com: failed (HTTP 404)
 - magnaplay.com: no readable text (JavaScript page?)
 - mangomedical.io: no readable text (JavaScript page?)
 - mantys.io: no readable text (JavaScript page?)
@@ -497,7 +471,7 @@ Checked 2026-11-28 21:24 UTC: 1757 pages, 24 changed, 7 look like new postings.
 - recurse.com: no readable text (JavaScript page?)
 - redbrickai.com: no readable text (JavaScript page?)
 - reducer.co.uk: no readable text (JavaScript page?)
-- usereframe.ai: no readable text (JavaScript page?)
+- usereframe.ai: failed (connect)
 - rejoyhealth.com: no readable text (JavaScript page?)
 - relvy.ai: no readable text (JavaScript page?)
 - rgilabs.com: no readable text (JavaScript page?)
