@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**232 jobs**, newest first. Updated Sun Nov 29, 10:06 AM CST from 12,580 company job boards and other sources.
+**229 jobs**, newest first. Updated Sun Nov 29, 11:00 AM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-70 repeat listings (same company and title in another place or on another source) are merged into one row.
+66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (49)](#wednesday-nov-25-49) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (13)](#sunday-nov-22-13)
+Coverage check: of 5,581 matching jobs that job sites and feeds listed this week, 732 (13%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (49)](#wednesday-nov-25-49) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (10)](#sunday-nov-22-10)
 
 ## Sunday, Nov 29 (3)
 
@@ -262,7 +264,7 @@ Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) ·
 | 2:00 AM | [PACE Medical Coder (Hybrid)](https://jobs.dayforcehcm.com/en-US/syhealth/CANDIDATEPORTAL/jobs/37396) | Syhealth | San Diego, CA, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6640) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 
-## Sunday, Nov 22 (13)
+## Sunday, Nov 22 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -276,16 +278,14 @@ Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) ·
 | 10:20 PM (seen) | [System Testing & Data Analyst (37773) (30186)](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142615&lang=en) | State of Montana | Multiple Locations | 70 | 1+ yrs exp; entry level (from the text) |
 | 1:02 PM | [Remote Software Tester (Freelance) / Test AT&T U-verse & Cox](https://job-boards.greenhouse.io/testlio/jobs/8410174) | Testlio | United States | 75 | entry level (from the text) |
 | 1:00 PM | [Freelance Product Tester (Remote) / Test AT&T U-verse & Cox](https://job-boards.greenhouse.io/testlio/jobs/8403462) | Testlio | United States | 75 | entry level (from the text) |
-| date only | [Application Engineer](https://appliedmaterials.eightfold.ai/careers/job/790317029233) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
-| date only | [Associate Software Developer](https://dth.avature.net/en_US/careers/JobDetail/Associate-Software-Developer/27802) | Delta Global Technology Hub |  | 70 | entry-level title; location unclear |
-| date only | [Decision Support Analyst](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11445) | UCSF | San Francisco, CA, United States | 68 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (823)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (824)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 AM | [Software Engineer, XR Team](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | Rivet Industries | Bellevue, WA (onsite) | 90 | rules: 0-2 yrs exp; entry level (from the text); needs: security clea… |
 | 3:27 PM | [Data Engineer - Product AI](https://ford.eightfold.ai/careers/job/563568454124333) | Ford | Palo Alto, CA, US; Dearborn, MI, US (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 3:27 PM | [Data Engineer - Product AI](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73608) | Ford Motor Company | Palo Alto, CA, United States; Dearborn,… (hybrid) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://ford.eightfold.ai/careers/job/563568453688435) | Ford | Dearborn, MI, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -685,6 +685,5 @@ Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) ·
 | date only | [Information Security Analyst](https://corningjobs.corning.com/job/Charlotte-Information-Security-Analyst-NC-28216/1453288900/) | Corning | Charlotte, NC, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Azure Data Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124862EXTERNALENGLOBAL) | Quest Global | Indianapolis, Indiana, United States | 45 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
 | date only | [Software Engineer](https://apply.workable.com/raydar/j/995CE9E62E/) | Raydar | Seattle, Washington, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| date only | [Software Development Engineer, Device Software, Vega OS](https://www.amazon.jobs/en/jobs/10611483/software-development-engineer-device-software-vega-os) | Amazon.com Services LLC | Irvine, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
