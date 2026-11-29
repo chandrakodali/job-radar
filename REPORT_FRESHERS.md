@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**229 jobs**, newest first. Updated Sun Nov 29, 11:12 AM CST from 12,580 company job boards and other sources.
+**229 jobs**, newest first. Updated Sun Nov 29, 12:19 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 66 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,682 matching jobs that job sites and feeds listed this week, 736 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (49)](#wednesday-nov-25-49) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (10)](#sunday-nov-22-10)
 
@@ -277,12 +279,13 @@ Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) ·
 | 1:02 PM | [Remote Software Tester (Freelance) / Test AT&T U-verse & Cox](https://job-boards.greenhouse.io/testlio/jobs/8410174) | Testlio | United States | 75 | entry level (from the text) |
 | 1:00 PM | [Freelance Product Tester (Remote) / Test AT&T U-verse & Cox](https://job-boards.greenhouse.io/testlio/jobs/8403462) | Testlio | United States | 75 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (824)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (809)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:19 AM | [Founding Applied AI Engineer](https://jobs.ashbyhq.com/Clera/9e3c713d-a99b-4134-ae42-4397bfbdaa83) | Clera | United States (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 11:00 AM | [Software Engineer, XR Team](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | Rivet Industries | Bellevue, WA (onsite) | 90 | rules: 0-2 yrs exp; entry level (from the text); needs: security clea… |
 | 3:27 PM | [Data Engineer - Product AI](https://ford.eightfold.ai/careers/job/563568454124333) | Ford | Palo Alto, CA, US; Dearborn, MI, US (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 3:27 PM | [Data Engineer - Product AI](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73608) | Ford Motor Company | Palo Alto, CA, United States; Dearborn,… (hybrid) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
@@ -682,6 +685,5 @@ Jump to: [Sun 29 (3)](#sunday-nov-29-3) · [Sat 28 (14)](#saturday-nov-28-14) ·
 | date only | [AI Engineer – LLM Applications & AI Agents](https://intellipro.applytojob.com/apply/vPu2t2ry5m/AI-Engineer-LLM-Applications-AI-Agents) | IntelliPro Group Inc. | Palo Alto, CA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Information Security Analyst](https://corningjobs.corning.com/job/Charlotte-Information-Security-Analyst-NC-28216/1453288900/) | Corning | Charlotte, NC, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Azure Data Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124862EXTERNALENGLOBAL) | Quest Global | Indianapolis, Indiana, United States | 45 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
-| date only | [Software Engineer](https://apply.workable.com/raydar/j/995CE9E62E/) | Raydar | Seattle, Washington, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
