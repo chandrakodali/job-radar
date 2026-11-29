@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**105 jobs**, newest first. Updated Sun Nov 29, 2:19 AM CST from 12,580 company job boards and other sources.
+**105 jobs**, newest first. Updated Sun Nov 29, 2:37 AM CST from 12,535 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 106 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,274 matching jobs that job sites and feeds listed this week, 2,127 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (17)](#wednesday-nov-25-17) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (33)](#monday-nov-23-33) · [Sun 22 (3)](#sunday-nov-22-3)
 
@@ -148,7 +150,7 @@ Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [
 | date only | [DevOps and Automation Engineer – ICPE](https://nvidia.eightfold.ai/careers/job/893397662276) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 60 | 3+ yrs exp |
 | date only | [DevOps Development Engineer](https://appliedmaterials.eightfold.ai/careers/job/790318800523) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (193)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (194)
 
 <details><summary>Show</summary>
 
@@ -206,6 +208,7 @@ Jump to: [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [
 | date only | [Systems Software Engineer - Infrastructure](https://nvidia.eightfold.ai/careers/job/893396868931) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Storage Production Engineer - DGX Cloud](https://nvidia.eightfold.ai/careers/job/893395627141) | Nvidia | Santa Clara, CA, US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Senior FPGA Prototyping Platform Engineer](https://nvidia.eightfold.ai/careers/job/893395108743) | Nvidia | Santa Clara, CA, US (onsite) | 33 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| date only | [Senior DGX Cloud AI Infrastructure Software Engineer](https://nvidia.eightfold.ai/careers/job/893393115205) | Nvidia | Santa Clara, CA, US; Austin, TX, US; WA… (remote) | 25 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:44 AM | [IT Infrastructure Engineer II - 1122](https://jobs.eu.lever.co/quantinuum/d99daf7d-0045-4124-8998-a979e4d2c79d) | Quantinuum | US Broomfield, CO (onsite) | 60 | rules: 3+ yrs exp; needs: must be a U.S. Person |
 | 9:33 AM | [Vehicle Systems Development Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71784) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:33 AM | [Vehicle Systems Development Engineer](https://ford.eightfold.ai/careers/job/563568453935737) | Ford | Dearborn, MI, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
