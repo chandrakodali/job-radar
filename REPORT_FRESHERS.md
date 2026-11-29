@@ -1,14 +1,16 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**239 jobs**, newest first. Updated Sat Nov 28, 6:01 PM CST from 12,580 company job boards and other sources.
+**240 jobs**, newest first. Updated Sat Nov 28, 6:56 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 28 (13)](#saturday-nov-28-13) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (5)](#saturday-nov-21-5)
+Coverage check: of 5,041 matching jobs that job sites and feeds listed this week, 711 (14%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Nov 28 (13)
+Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (5)](#saturday-nov-21-5)
+
+## Saturday, Nov 28 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -17,6 +19,7 @@ Jump to: [Sat 28 (13)](#saturday-nov-28-13) · [Fri 27 (16)](#friday-nov-27-16) 
 | 5:27 PM | [Administrative Support Team Associate, Trumbull - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828383) | Macy's | Trumbull, CT, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Westland](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828374) | Macy's | Hialeah, FL, United States | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, St Louis Galler…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828370) | Macy's | Saint Louis, MO, United States | 75 | entry-level title; repost |
+| 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Tucson Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828356) | Macy's | Tucson, AZ, United States | 75 | entry-level title; repost |
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Mall in Columbia](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828343) | Macy's | Columbia, MD, United States | 75 | entry-level title |
 | 5:26 PM | [Administrative Support Team Associate, Apache - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828337) | Macy's | Rochester, MN, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:26 PM | [Administrative Support Team Associate, Bay Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828317) | Macy's | Bronx, NY, United States | 85 | entry-level title; 1+ yrs exp; repost |
