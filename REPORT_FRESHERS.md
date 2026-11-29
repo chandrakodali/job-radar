@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**240 jobs**, newest first. Updated Sat Nov 28, 7:09 PM CST from 12,580 company job boards and other sources.
+**240 jobs**, newest first. Updated Sat Nov 28, 7:58 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,166 matching jobs that job sites and feeds listed this week, 716 (13%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (5)](#saturday-nov-21-5)
 
@@ -288,7 +290,7 @@ Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) 
 | 11:01 PM | [Data Processing Specialist-Entry Level](https://jobs.workable.com/view/cN9k7Magt9vdE8vNnG6S9J/hybrid-data-processing-specialist-entry-level-in-jacksonville-at-dln-consulting-group) | DLN Consulting Group | Jacksonville, Florida (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
 | 11:00 PM | [Technical Support Engineer - Rotational Program (Emerging Career)](https://careers-sas.icims.com/jobs/45908/technical-support-engineer---rotational-program-%28emerging-career%29/job) | SAS | Cary HQ, NC, United States | 80 | entry-level title; 0-2 yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (829)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (825)
 
 <details><summary>Show</summary>
 
