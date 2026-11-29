@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**241 jobs**, newest first. Updated Sat Nov 28, 10:31 PM CST from 12,580 company job boards and other sources.
+**238 jobs**, newest first. Updated Sat Nov 28, 11:20 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (49)](#wednesday-nov-25-49) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (5)](#saturday-nov-21-5)
+Coverage check: of 5,279 matching jobs that job sites and feeds listed this week, 720 (13%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (49)](#wednesday-nov-25-49) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (2)](#saturday-nov-21-2)
 
 ## Saturday, Nov 28 (14)
 
@@ -279,15 +281,12 @@ Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) 
 | 3:27 AM | [Seasonal Fulfillment and Receiving Support Associate, Eugene Valley R…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827218) | Macy's | Eugene, OR, United States | 75 | entry-level title |
 | 3:26 AM | [Administrative Support Team Associate, Beverly Center - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827120) | Macy's | Los Angeles, CA, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Saturday, Nov 21 (5)
+## Saturday, Nov 21 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:59 PM | [IT Help Desk Agent - Entry Level](https://jobs.workable.com/view/3v6xJ3Mt7yyoBFSAhHC7Q1/remote-it-help-desk-agent---entry-level-in-bakersfield-at-dln-consulting-group) | DLN Consulting Group | Bakersfield, California (remote) (remote) | 67 | entry-level title; staffing/consulting firm: verify it's real |
 | 11:25 PM | [AI Data Quality Specialist-Entry Level](https://jobs.workable.com/view/uoLQA9kiSw29NAnyS6tNMw/hybrid-ai-data-quality-specialist-entry-level-in-memphis-at-dln-consulting-group) | DLN Consulting Group | Memphis, Tennessee (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
-| 11:10 PM | [Customer Support Specialist-Entry Level](https://jobs.workable.com/view/miUr1bKbaHRWEcf7N5KQcz/hybrid-customer-support-specialist-entry-level-in-san-jose-at-dln-consulting-group) | DLN Consulting Group | San Jose, California (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
-| 11:01 PM | [Data Processing Specialist-Entry Level](https://jobs.workable.com/view/cN9k7Magt9vdE8vNnG6S9J/hybrid-data-processing-specialist-entry-level-in-jacksonville-at-dln-consulting-group) | DLN Consulting Group | Jacksonville, Florida (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
-| 11:00 PM | [Technical Support Engineer - Rotational Program (Emerging Career)](https://careers-sas.icims.com/jobs/45908/technical-support-engineer---rotational-program-%28emerging-career%29/job) | SAS | Cary HQ, NC, United States | 80 | entry-level title; 0-2 yrs exp; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (827)
 
