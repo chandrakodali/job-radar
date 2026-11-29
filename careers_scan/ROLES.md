@@ -1,10 +1,10 @@
 # Cloud, DevOps, SRE, platform and infrastructure roles (no job board)
 
-Updated 2026-11-29 09:30 UTC. **92 open roles** at 73 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
+Updated 2026-11-29 21:31 UTC. **93 open roles** at 74 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
 
 **Apply:** the ✉ link opens an email to the company's hiring address with the subject filled in; attach your résumé. Scores and notes use the radar's rules (config.yaml): higher is a better early-career fit; "location unclear" means the page didn't say, so check it. 🆕 = first seen in the last 2 days.
 
-## US or location not stated (92)
+## US or location not stated (93)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
@@ -78,6 +78,7 @@ Updated 2026-11-29 09:30 UTC. **92 open roles** at 73 companies that post jobs o
 | 35 | [Senior DevOps Engineer](https://kake.co/jobs/senior-devops-engineer-d9b34def4fa0) | Kake | ? | [Careers page](https://kake.co/jobs/senior-devops-engineer-d9b34def4fa0) | Nov 13 | senior title, years not stated; location unclear |
 | 35 | [Senior Software Engineer, molab Infrastructure](https://marimo.io/careers) | marimo | ? | [Careers page](https://marimo.io/careers) | Nov 13 | senior title, years not stated; location unclear |
 | 35 | [Senior Platform Security Engineer](https://muzz.com/us/en/careers/) | Muzz | ? | [✉ careers@muzz.com](mailto:careers@muzz.com?subject=Application%3A%20Senior%20Platform%20Security%20Engineer%20%E2%80%93%20Muzz) | Nov 26 | senior title, years not stated; location unclear |
+| 35 | [Senior Platform Engineer](https://omnistrate.com/careers) 🆕 | Omnistrate | ? | [✉ careers@omnistrate.com](mailto:careers@omnistrate.com?subject=Application%3A%20Senior%20Platform%20Engineer%20%E2%80%93%20Omnistrate) | Nov 29 | senior title, years not stated; location unclear |
 | 35 | [Senior DevOps Engineer](https://www.onechronos.com/pdfs/Senior-DevOps-Engineer-May-2026.pdf) | OneChronos | ? | [✉ careers@onechronos.com](mailto:careers@onechronos.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20OneChronos) | Nov 13 | senior title, years not stated; location unclear |
 | 35 | [Senior Devops and Cloud Engineer](https://pantacor.com/careers/) | Pantacor | ? | [Careers page](https://pantacor.com/careers/) | Nov 13 | senior title, years not stated; location unclear |
 | 35 | [Senior DevOps Engineer (Talent Pool)](https://scalac.io/careers/senior-devops-engineer-talent-pool/) | Scalac | ? | [Careers page](https://scalac.io/careers/senior-devops-engineer-talent-pool/) | Nov 13 | senior title, years not stated; location unclear |
@@ -101,14 +102,13 @@ Updated 2026-11-29 09:30 UTC. **92 open roles** at 73 companies that post jobs o
 | 20 | [Storage Engineer (Senior)](https://www.stackbill.com/company/career.html) | Stackbill Private Limited | ? | [Careers page](https://www.stackbill.com/company/career.html) | Nov 13 | senior title, years not stated; location unclear |
 | 20 | [Virtualization Engineer (Senior)](https://www.stackbill.com/company/career.html) | Stackbill Private Limited | ? | [Careers page](https://www.stackbill.com/company/career.html) | Nov 13 | senior title, years not stated; location unclear |
 
-## Outside the US (10)
+## Outside the US (9)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
 | 50 | [DevOps Engineer](https://cloudbase.it/project/devops-engineer/) | Cloudbase Solutions | ? | [Careers page](https://cloudbase.it/project/devops-engineer/) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://container-registry.com/career/) | Container Registry | Switzerland | [Job post](https://container-registry.notion.site/DevOps-Engineer-Kubernetes-Cloud-e70230fdee53418985edb0af62145150) | Nov 11 |  |
 | 50 | [Software Engineer, Internal Tooling and Infrastructure](https://cortexrobot.ai/careers/software-engineer-internal-tooling-and-infrastructure/) | Cortex AI | Singapore | [✉ jobs@cortexrobot.ai](mailto:jobs@cortexrobot.ai?subject=Application%3A%20Software%20Engineer%2C%20Internal%20Tooling%20and%20Infrastructure%20%E2%80%93%20Cortex%20AI) | Nov 11 |  |
-| 50 | [Platform Engineer](https://omnistrate.com/careers) | Omnistrate | India only | [✉ careers@omnistrate.com](mailto:careers@omnistrate.com?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20Omnistrate) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://getreliancehealth.com/careers/) | Reliance Health | Nigeria | [Careers page](https://getreliancehealth.com/careers/) | Nov 11 |  |
 | 45 | [Site Reliability Engineer](https://tyk.io/jobs/sre/) | Tyk | APAC | [Apply](https://apply.workable.com/tyk-technologies/j/A0C7C4347A/apply/) | Nov 11 | 3+ yrs exp |
 | 40 | [Senior Application Security Engineer](https://www.red-gate.com/our-company/careers/current-opportunities/senior-application-security-engineer) | Redgate Software | ? | [Apply](https://jobs.ashbyhq.com/red-gate/354fd654-ed2d-461a-8ff7-a8b6e810a3a5/application) | Nov 13 | senior title, years not stated |

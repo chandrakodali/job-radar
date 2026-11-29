@@ -1,214 +1,297 @@
 # Careers page changes
 
-Checked 2026-11-29 09:30 UTC: 1757 pages, 25 changed, 5 look like new postings.
+Checked 2026-11-29 21:31 UTC: 1757 pages, 25 changed, 11 look like new postings.
 
-## [Appwrite](https://appwrite.io/company)
+## [Employment Hero](https://employmenthero.com/jobs/)
 
-- added: Unleashing creativity and innovation in every creator
-- added: Our story
-- added: Team Appwrite
-- added: Founder
-- added: Backed by top investors
-- added: Open roles
-- removed: Unleashing creativity and innovation in every creator _
-- removed: Our story _
-- removed: Team Appwrite _
-- removed: Founder _
-- removed: Backed by top investors _
+- added: Receptionist – Geraldton (WA)
+- added: Eureka Group Holdings Limited
+- added: Geraldton, Western Australia 6530
+- added: • A$28 – A$28
+- added: Posted 3 hours ago
+- added: Linehaul MC Driver – NSW based
+- added: Concept Logistics Australia
+- added: Arndell Park, New South Wales 2148
+- added: Grounds & Maintenance Officer – Geraldton (WA)
+- added: • A$35 – A$35
+- added: Posted 4 hours ago
+- added: Service delivery manager Base in Brisbane
+- added: Seers Group Australia Pty Ltd
+- added: Brisbane City, Queensland
+- added: Posted 5 hours ago
+- removed: Kitchen Hand
+- removed: Liverpool, New South Wales 2170
+- removed: Entry Level
+- removed: Posted 11 hours ago
+- removed: Site Training Officer
 
 ## [Forem](https://dev.to/t/career)
 
-- added: 117 reactions
-- added: 53 comments
-- added: I'm an AI engineer in Egypt. Here's what I've actually built.
-- added: Ahmed Talaat
-- added: # showdev
-- added: # machinelearning
-- added: 2 reactions
-- added: 2 comments
-- added: Fraud Interview Questions: 30 Questions Across Analyst, Manager and Head Levels
-- added: RiskPrep Notes
-- added: Nov 29
-- added: Weekly #49-2026: Drupal's Exploited Patch Gap, Do Coding Agents Over-Edit?, the Hex Breach, Laravel 13.44, the 2026 Job Market
-- added: Madhu Sudhan Subedi
-- added: for Tech Weekly
-- added: # cybersecurity
-- removed: 111 reactions
-- removed: 48 comments
-- removed: What My Reef Aquarium Taught Me About Software Testing
-- removed: Adrian Mazga
-- removed: # testing
+- added: 130 reactions
+- added: 73 comments
+- added: I Want to Become a Google Developer Expert. Here's My Plan.
+- added: Sergi Olives
+- added: for Google Developer Group
+- added: # community
+- added: 33 Strangers Bet On A 14 y/o With Nothing. Doesn't He Owe Them Everything?
+- added: Sumama-Jameel
+- added: # buildinpublic
+- added: # beginners
+- added: 7 reactions
+- added: 3 comments
+- added: Product Management Coaching on a Budget: A Six-Week Self-Coaching Plan for Aspiring AI PMs
+- added: # learning
+- added: # product
+- removed: 117 reactions
+- removed: 53 comments
+- removed: I'm an AI engineer in Egypt. Here's what I've actually built.
+- removed: Ahmed Talaat
+- removed: Nov 28
 
-## [Odoo](https://www.odoo.com/jobs)
+## [Guesty](https://www.guesty.com/careers/)
 
-- added: Partner Account Executive, Dutch
-- removed: Customer Success Manager, Indirect
-- removed: Sales / Indirect Customer Success
+- added: 47 open positions
+- added: Global Marketing Events Manager
+- added: Payments Operations Specialist - Temporary Position
+- removed: 46 open positions
+- removed: Finance
+- removed: Director of Corporate Development
+- removed: Payments Operation Specialist
+
+## [Infiuss Health](https://infiuss.com/careers)
+
+- added: Careers at Infiuss
+- added: Build the technology that rehearses clinical trials
+- added: Careers at Infiuss Health put you to work on one problem: most clinical trials fail,
+- added: and many fail for reasons that could have been caught earlier. We build medical
+- added: digital twins that let research teams test a protocol on thousands of virtual
+- added: patients first. Join a remote-first team making drug development faster and safer.
+- added: See open positions
+- added: Full-time
+- added: Why Infiuss
+- added: Why work at Infiuss Health
+- added: Work that reaches patients
+- added: Better-designed trials mean fewer unnecessary enrollments and faster answers for patients.
+- added: Hard, interesting problems
+- added: We work across clinical data, statistical modeling, simulation and regulated software. You will learn something new every week.
+- added: Real ownership
+- removed: We exist to help change the mindset of Science
+- removed: Are you ready to join us on this journey?
+- removed: See Open Positions
+- removed: Why Join Infiuss Health?
+- removed: For faster cures and improved health, we're revolutionizing trial access and research capacity. We embrace our unique role and opportunity to both help and lead the way in the face of today's most ser
+
+## [Karakeep](https://karakeep.com/careers)
+
+- added: Save links, notes, images, and PDFs in one searchable library, and let AI
+- added: tag them as you collect. Built for the data hoarders out there.
+- added: Save and read on every device.
+- added: FEATURES
+- added: From quick captures to automated workflows, here's how Karakeep fits the way you collect.
+- added: Save links, notes, images, and PDFs from any device. Karakeep automatically fetches titles, descriptions, and previews so you never lose context.
+- added: Import from Pocket, browsers, and more
+- added: Millisecond full-text search across titles, notes, and saved article text
+- added: Karakeep tags and summarizes new saves automatically, so you don't have to file everything away by hand.
+- added: Automatic AI tagging based on page content
+- added: Nested lists and smart search lists
+- added: Read, highlight, and revisit
+- added: Open saved articles in a clean reader view. Highlight key passages and keep them together for quick reference.
+- added: Clean, distraction-free article view
+- added: Highlight passages as you read
+- removed: Quickly save links, notes, and images and Karakeep will automatically
+- removed: tag them for you using AI for faster retrieval. Built for the data
+- removed: hoarders out there!
+- removed: Save here. Read anywhere.
+- removed: USE CASES
+
+## [Omnistrate](https://omnistrate.com/careers)
+
+- added: Careers at Omnistrate
+- added: See open roles
+- added: Kamal Gupta & Alok Nikhil Co-founders
+- added: Omnistrate is the universal software distribution platform for ISVs and AI companies. We help software vendors deliver and operate their products across any environment their customers need, from SaaS
+- added: The Problem We're Solving
+- added: At Omnistrate, we believe every software company should be able to reach every customer, wherever that customer runs. Today, enterprises expect software to run inside their own cloud accounts, Kuberne
+- added: Our People & Culture
+- added: We are building a team of self-motivated people who love hard problems and want to shape what we're building. Chart your own path and take smart bets as we solve tough infrastructure challenges togeth
+- added: Day one
+- added: “We started Omnistrate with a simple belief: great ideas should reach customers faster.”
+- added: Kamal Gupta Founder & CEO
+- added: Who We Are
+- added: At Omnistrate, coming to work means creating something new and better every day - it's always a team effort, not a competitive playing field. No matter which department you work in - from engineering 
+- added: Become a Part of Us, Foster Your Creativity, and Leave the World in Awe
+- added: Sales 3 roles
+- removed: Careers @ Omnistrate
+- removed: Omnistrate is pioneering a fundamentally new category of defining next-gen abstractions for building and operating cloud services in the Cloud.
+- removed: As we all know, an increasing number of organizations are adopting the cloud with more and more service offerings moving to Cloud at scale. At Omnistrate, we believe that the complexity of the underly
+- removed: At Omnistrate, we're redefining the abstractions of Cloud Computing. Our cloud-native offering is designed to abstract away all the complexities making it simple, fast, and cost-effective for building
+- removed: We are building a team of self-motivated people who crave a challenge and feel energized to roll up their sleeves and help realize Omnistrate's enormous potential. Chart your own path and take healthy
+
+## [ownCloud](https://owncloud.com/career/)
+
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795971711 uolcn 1795971711 wo@kr 1795971711 
+- added: Please send us your application via e-mail to moc.d 1795971711 uolcn 1795971711 wo@kr 1795971711 ow 1795971711 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 
+- removed: Please send us your application via e-mail to moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 ow 1795881218 – We will get back to you as soon as possible.
 
 ## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: Organic Tomato
-- added: Price range: ₹70.00 through ₹130.00
-- added: Organic Tomato quantity
-- added: Organic Mirch/Green Chilli
-- added: ₹ 20.00
-- added: Organic Mirch/Green Chilli quantity
-- added: Organic Desi Coriander (Dhaniya)
-- added: ₹ 30.00
-- added: Organic Desi Coriander (Dhaniya) quantity
-- added: Desi Spinach (Palak) (with little holes & spots)
-- added: Price range: ₹35.00 through ₹60.00
-- added: Desi Spinach (Palak) (with little holes & spots) quantity
-- added: Organic Curry Leaves (Kadi Patta)
-- added: 1 Bunch (10 twigs)
-- added: Organic Curry Leaves (Kadi Patta) quantity
-- removed: Organic Desi Amla
-- removed: Organic Desi Amla quantity
-- removed: Bajra Whole quantity
-- removed: Light Brown Sesame Seeds quantity
-- removed: Bilona Desi Rathi Cow Ghee and Jaggery
+- added: Showing 1–12 of 184 results
+- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots)
+- added: Price range: ₹150.00 through ₹420.00
+- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots) quantity
+- added: Organic Sweet Lime (Mausambi)
+- added: Price range: ₹130.00 through ₹240.00
+- added: Organic Sweet Lime (Mausambi) quantity
+- removed: Showing 1–12 of 210 results
+- removed: Price range: ₹1,925.00 through ₹2,273.00
+- removed: Wood-pressed Mustard Oil & Bilona Desi Rathi Cow Ghee quantity
+- removed: 2 Oil and Bilona Desi Rathi Cow Ghee
+- removed: Price range: ₹1,230.00 through ₹2,328.00
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: People once needed the pope’s permission to put butter in this beloved Christmas bread
-- added: Psychologist shares an easy way to reconnect with old friends without making things awkward
-- added: Nostalgia
-- added: A Sears customer could order a house by mail. In some attics, the lumber still has its address.
-- added: Janis Ian wrote about being 17. The letters that came back told her who had been listening.
-- added: Science
-- added: Two people had a conversation. Researchers asked each when they secretly wanted it to end.
-- added: Berlin is putting AI cameras on its streets. An artist made a brilliant shirt to outsmart it.
-- added: Adam Albright-Hanna
-- added: Almond milk is about 800 years old, and medieval cooks had a clever reason to make it
-- added: High tea is meant to be shared. Doing it alone in London taught me a profound life lesson.
-- added: Cecily Knobler
-- added: Mr. Feeny saved his goodbye for an empty classroom. William Daniels remembered filming it.
-- added: Evan Porter
-- removed: Family
-- removed: 4-year-olds and adults were given the same strange puzzle. The preschoolers won in a landslide.
-- removed: Her husband dreamed of making metal art full-time. So she built him a huge audience without telling him.
-- removed: Generations
-- removed: Artist shares 5 things he sees ‘differently’ after the age of 50
+- added: Body language expert reveals 6 keys to exuding confidence even if you’re not feeling it
+- added: Life Hacks
+- added: 11 people share the ‘harsh truths’ that helped them become far more emotionally mature
+- added: People rally behind an older woman who refused to train her 25-year-old replacement
+- added: Generations
+- added: Gen Xer psychiatrist says we don’t actually miss the ’80s, we miss these 6 things
+- added: Making Sense of Science
+- added: 6 super-popular survival and safety myths that are in dire need of busting
+- added: Pets
+- added: A dog trainer noticed a man walking every day with a dog leash but no dog. She asked why, and his reply brought them both to tears.
+- added: Emily Shiffer & Upworthy Staff
+- added: 26 words that have gone nearly ‘extinct’ in the English language
+- added: Kids
+- added: A 6-year-old’s art teacher said she did her painting ‘wrong.’ Professional artists disagreed.
+- added: Annie Reneau & Upworthy Staff
+- removed: People once needed the pope’s permission to put butter in this beloved Christmas bread
+- removed: People Skills
+- removed: Psychologist shares an easy way to reconnect with old friends without making things awkward
+- removed: Nostalgia
+- removed: A Sears customer could order a house by mail. In some attics, the lumber still has its address.
 
-## [Agency](https://getagency.com/careers) (minor change)
+## [Zeo Route Planner](https://zeorouteplanner.com/category/job-career-opportunities-in-delivery/)
 
-- added: Pricing Express Comply Pricing Managed Comply Pricing SOC 2 without a platform SOC 2 Cost Agency for Startups Cyber & Tech E&O Insurance
-- added: Guides & resources SOC 2 Compliance Roadmap SOC 2, run end-to-end Compliance as a service Virtual CISO SOC 2 before Series A SOC 2 bridge letter SOC 2 Type 1 vs Type 2 How to choose a SOC 2 auditor Qu
-- removed: Pricing Express Comply Pricing Managed Comply Pricing SOC 2 without a platform Agency for Startups Cyber & Tech E&O Insurance
-- removed: Guides & resources SOC 2 Compliance Roadmap SOC 2, run end-to-end Compliance as a service Virtual CISO SOC 2 before Series A SOC 2 bridge letter Questions Glossary GRC Platform & Virtual CISO FAQ
+- added: By Kshitij Dixit • 4 min • February 24, 2025
+- added: Convenience has always been the top priority for consumers, and same-day grocery delivery services deliver convenience at their best. This
+- added: Kshitij Dixit • 4 min • February 24, 2025
+- added: Route Optimization Case Studies: Real 2026 ROI Data
+- added: See real route optimization case studies with before/after metrics from 9 industries. Compare actual ROI data before choosing software in 2026.
+- added: Nimit Mehra • 9 min • November 23, 2026
+- added: Equipment Delivery Management: The Complete 2026 Guide
+- added: Learn equipment delivery management best practices for 2026: routing, installation scheduling, proof of delivery, and software to cut missed windows and dama…
+- added: Nimit Mehra • 10 min • November 21, 2026
+- added: Legal Document Delivery Optimization: A 2026 Guide
+- added: Learn legal document delivery optimization strategies to cut failed serves, prove service in court, and scale your process serving team efficiently.
+- added: Nimit Mehra • 9 min • November 20, 2026
+- removed: By Kshitij Dixit • 6 min • February 24, 2025
+- removed: “`html TL;DR: Starting a same-day grocery delivery service in 2026 requires choosing the right business model, securing reliable store partnerships,
+- removed: Kshitij Dixit • 6 min • February 24, 2025
+- removed: [contact-form-7 id="5979" title="Newsletter"]
+- removed: Financial Document Delivery: A Dispatcher
+
+## [Zidisha](https://www.zidisha.org/careers.html)
+
+- added: 309,709
+- added: $21,494,271
+- added: 464,286
+- added: 0 % raised · $70 to go
+- added: Wheelchair purchase
+- added: Kakoso, Zambia
+- added: By Margret Health
+- added: 6 % raised · $134 to go
+- added: 0 % raised · $37 to go
+- added: Grocery
+- added: By George Food Retail
+- added: 42 % raised · $22 to go
+- added: 18 % raised · $408 to go
+- removed: 309,707
+- removed: $21,493,838
+- removed: 464,262
+- removed: 3 % raised · $138 to go
+- removed: 14 % raised · $430 to go
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-11-29T09:29:17.213Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-28T21:22:48.636Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-11-29T21:30:24.422Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-29T09:29:17.213Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: backup systems
-- added: virtual machine backup
-- added: openshift backup
-- removed: virtual machine backup tools
-- removed: immutable backup
-- removed: unitrends vs veeam
-
-## [Breezeful](https://breezeful.com/brokerage/join) (minor change)
-
-- added: Questions about joining Breezeful
-- added: We welcome people starting a mortgage career and licensed agents looking for a new brokerage. The Academy program requires Canadian citizenship or permanent-resident status.
-- added: Already licensed? Read our guide to switching mortgage brokerages.
+- added: server tape backup
+- added: cohesity competitors
+- added: saas backup solutions
+- removed: backup systems
+- removed: virtual machine backup
+- removed: openshift backup
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138211
-- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138085
+- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138314
+- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138211
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% LAB $0.0368 +23.49% WLFI $0.017 -18.34% RAIN $0.0₂197 -12.13% SKYAI $0.0328 -10.69% SKY $0.0454 -9.08% BTW $1.30 -8.91% VELVET $0.0979 -8.76% H $0.0₂939 -8.45% CPOOL $0.0248 +7.05
-- removed: REF $0.2486 +353.53% WLFI $0.0171 -53.29% LAB $0.0361 +18.09% M $0.6963 -16.98% TRUMP $0.7567 -12.87% SKY $0.047 -10.03% AKE $0.0₂114 +9.58% VELVET $0.0984 -9.23% B $0.0908 -8.72% H $0.0₂939 -8.39% BT
+- added: REF $0.2486 +353.53% RAIN $0.0₂303 +41.69% BTW $1.51 +20.76% AKE $0.0₃934 -17.91% PONS $0.117 +12.66% LIT $2.81 +11.33% CPOOL $0.0248 +7.05% ZRO $1.13 +6.77% H $0.0₂874 -6.54% WLFI $0.016 -6.16% M $0.
+- removed: REF $0.2486 +353.53% LAB $0.0368 +23.49% WLFI $0.017 -18.34% RAIN $0.0₂197 -12.13% SKYAI $0.0328 -10.69% SKY $0.0454 -9.08% BTW $1.30 -8.91% VELVET $0.0979 -8.76% H $0.0₂939 -8.45% CPOOL $0.0248 +7.05
 
-## [Entocycle](https://entocycle.com/careers) (minor change)
+## [HealthKey](https://gethealthkey.com/) (minor change)
 
-- removed: “If you want to play a positive part in the future of our planet, look no further than Entocycle”
-- removed: Escape The City
+- added: Privacy · Accessibility ·
+- removed: Want to join us on this mission? See our Careers page here .
 
-## [Glenn Website Design](https://glennwebsitedesign.com/contact/) (minor change)
+## [Lexi](https://www.getlexi.io/careers) (minor change)
 
-- added: Tulsa Oklahoma
-- removed: Headquarters: Tulsa Oklahoma
-- removed: Poland
-- removed: Bartosz Urbanik
-- removed: Phone +48 782263495
-- removed: Norway
+- removed: Software Engineer — Chennai Build and own the systems that help Lexi make legal work faster, more accurate, and more reliable. India Full-time
+- removed: Sales Lead — Chennai Own the B2B sales process in Chennai, from understanding customer needs to closing deals for Lexi. India Full-time
 
-## [iRonin](https://careers.ironin.it/) (minor change)
+## [Locale](https://www.shoplocale.com/pages/careers) (minor change)
 
-- added: Contract (B2B) only. You work through your own company or as a self-employed contractor, and you invoice us. We don't offer employment.
+- added: Mon
+- added: December 7
 
-## [Leadbay](https://leadbay.ai/) (minor change)
+## [Petcube](https://petcube.com/careers/) (minor change)
 
-- added: Find any information on companies and people.
-- removed: The world’s information on companies and people.
+- added: SAVE UP TO 15% ON PETCUBE DEVICES
+- added: FREE SHIPPING ON ORDERS OVER $50
+- removed: Black Friday: save up to $80 on smart pet tech Black Friday: save up to $80 on smart pet tech Black Friday: save up to $80
 
-## [Ollie Order](https://ollieorder.com/) (minor change)
+## [Preseen](https://preseen.com/) (minor change)
 
-- added: Most reviewed craft beverage management software and ERP as of November 29, 2026
-- removed: Most reviewed craft beverage management software and ERP as of November 28, 2026
+- added: Updated
+- removed: Updated Nov 22, 2026
 
 ## [Saleor](https://saleor.io/) (minor change)
 
-- added: 518,221
-- added: 26 days ago 3.22.77
-- added: 3.22.77 26 days ago
-- removed: 1,134,361
-- removed: 25 days ago 3.22.77
-- removed: 3.22.77 25 days ago
+- added: 1,062,194
+- added: 13 days ago 3.23.50
+- added: 3.23.50 13 days ago
+- removed: 518,221
+- removed: 1,034,101
+- removed: 12 days ago 3.23.50
+- removed: 3.23.50 12 days ago
 
 ## [Skill-lync](https://skill-lync.com/recent-placements) (minor change)
 
-- added: Updated 29 Nov 2026
-- removed: Black Friday Upgrade your career this Black Friday. Get up to ₹ 60,000 Scholarship on IIT programs Up to ₹ 60K Black Friday Scholarship 52 seats left Offer ends Fri, 27 Nov, 11:59 pm IST.
-- removed: Black Friday Scholarship – IIT Jammu & IIT Roorkee
-- removed: The best Black Friday deal isn't a gadget. It's your next career move.
-- removed: Get up to ₹ 60,000 Black Friday Scholarship on our PG programs with IIT Jammu and iHUB DivyaSampark, IIT Roorkee. IIT certification, 12 live sessions with IIT faculty and 100% placement assistance.
-- removed: Only 52 seats left. Offer ends Fri, 27 Nov, 11:59 pm IST
-
-## [Standout](https://standout.work/companies/standout) (minor change)
-
-- added: 15 employees
-- added: Team Size 15
-- removed: 7 employees
-- removed: Team Size 7
+- added: Updated 30 Nov 2026
+- removed: Updated 29 Nov 2026
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 27 subscribed today
-- removed: 42 subscribed today
-
-## [TrustGraph](https://trustgraph.ai/careers) (minor change)
-
-- added: NEW Take the Ontology Masterclass! Read or watch →
-- removed: NEW TrustGraph 2.10: SHACL-AF policy filtering for every graph query Read the changelog →
+- added: 28 subscribed today
+- removed: 27 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19426 Stars
-- removed: 19421 Stars
+- added: 19432 Stars
+- removed: 19426 Stars
 
 ## [Wazuh](https://wazuh.com/careers/) (minor change)
 
-- added: CTI Team
-- removed: Content Team
-
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
-
-- added: 219
-- removed: 244
-
-## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
-
-- added: 14 % raised · $430 to go
-- removed: 4 % raised · $480 to go
+- added: Content Team
+- removed: CTI Team
 
 ## Pages failing for 3+ checks
 
@@ -341,7 +424,7 @@ Checked 2026-11-29 09:30 UTC: 1757 pages, 25 changed, 5 look like new postings.
 - emcie.co: no readable text (JavaScript page?)
 - ente.io: no readable text (JavaScript page?)
 - erad.co: failed (HTTP 404)
-- excalidraw.com: failed (connect)
+- excalidraw.com: failed (HTTP 404)
 - exonic.ai: no readable text (JavaScript page?)
 - expanse.sh: no readable text (JavaScript page?)
 - expectedparrot.com: no readable text (JavaScript page?)
@@ -351,7 +434,7 @@ Checked 2026-11-29 09:30 UTC: 1757 pages, 25 changed, 5 look like new postings.
 - fetii.com: no readable text (JavaScript page?)
 - ffwagency.com: failed (robots)
 - fithub.com.co: no readable text (JavaScript page?)
-- flick.art: failed (connect)
+- flick.art: no readable text (JavaScript page?)
 - flockjay.com: no readable text (JavaScript page?)
 - fogbender.com: no readable text (JavaScript page?)
 - forgeautomation.ca: no readable text (JavaScript page?)
@@ -393,7 +476,7 @@ Checked 2026-11-29 09:30 UTC: 1757 pages, 25 changed, 5 look like new postings.
 - lighttwist.com: no readable text (JavaScript page?)
 - theliva.ai: no readable text (JavaScript page?)
 - boletomovil.com: no readable text (JavaScript page?)
-- lizza.link: failed (connect)
+- lizza.link: no readable text (JavaScript page?)
 - logical.io: no readable text (JavaScript page?)
 - logseq.com: no readable text (JavaScript page?)
 - lucenthq.com: no readable text (JavaScript page?)
@@ -471,7 +554,7 @@ Checked 2026-11-29 09:30 UTC: 1757 pages, 25 changed, 5 look like new postings.
 - recurse.com: no readable text (JavaScript page?)
 - redbrickai.com: no readable text (JavaScript page?)
 - reducer.co.uk: no readable text (JavaScript page?)
-- usereframe.ai: failed (connect)
+- usereframe.ai: no readable text (JavaScript page?)
 - rejoyhealth.com: no readable text (JavaScript page?)
 - relvy.ai: no readable text (JavaScript page?)
 - rgilabs.com: no readable text (JavaScript page?)

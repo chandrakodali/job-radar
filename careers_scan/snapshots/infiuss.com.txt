@@ -1,23 +1,51 @@
-We exist to help change the mindset of Science
-Are you ready to join us on this journey?
-See Open Positions
-Why Join Infiuss Health?
-For faster cures and improved health, we're revolutionizing trial access and research capacity. We embrace our unique role and opportunity to both help and lead the way in the face of today's most serious health concerns - join us
-Learn more about Infiuss Health
-The Perks
-Amazing perks offered by Infiuss Health
-Global team
-Remote-first
-Flexible working hours
-Career growth
-Professional development plan
-Yearly learning budget
-Regular company-wide retreats
-Flexible vacation policy
-Unlimited time off
-Job Openings
-Find the right job for you.
-Send your resume to [email protected] . If a need arises and we see that you’re a good fit, we’ll reach out!
+Careers at Infiuss
+Build the technology that rehearses clinical trials
+Careers at Infiuss Health put you to work on one problem: most clinical trials fail,
+and many fail for reasons that could have been caught earlier. We build medical
+digital twins that let research teams test a protocol on thousands of virtual
+patients first. Join a remote-first team making drug development faster and safer.
+See open positions
 Senior Full Stack Developer (Remote)
 Product
 Remote
+Full-time
+Why Infiuss
+Why work at Infiuss Health
+Work that reaches patients
+Better-designed trials mean fewer unnecessary enrollments and faster answers for patients.
+Hard, interesting problems
+We work across clinical data, statistical modeling, simulation and regulated software. You will learn something new every week.
+Real ownership
+We are a small team. You will ship work that customers use, and you will see its effect.
+A global team
+Our colleagues work across countries and time zones, and we hire for skill, not postcode.
+How we work
+Patients first
+We weigh every product decision against its effect on real people.
+Evidence over opinion
+We test our assumptions the way we ask customers to test theirs.
+Write it down
+As a remote team, we rely on clear documentation and thoughtful written communication.
+Trust by default
+We give people context and autonomy, then get out of the way.
+Our hiring process
+Apply
+Send your resume to
+[email protected]
+with the role title in the subject line.
+Intro call
+Talk about the role and your experience.
+Skills interview
+Discuss the skills you would bring to the role.
+Team conversation and offer
+Meet the team and talk about the opportunity.
+Email us
+Don't see the right role?
+We are always glad to hear from engineers, data scientists, biostatisticians and clinical
+research specialists who care about better trials. Send your resume and a short note to
+[email protected] .
+Send Your Resume
+About Infiuss
+New to Infiuss Health?
+Learn about our mission and platform
+More about us
