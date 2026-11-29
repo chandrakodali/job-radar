@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**41 jobs**, newest first. Updated Sun Nov 29, 11:38 AM CST from 12,580 company job boards and other sources.
+**41 jobs**, newest first. Updated Sun Nov 29, 12:23 PM CST from 12,535 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 105 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,726 matching jobs that job sites and feeds listed this week, 2,848 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 29 (1)](#sunday-nov-29-1) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (10)](#tuesday-nov-24-10) · [Mon 23 (14)](#monday-nov-23-14) · [Sun 22 (1)](#sunday-nov-22-1)
 
@@ -89,7 +91,7 @@ Jump to: [Sun 29 (1)](#sunday-nov-29-1) · [Sat 28 (2)](#saturday-nov-28-2) · [
 |---|---|---|---|---:|---|
 | 11:00 PM | [Software Engineer](https://careers-cotiviti.icims.com/jobs/23986/software-engineer/job) | Cotiviti | Remote, United States | 45 | 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (36)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (35)
 
 <details><summary>Show</summary>
 
@@ -130,7 +132,6 @@ Jump to: [Sun 29 (1)](#sunday-nov-29-1) · [Sat 28 (2)](#saturday-nov-28-2) · [
 | 1:05 AM | [Senior Software Engineer, Risk](https://jobs.ashbyhq.com/airwallex/17b6135f-19e3-4182-ba3c-313e2555d1c2) | Airwallex | US - Seattle (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/23985/senior-software-engineer/job) | Cotiviti | Remote, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Backend Software Engineer](https://careers-steampunk.icims.com/jobs/9310/backend-software-engineer/job) | Steampunk | McLean, VA, United States (remote) | 32 | rules: 5+ yrs exp; E-Verify; requires Java; needs: Security Clearance |
-| date only | [Senior Software Engineer](https://apply.workable.com/amerisave/j/28E64F6DBB/) | Amerisave | United States (remote) | 15 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 
 </details>
 
