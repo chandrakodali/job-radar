@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**240 jobs**, newest first. Updated Sat Nov 28, 9:32 PM CST from 12,580 company job boards and other sources.
+**241 jobs**, newest first. Updated Sat Nov 28, 10:19 PM CST from 12,535 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (48)](#wednesday-nov-25-48) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (5)](#saturday-nov-21-5)
+Coverage check: of 5,166 matching jobs that job sites and feeds listed this week, 716 (13%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (15)](#thursday-nov-26-15) · [Wed 25 (49)](#wednesday-nov-25-49) · [Tue 24 (58)](#tuesday-nov-24-58) · [Mon 23 (64)](#monday-nov-23-64) · [Sun 22 (20)](#sunday-nov-22-20) · [Sat 21 (5)](#saturday-nov-21-5)
 
 ## Saturday, Nov 28 (14)
 
@@ -68,7 +70,7 @@ Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) 
 | 12:00 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39895EXTERNALENUS) | Molson Coors Beverage Company | Atlanta, US-GA, United States | 75 | entry-level title |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Nov 25 (48)
+## Wednesday, Nov 25 (49)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -102,6 +104,7 @@ Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) 
 | date only | [Data Center Engineering Operations Technician](https://www.amazon.jobs/en/jobs/10608245/data-center-engineering-operations-technician) | Amazon Data Services, Inc. | Boardman, Oregon, USA | 75 | 1+ yrs exp |
 | date only | [Technology, Application Development, Full Time Analyst, Mississauga, …](https://citi.eightfold.ai/careers/job/859038566761) | Citi | Mississauga, ON, CA (hybrid) | 80 | entry level (from the text) |
 | date only | [Software Engineer, Hardware Tools and Methodology - New College Grad …](https://nvidia.eightfold.ai/careers/job/893395241786) | Nvidia | Santa Clara, CA, US (onsite) | 73 | entry-level title |
+| date only | [Applied Machine Learning Engineer, AI for VLSI Design - New College G…](https://nvidia.eightfold.ai/careers/job/893397927110) | Nvidia | Santa Clara, CA, US (onsite) | 68 | entry-level title |
 | 10:47 AM | [Engineering Project Control (Junior Analyst)](https://eaton.eightfold.ai/careers/job/687240411547) | Eaton | Bajos de Haina, San Cristóbal Province,… (onsite) | 75 | entry-level title; location unclear |
 | 10:10 AM | [Associate, Technology Operations Engineering](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016951) | American Express | New York, NY, United States (onsite) | 80 | entry-level title |
 | 9:43 AM | [QA Analyst](https://job-boards.greenhouse.io/simplisafe/jobs/8415724) | SimpliSafe | Richmond, VA | 85 | 1+ yrs exp; entry level (from the text) |
@@ -288,7 +291,7 @@ Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) 
 | 11:01 PM | [Data Processing Specialist-Entry Level](https://jobs.workable.com/view/cN9k7Magt9vdE8vNnG6S9J/hybrid-data-processing-specialist-entry-level-in-jacksonville-at-dln-consulting-group) | DLN Consulting Group | Jacksonville, Florida (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
 | 11:00 PM | [Technical Support Engineer - Rotational Program (Emerging Career)](https://careers-sas.icims.com/jobs/45908/technical-support-engineer---rotational-program-%28emerging-career%29/job) | SAS | Cary HQ, NC, United States | 80 | entry-level title; 0-2 yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (825)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (827)
 
 <details><summary>Show</summary>
 
@@ -517,6 +520,8 @@ Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) 
 | date only | [System Software Engineer, Calibration - Autonomous Vehicles](https://nvidia.eightfold.ai/careers/job/893394111987) | Nvidia | Santa Clara, CA, US (onsite) | 43 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Systems Engineer, World Model Evaluation - Autonomous Vehicles](https://nvidia.eightfold.ai/careers/job/893396212488) | Nvidia | Santa Clara, CA, US (onsite) | 43 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Optical Package Test Engineer](https://nvidia.eightfold.ai/careers/job/893397740042) | Nvidia | Santa Clara, CA, US (onsite) | 68 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [System Software Engineer - Autonomous Vehicles](https://nvidia.eightfold.ai/careers/job/893398400002) | Nvidia | Santa Clara, CA, US (onsite) | 68 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Tegra System Software Engineer](https://nvidia.eightfold.ai/careers/job/893397929025) | Nvidia | Santa Clara, CA, US; Durham, NC, US; CA… (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:53 AM | [Embedded Implementation Consultant](https://www.brex.com/careers/8962370002?gh_jid=8962370002) | Brex | Seattle, Washington, United States +3 m… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:45 AM | [Cybersecurity Engineer, Product Cybersecurity](https://jobs.smartrecruiters.com/Wabtec/3743990017091891-cybersecurity-engineer-product-cybersecurity) | Wabtec | Erie, PA, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:42 AM | [IT Onsite Support Technician](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000163730304-it-onsite-support-technician) | Bertelsmann | Pleasant-Prairie, Wisconsin (WI), Unite… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -692,7 +697,5 @@ Jump to: [Sat 28 (14)](#saturday-nov-28-14) · [Fri 27 (16)](#friday-nov-27-16) 
 | date only | [Azure Data Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124862EXTERNALENGLOBAL) | Quest Global | Indianapolis, Indiana, United States | 45 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
 | date only | [Software Engineer](https://apply.workable.com/raydar/j/995CE9E62E/) | Raydar | Seattle, Washington, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Development Engineer, Device Software, Vega OS](https://www.amazon.jobs/en/jobs/10611483/software-development-engineer-device-software-vega-os) | Amazon.com Services LLC | Irvine, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Backend Engineer, AI Expert](https://apply.workable.com/weekday-1/j/1B4ABEC618/) | Weekday AI | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [RF & Channel Emulation Systems Engineer](https://qualcomm.eightfold.ai/careers/job/446718388725) | Qualcomm | Boulder, CO, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
