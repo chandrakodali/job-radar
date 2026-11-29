@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-11-28.
+Updated 2026-11-29.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
 
@@ -8,41 +8,41 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 
 ## By tier
 
-- 1: 21991
-- 2: 108392
-- 3: 304402
-- 4: 94619
-- 5: 32389
-- 9: 93501
+- 1: 21943
+- 2: 108506
+- 3: 304804
+- 4: 94657
+- 5: 32403
+- 9: 92981
 
 ## By category
 
-- unknown: 93501
-- ats: 44234
-- blocked: 2798
-- careers_page_unclear: 283159
-- doc: 1293
-- email: 53845
-- external_board: 7292
-- form: 75245
+- unknown: 92981
+- ats: 44257
+- blocked: 2799
+- careers_page_unclear: 283525
+- doc: 1295
+- email: 53879
+- external_board: 7300
+- form: 75275
 - js_only: 462
-- no_careers_page: 43093
-- no_openings: 21243
-- robots_disallowed: 8346
-- unreachable: 20783
+- no_careers_page: 43100
+- no_openings: 21279
+- robots_disallowed: 8351
+- unreachable: 20791
 
 ## By us
 
-- unknown: 93501
-- non_us: 37183
-- unknown: 291533
-- us: 233077
+- unknown: 92981
+- non_us: 37203
+- unknown: 291735
+- us: 233375
 
 ## By via
 
-- unknown: 93501
-- archive: 43850
-- live: 517943
+- unknown: 92981
+- archive: 43901
+- live: 518412
 
 ## Tier 1 sites
 
@@ -80,10 +80,8 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
-- & Opportunities in Germany (holzerscientific.com)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
-- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (stmaryk12.net)
 - & Trades Resources (acementorla.org)
 - & volunteer opportunities (reusemn.org)
@@ -245,4 +243,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 5 Stones (weare5stones.com)
 - 5 Values (weare5values.com)
 - 504ENSICS Labs (504ensics.com)
-- 587 on the Precision Federal Bench (precisionfederal.com)
+- 594 on the Precision Federal Bench (precisionfederal.com)
+- 5Brand - Dijitalde Markalaşmanın Gücü (5brand.co)
+- 5Exceptions (5exceptions.com)
