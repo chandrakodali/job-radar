@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**134 jobs**, newest first. Updated Sun Nov 29, 10:23 PM CST from 15,481 company job boards and other sources.
+**135 jobs**, newest first. Updated Sun Nov 29, 10:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-107 repeat listings (same company and title in another place or on another source) are merged into one row.
+108 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 29 (20)](#sunday-nov-29-20) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (37)](#tuesday-nov-24-37) · [Mon 23 (38)](#monday-nov-23-38)
+Coverage check: of 3,154 matching jobs that job sites and feeds listed this week, 1,977 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Sunday, Nov 29 (20)
+Jump to: [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (37)](#tuesday-nov-24-37) · [Mon 23 (38)](#monday-nov-23-38)
+
+## Sunday, Nov 29 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:37 PM (seen) | [SRE II Enterprise Tech Support (Virtualization & Networking)](https://jobs.jobvite.com/nutanix/job/oYJVAfwW) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 9:38 PM | [Senior Software Engineer - Builder Experience - Platform Engineering …](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) | Elastic | United States | 55 | senior title, years not stated |
 | 4:07 PM (seen) | [AWS Data Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16862064-AWS-Data-Engineer/) | Newgentechnologies |  | 45 | 4+ yrs exp |
 | 4:07 PM (seen) | [SystemsDevDevOps Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16859866-SystemsDevDevOps-Engineer/) | Newgentechnologies |  | 50 |  |
