@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**268 jobs**, newest first. Updated Mon Nov 30, 3:15 AM CST from 15,481 company job boards and other sources.
+**265 jobs**, newest first. Updated Mon Nov 30, 3:53 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (68)](#monday-nov-23-68)
+Coverage check: of 5,577 matching jobs that job sites and feeds listed this week, 656 (11%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (65)](#monday-nov-23-65)
 
 ## Monday, Nov 30 (3)
 
@@ -243,7 +245,7 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Leawood Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827651) | Macy's | Leawood, KS, United States | 75 | entry-level title |
 | 12:17 AM | [Network Administrator I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eed6fc90-b0ca-441b-8558-06030f35fc20&ccId=19000101_000003&jobId=9201052796263_7&lang=en_US) | Eed6Fc90 B0Ca 441B 8558 06030… | Las Vegas, NV | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 23 (68)
+## Monday, Nov 23 (65)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -312,11 +314,8 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 7:14 AM | [Data Technician I - Park Design](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34469) | Ehxr Fa Us2 Oraclecloud Com | Atlanta, GA, United States | 85 | entry-level title; 1+ yrs exp |
 | 6:46 AM | [Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827090) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 63 | entry-level title |
 | 5:05 AM | [Young graduate Engineer - Operations Planner Waste](https://desotec.jobs.personio.com/job/2900566) | Desotec Jobs Personio Com | BE, Roeselare - Waste | 58 | entry-level title; location unclear |
-| 3:25 AM | [Seasonal Fulfillment and Receiving Support Associate, Crossgates](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827445) | Macy's | Albany, NY, United States | 75 | entry-level title |
-| 3:25 AM | [Seasonal Fulfillment and Receiving Support Associate, Somerset Collec…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827439) | Macy's | Troy, MI, United States | 75 | entry-level title |
-| 3:24 AM | [Seasonal Fulfillment Nighttime Picking Support Associate, Part Time -…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827417) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 63 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1085)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1081)
 
 <details><summary>Show</summary>
 
@@ -328,6 +327,7 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | date only | [Leader, Solutions Engineer- Splunk PBST - Military Defense](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032151EXTERNALENGLOBAL) | Cisco | Mclean, Virginia, United States of Amer… | 45 | rules: 8+ yrs exp; needs: Security Clearance |
 | date only | [Embedded Software Engineer, Networking](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028750EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, AWS Identity](https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [24279 - Junior Oracle Logistics Implementation Specialist](https://careers.quality-ai.com/job/Petach-_-Tikva-24279-Junior-Oracle-Logistics-Implementation-Specialist/61955344/) | Qualitest |  | 80 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
 | 2:27 AM | [Solution Engineer-Digital Native](https://microsoft.eightfold.ai/careers/job/1970393557106316) | Microsoft | SG (onsite) | 45 | rules: 7+ yrs exp; location unclear; asks for 7+ years of experience |
 | 1:57 AM | [Cybersecurity Analyst - AI Security Evaluation](https://jobs.lever.co/jobgether/276753ca-241d-48df-b8d3-33ee8922f14e) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:53 AM (seen) | [Cybersecurity Expert](https://app.dover.com/apply/careerflow/dd95cc45-441b-4351-8281-d50f7cfe0471) | Careerflow | United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -721,6 +721,5 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 6:16 AM | [Android Developer USC/GC/GC-EAD](https://hudsonmanpower.recruitee.com/o/android-developer-uscgcgc-ead) | Hudsonmanpower | UNITED STATES, Alaska, United States;  … (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 5:35 AM | [Service Desk Agent](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084366-service-desk-agent) | Cityofnewyork | Brooklyn, NY, United States | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 5:35 AM | [FIRE DEPARTMENT BHS EMBEDDED SUPPORT ENGINEER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084221-fire-department-bhs-embedded-support-engineer) | Cityofnewyork | New York City, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 5:30 AM | [Data Analytics Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084136-data-analytics-specialist) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 
 </details>
