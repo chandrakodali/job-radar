@@ -42,33 +42,17 @@ Finnish
 Spanish (Spain)
 Change Language
 Close and do not switch language
-BIZ SOLUTIONS
-Digital Transformation
-Artificial Intelligence
-Machine Learning
-CRM Solution
+AI SOLUTIONS
 AI Consulting
-Application Integration
-GIS Services
-IT Staff Augmentation
-Startup Solutions
-Metaverse Development
-CLOUD IT
-Managed IT
-Cloud Consulting
-DevOps
-AWS Managed Services
-Cloud Solutions
-SSL Certificates
-SERVICES
-Web App
-Mobile App
-E-commerce Development
-Hire Dedicated Developers
-Web Design
-Internet Marketing
-Marketing Automation
-SEO Services
+AI Services
+Generative AI
+AI Integration
+AI Agents
+AI Automation
+Agent AI
+RAG Development
+Enterprise AI Platform
+Enterprise AI Development
 INDUSTRIES
 Retail
 Fintech
@@ -79,17 +63,44 @@ Telecom
 Media
 Logistics
 Hospitality
+BIZ SOLUTIONS
+Digital Transformation
+Artificial Intelligence
+Machine Learning
+CRM Solution
+Application Integration
+GIS Services
+IT Staff Augmentation
+Startup Solutions
+Metaverse Development
 OUR WORK
 Portfolio
 Case study
 Blogs
-Contact Us
+White Paper
 COMPANY
 Company
 Our Team
 Mission & Vision
 Clients
+Contact Us
 Careers
+SERVICES
+Web App
+Mobile App
+E-commerce Development
+Hire Dedicated Developers
+Web Design
+Internet Marketing
+Marketing Automation
+SEO Services
+CLOUD IT
+Managed IT
+Cloud Consulting
+DevOps
+AWS Managed Services
+Cloud Solutions
+SSL Certificates
 GET IN TOUCH
 +91 70120 98783
 [email protected]

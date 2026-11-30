@@ -1,7 +1,7 @@
 NEW Take the Ontology Masterclass! Read or watch →
-Open-source ontology runtime
-Your ontology. Your agents. Your rules.
-The open-source ontology runtime for AI agents. Turn all your data, from documents and structured records to images, into ontology-grounded knowledge, and govern what every agent can see, on W3C standards you own.
+Open-source ontology hypergraph runtime
+Take AI to the 4th dimension.
+Flat graphs trap AI in three dimensions: subject, predicate, object. TrustGraph is the open-source hypergraph platform that adds the 4th dimension: named graphs that unify your knowledge, ontologies, business logic, complex process flows, prompts, configurations, and policy-governed remote data retrieval in a single store.
 Quickstart Star on GitHub
 Or try it in the hosted Playground
 Apache 2.0
@@ -11,7 +11,7 @@ SHACL-AF
 PROV-O
 SPARQL 1.1
 MCP
-TrustGraph pipeline: an ontology file and a contract PDF feed three stages. 1, Extract: triples such as Supplier hasContract C-104 that match the ontology. 2, Ground: each fact is linked with prov:wasDerivedFrom to its source chunk. 3, Govern: each query result is Allowed, Filtered or a Violation.
+Ontology : one named graph across every layer Hyperedge : one relationship, many graphs
 01 The problem
 Every platform now sells you an ontology.
 In 2026 Palantir, Microsoft, Databricks and Snowflake all launched ontologies. Each one lives inside its own platform: built on a vendor object model, fed mostly from that vendor's tables, and governed by that vendor's permissions. The model of your business becomes the hardest thing to move.
@@ -20,9 +20,49 @@ Everything flows in. The ontology, and what you learned building it, stays insid
 TrustGraph open
 Your ontology is a W3C file you own. Take it, and the knowledge built on it, anywhere.
 Comparison. Platform ontology: the ontology sits inside a single vendor platform; data, apps and users flow in and nothing flows out. TrustGraph: the ontology is an ontology.ttl file that can run on any cloud, any model and any RDF store, and can be exported with the tg-graph-to-turtle and tg-export-workspace commands.
+02 The 4th dimension
+What the 4th dimension unlocks
+Standard knowledge graphs stop at triples: subject, predicate, object. TrustGraph stores quads, adding the named graph, plus RDF-star statements about statements. When context, logic and time become first-class dimensions in the same store, AI agents move from brittle prototypes to governable enterprise systems.
+Flat graph 3D · S · P · O
+Prompts (files)
+Logic (code)
+Policies (IAM)
+Versions (manual)
+Triples say what is connected. Time, logic, prompts and governance live somewhere else, disconnected.
+TrustGraph hypergraph 4D · S · P · O · Graph
+urn:graph:policy SHACL-AF governance · remote retrieval
+urn:graph:logic Business logic · process flows · prompts
+urn:graph:ontology Versioned OWL schemas
+urn:graph:knowledge Extracted & remote entities
+urn:graph:source PROV-O document lineage
+Every named graph is a composable dimension, versioned and governed, with edges that cross boundaries in one store.
+Comparison. A flat graph stores subject, predicate, object triples on a single plane, with prompts, logic, policies and versions held outside it. TrustGraph stores quads that add a named graph, stacking policy, logic, ontology, knowledge and source graphs as dimensions linked by cross-dimensional edges.
+Time-travel & zero-downtime versioning
+Version ontologies, prompts, business logic and knowledge snapshots as isolated named graphs. Compare agent behavior across versions, roll back instantly, or run parallel versions in production without duplicating infrastructure.
+Executable business logic & process flows
+Stop scattering workflow state across external orchestrators and config files. Capture process flows, decision rules and agent prompts in the hypergraph so agents reason over your operational logic, not around it.
+Policy-governed remote data retrieval
+Extend governance beyond static documents. Enforce SHACL-AF policies over live remote retrievals, evaluating every node as Allowed, Filtered or Violation before an agent ever sees it.
+Cross-dimensional explainability
+Edges and RDF-star quoted triples span named graph boundaries, so one SPARQL query traces an answer from urn:graph:retrieval through remote data, logic, prompt version, ontology class and policy to urn:graph:source.
+Trace across the 4th dimension
+urn:graph:retrieval (active)
+urn:graph:policy ALLOWED / FILTERED (active)
+urn:graph:logic (inactive)
+urn:graph:ontology (inactive)
+urn:graph:knowledge (active)
+urn:graph:source (inactive)
+# Cross-dimensional trace in a single store
+GRAPH <urn:graph:retrieval> {
+:Answer-42 prov:wasDerivedFrom :RemoteFetch-9 ;
+tg:usedProcessFlow <urn:graph:flow:approval-v2> ;
+tg:governedBy <urn:graph:policy:eu-finance> .
+GRAPH <urn:graph:policy:eu-finance> {
+:RemoteFetch-9 tg:verdict tg:Filtered .
+Every live remote fetch is judged Allowed, Filtered or Violation before an agent sees it.
 TrustGraph is the one you own.
 Your ontology and the knowledge built on it are standard W3C data, not rows in a vendor's object model. Move them to any RDF store, any cloud or any model, with no lock-in.
-02 How it works
+03 How it works
 Extract. Ground. Govern.
 1 · Extract
 OntologyRAG
@@ -34,7 +74,7 @@ RDF in named graphs, with PROV-O lineage to every source chunk.
 3 · Govern
 SHACL-AF Policies
 Every query evaluated node by node: Allowed, Filtered or Violation.
-03 Open by design
+04 Open by design
 Standards you own, not a platform you rent.
 TrustGraph compared with platform ontologies
 Aspect
@@ -60,7 +100,7 @@ All major LLM APIs, or self-hosted open models
 Platform's choice
 License
 Commercial
-04 The standards stack
+05 The standards stack
 W3C from storage to agent.
 Every layer is an open standard, so every layer is portable.
 MCP · REST · SPARQL 1.1 how agents ask
@@ -68,7 +108,7 @@ SHACL-AF what they may see
 PROV-O why they got that answer
 OWL / RDFS what things mean
 RDF (+ RDF-star) how knowledge is stored
-05 Use cases
+06 Use cases
 Built for teams where decisions carry real risk
 FIBO
 Financial services
@@ -83,7 +123,7 @@ Explore W3C SSN/SOSA
 Sensor intelligence
 Sensors, observations and platforms modeled on the W3C Semantic Sensor Network ontology.
 Explore
-06 Release
+07 Release
 What's new in 2.10
 Full changelog
 SHACL-AF policy filtering
@@ -94,7 +134,7 @@ Decision Scoring
 A fast, structured decision service: about 35 ms per call.
 Cloze Classification
 Auto-trains a masked language model from your labeled examples, with confidence scores.
-07 Start small
+08 Start small
 One question, a few classes, value in a day.
 Pick one question your agents need to answer. Model the handful of classes it touches, load your data, and see grounded, policy-filtered answers the same day. Grow the ontology as the questions grow.
 Hosted LLMs
@@ -114,11 +154,13 @@ $ npx @trustgraph/config
 Run the wizard, then follow the generated INSTALLATION.md . Prefer a browser? The configuration terminal builds the same bundle. CLI docs
 Quickstart Configuration terminal GitHub
 Nothing to install Request access to the hosted Playground
-08 FAQ
+09 FAQ
 Questions, answered
 More in the glossary and guides .
 What is TrustGraph?
-For enterprises deploying AI agents where decisions carry real risk, TrustGraph is the open-source ontology runtime that turns all your data, including documents, structured data and images, into ontology-grounded knowledge, and governs what every agent and user can see from it. Unlike platform ontologies from Palantir, Microsoft, Databricks and Snowflake, TrustGraph is built on W3C standards (RDF, OWL, SHACL, PROV-O) and Apache 2.0, so your ontology, your knowledge and your audit trail stay yours.
+For enterprises deploying AI agents where decisions carry real risk, TrustGraph is the open-source ontology hypergraph runtime that turns all your data, including documents, structured data and images, into ontology-grounded knowledge, and governs what every agent and user can see from it. Unlike platform ontologies from Palantir, Microsoft, Databricks and Snowflake, TrustGraph is built on W3C standards (RDF, OWL, SHACL, PROV-O) and Apache 2.0, so your ontology, your knowledge and your audit trail stay yours.
+What is a hypergraph?
+A standard knowledge graph stores triples: subject, predicate, object. A hypergraph goes further, letting a single relationship connect many nodes and span many graphs at once. TrustGraph adds a 4th element to every statement, the named graph, and supports RDF-star statements about statements. That means your ontology, business logic, agents, policies and remote data sources live as separate, versionable named graphs in one store, and relationships cross between them, so a single query can trace an answer through every layer.
 How is this different from Palantir's Ontology?
 Palantir's Ontology is proprietary and lives inside Foundry. TrustGraph uses W3C standards, is Apache 2.0, and runs anywhere; you can export your ontology and knowledge as Turtle.
 Do I need an existing ontology?
@@ -131,7 +173,7 @@ Which standards does TrustGraph use?
 W3C RDF (with RDF-star), OWL, SHACL-AF, PROV-O and SPARQL 1.1, plus MCP for agent access. Your ontologies, policies and provenance stay portable with no lock-in.
 Is TrustGraph open source?
 Yes, the core is Apache 2.0. Enterprise add-ons cover knowledge-based access controls and IAM, an attestation engine and temporal knowledge management, with engineering support for production deployments.
-09 See it on your domain
+10 See it on your domain
 See your ontology govern your agents.
 A 30-minute technical walkthrough with the TrustGraph team, built around your data.
 Book a demo Star on GitHub

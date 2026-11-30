@@ -1,297 +1,380 @@
 # Careers page changes
 
-Checked 2026-11-29 21:31 UTC: 1757 pages, 25 changed, 11 look like new postings.
+Checked 2026-11-30 10:40 UTC: 1757 pages, 41 changed, 14 look like new postings.
+
+## [Carmatec](https://www.carmatec.com/careers/)
+
+- added: AI SOLUTIONS
+- added: AI Services
+- added: Generative AI
+- added: AI Integration
+- added: AI Agents
+- added: AI Automation
+- added: Agent AI
+- added: RAG Development
+- added: Enterprise AI Platform
+- added: Enterprise AI Development
+- added: White Paper
+
+## [Cognizant](https://careers.cognizant.com/india-en/)
+
+- added: DGM-IOA Delivery
+- added: Hyderabad, Telangana, India
+- added: AI-Augmented CX Test Engineer
+- added: Associate - FP&A
+- added: Gurgaon, Haryana, India / Chennai, Tamil Nadu, India / BANGALORE, Karnataka, India
+- added: Sr. Product Test Specialist
+- added: KOLKATA, West Bengal, India
+- added: Team Member
+- added: Chennai, Tamil Nadu, India / PUNE, Maharashtra, India
+- removed: Cards and Payment domain expert
+- removed: Noida, Uttar Pradesh, India / Chennai, Tamil Nadu, India
+- removed: Frontier Engineer
+- removed: Chennai, Tamil Nadu, India
+- removed: Ops Cloud Networking Sr. Architect II
 
 ## [Employment Hero](https://employmenthero.com/jobs/)
 
-- added: Receptionist – Geraldton (WA)
-- added: Eureka Group Holdings Limited
-- added: Geraldton, Western Australia 6530
-- added: • A$28 – A$28
-- added: Posted 3 hours ago
-- added: Linehaul MC Driver – NSW based
-- added: Concept Logistics Australia
-- added: Arndell Park, New South Wales 2148
-- added: Grounds & Maintenance Officer – Geraldton (WA)
-- added: • A$35 – A$35
-- added: Posted 4 hours ago
-- added: Service delivery manager Base in Brisbane
-- added: Seers Group Australia Pty Ltd
-- added: Brisbane City, Queensland
-- added: Posted 5 hours ago
-- removed: Kitchen Hand
-- removed: Liverpool, New South Wales 2170
-- removed: Entry Level
-- removed: Posted 11 hours ago
-- removed: Site Training Officer
+- added: Mechanical Engineering Technician
+- added: Flocontrol
+- added: Jandakot, Western Australia 6164
+- added: Podiatrists – Support @ Home
+- added: BlueRocket Therapy
+- added: Lathlain, Western Australia 6100
+- added: Sales Development Representative, Global Employment Solutions (EOR) – Remote
+- added: Employment Hero
+- added: Sydney, New South Wales 2000
+- added: • A$55k – A$80k
+- added: Sustainability Analyst – Agriculture
+- added: Boolah Farms Pty Ltd
+- added: Moree, New South Wales 2400
+- added: Truck Driver (86-658)
+- added: Yurra Pty Ltd
+- removed: Receptionist – Geraldton (WA)
+- removed: Eureka Group Holdings Limited
+- removed: Geraldton, Western Australia 6530
+- removed: • A$28 – A$28
+- removed: Linehaul MC Driver – NSW based
 
 ## [Forem](https://dev.to/t/career)
 
-- added: 130 reactions
-- added: 73 comments
-- added: I Want to Become a Google Developer Expert. Here's My Plan.
-- added: Sergi Olives
-- added: for Google Developer Group
-- added: # community
-- added: 33 Strangers Bet On A 14 y/o With Nothing. Doesn't He Owe Them Everything?
-- added: Sumama-Jameel
-- added: # buildinpublic
-- added: # beginners
-- added: 7 reactions
-- added: 3 comments
-- added: Product Management Coaching on a Budget: A Six-Week Self-Coaching Plan for Aspiring AI PMs
-- added: # learning
-- added: # product
-- removed: 117 reactions
-- removed: 53 comments
-- removed: I'm an AI engineer in Egypt. Here's what I've actually built.
-- removed: Ahmed Talaat
-- removed: Nov 28
+- added: Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
+- added: Real-world career advice from a serial tech lead
+- added: Sylwia Laskowska
+- added: Nov 30
+- added: # leadership
+- added: 30 reactions
+- added: 5 comments
+- added: The climb is the story
+- added: Jonathan Murray
+- added: # startup
+- added: # entrepreneurship
+- added: 1 reaction
+- added: The Uncanny Valley of the Stand-Up
+- added: Debashish Ghosal
+- added: 14 reactions
+- removed: 130 reactions
+- removed: 73 comments
+- removed: I Want to Become a Google Developer Expert. Here's My Plan.
+- removed: Sergi Olives
+- removed: for Google Developer Group
 
-## [Guesty](https://www.guesty.com/careers/)
+## [Glenn Website Design](https://glennwebsitedesign.com/contact/)
 
-- added: 47 open positions
-- added: Global Marketing Events Manager
-- added: Payments Operations Specialist - Temporary Position
-- removed: 46 open positions
-- removed: Finance
-- removed: Director of Corporate Development
-- removed: Payments Operation Specialist
+- added: Email glenn@glennwebsitedesign.com
+- added: Phone +62 85 865 670 655
+- added: Message Glenn on WhatsApp
+- added: Asia Office Desainer Web
+- added: Call Glenn for a consultation
+- added: +62 85 865 670 655
+- added: Email
+- added: glenn@glennwebsitedesign.com
+- removed: Glenn Website Design is managed remotely from Indonesia by our founder and lead designer, Glenn Madden. Originally from the United States, Glenn has spent the past 20 years traveling the world and cur
+- removed: EMAIL : glenn@glennwebsitedesign.com
+- removed: PHONE : USA 918-951-8749 / INDONESIA +62 85 865 670 655
+- removed: If you have decided what you want fill out this form and let us know in advance so we can put together the best possible pricing options.
+- removed: Asia Office – Desainer Web
 
-## [Infiuss Health](https://infiuss.com/careers)
+## [Locus](https://paywithlocus.com/careers)
 
-- added: Careers at Infiuss
-- added: Build the technology that rehearses clinical trials
-- added: Careers at Infiuss Health put you to work on one problem: most clinical trials fail,
-- added: and many fail for reasons that could have been caught earlier. We build medical
-- added: digital twins that let research teams test a protocol on thousands of virtual
-- added: patients first. Join a remote-first team making drug development faster and safer.
-- added: See open positions
-- added: Full-time
-- added: Why Infiuss
-- added: Why work at Infiuss Health
-- added: Work that reaches patients
-- added: Better-designed trials mean fewer unnecessary enrollments and faster answers for patients.
-- added: Hard, interesting problems
-- added: We work across clinical data, statistical modeling, simulation and regulated software. You will learn something new every week.
-- added: Real ownership
-- removed: We exist to help change the mindset of Science
-- removed: Are you ready to join us on this journey?
-- removed: See Open Positions
-- removed: Why Join Infiuss Health?
-- removed: For faster cures and improved health, we're revolutionizing trial access and research capacity. We embrace our unique role and opportunity to both help and lead the way in the face of today's most ser
+- added: To apply, email your resume and a short blurb about yourself to founders@paywithlocus.com .
+- removed: To apply, email your resume and a short blurb about yourself to [email protected] .
 
-## [Karakeep](https://karakeep.com/careers)
+## [Luxoft](https://career.luxoft.com/)
 
-- added: Save links, notes, images, and PDFs in one searchable library, and let AI
-- added: tag them as you collect. Built for the data hoarders out there.
-- added: Save and read on every device.
-- added: FEATURES
-- added: From quick captures to automated workflows, here's how Karakeep fits the way you collect.
-- added: Save links, notes, images, and PDFs from any device. Karakeep automatically fetches titles, descriptions, and previews so you never lose context.
-- added: Import from Pocket, browsers, and more
-- added: Millisecond full-text search across titles, notes, and saved article text
-- added: Karakeep tags and summarizes new saves automatically, so you don't have to file everything away by hand.
-- added: Automatic AI tagging based on page content
-- added: Nested lists and smart search lists
-- added: Read, highlight, and revisit
-- added: Open saved articles in a clean reader view. Highlight key passages and keep them together for quick reference.
-- added: Clean, distraction-free article view
-- added: Highlight passages as you read
-- removed: Quickly save links, notes, and images and Karakeep will automatically
-- removed: tag them for you using AI for faster retrieval. Built for the data
-- removed: hoarders out there!
-- removed: Save here. Read anywhere.
-- removed: USE CASES
-
-## [Omnistrate](https://omnistrate.com/careers)
-
-- added: Careers at Omnistrate
-- added: See open roles
-- added: Kamal Gupta & Alok Nikhil Co-founders
-- added: Omnistrate is the universal software distribution platform for ISVs and AI companies. We help software vendors deliver and operate their products across any environment their customers need, from SaaS
-- added: The Problem We're Solving
-- added: At Omnistrate, we believe every software company should be able to reach every customer, wherever that customer runs. Today, enterprises expect software to run inside their own cloud accounts, Kuberne
-- added: Our People & Culture
-- added: We are building a team of self-motivated people who love hard problems and want to shape what we're building. Chart your own path and take smart bets as we solve tough infrastructure challenges togeth
-- added: Day one
-- added: “We started Omnistrate with a simple belief: great ideas should reach customers faster.”
-- added: Kamal Gupta Founder & CEO
-- added: Who We Are
-- added: At Omnistrate, coming to work means creating something new and better every day - it's always a team effort, not a competitive playing field. No matter which department you work in - from engineering 
-- added: Become a Part of Us, Foster Your Creativity, and Leave the World in Awe
-- added: Sales 3 roles
-- removed: Careers @ Omnistrate
-- removed: Omnistrate is pioneering a fundamentally new category of defining next-gen abstractions for building and operating cloud services in the Cloud.
-- removed: As we all know, an increasing number of organizations are adopting the cloud with more and more service offerings moving to Cloud at scale. At Omnistrate, we believe that the complexity of the underly
-- removed: At Omnistrate, we're redefining the abstractions of Cloud Computing. Our cloud-native offering is designed to abstract away all the complexities making it simple, fast, and cost-effective for building
-- removed: We are building a team of self-motivated people who crave a challenge and feel energized to roll up their sleeves and help realize Omnistrate's enormous potential. Chart your own path and take healthy
+- added: Senior Java developer with Kafka and AI
+- added: Krakow, Poland
+- added: Java
+- added: Java Software Developer
+- added: Pune, India
+- removed: Senior Scrum Master
+- removed: Bucharest, Romania
+- removed: Scrum Master
+- removed: Site Reliability Engineer
+- removed: Bellinzona, Switzerland
 
 ## [ownCloud](https://owncloud.com/career/)
 
-- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795971711 uolcn 1795971711 wo@kr 1795971711 
-- added: Please send us your application via e-mail to moc.d 1795971711 uolcn 1795971711 wo@kr 1795971711 ow 1795971711 – We will get back to you as soon as possible.
-- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 
-- removed: Please send us your application via e-mail to moc.d 1795881218 uolcn 1795881218 wo@kr 1795881218 ow 1795881218 – We will get back to you as soon as possible.
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796032490 uolcn 1796032490 wo@kr 1796032490 
+- added: Please send us your application via e-mail to moc.d 1796032490 uolcn 1796032490 wo@kr 1796032490 ow 1796032490 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1795971711 uolcn 1795971711 wo@kr 1795971711 
+- removed: Please send us your application via e-mail to moc.d 1795971711 uolcn 1795971711 wo@kr 1795971711 ow 1795971711 – We will get back to you as soon as possible.
+
+## [pyannoteAI](https://www.pyannote.ai/)
+
+- added: Precision-3
+- added: Try it now!
+- added: M a k e s e v e r y c o n v e r s a t i o n
+- added: No credit card required
+- added: Choose a sample audio
+- added: Or upload your audio
+- added: Choose file
+- added: MP3, WAV, M4A, MP4, or OGG · Up to 250 MB and 1 hour.
+- added: See when each speaker talks
+- added: Choose a sample or file, then press Run to see speaker turns.
+- added: GDPR
+- added: SOC2
+- added: HIPAA
+- removed: Apply now
+- removed: M a k e e v e r y c o n v e r s a t i o n
+- removed: Up to 52% lower transcription error
+- removed: 1B+ open-source downloads
+- removed: 375k+ developers
+
+## [Scalac](https://scalac.io/careers/)
+
+- added: AI Sales Engineer
+- added: B2B, Hybrid in Gdańsk
+
+## [Superb AI](https://careers.superb-ai.com/)
+
+- added: Business Administration Lead (영업지원·사업관리)
+- added: 경력 7년 이상
 
 ## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: Showing 1–12 of 184 results
-- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots)
-- added: Price range: ₹150.00 through ₹420.00
-- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots) quantity
-- added: Organic Sweet Lime (Mausambi)
-- added: Price range: ₹130.00 through ₹240.00
-- added: Organic Sweet Lime (Mausambi) quantity
-- removed: Showing 1–12 of 210 results
-- removed: Price range: ₹1,925.00 through ₹2,273.00
-- removed: Wood-pressed Mustard Oil & Bilona Desi Rathi Cow Ghee quantity
-- removed: 2 Oil and Bilona Desi Rathi Cow Ghee
-- removed: Price range: ₹1,230.00 through ₹2,328.00
+- added: Price range: ₹70.00 through ₹240.00
+- added: Price range: ₹1,925.00 through ₹2,273.00
+- added: Wood-pressed Mustard Oil & Bilona Desi Rathi Cow Ghee quantity
+- added: 2 Oil and Bilona Desi Rathi Cow Ghee
+- added: Price range: ₹1,230.00 through ₹2,328.00
+- added: 500 ml x 3
+- added: 2 Oil and Bilona Desi Rathi Cow Ghee quantity
+- added: Bilona Desi Rathi Cow Ghee and Jaggery
+- added: Price range: ₹901.00 through ₹1,690.00
+- added: Uncategorized
+- added: About Us
+- added: Login
+- removed: Organic Elaichi Banana (Semi Ripe) 15pcs/kg
+- removed: ₹ 240.00
+- removed: Organic Elaichi Banana (Semi Ripe) 15pcs/kg quantity
+- removed: Price range: ₹130.00 through ₹240.00
+- removed: Organic Big Round Brinjal
+
+## [TrustGraph](https://trustgraph.ai/careers)
+
+- added: Open-source ontology hypergraph runtime
+- added: Take AI to the 4th dimension.
+- added: Flat graphs trap AI in three dimensions: subject, predicate, object. TrustGraph is the open-source hypergraph platform that adds the 4th dimension: named graphs that unify your knowledge, ontologies, 
+- added: Ontology : one named graph across every layer Hyperedge : one relationship, many graphs
+- added: 02 The 4th dimension
+- added: What the 4th dimension unlocks
+- added: Standard knowledge graphs stop at triples: subject, predicate, object. TrustGraph stores quads, adding the named graph, plus RDF-star statements about statements. When context, logic and time become f
+- added: Flat graph 3D · S · P · O
+- added: Prompts (files)
+- added: Logic (code)
+- added: Policies (IAM)
+- added: Versions (manual)
+- added: Triples say what is connected. Time, logic, prompts and governance live somewhere else, disconnected.
+- added: TrustGraph hypergraph 4D · S · P · O · Graph
+- added: urn:graph:policy SHACL-AF governance · remote retrieval
+- removed: Open-source ontology runtime
+- removed: Your ontology. Your agents. Your rules.
+- removed: The open-source ontology runtime for AI agents. Turn all your data, from documents and structured records to images, into ontology-grounded knowledge, and govern what every agent can see, on W3C stand
+- removed: TrustGraph pipeline: an ontology file and a contract PDF feed three stages. 1, Extract: triples such as Supplier hasContract C-104 that match the ontology. 2, Ground: each fact is linked with prov:was
+- removed: 02 How it works
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Body language expert reveals 6 keys to exuding confidence even if you’re not feeling it
-- added: Life Hacks
-- added: 11 people share the ‘harsh truths’ that helped them become far more emotionally mature
-- added: People rally behind an older woman who refused to train her 25-year-old replacement
-- added: Generations
-- added: Gen Xer psychiatrist says we don’t actually miss the ’80s, we miss these 6 things
-- added: Making Sense of Science
-- added: 6 super-popular survival and safety myths that are in dire need of busting
-- added: Pets
-- added: A dog trainer noticed a man walking every day with a dog leash but no dog. She asked why, and his reply brought them both to tears.
-- added: Emily Shiffer & Upworthy Staff
-- added: 26 words that have gone nearly ‘extinct’ in the English language
-- added: Kids
-- added: A 6-year-old’s art teacher said she did her painting ‘wrong.’ Professional artists disagreed.
-- added: Annie Reneau & Upworthy Staff
-- removed: People once needed the pope’s permission to put butter in this beloved Christmas bread
-- removed: People Skills
-- removed: Psychologist shares an easy way to reconnect with old friends without making things awkward
-- removed: Nostalgia
-- removed: A Sears customer could order a house by mail. In some attics, the lumber still has its address.
-
-## [Zeo Route Planner](https://zeorouteplanner.com/category/job-career-opportunities-in-delivery/)
-
-- added: By Kshitij Dixit • 4 min • February 24, 2025
-- added: Convenience has always been the top priority for consumers, and same-day grocery delivery services deliver convenience at their best. This
-- added: Kshitij Dixit • 4 min • February 24, 2025
-- added: Route Optimization Case Studies: Real 2026 ROI Data
-- added: See real route optimization case studies with before/after metrics from 9 industries. Compare actual ROI data before choosing software in 2026.
-- added: Nimit Mehra • 9 min • November 23, 2026
-- added: Equipment Delivery Management: The Complete 2026 Guide
-- added: Learn equipment delivery management best practices for 2026: routing, installation scheduling, proof of delivery, and software to cut missed windows and dama…
-- added: Nimit Mehra • 10 min • November 21, 2026
-- added: Legal Document Delivery Optimization: A 2026 Guide
-- added: Learn legal document delivery optimization strategies to cut failed serves, prove service in court, and scale your process serving team efficiently.
-- added: Nimit Mehra • 9 min • November 20, 2026
-- removed: By Kshitij Dixit • 6 min • February 24, 2025
-- removed: “`html TL;DR: Starting a same-day grocery delivery service in 2026 requires choosing the right business model, securing reliable store partnerships,
-- removed: Kshitij Dixit • 6 min • February 24, 2025
-- removed: [contact-form-7 id="5979" title="Newsletter"]
-- removed: Financial Document Delivery: A Dispatcher
-
-## [Zidisha](https://www.zidisha.org/careers.html)
-
-- added: 309,709
-- added: $21,494,271
-- added: 464,286
-- added: 0 % raised · $70 to go
-- added: Wheelchair purchase
-- added: Kakoso, Zambia
-- added: By Margret Health
-- added: 6 % raised · $134 to go
-- added: 0 % raised · $37 to go
-- added: Grocery
-- added: By George Food Retail
-- added: 42 % raised · $22 to go
-- added: 18 % raised · $408 to go
-- removed: 309,707
-- removed: $21,493,838
-- removed: 464,262
-- removed: 3 % raised · $138 to go
-- removed: 14 % raised · $430 to go
+- added: Andy Reid’s legendary secret mac-n-cheese recipe has finally been shared with the world
+- added: Taylor Swift surprises 81-year-old Brenda Lee with RIAA Diamond plaque for ‘Rockin’ Around the Christmas Tree.’
+- added: The origin of the Thanksgiving holiday actually had nothing to do with the Pilgrims or Native Americans
+- added: Identity
+- added: Tattoos have become as American as apple pie. But it turns out they still make people nervous.
+- added: Neil Diamond wrote The Monkees’ biggest hit, but they weren’t his first choice to sing it
+- added: 15 old-school casserole recipes that feel like home for boomers and Gen Xers
+- added: Vet demonstrates ‘squish the cat’ method of safe cat handling in delightfully helpful video
+- added: The hidden digital detail inside Taylor Swift’s wedding invitations designed to catch guests who leaked it
+- added: Patrick Hamilton & Upworthy Staff
+- added: 6th grader’s science fair project answers age-old question: ‘Do cat buttholes touch everything?’
+- added: Jacalyn Wetzel & Upworthy Staff
+- removed: Science
+- removed: Body language expert reveals 6 keys to exuding confidence even if you’re not feeling it
+- removed: Life Hacks
+- removed: 11 people share the ‘harsh truths’ that helped them become far more emotionally mature
+- removed: People rally behind an older woman who refused to train her 25-year-old replacement
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-11-29T21:30:24.422Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-29T09:29:17.213Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-11-30T10:38:56.625Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-11-29T21:30:24.422Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: server tape backup
-- added: cohesity competitors
-- added: saas backup solutions
-- removed: backup systems
-- removed: virtual machine backup
-- removed: openshift backup
+- added: network backup
+- added: backup database
+- added: microsoft 365 backup
+- removed: server tape backup
+- removed: cohesity competitors
+- removed: saas backup solutions
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138314
-- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138211
+- added: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-81062
+- removed: Latest: Introducing Casco Cloud Security Read more → Latest CVE alert: CVE-2026-138314
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% RAIN $0.0₂303 +41.69% BTW $1.51 +20.76% AKE $0.0₃934 -17.91% PONS $0.117 +12.66% LIT $2.81 +11.33% CPOOL $0.0248 +7.05% ZRO $1.13 +6.77% H $0.0₂874 -6.54% WLFI $0.016 -6.16% M $0.
-- removed: REF $0.2486 +353.53% LAB $0.0368 +23.49% WLFI $0.017 -18.34% RAIN $0.0₂197 -12.13% SKYAI $0.0328 -10.69% SKY $0.0454 -9.08% BTW $1.30 -8.91% VELVET $0.0979 -8.76% H $0.0₂939 -8.45% CPOOL $0.0248 +7.05
+- added: REF $0.2486 +353.53% A7A5 $0.0₂181 -84.23% RAIN $0.0₂255 +29.08% PONS $0.1209 +23.95% WLFI $0.0139 -17.85% BTW $1.51 +14.37% H $0.0₂816 -12.15% ZEC $760.63 +9.88% LIT $2.80 +9.56% B $0.0965 +9.38% LAB
+- removed: REF $0.2486 +353.53% RAIN $0.0₂303 +41.69% BTW $1.51 +20.76% AKE $0.0₃934 -17.91% PONS $0.117 +12.66% LIT $2.81 +11.33% CPOOL $0.0248 +7.05% ZRO $1.13 +6.77% H $0.0₂874 -6.54% WLFI $0.016 -6.16% M $0.
 
-## [HealthKey](https://gethealthkey.com/) (minor change)
+## [Daytona](https://www.daytona.io/careers) (minor change)
 
-- added: Privacy · Accessibility ·
-- removed: Want to join us on this mission? See our Careers page here .
+- removed: Controller
 
-## [Lexi](https://www.getlexi.io/careers) (minor change)
+## [Entocycle](https://entocycle.com/careers) (minor change)
 
-- removed: Software Engineer — Chennai Build and own the systems that help Lexi make legal work faster, more accurate, and more reliable. India Full-time
-- removed: Sales Lead — Chennai Own the B2B sales process in Chennai, from understanding customer needs to closing deals for Lexi. India Full-time
+- added: “If you want to play a positive part in the future of our planet, look no further than Entocycle”
+- added: Escape The City
+- added: Open Roles
+- added: Available Roles:
 
-## [Locale](https://www.shoplocale.com/pages/careers) (minor change)
+## [groundcover](https://www.groundcover.com/careers) (minor change)
 
-- added: Mon
-- added: December 7
+- added: Start Free Book a Demo Learn more
+- removed: Start Free Learn more
+
+## [InfraCloud](https://www.improving.com/careers/) (minor change)
+
+- added: RAG vs Fine Tuning for Enterprise AI Systems
+- added: RAG vs fine tuning comes down to what your team can measure after launch. Compare governance, cost, and evaluation to pick the right approach for enterprise AI.
+- removed: Agile
+- removed: How to Estimate Agile Work Items When AI Writes the Code
+- removed: When AI agents write the code, story points lose meaning. Learn to estimate work by prompting confidence and verification complexity in sprint planning.
+
+## [Leadbay](https://leadbay.ai/) (minor change)
+
+- added: The world’s information on companies and people.
+- removed: Find any information on companies and people.
+
+## [Maxicus](https://maxicus.com/careers/) (minor change)
+
+- removed: Gurpreet Kaur
+- removed: From every aspect, my journey with KocharTech is like a grown-up child.
+- removed: My growth from an individual player to a managerial position is a witness of the same. It’s been 15 years with the organization and over the span of these beautiful years, opportunities to work in dif
+
+## [Odoo](https://www.odoo.com/jobs) (minor change)
+
+- added: All Countries 184
+- added: Belgium 44
+- added: 184
+- removed: All Countries 183
+- removed: Belgium 43
+- removed: 183
+
+## [Ollie Order](https://ollieorder.com/) (minor change)
+
+- added: Most reviewed craft beverage management software and ERP as of November 30, 2026
+- removed: Most reviewed craft beverage management software and ERP as of November 29, 2026
 
 ## [Petcube](https://petcube.com/careers/) (minor change)
 
-- added: SAVE UP TO 15% ON PETCUBE DEVICES
-- added: FREE SHIPPING ON ORDERS OVER $50
-- removed: Black Friday: save up to $80 on smart pet tech Black Friday: save up to $80 on smart pet tech Black Friday: save up to $80
+- added: Cyber Monday: save up to $80 on smart pet tech Cyber Monday: save up to $80 on smart pet tech Cyber Monday: save up to $80
+- removed: SAVE UP TO 15% ON PETCUBE DEVICES
+- removed: FREE SHIPPING ON ORDERS OVER $50
 
-## [Preseen](https://preseen.com/) (minor change)
+## [Plivo](https://www.plivo.com/jobs/) (minor change)
 
-- added: Updated
-- removed: Updated Nov 22, 2026
+- added: ~/plivo 05:46:53
+- removed: ~/plivo 06:14:11
 
 ## [Saleor](https://saleor.io/) (minor change)
 
-- added: 1,062,194
-- added: 13 days ago 3.23.50
-- added: 3.23.50 13 days ago
-- removed: 518,221
-- removed: 1,034,101
-- removed: 12 days ago 3.23.50
-- removed: 3.23.50 12 days ago
+- added: 660,538
+- added: 27 days ago 3.22.77
+- added: 3.22.77 27 days ago
+- removed: 26 days ago 3.22.77
+- removed: 3.22.77 26 days ago
 
-## [Skill-lync](https://skill-lync.com/recent-placements) (minor change)
+## [Sketch](https://www.sketch.com/careers/) (minor change)
 
-- added: Updated 30 Nov 2026
-- removed: Updated 29 Nov 2026
+- added: Cyber Monday: Last day for 25% off Sketch. Learn more
+- removed: Black Friday: 25% off Sketch until 30 November. Learn more
+
+## [Telmai](https://www.telm.ai/careers/) (minor change)
+
+- added: How We Built Data Observability That Meets Data Residency Without Self-Hosting
+- added: Nov 30, 2026
+- removed: Bringing Context-Aware Data Observability To Unity Catalog
+- removed: Oct 07, 2026
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 28 subscribed today
-- removed: 27 subscribed today
+- added: 35 subscribed today
+- removed: 28 subscribed today
+
+## [Tyk](https://tyk.io/tyk-current-vacancies/) (minor change)
+
+- added: Management Accountant (Part Time)
+
+## [Vendure](https://vendure.io/careers) (minor change)
+
+- added: Talk to sales Start for free
+- removed: Log in Start free trial
+- removed: Start free trial
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19432 Stars
-- removed: 19426 Stars
+- added: 19436 Stars
+- removed: 19432 Stars
+
+## [Vivo](https://vivo.gupy.io/) (minor change)
+
+- added: 84 jobs found for 0 filters applied
+- removed: 87 jobs found for 0 filters applied
+- removed: Job for Full-time employee: Analista PLD Pl
 
 ## [Wazuh](https://wazuh.com/careers/) (minor change)
 
-- added: Content Team
-- removed: CTI Team
+- added: CTI Team
+- removed: Content Team
+
+## [Wideframe](https://try.wideframe.com/careers) (minor change)
+
+- removed: Bring in footage Organize bins Export to Premiere
+- removed: Multicam sync Label speakers
+- removed: Pull selects Interview string-out
+- removed: Social clips Reframe
+- removed: Captions Render MP4
+
+## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
+
+- added: 237
+- removed: 219
+
+## [Zettascale Computing](https://zscc.ai/careers) (minor change)
+
+- added: 01 Member of Technical Staff Engineering / Hardware / San Francisco / $200K - $300K
+- removed: 01 Founding Silicon Engineer Engineering / Hardware / San Francisco / $200K - $300K
+
+## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
+
+- added: 1 % raised · $69 to go
+- added: 21 % raised · $29 to go
+- added: 22 % raised · $388 to go
+- removed: 0 % raised · $70 to go
+- removed: 0 % raised · $37 to go
+- removed: 18 % raised · $408 to go
 
 ## Pages failing for 3+ checks
 

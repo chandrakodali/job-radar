@@ -1,22 +1,22 @@
 Want to have an impact while having fun ?
 Your next adventure starts below!
 Countries
-All Countries 183
+All Countries 184
 India 15
 Kenya 10
 United Arab Emirates 13
 Italy 4
 Australia 3
-Belgium 43
+Belgium 44
 Philippines 7
 Hong Kong 14
 Germany 9
 France 4
-Spain 6
-United States 22
 Brazil 7
-Luxembourg 3
+United States 22
+Spain 6
 Indonesia 15
+Luxembourg 3
 Mexico 8
 Offices
 All Offices 22
@@ -38,7 +38,7 @@ Business Support 1
 Job position
 Filters
 All Countries
-183
+184
 India
 Kenya
 United Arab Emirates
@@ -49,11 +49,11 @@ Philippines
 Hong Kong
 Germany
 France
-Spain
-United States
 Brazil
-Luxembourg
+United States
+Spain
 Indonesia
+Luxembourg
 Mexico
 All Offices
 Odoo Inc.
@@ -101,10 +101,10 @@ Our Sales Team is seeking an enthusiastic Account Executive to take charge of th
 Customer Care Associate (Indirect)
 Sales / Direct Customer Success
 Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
+Customer Success Manager, Direct
 Partner Account Executive, French
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
-Customer Success Manager, Direct
 Partner Account Executive, Dutch
 Job Events
 Discover and discuss the open positions at Odoo.

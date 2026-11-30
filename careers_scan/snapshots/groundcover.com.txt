@@ -52,7 +52,7 @@ We'll get in touch with you shortly
 Observability
 for what comes next.
 Start in minutes. No migrations. No data leaving your infrastructure. No surprises on the bill.
-Start Free Learn more
+Start Free Book a Demo Learn more
 HaMasger 47, Tel Aviv I [email protected]
 groundcover is a cloud-native observability platform powered by eBPF that breaks free from the limits of SaaS. Built for modern production environments, it runs entirely in your cloud to deliver full visibility at a fraction of the cost, with no blind spots, no compromises, and no operational overhead.
 Ask AI about us

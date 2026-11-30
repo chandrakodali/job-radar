@@ -28,12 +28,11 @@ Feel at home
 Work culture, reputation and expertise attract — and retain — top talent. Find out why DXC Luxoft stands out.
 Explore our latest opportunities
 Our efficient, applicant-friendly process prioritizes your needs. With specialized roles and a strong referral program, DXC Luxoft is an expert in finding the right people for the right projects.
-Senior Scrum Master
-Bucharest, Romania
-Scrum Master
-Site Reliability Engineer
-Bellinzona, Switzerland
-Database Administration
+Senior Java developer with Kafka and AI
+Krakow, Poland
+Java
+Java Software Developer
+Pune, India
 View all openings
 Your career. Your legacy.
 Build a career that leaves a lasting mark — for you and for the world around you.

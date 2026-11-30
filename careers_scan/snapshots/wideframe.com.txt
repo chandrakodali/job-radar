@@ -15,7 +15,6 @@ Start 7-day free trial
 How Wideframe helps editors
 Prep Premiere projects from raw footage
 Drop in a shoot. Get back a Premiere project with synced cameras and organized bins, linked to your original media.
-Bring in footage Organize bins Export to Premiere
 Holiday shoot Project
 Files interview_stringout
 Holiday shoot All files
@@ -43,7 +42,6 @@ Add a bin of the best drone shots
 Skills Holiday shoot
 Sync cameras and sound
 Line up every camera with the separate audio, even when a camera rolled without sound. Get a multicam for each setup.
-Multicam sync Label speakers
 Saturday shoot Project
 Files andy_multicam_01 andy_multicam_02
 andy_multicam_01 18:42 · 3840×2160 · 23.976 Comments 0 Share
@@ -65,7 +63,6 @@ Name each multicam after the interviewee
 Skills Saturday shoot
 Pull selects and build string-outs
 Describe the piece and get the selects laid out as a string-out you can watch in one pass, in transcript order or story order.
-Pull selects Interview string-out
 Andy profile Project
 Files andy_profile_interviews andy_profile_selects
 andy_profile_selects 11:40 · 3840×2160 · 23.976 Comments 0 Share
@@ -83,7 +80,6 @@ Now cut a 90-second version for the trailer
 Skills Andy profile
 Turn each episode into clips
 Find the moments worth clipping, reframe them for vertical and caption them in your style. Save the format and run it on next week’s episode.
-Social clips Reframe
 Podcast Project
 Files ep42_clip03 ep42_clip04
 ep42_clip03 0:51 · 1080×1920 · 29.97 Comments 2 Share
@@ -102,7 +98,6 @@ Make square versions for LinkedIn too
 Skills Podcast
 Render finished videos ready to post
 Not every job needs Premiere. Wideframe cuts, captions and reframes the video, then renders an MP4 you can post.
-Captions Render MP4
 New chat
 Projects
 Chats
