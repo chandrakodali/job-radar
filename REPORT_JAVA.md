@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Sun Nov 29, 10:46 PM CST from 15,481 company job boards and other sources.
+**50 jobs**, newest first. Updated Sun Nov 29, 11:29 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 107 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (16)](#monday-nov-23-16) · [Sun 22 (1)](#sunday-nov-22-1)
+Coverage check: of 4,369 matching jobs that job sites and feeds listed this week, 2,707 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (16)](#monday-nov-23-16)
 
 ## Sunday, Nov 29 (7)
 
@@ -92,12 +94,6 @@ Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [
 | 9:04 AM | [Software Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4321) | Akamai Technologies | United States (remote) | 52 | 2+ yrs exp; requires Java |
 | 6:59 AM | [Desenvolvedor(a) de Software Pleno / Backend Java](https://job-boards.greenhouse.io/elo/jobs/4479080009) | Elo | Barueri/SP | 48 | location unclear |
 | 6:57 AM | [Fullstack Developer (Hybrid)](https://otto-group-solution-provider-spain-sl-1.jobs.personio.com/job/2900892) | Otto Group Solution Provider … | Valencia; Hybrid +1 more (hybrid) | 48 | 2+ yrs exp; location unclear; requires Java |
-
-## Sunday, Nov 22 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Software Engineer](https://careers-cotiviti.icims.com/jobs/23986/software-engineer/job) | Cotiviti | Remote, United States | 45 | 3+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (49)
 
