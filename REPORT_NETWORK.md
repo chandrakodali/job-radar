@@ -1,10 +1,8 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**31 jobs**, newest first. Updated Mon Nov 30, 9:01 AM CST from 15,436 company job boards and other sources.
+**31 jobs**, newest first. Updated Mon Nov 30, 9:17 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
-
-Coverage check: of 600 matching jobs that job sites and feeds listed this week, 279 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (2)](#sunday-nov-29-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7) · [Tue 24 (6)](#tuesday-nov-24-6) · [Mon 23 (9)](#monday-nov-23-9)
 
@@ -74,7 +72,7 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (2)](#sunday-nov-29-2) · [Fr
 | date only | [NOC Analyst – Network (L1)](https://arctiq.bamboohr.com/careers/373) | Arctiq | Duluth, Georgia, United States | 75 | 2+ yrs exp |
 | date only | [Network Deploy Technician, ID Deploy Optical Team](https://www.amazon.jobs/en/jobs/10611849/network-deploy-technician-id-deploy-optical-team) | Amazon Data Services, Inc. | Boardman, Oregon, USA | 60 | 1+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (56)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (55)
 
 <details><summary>Show</summary>
 
@@ -131,7 +129,6 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (2)](#sunday-nov-29-2) · [Fr
 | 2:08 PM | [Senior IT Network Engineer](https://job-boards.greenhouse.io/castelioncorporation/jobs/4519330009) | Castelion | Torrance, CA | 45 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 11:55 AM | [Senior Systems Engineer - Hyperscaler, AI, and Cloud Titans](https://jobs.smartrecruiters.com/AristaNetworks/744000163290859-senior-systems-engineer-hyperscaler-ai-and-cloud-titans) | Arista Networks | Seattle, WA, United States (hybrid) | 35 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
 | 11:14 AM | [Network Engineer - Execution](https://job-boards.eu.greenhouse.io/imc/jobs/5045048101) | IMC Trading | Chicago, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| date only | [NOC Engineer – Network](https://arctiq.bamboohr.com/careers/372) | Arctiq | Duluth, Georgia, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:19 AM | [IaaS - Senior Systems Engineer](https://jobs.ashbyhq.com/ddn/14afc10b-a23f-41b2-beb8-4978056f5552) | Ddn | Santa Clara Office (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 11:00 PM | [Network Administrator II (WAN)](https://careers-abacustech.icims.com/jobs/9190/network-administrator-ii-%28wan%29/job) | Abacus Technology | San Antonio, TX, United States +1 more | 25 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Network Security Administrator II (Boundary)](https://careers-abacustech.icims.com/jobs/9188/network-security-administrator-ii-%28boundary%29/job) | Abacus Technology | San Antonio, TX, United States | 10 | rules: 5+ yrs exp; network work in the text; needs: Top Secret cleara… |
