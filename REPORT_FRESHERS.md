@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**267 jobs**, newest first. Updated Mon Nov 30, 5:23 PM CST from 15,436 company job boards and other sources.
+**266 jobs**, newest first. Updated Mon Nov 30, 5:39 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-67 repeat listings (same company and title in another place or on another source) are merged into one row.
+66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,956 matching jobs that job sites and feeds listed this week, 731 (12%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (50)](#monday-nov-30-50) · [Sun 29 (27)](#sunday-nov-29-27) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (67)](#tuesday-nov-24-67) · [Mon 23 (14)](#monday-nov-23-14)
+Jump to: [Mon 30 (50)](#monday-nov-30-50) · [Sun 29 (27)](#sunday-nov-29-27) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (67)](#tuesday-nov-24-67) · [Mon 23 (13)](#monday-nov-23-13)
 
 ## Monday, Nov 30 (50)
 
@@ -178,7 +176,7 @@ Jump to: [Mon 30 (50)](#monday-nov-30-50) · [Sun 29 (27)](#sunday-nov-29-27) ·
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Eastwood Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828004) | Macy's | Niles, OH, United States | 75 | entry-level title |
 | 5:27 PM | [Administrative Support Team Associate, Northlake Mall - NC - Flex](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827984) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Wenatchee Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827975) | Macy's | East Wenatchee, WA, United States | 75 | entry-level title |
-| 5:27 PM | [Merchandising Support Associate, Part Time - Roosevelt Field](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827940) | Ebwh Fa Us2 Oraclecloud Com | Garden City, NY, United States +1 more | 63 | entry-level title |
+| 5:27 PM | [Merchandising Support Associate, Part Time - Roosevelt Field](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827940) | Ebwh Fa Us2 Oraclecloud Com | Garden City, NY, United States | 63 | entry-level title |
 | 5:27 PM | [Seasonal Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827945) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 63 | entry-level title |
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Oxmoor](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827880) | Macy's | Louisville, KY, United States | 75 | entry-level title; repost |
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Shoppes At Buck…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827859) | Macy's | Manchester, CT, United States | 75 | entry-level title |
@@ -298,7 +296,7 @@ Jump to: [Mon 30 (50)](#monday-nov-30-50) · [Sun 29 (27)](#sunday-nov-29-27) ·
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Leawood Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827651) | Macy's | Leawood, KS, United States | 75 | entry-level title |
 | 12:17 AM | [Network Administrator I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eed6fc90-b0ca-441b-8558-06030f35fc20&ccId=19000101_000003&jobId=9201052796263_7&lang=en_US) | Eed6Fc90 B0Ca 441B 8558 06030… | Las Vegas, NV | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 23 (14)
+## Monday, Nov 23 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -315,9 +313,8 @@ Jump to: [Mon 30 (50)](#monday-nov-30-50) · [Sun 29 (27)](#sunday-nov-29-27) ·
 | 6:26 PM (seen) | [Federal Associate Developer - Digital Product Engineering iX](https://careers.ibm.com/careers/JobDetail?jobId=146459) | IBM | Herndon, United States | 60 | entry-level title |
 | 5:44 PM | [Supply Chain IT Analyst](https://jobs.smartrecruiters.com/Intuitive/744000163341209-supply-chain-it-analyst) | Intuitive Surgical | Sunnyvale, CA, United States | 75 | 1+ yrs exp |
 | 5:40 PM | [Facilities Support Associate](https://job-boards.greenhouse.io/echodynecorp/jobs/4729679006) | Echodyne | Woodinville, WA | 75 | entry-level title |
-| 5:29 PM | [Seasonal Fulfillment and Receiving Support Associate, Green Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827554) | Macy's | Nashville, TN, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1169)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1153)
 
 <details><summary>Show</summary>
 
