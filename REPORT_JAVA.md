@@ -1,12 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Mon Nov 30, 5:43 AM CST from 15,481 company job boards and other sources.
+**51 jobs**, newest first. Updated Mon Nov 30, 6:29 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 107 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (16)](#monday-nov-23-16)
+Coverage check: of 4,534 matching jobs that job sites and feeds listed this week, 2,799 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (16)](#monday-nov-23-16)
+
+## Monday, Nov 30 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 6:24 AM | [Full-Stack Engineer - Albany](https://jobs.ashbyhq.com/rocketsciencegg/35edbb83-22f4-4882-8849-5247babd772a) | Rocketsciencegg | Albany, NY | 50 | requires Java |
 
 ## Sunday, Nov 29 (7)
 
@@ -93,7 +101,7 @@ Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [
 | 6:59 AM | [Desenvolvedor(a) de Software Pleno / Backend Java](https://job-boards.greenhouse.io/elo/jobs/4479080009) | Elo | Barueri/SP | 48 | location unclear |
 | 6:57 AM | [Fullstack Developer (Hybrid)](https://otto-group-solution-provider-spain-sl-1.jobs.personio.com/job/2900892) | Otto Group Solution Provider … | Valencia; Hybrid +1 more (hybrid) | 48 | 2+ yrs exp; location unclear; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (47)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (46)
 
 <details><summary>Show</summary>
 
@@ -140,7 +148,6 @@ Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [
 | 9:42 AM | [Senior Software Engineer - Java Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303432) | Uber | Sunnyvale, CA, United States; New York … | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:29 AM (seen) | [Software Engineer SWE Level 1](https://careers.bitwise.tech/careers/101033-General/jobs/16875830-Software-Engineer-SWE-Level-1/) | Bitwise |  | 20 | rules: entry-level title; 7+ yrs exp; location unclear; requires Java… |
 | 6:58 AM | [Senior Software Engineer](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50562) | Citizens Financial Group | United States | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
-| 6:04 AM | [Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801019) | JP Morgan Chase | Houston, TX, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/23985/senior-software-engineer/job) | Cotiviti | Remote, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Backend Software Engineer](https://careers-steampunk.icims.com/jobs/9310/backend-software-engineer/job) | Steampunk | McLean, VA, United States (remote) | 32 | rules: 5+ yrs exp; E-Verify; requires Java; needs: Security Clearance |
 | 6:30 AM | [Middle Full-Stack Engineer (React, Java)](https://jobs.smartrecruiters.com/Miratech1/744000163093379-middle-full-stack-engineer-react-java-) | Miratech1 | New York, NY, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
