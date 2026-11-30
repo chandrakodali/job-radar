@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**275 jobs**, newest first. Updated Sun Nov 29, 8:10 PM CST from 15,481 company job boards and other sources.
+**276 jobs**, newest first. Updated Sun Nov 29, 8:53 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (15)](#sunday-nov-29-15) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+Coverage check: of 5,375 matching jobs that job sites and feeds listed this week, 645 (12%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (16)](#sunday-nov-29-16) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
 
 ## Monday, Nov 30 (1)
 
@@ -14,10 +16,11 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (15)](#sunday-nov-29-15) · [
 |---|---|---|---|---:|---|
 | date only | [Support Engineer](https://andglobal.bamboohr.com/careers/109) | Andglobal | Ulaanbaatar | 70 | 1+ yrs exp; location unclear |
 
-## Sunday, Nov 29 (15)
+## Sunday, Nov 29 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:59 PM | [Housing Support Services Specialist (Grant Funded)](https://fa-exkk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1941) | Arlington County VA | Arlington, VA, United States | 75 | entry level (from the text) |
 | 6:49 PM | [GTM Data Analytics Engineer](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) | Together AI | San Francisco | 75 | 1+ yrs exp |
 | 4:56 PM (seen) | [Facility Solutions Associate](https://app.dover.com/apply/cybexhires/e9c39d99-33e2-40bd-a4c1-e162f36e6a18) | Cybexhires | Washington, DC (onsite) | 75 | entry-level title; 1+ yrs exp |
 | 4:56 PM (seen) | [Data Specialist I](https://ats.rippling.com/dealeron/jobs/2603f0c6-3964-4a78-987b-12f592c56506) | Dealeron | Remote (United States) (remote) | 57 | entry-level title |
@@ -328,7 +331,7 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (15)](#sunday-nov-29-15) · [
 | 11:00 PM | [Medical Coder](https://careers-fhp.icims.com/jobs/19526/medical-coder/job) | Foundation Health, LLC | Fairbanks, AK, United States | 73 | 1+ yrs exp; entry level (from the text) |
 | 10:20 PM (seen) | [System Testing & Data Analyst (37773) (30186)](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142615&lang=en) | State of Montana | Multiple Locations | 70 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1085)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1084)
 
 <details><summary>Show</summary>
 
@@ -517,6 +520,7 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (15)](#sunday-nov-29-15) · [
 | date only | [AI Infrastructure Engineer - NVIS](https://nvidia.eightfold.ai/careers/job/893398972095) | Nvidia | TX,US; Washington, DC, US; US; TN,US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Embedded Software Engineer, Amazon Leo Government, ALG Software](https://www.amazon.jobs/en/jobs/10610906/embedded-software-engineer-amazon-leo-government-alg-software) | KGS LLC | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: Export Control: This position requires t |
 | date only | [Software Engineer I](https://synecsolu.applytojob.com/apply/kQT1OASGDG/Software-Engineer-I) | Synectic Solutions | Norco, CA | 85 | rules: entry-level title; 0-2 yrs exp; needs: Secret clearance |
+| date only | [Full Stack Software Engineer, AWS Data Center Engineering](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) | Amazon.com Services LLC | Seattle, Washington, USA | 48 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:22 AM | [Technology Quality Technician](https://slb.eightfold.ai/careers/job/563499734754667) | Slb | Houston, TX, US (onsite) | 85 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | 7:27 AM | [SAP Engineer](https://jobs.ashbyhq.com/conduct/fbd76fa7-aaf4-443d-80a9-3eea2a391622) | Conduct | NYC, US or London, UK (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:00 AM (seen) | [Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/o8jSAfwD) | Nutanix |  | 40 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
@@ -733,6 +737,5 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (15)](#sunday-nov-29-15) · [
 | 11:00 PM | [Systems Engineer](https://careers-gotyto.icims.com/jobs/2428/systems-engineer/job) | TALON | El Segundo, CA, United States | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Software Engineer I Test](https://careers-mercuryinsurance.icims.com/jobs/7551/software-engineer-i-test/job) | Mercury Insurance | Remote, TX, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [Tier 1.0 Help Desk Specialist](https://careers-cayuseholdings.icims.com/jobs/5113/tier-1.0-help-desk-specialist/job) | Cayuse Holdings | Pendleton, OR, United States | 75 | rules: 1+ yrs exp; needs: Security Clearance |
-| 11:00 PM | [IT Security Administrator](https://careers-rovisys.icims.com/jobs/2307/it-security-administrator/job) | RoviSys | Aurora, OH, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
