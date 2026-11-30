@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**31 jobs**, newest first. Updated Mon Nov 30, 9:17 AM CST from 15,481 company job boards and other sources.
+**32 jobs**, newest first. Updated Mon Nov 30, 9:56 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (2)](#sunday-nov-29-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7) · [Tue 24 (6)](#tuesday-nov-24-6) · [Mon 23 (9)](#monday-nov-23-9)
+Coverage check: of 600 matching jobs that job sites and feeds listed this week, 279 (46%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7) · [Tue 24 (6)](#tuesday-nov-24-6) · [Mon 23 (9)](#monday-nov-23-9)
 
 ## Monday, Nov 30 (2)
 
@@ -13,10 +15,11 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (2)](#sunday-nov-29-2) · [Fr
 | 8:30 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017126346-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
 | 1:00 AM | [Network Support Tier 2 Level 1](https://jobs.dayforcehcm.com/en-US/sonifi/CANDIDATEPORTAL/jobs/5928) | Sonifi | Sioux Falls, SD, US | 65 | entry-level title; E-Verify; network work in the text |
 
-## Sunday, Nov 29 (2)
+## Sunday, Nov 29 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [SME Infrastructure Engineer](https://careers-bcore.icims.com/jobs/3496/sme-infrastructure-engineer/job) | Bcore | Chantilly, VA, United States | 50 | network work in the text |
 | 4:06 PM (seen) | [Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16729057-Network-Engineer/) | Newgentechnologies |  | 55 | 2+ yrs exp; location unclear |
 | 4:06 PM (seen) | [Network Design Engineer WAN](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16875199-Network-Design-Engineer--WAN/) | Newgentechnologies |  | 35 | network work in the text |
 
