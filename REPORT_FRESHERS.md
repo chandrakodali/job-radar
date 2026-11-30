@@ -1,23 +1,27 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**276 jobs**, newest first. Updated Sun Nov 29, 9:09 PM CST from 15,481 company job boards and other sources.
+**277 jobs**, newest first. Updated Sun Nov 29, 9:45 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-89 repeat listings (same company and title in another place or on another source) are merged into one row.
+90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (16)](#sunday-nov-29-16) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+Coverage check: of 5,375 matching jobs that job sites and feeds listed this week, 645 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (1)
+Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (17)](#sunday-nov-29-17) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+
+## Monday, Nov 30 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Trainee Associate Engineer (Equipment)](https://globalfoundries.eightfold.ai/careers/job/563980770478239) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear; repost |
 | date only | [Support Engineer](https://andglobal.bamboohr.com/careers/109) | Andglobal | Ulaanbaatar | 70 | 1+ yrs exp; location unclear |
 
-## Sunday, Nov 29 (16)
+## Sunday, Nov 29 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:19 PM | [Application Support Specialist - 12-month fixed term contract](https://ukg.eightfold.ai/careers/job/893397731948) | Ukg | AU (remote) | 67 | 1+ yrs exp; location unclear |
 | 7:59 PM | [Housing Support Services Specialist (Grant Funded)](https://fa-exkk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1941) | Arlington County VA | Arlington, VA, United States | 75 | entry level (from the text) |
 | 6:49 PM | [GTM Data Analytics Engineer](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) | Together AI | San Francisco | 75 | 1+ yrs exp |
 | 4:56 PM (seen) | [Facility Solutions Associate](https://app.dover.com/apply/cybexhires/e9c39d99-33e2-40bd-a4c1-e162f36e6a18) | Cybexhires | Washington, DC (onsite) | 75 | entry-level title; 1+ yrs exp |
@@ -58,7 +62,7 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (16)](#sunday-nov-29-16) · [
 | 3:27 AM | [Receiving Support Associate, Part Time - Ala Moana](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828305) | Ebwh Fa Us2 Oraclecloud Com | Honolulu, HI, United States | 68 | entry-level title |
 | 3:26 AM | [Visual Support Associate, Full Time - Norwalk](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828268) | Ebwh Fa Us2 Oraclecloud Com | Norwalk, CT, United States | 68 | entry-level title |
 
-## Friday, Nov 27 (18)
+## Friday, Nov 27 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -76,7 +80,6 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (16)](#sunday-nov-29-16) · [
 | 3:13 PM | [Associate Software Engineer (Remote) / United States](https://jobs.workable.com/view/1vQzJ6gKsgLcBzt5g8wCEU/associate-software-engineer-(remote)-%7C-united-states-in-chicago-at-hirehawk) | HireHawk | Chicago, Illinois (remote) (remote) | 72 | entry-level title |
 | 12:44 PM | [Cybersecurity Analyst](https://jobs.ashbyhq.com/tenex/fe1d3543-ed81-4d64-bf14-e5bbadf5cb00) | Tenex | Kansas City, MO SOC (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 | 11:05 AM | [Founding AI / Backend Engineer](https://jobs.ashbyhq.com/Clera/07a04ecf-0fb6-4423-9fa9-95de3b3eea6f) | Clera | New York (remote) | 72 | entry level (from the text); repost |
-| date only | [Trainee Associate Engineer (Equipment)](https://globalfoundries.eightfold.ai/careers/job/563980770478456) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
 | date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/2389A0FD9F/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
@@ -329,7 +332,7 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (16)](#sunday-nov-29-16) · [
 | 11:00 PM | [Medical Coder](https://careers-fhp.icims.com/jobs/19526/medical-coder/job) | Foundation Health, LLC | Fairbanks, AK, United States | 73 | 1+ yrs exp; entry level (from the text) |
 | 10:20 PM (seen) | [System Testing & Data Analyst (37773) (30186)](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142615&lang=en) | State of Montana | Multiple Locations | 70 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1084)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1083)
 
 <details><summary>Show</summary>
 
