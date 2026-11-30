@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**269 jobs**, newest first. Updated Mon Nov 30, 12:09 AM CST from 15,481 company job boards and other sources.
+**269 jobs**, newest first. Updated Mon Nov 30, 12:53 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-89 repeat listings (same company and title in another place or on another source) are merged into one row.
+90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (69)](#tuesday-nov-24-69) · [Mon 23 (69)](#monday-nov-23-69)
+Coverage check: of 5,476 matching jobs that job sites and feeds listed this week, 651 (11%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (2)
+Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (69)](#monday-nov-23-69)
+
+## Monday, Nov 30 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Graduate Engineering Technician](https://micron.eightfold.ai/careers/job/44533709) | Micron | GJ,IN (onsite) | 80 | entry-level title; repost |
 | date only | [Trainee Associate Engineer (Equipment)](https://globalfoundries.eightfold.ai/careers/job/563980770478239) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear; repost |
 | date only | [Support Engineer](https://andglobal.bamboohr.com/careers/109) | Andglobal | Ulaanbaatar | 70 | 1+ yrs exp; location unclear |
 
@@ -169,7 +172,7 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
 | 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (69)
+## Tuesday, Nov 24 (68)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -209,7 +212,6 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 1:19 PM (seen) | [Debt Administration Support Specialist 3442](https://geniusroad.catsone.com/careers/41437-General/jobs/16873412-Debt-Administration-Support-Specialist-3442/) | Geniusroad |  | 60 | 1+ yrs exp |
 | 12:01 PM | [Data Entry Specialist - Customs Brokerage](https://jobs.smartrecruiters.com/Expeditors/744000163524119-data-entry-specialist-customs-brokerage) | Expeditors | Uniondale, NY, United States | 75 | entry-level title |
 | date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10612346/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | New Carlisle, Indiana, USA +1 more | 70 | 1+ yrs exp; no future H-1B sponsorship |
-| date only | [Graduate Engineering Technician](https://micron.eightfold.ai/careers/job/44533522) | Micron | GJ,IN (onsite) | 80 | entry-level title |
 | date only | [Junior Security Engineer](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=26000851&lang=en) | Commonwealth of Massachusetts | Massachusetts-Chelsea | 85 | entry-level title; 1+ yrs exp |
 | date only | [Associate Packaged Application Test Engineer](https://careers.capgemini.com/job/Atlanta-Associate-Packaged-Application-Test-Engineer-GA-30301/1460270633/) | Capgemini | Atlanta, United States | 75 | entry-level title |
 | date only | [Cash Trade Processing Associate Analyst](https://citi.eightfold.ai/careers/job/859039101365) | Citi | Getzville, NY, US (hybrid) | 90 | entry-level title; 0-2 yrs exp |
@@ -317,7 +319,7 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 3:24 AM | [Seasonal Fulfillment Nighttime Picking Support Associate, Part Time -…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827417) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 63 | entry-level title |
 | 2:00 AM | [PACE Medical Coder (Hybrid)](https://jobs.dayforcehcm.com/en-US/syhealth/CANDIDATEPORTAL/jobs/37396) | Syhealth | San Diego, CA, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1084)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1086)
 
 <details><summary>Show</summary>
 
@@ -325,6 +327,8 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [
 |---|---|---|---|---:|---|
 | date only | [Software Engineer, NIC firmware](https://nvidia.eightfold.ai/careers/job/893399011581) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Testing Engineer](https://careers.quality-ai.com/job/Bangalore-Software-Testing-Engineer-560045/61943544/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| date only | [Leader, Solutions Engineer- Splunk PBST - Military Defense](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032151EXTERNALENGLOBAL) | Cisco | Mclean, Virginia, United States of Amer… | 45 | rules: 8+ yrs exp; needs: Security Clearance |
+| 12:53 AM (seen) | [Cybersecurity Expert](https://app.dover.com/apply/careerflow/dd95cc45-441b-4351-8281-d50f7cfe0471) | Careerflow | United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:08 PM | [Blockchain Developer](https://jobs.lever.co/jobgether/a56cc4c3-d2be-4a89-b5d1-139cc7fbe286) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 11:05 PM | [Security Software Engineer, Detection & Response](https://job-boards.greenhouse.io/vercel/jobs/6273062004) | Vercel | Remote - United States (remote) | 67 | rules: 4+ yrs exp; priority company; asks for 4+ years of experience |
 | 11:00 PM | [Security Intelligence Analyst](https://jobs.dayforcehcm.com/en-US/carhartt/candidateportal/jobs/6880) | Carhartt | Dearborn, MI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -721,7 +725,5 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 3:00 AM | [Software Developer](https://jobs.dayforcehcm.com/en-US/tuffshed/CANDIDATEPORTAL/jobs/41876) | Tuffshed | Denver, CO, US | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Software Engineering - Delphi Software Engineer 132-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6649) | Ccok | Tulsa, OK, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:00 AM | [IT Service Desk Technician](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19241) | Landmarkcu | Brookfield, WI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:00 AM | [Business Intelligence Developer (Green Bay, WI)](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1651) | Newcell | Green Bay, WI, US | 48 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 11:01 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201122222057_181&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
