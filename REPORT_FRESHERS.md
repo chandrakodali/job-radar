@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**264 jobs**, newest first. Updated Mon Nov 30, 5:13 AM CST from 15,481 company job boards and other sources.
+**264 jobs**, newest first. Updated Mon Nov 30, 5:55 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,679 matching jobs that job sites and feeds listed this week, 661 (11%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (64)](#monday-nov-23-64)
 
@@ -312,7 +314,7 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 7:14 AM | [Data Technician I - Park Design](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34469) | Ehxr Fa Us2 Oraclecloud Com | Atlanta, GA, United States | 85 | entry-level title; 1+ yrs exp |
 | 6:46 AM | [Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827090) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 63 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1080)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1076)
 
 <details><summary>Show</summary>
 
@@ -326,6 +328,9 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | date only | [Software Development Engineer, AWS Identity](https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [24279 - Junior Oracle Logistics Implementation Specialist](https://careers.quality-ai.com/job/Petach-_-Tikva-24279-Junior-Oracle-Logistics-Implementation-Specialist/61955344/) | Qualitest |  | 80 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
 | date only | [Robotics Application Engineer](https://arminstitute.applytojob.com/apply/qFx93daFpV/Robotics-Application-Engineer) | Advanced Robotics for Manufac… | Pittsburgh, PA | 45 | rules: 8+ yrs exp; needs: Must be a U.S. Citizen |
+| 5:55 AM (seen) | [Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/onEAAfwV) | Nutanix |  | 40 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| 5:33 AM | [Post Trade Support Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964966002) | Qube Research & Technologies | New York | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:29 AM | [QA Engineer – Automation](https://jobs.lever.co/jobgether/bb886dac-c6b1-42d6-9344-d180a37b568f) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:27 AM | [Solution Engineer-Digital Native](https://microsoft.eightfold.ai/careers/job/1970393557106316) | Microsoft | SG (onsite) | 45 | rules: 7+ yrs exp; location unclear; asks for 7+ years of experience |
 | 1:57 AM | [Cybersecurity Analyst - AI Security Evaluation](https://jobs.lever.co/jobgether/276753ca-241d-48df-b8d3-33ee8922f14e) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:53 AM (seen) | [Cybersecurity Expert](https://app.dover.com/apply/careerflow/dd95cc45-441b-4351-8281-d50f7cfe0471) | Careerflow | United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -516,7 +521,6 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | date only | [Full Stack Software Engineer, AWS Data Center Engineering](https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering) | Amazon.com Services LLC | Seattle, Washington, USA | 48 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:22 AM | [Technology Quality Technician](https://slb.eightfold.ai/careers/job/563499734754667) | Slb | Houston, TX, US (onsite) | 85 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | 7:27 AM | [SAP Engineer](https://jobs.ashbyhq.com/conduct/fbd76fa7-aaf4-443d-80a9-3eea2a391622) | Conduct | NYC, US or London, UK (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 7:00 AM (seen) | [Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/o8jSAfwD) | Nutanix |  | 40 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | 5:54 AM (seen) | [Angular Developer](https://emergn.pinpointhq.com/en/postings/32fb9f5e-e974-40ca-ad42-31f1efd8d34a) | Emergn | Portugal - Nationwide (remote) | 57 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:20 AM | [Digital Solution Specialist - Cloud & AI Platforms - German Speaking …](https://microsoft.eightfold.ai/careers/job/1970393557075560) | Microsoft | Ireland, Multiple Locations, Multiple L… (onsite) | 53 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 4:43 AM | [NetSuite Systems Administrator](https://job-boards.greenhouse.io/doitintl/jobs/8217779003) | Doitintl | Remote US East (remote) | 52 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
@@ -716,7 +720,5 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 8:05 AM | [SI (AI) Data Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691723) | 8Eea3Ca6 4709 4F67 Af0F 88680… | USA (remote) | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 6:58 AM | [Ground Enterprise Resilience Tech Specialist](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5494339008) | Blue Sky Innovators | Chantilly, VA | 45 | rules: 10+ yrs exp; needs: TS/SCI clearance |
 | 6:38 AM | [Business Systems Engineer – People Systems & AI Automation](https://jobs.lever.co/sonarsource/679d6b33-33e0-4ed5-8fdf-1448a6ed2217) | Sonarsource | Austin, Texas (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:16 AM | [Android Developer USC/GC/GC-EAD](https://hudsonmanpower.recruitee.com/o/android-developer-uscgcgc-ead) | Hudsonmanpower | UNITED STATES, Alaska, United States;  … (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 5:35 AM | [Service Desk Agent](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017084366-service-desk-agent) | Cityofnewyork | Brooklyn, NY, United States | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 
 </details>
