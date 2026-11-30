@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**137 jobs**, newest first. Updated Mon Nov 30, 3:53 AM CST from 15,481 company job boards and other sources.
+**138 jobs**, newest first. Updated Mon Nov 30, 4:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 108 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (37)](#monday-nov-23-37)
+Coverage check: of 3,222 matching jobs that job sites and feeds listed this week, 2,002 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (2)
+Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (37)](#monday-nov-23-37)
+
+## Monday, Nov 30 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior Azure Platform Engineer, Azure Virtual Desktop Engineer](https://careers.quality-ai.com/job/Bangalore-Senior-Azure-Platform-Engineer%2C-Azure-Virtual-Desktop-Engineer-560045/61957344/) | Qualitest |  | 50 | senior title, years not stated; location unclear |
 | 3:33 AM | [7655 - Cloud DevOps Engineer](https://softtek.eightfold.ai/careers/job/893398972899) | Softtek | ES (onsite) | 65 | location unclear |
 | 1:37 AM (seen) | [DevOps Engineer](https://app.dover.com/apply/evolute/af77c28a-7ca6-4abd-89f9-9fb431892c6a) | Evolute | San Francisco, CA (onsite) | 55 |  |
 
