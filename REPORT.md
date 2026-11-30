@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**131 jobs**, newest first. Updated Mon Nov 30, 12:37 PM CST from 15,436 company job boards and other sources.
+**130 jobs**, newest first. Updated Mon Nov 30, 12:53 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
+78 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,367 matching jobs that job sites and feeds listed this week, 2,037 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (18)](#monday-nov-30-18) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (20)](#wednesday-nov-25-20) · [Tue 24 (36)](#tuesday-nov-24-36) · [Mon 23 (17)](#monday-nov-23-17)
+Jump to: [Mon 30 (18)](#monday-nov-30-18) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (20)](#wednesday-nov-25-20) · [Tue 24 (36)](#tuesday-nov-24-36) · [Mon 23 (16)](#monday-nov-23-16)
 
 ## Monday, Nov 30 (18)
 
@@ -159,7 +157,7 @@ Jump to: [Mon 30 (18)](#monday-nov-30-18) · [Sun 29 (23)](#sunday-nov-29-23) ·
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (17)
+## Monday, Nov 23 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -179,7 +177,6 @@ Jump to: [Mon 30 (18)](#monday-nov-30-18) · [Sun 29 (23)](#sunday-nov-29-23) ·
 | 2:06 PM | [Technical Operations Engineer](https://jobs.ashbyhq.com/Profound/569a874c-c6a9-4d78-beb6-3f4818d24dd7) | Profound | San Francisco, California; London, Engl… (onsite) | 53 | 2+ yrs exp |
 | 1:54 PM | [DevOps Engineer - HFT](https://jobs.workable.com/view/bJHymHEJLM8BJ1cRwv49Dx/hybrid-devops-engineer---hft-in-new-york-at-trexquant-investment) | Trexquant Investment | New York, New York (hybrid) | 70 |  |
 | 12:55 PM | [Infrastructure Engineer III - Terraform, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794422) | JP Morgan Chase | Tampa, FL, United States | 60 | 3+ yrs exp; senior title |
-| 12:45 PM | [Research Infrastructure System Administrator](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017041495-research-infrastructure-system-administrator) | Harvard University | Boston, MA, United States (hybrid) | 80 | 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt (verif… |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (261)
 
