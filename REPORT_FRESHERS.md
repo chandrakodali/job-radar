@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**264 jobs**, newest first. Updated Mon Nov 30, 6:17 AM CST from 15,481 company job boards and other sources.
+**263 jobs**, newest first. Updated Mon Nov 30, 6:57 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (64)](#monday-nov-23-64)
+Coverage check: of 5,679 matching jobs that job sites and feeds listed this week, 661 (11%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (63)](#monday-nov-23-63)
 
 ## Monday, Nov 30 (3)
 
@@ -243,7 +245,7 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Leawood Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827651) | Macy's | Leawood, KS, United States | 75 | entry-level title |
 | 12:17 AM | [Network Administrator I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eed6fc90-b0ca-441b-8558-06030f35fc20&ccId=19000101_000003&jobId=9201052796263_7&lang=en_US) | Eed6Fc90 B0Ca 441B 8558 06030… | Las Vegas, NV | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 23 (64)
+## Monday, Nov 23 (63)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -310,9 +312,8 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 8:23 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000265829193/Junior-Java-Developer-ID101083) | Agileengine | Tallahassee, United States +22 more | 60 | entry-level title |
 | 7:49 AM | [Customer Support Analyst](https://job-boards.greenhouse.io/onetrust/jobs/8305898) | Onetrust | Atlanta, Georgia | 75 | 1+ yrs exp |
 | 7:14 AM | [Data Technician I - Park Design](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34469) | Ehxr Fa Us2 Oraclecloud Com | Atlanta, GA, United States | 85 | entry-level title; 1+ yrs exp |
-| 6:46 AM | [Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827090) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 63 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1076)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1080)
 
 <details><summary>Show</summary>
 
@@ -326,6 +327,10 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | date only | [Software Development Engineer, AWS Identity](https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [24279 - Junior Oracle Logistics Implementation Specialist](https://careers.quality-ai.com/job/Petach-_-Tikva-24279-Junior-Oracle-Logistics-Implementation-Specialist/61955344/) | Qualitest |  | 80 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
 | date only | [Robotics Application Engineer](https://arminstitute.applytojob.com/apply/qFx93daFpV/Robotics-Application-Engineer) | Advanced Robotics for Manufac… | Pittsburgh, PA | 45 | rules: 8+ yrs exp; needs: Must be a U.S. Citizen |
+| date only | [VIN Automation Engineer](https://jobs.nucor.com/job/St_-Joe-VIN-Automation-Engineer-IN-46785/1454292600/) | Nucor | St. Joe, IN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 6:33 AM | [Core Database Engineer](https://jobs.gem.com/questdb-com/am9icG9zdDqvRKv3y1nntMgsfTqBDytH) | Questdb Com | London, New York or Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 6:25 AM | [Tier 2 - Support Specialist - Remote (New York)](https://jobs.lever.co/jobgether/d58676bb-1f71-43ed-b425-af4bff397030) | Jobgether | New York, NY (remote) | 37 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 6:20 AM | [CMM Programmer - IGT](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120630) | Howmet Aerospace | Hampton, VA, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:55 AM (seen) | [Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/onEAAfwV) | Nutanix |  | 40 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | 5:33 AM | [Post Trade Support Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964966002) | Qube Research & Technologies | New York | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:29 AM | [QA Engineer – Automation](https://jobs.lever.co/jobgether/bb886dac-c6b1-42d6-9344-d180a37b568f) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -714,9 +719,5 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 8:37 AM | [Computer Programmer](https://job-boards.greenhouse.io/axle/jobs/5309279007) | Axle | Durham, NC | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:23 AM | [Data Analyst](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5028942101) | Veeam Software | Remote, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:13 AM | [Cloud Platform Engineer – Kubernetes / EKS & DevOps](https://jobs.ashbyhq.com/megazone/0be79b0c-ac1d-41e4-8277-8788c7cec6ad) | MegazoneCloud | United States- Remote (remote) | 47 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
-| 8:13 AM | [Customer & Technical Support Coordinator](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114407) | Arconic | Dallas, TX, United States; Springdale, … (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 8:05 AM | [SI (AI) Data Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4691723) | 8Eea3Ca6 4709 4F67 Af0F 88680… | USA (remote) | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 6:58 AM | [Ground Enterprise Resilience Tech Specialist](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5494339008) | Blue Sky Innovators | Chantilly, VA | 45 | rules: 10+ yrs exp; needs: TS/SCI clearance |
-| 6:38 AM | [Business Systems Engineer – People Systems & AI Automation](https://jobs.lever.co/sonarsource/679d6b33-33e0-4ed5-8fdf-1448a6ed2217) | Sonarsource | Austin, Texas (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
