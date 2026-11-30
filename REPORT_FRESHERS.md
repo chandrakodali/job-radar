@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**267 jobs**, newest first. Updated Mon Nov 30, 3:24 PM CST from 15,436 company job boards and other sources.
+**267 jobs**, newest first. Updated Mon Nov 30, 3:40 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 59 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,956 matching jobs that job sites and feeds listed this week, 731 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (43)](#monday-nov-30-43) · [Sun 29 (27)](#sunday-nov-29-27) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (18)](#monday-nov-23-18)
 
@@ -317,7 +315,7 @@ Jump to: [Mon 30 (43)](#monday-nov-30-43) · [Sun 29 (27)](#sunday-nov-29-27) ·
 | 3:47 PM | [Support Service Associate](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/198039) | Northwell Health | New York, New York, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:41 PM | [Associate Implementation Consultant](https://job-boards.greenhouse.io/hudl/jobs/8399856) | Hudl | Lincoln, NE, United States; Omaha, NE, … | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1163)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1132)
 
 <details><summary>Show</summary>
 
@@ -427,9 +425,9 @@ Jump to: [Mon 30 (43)](#monday-nov-30-43) · [Sun 29 (27)](#sunday-nov-29-27) ·
 | 11:03 AM | [Security Platform Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73946) | Ford Motor Company | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 AM | [Solutions Engineer](https://job-boards.greenhouse.io/unlimitedtechnology/jobs/5496445008) | Unlimited Technology | Remote East Coast Based (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Engineer (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030685EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| date only | [Software Engineering Technical Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030239EXTERNALENGLOBAL) | Cisco | Milpitas, California, United States of … | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [IT Analyst - Business Application Analyst - Level 1 or 2](https://careers.duke.edu/job/DURHAM-IT-Analyst-Business-Application-Analyst-Level-1-or-2-NC-27710/1454454400/) | Duke University | DURHAM, NC, United States | 75 | rules: entry-level title; 4+ yrs exp; likely H-1B cap-exempt (verify)… |
 | date only | [Systems Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319039306) | Appliedmaterials | Santa Clara, CA, US (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| date only | [Software Engineering Technical Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030239EXTERNALENGLOBAL) | Cisco | Milpitas, California, United States of … | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Leader, Software Engineering (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030224EXTERNALENGLOBAL) | Cisco | Seattle, Washington, United States of A… | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Solutions Engineer - Global Enterprise - Bentonville](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032311EXTERNALENGLOBAL) | Cisco | Bentonville, Arkansas, United States of… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Specialist QA Shop Floor](https://bms.eightfold.ai/careers/job/137484531380) | Bms | Denville, NJ, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
