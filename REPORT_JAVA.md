@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Mon Nov 30, 2:32 PM CST from 15,436 company job boards and other sources.
+**43 jobs**, newest first. Updated Mon Nov 30, 2:50 PM CST from 15,481 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 78 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,745 matching jobs that job sites and feeds listed this week, 2,892 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (8)](#monday-nov-30-8) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (2)](#monday-nov-23-2)
+Jump to: [Mon 30 (8)](#monday-nov-30-8) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (1)](#monday-nov-23-1)
 
 ## Monday, Nov 30 (8)
 
@@ -87,12 +85,11 @@ Jump to: [Mon 30 (8)](#monday-nov-30-8) · [Sun 29 (7)](#sunday-nov-29-7) · [Sa
 | 8:04 AM | [Cybersecurity Senior Software Engineer](https://mercadolibre.eightfold.ai/careers/job/43270645) | Mercadolibre | Antioquia,CO (hybrid) | 45 | senior title, years not stated; requires Java |
 | 7:14 AM | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | JP Morgan Chase | Newark, DE, United States | 75 | entry-level title |
 
-## Monday, Nov 23 (2)
+## Monday, Nov 23 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:44 PM | [Senior Software Engineer, Platform, Nashville](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351251) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
-| 2:33 PM | [Automation Testing Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805587) | JP Morgan Chase | New York, NY, United States | 45 | 3+ yrs exp; senior title; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (52)
 
