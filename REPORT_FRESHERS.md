@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**263 jobs**, newest first. Updated Mon Nov 30, 6:57 AM CST from 15,436 company job boards and other sources.
+**262 jobs**, newest first. Updated Mon Nov 30, 7:14 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-90 repeat listings (same company and title in another place or on another source) are merged into one row.
+88 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,679 matching jobs that job sites and feeds listed this week, 661 (11%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (63)](#monday-nov-23-63)
+Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (62)](#monday-nov-23-62)
 
 ## Monday, Nov 30 (3)
 
@@ -245,7 +243,7 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Leawood Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827651) | Macy's | Leawood, KS, United States | 75 | entry-level title |
 | 12:17 AM | [Network Administrator I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eed6fc90-b0ca-441b-8558-06030f35fc20&ccId=19000101_000003&jobId=9201052796263_7&lang=en_US) | Eed6Fc90 B0Ca 441B 8558 06030… | Las Vegas, NV | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 23 (63)
+## Monday, Nov 23 (62)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -311,7 +309,6 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 9:22 AM | [QA Optimization Engineer](https://jobs.smartrecruiters.com/AveryDennison/744000163250703-qa-optimization-engineer) | Avery Dennison | Painesville, OH, United States | 75 | 1+ yrs exp |
 | 8:23 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000265829193/Junior-Java-Developer-ID101083) | Agileengine | Tallahassee, United States +22 more | 60 | entry-level title |
 | 7:49 AM | [Customer Support Analyst](https://job-boards.greenhouse.io/onetrust/jobs/8305898) | Onetrust | Atlanta, Georgia | 75 | 1+ yrs exp |
-| 7:14 AM | [Data Technician I - Park Design](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/34469) | Ehxr Fa Us2 Oraclecloud Com | Atlanta, GA, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1080)
 
