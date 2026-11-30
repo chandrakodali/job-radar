@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**136 jobs**, newest first. Updated Mon Nov 30, 7:24 AM CST from 15,481 company job boards and other sources.
+**136 jobs**, newest first. Updated Mon Nov 30, 7:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 108 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,306 matching jobs that job sites and feeds listed this week, 2,018 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (35)](#monday-nov-23-35)
 
@@ -184,7 +186,7 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 8:18 AM | [DevOps Engineer III](https://jobs.workable.com/view/nMioQrBb8zjs1iFDkiQt3e/remote-devops-engineer-iii-in-austin-at-enable-dental) | Enable Dental | Austin, Texas (remote) (remote) | 52 | senior title, years not stated |
 | 7:45 AM | [Azure Data Engineer](https://spektrum-group.com/jobs?gh_jid=5044568101) | Spektrum | Remote (remote) | 57 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (256)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (259)
 
 <details><summary>Show</summary>
 
@@ -193,6 +195,8 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | date only | [Senior Infrastructure ME Purchasing Specialist](https://nvidia.eightfold.ai/careers/job/893399011579) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031449EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America | 55 | rules: 4+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [Production Engineer](https://element-ext-row.icims.com/jobs/21945/production-engineer/job) | Element Materials Technology |  | 45 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
+| date only | [Cleared Cloud Software Engineer](https://bestgateengineering.applytojob.com/apply/uCDmlDcNYL/Cleared-Cloud-Software-Engineer) | Bestgate Engineering | Columbia, MD | 45 | rules: 11+ yrs exp; needs: Active TS/SCI |
+| 11:00 PM | [Enterprise System Administrator I](https://careers-microtechnologies.icims.com/jobs/2150/enterprise-system-administrator-i/job) | MicroTech | Sumter, SC, United States | 55 | rules: entry-level title; 4+ yrs exp; needs: Secret Clearance |
 | 4:07 PM (seen) | [Sr System Engineer Configuration Management 2025CAL103](https://icesinc.catsone.com/careers/68764-General/jobs/16715711-Sr-System-Engineer--Configuration-Management-2025CAL103/) | Icesinc |  | 10 | rules: 12+ yrs exp; senior title; location unclear; needs: security c… |
 | 4:07 PM (seen) | [Configuration Management Analyst 2025ACA802](https://icesinc.catsone.com/careers/68764-General/jobs/16703092-Configuration-Management-Analyst-2025ACA802/) | Icesinc |  | 40 | rules: 2+ yrs exp; location unclear; needs: security clearance |
 | 4:07 PM (seen) | [Platform Security Engineer](https://app.dover.com/apply/aligment/d60bed01-e86e-4621-aaed-5ac1b337aaaf) | Aligment | International; San Francisco, CA (hybrid) | 35 | rules: 6+ yrs exp; asks for 6+ years of experience |
@@ -364,6 +368,7 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 4:09 AM | [Senior System Administrator](https://jobs.lever.co/jobgether/32467540-dd74-4a61-9f64-f0fd21148983) | Jobgether | US (remote) | 27 | rules: 13+ yrs exp; senior title; asks for 13+ years of experience |
 | 4:02 AM | [Senior DevOps Platform Engineer](https://jobs.lever.co/jobgether/a42f3cc5-f799-499c-9df6-1cda775f473f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:00 AM | [Sr. Web Platform Engineer (100% Remote)](https://jobs.dayforcehcm.com/en-US/clearcaptions/CANDIDATEPORTAL/jobs/10457) | Clearcaptions |  (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 2:52 AM | [Network Engineer with Devops - R01574307](https://jobs.lever.co/brillio-2/0285d9cf-9311-427c-a69f-61bf1b7e5d07) | Brillio | Palo Alto, California, United States (hybrid) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:10 AM | [Azure Cloud Engineer](https://jobs.lever.co/jobgether/f04ae17b-10f5-45f5-870d-ed5006d6d97e) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; needs: Public Trust clearance |
 | 1:55 AM | [Senior Hybrid Cloud Engineer](https://jobs.lever.co/jobgether/23c48c06-0186-4b77-8c40-3abdb70d7ec3) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:39 AM | [Senior DevOps Engineer, Infrastructure & Reliability](https://jobs.lever.co/jobgether/676cb49b-7d6f-4a5e-bd36-f6a8ce37fa03) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
