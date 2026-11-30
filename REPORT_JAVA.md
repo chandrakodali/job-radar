@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**43 jobs**, newest first. Updated Mon Nov 30, 1:27 PM CST from 15,436 company job boards and other sources.
+**43 jobs**, newest first. Updated Mon Nov 30, 1:45 PM CST from 15,481 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,703 matching jobs that job sites and feeds listed this week, 2,880 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (5)](#monday-nov-30-5) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (4)](#monday-nov-23-4)
 
@@ -93,7 +91,7 @@ Jump to: [Mon 30 (5)](#monday-nov-30-5) · [Sun 29 (7)](#sunday-nov-29-7) · [Sa
 | 2:32 PM | [Senior Software Engineer - Product Security](https://boards.greenhouse.io/faire/jobs/8959089002?gh_jid=8959089002) | Faire | San Francisco, CA | 40 | senior title, years not stated; requires Java |
 | 1:58 PM | [Senior Application Software Engineer- Oracle Health](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351196) | Oracle | United States | 40 | 4+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (51)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (49)
 
 <details><summary>Show</summary>
 
@@ -145,8 +143,6 @@ Jump to: [Mon 30 (5)](#monday-nov-30-5) · [Sun 29 (7)](#sunday-nov-29-7) · [Sa
 | date only | [Full Stack Java Developer - Credit Risk - Markets Technology AVP](https://citi.eightfold.ai/careers/job/859038921233) | Citi | Rutherford, NJ, US (hybrid) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Applications Development Sr Programmer Analyst](https://citi.eightfold.ai/careers/job/859038849447) | Citi | Irving, TX, US (hybrid) | 28 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 10:21 AM | [Senior Java Developer — Enterprise API Integrations](https://www.abclegal.com/job-openings/job?id=8214142003&gh_jid=8214142003) | Abclegalservices | US (Remote) (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/23985/senior-software-engineer/job) | Cotiviti | Remote, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 11:00 PM | [Backend Software Engineer](https://careers-steampunk.icims.com/jobs/9310/backend-software-engineer/job) | Steampunk | McLean, VA, United States (remote) | 32 | rules: 5+ yrs exp; E-Verify; requires Java; needs: Security Clearance |
 | 6:30 AM | [Middle Full-Stack Engineer (React, Java)](https://jobs.smartrecruiters.com/Miratech1/744000163093379-middle-full-stack-engineer-react-java-) | Miratech1 | New York, NY, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:10 AM | [Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000162772739--full-stack-java-engineer) | Miratech1 | Texas City, TX, United States +1 more (remote) | 27 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 6:50 PM | [Application Developer/Programmer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4386655) | Accora | Alexandria, VA, United States | 20 | rules: 8+ yrs exp; E-Verify; requires Java; needs: security clearance |
