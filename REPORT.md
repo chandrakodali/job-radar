@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Mon Nov 30, 2:29 PM CST from 15,481 company job boards and other sources.
+**133 jobs**, newest first. Updated Mon Nov 30, 2:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 81 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,396 matching jobs that job sites and feeds listed this week, 2,043 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (26)](#monday-nov-30-26) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (20)](#wednesday-nov-25-20) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (12)](#monday-nov-23-12)
 
@@ -187,9 +189,11 @@ Jump to: [Mon 30 (26)](#monday-nov-30-26) · [Sun 29 (23)](#sunday-nov-29-23) ·
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:48 PM | [Agentic Development Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698391) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:55 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201322979620_10&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA | 30 | rules: 8+ yrs exp; needs: Secret clearance |
 | 4:37 PM | [Cloud Engineer (GCP)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201324007567_5&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA +1 more | 45 | rules: 8+ yrs exp; needs: Secret clearance |
 | 3:55 PM | [Linux System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3717884) | E&M Technologies, Inc. | Chantilly, VA, United States | 60 | rules: 2+ yrs exp; needs: security clearance |
+| 2:30 PM | [Senior Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/beaconai/b3ff338b-f264-4624-a414-27730e0dc04b) | Beacon AI | San Carlos  - Hybrid | 50 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
 | 2:27 PM | [DevOps Engineer - Onsite - Baltimore, MD](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&ccId=19000101_000001&jobId=9201705353602_3&lang=en_US) | 4C9A1F1D Ff7A 41E9 9B4A Aecb5… | Falls Church, VA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:34 PM | [Senior Software Security Engineer - Linux Infrastructure Team](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4556) | Akamai Technologies | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:27 PM | [Early Career - Network Engineer (RAN Optimization)](https://ericsson.eightfold.ai/careers/job/563121777544820) | Ericsson | Plano, TX, US (hybrid) | 70 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; adj… |
@@ -216,6 +220,7 @@ Jump to: [Mon 30 (26)](#monday-nov-30-26) · [Sun 29 (23)](#sunday-nov-29-23) ·
 | date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o8I9Bfwk) | Visionist | Columbia, MD, United States; Laurel, MD… | 45 | rules: 6+ yrs exp; needs: security clearance |
 | date only | [Amazon Dedicated Cloud Engineer, AI/ML](https://www.amazon.jobs/en/jobs/10617048/amazon-dedicated-cloud-engineer-ai-ml) | Amazon Development Center U.S… | Arlington, Virginia, USA | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | date only | [Cloud Hardware Engineer - Interconnects, Annapurna Labs](https://www.amazon.jobs/en/jobs/10611154/cloud-hardware-engineer-interconnects-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Cupertino, California, USA | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| date only | [Senior Platform Engineer, AI Platform Security](https://nvidia.eightfold.ai/careers/job/893399032489) | Nvidia | Santa Clara, CA, US; Austin, TX, US; We… (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 10:19 AM | [Senior Site Reliability Engineer](https://jobs.smartrecruiters.com/AbbVie/3743990017129676-senior-site-reliability-engineer) | AbbVie | Houston, TX, United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:12 AM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164347456-window-system-administrator-emm-knox-admin-) | Syncreon Consulting | Plano, TX, United States | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; adjace… |
 | 10:08 AM | [Cloud Platform Engineer – Kubernetes / EKS & DevOps](https://jobs.lever.co/jobgether/ce8b1f9f-3c2e-443f-b0d3-ace933ca3f34) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -423,9 +428,6 @@ Jump to: [Mon 30 (26)](#monday-nov-30-26) · [Sun 29 (23)](#sunday-nov-29-23) ·
 | 5:06 PM | [Network Engineer 3](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005829) | Berkshire Hathaway Energy | Las Vegas, NV, United States (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:39 PM | [Senior Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/decagon/97f14fcf-d8ff-41b2-9108-d35ddd9f595e) | Decagon | San Francisco; New York City (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:59 PM | [Senior AI Platform Engineer](https://jobs.lever.co/15five/518f81ae-167b-4239-ba64-6bc9e91e6666) | 15Five | US, Remote (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 2:37 PM (seen) | [Network Engineer I](https://compasshealthnetwork.pinpointhq.com/en/postings/5f216c8a-bb94-4945-8931-965f665364a6) | Compasshealthnetwork | Any Compass Location (remote) | 37 | rules: entry-level title; 3+ yrs exp; adjacent title, little DevOps/c… |
-| 2:10 PM | [Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or …](https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006) | Accenture | St. Louis, MO | 75 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; nee… |
-| 2:08 PM | [Senior IT Network Engineer](https://job-boards.greenhouse.io/castelioncorporation/jobs/4519330009) | Castelion | Torrance, CA | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | date only | [Systems Development Engineer - Ground Infrastructure, Amazon Leo](https://www.amazon.jobs/en/jobs/10612137/systems-development-engineer-ground-infrastructure-amazon-leo) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 65 | rules: needs: must be a U.S. citizen |
 | date only | [Senior Delivery Consultant - Migrations, Cloud Platform and Migration…](https://www.amazon.jobs/en/jobs/10612162/senior-delivery-consultant-migrations-cloud-platform-and-migrations-aws-professional-services) | Amazon Web Services, Inc. | Jersey City, New Jersey, USA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Sr. Cloud FinOps Engineer (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028999EXTERNALENGLOBAL) | Cisco | Denver, Colorado, United States of Amer… | 40 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
