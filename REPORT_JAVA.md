@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Mon Nov 30, 3:27 PM CST from 15,436 company job boards and other sources.
+**45 jobs**, newest first. Updated Mon Nov 30, 3:43 PM CST from 15,481 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-72 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,761 matching jobs that job sites and feeds listed this week, 2,899 (60%) were already found on the employers' own boards; the rest are listed from those sources.
+60 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (1)](#monday-nov-23-1)
 
@@ -95,7 +93,7 @@ Jump to: [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [
 |---|---|---|---|---:|---|
 | 3:44 PM | [Senior Software Engineer, Platform, Nashville](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351251) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (52)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (51)
 
 <details><summary>Show</summary>
 
@@ -147,7 +145,6 @@ Jump to: [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [
 | 7:37 PM | [Senior Software Engineer, Endorsement](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/32576) | Chubb | Philadelphia, PA, United States; Jersey… | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 7:24 PM | [Software Engineer II](https://jobs.smartrecruiters.com/Dominos/744000163361790-software-engineer-ii) | Domino's | Ann Arbor, MI, United States | 25 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:55 AM | [Automation Software Engineer](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a) | Array Behavioral Care | Nationwide Remote (remote) | 15 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
-| date only | [Full Stack Java Developer - Credit Risk - Markets Technology AVP](https://citi.eightfold.ai/careers/job/859038921233) | Citi | Rutherford, NJ, US (hybrid) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Applications Development Sr Programmer Analyst](https://citi.eightfold.ai/careers/job/859038849447) | Citi | Irving, TX, US (hybrid) | 28 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 10:21 AM | [Senior Java Developer — Enterprise API Integrations](https://www.abclegal.com/job-openings/job?id=8214142003&gh_jid=8214142003) | Abclegalservices | US (Remote) (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:30 AM | [Middle Full-Stack Engineer (React, Java)](https://jobs.smartrecruiters.com/Miratech1/744000163093379-middle-full-stack-engineer-react-java-) | Miratech1 | New York, NY, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
