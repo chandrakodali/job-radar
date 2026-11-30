@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**277 jobs**, newest first. Updated Sun Nov 29, 10:01 PM CST from 15,481 company job boards and other sources.
+**277 jobs**, newest first. Updated Sun Nov 29, 10:54 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (17)](#sunday-nov-29-17) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+Coverage check: of 5,476 matching jobs that job sites and feeds listed this week, 651 (11%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (8)](#sunday-nov-22-8)
 
 ## Monday, Nov 30 (2)
 
@@ -15,7 +17,7 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (17)](#sunday-nov-29-17) · [
 | date only | [Trainee Associate Engineer (Equipment)](https://globalfoundries.eightfold.ai/careers/job/563980770478239) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear; repost |
 | date only | [Support Engineer](https://andglobal.bamboohr.com/careers/109) | Andglobal | Ulaanbaatar | 70 | 1+ yrs exp; location unclear |
 
-## Sunday, Nov 29 (17)
+## Sunday, Nov 29 (18)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -36,6 +38,7 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (17)](#sunday-nov-29-17) · [
 | 3:27 AM | [Seasonal Administrative Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828414) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Citrus Park](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828406) | Macy's | Tampa, FL, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Topanga](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828401) | Macy's | Canoga Park, CA, United States | 75 | entry-level title |
+| 3:12 AM | [Online Chat Support Specialist](https://jobs.workable.com/view/sdhNHUKu8HVeKyNBnZWFEj/hybrid-online-chat-support-specialist-in-washington-at-dln-consulting-group) | DLN Consulting Group | Washington, District of Columbia (hybrid) | 75 | entry level (from the text); staffing/consulting firm: verify it's re… |
 
 ## Saturday, Nov 28 (18)
 
@@ -316,7 +319,7 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (17)](#sunday-nov-29-17) · [
 | 2:00 AM | [PACE Medical Coder (Hybrid)](https://jobs.dayforcehcm.com/en-US/syhealth/CANDIDATEPORTAL/jobs/37396) | Syhealth | San Diego, CA, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6640) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 
-## Sunday, Nov 22 (9)
+## Sunday, Nov 22 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -328,9 +331,8 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (17)](#sunday-nov-29-17) · [
 | 11:00 PM | [Desktop Support Technician I](https://careers-emcorgroup.icims.com/jobs/56634/desktop-support-technician-i/job) | EMCOR Group | Mesa, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 11:00 PM | [AI Solutions Analyst (HYBRID TO WORCESTER MA)](https://jobs.dayforcehcm.com/en-US/thg/allcareers/jobs/49290) | Thg | Worcester, MA, US | 75 | 1+ yrs exp |
 | 11:00 PM | [Medical Coder](https://careers-fhp.icims.com/jobs/19526/medical-coder/job) | Foundation Health, LLC | Fairbanks, AK, United States | 73 | 1+ yrs exp; entry level (from the text) |
-| 10:20 PM (seen) | [System Testing & Data Analyst (37773) (30186)](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142615&lang=en) | State of Montana | Multiple Locations | 70 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1083)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1081)
 
 <details><summary>Show</summary>
 
