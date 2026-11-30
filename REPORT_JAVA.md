@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Mon Nov 30, 9:55 AM CST from 15,481 company job boards and other sources.
+**50 jobs**, newest first. Updated Mon Nov 30, 10:24 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (12)](#monday-nov-23-12)
+Coverage check: of 4,626 matching jobs that job sites and feeds listed this week, 2,849 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (3)
+Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (12)](#monday-nov-23-12)
+
+## Monday, Nov 30 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:01 PM | [Software Engineer II-Hybrid Role](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4400927) | Payarc LLC | Greenwich, CT, United States | 55 | 2+ yrs exp; requires Java |
+| 9:45 AM | [Software Engineer I](https://jobs.ashbyhq.com/opengov/3605bac9-3791-4778-a338-8d8beaa4a270) | OpenGov | US / Massachusetts / Boston (onsite) | 65 | entry-level title; requires Java |
 | 8:46 AM | [Senior Software Engineer Backend Java - Fraud Prevention](https://mercadolibre.eightfold.ai/careers/job/45823493) | Mercadolibre | CABA, CABA, AR (onsite) | 60 | senior title, years not stated |
 | 6:24 AM | [Full-Stack Engineer - Albany](https://jobs.ashbyhq.com/rocketsciencegg/35edbb83-22f4-4882-8849-5247babd772a) | Rocketsciencegg | Albany, NY | 50 | requires Java |
 
