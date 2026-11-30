@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Mon Nov 30, 5:23 PM CST from 15,481 company job boards and other sources.
+**134 jobs**, newest first. Updated Mon Nov 30, 5:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-75 repeat listings (same company and title in another place or on another source) are merged into one row.
+69 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (30)](#monday-nov-30-30) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (10)](#monday-nov-23-10)
+Coverage check: of 3,438 matching jobs that job sites and feeds listed this week, 2,051 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (30)
+Jump to: [Mon 30 (31)](#monday-nov-30-31) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (10)](#monday-nov-23-10)
+
+## Monday, Nov 30 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:19 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697884) | Entech Computer Services LLC | Fort Lauderdale, FL, United States | 55 | E-Verify |
+| 5:12 PM | [Sr Software Engineer – Graph AI Platform Engineering / Onsite](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27603) | Photon | United States | 55 | senior title, years not stated |
 | 3:29 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345839) | Oracle | Nashville, TN, United States +2 more | 50 | senior title, years not stated; repost |
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp |
 | 2:03 PM | [Cloud Security Engineer (Remote) - Northeast region](https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004) | GuidePoint Security | Remote (remote) | 57 | 3+ yrs exp |
@@ -181,7 +184,7 @@ Jump to: [Mon 30 (30)](#monday-nov-30-30) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 6:53 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202083655758_39&lang=en_US) | B156E713 5801 4C36 Bb62 A62F3… | Cincinnati, OH | 45 | no future H-1B sponsorship |
 | 5:43 PM | [Robotics Deployment Engineer](https://jobs.ashbyhq.com/1x/93ffa012-5a89-4335-9231-77e96e18adfa) | 1X | San Carlos, CA (onsite) | 65 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (278)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
 
 <details><summary>Show</summary>
 
@@ -191,6 +194,8 @@ Jump to: [Mon 30 (30)](#monday-nov-30-30) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 8:50 PM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698409) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:48 PM | [Agentic Development Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698391) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:46 PM | [IT Cloud and Security Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fdec5e01-7972-4ed7-916b-39eacf46093c&ccId=19000101_000001&jobId=9200921322742_1&lang=en_US) | Fdec5E01 7972 4Ed7 916B 39Eac… | Maple Grove, MN; San Jose, California | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
+| 5:29 PM | [Senior Software Development Engineer, Production Engineering - Tech O…](https://jobs.apple.com/en-us/details/200697132/senior-software-development-engineer-production-engineering-tech-ops) | Apple | United States of America | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
+| 5:20 PM | [Senior DevSecOps Engineer - DLA DeVSecOps](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699130) | B0291521 07E0 416D A243 75569… | USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
 | 4:57 PM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc) | Glimpse | NYC HQ (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:55 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201322979620_10&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA | 30 | rules: 8+ yrs exp; needs: Secret clearance |
 | 4:37 PM | [Cloud Engineer (GCP)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201324007567_5&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA +1 more | 45 | rules: 8+ yrs exp; needs: Secret clearance |
