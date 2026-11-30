@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**277 jobs**, newest first. Updated Sun Nov 29, 10:54 PM CST from 15,436 company job boards and other sources.
+**269 jobs**, newest first. Updated Sun Nov 29, 11:12 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-90 repeat listings (same company and title in another place or on another source) are merged into one row.
+89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,476 matching jobs that job sites and feeds listed this week, 651 (11%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (8)](#sunday-nov-22-8)
+Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (17)](#friday-nov-27-17) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70)
 
 ## Monday, Nov 30 (2)
 
@@ -179,7 +177,7 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 11:22 PM | [Customer Support Associate](https://jobs.ashbyhq.com/padlet/924617b0-fdcc-4bf0-bbb5-a728ad1a78f6) | Padlet | San Francisco | 75 | entry-level title |
 | 11:00 PM | [Associate Perioperative Support Technician - Operating Room](https://careers-dartmouth-hitchcock.icims.com/jobs/43332/associate-perioperative-support-technician---operating-room/job) | Dartmouth Health | Lebanon, NH, United States | 75 | entry-level title; repost |
 | 11:00 PM | [Underwriting Data Analyst](https://careers-mercuryinsurance.icims.com/jobs/7882/underwriting-data-analyst/job) | Mercury Insurance | Remote, United States | 75 | 1+ yrs exp |
-| 11:00 PM | [Operations Support Associate- Tracker](https://careers-casella.icims.com/jobs/13403/operations-support-associate--tracker/job) | Casella Waste Systems, Inc. | Quakertown, PA, United States +1 more | 63 | entry-level title |
+| 11:00 PM | [Operations Support Associate- Tracker](https://careers-casella.icims.com/jobs/13403/operations-support-associate--tracker/job) | Casella Waste Systems, Inc. | Quakertown, PA, United States | 63 | entry-level title |
 | 8:30 PM | [Junior Engineer (Transportation) (5201) - Citywide (Eligible List ID …](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017080086-junior-engineer-transportation-5201-citywide-eligible-list-id-c00500-) | City and County of San Franci… | San Francisco, CA, United States | 85 | entry-level title; 1+ yrs exp |
 | 8:24 PM | [Technical Support Analyst - Tier I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53abd855-df3a-4397-96fc-7f8c12a795de&ccId=19000101_000001&jobId=9201465910191_56&lang=en_US) | 53Abd855 Df3A 4397 96Fc 7F8C1… | Nashville, TN | 75 | entry-level title |
 | 8:15 PM | [Software Engineer, Backend](https://jobs.ashbyhq.com/base-power/23bc4e94-d63c-4933-926b-edcb69138410) | Base Power | Austin, TX (onsite) | 80 | 1+ yrs exp |
@@ -318,19 +316,6 @@ Jump to: [Mon 30 (2)](#monday-nov-30-2) · [Sun 29 (18)](#sunday-nov-29-18) · [
 | 3:24 AM | [Seasonal Fulfillment Nighttime Picking Support Associate, Part Time -…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827417) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 63 | entry-level title |
 | 2:00 AM | [PACE Medical Coder (Hybrid)](https://jobs.dayforcehcm.com/en-US/syhealth/CANDIDATEPORTAL/jobs/37396) | Syhealth | San Diego, CA, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6640) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
-
-## Sunday, Nov 22 (8)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Design Tech I - Truss/Panel Engineering](https://jobs.dayforcehcm.com/en-US/builders/candidateportal/jobs/238444) | Builders | Plant City, FL, US; Lakeland, FL, US; P… | 75 | 1+ yrs exp |
-| 11:00 PM | [Data Scientist 1](https://us-erac.icims.com/jobs/595973/data-scientist-1/job) | Enterprise Holdings | St. Louis, MO, United States | 85 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [Data Scientist I - AI/ML](https://careers-cotiviti.icims.com/jobs/24250/data-scientist-i---ai-ml/job) | Cotiviti | Remote, United States | 85 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [GIS Specialist – Entry Level](https://careers-lhbcorp.icims.com/jobs/2012/gis-specialist-%e2%80%93-entry-level/job) | LHB | Duluth, MN, United States | 70 | entry-level title; no future H-1B sponsorship |
-| 11:00 PM | [Automation Specialist I](https://careers-primecontrols.icims.com/jobs/2530/automation-specialist-i/job) | Prime Controls | Schertz, TX, United States | 80 | entry-level title; E-Verify |
-| 11:00 PM | [Desktop Support Technician I](https://careers-emcorgroup.icims.com/jobs/56634/desktop-support-technician-i/job) | EMCOR Group | Mesa, AZ, United States | 85 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [AI Solutions Analyst (HYBRID TO WORCESTER MA)](https://jobs.dayforcehcm.com/en-US/thg/allcareers/jobs/49290) | Thg | Worcester, MA, US | 75 | 1+ yrs exp |
-| 11:00 PM | [Medical Coder](https://careers-fhp.icims.com/jobs/19526/medical-coder/job) | Foundation Health, LLC | Fairbanks, AK, United States | 73 | 1+ yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1081)
 
