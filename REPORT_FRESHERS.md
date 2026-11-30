@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**253 jobs**, newest first. Updated Mon Nov 30, 11:29 AM CST from 15,436 company job boards and other sources.
+**251 jobs**, newest first. Updated Mon Nov 30, 11:54 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 58 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,868 matching jobs that job sites and feeds listed this week, 724 (12%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (21)](#monday-nov-30-21) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (32)](#monday-nov-23-32)
+Jump to: [Mon 30 (21)](#monday-nov-30-21) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (30)](#monday-nov-23-30)
 
 ## Monday, Nov 30 (21)
 
@@ -266,7 +264,7 @@ Jump to: [Mon 30 (21)](#monday-nov-30-21) · [Sun 29 (21)](#sunday-nov-29-21) ·
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Leawood Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827651) | Macy's | Leawood, KS, United States | 75 | entry-level title |
 | 12:17 AM | [Network Administrator I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eed6fc90-b0ca-441b-8558-06030f35fc20&ccId=19000101_000003&jobId=9201052796263_7&lang=en_US) | Eed6Fc90 B0Ca 441B 8558 06030… | Las Vegas, NV | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 23 (32)
+## Monday, Nov 23 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -300,8 +298,6 @@ Jump to: [Mon 30 (21)](#monday-nov-30-21) · [Sun 29 (21)](#sunday-nov-29-21) ·
 | 11:59 AM | [Associate Technical Program Analyst](https://job-boards.greenhouse.io/koddi/jobs/8944835002) | Koddi | Fort Worth, Texas | 85 | entry-level title; 0-2 yrs exp |
 | 11:59 AM | [Associate Security Engineer](https://job-boards.greenhouse.io/koddi/jobs/8944767002) | Koddi | Fort Worth, Texas | 75 | entry-level title |
 | 11:58 AM | [Associate Platform Engineer](https://job-boards.greenhouse.io/koddi/jobs/8944760002) | Koddi | Fort Worth, Texas | 75 | entry-level title |
-| 11:44 AM | [Repair & Overhaul Test Engineer](https://jobs.lever.co/acronaviation/92b97c92-2b2d-480a-b882-d4c59fdb4291) | Acron Aviation | Grand Rapids, MI (onsite) | 80 | entry level (from the text) |
-| 11:30 AM | [Junior Manual QA Tester](https://jobs.workable.com/view/mkBWuGC6gjSzogSMKnNWNY/remote-junior-manual-qa-tester-in-san-diego-at-ace-it-careers) | Ace IT Careers | San Diego, California (remote) (remote) | 72 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1097)
 
