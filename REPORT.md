@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**135 jobs**, newest first. Updated Mon Nov 30, 9:37 AM CST from 15,436 company job boards and other sources.
+**134 jobs**, newest first. Updated Mon Nov 30, 9:53 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 108 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,322 matching jobs that job sites and feeds listed this week, 2,026 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (6)](#monday-nov-30-6) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (31)](#monday-nov-23-31)
+Jump to: [Mon 30 (6)](#monday-nov-30-6) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (30)](#monday-nov-23-30)
 
 ## Monday, Nov 30 (6)
 
@@ -149,7 +147,7 @@ Jump to: [Mon 30 (6)](#monday-nov-30-6) · [Sun 29 (22)](#sunday-nov-29-22) · [
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (31)
+## Monday, Nov 23 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -183,9 +181,8 @@ Jump to: [Mon 30 (6)](#monday-nov-30-6) · [Sun 29 (22)](#sunday-nov-29-22) · [
 | date only | [DevOps Engineer - HFT](https://apply.workable.com/trexquant/j/4035FBAEA0/) | Trexquant | Stamford, Connecticut, United States +1… | 75 | 2+ yrs exp |
 | date only | [CPU Server Physical Design Methodology, Infrastructure and Automation…](https://qualcomm.eightfold.ai/careers/job/446721378248) | Qualcomm | Santa Clara, CA, US (onsite) | 53 | 4+ yrs exp |
 | 10:37 AM (seen) | [MLOps Engineer ID72409](https://agileengine.zohorecruit.com/jobs/Careers/248544000265817881/MLOps-Engineer-ID72409) | Agileengine | Baltimore, United States +22 more | 50 | repost |
-| 9:45 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/coder/aa238958-2bdc-4d05-b174-fb33a8f764b4) | Coder | United States (remote) | 57 | 4+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (262)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (261)
 
 <details><summary>Show</summary>
 
@@ -427,9 +424,8 @@ Jump to: [Mon 30 (6)](#monday-nov-30-6) · [Sun 29 (22)](#sunday-nov-29-22) · [
 | 10:07 AM | [Senior Developer Platform Engineer, Digital Operations](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4516099009) | Betatechnologiesinc | South Burlington, Vermont, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; asks for 5+ years of exper… |
 | 10:02 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351067) | Oracle | Nashville, TN, United States | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:41 AM | [Senior Infrastructure Engineer](https://ebhu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/6964) | Cetera Financial Group | Dallas, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 9:34 AM | [Sr. Application Security Engineer / Ethical Hacker](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627722) | Sherwin-Williams | Cleveland, OH, United States | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 9:19 AM | [IT Infrastructure Managers](https://jobs.workable.com/view/pNHWPoogf7jendvnnomkwq/remote-it-infrastructure-managers-in-united-states-at-weekday-ai) | Weekday AI | Remote, US (remote) | 35 | rules: adjacent title, little DevOps/cloud work in the text |
-| 9:06 AM | [Linux Server Admin for Patching and Vulverability Management](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22896) | Southern Company | Atlanta, GA, United States; Birmingham,… | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
+| 9:06 AM | [Linux Server Admin for Patching and Vulverability Management](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22896) | Emje Fa Us6 Oraclecloud Com | Atlanta, GA, United States; Birmingham,… | 13 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 8:26 AM | [Senior Linux Engineer](https://jobs.workable.com/view/cfKRhg8zJukFuYpEDepC9i/senior-linux-engineer-in-bethesda-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Bethesda, Maryland (onsite) | 45 | rules: senior title, years not stated; needs: security clearance |
 | 12:00 AM | [DevOps Engineer Sr](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/104985) | Mydayforce | US | 55 | rules: senior title, years not stated; needs: security clearance |
 | 11:00 PM | [Radio Frequency (RF) Network Systems Engineer](https://careers-simventions.icims.com/jobs/1733/radio-frequency-%28rf%29-network-systems-engineer/job) | SimVentions | Fredericksburg, VA, United States | 30 | rules: 6+ yrs exp; needs: Secret Clearance |
