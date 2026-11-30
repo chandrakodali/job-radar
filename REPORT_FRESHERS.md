@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**272 jobs**, newest first. Updated Sun Nov 29, 6:14 PM CST from 15,481 company job boards and other sources.
+**273 jobs**, newest first. Updated Sun Nov 29, 6:53 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 29 (13)](#sunday-nov-29-13) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+Coverage check: of 5,375 matching jobs that job sites and feeds listed this week, 645 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Sunday, Nov 29 (13)
+Jump to: [Sun 29 (14)](#sunday-nov-29-14) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+
+## Sunday, Nov 29 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:49 PM | [GTM Data Analytics Engineer](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) | Together AI | San Francisco | 75 | 1+ yrs exp |
 | 4:56 PM (seen) | [Facility Solutions Associate](https://app.dover.com/apply/cybexhires/e9c39d99-33e2-40bd-a4c1-e162f36e6a18) | Cybexhires | Washington, DC (onsite) | 75 | entry-level title; 1+ yrs exp |
 | 4:56 PM (seen) | [Data Specialist I](https://ats.rippling.com/dealeron/jobs/2603f0c6-3964-4a78-987b-12f592c56506) | Dealeron | Remote (United States) (remote) | 57 | entry-level title |
 | 4:56 PM (seen) | [Data Science Associate / Involved Media / NYC](https://ats.rippling.com/ams/jobs/26e20c0b-d1ba-4a4e-8a04-707855517f49) | Ams | Manhattan, NY (hybrid) | 65 | entry-level title |
@@ -320,7 +323,7 @@ Jump to: [Sun 29 (13)](#sunday-nov-29-13) · [Sat 28 (18)](#saturday-nov-28-18) 
 | 11:00 PM | [Medical Coder](https://careers-fhp.icims.com/jobs/19526/medical-coder/job) | Foundation Health, LLC | Fairbanks, AK, United States | 73 | 1+ yrs exp; entry level (from the text) |
 | 10:20 PM (seen) | [System Testing & Data Analyst (37773) (30186)](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142615&lang=en) | State of Montana | Multiple Locations | 70 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1086)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1084)
 
 <details><summary>Show</summary>
 
