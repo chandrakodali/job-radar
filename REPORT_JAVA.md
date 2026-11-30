@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Mon Nov 30, 9:23 AM CST from 15,436 company job boards and other sources.
+**49 jobs**, newest first. Updated Mon Nov 30, 9:39 AM CST from 15,481 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-106 repeat listings (same company and title in another place or on another source) are merged into one row.
+84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,609 matching jobs that job sites and feeds listed this week, 2,840 (61%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (13)](#monday-nov-23-13)
+Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (12)](#monday-nov-23-12)
 
 ## Monday, Nov 30 (3)
 
@@ -82,7 +80,7 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (7)](#sunday-nov-29-7) · [Sa
 | 8:04 AM | [Cybersecurity Senior Software Engineer](https://mercadolibre.eightfold.ai/careers/job/43270645) | Mercadolibre | Antioquia,CO (hybrid) | 45 | senior title, years not stated; requires Java |
 | 7:14 AM | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | JP Morgan Chase | Newark, DE, United States | 75 | entry-level title |
 
-## Monday, Nov 23 (13)
+## Monday, Nov 23 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -98,9 +96,8 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (7)](#sunday-nov-29-7) · [Sa
 | date only | [Software Development Engineer, AWS Vulnerability Management (AVM)](https://www.amazon.jobs/en/jobs/10612037/software-development-engineer-aws-vulnerability-management-avm) | Amazon.com Services LLC | Austin, Texas, USA | 45 | 3+ yrs exp; requires Java |
 | date only | [Senior Software Engineer Technical Remediation & Enablement](https://citi.eightfold.ai/careers/job/859038683030) | Citi | Mississauga, ON, CA (hybrid) | 50 | 4+ yrs exp; senior title; requires Java |
 | date only | [Full Stack Java Developer - Credit Risk - Markets Technology](https://citi.eightfold.ai/careers/job/859038920787) | Citi | Rutherford, NJ, US (hybrid) | 80 | 2+ yrs exp |
-| 9:29 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000265833198/Junior-Java-Developer-ID101083) | Agileengine | San Francisco, United States +22 more | 60 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (52)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (51)
 
 <details><summary>Show</summary>
 
@@ -152,7 +149,6 @@ Jump to: [Mon 30 (3)](#monday-nov-30-3) · [Sun 29 (7)](#sunday-nov-29-7) · [Sa
 | 10:02 AM | [Senior Software Engineer, Platform](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351064) | Oracle | Nashville, TN, United States | 25 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 10:02 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351067) | Oracle | Nashville, TN, United States | 25 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 9:42 AM | [Senior Software Engineer - Java Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303432) | Uber | Sunnyvale, CA, United States; New York … | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 9:29 AM (seen) | [Software Engineer SWE Level 1](https://careers.bitwise.tech/careers/101033-General/jobs/16875830-Software-Engineer-SWE-Level-1/) | Bitwise |  | 20 | rules: entry-level title; 7+ yrs exp; location unclear; requires Java… |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/23985/senior-software-engineer/job) | Cotiviti | Remote, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Backend Software Engineer](https://careers-steampunk.icims.com/jobs/9310/backend-software-engineer/job) | Steampunk | McLean, VA, United States (remote) | 32 | rules: 5+ yrs exp; E-Verify; requires Java; needs: Security Clearance |
 | 6:30 AM | [Middle Full-Stack Engineer (React, Java)](https://jobs.smartrecruiters.com/Miratech1/744000163093379-middle-full-stack-engineer-react-java-) | Miratech1 | New York, NY, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
