@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Mon Nov 30, 1:37 PM CST from 15,436 company job boards and other sources.
+**132 jobs**, newest first. Updated Mon Nov 30, 2:01 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,386 matching jobs that job sites and feeds listed this week, 2,041 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (23)](#monday-nov-30-23) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (20)](#wednesday-nov-25-20) · [Tue 24 (35)](#tuesday-nov-24-35) · [Mon 23 (15)](#monday-nov-23-15)
+Jump to: [Mon 30 (23)](#monday-nov-30-23) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (20)](#wednesday-nov-25-20) · [Tue 24 (35)](#tuesday-nov-24-35) · [Mon 23 (14)](#monday-nov-23-14)
 
 ## Monday, Nov 30 (23)
 
@@ -163,7 +161,7 @@ Jump to: [Mon 30 (23)](#monday-nov-30-23) · [Sun 29 (23)](#sunday-nov-29-23) ·
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (15)
+## Monday, Nov 23 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -181,9 +179,8 @@ Jump to: [Mon 30 (23)](#monday-nov-30-23) · [Sun 29 (23)](#sunday-nov-29-23) ·
 | 3:30 PM | [Hardware Reliability Engineer - Remote - Personalized AI Compute HW S…](https://jobs.gem.com/blazetalent/am9icG9zdDosA2HthkYUnzJwiMki35CA) | Blazetalent | Remote (remote) | 42 | staffing/consulting firm: verify it's real |
 | 2:08 PM | [Assoc. Cloud FinOps - Microsoft Specialist](https://job-boards.greenhouse.io/trace3/jobs/8412136) | Trace3 | Remote (remote) | 72 | 1+ yrs exp |
 | 2:06 PM | [Technical Operations Engineer](https://jobs.ashbyhq.com/Profound/569a874c-c6a9-4d78-beb6-3f4818d24dd7) | Profound | San Francisco, California; London, Engl… (onsite) | 53 | 2+ yrs exp |
-| 1:54 PM | [DevOps Engineer - HFT](https://jobs.workable.com/view/bJHymHEJLM8BJ1cRwv49Dx/hybrid-devops-engineer---hft-in-new-york-at-trexquant-investment) | Trexquant Investment | New York, New York (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (265)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (263)
 
 <details><summary>Show</summary>
 
@@ -422,8 +419,6 @@ Jump to: [Mon 30 (23)](#monday-nov-30-23) · [Sun 29 (23)](#sunday-nov-29-23) ·
 | 2:37 PM (seen) | [Network Engineer I](https://compasshealthnetwork.pinpointhq.com/en/postings/5f216c8a-bb94-4945-8931-965f665364a6) | Compasshealthnetwork | Any Compass Location (remote) | 37 | rules: entry-level title; 3+ yrs exp; adjacent title, little DevOps/c… |
 | 2:10 PM | [Junior Cloud Administrator/Systems Engineer St. Louis, MO (Onsite or …](https://boards.greenhouse.io/accenturefederalservices/jobs/4731758006?gh_jid=4731758006) | Accenture | St. Louis, MO | 75 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; nee… |
 | 2:08 PM | [Senior IT Network Engineer](https://job-boards.greenhouse.io/castelioncorporation/jobs/4519330009) | Castelion | Torrance, CA | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
-| 1:25 PM | [Cloud Infrastructure Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4731751006?gh_jid=4731751006) | Accenture | Arlington, VA | 35 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: Secret clearance |
-| date only | [SR DIR Enterprise Infrastructure Engineering](https://internaljobs.centurylink.com/job/Remote-SR-DIR-Enterprise-Infrastructure-Engineering/1453125700/) | CenturyLink | Remote, United States | 45 | rules: 15+ yrs exp; senior title; needs: Must be a U.S. Citizen |
 | date only | [Cloud Hardware Development Engineer, AWS Networking Interconnects Team](https://www.amazon.jobs/en/jobs/10612057/cloud-hardware-development-engineer-aws-networking-interconnects-team) | Amazon Data Services, Inc. | Cupertino, California, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior AI Development Platform Engineer](https://morganstanley.eightfold.ai/careers/job/549801310855) | Morganstanley | Alpharetta, GA, US (onsite) | 50 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | date only | [Systems Development Engineer - Ground Infrastructure, Amazon Leo](https://www.amazon.jobs/en/jobs/10612137/systems-development-engineer-ground-infrastructure-amazon-leo) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 65 | rules: needs: must be a U.S. citizen |
