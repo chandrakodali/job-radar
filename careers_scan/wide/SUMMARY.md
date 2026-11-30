@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-11-29.
+Updated 2026-11-30.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
 
@@ -8,41 +8,41 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 
 ## By tier
 
-- 1: 21943
-- 2: 108506
-- 3: 304804
-- 4: 94657
-- 5: 32403
-- 9: 92981
+- 1: 21869
+- 2: 108572
+- 3: 305038
+- 4: 94680
+- 5: 32424
+- 9: 92711
 
 ## By category
 
-- unknown: 92981
-- ats: 44257
+- unknown: 92711
+- ats: 44270
 - blocked: 2799
-- careers_page_unclear: 283525
-- doc: 1295
-- email: 53879
-- external_board: 7300
-- form: 75275
+- careers_page_unclear: 283735
+- doc: 1294
+- email: 53868
+- external_board: 7306
+- form: 75279
 - js_only: 462
-- no_careers_page: 43100
-- no_openings: 21279
-- robots_disallowed: 8351
-- unreachable: 20791
+- no_careers_page: 43104
+- no_openings: 21303
+- robots_disallowed: 8358
+- unreachable: 20805
 
 ## By us
 
-- unknown: 92981
-- non_us: 37203
-- unknown: 291735
-- us: 233375
+- unknown: 92711
+- non_us: 37218
+- unknown: 291870
+- us: 233495
 
 ## By via
 
-- unknown: 92981
-- archive: 43901
-- live: 518412
+- unknown: 92711
+- archive: 43910
+- live: 518673
 
 ## Tier 1 sites
 
@@ -80,6 +80,7 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
+- & Opportunities in Germany (holzerscientific.com)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
 - & Technical Education (stmaryk12.net)
@@ -88,7 +89,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - '58 Foundations & Waterproofing (58foundations.com)
 - (1SS&C) (1sourcesecurity.com)
 - (973) 763-6611 (uniontool-mold.com)
-- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
 - . (mcmastermse.com)
@@ -121,6 +121,7 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 123AceTheTest (123acethetest.com)
 - 12nets Inc (12nets.com)
 - 14K Business Solutions (14kbsol.com)
+- 151 Kitchen / Bar (151elmhurst.com)
 - 16th Street Baptist Church (16thstreetbaptist.org)
 - 1800Esupply (1800esupply.com)
 - 1903 Design Studio (1903designstudio.com)
@@ -243,6 +244,5 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 5 Stones (weare5stones.com)
 - 5 Values (weare5values.com)
 - 504ENSICS Labs (504ensics.com)
-- 594 on the Precision Federal Bench (precisionfederal.com)
 - 5Brand - Dijitalde Markalaşmanın Gücü (5brand.co)
 - 5Exceptions (5exceptions.com)
