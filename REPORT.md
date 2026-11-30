@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**134 jobs**, newest first. Updated Mon Nov 30, 4:37 PM CST from 15,436 company job boards and other sources.
+**133 jobs**, newest first. Updated Mon Nov 30, 4:56 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 75 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,428 matching jobs that job sites and feeds listed this week, 2,049 (59%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (30)](#monday-nov-30-30) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (11)](#monday-nov-23-11)
+Jump to: [Mon 30 (30)](#monday-nov-30-30) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (10)](#monday-nov-23-10)
 
 ## Monday, Nov 30 (30)
 
@@ -168,7 +166,7 @@ Jump to: [Mon 30 (30)](#monday-nov-30-30) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (11)
+## Monday, Nov 23 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -182,7 +180,6 @@ Jump to: [Mon 30 (30)](#monday-nov-30-30) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 8:00 PM | [Production Engineer, Infrastructure](https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383) | Mercor | San Francisco (onsite) | 65 | 4+ yrs exp |
 | 6:53 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202083655758_39&lang=en_US) | B156E713 5801 4C36 Bb62 A62F3… | Cincinnati, OH | 45 | no future H-1B sponsorship |
 | 5:43 PM | [Robotics Deployment Engineer](https://jobs.ashbyhq.com/1x/93ffa012-5a89-4335-9231-77e96e18adfa) | 1X | San Carlos, CA (onsite) | 65 | 2+ yrs exp |
-| 4:42 PM | [Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72) | Decagon | San Francisco; New York City (onsite) | 65 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (279)
 
