@@ -1,14 +1,22 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**273 jobs**, newest first. Updated Sun Nov 29, 7:11 PM CST from 15,481 company job boards and other sources.
+**275 jobs**, newest first. Updated Sun Nov 29, 7:54 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 29 (14)](#sunday-nov-29-14) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+Coverage check: of 5,375 matching jobs that job sites and feeds listed this week, 645 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Sunday, Nov 29 (14)
+Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (15)](#sunday-nov-29-15) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
+
+## Monday, Nov 30 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Support Engineer](https://andglobal.bamboohr.com/careers/109) | Andglobal | Ulaanbaatar | 70 | 1+ yrs exp; location unclear |
+
+## Sunday, Nov 29 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -21,6 +29,7 @@ Jump to: [Sun 29 (14)](#sunday-nov-29-14) · [Sat 28 (18)](#saturday-nov-28-18) 
 | 4:56 PM (seen) | [software Engineer](https://app.dover.com/apply/aark/c470ccbf-7631-412a-a383-cfc216cb845e) | Aark | Raleigh, NC (onsite) | 60 | 1+ yrs exp; no future H-1B sponsorship |
 | 4:56 PM (seen) | [CPython Developer in Residence](https://pythonsoftwarefoundation.applytojob.com/apply/or9un7DlwI/CPython-Developer-In-Residence) | Pythonsoftwarefoundation | Beaverton, OR | 60 | 1+ yrs exp |
 | 4:56 PM (seen) | [Software Engineer](https://app.dover.com/apply/getcrate/b2a2069c-98d3-44f6-b961-babb76601f19) | Getcrate | United States; San Francisco, CA (hybrid) | 65 | entry level (from the text); repost |
+| date only | [New College Grad - Product Applications Engineer](https://micron.eightfold.ai/careers/job/45684871) | Micron | Boise, ID, US; San Jose, CA, US (onsite) | 83 | entry-level title; 0-2 yrs exp |
 | 3:28 AM | [Seasonal Administrative Support Associate, Part Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828532) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States +3 more | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Administrative Support Team Associate, King of Prussia - The Court - …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828434) | Macy's | King of Prussia, PA, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Seasonal Administrative Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828414) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 85 | entry-level title; 1+ yrs exp |
@@ -321,12 +330,13 @@ Jump to: [Sun 29 (14)](#sunday-nov-29-14) · [Sat 28 (18)](#saturday-nov-28-18) 
 | 11:00 PM | [Medical Coder](https://careers-fhp.icims.com/jobs/19526/medical-coder/job) | Foundation Health, LLC | Fairbanks, AK, United States | 73 | 1+ yrs exp; entry level (from the text) |
 | 10:20 PM (seen) | [System Testing & Data Analyst (37773) (30186)](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142615&lang=en) | State of Montana | Multiple Locations | 70 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1084)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1085)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Engineer, NIC firmware](https://nvidia.eightfold.ai/careers/job/893399011581) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:50 PM | [Experienced iOS Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491344) | CU*Answers | Grand Rapids, MI, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:50 PM | [RPGLE Programmer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690196) | CU*Answers | Grand Rapids, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:58 PM (seen) | [Founding Engineer - Machine Learning](https://app.dover.com/apply/deccanai/f006d586-d860-40ea-a436-d7700945fd60) | Deccanai | Mountain View, CA (onsite) | 50 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -414,6 +424,7 @@ Jump to: [Sun 29 (14)](#sunday-nov-29-14) · [Sat 28 (18)](#saturday-nov-28-18) 
 | date only | [Algorithm Developer](https://appliedmaterials.eightfold.ai/careers/job/790319018596) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Founding Support Engineer](https://apply.workable.com/talentpluto/j/37313B5A21/) | Talentpluto | United States (remote) | 37 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | date only | [Mid-Level Software Engineer](https://apply.workable.com/talentpluto/j/8D16F1E9A7/) | Talentpluto | New York, New York, United States | 70 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| date only | [System Test Engineer](https://nvidia.eightfold.ai/careers/job/893399011587) | Nvidia | Santa Clara, CA, US (onsite) | 43 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:00 AM | [Implementation Specialist I (Must have Utility background)](https://jobs.dayforcehcm.com/en-US/vertexone/CANDIDATEPORTAL/jobs/4118) | Vertexone | US | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 1:00 AM | [Application & Development Engineer](https://jobs.dayforcehcm.com/en-US/gnc/CANDIDATEPORTAL/jobs/11357) | Gnc | Appleton, WI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Job Developer](https://jobs.dayforcehcm.com/en-US/tmn/candidateportal/jobs/790708) | Tmn | Chattanooga, TN, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -670,6 +681,7 @@ Jump to: [Sun 29 (14)](#sunday-nov-29-14) · [Sat 28 (18)](#saturday-nov-28-18) 
 | date only | [System Software Engineer - Autonomous Vehicles](https://nvidia.eightfold.ai/careers/job/893398400002) | Nvidia | Santa Clara, CA, US (onsite) | 68 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Tegra System Software Engineer](https://nvidia.eightfold.ai/careers/job/893397929025) | Nvidia | Santa Clara, CA, US; Durham, NC, US; CA… (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Operations Specialist](https://lrboi.bamboohr.com/careers/115) | Lrboi | Manistee, Michigan | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Machine Learning Engineer, GeForce G-Assist](https://nvidia.eightfold.ai/careers/job/893398215022) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:53 AM | [Embedded Implementation Consultant](https://www.brex.com/careers/8962370002?gh_jid=8962370002) | Brex | Seattle, Washington, United States +3 m… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:45 AM | [Cybersecurity Engineer, Product Cybersecurity](https://jobs.smartrecruiters.com/Wabtec/3743990017091891-cybersecurity-engineer-product-cybersecurity) | Wabtec | Erie, PA, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:42 AM | [IT Onsite Support Technician](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000163730304-it-onsite-support-technician) | Bertelsmann | Pleasant-Prairie, Wisconsin (WI), Unite… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -724,8 +736,5 @@ Jump to: [Sun 29 (14)](#sunday-nov-29-14) · [Sat 28 (18)](#saturday-nov-28-18) 
 | 11:00 PM | [Software Engineer I Test](https://careers-mercuryinsurance.icims.com/jobs/7551/software-engineer-i-test/job) | Mercury Insurance | Remote, TX, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [Tier 1.0 Help Desk Specialist](https://careers-cayuseholdings.icims.com/jobs/5113/tier-1.0-help-desk-specialist/job) | Cayuse Holdings | Pendleton, OR, United States | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | 11:00 PM | [IT Security Administrator](https://careers-rovisys.icims.com/jobs/2307/it-security-administrator/job) | RoviSys | Aurora, OH, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:00 PM | [Software Development Engineer in Test](https://careers-sas.icims.com/jobs/48016/software-development-engineer-in-test/job) | SAS | Cary HQ, NC, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
-| 11:00 PM | [Forward Deployed AI & Automation Engineer - Grid Projects](https://careers-sargentlundy.icims.com/jobs/30573/forward-deployed-ai-%26-automation-engineer---grid-projects/job) | Sargent & Lundy | Charlotte, NC, United States +2 more | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 11:00 PM | [Mulesoft Developer](https://careers-steampunk.icims.com/jobs/8365/mulesoft-developer/job) | Steampunk | McLean, VA, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Security Clearance |
 
 </details>
