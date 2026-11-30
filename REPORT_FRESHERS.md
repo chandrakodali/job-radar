@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**272 jobs**, newest first. Updated Sun Nov 29, 5:15 PM CST from 15,481 company job boards and other sources.
+**272 jobs**, newest first. Updated Sun Nov 29, 5:58 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,782 matching jobs that job sites and feeds listed this week, 740 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 29 (13)](#sunday-nov-29-13) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (18)](#friday-nov-27-18) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (58)](#wednesday-nov-25-58) · [Tue 24 (68)](#tuesday-nov-24-68) · [Mon 23 (70)](#monday-nov-23-70) · [Sun 22 (9)](#sunday-nov-22-9)
 
@@ -320,7 +322,7 @@ Jump to: [Sun 29 (13)](#sunday-nov-29-13) · [Sat 28 (18)](#saturday-nov-28-18) 
 | 11:00 PM | [Medical Coder](https://careers-fhp.icims.com/jobs/19526/medical-coder/job) | Foundation Health, LLC | Fairbanks, AK, United States | 73 | 1+ yrs exp; entry level (from the text) |
 | 10:20 PM (seen) | [System Testing & Data Analyst (37773) (30186)](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142615&lang=en) | State of Montana | Multiple Locations | 70 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1081)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1086)
 
 <details><summary>Show</summary>
 
@@ -328,6 +330,9 @@ Jump to: [Sun 29 (13)](#sunday-nov-29-13) · [Sat 28 (18)](#saturday-nov-28-18) 
 |---|---|---|---|---:|---|
 | 10:50 PM | [Experienced iOS Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491344) | CU*Answers | Grand Rapids, MI, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:50 PM | [RPGLE Programmer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690196) | CU*Answers | Grand Rapids, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:58 PM (seen) | [Founding Engineer - Machine Learning](https://app.dover.com/apply/deccanai/f006d586-d860-40ea-a436-d7700945fd60) | Deccanai | Mountain View, CA (onsite) | 50 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:58 PM (seen) | [ML Engineer - Demand Geneneration / Research / Engineering](https://app.dover.com/apply/deccanai/21af6432-d728-4a38-9925-8f775b11db72) | Deccanai | Mountain View, CA (onsite) | 50 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:58 PM (seen) | [Software Engineer, Robotics](https://app.dover.com/apply/deccanai/24c6740b-3a3f-4ec7-a57e-9d500490e071) | Deccanai | San Francisco, CA (onsite) | 70 | rules: 2+ yrs exp; sponsors visas; asks for 2+ years of experience |
 | 4:56 PM (seen) | [Jr Systems Engineer 2024NSE713](https://icesinc.catsone.com/careers/68764-General/jobs/16580127-Jr-Systems-Engineer-2024NSE713/) | Icesinc |  | 60 | rules: entry-level title; needs: security clearance |
 | 4:56 PM (seen) | [Jr Application Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16875116-Jr-Application-Developer/) | Newgentechnologies |  | 40 | rules: entry-level title; 6+ yrs exp; needs: TS/SCI Clearance |
 | 4:56 PM (seen) | [Functional Integration Test Analyst I](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16862059-Functional--Integration-Test-Analyst-I/) | Newgentechnologies |  | 55 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
@@ -408,6 +413,8 @@ Jump to: [Sun 29 (13)](#sunday-nov-29-13) · [Sat 28 (18)](#saturday-nov-28-18) 
 | 11:19 AM | [Founding Applied AI Engineer](https://jobs.ashbyhq.com/Clera/9e3c713d-a99b-4134-ae42-4397bfbdaa83) | Clera | United States (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 11:00 AM | [Software Engineer, XR Team](https://jobs.ashbyhq.com/rivet/e596c753-ddba-473e-8109-3fd4f02750df) | Rivet Industries | Bellevue, WA (onsite) | 90 | rules: 0-2 yrs exp; entry level (from the text); needs: security clea… |
 | date only | [Algorithm Developer](https://appliedmaterials.eightfold.ai/careers/job/790319018596) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| date only | [Founding Support Engineer](https://apply.workable.com/talentpluto/j/37313B5A21/) | Talentpluto | United States (remote) | 37 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| date only | [Mid-Level Software Engineer](https://apply.workable.com/talentpluto/j/8D16F1E9A7/) | Talentpluto | New York, New York, United States | 70 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 1:00 AM | [Implementation Specialist I (Must have Utility background)](https://jobs.dayforcehcm.com/en-US/vertexone/CANDIDATEPORTAL/jobs/4118) | Vertexone | US | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 1:00 AM | [Application & Development Engineer](https://jobs.dayforcehcm.com/en-US/gnc/CANDIDATEPORTAL/jobs/11357) | Gnc | Appleton, WI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Job Developer](https://jobs.dayforcehcm.com/en-US/tmn/candidateportal/jobs/790708) | Tmn | Chattanooga, TN, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -721,10 +728,5 @@ Jump to: [Sun 29 (13)](#sunday-nov-29-13) · [Sat 28 (18)](#saturday-nov-28-18) 
 | 11:00 PM | [Software Development Engineer in Test](https://careers-sas.icims.com/jobs/48016/software-development-engineer-in-test/job) | SAS | Cary HQ, NC, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | 11:00 PM | [Forward Deployed AI & Automation Engineer - Grid Projects](https://careers-sargentlundy.icims.com/jobs/30573/forward-deployed-ai-%26-automation-engineer---grid-projects/job) | Sargent & Lundy | Charlotte, NC, United States +2 more | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 11:00 PM | [Mulesoft Developer](https://careers-steampunk.icims.com/jobs/8365/mulesoft-developer/job) | Steampunk | McLean, VA, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Security Clearance |
-| 11:00 PM | [Network Specialist](https://careers-gotyto.icims.com/jobs/2429/network-specialist/job) | TALON | El Segundo, CA, United States | 45 | rules: 8+ yrs exp; needs: Secret Clearance |
-| 11:00 PM | [Software Quality Assurance Analyst & Tester](https://careers-brandesassociates.icims.com/jobs/2208/software-quality-assurance-analyst-%26-tester/job) | Brandes Associates Inc. | Point Mugu, CA, United States | 45 | rules: 6+ yrs exp; needs: Secret Clearance |
-| 11:00 PM | [Quality Assurance Specialist](https://careers-aitworldwide.icims.com/jobs/8501/quality-assurance-specialist/job) | AIT Worldwide Logistics, Inc. | Palatine, IL, United States +1 more | 63 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:00 PM | [Operations Support Specialist](https://careers-allnativegroup.icims.com/jobs/10828/operations-support-specialist/job) | All Native Group | Washington, DC, United States | 63 | rules: 2+ yrs exp; needs: security clearance |
-| 11:00 PM | [Customer Support Specialist – Collegeville, PA](https://careers-gcg.icims.com/jobs/2526/customer-support-specialist-%e2%80%93-collegeville%2c-pa/job) | GOGcG | Collegeville, PA, United States | 63 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
