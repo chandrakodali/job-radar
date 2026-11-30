@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**6 jobs**, newest first. Updated Mon Nov 30, 11:52 AM CST from 15,481 company job boards and other sources.
+**6 jobs**, newest first. Updated Mon Nov 30, 1:31 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 975 matching jobs that job sites and feeds listed this week, 328 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 29 (2)](#sunday-nov-29-2) · [Tue 24 (4)](#tuesday-nov-24-4)
 
@@ -22,12 +24,13 @@ Jump to: [Sun 29 (2)](#sunday-nov-29-2) · [Tue 24 (4)](#tuesday-nov-24-4)
 | 10:31 AM (seen) | [SCADA Engineer (Ignition Exp Required)](https://ats.rippling.com/divcon-controls/jobs/c2cec271-3501-48f4-a818-d04074133e2b) | Divcon Controls | Remote (United States) (remote) | 47 |  |
 | 7:35 AM | [Cybersecurity Operations  Senior OT CSOC Analyst](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000498) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (6)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (7)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:08 PM | [CDL / Hourly Pay with OT / FREE Benefits (Operations Specialist)](https://job-boards.greenhouse.io/stackav/jobs/5311862007) | StackAV | Atlanta, GA (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Industrial Security Analyst - Level 2](https://ngc.eightfold.ai/careers/job/1340074340191) | Ngc | Dulles, VA, US +2 more (onsite) | 75 | rules: 0-2 yrs exp; needs: security clearance |
 | 12:35 PM | [Manufacturing Systems Engineer II (IT/OT)](https://boards.greenhouse.io/forgebiologics/jobs/6266504004?gh_jid=6266504004) | Forgebiologics | Columbus, Ohio | 40 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 8:58 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6270789004?gh_jid=6270789004) | Redwood Materials | McCarran, NV | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
