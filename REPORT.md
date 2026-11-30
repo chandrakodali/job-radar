@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**134 jobs**, newest first. Updated Mon Nov 30, 8:25 AM CST from 15,481 company job boards and other sources.
+**133 jobs**, newest first. Updated Mon Nov 30, 8:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 108 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (33)](#monday-nov-23-33)
+Coverage check: of 3,314 matching jobs that job sites and feeds listed this week, 2,022 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (4)
+Jump to: [Mon 30 (5)](#monday-nov-30-5) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (31)](#monday-nov-23-31)
+
+## Monday, Nov 30 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Azure Platform Engineer, Azure Virtual Desktop Engineer](https://careers.quality-ai.com/job/Bangalore-Senior-Azure-Platform-Engineer%2C-Azure-Virtual-Desktop-Engineer-560045/61957344/) | Qualitest |  | 50 | senior title, years not stated; location unclear |
+| 8:13 AM | [Senior Software Engineer - Cloud Infrastructure](https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da) | ClickHouse | United States; Canada (remote) | 52 | senior title, years not stated |
 | 5:07 AM (seen) | [Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/onEAAfwV) | Nutanix |  | 40 | 3+ yrs exp; location unclear |
 | 3:33 AM | [7655 - Cloud DevOps Engineer](https://softtek.eightfold.ai/careers/job/893398972899) | Softtek | ES (onsite) | 65 | location unclear |
 | 1:37 AM (seen) | [DevOps Engineer](https://app.dover.com/apply/evolute/af77c28a-7ca6-4abd-89f9-9fb431892c6a) | Evolute | San Francisco, CA (onsite) | 55 |  |
@@ -144,7 +147,7 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (33)
+## Monday, Nov 23 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -179,8 +182,6 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 10:37 AM (seen) | [MLOps Engineer ID72409](https://agileengine.zohorecruit.com/jobs/Careers/248544000265817881/MLOps-Engineer-ID72409) | Agileengine | Baltimore, United States +22 more | 50 | repost |
 | 9:45 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/coder/aa238958-2bdc-4d05-b174-fb33a8f764b4) | Coder | United States (remote) | 57 | 4+ yrs exp; senior title |
 | 9:07 AM | [Sr. Professional Engineer - Major Roadway Infrastructure](https://boards.greenhouse.io/cityoffortworth/jobs/8214076003?gh_jid=8214076003) | Cityoffortworth | Transportation & Public Works | 60 | 3+ yrs exp; senior title |
-| 8:37 AM (seen) | [DevSecOps Engineer-1](https://ats.rippling.com/huntridge-labs-careers/jobs/dde2a76e-4e59-4880-9fae-f3d8301bac09) | Huntridge Labs Careers | Remote (United States) (remote) | 47 |  |
-| 8:37 AM (seen) | [DevSecOps Engineer-2](https://ats.rippling.com/huntridge-labs-careers/jobs/2f1a3122-0df3-408c-a705-2042be6cea57) | Huntridge Labs Careers | Remote (United States) (remote) | 42 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (259)
 
@@ -194,6 +195,7 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | date only | [Production Engineer](https://element-ext-row.icims.com/jobs/21945/production-engineer/job) | Element Materials Technology |  | 45 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | date only | [Cleared Cloud Software Engineer](https://bestgateengineering.applytojob.com/apply/uCDmlDcNYL/Cleared-Cloud-Software-Engineer) | Bestgate Engineering | Columbia, MD | 45 | rules: 11+ yrs exp; needs: Active TS/SCI |
 | date only | [Cleared Junior DevOps Engineer – Operations Support](https://bestgateengineering.applytojob.com/apply/15wqcRArG1/Cleared-Junior-DevOps-Engineer-Operations-Support) | Bestgate Engineering | Hanover, MD | 85 | rules: entry-level title; 2+ yrs exp; needs: Active TS/SCI |
+| 8:30 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017126346-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Enterprise System Administrator I](https://careers-microtechnologies.icims.com/jobs/2150/enterprise-system-administrator-i/job) | MicroTech | Sumter, SC, United States | 55 | rules: entry-level title; 4+ yrs exp; needs: Secret Clearance |
 | 4:07 PM (seen) | [Sr System Engineer Configuration Management 2025CAL103](https://icesinc.catsone.com/careers/68764-General/jobs/16715711-Sr-System-Engineer--Configuration-Management-2025CAL103/) | Icesinc |  | 10 | rules: 12+ yrs exp; senior title; location unclear; needs: security c… |
 | 4:07 PM (seen) | [Configuration Management Analyst 2025ACA802](https://icesinc.catsone.com/careers/68764-General/jobs/16703092-Configuration-Management-Analyst-2025ACA802/) | Icesinc |  | 40 | rules: 2+ yrs exp; location unclear; needs: security clearance |
@@ -423,7 +425,6 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 9:41 AM | [Senior Infrastructure Engineer](https://ebhu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/6964) | Cetera Financial Group | Dallas, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:34 AM | [Sr. Application Security Engineer / Ethical Hacker](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2627722) | Sherwin-Williams | Cleveland, OH, United States | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 9:06 AM | [Linux Server Admin for Patching and Vulverability Management](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22896) | Southern Company | Atlanta, GA, United States; Birmingham,… | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| 8:37 AM (seen) | [Computer Specialist (Operations) 1-4 TWU Rep - System Administrator](https://jobs.jobvite.com/metropolitantransportationauthority/job/otl5Afwd) | Metropolitan Transportation A… | New York, NY | 15 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 8:26 AM | [Senior Linux Engineer](https://jobs.workable.com/view/cfKRhg8zJukFuYpEDepC9i/senior-linux-engineer-in-bethesda-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Bethesda, Maryland (onsite) | 45 | rules: senior title, years not stated; needs: security clearance |
 | 12:00 AM | [DevOps Engineer Sr](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/104985) | Mydayforce | US | 55 | rules: senior title, years not stated; needs: security clearance |
 | 11:00 PM | [Radio Frequency (RF) Network Systems Engineer](https://careers-simventions.icims.com/jobs/1733/radio-frequency-%28rf%29-network-systems-engineer/job) | SimVentions | Fredericksburg, VA, United States | 30 | rules: 6+ yrs exp; needs: Secret Clearance |
