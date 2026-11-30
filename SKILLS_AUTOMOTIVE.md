@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1814 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **1816 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,12 +8,12 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 951 jobs (52%) | 680 (37%) |
-| C++ | 828 jobs (46%) | 548 (30%) |
-| Python | 727 jobs (40%) | 454 (25%) |
-| C | 609 jobs (34%) | 407 (22%) |
+| Embedded software | 953 jobs (52%) | 682 (38%) |
+| C++ | 829 jobs (46%) | 549 (30%) |
+| Python | 728 jobs (40%) | 455 (25%) |
+| C | 610 jobs (34%) | 408 (22%) |
 | Controls/algorithms | 591 jobs (33%) | 284 (16%) |
-| CAN/CAN FD | 517 jobs (29%) | 280 (15%) |
+| CAN/CAN FD | 517 jobs (28%) | 280 (15%) |
 | Functional safety | 470 jobs (26%) | 203 (11%) |
 | Requirements engineering | 407 jobs (22%) | 134 (7%) |
 | MATLAB | 380 jobs (21%) | 212 (12%) |
@@ -31,7 +31,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | SIL testing | 205 jobs (11%) | 57 (3%) |
 | Model-based design | 138 jobs (8%) | 73 (4%) |
 | Vehicle dynamics/chassis | 133 jobs (7%) | 58 (3%) |
-| Unit testing | 127 jobs (7%) | 29 (2%) |
+| Unit testing | 128 jobs (7%) | 29 (2%) |
 | SWC/RTE design | 126 jobs (7%) | 14 (1%) |
 
 ## Skills the resume does not show, most asked first
