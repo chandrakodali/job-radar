@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Sun Nov 29, 5:53 PM CST from 15,481 company job boards and other sources.
+**133 jobs**, newest first. Updated Sun Nov 29, 6:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 107 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,058 matching jobs that job sites and feeds listed this week, 1,947 (63%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 29 (19)](#sunday-nov-29-19) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (37)](#tuesday-nov-24-37) · [Mon 23 (38)](#monday-nov-23-38)
 
@@ -176,7 +178,7 @@ Jump to: [Sun 29 (19)](#sunday-nov-29-19) · [Sat 28 (1)](#saturday-nov-28-1) ·
 | 5:16 AM | [Cloud Support Engineer](https://jobs.ashbyhq.com/thought-machine/7b0fb544-65e2-47d8-8303-021d8b1a645b) | Thought Machine | United States, New York, New York City (hybrid) | 65 | 3+ yrs exp |
 | 1:00 AM | [Security Automation Engineer (DevSecOps)](https://jobs.dayforcehcm.com/en-US/eci/candidateportal/jobs/933) | Eci | Dallas, TX, US; Chicago, IL, US; New Yo… | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (260)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (259)
 
 <details><summary>Show</summary>
 
@@ -388,7 +390,6 @@ Jump to: [Sun 29 (19)](#sunday-nov-29-19) · [Sat 28 (1)](#saturday-nov-28-1) ·
 | 11:55 AM | [Senior Systems Engineer - Hyperscaler, AI, and Cloud Titans](https://jobs.smartrecruiters.com/AristaNetworks/744000163290859-senior-systems-engineer-hyperscaler-ai-and-cloud-titans) | Arista Networks | Seattle, WA, United States (hybrid) | 35 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:42 AM | [Infra & Platform Engineer](https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a) | Speak | San Francisco (hybrid) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:14 AM | [Network Engineer - Execution](https://job-boards.eu.greenhouse.io/imc/jobs/5045048101) | IMC Trading | Chicago, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| date only | [Systems Engineer - Configuration Management (Level 3 or 4)](https://ngc.eightfold.ai/careers/job/1340075397630) | Ngc | El Segundo, CA, US (onsite) | 50 | rules: 3+ yrs exp; senior title; needs: CLEARANCE REQUIRED |
 | date only | [Senior DevOps Engineer](https://nvidia.eightfold.ai/careers/job/893398162589) | Nvidia | IN (remote) | 32 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
 | date only | [IT Infrastructure Managers](https://apply.workable.com/weekday-1/j/F86BC01808/) | Weekday AI | United States +1 more (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [NOC Engineer – Network](https://arctiq.bamboohr.com/careers/372) | Arctiq | Duluth, Georgia, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
