@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**136 jobs**, newest first. Updated Mon Nov 30, 7:37 AM CST from 15,436 company job boards and other sources.
+**135 jobs**, newest first. Updated Mon Nov 30, 7:54 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 108 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,306 matching jobs that job sites and feeds listed this week, 2,018 (61%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (35)](#monday-nov-23-35)
+Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (34)](#monday-nov-23-34)
 
 ## Monday, Nov 30 (4)
 
@@ -146,7 +144,7 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (35)
+## Monday, Nov 23 (34)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -184,7 +182,6 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 8:37 AM (seen) | [DevSecOps Engineer-1](https://ats.rippling.com/huntridge-labs-careers/jobs/dde2a76e-4e59-4880-9fae-f3d8301bac09) | Huntridge Labs Careers | Remote (United States) (remote) | 47 |  |
 | 8:37 AM (seen) | [DevSecOps Engineer-2](https://ats.rippling.com/huntridge-labs-careers/jobs/2f1a3122-0df3-408c-a705-2042be6cea57) | Huntridge Labs Careers | Remote (United States) (remote) | 42 |  |
 | 8:18 AM | [DevOps Engineer III](https://jobs.workable.com/view/nMioQrBb8zjs1iFDkiQt3e/remote-devops-engineer-iii-in-austin-at-enable-dental) | Enable Dental | Austin, Texas (remote) (remote) | 52 | senior title, years not stated |
-| 7:45 AM | [Azure Data Engineer](https://spektrum-group.com/jobs?gh_jid=5044568101) | Spektrum | Remote (remote) | 57 | location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (259)
 
@@ -429,7 +426,7 @@ Jump to: [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 8:37 AM (seen) | [Computer Specialist (Operations) 1-4 TWU Rep - System Administrator](https://jobs.jobvite.com/metropolitantransportationauthority/job/otl5Afwd) | Metropolitan Transportation A… | New York, NY | 15 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 8:26 AM | [Senior Linux Engineer](https://jobs.workable.com/view/cfKRhg8zJukFuYpEDepC9i/senior-linux-engineer-in-bethesda-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Bethesda, Maryland (onsite) | 45 | rules: senior title, years not stated; needs: security clearance |
 | 12:00 AM | [DevOps Engineer Sr](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/104985) | Mydayforce | US | 55 | rules: senior title, years not stated; needs: security clearance |
-| 11:00 PM | [Systems Administrator II](https://careers-scires.icims.com/jobs/12066/systems-administrator-ii/job) | Scientific Research Corporati… | North Charleston, SC, United States | 45 | rules: needs: SECURITY CLEARANCE |
+| 11:00 PM | [Systems Administrator II](https://careers-scires.icims.com/jobs/12133/systems-administrator-ii/job) | Scientific Research Corporati… | North Charleston, SC, United States | 45 | rules: needs: SECURITY CLEARANCE |
 | 11:00 PM | [Radio Frequency (RF) Network Systems Engineer](https://careers-simventions.icims.com/jobs/1733/radio-frequency-%28rf%29-network-systems-engineer/job) | SimVentions | Fredericksburg, VA, United States | 30 | rules: 6+ yrs exp; needs: Secret Clearance |
 | 11:00 PM | [Cloud Software Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16490) | Kgs | Washington, DC, US (remote) | 57 | rules: 3+ yrs exp; needs: Public Trust clearance |
 | 11:00 PM | [Systems Administrator](https://careers-sentinel.icims.com/jobs/5260/systems-administrator/job) | Sentinel Technologies | Traverse City, MI, United States | 25 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
