@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**266 jobs**, newest first. Updated Mon Nov 30, 4:25 PM CST from 15,436 company job boards and other sources.
+**266 jobs**, newest first. Updated Mon Nov 30, 4:41 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 65 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,956 matching jobs that job sites and feeds listed this week, 731 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (47)](#monday-nov-30-47) · [Sun 29 (27)](#sunday-nov-29-27) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (57)](#wednesday-nov-25-57) · [Tue 24 (67)](#tuesday-nov-24-67) · [Mon 23 (15)](#monday-nov-23-15)
 
@@ -316,7 +314,7 @@ Jump to: [Mon 30 (47)](#monday-nov-30-47) · [Sun 29 (27)](#sunday-nov-29-27) ·
 | 5:29 PM | [Seasonal Fulfillment and Receiving Support Associate, Green Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827554) | Macy's | Nashville, TN, United States | 75 | entry-level title |
 | 4:43 PM | [Helpdesk Journeyman 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9204734118107_1&lang=en_US) | 13506473 8528 417A B040 40786… | Vandenberg, CA | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1165)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1145)
 
 <details><summary>Show</summary>
 
