@@ -1,8 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**30 jobs**, newest first. Updated Mon Nov 30, 12:15 AM CST from 15,481 company job boards and other sources.
+**30 jobs**, newest first. Updated Mon Nov 30, 12:57 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 579 matching jobs that job sites and feeds listed this week, 276 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 29 (2)](#sunday-nov-29-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7) · [Tue 24 (6)](#tuesday-nov-24-6) · [Mon 23 (10)](#monday-nov-23-10)
 
@@ -66,7 +68,7 @@ Jump to: [Sun 29 (2)](#sunday-nov-29-2) · [Fri 27 (4)](#friday-nov-27-4) · [Th
 | date only | [Network Deploy Technician, ID Deploy Optical Team](https://www.amazon.jobs/en/jobs/10611849/network-deploy-technician-id-deploy-optical-team) | Amazon Data Services, Inc. | Boardman, Oregon, USA | 60 | 1+ yrs exp; network work in the text |
 | 8:14 AM | [Senior Network Developer - Topology Scaling](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351121) | Oracle | Nashville, TN, United States | 43 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (59)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (58)
 
 <details><summary>Show</summary>
 
@@ -127,7 +129,6 @@ Jump to: [Sun 29 (2)](#sunday-nov-29-2) · [Fri 27 (4)](#friday-nov-27-4) · [Th
 | 10:19 AM | [IaaS - Senior Systems Engineer](https://jobs.ashbyhq.com/ddn/14afc10b-a23f-41b2-beb8-4978056f5552) | Ddn | Santa Clara Office (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 8:29 AM (seen) | [Computer Specialist (Operations) 1-4 TWU Rep - System Administrator](https://jobs.jobvite.com/metropolitantransportationauthority/job/otl5Afwd) | Metropolitan Transportation A… | New York, NY | 15 | rules: 8+ yrs exp; network work in the text; asks for 8+ years of exp… |
 | 11:00 PM | [Systems Administrator II](https://careers-scires.icims.com/jobs/12133/systems-administrator-ii/job) | Scientific Research Corporati… | North Charleston, SC, United States | 45 | rules: network work in the text; needs: SECURITY CLEARANCE |
-| date only | [Senior Network Engineer, System Verification](https://nvidia.eightfold.ai/careers/job/893395243085) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:00 PM | [Network Administrator II (WAN)](https://careers-abacustech.icims.com/jobs/9190/network-administrator-ii-%28wan%29/job) | Abacus Technology | San Antonio, TX, United States +1 more | 25 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Network Security Administrator II (Boundary)](https://careers-abacustech.icims.com/jobs/9188/network-security-administrator-ii-%28boundary%29/job) | Abacus Technology | San Antonio, TX, United States | 10 | rules: 5+ yrs exp; network work in the text; needs: Top Secret cleara… |
 | 9:54 PM | [Linux System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201213479877_43&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 30 | rules: 3+ yrs exp; network work in the text; needs: Top Secret cleara… |
