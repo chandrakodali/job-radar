@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Mon Nov 30, 8:53 AM CST from 15,481 company job boards and other sources.
+**133 jobs**, newest first. Updated Mon Nov 30, 9:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 108 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,314 matching jobs that job sites and feeds listed this week, 2,022 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (5)](#monday-nov-30-5) · [Sun 29 (21)](#sunday-nov-29-21) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8) · [Wed 25 (21)](#wednesday-nov-25-21) · [Tue 24 (38)](#tuesday-nov-24-38) · [Mon 23 (31)](#monday-nov-23-31)
 
@@ -163,6 +165,7 @@ Jump to: [Mon 30 (5)](#monday-nov-30-5) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | 4:42 PM | [Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/decagon/87d6c46a-365c-4d97-98ca-de7e29b6cf72) | Decagon | San Francisco; New York City (onsite) | 65 | 3+ yrs exp |
 | 3:30 PM | [Hardware Reliability Engineer - Remote - Personalized AI Compute HW S…](https://jobs.gem.com/blazetalent/am9icG9zdDosA2HthkYUnzJwiMki35CA) | Blazetalent | Remote (remote) | 42 | staffing/consulting firm: verify it's real |
 | 2:08 PM | [Assoc. Cloud FinOps - Microsoft Specialist](https://job-boards.greenhouse.io/trace3/jobs/8412136) | Trace3 | Remote (remote) | 72 | 1+ yrs exp |
+| 2:06 PM | [Technical Operations Engineer](https://jobs.ashbyhq.com/Profound/569a874c-c6a9-4d78-beb6-3f4818d24dd7) | Profound | San Francisco, California; London, Engl… (onsite) | 53 | 2+ yrs exp |
 | 1:54 PM | [DevOps Engineer - HFT](https://jobs.workable.com/view/bJHymHEJLM8BJ1cRwv49Dx/hybrid-devops-engineer---hft-in-new-york-at-trexquant-investment) | Trexquant Investment | New York, New York (hybrid) | 70 |  |
 | 12:55 PM | [Infrastructure Engineer III - Terraform, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794422) | JP Morgan Chase | Tampa, FL, United States | 60 | 3+ yrs exp; senior title |
 | 12:45 PM | [Research Infrastructure System Administrator](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017041495-research-infrastructure-system-administrator) | Harvard University | Boston, MA, United States (hybrid) | 80 | 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt (verif… |
@@ -179,14 +182,14 @@ Jump to: [Mon 30 (5)](#monday-nov-30-5) · [Sun 29 (21)](#sunday-nov-29-21) · [
 | date only | [CPU Server Physical Design Methodology, Infrastructure and Automation…](https://qualcomm.eightfold.ai/careers/job/446721378248) | Qualcomm | Santa Clara, CA, US (onsite) | 53 | 4+ yrs exp |
 | 10:37 AM (seen) | [MLOps Engineer ID72409](https://agileengine.zohorecruit.com/jobs/Careers/248544000265817881/MLOps-Engineer-ID72409) | Agileengine | Baltimore, United States +22 more | 50 | repost |
 | 9:45 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/coder/aa238958-2bdc-4d05-b174-fb33a8f764b4) | Coder | United States (remote) | 57 | 4+ yrs exp; senior title |
-| 9:07 AM | [Sr. Professional Engineer - Major Roadway Infrastructure](https://boards.greenhouse.io/cityoffortworth/jobs/8214076003?gh_jid=8214076003) | Cityoffortworth | Transportation & Public Works | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (259)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (260)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:27 PM | [DevOps Engineer - Onsite - Baltimore, MD](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&ccId=19000101_000001&jobId=9201705353602_3&lang=en_US) | 4C9A1F1D Ff7A 41E9 9B4A Aecb5… | Falls Church, VA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Cleared DevOps Engineer – Kubernetes Operations](https://bestgateengineering.applytojob.com/apply/mLSGZdZ68N/Cleared-DevOps-Engineer-Kubernetes-Operations) | Bestgate Engineering | Fort Meade, MD +1 more | 75 | rules: 2+ yrs exp; needs: Active TS/SCI |
 | date only | [Senior Infrastructure ME Purchasing Specialist](https://nvidia.eightfold.ai/careers/job/893399011579) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031449EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America | 55 | rules: 4+ yrs exp; senior title; needs: must be a U.S. citizen |
