@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1812 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **1813 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -10,9 +10,9 @@ Make sure each of these is written on the resume in the words employers use: rec
 |---|---:|---:|
 | Embedded software | 950 jobs (52%) | 680 (38%) |
 | C++ | 827 jobs (46%) | 549 (30%) |
-| Python | 725 jobs (40%) | 455 (25%) |
+| Python | 726 jobs (40%) | 455 (25%) |
 | C | 609 jobs (34%) | 408 (23%) |
-| Controls/algorithms | 591 jobs (33%) | 284 (16%) |
+| Controls/algorithms | 592 jobs (33%) | 284 (16%) |
 | CAN/CAN FD | 517 jobs (29%) | 280 (15%) |
 | Functional safety | 470 jobs (26%) | 203 (11%) |
 | Requirements engineering | 406 jobs (22%) | 135 (7%) |
@@ -20,7 +20,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Requirements-based testing | 332 jobs (18%) | 47 (3%) |
 | Simulink | 322 jobs (18%) | 172 (9%) |
 | Automotive software | 308 jobs (17%) | 115 (6%) |
-| Git | 299 jobs (17%) | 176 (10%) |
+| Git | 300 jobs (17%) | 176 (10%) |
 | Agile/Scrum/Jira | 286 jobs (16%) | 133 (7%) |
 | Jenkins/CI | 271 jobs (15%) | 125 (7%) |
 | Code reviews | 257 jobs (14%) | 50 (3%) |
@@ -28,7 +28,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | ADAS | 249 jobs (14%) | 110 (6%) |
 | Software integration/build/release | 248 jobs (14%) | 112 (6%) |
 | ECU software | 243 jobs (13%) | 75 (4%) |
-| SIL testing | 204 jobs (11%) | 57 (3%) |
+| SIL testing | 205 jobs (11%) | 57 (3%) |
 | Model-based design | 138 jobs (8%) | 73 (4%) |
 | Vehicle dynamics/chassis | 133 jobs (7%) | 58 (3%) |
 | SWC/RTE design | 126 jobs (7%) | 14 (1%) |
@@ -41,7 +41,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | HIL testing | 471 jobs (26%) | 161 (9%) |
-| Hardware design (FPGA/PCB/analog) | 380 jobs (21%) | 211 (12%) |
+| Hardware design (FPGA/PCB/analog) | 381 jobs (21%) | 211 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 351 jobs (19%) | 214 (12%) |
 | RTOS | 330 jobs (18%) | 210 (12%) |
 | Microcontrollers | 309 jobs (17%) | 164 (9%) |
