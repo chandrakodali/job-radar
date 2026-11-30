@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Mon Nov 30, 7:40 AM CST from 15,481 company job boards and other sources.
+**49 jobs**, newest first. Updated Mon Nov 30, 8:25 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 106 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,592 matching jobs that job sites and feeds listed this week, 2,829 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (14)](#monday-nov-23-14)
 
@@ -97,12 +99,15 @@ Jump to: [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (7)](#sunday-nov-29-7) · [Sa
 | 9:29 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000265833198/Junior-Java-Developer-ID101083) | Agileengine | San Francisco, United States +22 more | 60 | entry-level title |
 | 9:04 AM | [Software Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4321) | Akamai Technologies | United States (remote) | 52 | 2+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (45)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (48)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Cleared Full Stack Software Engineer – Java and Vue](https://bestgateengineering.applytojob.com/apply/R5WARzS7gI/Cleared-Full-Stack-Software-Engineer-Java-And-Vue) | Bestgate Engineering | Annapolis Junction, MD | 45 | rules: 14+ yrs exp; needs: Active TS/SCI |
+| date only | [Cleared Cloud Software Engineer](https://bestgateengineering.applytojob.com/apply/uCDmlDcNYL/Cleared-Cloud-Software-Engineer) | Bestgate Engineering | Columbia, MD | 30 | rules: 11+ yrs exp; requires Java; needs: Active TS/SCI |
+| 7:38 AM | [Senior JAVA Voice Engineer (CX Platform)](https://jobs.smartrecruiters.com/Miratech1/744000164304099-senior-java-voice-engineer-cx-platform-) | Miratech1 | New York, NY, United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:58 PM (seen) | [Cloud Java Developer Sr Consultant](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16846535-Cloud-Java-Developer-Sr-Consultant/) | Newgentechnologies |  | 40 | rules: senior title, years not stated; needs: Secret Clearance |
 | 4:58 PM (seen) | [Senior Full Stack Developer (Java, Angular)](https://app.dover.com/apply/grtcorp/20a275ad-7d30-465f-b9eb-2a9bb5567ec4) | Grtcorp | United States; India (remote) | 27 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:58 PM (seen) | [Full Stack Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16872596-Full-Stack-Developer/) | Newgentechnologies |  | 15 | rules: 5+ yrs exp; requires Java; needs: Public Trust Clearance |
