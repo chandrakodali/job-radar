@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Mon Nov 30, 12:48 AM CST from 15,481 company job boards and other sources.
+**50 jobs**, newest first. Updated Mon Nov 30, 1:29 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 107 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,427 matching jobs that job sites and feeds listed this week, 2,736 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11) · [Mon 23 (16)](#monday-nov-23-16)
 
@@ -93,7 +95,7 @@ Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [
 | 6:59 AM | [Desenvolvedor(a) de Software Pleno / Backend Java](https://job-boards.greenhouse.io/elo/jobs/4479080009) | Elo | Barueri/SP | 48 | location unclear |
 | 6:57 AM | [Fullstack Developer (Hybrid)](https://otto-group-solution-provider-spain-sl-1.jobs.personio.com/job/2900892) | Otto Group Solution Provider … | Valencia; Hybrid +1 more (hybrid) | 48 | 2+ yrs exp; location unclear; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (49)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (47)
 
 <details><summary>Show</summary>
 
@@ -131,7 +133,6 @@ Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [
 | 7:37 PM | [Senior Software Engineer, Endorsement](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/32576) | Chubb | Philadelphia, PA, United States; Jersey… | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 7:24 PM | [Software Engineer II](https://jobs.smartrecruiters.com/Dominos/744000163361790-software-engineer-ii) | Domino's | Ann Arbor, MI, United States | 25 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:55 AM | [Automation Software Engineer](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a) | Array Behavioral Care | Nationwide Remote (remote) | 15 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
-| date only | [Senior API Automation Engineer](https://careers.quality-ai.com/job/Bangalore-Senior-API-Automation-Engineer-560045/61754244/) | Qualitest |  | 25 | rules: 6+ yrs exp; senior title; location unclear; requires Java; ask… |
 | date only | [Full Stack Java Developer - Credit Risk - Markets Technology AVP](https://citi.eightfold.ai/careers/job/859038921233) | Citi | Rutherford, NJ, US (hybrid) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Applications Development Sr Programmer Analyst](https://citi.eightfold.ai/careers/job/859038849447) | Citi | Irving, TX, US (hybrid) | 28 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 10:33 AM | [Sr. Platform Engineer - Data Infrastructure](https://jobs.ashbyhq.com/weave/841df1d3-5de6-4099-88c7-6d358fa36dfc) | Weave | Weave - Headquarters (Lehi, UT) (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
@@ -142,7 +143,6 @@ Jump to: [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [
 | 9:29 AM (seen) | [Software Engineer SWE Level 1](https://careers.bitwise.tech/careers/101033-General/jobs/16875830-Software-Engineer-SWE-Level-1/) | Bitwise |  | 20 | rules: entry-level title; 7+ yrs exp; location unclear; requires Java… |
 | 6:58 AM | [Senior Software Engineer](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50562) | Citizens Financial Group | United States | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 6:04 AM | [Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801019) | JP Morgan Chase | Houston, TX, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 1:05 AM | [Senior Software Engineer, Risk](https://jobs.ashbyhq.com/airwallex/17b6135f-19e3-4182-ba3c-313e2555d1c2) | Airwallex | US - Seattle (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/23985/senior-software-engineer/job) | Cotiviti | Remote, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Backend Software Engineer](https://careers-steampunk.icims.com/jobs/9310/backend-software-engineer/job) | Steampunk | McLean, VA, United States (remote) | 32 | rules: 5+ yrs exp; E-Verify; requires Java; needs: Security Clearance |
 | 6:30 AM | [Middle Full-Stack Engineer (React, Java)](https://jobs.smartrecruiters.com/Miratech1/744000163093379-middle-full-stack-engineer-react-java-) | Miratech1 | New York, NY, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
