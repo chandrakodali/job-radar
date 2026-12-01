@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**136 jobs**, newest first. Updated Mon Nov 30, 7:07 PM CST from 15,436 company job boards and other sources.
+**136 jobs**, newest first. Updated Mon Nov 30, 7:25 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 69 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,980 matching jobs that job sites and feeds listed this week, 1,711 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (8)](#monday-nov-23-8)
 
@@ -186,7 +184,7 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 8:51 PM | [Systems Administrator – Cybersecurity & Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687380) | SelecTransportation Resources… | Houston, TX, United States | 48 | 3+ yrs exp |
 | 8:00 PM | [Production Engineer, Infrastructure](https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383) | Mercor | San Francisco (onsite) | 65 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (282)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
 
 <details><summary>Show</summary>
 
@@ -399,7 +397,6 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 11:36 AM | [Senior Network Engineer](https://jobs.lever.co/pingwind/5c479818-3615-4b09-9a16-2620457f9a11) | PingWind | Quantico VA (onsite) | 45 | rules: senior title, years not stated; needs: Active Top Secret |
 | 11:22 AM | [Telemetry Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917101229) | Mtsi Va | Huntsville, AL, US (onsite) | 38 | rules: 3+ yrs exp; needs: security clearance |
 | 11:16 AM | [Senior Database Reliability Engineer](https://boards.greenhouse.io/justworks/jobs/8393878?gh_jid=8393878) | Justworks | New York, New York | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Senior Network Engineer - Deployments](https://nvidia.eightfold.ai/careers/job/893397524029) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | date only | [Senior Platform Engineer](https://apply.workable.com/raydar/j/5441B69193/) | Raydar | New York, New York, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Azure Data Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124862EXTERNALENGLOBAL) | Quest Global | Indianapolis, Indiana, United States | 45 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
 | date only | [Senior Software Development Engineer, Validation Tools and Infrastruc…](https://www.amazon.jobs/en/jobs/10612756/senior-software-development-engineer-validation-tools-and-infrastructure-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Austin, Texas, USA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -443,7 +440,6 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 1:05 AM | [Senior Platform Engineer - Data Platform](https://jobs.lever.co/jobgether/69f6d799-237c-4f16-bf6a-f14f6fc571fd) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; needs: Must be a U.S. citizen |
 | 1:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/viaflex/CANDIDATEPORTAL/jobs/774) | Viaflex | Sioux Falls, SD, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 12:45 AM | [DevSecOps Engineer-2](https://jobs.lever.co/jobgether/960818b4-7d7a-43d4-8878-d97839ab5dd3) | Jobgether | US (remote) | 37 | rules: 5+ yrs exp; needs: Public Trust clearance |
-| 12:17 AM | [Network Administrator I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eed6fc90-b0ca-441b-8558-06030f35fc20&ccId=19000101_000003&jobId=9201052796263_7&lang=en_US) | Eed6Fc90 B0Ca 441B 8558 06030… | Las Vegas, NV | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 11:00 PM | [DevOps Engineer](https://careers-bcore.icims.com/jobs/3397/devops-engineer/job) | Bcore | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Network and Computer Systems Administrator, Senior](https://careers-cayuseholdings.icims.com/jobs/5049/network-and-computer-systems-administrator%2c-senior/job) | Cayuse Holdings | Walla Walla, WA, United States | 40 | rules: senior title, years not stated; needs: Security Clearance |
 | 11:00 PM | [Expert Network Engineer](https://careers-markon.icims.com/jobs/8958/expert-network-engineer/job) | Markon | Herndon, VA, United States | 30 | rules: 11+ yrs exp; needs: security clearance |
