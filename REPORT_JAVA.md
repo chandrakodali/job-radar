@@ -1,18 +1,22 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Mon Nov 30, 6:52 PM CST from 15,481 company job boards and other sources.
+**47 jobs**, newest first. Updated Mon Nov 30, 7:28 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 49 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11)
+Coverage check: of 4,166 matching jobs that job sites and feeds listed this week, 2,542 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (12)
+Jump to: [Mon 30 (14)](#monday-nov-30-14) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11)
+
+## Monday, Nov 30 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:55 PM | [Data Integration Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ff08339-5f62-4493-8c2f-d69475a1213b&ccId=19000101_000001&jobId=9201861322838_1&lang=en_US) | 5Ff08339 5F62 4493 8C2F D6947… | REMOTE, VA | 45 | 4+ yrs exp; requires Java |
+| 7:21 PM | [Delivery Driver(08902) - 1348 suite 103 Java Lane](https://jobs.smartrecruiters.com/Dominos/744000164428666-delivery-driver-08902-1348-suite-103-java-lane) | Domino's | Burlington, NC, United States | 65 |  |
+| 6:43 PM | [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949) | Okta | San Francisco, CA, United States | 45 | 4+ yrs exp; senior title; requires Java |
 | 5:18 PM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557047242) | Microsoft | Redmond, WA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 | 3:23 PM | [Software Engineer III (Full-Stack Java/AWS)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805892) | JP Morgan Chase | NY, United States | 60 | 3+ yrs exp; senior title |
 | 3:01 PM | [Software Engineer II-Hybrid Role](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4400927) | Payarc LLC | Greenwich, CT, United States | 55 | 2+ yrs exp; requires Java |
@@ -88,7 +92,7 @@ Jump to: [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (6)](#sunday-nov-29-6) · [
 | 8:04 AM | [Cybersecurity Senior Software Engineer](https://mercadolibre.eightfold.ai/careers/job/43270645) | Mercadolibre | Antioquia,CO (hybrid) | 45 | senior title, years not stated; requires Java |
 | 7:14 AM | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | JP Morgan Chase | Newark, DE, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (54)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (53)
 
 <details><summary>Show</summary>
 
@@ -143,7 +147,6 @@ Jump to: [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (6)](#sunday-nov-29-6) · [
 | 7:37 PM | [Senior Software Engineer, Endorsement](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/32576) | Chubb | Philadelphia, PA, United States; Jersey… | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 7:24 PM | [Software Engineer II](https://jobs.smartrecruiters.com/Dominos/744000163361790-software-engineer-ii) | Domino's | Ann Arbor, MI, United States | 25 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:55 AM | [Automation Software Engineer](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a) | Array Behavioral Care | Nationwide Remote (remote) | 15 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
-| date only | [Applications Development Sr Programmer Analyst](https://citi.eightfold.ai/careers/job/859038849447) | Citi | Irving, TX, US (hybrid) | 28 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 10:21 AM | [Senior Java Developer — Enterprise API Integrations](https://www.abclegal.com/job-openings/job?id=8214142003&gh_jid=8214142003) | Abclegalservices | US (Remote) (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:30 AM | [Middle Full-Stack Engineer (React, Java)](https://jobs.smartrecruiters.com/Miratech1/744000163093379-middle-full-stack-engineer-react-java-) | Miratech1 | New York, NY, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:10 AM | [Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000162772739--full-stack-java-engineer) | Miratech1 | Texas City, TX, United States +1 more (remote) | 27 | rules: 6+ yrs exp; asks for 6+ years of experience |
