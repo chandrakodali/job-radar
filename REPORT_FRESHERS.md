@@ -1,27 +1,31 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**264 jobs**, newest first. Updated Tue Dec 1, 6:45 AM CST from 15,481 company job boards and other sources.
+**265 jobs**, newest first. Updated Tue Dec 1, 7:26 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 73 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (61)](#tuesday-nov-24-61)
+Coverage check: of 5,667 matching jobs that job sites and feeds listed this week, 653 (11%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (5)
+Jump to: [Tue 1 (6)](#tuesday-dec-1-6) · [Mon 30 (61)](#monday-nov-30-61) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (60)](#tuesday-nov-24-60)
+
+## Tuesday, Dec 1 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Trainee Associate Engineer (Factory Automation)](https://globalfoundries.eightfold.ai/careers/job/563980770478488) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
+| 6:56 AM | [Revenue System Support Analyst](https://boards.greenhouse.io/tegnainc/jobs/5298902007?gh_jid=5298902007) | Tegnainc | Tysons, Virginia, United States | 75 | 1+ yrs exp |
 | 5:13 AM | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148536-help-desk-associate-bureau-of-early-intervention) | Cityofnewyork | Long Island City, NY, United States | 75 | entry-level title |
 | 12:27 AM (seen) | [Technical Sourcer - Engineering - San Jose (Third-Party Associate)](https://lifeattiktok.com/search/7535919991884990727) | TikTok | San Jose, California, United States of … | 70 | entry-level title; 1+ yrs exp |
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (60)
+## Monday, Nov 30 (61)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Unlicensed Tech Associate](https://careers-primehealthcare.icims.com/jobs/292488/unlicensed-tech-associate/job) | Prime Healthcare | Newark, NJ, United States | 75 | entry-level title |
 | 9:08 PM | [AI-Native Founder’s Associate](https://jobs.gem.com/aoniclife/am9icG9zdDrkZFK2O80LpZGRMWHGhIpi) | Aoniclife | San Francisco (onsite) | 80 | entry-level title |
 | 8:36 PM | [Analytics Engineer I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02307472-7039-4ed3-bacb-7c30eec440ed&ccId=19000101_000001&jobId=9206112280405_63&lang=en_US) | 02307472 7039 4Ed3 Bacb 7C30E… | DENVER, CO +1 more | 85 | entry-level title; 0-2 yrs exp |
 | 7:59 PM | [Vet Clinic Implementation Associate](https://jobs.ashbyhq.com/Vetcove/7b0eb2c5-e6f1-4f5b-b366-ad5c8ed6b8c6) | Vetcove | Remote (remote) | 67 | entry-level title; no future H-1B sponsorship |
@@ -246,7 +250,7 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
 | 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (61)
+## Tuesday, Nov 24 (60)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -310,9 +314,8 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 8:18 AM | [Systems Operator Administrator](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9115) | Cbha Fa Us2 Oraclecloud Com | Irving, TX, United States (onsite) | 80 | entry level (from the text) |
 | 8:16 AM | [Applied AI Engineer](https://jobs.smartrecruiters.com/Eurofins/744000163468691-applied-ai-engineer) | Eurofins | Stafford, TX, United States | 70 | 1+ yrs exp; no future H-1B sponsorship |
 | 8:15 AM | [Client Onboarding Implementation Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811658) | JP Morgan Chase | Plano, TX, United States | 85 | entry-level title; 1+ yrs exp |
-| 7:14 AM | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | JP Morgan Chase | Newark, DE, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1160)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1162)
 
 <details><summary>Show</summary>
 
@@ -324,6 +327,8 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | date only | [Software Engineer - SONiC Verification](https://nvidia.eightfold.ai/careers/job/893397008492) | Nvidia | Ra'anana, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Associate Engineer, Process Engineering (F7 Diffusion)](https://globalfoundries.eightfold.ai/careers/job/563980771018266) | Globalfoundries | SG (onsite) | 85 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
 | date only | [Software Development Engineer, Bespoke Solutions; ADC Hardware & Soft…](https://www.amazon.jobs/en/jobs/10617618/software-development-engineer-bespoke-solutions-adc-hardware-software-team) | Amazon Development Center U.S… | Arlington, Virginia, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
+| date only | [Database Administrator (AHT)](https://ngc.eightfold.ai/careers/job/1340075641400) | Ngc | Beavercreek, OH, US (onsite) | 50 | rules: 6+ yrs exp; needs: security clearance |
+| 7:00 AM | [Systems Administrator - End User Services & IT Planning - Akron First…](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105130) | FirstEnergy | Akron, OH, United States | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 5:33 AM | [Assistant Commissioner, Quality Assurance and Inspection Services Ope…](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148802-assistant-commissioner-quality-assurance-and-inspection-services-operations) | Cityofnewyork | New York, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 5:33 AM | [Analyst - Applications Development](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149056-analyst-applications-development) | Cityofnewyork | New York, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:27 AM (seen) | [Smart Home Systems Technician](https://bettertalentinc.catsone.com/careers/113790-General/jobs/16877490-Smart-Home-Systems-Technician/) | Bettertalentinc |  | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -347,6 +352,8 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 11:52 PM | [Technical Support Engineer](https://jobs.ashbyhq.com/Roadrunner/1369ed3e-3b59-44c0-98cf-a61d093100a3) | RoadRunner | Remote; San Francisco (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:07 PM | [Computer Vision Engineer – Features & Products - Remote (San Francisc…](https://jobs.lever.co/jobgether/a4c2af7b-2aee-418f-bfcc-f3b5e95e4ffb) | Jobgether | San Francisco Bay Area +3 more (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Power Products Technical Specialist - Texas](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13533) | Jcb | San Antonio, TX, US | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
+| 11:00 PM | [Implementation Specialist](https://jobs.dayforcehcm.com/en-US/crisis24/CANDIDATEPORTAL/jobs/25580) | Crisis24 | Annapolis, MD, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:00 PM | [Electronic Health Record, System Analyst](https://careers-riversidehealth.icims.com/jobs/10202/electronic-health-record%2c-system-analyst/job) | St. John's Riverside Hospital | Yonkers, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:23 PM | [Cloud Platform Infrastructure Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014464) | Emerson Electric | Austin, TX, United States (hybrid) | 75 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 10:19 PM | [Commercial Technical Support](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3585158) | Socket Telecom LLC | Columbia, MO, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:13 PM | [Full Stack Engineer](https://jobs.ashbyhq.com/k-ID/61b14dc0-d61a-4cc2-9727-d8446ba38e7a) | k-ID | Seattle (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -714,9 +721,5 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 4:56 PM (seen) | [Software Developer UIUX](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16874437-Software-Developer-UIUX/) | Newgentechnologies |  | 30 | rules: 11+ yrs exp; asks for 11+ years of experience |
 | 4:56 PM (seen) | [Facility Security IT Specialist Federal Customer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16874364-Facility-Security--IT-Specialist--Federal-Customer/) | Newgentechnologies |  | 45 | rules: 3+ yrs exp; needs: TS/SCI Clearance |
 | 4:56 PM (seen) | [Systems Engineer Research Infrastructure Lab Platforms Government Cus…](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16874335-Systems-Engineer--Research-Infrastructure--Lab-Platforms--Government-Customer/) | Newgentechnologies |  | 25 | rules: 8+ yrs exp; location unclear; needs: TS/SCI Clearance |
-| 4:56 PM (seen) | [Systems Administrator](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16873393-Systems-Administrator/) | Newgentechnologies |  | 30 | rules: 7+ yrs exp; needs: Secret Clearance |
-| 4:56 PM (seen) | [Full Stack Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16872596-Full-Stack-Developer/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; needs: Public Trust Clearance |
-| 4:56 PM (seen) | [Cyber Network Defense Analyst CNDA](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16868163-Cyber-Network-Defense-Analyst-CNDA/) | Newgentechnologies |  | 45 | rules: 4+ yrs exp; needs: TS/SCI Clearance |
-| 4:56 PM (seen) | [System Administrator](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16865747-System-Administrator/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
