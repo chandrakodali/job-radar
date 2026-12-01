@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**265 jobs**, newest first. Updated Tue Dec 1, 5:26 AM CST from 15,436 company job boards and other sources.
+**265 jobs**, newest first. Updated Tue Dec 1, 5:42 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 73 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,579 matching jobs that job sites and feeds listed this week, 647 (11%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (62)](#tuesday-nov-24-62)
 
@@ -315,7 +313,7 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 7:14 AM | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | JP Morgan Chase | Newark, DE, United States | 75 | entry-level title |
 | 6:09 AM | [Associate Security Engineer - IT](https://jobs.ashbyhq.com/asymmetric.re/34a2fb22-456c-4466-b7e0-d947a17f5c0d) | Asymmetric Re | AMER (remote) | 55 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1162)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1157)
 
 <details><summary>Show</summary>
 
