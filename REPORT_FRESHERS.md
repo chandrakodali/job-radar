@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**276 jobs**, newest first. Updated Tue Dec 1, 4:28 PM CST from 15,436 company job boards and other sources.
+**276 jobs**, newest first. Updated Tue Dec 1, 4:46 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,938 matching jobs that job sites and feeds listed this week, 823 (13%) were already found on the employers' own boards; the rest are listed from those sources.
+82 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Tue 1 (62)](#tuesday-dec-1-62) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (19)](#tuesday-nov-24-19)
 
@@ -100,7 +98,7 @@ Jump to: [Tue 1 (62)](#tuesday-dec-1-62) · [Mon 30 (60)](#monday-nov-30-60) · 
 | 5:14 PM | [IT Technician](https://jobs.ashbyhq.com/TerraFirma-Inc/c53908c0-bf1e-46f4-bf16-472d32fae684) | TerraFirma Inc | Robot Ranch (Austin, TX) (onsite) | 80 | 1+ yrs exp |
 | 4:51 PM | [International Graduate Program – System Application Engineer for AI P…](https://infineon.eightfold.ai/careers/job/563808971774409) | Infineon | San Jose, CA, US (onsite) | 90 | entry-level title; 0-2 yrs exp |
 | 4:42 PM | [Technical Support Associate](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3fd9ccdd-18fd-4994-b2d1-404785913405&ccId=19000101_000001&jobId=9202129638566_41&lang=en_US) | 3Fd9Ccdd 18Fd 4994 B2D1 40478… | Sulphur Springs, TX | 75 | entry-level title |
-| 4:23 PM | [Test Center Administrator - Culver City, CA](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26802) | Pearson | Culver City, CA, United States +1 more (onsite) | 80 | 1+ yrs exp |
+| 4:23 PM | [Test Center Administrator - Culver City, CA](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26802) | Pearson | Culver City, CA, United States (onsite) | 80 | 1+ yrs exp |
 | 3:35 PM | [People Data Analyst](https://job-boards.greenhouse.io/braze/jobs/8400152) | Braze | New York City +1 more | 75 | entry level (from the text) |
 | 3:18 PM | [Autonomy Software Engineer](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854) | Skydio | San Mateo, California, United States (hybrid) | 95 | 1+ yrs exp; entry level (from the text); E-Verify |
 | 3:12 PM | [Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696545) | HEARTLAND BUSINESS SYSTEMS LLC | Little Chute, WI, United States (remote) | 67 | 1+ yrs exp; staffing/consulting firm: verify it's real |
