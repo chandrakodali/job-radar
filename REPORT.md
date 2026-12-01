@@ -1,18 +1,23 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**135 jobs**, newest first. Updated Tue Dec 1, 3:23 PM CST from 15,481 company job boards and other sources.
+**136 jobs**, newest first. Updated Tue Dec 1, 3:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (8)](#tuesday-nov-24-8)
+Coverage check: of 3,293 matching jobs that job sites and feeds listed this week, 1,786 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (27)
+Jump to: [Tue 1 (30)](#tuesday-dec-1-30) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (6)](#tuesday-nov-24-6)
+
+## Tuesday, Dec 1 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:32 PM | [IT Security & Infrastructure Engineer](https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8) | Easy Street Capital | Irvine, California (onsite) | 70 |  |
+| 3:20 PM | [Site Reliability Engineer, Platform SRE](https://careers.rivian.com/jobs/39056?lang=en-us) | Rivian | Normal, Illinois; Atlanta, Georgia | 60 | 3+ yrs exp |
 | 2:48 PM | [HPC Platform Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75134) | Ford Motor Company | Dearborn, MI, United States (remote) | 57 | 3+ yrs exp |
+| 2:48 PM | [HPC Platform Engineer](https://ford.eightfold.ai/careers/job/563568454302491) | Ford | Dearborn, MI, US (onsite) | 65 | 3+ yrs exp |
 | 2:14 PM | [Senior Software Engineer - MAIA System Infrastructure](https://microsoft.eightfold.ai/careers/job/1970393557053468) | Microsoft | US +1 more (onsite) | 65 | 4+ yrs exp; senior title |
 | 1:15 PM | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/6272ab62-dd07-4d2e-a92e-96d4659e1b9d) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas |
 | 1:07 PM | [Sr. DevOps Engineer](https://jobs.gem.com/groq/am9icG9zdDqpuchNP7nU1syBg7Oav2m_) | Groq | San Francisco Bay Area; New York City A… (onsite) | 60 | senior title, years not stated |
@@ -170,7 +175,7 @@ Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 60 | no future H-1B sponsorship; priority company |
 | 8:49 AM | [Virtualization Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5197459007) | ALTEN Technology | Cambridge, Massachusetts, United States | 50 |  |
 
-## Tuesday, Nov 24 (8)
+## Tuesday, Nov 24 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -180,10 +185,8 @@ Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 5:07 PM | [Site Reliability / Cloud Platform Engineer (Agent Infra)](https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1) | Baseten | San Francisco (hybrid) | 70 |  |
 | 5:07 PM | [Senior Platform Engineer, Infrastructure](https://jobs.ashbyhq.com/helius/ef6939bf-2f91-44fb-ae32-df9ba9272dc3) | Helius | North America (remote) | 45 | 3+ yrs exp; senior title |
 | 4:01 PM | [Demo Platform Engineer](https://jobs.ashbyhq.com/vClusterLabs/d150af34-b735-4ad0-8bc2-34af0267f4c7) | vCluster Labs | United States (remote) | 62 |  |
-| 3:37 PM (seen) | [United States Senior Network Engineer](https://careers.tql.com/en_US/TQLexternalcareers/JobDetail/United-States-Senior-Network-Engineer/19730) | Tql Avature Net |  | 20 | senior title, years not stated; location unclear |
-| 3:32 PM | [Oracle Integration Cloud (OIC) Integration Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4714795006?gh_jid=4714795006) | Accenture | Washington, DC | 55 | no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (307)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (309)
 
 <details><summary>Show</summary>
 
@@ -194,6 +197,7 @@ Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 6:36 PM | [Junior Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4632929) | Foresight Technologies Inc | Tempe, AZ, United States | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
 | 5:27 PM | [Telemetry Engineer II](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9e26f425-d064-4c19-9e7b-cc8236837a7c&ccId=19000101_000001&jobId=9200922096148_12&lang=en_US) | 9E26F425 D064 4C19 9E7B Cc823… | Huntsville, AL | 40 | rules: 3+ yrs exp; needs: Security Clearance |
 | 5:00 PM | [Network and Computer Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700553) | Accora | Fort Belvoir, VA, United States | 35 | rules: 6+ yrs exp; E-Verify; needs: Security Clearance |
+| 3:22 PM | [Core Network Administrator III](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003785) | GCI | United States | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 3:04 PM | [Senior Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205256829873_7&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Odenton, MD | 30 | rules: 12+ yrs exp; senior title; needs: TS/SCI clearance |
 | 2:32 PM | [Systems Administrator II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698982) | Accora | Ogden, UT, United States | 45 | rules: 4+ yrs exp; E-Verify; needs: Security Clearance |
 | 2:10 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5313428007) | M9Solutions | Chantilly, VA - TS/SCI clearance with C… | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
@@ -228,6 +232,7 @@ Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · 
 | date only | [1700 - Network Engineer III](https://apply.workable.com/sigmadefense/j/ADEF1E5B14/) | Sigma Defense | San Diego, California, United States | 45 | rules: 4+ yrs exp; senior title; needs: security clearance |
 | date only | [Network Engineer II](https://apply.workable.com/thorlabs/j/2B97CAD42B/) | Thorlabs | Newton, New Jersey, United States | 25 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Systems Administrator](https://rsisecurity.applytojob.com/apply/jktif6sj4H/Systems-Administrator) | RSI Security | United States | 45 | rules: no future H-1B sponsorship; needs: ITAR |
+| date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/121) | Michiganbroadbandservices | Iron Mountain, Michigan | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 10:37 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:07 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/blitzy/86fba319-cab0-4e87-887d-5a496a09b989) | Blitzy | Cambridge, MA (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -259,6 +264,7 @@ Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 11:00 PM | [IT Operation Services - OT System Administrator](https://jobs.dayforcehcm.com/en-US/smcnorthamerica/CANDIDATEPORTAL/jobs/8070) | Smcnorthamerica | Noblesville, IN, US | 60 | rules: 1+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Reliability Engineer](https://careers-magnera.icims.com/jobs/27583/reliability-engineer/job) | Magnera | Waynesboro, VA, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [2nd Shift - Journeyman Network & Computer System Administrator](https://hotjobs-teksynap.icims.com/jobs/10524/2nd-shift---journeyman-network-%26-computer-system-administrator/job) | UNAVAILABLE | Eglin AFB - Destin, FL, United States | 45 | rules: 3+ yrs exp; needs: TS/SCI clearance |
+| 11:00 PM | [Junior Network Engineer](https://hotjobs-teksynap.icims.com/jobs/10590/junior-network-engineer/job) | UNAVAILABLE | Huntsville, AL, United States | 70 | rules: entry-level title; 1+ yrs exp; needs: security clearance |
 | 8:58 PM | [Network Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dbdd623-584f-49ff-9c37-77cd8670f636&ccId=19000101_000001&jobId=9200607793300_133&lang=en_US) | 1Dbdd623 584F 49Ff 9C37 77Cd8… | US | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:50 PM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698409) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:48 PM | [Agentic Development Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698391) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -451,7 +457,6 @@ Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 3:48 PM | [Azure Cloud Security Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5494040008) | Lightfeatheriollc | Washington, DC | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 3:46 PM | [Senior Azure Cloud Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5494036008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 3:38 PM | [New Grad 2027 - Mission Reliability Engineer I](https://boards.greenhouse.io/relativity/jobs/8960854002?gh_jid=8960854002) | Relativity Space | Long Beach, California, United States | 60 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
-| 3:24 PM | [Geospatial Systems Administrator](https://job-boards.greenhouse.io/geocgi/jobs/4522769009) | Geospatial Consulting Group I… | Remote (remote) | 22 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 3:21 PM | [Senior DevOps Engineer - Edge & Test Infrastructure](https://jobs.lever.co/ana-corp/a946b13e-5181-4b1b-90c0-cb15cd09271e) | Ana Corp | Henderson, Nevada (onsite) | 45 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 1:15 PM | [Senior Site Reliability Engineer](https://jobs.workable.com/view/qjiQhiLmBT1WVA8ywTrzuP/senior-site-reliability-engineer-in-santa-barbara-at-umbra) | Umbra | Santa Barbara, California (onsite) | 53 | rules: senior title, years not stated; needs: security clearance |
 | 11:22 AM | [Telemetry Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917101229) | Mtsi Va | Huntsville, AL, US (onsite) | 38 | rules: 3+ yrs exp; needs: security clearance |
