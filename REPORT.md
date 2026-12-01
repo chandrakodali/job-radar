@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**136 jobs**, newest first. Updated Mon Nov 30, 7:55 PM CST from 15,481 company job boards and other sources.
+**135 jobs**, newest first. Updated Mon Nov 30, 8:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 69 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (8)](#monday-nov-23-8)
+Coverage check: of 3,009 matching jobs that job sites and feeds listed this week, 1,715 (56%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (7)](#monday-nov-23-7)
 
 ## Monday, Nov 30 (35)
 
@@ -171,7 +173,7 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (8)
+## Monday, Nov 23 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -182,9 +184,8 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 11:00 PM | [Junior Systems Administrator](https://jobs.dayforcehcm.com/en-US/communitycollege/CANDIDATEPORTAL/jobs/319) | Communitycollege | Monaca, PA, US | 48 | entry-level title |
 | 11:00 PM | [Network Administrator](https://jobs-nffinc.icims.com/jobs/3497/network-administrator/job) | NFF Inc | DC, United States | 33 | 3+ yrs exp |
 | 8:51 PM | [Systems Administrator – Cybersecurity & Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687380) | SelecTransportation Resources… | Houston, TX, United States | 48 | 3+ yrs exp |
-| 8:00 PM | [Production Engineer, Infrastructure](https://jobs.ashbyhq.com/mercor/0ff1a380-a976-411f-ab3d-9bf8cb2ef383) | Mercor | San Francisco (onsite) | 65 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (281)
 
 <details><summary>Show</summary>
 
@@ -194,6 +195,7 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 8:50 PM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698409) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:48 PM | [Agentic Development Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698391) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:46 PM | [IT Cloud and Security Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fdec5e01-7972-4ed7-916b-39eacf46093c&ccId=19000101_000001&jobId=9200921322742_1&lang=en_US) | Fdec5E01 7972 4Ed7 916B 39Eac… | Maple Grove, MN; San Jose, California | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
+| 7:57 PM | [Senior Embedded Engineer - Build, CI/CD and Release](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305676) | Uber | Sunnyvale, CA, United States | 25 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 7:07 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000164428889-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:59 PM | [Sr IT Systems Engineer, Identity & Automation](https://job-boards.greenhouse.io/thetradedesk/jobs/5312395007) | The Trade Desk | Ventura | 25 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
 | 6:53 PM | [Production Engineer, 1st shift, Tonganoxie, KS](https://dsm.eightfold.ai/careers/job/562949979000114) | Dsm | Tonganoxie, KS, US (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
