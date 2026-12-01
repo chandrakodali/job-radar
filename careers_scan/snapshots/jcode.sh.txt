@@ -3,7 +3,7 @@ High performance coding agents, written in Rust.
 Built for demanding development workflows with many agents working in parallel.
 curl -fsSL https://jcode.sh/install | bash
 macOS Linux Windows Desktop app beta
-iPhone beta · Pricing · Enterprise · justrust · Ambition · GitHub · Discord
+iPhone beta · Pricing · Enterprise · justrust · GitHub · Discord
 Inline image rendering
 Resume menu
 LaTeX rendering
@@ -225,67 +225,34 @@ Super+N opens a session beside the one you are in.
 Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
-v1.1.1
-2026-11-23 · today
+v1.2.4
+2026-11-30 · 1d ago
 Release notes pending. Automatically listed from commit messages.
-docs update weekly stars chart
-commit Wait for network recovery and auto-resume active turns after disconnects
-gemini native deferred tool loading via Interactions tool retrieval
-tui show late MCP tool announcement as a one-line summary
-commit kv cache: learn implicit-cache tail gap, flag read regressions and outlier gaps
-antigravity support reasoning effort switching via sibling models
-failover fix automatic account routing for Antigravity quota 429s
-mcp announce late MCP tools by name and short description; fetch schemas via mcp search
-release keep Discord updates and release notes complete across bundled changes
-release fix draft baselines, auto-multipart Discord posts, and in-place refresh
-release strip dangling unclosed backticks in legacy self-dev bullets
-gemini stream thought summaries live over SSE for Gemini and Antigravity
-update add one-command prerelease switching and live reload across installer, CLI, and TUI
-feat paste any API key with auto-detection, validation, and masking
-doctor update Antigravity SSE docs and add live thought probe tests
-feat unify collapsible OAuth/device progress cards and OpenAI TUI device fallback
-commit Gemini 4 context fallback 1M; hide retired Gemini OAuth row from account router without a Cloud project
-commit gemini/antigravity: send dynamic thinkingBudget/thinkingLevel for live thoughts
-feat 4-option login choice (OpenAI, Claude, API key, Skip) and login TUI tests
-fix resolve auto-import detection, validation, and TUI activation bugs
-feat shorten /login picker to starter list with More providers expansion
-fix advertise image input support on AntigravityProvider
-fix prevent infinite client/server reload loops on Termux and duplicate installs
-release include version number in Linux prerelease titles and Discord headings
-fix index and rank todo-plan user_intention in session picker search
-feat prefix phrase search, single-word intent rank, and match-reason hints
-release split Visual & UI Discord notes, add image attachments and before/after PNG composer
-fix keep /login starter list compact and prevent ACTION header count clipping
-tui render local Markdown images inline via Kitty/Sixel image pipeline
+feat add live BYOK Vault tab backed by AuthProxy /v1/vault/summary
+feat show runtime version and last-updated age in dashboard header
+feat add explicit session counts and per-component RAM profile breakdown
+commit Clear stale goal cannot_complete when resuming or adding work
+v1.2.3
+feat wire BYOK OAuth import, ByokTenantProvider, and full Jcode TUI for --serverless
+feat add event-driven release reload (/v1/admin/reload) and checkpoint-resume on boot
+v1.2.2
+chore point desktop launcher at https://runtime.jcode.sh
+fix explicitly strip selfdev, desktop_selfdev, and debug_socket from serverless registry
 docs update downloads badge
-release add automatic diff highlight boxes and --auto-crop to compose_before_after.py
-tui add client:cells[:WxH] debug command and exact TUI cell renderer in compose_before_after.py
-release render TUI cell frames at HiDPI with JetBrainsMono Nerd Font (regular/bold/italic)
-release match real terminal look in compose_before_after.py (#000000 bg, 1.18x line height, exact cell advance)
-release capture half-width client:cells:64x34 frames for side-by-side Before/After PNGs
-commit Add per-provider compaction threshold overrides
-release fix HiDPI header/badge scaling, 2-pass bg/text rendering, and vector ▰/▱ bars in compose_before_after.py
-release require visually inspecting generated Before/After PNGs with read before attaching
-commit Suppress always-on Jarvis capture during companion push-to-talk
-commit Default Jarvis Jev action_probability threshold to 0.5
-release vector-draw box-drawing borders and fallback font for ★/☆ in compose_before_after.py
-release add --before-crop-rows/--after-crop-rows and 1:1 vertical padding to compose_before_after.py
-feat top /login starter providers (OpenAI, Anthropic, Gemini, API key, Auto Import) and selfdev screenshot/before-after actions
-commit Synthesize transcripts, sanitize captures, and auto-attach selfdev Discord UI diffs
-commit Normalize jarvis_user role on SoftInterruptInjected so final transcripts render cleanly
-fix resolve formatting, clippy, dead-code, and guardrail baselines for v1.1.0
-test update login prompt and progress card test assertions for v1.1.0
-fix update url to 2.5.9 for RUSTSEC-2026-0592
-commit Add contextual subscription nudges and one-step browser login on /subscribe and /cloud
-fix omit redundant effort suffix on effort-named Gemini models
-commit Publish Linux self-dev builds as real semver releases with paginated platform fallback
-commit Double token plan inference credits from 2x to 4x
-commit Download latest verified justrust release binary in hosted CI
-v1.0.3
-2026-11-22 · 1d ago
-Antigravity Google login, scriptable API-key setup, and always-on Jarvis voice
-Release highlights.
-highlight Google personal accounts now sign in through Antigravity with Gemini 4 (Neon) as the default model and pooled Gemini, Argon, and Claude quota bars in the account router.
-highlight Every API-key provider now supports non-interactive login with --api-key, --api-key-env, and --json, including scripted AWS Bedrock and Azure OpenAI setup.
-highlight Always-on Jarvis voice now streams live captions as you speak, recovers automatically after network outages, and keeps a session-only replay history of accepted requests.
+fix point DEFAULT_SERVERLESS_URL at https://runtime.jcode.sh
+v1.2.1
+commit Update README mark to front-angle GPU SDF render
+feat include hosted Linux ARM64 in direct self-dev releases
+feat wire live Jcode account verifier (api.jcode.sh/v1/me) into start_agent_gateway
+fix give FreeBSD release VM 10 GB RAM + 4 GB swap to prevent OOM
+commit Render assistant transcript messages in cyan labeled boxes
+commit Revert "Render assistant transcript messages in cyan labeled boxes"
+feat switch jcode --serverless to SSH-free HTTPS /v1/auth/exchange client
+v1.2.0
+tui auto-normalize voice waveform height to visible peak
+commit Update README mark to GPU SDF drafted + cross-hatch style
+fix propagate exit code in run_with_mirror_retry and verify macOS asset before titling
+chore bump version to 1.2.0 and sync Cargo.lock
+v1.1.9
+release View the full release on GitHub
 in maintenance

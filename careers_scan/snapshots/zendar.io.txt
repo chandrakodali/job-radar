@@ -23,16 +23,6 @@ You want your work running on real robots at real sites, not only in simulation.
 You enjoy working across the stack: hardware, signal processing, ML and software.
 You care about cost and efficiency; automotive taught us that every component counts.
 You like owning problems end to end in a small team.
-Teams
-Where we’re hiring
-01 Robotics & autonomy
-Perception, path planning, control and robot software.
-02 AI & data
-Models and pipelines that turn robot data into answers.
-03 Field operations
-Deploying, running and maintaining robots on customer sites.
-04 Product
-Defining missions and what each round delivers to site teams.
 Job openings
 Open roles
 Role

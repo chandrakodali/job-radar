@@ -47,9 +47,8 @@ RAG vs fine tuning comes down to what your team can measure after launch. Compar
 Cloud
 Integration That Scales: Evaluating API and System Integration Partners
 Learn how to evaluate API and system integration partners on architecture, governance, and delivery model, with eight firms compared side by side.
-Community & Culture
-Building Community Through the Women’s Commission at Improving Mexico
-Melisa Quesada looks back on her year as Women’s Commission President at Improving Mexico, from the Women Speakers Program to Wonder Women.
+Beyond the Stopwatch: OpenSearch’s Columnar Engine vs ClickHouse on a Billion Logs and Traces
+A benchmark and total cost of ownership (TCO) analysis reveals that while self-managed ClickHouse remains the faster engine for large-scale log and trace analytics, Amazon OpenSearch Service’s new columnar engine provides comparable performance and a lower total cost when factoring in significant savings on engineer operational time.
 FAQS
 Popular Questions About Working at Improving
 Still have questions about working at Improving? Below, we answer some of the most common inquiries we receive. If you still can't find what you’re looking for, feel free to reach out using the form below and our team will be happy to help.

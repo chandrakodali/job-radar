@@ -1,3 +1,6 @@
+Meet Solenne
+The new B2C distribution for Sylius
+Explore demo
 New B2C Distribution - Try it!
 Product
 Elesto
@@ -135,6 +138,7 @@ About
 Team
 Press room
 Brand resources
+Slack
 cyber_Pixel Group
 Store
 Try Sylius

@@ -1,5 +1,5 @@
 AI Software Factory Summit | Feb 22-24, 2027
-Early Bird pricing
+Register now
 The substance is the point.
 Moderne automates software maintenance and migration at scale. It is built on the OpenRewrite lineage and on Lossless Semantic Trees , code represented as queryable, structured data, so recipes can transform millions of lines across thousands of repositories safely.
 That means the people we hire help customers escape decades of technical debt , scale OpenRewrite across multi-repository estates, and architect the distributed systems that make mass code change possible.

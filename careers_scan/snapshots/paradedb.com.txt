@@ -13,7 +13,7 @@ Isaac Van Doren (Platform Engineer — prev. Paytient)
 RJ Barman (Database Engineer — prev. Lark Health)
 Walter Woodall (Database Engineer — prev. AWS DynamoDB)
 Allyn Bottorff (Platform Engineer — prev. Paytient)
-We're primarily distributed across the United States and Canada, with a small office in San Francisco. If you're excited about databases, distributed systems, search, analytics, Postgres, and open source, we'd love to hear from you—even if none of our current openings are a perfect fit. Reach out to us at founders@paradedb.com .
+We're a distributed team with a small office in San Francisco. If you're excited about databases, distributed systems, search, analytics, Postgres, and open source, we'd love to hear from you—even if none of our current openings are a perfect fit. Reach out to us at founders@paradedb.com .
 How We Work
 Quality Over Quantity
 We believe database companies win on engineering excellence. Correctness, performance, and reliability matter. We invest heavily in testing and focus on building systems we're proud to have our names attached to.
@@ -31,10 +31,10 @@ Medical, dental, and vision insurance (US-only)
 401(k) (US-only)
 Flexible PTO
 Bi-annual company offsites
-Office in San Francisco, with remote-friendly culture across the United States and Canada
+Office in San Francisco, with a remote-friendly culture
 Travel stipend to visit San Francisco for remote employees
 Home office and equipment budget
 Open Positions
 Database Engineer — Storage & Query Execution →
-Engineering · Full-time · San Francisco or remote (United States and Canada)
+Engineering · Full-time · San Francisco or remote (United States)
 Platform Engineer — Postgres Platform →

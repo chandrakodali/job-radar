@@ -137,8 +137,8 @@ Bacula is a Swiss based enterprise backup and restore software company that offe
 Why not be part of this dynamic organization that provides you an optimal place to demonstrate your skills and learn new ones as Bacula meets the ever-evolving demands of our customers.
 Positions currently open:
 You may also be interested in:
-network backup
-backup database
+virtual machine backup tools
+vmware backup solution
 microsoft 365 backup
 Trademark Guidelines
 Legal Notice

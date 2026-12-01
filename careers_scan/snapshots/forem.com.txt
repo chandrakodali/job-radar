@@ -14,81 +14,83 @@ Nov 30
 # career
 # leadership
 # beginners
-30 reactions
-5 comments
+122 reactions
+44 comments
 7 min read
-The climb is the story
-Jonathan Murray
+The Third Cup: Still Unfinished Things
+Relatable dev life and leaving work unfinished
+xulingfeng
+for The Third Cup
+# programming
+# ai
+96 reactions
+40 comments
+6 min read
+Three Projects, Three Orgs, and The Third Cup
+Ananya Soni
 # startup
-# entrepreneurship
+31 reactions
+21 comments
+2 min read
+How I'd Hire in the Age of AI | Coffee with Debbie #2
+Debbie O'Brien
+# devrel
+# hiring
 1 reaction
 Add Comment
-4 min read
-The Uncanny Valley of the Stand-Up
-Debashish Ghosal
-# ai
+10 min read
+Score the Client, Not the Project: A 7-Factor Discovery Call for Solo Developers
+Plainwork Studio
+Dec 1
+# freelance
 # productivity
-14 reactions
-1 comment
-2 min read
+14 min read
+This 27-Word Client Brief Failed 10 Checks. Quote It and You'll Work for Free.
+Capafy Factory
+# freelancing
+# tutorial
+8 Years at Google, 4 Different Careers: Honest Trade-Offs of Being a Generalist Engineer
+Pujun Lun
+# learning
+5 min read
+Selling Code on Gumroad: What Works and What Doesn’t
+syncore
+WordPress certification, from a 2010 chat room "no" to a $250 exam
+Courtney Robertson
+# wordpress
+# opensource
+# webdev
 The mental toll of working in tech
 Community stories on impostor syndrome
 Klaudia Grzondziel
 Nov 25
 # mentalhealth
-140 reactions
-78 comments
-The day I shipped a security change I knew would hurt customers
-TH Kim
-# security
-# devops
+153 reactions
+91 comments
+DVA-C03 starts today: what changed for the AWS Developer exam
+Jamie Davis
 # aws
-The QS Mistakes AI Catches in My Own Takeoff, and the Ones It Never Will
-TechCurrents
-# construction
-3 min read
-Your Work Doesn't Speak for Itself: Visibility for Engineering Leaders
-Vladimir Baranov
-# management
-How to set a freelance rate that survives a bad month
-David
-# freelance
-# pricing
-# business
-Product managers or engineers: who does AI replace first?
-Nikul Pandya
-# productengineering
-# software
-5 min read
-AI Certifications for Consultants: Claude, AWS and Microsoft
-Szymon Paluch
 # certification
-# consulting
-8 min read
-I built a tool that reads your resume the way an interviewer does
-Amit Kumar
-# interview
-# webdev
-Rituals are what you collect when you can't collect outcomes
-Hideki Mori
-Python leads tech hiring in DACH: 785 open jobs at 247 employers
-Signalkin
-# datascience
-# hiring
-# europe
-1 min read
-We read 22,306 job postings at 237 companies. 92% of the "remote" ones are closed to India.
-ATS Data Labs
-# remote
+# developer
+I corrected my job-market numbers twice. The third version is the honest one
+David Buchan
+# dataanalysis
 # jobs
-# india
-Negative Marking in Aptitude Tests — When Should You Guess? (The Maths, Worked Out)
-Skills 101
-# programming
+# python
+1 comment
+4 min read
+Your LinkedIn headline is a search query, not a slogan
+Bhavishya Singla
+# linkedin
+One true thing
+Sariel
+# writing
+I Built a Free Tool That Roasts Your GitHub Profile (and Tells You How to Fix It)
+Ahsan Afzal
+# showdev
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Remembering Steven Schrembeck
 How I Feel about the Grace Hopper Celebration Getting Cancelled
-The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 The Software Entropy in the AI Era
 Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
@@ -96,20 +98,21 @@ People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
 Want to make DEV your full-time job? We're hiring a Community Manager!
-Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
+The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Don't Be a Proxy Between Me and Your AI
+Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-What an Anthropic hiring manager stopped asking candidates to do
 My AI-assisted coding interview was a lesson in reading unfamiliar code
+What an Anthropic hiring manager stopped asking candidates to do
 The 2026 Software Engineer Job Market in 6 Numbers
-CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
-No Human Will Ever Write Code Better Than LLMs? Better at What?
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 The Ever Changing Profession of Software Engineering
-TopAccess: Freelancer Review
-Company career page scraper: every open job from any company, by name or domain
-O Engenheiro de Software com a mentalidade voltada ao produto
+No Human Will Ever Write Code Better Than LLMs? Better at What?
 DevOps / SRE Interview Master Guide
+Company career page scraper: every open job from any company, by name or domain
+TopAccess: Freelancer Review
+Are Frontend Developers Cooked? Is Frontend design safe?
 Emotional Deadlocks: When Two People Wait for Each Other to Change First
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in

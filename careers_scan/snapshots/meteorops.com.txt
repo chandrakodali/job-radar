@@ -1,88 +1,34 @@
-Work at MeteorOps
-We're a remote-first team of senior engineers working across many clients, stacks, and industries. Every role below is real, open, and reviewed by a person.
-5 open roles · 6 freelance tracks · Remote-first · Flexible hours
-Engineering
-4 roles About this team
-DevOps Lead Lead and collaborate with a variety of startups, guiding them to elevate their DevOps operations to the next level. Remote · Full Time Remote Full Time Apply
-Kafka Expert Freelance Kafka specialist needed to stabilize and modernize a 6–7 year old on-prem VMware Kafka cluster. Remote · Full Time Remote Full Time Apply
-Senior DevOps Engineer Work with a wide variety of startups and help them take their DevOps operation to the next level. Remote · Full Time Remote Full Time Apply
-Senior Kubernetes Storage Engineer (Rook/Ceph) Senior engineer to own and harden Rook/Ceph object storage for a Kubernetes-based data platform running Spark and Elasticsearch. Remote · Full Time Remote Full Time Apply
-Sales
-1 role About this team
-DevOps Solutions Architect Architect DevOps solutions for our clients, help the engineering team, and build meaningful relationship to drive success across the company Remote · Full Time Remote Full Time Apply
-Freelance projects
-6 roles
-Project-based, hourly, and remote. Pick the track that matches your expertise and we'll match you with client work.
-Cloud Freelance Projects Remote · Freelance Remote Freelance Apply
-DevOps Freelance Projects Remote · Freelance Remote Freelance Apply
-FinOps Freelance Projects Remote · Freelance Remote Freelance Apply
-Kubernetes Freelance Jobs Remote · Freelance Remote Freelance Apply
-PostgreSQL Freelance Projects Remote · Freelance Remote Freelance Apply
-SRE Freelance Projects Remote · Freelance Remote Freelance Apply
-How we hire
-Four steps, no long silences
-Apply
-Send your CV with optional LinkedIn and GitHub links. A person reviews every application.
-Intro call
-A short conversation about your experience, what you're looking for, and key criteria for the role.
-Technical interviews
-Deep-dives matched to the role, covering fundamentals, real scenarios, and problem-solving.
-Meet the CEO
-A final conversation covering advanced skills and mutual fit, then a decision without long silences.
-Hunger for Learning
-We thrive on continuous learning, always seeking knowledge to fuel innovation.
-Take Ownership
-Empowered to take responsibility, we turn ideas into impactful results.
-Make an Impact
-Driven by purpose, we set goals and plan strategically to create change.
-The practical side
-Remote
-Our hybrid model allows a flexible balance between working from home and working from the office.
-Flexible Hours
-We want you to be the best version of yourself, and enabling the freedom for flexible work-hours is part of it.
-Career Growth
-We make it a priority to set a growth path when for each employee, and walk towards the goals set.
-Awesome Team
-Or as one of our engineers phrased it: "Out of this world team, down to earth vibe".
-Learning Opportunities
-Working with a variety of clients, each with its own unique challenges, your engineering skills are going to the next level.
-Michael Zion
-Arthur Azrieli
-Piotr K.
-Piotr R
-Dolev A.
-Krzysztof O.
-Lukasz R
-Beni E.
-Isaac J.
-Jay M.
-Amos A
-Jakub K.
-Garegin T.
-Klaudiusz S.
-Nikita S.
-Bao T.
-Nguyen P.
-Omer M.
-Yakov M
-Chris M.
-Jacob R.
-Ariel L.
-Cristian M.
-Anatoliy D.
-Can't find the perfect position?
-Send us your CV anyways! We will save it for next time a relevant position opens up.
-Frequently Asked Questions
-What are the working hours and expectations for this job?
-Since this is a remote role, the working hours are flexible. The work model in some cases could be hourly-based, and in other cases project-based.
-How does the hiring process work?
-1. Initial Screening of your application and CV
-2. An introductory interview to assess fundamental qualifications and key criteria.
-3. Technical interview/s covering DevOps, Platform Engineering, and SRE principles, as well as proficiency and problem-solving skills.
-4. CEO interview assessing both advanced technical skills and personal character.
-What types of projects will I be working on?
-We work on a wide variety of projects across multiple industries and company sizes, each involving different technologies. Our clients are located in different countries worldwide, providing opportunities to work on international projects. Projects are matched based on the candidate's expertise, ensuring the best fit for both the project requirements and your skillset.
-How is the payment structured?
-We offer hourly contracts and you get paid for the hours worked every month.
-Is there potential for long-term collaboration?
-Absolutely! Most of our engineers stay with us long-term. Even after a project concludes, we usually have new opportunities available, allowing us to continue our collaboration.
+Open DevOps positions
+8 open positions for DevOps, SRE and cloud engineers. Pick one and apply.
+DevOps ( senior )
+Own the reliability and day to day operations of a production platform, with a focus on making changes that are safe, repeatable, and easy for other engineers to understand.
+Potential for extending into part-time capacity
+Experience with AWS, Kubernetes, and Terraform
+Great communication, client-facing presence, and ownership skills
+Good English
+Hybrid
+Interested
+DevOps
+As a DevOps engineer at MeteorOps, you will help client teams run and improve a production platform with an emphasis on reliable delivery and smooth day to day operations.
+Work is fully remote
+Own the day to day work of improving how a production platform is built, deployed, and operated.
+Help implement a project (~400h)
+Experience with AWS, Azure, CI/CD, and Kubernetes
+Cloud · DevOps · Engineer · Frontend · IT Support · Network ( senior )
+As a Senior Cloud and DevOps Engineer at MeteorOps, you will help operate and improve a production platform by making infrastructure reliable, secure, and repeatable.
+Experience with AWS, Ansible, CloudFormation, Docker, Grafana, Jenkins, Kubernetes, Linux, Observability, Python, and Terraform
+As a DevOps engineer at MeteorOps, you will help keep a production platform reliable, secure, and easy for other engineers to run and change.
+Experience with AWS, Azure, Cloud Migration, Helm, Kubernetes, and Terraform
+Communication is a must-have
+Data · DevOps · IT Support
+This role focuses on helping a team improve how they monitor and operate a production platform.
+Help implement a project (~120h)
+Experience with Datadog, Monitoring, and Observability
+Cloud · DevOps · Engineer · IT Support
+In this Cloud, DevOps, and IT Support role, you will help implement a defined project and improve how a production platform is deployed, operated, and supported.
+Help implement a project (~200h)
+Experience with AWS, Cloudflare, GitLab, Monitoring, and Terraform
+Backend ( senior )
+As a Senior Backend engineer, you will join client-facing engineering work focused on strengthening the reliability of a production platform.
+Work from an hours bank of ~80h
+Experience with RabbitMQ

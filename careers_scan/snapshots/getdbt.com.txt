@@ -90,6 +90,8 @@ Lead Full Stack Engineer
 Senior Full Stack Engineer
 Staff Program Manager, Knowledge Management
 Engineering Manager
+Staff Software Engineer, Backend
+USA - New York
 Finance Department
 Global Payroll Analyst
 Tax Manager
@@ -97,7 +99,6 @@ Senior International Accountant
 GTM Finance Manager
 Director, SOX Compliance & Internal Controls
 Sales Compensation Manager Systems and Analytics
-USA - New York
 Revenue Technical Accounting Manager
 IT & Sec Department
 Manager Security Engineer, Operations
@@ -108,10 +109,7 @@ Senior Commercial Counsel
 USA - Philadelphia (dbt)
 Marketing Department
 Marketing Strategy Insights Lead
-Director, Content Marketing
-Lifecycle Marketing Manager
 Enterprise Demand Generation Lead, North America
-Senior Marketing Manager, Commercial
 Enterprise Growth Marketing Lead, EMEA
 London, England, United Kingdom
 Dublin, Dublin, Ireland
@@ -147,7 +145,6 @@ Remote, Illinois, United States, AMER
 Sales Director
 Enterprise Account Executive
 Remote, Minnesota, United States, AMER
-Remote, Arizona, United States, AMER
 Business Development Representative (Sydney)
 Sydney, New South Wales, Australia, APAC
 Business Development Representative (Denver)
@@ -155,6 +152,7 @@ UKI Enterprise Sales AE
 Remote, United Kingdom, EMEA
 Remote, Texas, United States, AMER
 Senior Solutions Architect
+Remote, Massachusetts, United States, AMER; Remote, New York, United States, AMER
 Manager, Sales Engineering Specialists
 Principal Partner Solutions Architect (GSI)
 Senior Sales Compensation Analyst

@@ -1,8 +1,6 @@
-Introducing Langy
 Agent Observability & Evals
 for AI Platform teams
 Trace, test, route and govern every LLM call in your company, from your own agents to the coding assistants your engineers use.
-LLM Ops Coding Agents AI Gateway AI Governance
 Book a demo Self-host in 15 min
 claude code ~/voice-agent
 improve agent · vibe-eval loop

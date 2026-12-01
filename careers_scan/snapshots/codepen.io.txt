@@ -1,11 +1,15 @@
 📝 Blog Post
-Chris’ Corner: Opining on CSS
-It was fun to read Julia Evans’ journey to just writing CSS again, from originally using Tailwind. It’s a very personal journey with personal reasons, and I like the realness of that. Like Julia never really used a build system, which is, dare I say, kind of the point of Tailwind. Without it, instead of […]
+Chris’ Corner: On JPEG XL
+Rough name, isn’t it? JPEG XL. Like JPEG’s, but bigger! That’s, uhhh, not desireable in image format land. Also, I always kinda cringe at using the full image.jpeg extension. I’m an image.jpg kinda guy. Good news here though, it looks like the official extension is actually image.jxl. That should be useful in differentiating for non-supporting […]
 Read More
-of the article "Chris’ Corner: Opining on CSS"
-November 23, 2026
+of the article "Chris’ Corner: On JPEG XL"
+November 30, 2026
 Chris Coyier
 Co-Founder
+Chris’ Corner: Opining on CSS
+It was fun to read Julia Evans’ journey to just writing CSS again, from originally using Tailwind. It’s a very personal journey with personal reasons, and I like the realness of that. Like Julia never really used a build system, which is, dare I say, kind of the point of Tailwind. Without it, instead of […]
+of the article "Chris’ Corner: Opining on CSS"
+November 23, 2026
 Chris’ Corner: Sourcemaps
 Sourcemaps aren’t new, but they’re still fascinating. Neciu Dan recently wrote a good overview article. The CSS and JavaScript we write are likely processed before they become the CSS and JavaScript sent over the internet to a browser. An obvious one is that you might author TypeScript, which is then processed into JavaScript, then bundled, […]
 of the article "Chris’ Corner: Sourcemaps"
@@ -39,8 +43,4 @@ October 20, 2026
 Marie and Chris are on the podcast to talk about our very new v2 API. This baby (slaps the hood) can do it all. It’s complete read/write access to all your Pens, Collections, and Assets. This API isn’t hamstrung by anything, so the door is open to whatever you want to build. We’ve already seen […]
 of the article "444: A Gosh-Dang Full-Blown Read/Write API"
 October 14, 2026
-443: Image Hosting is Quite Powerful on CodePen
-We’ve made several upgrades to uploading/hosting images on CodePen lately. One change, moving to the open-source file-uploading library Uppy, was driven by business concerns. But the benefits are good for everyone: uploads are faster, and the money we saved let us increase file size limits and total storage limits on the higher PRO plans. Plus, […]
-of the article "443: Image Hosting is Quite Powerful on CodePen"
-October 6, 2026
 ← Older posts

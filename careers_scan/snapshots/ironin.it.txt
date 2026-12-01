@@ -4,6 +4,6 @@ Contract (B2B) only. You work through your own company or as a self-employed con
 Why iRonin: 19 years on the market, clients around the world, and AI agents already doing real work in our own delivery, on an agent platform we build ourselves.
 Open roles
 Polyglot software engineer — AI operator (Go, Rust, TypeScript)
-Microsoft Fabric & Power BI consultant (contract)
+Senior polyglot AI operator — financial data
 How we hire AI operators
 A real task done with AI agents, reviewed together with you, not a CV screen alone.

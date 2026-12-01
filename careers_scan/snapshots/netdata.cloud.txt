@@ -396,8 +396,9 @@ Evidence-based answers
 Engineering Insights & Product Updates
 Deep dives into monitoring, infrastructure, and what's new in Netdata.
 Nov 2026
-Root Cause Analysis: 50 Production …
-Most incident work in infrastructure and …
+How Netdata's AI Finds the Root Cause in …
+TL;DR
+Netdata does root cause analysis …
 Oct 2026
 Netdata Dashboard Features: What Is …
 Netdata was born open source, and its core …
@@ -655,8 +656,8 @@ No toxic talent. No office politics. Engineering-led decisions. Assume positive 
 Meaningful Impact
 Code used by millions. Enterprise customers worldwide. Solve real infrastructure problems. See your work matter immediately.
 November 20, 2026
-Root Cause Analysis: 50 Production Incidents, Zero Playbooks
-We ran 100 real infrastructure root cause analyses with 10 open-weight AI models, one pass each, nobody steering. What we found, and how to try it.
+How Netdata's AI Finds the Root Cause in Millions of Metrics
+Netdata's ML finds incident windows without alerts and gives AI the few hundred metrics that matter. Tested on 50 production incidents: 99.78% accurate.
 October 13, 2026
 Netdata Dashboard Features: What Is Free, Open Source and Paid
 The Netdata Agent is open source and the dashboard is free to use with it. What each plan includes, per product, and why teams choose a paid plan.
