@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**146 jobs**, newest first. Updated Tue Dec 1, 5:07 PM CST from 15,436 company job boards and other sources.
+**144 jobs**, newest first. Updated Tue Dec 1, 5:23 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,340 matching jobs that job sites and feeds listed this week, 1,795 (53%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 1 (41)](#tuesday-dec-1-41) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (5)](#tuesday-nov-24-5)
+Jump to: [Tue 1 (41)](#tuesday-dec-1-41) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (3)](#tuesday-nov-24-3)
 
 ## Tuesday, Dec 1 (41)
 
@@ -186,17 +184,15 @@ Jump to: [Tue 1 (41)](#tuesday-dec-1-41) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 60 | no future H-1B sponsorship; priority company |
 | 8:49 AM | [Virtualization Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5197459007) | ALTEN Technology | Cambridge, Massachusetts, United States | 50 |  |
 
-## Tuesday, Nov 24 (5)
+## Tuesday, Nov 24 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [System Administrator II (PAM/ENTRAID)](https://careers-nyu.icims.com/jobs/15735/system-administrator-ii-%28pam-entraid%29/job) | New York University | New York, NY, United States | 33 |  |
 | 8:16 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/base-power/10772e1c-dfad-4161-9e9e-5f34728c4745) | Base Power | Austin, TX (onsite) | 70 |  |
 | 5:55 PM | [IT Infrastructure Support Engineer](https://jobs.workable.com/view/ws2LmrymTb3KPXhHEA4LXa/it-infrastructure-support-engineer-in-auburn-hills-at-samsung-sds-america) | Samsung SDS America | Auburn Hills, Michigan (onsite) | 70 |  |
-| 5:07 PM | [Site Reliability / Cloud Platform Engineer (Agent Infra)](https://jobs.ashbyhq.com/baseten/cfc186d9-261a-46c6-87a9-fb001edf57e1) | Baseten | San Francisco (hybrid) | 70 |  |
-| 5:07 PM | [Senior Platform Engineer, Infrastructure](https://jobs.ashbyhq.com/helius/ef6939bf-2f91-44fb-ae32-df9ba9272dc3) | Helius | North America (remote) | 45 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (306)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (304)
 
 <details><summary>Show</summary>
 
@@ -469,8 +465,6 @@ Jump to: [Tue 1 (41)](#tuesday-dec-1-41) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 4:01 PM | [Senior Azure Engineer](https://job-boards.greenhouse.io/anteristech/jobs/5494031008) | Anteristech | Brooklyn Park, MN | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 1:15 PM | [Senior Site Reliability Engineer](https://jobs.workable.com/view/qjiQhiLmBT1WVA8ywTrzuP/senior-site-reliability-engineer-in-santa-barbara-at-umbra) | Umbra | Santa Barbara, California (onsite) | 53 | rules: senior title, years not stated; needs: security clearance |
 | 11:22 AM | [Telemetry Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917101229) | Mtsi Va | Huntsville, AL, US (onsite) | 38 | rules: 3+ yrs exp; needs: security clearance |
-| date only | [Senior Software Engineer, AI Infrastructure Solutions](https://nvidia.eightfold.ai/careers/job/893398292758) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Senior MEP Engineer – Datacenter Lab Infrastructure](https://nvidia.eightfold.ai/careers/job/893395202912) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Sr Cloud Migration Engineer](https://morganstanley.eightfold.ai/careers/job/549801331846) | Morganstanley | New York, NY, US; Alpharetta, GA, US (onsite) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Technical Leader, SRE/Go development](https://careers.cisco.com/global/en/job/CISCISGLOBAL2025037EXTERNALENGLOBAL) | Cisco | San Francisco, California, United State… | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Site Reliability Engineering Technical Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031554EXTERNALENGLOBAL) | Cisco | Glendale, California, United States of … | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
