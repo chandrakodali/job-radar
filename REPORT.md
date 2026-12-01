@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Tue Dec 1, 12:07 PM CST from 15,436 company job boards and other sources.
+**133 jobs**, newest first. Updated Tue Dec 1, 12:26 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-66 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,251 matching jobs that job sites and feeds listed this week, 1,772 (54%) were already found on the employers' own boards; the rest are listed from those sources.
+60 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Tue 1 (21)](#tuesday-dec-1-21) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (14)](#tuesday-nov-24-14)
 
@@ -183,7 +181,7 @@ Jump to: [Tue 1 (21)](#tuesday-dec-1-21) · [Mon 30 (38)](#monday-nov-30-38) · 
 | 1:11 PM | [Senior Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351358) | Oracle | United States | 55 | 3+ yrs exp; senior title |
 | 12:53 PM | [Senior Software Engineer Backend - Observability & SRE](https://mercadolibre.eightfold.ai/careers/job/45736301) | Mercadolibre | CABA, CABA, AR (onsite) | 60 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (306)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (303)
 
 <details><summary>Show</summary>
 
@@ -441,9 +439,6 @@ Jump to: [Tue 1 (21)](#tuesday-dec-1-21) · [Mon 30 (38)](#monday-nov-30-38) · 
 | 1:15 PM | [Senior Site Reliability Engineer](https://jobs.workable.com/view/qjiQhiLmBT1WVA8ywTrzuP/senior-site-reliability-engineer-in-santa-barbara-at-umbra) | Umbra | Santa Barbara, California +1 more (onsite) | 53 | rules: senior title, years not stated; needs: security clearance |
 | 12:45 PM | [Senior IT Systems Administrator](https://job-boards.greenhouse.io/dragos/jobs/5468281008) | Dragos | United States | 30 | rules: 5+ yrs exp; senior title; needs: Must be a U.S. citizen |
 | 12:41 PM | [Forward Deployment Engineer – Senior - 5G/6G/NTN](https://jobs.keysight.com/jobs/54702?lang=en-us) | Keysight Technologies | San Diego, California | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 12:07 PM (seen) | [Linux Administrator - JobID-0352](https://idtus.pinpointhq.com/en/postings/210b1055-0b74-41bd-94e4-c75a2f6399a8) | Innovative Defense Technologi… | Arlington, VA (onsite) | 20 | rules: 7+ yrs exp; needs: Security Clearance |
-| 11:55 AM | [Research Computing and AI Infrastructure Engineer](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009139) | Vanderbilt University | Nashville, TN, United States (onsite) | 55 | rules: 5+ yrs exp; likely H-1B cap-exempt (verify); asks for 5+ years… |
-| 11:51 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/Intelligence-Security-Laboratories/28b30132-ea74-4230-b9ea-eaa9131ba96a) | Intelligence Security Laborat… | Washington, D.C. (hybrid) | 65 | rules: 4+ yrs exp; needs: security clearance |
 | 11:22 AM | [Telemetry Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917101229) | Mtsi Va | Huntsville, AL, US (onsite) | 38 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Advisor II, DevOps Engineering](https://careers.phillips66.com/job/Houston-Advisor-II%2C-DevOps-Engineering-TX-77042/1453566300/) | Phillips 66 | Houston, TX, United States | 70 | rules: 2+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Amazon Dedicated Cloud Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10613244/amazon-dedicated-cloud-engineer-adc2s) | Amazon Development Center U.S… | Herndon, Virginia, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
