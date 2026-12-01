@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Tue Dec 1, 12:17 PM CST from 15,481 company job boards and other sources.
+**51 jobs**, newest first. Updated Tue Dec 1, 12:55 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 46 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (12)](#tuesday-dec-1-12) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (8)](#wednesday-nov-25-8) · [Tue 24 (4)](#tuesday-nov-24-4)
+Coverage check: of 4,542 matching jobs that job sites and feeds listed this week, 2,688 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (12)
+Jump to: [Tue 1 (13)](#tuesday-dec-1-13) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (8)](#wednesday-nov-25-8) · [Tue 24 (4)](#tuesday-nov-24-4)
+
+## Tuesday, Dec 1 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:02 AM | [Full Stack Java Developer](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34212) | Navy Federal | Vienna, VA, United States; Winchester, … (hybrid) | 65 | no future H-1B sponsorship |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031791EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | 3+ yrs exp; requires Java |
 | 10:34 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352220) | Oracle | Seattle, WA, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 9:36 AM | [Software Engineer III, Metadata Platform](https://job-boards.greenhouse.io/boxinc/jobs/8351020) | Box | Redwood City, CA, United States | 45 | 3+ yrs exp; senior title; requires Java |
@@ -105,9 +108,10 @@ Jump to: [Tue 1 (12)](#tuesday-dec-1-12) · [Mon 30 (13)](#monday-nov-30-13) · 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:28 PM | [Full Stack Software Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&ccId=19000101_000001&jobId=742084417_544&lang=en_US) | 1E214623 C126 4Ee7 A61F D4025… | Remote, US | 35 | rules: 5+ yrs exp; E-Verify; requires Java; needs: security clearance |
+| 12:27 PM | [Software Engineer II – Java/Spring, React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809157) | JP Morgan Chase | Chicago, IL, United States | 40 | rules: 7+ yrs exp; needs: Security Clearance |
 | 11:53 AM | [Full Stack Engineer, Senior](https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/20262370) | Blue Shield of California | Oakland, CA, United States; CA, United … | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:50 AM | [Software Developer (Systems Software)](https://job-boards.greenhouse.io/grvty/jobs/4529076009) | GRVTY | Chantilly, Virginia, United States | 50 | rules: requires Java; needs: Active TS/SCI |
-| 11:17 AM | [Full Stack Developer](https://job-boards.greenhouse.io/grvty/jobs/4528994009) | GRVTY | McLean, Virginia, United States +1 more | 60 | rules: 1+ yrs exp; requires Java; needs: Active TS/SCI |
+| 11:17 AM | [Full Stack Developer](https://job-boards.greenhouse.io/grvty/jobs/4528994009) | GRVTY | McLean, Virginia, United States | 60 | rules: 1+ yrs exp; requires Java; needs: Active TS/SCI |
 | 10:54 AM (seen) | [Software Engineer III](https://jobs.jobvite.com/actionet/job/oDO9BfwV) | ActioNet |  | 15 | rules: 6+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 10:54 AM (seen) | [Software Engineer III](https://jobs.jobvite.com/actionet-review/job/oDO9BfwV) | Actionet Review |  | 15 | rules: 6+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 10:42 AM | [Software Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5311569007) | M9Solutions | McLeansville, NC - Secret clearance req… | 60 | rules: 2+ yrs exp; requires Java; needs: Secret clearance |
@@ -152,7 +156,6 @@ Jump to: [Tue 1 (12)](#tuesday-dec-1-12) · [Mon 30 (13)](#monday-nov-30-13) · 
 | 3:56 PM | [Senior Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74559) | Ford Motor Company | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 3:13 PM | [Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692198) | 54Cc4802 9D48 4217 9C87 243D1… | USA | 18 | rules: 14+ yrs exp; requires Java; needs: TS/SCI clearance |
 | 2:41 PM | [Senior Web Developer - Java, React & AWS](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/213906) | DTCC | Jersey City, NJ, United States; Dallas,… | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| date only | [Software Engineer Level 3 or 4 (AHT)](https://ngc.eightfold.ai/careers/job/1340073709284) | Ngc | Aurora, CO, US; Morrisville, NC, US (onsite) | 65 | rules: 1+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | date only | [Senior Software Developer](https://autodesk.eightfold.ai/careers/job/1443154637843) | Autodesk | ON,CA (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Java Developer](https://jobs.jobvite.com/metaphaseconsulting/job/o1W9Bfwr) | MetaPhase Consulting | United States | 28 | rules: 8+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 10:43 AM | [Senior Full Stack Software Engineer](https://jobs.workable.com/view/fhgMS3aon9YVz5V7P7mwkx/remote-senior-full-stack-software-engineer-in-united-states-at-pavago) | Pavago | Remote, US (remote) | 15 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
