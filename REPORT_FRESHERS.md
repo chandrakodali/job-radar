@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**264 jobs**, newest first. Updated Tue Dec 1, 8:28 AM CST from 15,436 company job boards and other sources.
+**263 jobs**, newest first. Updated Tue Dec 1, 8:44 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 75 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,667 matching jobs that job sites and feeds listed this week, 653 (11%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (61)](#monday-nov-30-61) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (55)](#tuesday-nov-24-55)
+Jump to: [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (61)](#monday-nov-30-61) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (54)](#tuesday-nov-24-54)
 
 ## Tuesday, Dec 1 (10)
 
@@ -254,7 +252,7 @@ Jump to: [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (61)](#monday-nov-30-61) · 
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
 | 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (55)
+## Tuesday, Nov 24 (54)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -312,7 +310,6 @@ Jump to: [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (61)](#monday-nov-30-61) · 
 | 9:46 AM | [Recovery Support Specialist-Full Time Day Shift](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000163492219-recovery-support-specialist-full-time-day-shift) | Northwestern Medicine | DeKalb, IL, United States | 75 | entry level (from the text) |
 | 9:39 AM | [Data Product Analyst](https://jobs.smartrecruiters.com/VusionGroupSA/744000163490029-data-product-analyst-) | Vusion | Dallas, TX, United States (hybrid) | 80 | 1+ yrs exp |
 | 9:23 AM | [Application Engineer I](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162706) | Honeywell | Bentonville, AR, United States | 85 | entry-level title; 1+ yrs exp |
-| 8:29 AM | [Software Engineer I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800132) | JP Morgan Chase | Seattle, WA, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1178)
 
