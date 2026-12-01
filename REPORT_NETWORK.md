@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**33 jobs**, newest first. Updated Tue Dec 1, 2:50 PM CST from 15,481 company job boards and other sources.
+**33 jobs**, newest first. Updated Tue Dec 1, 3:29 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7) · [Tue 24 (1)](#tuesday-nov-24-1)
+Coverage check: of 548 matching jobs that job sites and feeds listed this week, 226 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (4)
+Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7)
+
+## Tuesday, Dec 1 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:32 PM | [IT Security & Infrastructure Engineer](https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8) | Easy Street Capital | Irvine, California (onsite) | 55 | network work in the text |
 | 11:14 AM | [Junior Network Administrator](https://news.ycombinator.com/item?id=50717722) | Synteq | Austin, TX & Chicago, IL | 75 | entry-level title |
 | 10:31 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 45 | 3+ yrs exp |
 | 9:38 AM | [Associate Systems Engineer](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009) | Custom Computer Specialists | Willmington, Delaware | 60 | entry-level title; network work in the text |
@@ -70,19 +73,14 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (13)](#monday-nov-30-13) · [S
 | date only | [Systems, Network & Applications Administrator](https://careers.itw.com/global/en/job/ITWITWUSJR11397EXTERNALENUS) | Illinois Tool Works | Troy, Ohio, United States of America | 50 | network work in the text |
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 75 | no future H-1B sponsorship; priority company |
 
-## Tuesday, Nov 24 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 3:26 PM (seen) | [Senior Network Engineer](https://ats.rippling.com/commandlink/jobs/71132444-df64-43c2-9b85-4199a40e331d) | Commandlink | Remote (United States) (remote) | 37 | senior title, years not stated |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (63)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (64)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:29 PM | [System Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700907) | Accora | Fort George G Meade, MD, United States | 65 | rules: 2+ yrs exp; E-Verify; network work in the text; needs: Secret … |
+| 3:22 PM | [Core Network Administrator III](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003785) | GCI | United States | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 3:04 PM | [Senior Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205256829873_7&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Odenton, MD | 45 | rules: 12+ yrs exp; senior title; needs: TS/SCI clearance |
 | 2:32 PM (seen) | [Senior Network Engineer](https://fusionhcr.catsone.com/careers/43293-General/jobs/16877889-Senior-Network-Engineer/) | Fusionhcr |  | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:04 PM | [Network Engineer](https://job-boards.greenhouse.io/agecareers/jobs/5498109008) | Agecareers | Remote, US (remote) | 42 | rules: 5+ yrs exp; needs: Secret clearance |
@@ -96,9 +94,11 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (13)](#monday-nov-30-13) · [S
 | date only | [Network Engineer 3](https://apply.workable.com/tomorrow-hire/j/883C0052CF/) | Tomorrow Hire | Wise, Virginia, United States +1 more | 40 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Network L3 Engineer](https://careers.capgemini.com/job/Irving%2C-TX-Network-L3-Engineer-TX-75014/1462323233/) | Capgemini | Irving, TX, United States | 30 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
 | date only | [1700 - Network Engineer III](https://apply.workable.com/sigmadefense/j/ADEF1E5B14/) | Sigma Defense | San Diego, California, United States | 60 | rules: 4+ yrs exp; senior title; needs: security clearance |
+| date only | [Network Engineer II](https://apply.workable.com/thorlabs/j/2B97CAD42B/) | Thorlabs | Newton, New Jersey, United States | 40 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 10:27 AM | [Network Technician II](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7146) | Black Box | DENVER, CO, United States | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:49 AM | [Cloud & Systems Administrator](https://jobs.lever.co/redhorsecorp/7e29c1af-9bf0-4290-9b3e-f27c9c5b8b23) | Redhorse | Arlington, VA (hybrid) | 35 | rules: 5+ yrs exp; network work in the text; needs: security clearance |
+| 11:00 PM | [Junior Network Engineer](https://hotjobs-teksynap.icims.com/jobs/10590/junior-network-engineer/job) | UNAVAILABLE | Huntsville, AL, United States | 85 | rules: entry-level title; 1+ yrs exp; needs: security clearance |
 | 8:58 PM | [Network Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dbdd623-584f-49ff-9c37-77cd8670f636&ccId=19000101_000001&jobId=9200607793300_133&lang=en_US) | 1Dbdd623 584F 49Ff 9C37 77Cd8… | US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:18 PM | [IT Systems Engineer](https://jobs.lever.co/arraylabs.io/895b787d-7609-4195-b210-07fd666ae93e) | Array Labs | Redwood City, CA (onsite) | 50 | rules: 3+ yrs exp; network work in the text; needs: security clearance |
 | 4:55 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201322979620_10&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA | 30 | rules: 8+ yrs exp; network work in the text; needs: Secret clearance |
@@ -139,8 +139,6 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (13)](#monday-nov-30-13) · [S
 | 8:43 AM | [1785 - Network Security Engineer II](https://jobs.workable.com/view/hJyoipYnSmErXwnzNgikmg/1785---network-security-engineer-ii-in-san-diego-at-sigma-defense) | Sigma Defense | San Diego, California (onsite) | 53 | rules: needs: security clearance |
 | 8:41 AM | [1755 - Azure Network Engineer](https://jobs.workable.com/view/14nyYYwKSdGDX5ty3vwdTC/1755---azure-network-engineer-in-rome-at-sigma-defense) | Sigma Defense | Rome, New York (onsite) | 58 | rules: needs: security clearance |
 | 8:34 AM | [Sr. Network Engineer](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017057526-sr-network-engineer) | MunsonHealthcare1 | Traverse City, Michigan, United States | 33 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 11:00 PM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/medmetrix/candidateportal/jobs/11688) | Medmetrix | Parsippany-Troy Hills, NJ, US (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 11:00 PM | [Expert Network Engineer](https://careers-markon.icims.com/jobs/8958/expert-network-engineer/job) | Markon | Herndon, VA, United States | 45 | rules: 11+ yrs exp; needs: security clearance |
 | 2:16 PM | [Senior Network Planner](https://accelecom.recruitee.com/o/senior-network-planner-1) | Accelecom | Sandy Springs, Georgia, United States (hybrid) | 23 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 11:00 PM | [Network Administrator II (WAN)](https://careers-abacustech.icims.com/jobs/9190/network-administrator-ii-%28wan%29/job) | Abacus Technology | San Antonio, TX, United States +1 more | 25 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Network Security Administrator II (Boundary)](https://careers-abacustech.icims.com/jobs/9188/network-security-administrator-ii-%28boundary%29/job) | Abacus Technology | San Antonio, TX, United States | 10 | rules: 5+ yrs exp; network work in the text; needs: Top Secret cleara… |
