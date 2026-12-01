@@ -1,18 +1,22 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**34 jobs**, newest first. Updated Mon Nov 30, 6:15 PM CST from 15,481 company job boards and other sources.
+**36 jobs**, newest first. Updated Mon Nov 30, 6:59 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (10)](#monday-nov-30-10) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7) · [Tue 24 (6)](#tuesday-nov-24-6) · [Mon 23 (3)](#monday-nov-23-3)
+Coverage check: of 492 matching jobs that job sites and feeds listed this week, 211 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (10)
+Jump to: [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7) · [Tue 24 (6)](#tuesday-nov-24-6) · [Mon 23 (3)](#monday-nov-23-3)
+
+## Monday, Nov 30 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:19 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697884) | Entech Computer Services LLC | Fort Lauderdale, FL, United States | 55 | E-Verify; network work in the text |
+| 6:17 PM | [Network Infrastructure Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/911) | Akamai Technologies | United States (remote) | 72 | 2+ yrs exp |
+| 6:16 PM | [Network Engineer](https://job-boards.greenhouse.io/botauto/jobs/5497230008) | Bot Auto | Houston, TX | 60 | 4+ yrs exp |
 | 2:59 PM | [Network Engineer (DTP)-59024-005](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044595) | Ejis Fa Us6 Oraclecloud Com | United States | 55 | 3+ yrs exp |
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp; network work in the text |
 | 1:43 PM | [IT Engineer, IAM](https://jobs.ashbyhq.com/leadbank/b4a58e07-964b-4345-a2d6-adab50048287) | Leadbank | New York, NY (Hybrid) (hybrid) | 50 | 4+ yrs exp; network work in the text |
@@ -77,7 +81,7 @@ Jump to: [Mon 30 (10)](#monday-nov-30-10) · [Sun 29 (3)](#sunday-nov-29-3) · [
 | 11:00 PM | [Network Engineer](https://careers-udhgroup.icims.com/jobs/14087/network-engineer/job) | Unified Door and Hardware Gro… | Port Washington, NY, United States | 48 | 3+ yrs exp |
 | 11:00 PM | [Network Administrator](https://jobs-nffinc.icims.com/jobs/3497/network-administrator/job) | NFF Inc | DC, United States | 48 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (58)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (57)
 
 <details><summary>Show</summary>
 
@@ -118,7 +122,6 @@ Jump to: [Mon 30 (10)](#monday-nov-30-10) · [Sun 29 (3)](#sunday-nov-29-3) · [
 | 5:04 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/anteristech/jobs/5494069008) | Anteristech | Brooklyn Park, MN | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 11:51 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/Intelligence-Security-Laboratories/28b30132-ea74-4230-b9ea-eaa9131ba96a) | Intelligence Security Laborat… | Washington, D.C. (hybrid) | 50 | rules: 4+ yrs exp; network work in the text; needs: security clearance |
 | 11:36 AM | [Senior Network Engineer](https://jobs.lever.co/pingwind/5c479818-3615-4b09-9a16-2620457f9a11) | PingWind | Quantico VA (onsite) | 60 | rules: senior title, years not stated; needs: Active Top Secret |
-| date only | [Senior Network Engineer - Deployments](https://nvidia.eightfold.ai/careers/job/893397524029) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | date only | [Network Deployment Engineer, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10612860/network-deployment-engineer-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Broomfield, Colorado, USA | 75 | rules: 1+ yrs exp; needs: security clearance |
 | date only | [Senior Network Engineer - Network Security & Application Delivery](https://careers.tql.com/en_US/TQLexternalcareers/JobDetail/United-States-Senior-Network-Engineer/19730) | Total Quality Logistics | Cincinnati, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Network Consulting Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2025877EXTERNALENGLOBAL) | Cisco | Richardson, Texas, United States of Ame… | 18 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
