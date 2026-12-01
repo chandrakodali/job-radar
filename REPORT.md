@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Mon Nov 30, 5:53 PM CST from 15,481 company job boards and other sources.
+**134 jobs**, newest first. Updated Mon Nov 30, 6:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 69 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (31)](#monday-nov-30-31) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (9)](#monday-nov-23-9)
+Coverage check: of 2,972 matching jobs that job sites and feeds listed this week, 1,709 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (31)
+Jump to: [Mon 30 (32)](#monday-nov-30-32) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (9)](#monday-nov-23-9)
+
+## Monday, Nov 30 (32)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:19 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697884) | Entech Computer Services LLC | Fort Lauderdale, FL, United States | 55 | E-Verify |
+| 5:52 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/649affe5-cec0-40f3-88cd-50d51ba48971) | Bland AI | San Francisco (onsite) | 80 | 1+ yrs exp |
 | 5:12 PM | [Sr Software Engineer – Graph AI Platform Engineering / Onsite](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27603) | Photon | United States | 55 | senior title, years not stated |
 | 3:29 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345839) | Oracle | Nashville, TN, United States +2 more | 50 | senior title, years not stated; repost |
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp |
@@ -191,6 +194,7 @@ Jump to: [Mon 30 (31)](#monday-nov-30-31) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 8:50 PM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698409) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:48 PM | [Agentic Development Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698391) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:46 PM | [IT Cloud and Security Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fdec5e01-7972-4ed7-916b-39eacf46093c&ccId=19000101_000001&jobId=9200921322742_1&lang=en_US) | Fdec5E01 7972 4Ed7 916B 39Eac… | Maple Grove, MN; San Jose, California | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
+| 5:50 PM | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/illumio/239fd2b7-983c-44d2-a783-a055289521c4) | Illumio | Sunnyvale, California - HQ (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:29 PM | [Senior Software Development Engineer, Production Engineering - Tech O…](https://jobs.apple.com/en-us/details/200697132/senior-software-development-engineer-production-engineering-tech-ops) | Apple | United States of America | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | 5:20 PM | [Senior DevSecOps Engineer - DLA DeVSecOps](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699130) | B0291521 07E0 416D A243 75569… | USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
 | 4:57 PM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc) | Glimpse | NYC HQ (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -238,6 +242,7 @@ Jump to: [Mon 30 (31)](#monday-nov-30-31) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | date only | [Sr. Optical Network Engineer, Inter-satellite Link Avionics](https://www.amazon.jobs/en/jobs/10617239/sr-optical-network-engineer-inter-satellite-link-avionics) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 30 | rules: 8+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [Sr. Infrastructure Reliability Engineer, Infrastructure Reliability &…](https://www.amazon.jobs/en/jobs/10617229/sr-infrastructure-reliability-engineer-infrastructure-reliability-quality) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | date only | [Senior MLOps Engineer](https://apply.workable.com/ignite-33/j/E02B9E99C3/) | Ignite 33 | Suitland, Maryland, United States | 45 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
+| date only | [Senior Platform Engineer, Network Infrastructure - DGX Cloud](https://nvidia.eightfold.ai/careers/job/893396382110) | Nvidia | Santa Clara, CA, US; IL,US; US; WA,US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 10:19 AM | [Senior Site Reliability Engineer](https://jobs.smartrecruiters.com/AbbVie/3743990017129676-senior-site-reliability-engineer) | AbbVie | Houston, TX, United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:12 AM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164347456-window-system-administrator-emm-knox-admin-) | Syncreon Consulting | Plano, TX, United States | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; adjace… |
 | 10:08 AM | [Cloud Platform Engineer – Kubernetes / EKS & DevOps](https://jobs.lever.co/jobgether/ce8b1f9f-3c2e-443f-b0d3-ace933ca3f34) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -441,8 +446,6 @@ Jump to: [Mon 30 (31)](#monday-nov-30-31) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 11:00 PM | [Network Engineer](https://careers-udhgroup.icims.com/jobs/14087/network-engineer/job) | Unified Door and Hardware Gro… | Port Washington, NY, United States | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Senior Production Engineer](https://jobs.dayforcehcm.com/en-US/JTEKT/CANDIDATEPORTAL/jobs/21257) | Jtekt | MORRISTOWN, TN, US | 18 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:42 PM | [Software Engineer, ML infrastructure](https://jobs.ashbyhq.com/sesame/7acfa545-7b2c-4fcc-9cc0-fd7a0c7c1419) | Sesame | San Francisco; New York ; Bellevue (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 5:43 PM | [AI Cloud Engineer](https://jobs.lever.co/anavationllc/d83a05bd-6fc1-4122-acde-45d4efffd77c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 5:42 PM | [Deployment Engineer (Logistics & Distribution)](https://jobs.ashbyhq.com/base-power/b02f776d-4446-4236-8e71-f436b95da106) | Base Power | Austin, TX (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Reliability Engineer Level 3](https://ngc.eightfold.ai/careers/job/1340075516260) | Ngc | Chandler, AZ, US (onsite) | 43 | rules: 3+ yrs exp; senior title; needs: security clearance |
 | date only | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Ch…](https://www.amazon.jobs/en/jobs/10612277/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement) | Amazon Kuiper Manufacturing E… | Sunnyvale, California, USA | 23 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [System Administrator](https://jobs.jobvite.com/visionist/job/oNy8AfwN) | Visionist | Annapolis Junction, MD, United States | 15 | rules: 9+ yrs exp; needs: security clearance |
