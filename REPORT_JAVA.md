@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Mon Nov 30, 9:49 PM CST from 15,481 company job boards and other sources.
+**48 jobs**, newest first. Updated Mon Nov 30, 10:31 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-49 repeat listings (same company and title in another place or on another source) are merged into one row.
+50 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (14)](#monday-nov-30-14) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11)
+Coverage check: of 4,239 matching jobs that job sites and feeds listed this week, 2,572 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Nov 30 (14)
+Jump to: [Mon 30 (15)](#monday-nov-30-15) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11)
+
+## Monday, Nov 30 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:10 PM | [Software Engineer III](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26800) | Pearson | Durham, NC, United States (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 | 7:55 PM | [Data Integration Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ff08339-5f62-4493-8c2f-d69475a1213b&ccId=19000101_000001&jobId=9201861322838_1&lang=en_US) | 5Ff08339 5F62 4493 8C2F D6947… | REMOTE, VA | 45 | 4+ yrs exp; requires Java |
 | 7:21 PM | [Delivery Driver(08902) - 1348 suite 103 Java Lane](https://jobs.smartrecruiters.com/Dominos/744000164428666-delivery-driver-08902-1348-suite-103-java-lane) | Domino's | Burlington, NC, United States | 65 |  |
 | 6:43 PM | [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949) | Okta | San Francisco, CA, United States | 45 | 4+ yrs exp; senior title; requires Java |
