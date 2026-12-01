@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**266 jobs**, newest first. Updated Tue Dec 1, 3:43 AM CST from 15,481 company job boards and other sources.
+**265 jobs**, newest first. Updated Tue Dec 1, 4:27 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 74 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (64)](#tuesday-nov-24-64)
+Coverage check: of 5,579 matching jobs that job sites and feeds listed this week, 647 (11%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (63)](#tuesday-nov-24-63)
 
 ## Tuesday, Dec 1 (4)
 
@@ -245,7 +247,7 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
 | 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (64)
+## Tuesday, Nov 24 (63)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -312,7 +314,6 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 7:14 AM | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | JP Morgan Chase | Newark, DE, United States | 75 | entry-level title |
 | 6:09 AM | [Associate Security Engineer - IT](https://jobs.ashbyhq.com/asymmetric.re/34a2fb22-456c-4466-b7e0-d947a17f5c0d) | Asymmetric Re | AMER (remote) | 55 | entry-level title; location unclear |
 | 5:00 AM | [Overnight Support Specialist - Kensington Campus (Saturday - Wednesda…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16120) | Pplco | Lancaster, CA, US; Lancaster, CA, US; L… | 73 | entry-level title; 1+ yrs exp |
-| 4:00 AM | [Data Analyst, Pricing](https://fa-emkq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1110) | Ascot | NJ, United States; CHICAGO, IL, United … | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1160)
 
@@ -324,6 +325,7 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | date only | [Software Engineer, DOCA Networking](https://nvidia.eightfold.ai/careers/job/893398952654) | Nvidia | Rawabi (onsite) | 75 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [Software Engineer - SONiC Verification](https://nvidia.eightfold.ai/careers/job/893397008492) | Nvidia | Ra'anana, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Associate Engineer, Process Engineering (F7 Diffusion)](https://globalfoundries.eightfold.ai/careers/job/563980771018266) | Globalfoundries | SG (onsite) | 85 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
+| 4:27 AM (seen) | [Smart Home Systems Technician](https://bettertalentinc.catsone.com/careers/113790-General/jobs/16877490-Smart-Home-Systems-Technician/) | Bettertalentinc |  | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 3:52 AM | [Software Engineer (Python, React, Azure) - 2 Openings](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699381) | Delavan Holdings | Delavan, WI, United States | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:34 AM | [VMware Cloud Engineer - Remote (Atlanta)](https://jobs.lever.co/jobgether/b910a3d0-a49b-4a0d-b28d-28319196cfbf) | Jobgether | Atlanta +1 more (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 3:21 AM | [Cloud Automation Specialist](https://jobs.lever.co/jobgether/8b144c62-851a-4979-bba6-eaecff494d09) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
@@ -719,6 +721,5 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 4:56 PM (seen) | [MuleSoft Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16862055-MuleSoft-Developer/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:56 PM (seen) | [MuleSoft Integration Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16862040-MuleSoft-Integration-Developer/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:56 PM (seen) | [Cloud Security Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16860186-Cloud-Security-Engineer/) | Newgentechnologies |  | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 4:56 PM (seen) | [Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16859186-Developer/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
