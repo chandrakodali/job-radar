@@ -1,18 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**266 jobs**, newest first. Updated Mon Nov 30, 11:42 PM CST from 15,481 company job boards and other sources.
+**268 jobs**, newest first. Updated Tue Dec 1, 12:27 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-75 repeat listings (same company and title in another place or on another source) are merged into one row.
+74 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (67)](#tuesday-nov-24-67)
+Coverage check: of 5,491 matching jobs that job sites and feeds listed this week, 642 (11%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (1)
+Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (66)](#tuesday-nov-24-66)
+
+## Tuesday, Dec 1 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Trainee Associate Engineer (Factory Automation)](https://globalfoundries.eightfold.ai/careers/job/563980770478488) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
+| 12:27 AM (seen) | [Technical Sourcer - Engineering - San Jose (Third-Party Associate)](https://lifeattiktok.com/search/7535919991884990727) | TikTok | San Jose, California, United States of … | 70 | entry-level title; 1+ yrs exp |
+| 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
+| 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Monday, Nov 30 (60)
 
@@ -242,7 +247,7 @@ Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
 | 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (67)
+## Tuesday, Nov 24 (66)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -312,9 +317,8 @@ Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 4:00 AM | [Data Analyst, Pricing](https://fa-emkq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1110) | Ascot | NJ, United States; CHICAGO, IL, United … | 75 | 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Short Pump Town…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827654) | Macy's | Richmond, VA, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Leawood Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827651) | Macy's | Leawood, KS, United States | 75 | entry-level title |
-| 12:17 AM | [Network Administrator I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eed6fc90-b0ca-441b-8558-06030f35fc20&ccId=19000101_000003&jobId=9201052796263_7&lang=en_US) | Eed6Fc90 B0Ca 441B 8558 06030… | Las Vegas, NV | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1162)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1170)
 
 <details><summary>Show</summary>
 
@@ -325,6 +329,14 @@ Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | date only | [Software Engineer - SONiC Verification](https://nvidia.eightfold.ai/careers/job/893397008492) | Nvidia | Ra'anana, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Associate Engineer, Process Engineering (F7 Diffusion)](https://globalfoundries.eightfold.ai/careers/job/563980771018266) | Globalfoundries | SG (onsite) | 85 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
 | 3:52 AM | [Software Engineer (Python, React, Azure) - 2 Openings](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699381) | Delavan Holdings | Delavan, WI, United States | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:27 AM (seen) | [TikTok Shop - Data Analyst (Production & Quality Improvement)](https://lifeattiktok.com/search/7636094771417417989) | TikTok | Fontana, California, United States of A… | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:27 AM (seen) | [Data Scientist-TikTok Ads, Brand Innovation](https://lifeattiktok.com/search/7082936118114617613) | TikTok | San Jose, California, United States of … | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:27 AM (seen) | [Software Engineer - LLM Applications and AI Agents](https://lifeattiktok.com/search/7488417640018659602) | TikTok | San Jose, California, United States of … | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:27 AM (seen) | [Data Scientist - TikTok Ads](https://lifeattiktok.com/search/6863478486973040910) | TikTok | San Jose, California, United States of … | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:27 AM (seen) | [Data Scientist-TikTok Ads, Ads Interfaces](https://lifeattiktok.com/search/7391680976139274506) | TikTok | San Jose, California, United States of … | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:27 AM (seen) | [Software Engineer, Ads Data Application](https://lifeattiktok.com/search/7551209523924388103) | TikTok | San Jose, California, United States of … | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:00 AM | [Software Engineer, Provider Ecosystem](https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0) | Openrouter | Remote (US) (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 11:52 PM | [Technical Support Engineer](https://jobs.ashbyhq.com/Roadrunner/1369ed3e-3b59-44c0-98cf-a61d093100a3) | RoadRunner | Remote; San Francisco (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:07 PM | [Computer Vision Engineer – Features & Products - Remote (San Francisc…](https://jobs.lever.co/jobgether/a4c2af7b-2aee-418f-bfcc-f3b5e95e4ffb) | Jobgether | San Francisco Bay Area +3 more (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:23 PM | [Cloud Platform Infrastructure Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014464) | Emerson Electric | Austin, TX, United States (hybrid) | 75 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 10:19 PM | [Commercial Technical Support](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3585158) | Socket Telecom LLC | Columbia, MO, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -712,13 +724,5 @@ Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 4:56 PM (seen) | [Software Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16827293-Software-Developer/) | Newgentechnologies |  | 45 | rules: 4+ yrs exp; needs: Secret Clearance |
 | 4:56 PM (seen) | [Workload Scheduler Administrator Infrastructure Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16823197-Workload-Scheduler-Administrator--Infrastructure-Engineer/) | Newgentechnologies |  | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:56 PM (seen) | [Field Support Specialist](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16821310-Field-Support-Specialist/) | Newgentechnologies |  | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:56 PM (seen) | [CNO Developer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16810929-CNO-Developer/) | Newgentechnologies |  | 45 | rules: 3+ yrs exp; needs: TS/SCI Clearance |
-| 4:56 PM (seen) | [Expert Network Forensics Cybersecurity Analyst](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16797424-Expert-Network-Forensics-Cybersecurity-Analyst/) | Newgentechnologies |  | 30 | rules: 10+ yrs exp; needs: TS/SCI Clearance |
-| 4:56 PM (seen) | [Information Systems Security Engineer ISSE](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16784398-Information-Systems-Security-Engineer-ISSE/) | Newgentechnologies |  | 30 | rules: 10+ yrs exp; needs: TS/SCI Clearance |
-| 4:56 PM (seen) | [Azure Cloud Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16773564-Azure-Cloud-Engineer/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
-| 4:56 PM (seen) | [MidLevel Systems Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16770290-MidLevel-Systems-Engineer/) | Newgentechnologies |  | 55 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
-| 4:56 PM (seen) | [Network Forensics Cybersecurity Analyst](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16750363-Network-Forensics-Cybersecurity-Analyst/) | Newgentechnologies |  | 45 | rules: 4+ yrs exp; needs: TS/SCI Clearance |
-| 4:56 PM (seen) | [Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16729057-Network-Engineer/) | Newgentechnologies |  | 55 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
-| 4:56 PM (seen) | [VTC Field Support Specialist](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16677232-VTC-Field-Support-Specialist/) | Newgentechnologies |  | 40 | rules: 4+ yrs exp; location unclear; asks for 4+ years of experience |
 
 </details>
