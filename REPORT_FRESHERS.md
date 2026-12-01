@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**268 jobs**, newest first. Updated Tue Dec 1, 12:46 AM CST from 15,481 company job boards and other sources.
+**268 jobs**, newest first. Updated Tue Dec 1, 1:20 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 74 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,491 matching jobs that job sites and feeds listed this week, 642 (11%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (18)](#saturday-nov-28-18) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (19)](#thursday-nov-26-19) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (66)](#tuesday-nov-24-66)
 
@@ -316,7 +318,7 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (60)](#monday-nov-30-60) · [S
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Short Pump Town…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827654) | Macy's | Richmond, VA, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Leawood Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827651) | Macy's | Leawood, KS, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1170)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1158)
 
 <details><summary>Show</summary>
 
