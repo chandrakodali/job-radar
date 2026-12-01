@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**135 jobs**, newest first. Updated Mon Nov 30, 8:37 PM CST from 15,436 company job boards and other sources.
+**134 jobs**, newest first. Updated Mon Nov 30, 8:53 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 69 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,009 matching jobs that job sites and feeds listed this week, 1,715 (56%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (7)](#monday-nov-23-7)
+Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (6)](#monday-nov-23-6)
 
 ## Monday, Nov 30 (35)
 
@@ -173,7 +171,7 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (7)
+## Monday, Nov 23 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -183,7 +181,6 @@ Jump to: [Mon 30 (35)](#monday-nov-30-35) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 11:00 PM | [Intermediate Azure Software Developer](https://careers-quest.icims.com/jobs/13722/intermediate-azure-software-developer/job) | Quest Software | Remote, NS, Canada; Nationwide, Canada | 48 | 3+ yrs exp |
 | 11:00 PM | [Junior Systems Administrator](https://jobs.dayforcehcm.com/en-US/communitycollege/CANDIDATEPORTAL/jobs/319) | Communitycollege | Monaca, PA, US | 48 | entry-level title |
 | 11:00 PM | [Network Administrator](https://jobs-nffinc.icims.com/jobs/3497/network-administrator/job) | NFF Inc | DC, United States | 33 | 3+ yrs exp |
-| 8:51 PM | [Systems Administrator – Cybersecurity & Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4687380) | SelecTransportation Resources… | Houston, TX, United States | 48 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (279)
 
