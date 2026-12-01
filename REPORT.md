@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**128 jobs**, newest first. Updated Tue Dec 1, 3:23 AM CST from 15,481 company job boards and other sources.
+**128 jobs**, newest first. Updated Tue Dec 1, 3:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 68 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,109 matching jobs that job sites and feeds listed this week, 1,736 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (30)](#tuesday-nov-24-30)
 
@@ -176,7 +178,7 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 5:53 AM | [Google Workspace Deployment Engineer, Contract](https://job-boards.greenhouse.io/66degrees/jobs/6269977004) | 66 Degrees | Remote, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship |
 | 4:43 AM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/rerun/36652f33-61d1-48f6-861c-21c274abc0d2) | Rerun | East Coast, US; Remote Europe; Eastern … (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (277)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (282)
 
 <details><summary>Show</summary>
 
@@ -184,6 +186,11 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [S
 |---|---|---|---|---:|---|
 | date only | [Mission Operations Systems Development Engineer, Optical Inter-Satell…](https://www.amazon.jobs/en/jobs/10613687/mission-operations-systems-development-engineer-optical-inter-satellite-link) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 65 | rules: needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Cloud Platform](https://nvidia.eightfold.ai/careers/job/893398376489) | Nvidia | GB (remote) | 32 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
+| date only | [Network Engineer 3](https://apply.workable.com/tomorrow-hire/j/883C0052CF/) | Tomorrow Hire | Wise, Virginia, United States | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
+| 3:35 AM | [Senior Azure Solution Specialist](https://microsoft.eightfold.ai/careers/job/1970393557107359) | Microsoft | SG (onsite) | 45 | rules: 12+ yrs exp; senior title; location unclear; asks for 12+ year… |
+| 3:34 AM | [VMware Cloud Engineer - Remote (Atlanta)](https://jobs.lever.co/jobgether/b910a3d0-a49b-4a0d-b28d-28319196cfbf) | Jobgether | Atlanta +1 more (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 3:21 AM | [Cloud Automation Specialist](https://jobs.lever.co/jobgether/8b144c62-851a-4979-bba6-eaecff494d09) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 3:17 AM | [Cloud FinOps Analyst](https://jobs.lever.co/jobgether/bd44118f-6c44-414f-a31a-fd8a89dce683) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 2:45 AM | [Senior Cloud Platform Engineer](https://jobs.lever.co/sonarsource/cd311055-d0eb-4137-80b6-9e5a91d40cde) | Sonarsource | Austin, Texas (onsite) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 1:47 AM | [OT Network & Systems Administrator](https://jobs.lever.co/jobgether/9c6da041-8768-4330-b3f5-62e1c1bad028) | Jobgether | US (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | 11:15 PM | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529) | Dropbox | Remote - US: Select locations (remote) | 42 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
