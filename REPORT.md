@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**135 jobs**, newest first. Updated Tue Dec 1, 10:37 AM CST from 15,436 company job boards and other sources.
+**135 jobs**, newest first. Updated Tue Dec 1, 10:54 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 68 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,223 matching jobs that job sites and feeds listed this week, 1,766 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (11)](#tuesday-dec-1-11) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (26)](#tuesday-nov-24-26)
 
@@ -185,7 +183,7 @@ Jump to: [Tue 1 (11)](#tuesday-dec-1-11) · [Mon 30 (38)](#monday-nov-30-38) · 
 | date only | [Application Security Engineer, AWS Security](https://www.amazon.jobs/en/jobs/10613418/application-security-engineer-aws-security) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | 3+ yrs exp |
 | date only | [Associate SRE, Virtualization](https://www.optimumcareers.com/job/Bethpage-Associate-SRE%2C-Virtualization-NY-11714/1453498200/) | Altice USA | Bethpage, NY, United States | 68 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (299)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (297)
 
 <details><summary>Show</summary>
 
@@ -437,7 +435,6 @@ Jump to: [Tue 1 (11)](#tuesday-dec-1-11) · [Mon 30 (38)](#monday-nov-30-38) · 
 | 11:36 AM | [Senior Network Engineer](https://jobs.lever.co/pingwind/5c479818-3615-4b09-9a16-2620457f9a11) | PingWind | Quantico VA (onsite) | 45 | rules: senior title, years not stated; needs: Active Top Secret |
 | 11:22 AM | [Telemetry Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917101229) | Mtsi Va | Huntsville, AL, US (onsite) | 38 | rules: 3+ yrs exp; needs: security clearance |
 | 11:16 AM | [Senior Database Reliability Engineer](https://boards.greenhouse.io/justworks/jobs/8393878?gh_jid=8393878) | Justworks | New York, New York | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Mixed Signal IC Component and Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030449EXTERNALENGLOBAL) | Cisco | Holmdel, New Jersey, United States of A… | 45 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Network Deployment Engineer, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10612860/network-deployment-engineer-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Broomfield, Colorado, USA | 60 | rules: 1+ yrs exp; needs: security clearance |
 | date only | [Advisor II, DevOps Engineering](https://careers.phillips66.com/job/Houston-Advisor-II%2C-DevOps-Engineering-TX-77042/1453566300/) | Phillips 66 | Houston, TX, United States | 70 | rules: 2+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Amazon Dedicated Cloud Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10613244/amazon-dedicated-cloud-engineer-adc2s) | Amazon Development Center U.S… | Herndon, Virginia, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
@@ -461,7 +458,6 @@ Jump to: [Tue 1 (11)](#tuesday-dec-1-11) · [Mon 30 (38)](#monday-nov-30-38) · 
 | 3:00 AM | [Sr. Web Platform Engineer (100% Remote)](https://jobs.dayforcehcm.com/en-US/clearcaptions/CANDIDATEPORTAL/jobs/10457) | Clearcaptions |  (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:52 AM | [Network Engineer with Devops - R01574307](https://jobs.lever.co/brillio-2/0285d9cf-9311-427c-a69f-61bf1b7e5d07) | Brillio | Palo Alto, California, United States (hybrid) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/viaflex/CANDIDATEPORTAL/jobs/774) | Viaflex | Sioux Falls, SD, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 11:00 PM | [DevOps Engineer](https://careers-bcore.icims.com/jobs/3397/devops-engineer/job) | Bcore | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Network and Computer Systems Administrator, Senior](https://careers-cayuseholdings.icims.com/jobs/5049/network-and-computer-systems-administrator%2c-senior/job) | Cayuse Holdings | Walla Walla, WA, United States | 40 | rules: senior title, years not stated; needs: Security Clearance |
 | 11:00 PM | [Expert Network Engineer](https://careers-markon.icims.com/jobs/8958/expert-network-engineer/job) | Markon | Herndon, VA, United States | 30 | rules: 11+ yrs exp; needs: security clearance |
 | 11:00 PM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/medmetrix/candidateportal/jobs/11688) | Medmetrix | Parsippany-Troy Hills, NJ, US (remote) | 27 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
