@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**128 jobs**, newest first. Updated Tue Dec 1, 3:52 AM CST from 15,481 company job boards and other sources.
+**128 jobs**, newest first. Updated Tue Dec 1, 4:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 68 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,117 matching jobs that job sites and feeds listed this week, 1,739 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (30)](#tuesday-nov-24-30)
 
@@ -176,7 +178,7 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 5:53 AM | [Google Workspace Deployment Engineer, Contract](https://job-boards.greenhouse.io/66degrees/jobs/6269977004) | 66 Degrees | Remote, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship |
 | 4:43 AM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/rerun/36652f33-61d1-48f6-861c-21c274abc0d2) | Rerun | East Coast, US; Remote Europe; Eastern … (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (282)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
 
 <details><summary>Show</summary>
 
@@ -430,8 +432,6 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 7:39 AM | [Network Engineer](https://jobs.ashbyhq.com/voleon/98a23a0d-660f-4f57-b887-27b0411f8a67) | The Voleon Group | Remote, United States; New York City, N… (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:00 AM | [Backend & AI Infrastructure Engineer (Python, C++)](https://jobs.dayforcehcm.com/en-US/sagann/sagportal/jobs/1695) | Sagann | Bellevue, WA, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:00 AM | [Policy Governance Engineer (AI & Infrastructure)](https://jobs.dayforcehcm.com/en-US/sagann/sagportal/jobs/1699) | Sagann | Bellevue, WA, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:09 AM | [Senior System Administrator](https://jobs.lever.co/jobgether/32467540-dd74-4a61-9f64-f0fd21148983) | Jobgether | US (remote) | 27 | rules: 13+ yrs exp; senior title; asks for 13+ years of experience |
-| 4:02 AM | [Senior DevOps Platform Engineer](https://jobs.lever.co/jobgether/a42f3cc5-f799-499c-9df6-1cda775f473f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:00 AM | [Sr. Web Platform Engineer (100% Remote)](https://jobs.dayforcehcm.com/en-US/clearcaptions/CANDIDATEPORTAL/jobs/10457) | Clearcaptions |  (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:52 AM | [Network Engineer with Devops - R01574307](https://jobs.lever.co/brillio-2/0285d9cf-9311-427c-a69f-61bf1b7e5d07) | Brillio | Palo Alto, California, United States (hybrid) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/viaflex/CANDIDATEPORTAL/jobs/774) | Viaflex | Sioux Falls, SD, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
