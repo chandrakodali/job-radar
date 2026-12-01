@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Tue Dec 1, 3:16 PM CST from 15,481 company job boards and other sources.
+**51 jobs**, newest first. Updated Tue Dec 1, 3:54 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 37 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,611 matching jobs that job sites and feeds listed this week, 2,709 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (15)](#tuesday-dec-1-15) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (8)](#wednesday-nov-25-8) · [Tue 24 (2)](#tuesday-nov-24-2)
 
@@ -99,14 +101,17 @@ Jump to: [Tue 1 (15)](#tuesday-dec-1-15) · [Mon 30 (13)](#monday-nov-30-13) · 
 | 8:39 PM | [Senior Java Engineer](https://jobs.ashbyhq.com/patrianna/91f139d4-afd5-43f2-b45a-f340b1c69051) | Patrianna | Ukraine; Georgia; Bulgaria; Romania (remote) | 52 | senior title, years not stated |
 | 4:56 PM | [Associate Software Engineer - 2027 Start Dates](https://jobs.lever.co/veeva/7272b636-1a5e-4e4b-a0af-763d2951429f) | Veeva Systems | North Carolina - Raleigh (onsite) | 55 | entry-level title; 4+ yrs exp; no future H-1B sponsorship; requires J… |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (63)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (68)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:28 PM | [Full Stack Software Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&ccId=19000101_000001&jobId=742084417_544&lang=en_US) | 1E214623 C126 4Ee7 A61F D4025… | Remote, US | 35 | rules: 5+ yrs exp; E-Verify; requires Java; needs: security clearance |
-| 2:29 PM | [Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75130) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
+| 3:50 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/tebra/jobs/4759623005) | Tebra | United States - Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
+| 3:40 PM | [Senior Software Engineer- Openflow](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc) | Snowflake | US-CA-Menlo Park | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
+| 3:08 PM | [Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75137) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
+| 3:08 PM | [Software Engineer](https://ford.eightfold.ai/careers/job/563568454302499) | Ford | Dearborn, MI, US (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 2:00 PM | [Senior Software Engineer](https://ford.eightfold.ai/careers/job/563568454302358) | Ford | Dearborn, MI, US +1 more (onsite) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 2:00 PM | [Senior Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75126) | Ford Motor Company | Dearborn, MI, United States +1 more (onsite) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 1:54 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/goldenpetbrands/jobs/4758370005) | Golden Pet Brands | Hybrid (El Segundo, CA and/or Burbank, … (hybrid) | 35 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
@@ -119,6 +124,8 @@ Jump to: [Tue 1 (15)](#tuesday-dec-1-15) · [Mon 30 (13)](#monday-nov-30-13) · 
 | 11:50 AM | [Software Developer (Systems Software)](https://job-boards.greenhouse.io/grvty/jobs/4529076009) | GRVTY | Chantilly, Virginia, United States | 50 | rules: requires Java; needs: Active TS/SCI |
 | 11:17 AM | [Full Stack Developer](https://job-boards.greenhouse.io/grvty/jobs/4528994009) | GRVTY | McLean, Virginia, United States | 60 | rules: 1+ yrs exp; requires Java; needs: Active TS/SCI |
 | date only | [Software Engineer Level 3 or 4 (AHT)](https://ngc.eightfold.ai/careers/job/1340075650536) | Ngc | Aurora, CO, US; Morrisville, NC, US (onsite) | 65 | rules: 1+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
+| date only | [Senior Software Engineer - 2026](https://apply.workable.com/enfos-inc/j/77DF64C44E/) | ENFOS | Durham, North Carolina, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
+| date only | [Software Engineer (2026-0265)](https://acclaimtechnicalservices.applytojob.com/apply/rFiru7RQDF/Software-Engineer-20260265) | Acclaim Technical Services | Chantilly, VA | 50 | rules: requires Java; needs: security clearance |
 | 10:54 AM (seen) | [Software Engineer III](https://jobs.jobvite.com/actionet/job/oDO9BfwV) | ActioNet |  | 15 | rules: 6+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 10:54 AM (seen) | [Software Engineer III](https://jobs.jobvite.com/actionet-review/job/oDO9BfwV) | Actionet Review |  | 15 | rules: 6+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 10:42 AM | [Software Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5311569007) | M9Solutions | McLeansville, NC - Secret clearance req… | 60 | rules: 2+ yrs exp; requires Java; needs: Secret clearance |
