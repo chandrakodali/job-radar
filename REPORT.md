@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Tue Dec 1, 2:53 PM CST from 15,481 company job boards and other sources.
+**135 jobs**, newest first. Updated Tue Dec 1, 3:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-49 repeat listings (same company and title in another place or on another source) are merged into one row.
+43 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (26)](#tuesday-dec-1-26) · [Mon 30 (39)](#monday-nov-30-39) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (8)](#tuesday-nov-24-8)
+Coverage check: of 3,293 matching jobs that job sites and feeds listed this week, 1,786 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (26)
+Jump to: [Tue 1 (27)](#tuesday-dec-1-27) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (8)](#tuesday-nov-24-8)
+
+## Tuesday, Dec 1 (27)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:48 PM | [HPC Platform Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75134) | Ford Motor Company | Dearborn, MI, United States (remote) | 57 | 3+ yrs exp |
 | 2:14 PM | [Senior Software Engineer - MAIA System Infrastructure](https://microsoft.eightfold.ai/careers/job/1970393557053468) | Microsoft | US +1 more (onsite) | 65 | 4+ yrs exp; senior title |
 | 1:15 PM | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/6272ab62-dd07-4d2e-a92e-96d4659e1b9d) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas |
 | 1:07 PM | [Sr. DevOps Engineer](https://jobs.gem.com/groq/am9icG9zdDqpuchNP7nU1syBg7Oav2m_) | Groq | San Francisco Bay Area; New York City A… (onsite) | 60 | senior title, years not stated |
@@ -39,13 +42,14 @@ Jump to: [Tue 1 (26)](#tuesday-dec-1-26) · [Mon 30 (39)](#monday-nov-30-39) · 
 | 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
 | 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
-## Monday, Nov 30 (39)
+## Monday, Nov 30 (40)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Structural Engineer/Associate (Infrastructure Risk) (Ph.D.)](https://careers-exponent.icims.com/jobs/2841/structural-engineer-associate-%28infrastructure-risk%29-%28ph.d.%29/job) | Exponent | Menlo Park, CA, United States | 75 | entry-level title |
 | 11:00 PM | [Reliability Engineer](https://agency-magnera.icims.com/jobs/27583/reliability-engineer/job) | Magnera Corporation | Waynesboro, VA, United States | 50 |  |
 | 11:00 PM | [Senior DevOps Engineer, CI-CD Automation](https://careers-cotiviti.icims.com/jobs/25008/senior-devops-engineer%2c-ci-cd-automation/job) | Cotiviti | UT, United States | 55 | senior title, years not stated |
+| 11:00 PM | [Dev Ops Engineer](https://careers-turn5.icims.com/jobs/3852/dev-ops-engineer/job) | Turn5, Inc. | Paoli, PA, United States | 65 |  |
 | 10:23 PM | [Cloud Platform Infrastructure Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014464) | Emerson Electric | Austin, TX, United States (hybrid) | 75 | 2+ yrs exp; no future H-1B sponsorship |
 | 7:19 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697884) | Entech Computer Services LLC | Fort Lauderdale, FL, United States | 55 | E-Verify |
 | 7:12 PM | [Senior Security Engineer, Application & Cloud](https://jobs.ashbyhq.com/radai/03ddc1ac-372e-4c63-aa3d-8c98068beda8) | Radai | San Francisco - Onsite; United States -… (hybrid) | 65 | 4+ yrs exp; senior title |
