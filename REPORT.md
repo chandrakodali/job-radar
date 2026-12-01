@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**134 jobs**, newest first. Updated Tue Dec 1, 1:37 PM CST from 15,436 company job boards and other sources.
+**134 jobs**, newest first. Updated Tue Dec 1, 1:57 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-55 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,274 matching jobs that job sites and feeds listed this week, 1,780 (54%) were already found on the employers' own boards; the rest are listed from those sources.
+49 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Tue 1 (26)](#tuesday-dec-1-26) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (10)](#tuesday-nov-24-10)
 
@@ -55,7 +53,7 @@ Jump to: [Tue 1 (26)](#tuesday-dec-1-26) · [Mon 30 (38)](#monday-nov-30-38) · 
 | 6:16 PM | [Network Engineer](https://job-boards.greenhouse.io/botauto/jobs/5497230008) | Bot Auto | Houston, TX | 45 | 4+ yrs exp |
 | 5:52 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/649affe5-cec0-40f3-88cd-50d51ba48971) | Bland AI | San Francisco (onsite) | 80 | 1+ yrs exp |
 | 5:12 PM | [Sr Software Engineer – Graph AI Platform Engineering / Onsite](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27603) | Photon | United States | 55 | senior title, years not stated |
-| 3:29 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345839) | Oracle | Nashville, TN, United States +2 more | 50 | senior title, years not stated; repost |
+| 3:29 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345839) | Oracle | Nashville, TN, United States +1 more | 50 | senior title, years not stated; repost |
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp |
 | 2:03 PM | [Cloud Security Engineer (Remote) - Northeast region](https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004) | GuidePoint Security | Remote (remote) | 57 | 3+ yrs exp |
 | 2:03 PM | [Site Reliability Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210747513) | JP Morgan Chase | Chicago, IL, United States | 70 | 2+ yrs exp |
