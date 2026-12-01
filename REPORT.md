@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**127 jobs**, newest first. Updated Tue Dec 1, 5:23 AM CST from 15,481 company job boards and other sources.
+**127 jobs**, newest first. Updated Tue Dec 1, 5:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 68 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,147 matching jobs that job sites and feeds listed this week, 1,744 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (29)](#tuesday-nov-24-29)
 
@@ -175,7 +177,7 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 8:55 AM | [Founding Platform Engineer](https://jobs.ashbyhq.com/protege/4df379fc-49c6-4695-ab32-721d1663d800) | Protege | Remote (remote) | 62 |  |
 | 5:53 AM | [Google Workspace Deployment Engineer, Contract](https://job-boards.greenhouse.io/66degrees/jobs/6269977004) | 66 Degrees | Remote, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (281)
 
 <details><summary>Show</summary>
 
@@ -184,6 +186,7 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | date only | [Mission Operations Systems Development Engineer, Optical Inter-Satell…](https://www.amazon.jobs/en/jobs/10613687/mission-operations-systems-development-engineer-optical-inter-satellite-link) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 65 | rules: needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Cloud Platform](https://nvidia.eightfold.ai/careers/job/893398376489) | Nvidia | GB (remote) | 32 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
 | date only | [Network Engineer 3](https://apply.workable.com/tomorrow-hire/j/883C0052CF/) | Tomorrow Hire | Wise, Virginia, United States | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
+| 5:32 AM | [IT Automation and Monitoring Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149016-it-automation-and-monitoring-engineer) | Cityofnewyork | New York City, NY, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 3:35 AM | [Senior Azure Solution Specialist](https://microsoft.eightfold.ai/careers/job/1970393557107359) | Microsoft | SG (onsite) | 45 | rules: 12+ yrs exp; senior title; location unclear; asks for 12+ year… |
 | 3:34 AM | [VMware Cloud Engineer - Remote (Atlanta)](https://jobs.lever.co/jobgether/b910a3d0-a49b-4a0d-b28d-28319196cfbf) | Jobgether | Atlanta +1 more (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 3:21 AM | [Cloud Automation Specialist](https://jobs.lever.co/jobgether/8b144c62-851a-4979-bba6-eaecff494d09) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
