@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**129 jobs**, newest first. Updated Tue Dec 1, 8:24 AM CST from 15,481 company job boards and other sources.
+**129 jobs**, newest first. Updated Tue Dec 1, 8:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 68 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,193 matching jobs that job sites and feeds listed this week, 1,757 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (28)](#tuesday-nov-24-28)
 
@@ -177,18 +179,23 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 9:57 AM | [Sustaining Engineer – Infrastructure Solutions](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286052) | Vertiv | Westerville, OH, United States | 60 | 4+ yrs exp |
 | 8:55 AM | [Founding Platform Engineer](https://jobs.ashbyhq.com/protege/4df379fc-49c6-4695-ab32-721d1663d800) | Protege | Remote (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (287)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:32 PM | [Systems Administrator II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698982) | Accora | Ogden, UT, United States | 45 | rules: 4+ yrs exp; E-Verify; needs: Security Clearance |
 | 1:12 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=50b85636-0ba2-4d69-aad8-9e912c50b35a&ccId=19000101_000001&jobId=9206112033272_2&lang=en_US) | 50B85636 0Ba2 4D69 Aad8 9E912… | Greensboro, NC | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Mission Operations Systems Development Engineer, Optical Inter-Satell…](https://www.amazon.jobs/en/jobs/10613687/mission-operations-systems-development-engineer-optical-inter-satellite-link) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 65 | rules: needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Cloud Platform](https://nvidia.eightfold.ai/careers/job/893398376489) | Nvidia | GB (remote) | 32 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
 | date only | [Network Engineer 3](https://apply.workable.com/tomorrow-hire/j/883C0052CF/) | Tomorrow Hire | Wise, Virginia, United States | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
+| date only | [Systems Development Engineer, Keya](https://www.amazon.jobs/en/jobs/10617712/systems-development-engineer-keya) | Amazon Development Center U.S… | Jessup, Maryland, USA | 65 | rules: needs: security clearance |
+| date only | [EDA Infrastructure & License Management Engineer](https://globalfoundries.eightfold.ai/careers/job/563980771117017) | Globalfoundries | Austin, TX, US; Richardson, TX, US; Ess… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:46 AM | [Cloud Engineer III](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004212) | Edyo Fa Us2 Oraclecloud Com | Fort Mill, SC, United States | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 8:18 AM | [Sr. DevSecOps Engineer](https://jobs.lever.co/jobgether/f478a476-105d-4876-8f04-3f0c9f6302b4) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; senior title; needs: security clearance |
 | 8:14 AM | [Reliability Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2628658) | Ejhp Fa Us6 Oraclecloud Com | Birmingham, AL, United States | 25 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:03 AM | [Production Engineer-PDS](https://eaton.eightfold.ai/careers/job/687240508265) | Eaton | Cleveland, OH, US (onsite) | 55 | rules: needs: must be a U.S. person |
 | 7:57 AM | [DevSecOps Engineer](https://job-boards.greenhouse.io/ketryx/jobs/5497503008) | Ketryx | Boston, Massachusetts, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | 7:54 AM | [Data Center Engineer - Infrastructure Management](https://job-boards.greenhouse.io/verisign/jobs/8214109003) | Verisign | Reston,Virginia,United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 7:36 AM | [Senior Laravel and AWS Engineer](https://jobs.lever.co/jobgether/6c738004-4ece-41f8-ad0c-0e39085314ae) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
@@ -202,6 +209,7 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 2:45 AM | [Senior Cloud Platform Engineer](https://jobs.lever.co/sonarsource/cd311055-d0eb-4137-80b6-9e5a91d40cde) | Sonarsource | Austin, Texas (onsite) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 1:47 AM | [OT Network & Systems Administrator](https://jobs.lever.co/jobgether/9c6da041-8768-4330-b3f5-62e1c1bad028) | Jobgether | US (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | 11:15 PM | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529) | Dropbox | Remote - US: Select locations (remote) | 42 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
+| 11:00 PM | [IT Operation Services - OT System Administrator](https://jobs.dayforcehcm.com/en-US/smcnorthamerica/CANDIDATEPORTAL/jobs/8070) | Smcnorthamerica | Noblesville, IN, US | 60 | rules: 1+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 8:58 PM | [Network Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dbdd623-584f-49ff-9c37-77cd8670f636&ccId=19000101_000001&jobId=9200607793300_133&lang=en_US) | 1Dbdd623 584F 49Ff 9C37 77Cd8… | US | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:50 PM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698409) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:48 PM | [Agentic Development Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698391) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -434,8 +442,6 @@ Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 9:30 AM | [Senior Dev Ops Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26006347) | Emerson Electric | Round Rock, TX, United States (hybrid) | 45 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 9:10 AM | [MRI System Administrator / Support Specialist](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/250584) | Hdow Fa Us6 Oraclecloud Com | TX, United States | 13 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:34 AM | [Sr. Network Engineer](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017057526-sr-network-engineer) | MunsonHealthcare1 | Traverse City, Michigan, United States | 18 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 8:33 AM | [DevOps & Atlassian Engineer](https://jobs.lever.co/agile-defense/bddc710c-bba9-46ea-804b-91718d58f753) | Agile Defense | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 8:32 AM | [Storage and Unix Engineer](https://jobs.lever.co/agile-defense/7370319e-cf64-47e7-8d36-3faf0f86c270) | Agile Defense | Remote (remote) | 27 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:00 AM | [Backend & AI Infrastructure Engineer (Python, C++)](https://jobs.dayforcehcm.com/en-US/sagann/sagportal/jobs/1695) | Sagann | Bellevue, WA, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:00 AM | [Policy Governance Engineer (AI & Infrastructure)](https://jobs.dayforcehcm.com/en-US/sagann/sagportal/jobs/1699) | Sagann | Bellevue, WA, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:00 AM | [Sr. Web Platform Engineer (100% Remote)](https://jobs.dayforcehcm.com/en-US/clearcaptions/CANDIDATEPORTAL/jobs/10457) | Clearcaptions |  (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
