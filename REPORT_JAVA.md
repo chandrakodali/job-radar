@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Tue Dec 1, 1:11 AM CST from 15,481 company job boards and other sources.
+**51 jobs**, newest first. Updated Tue Dec 1, 1:54 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 50 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,311 matching jobs that job sites and feeds listed this week, 2,604 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (15)](#monday-nov-30-15) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11)
 
@@ -107,6 +109,7 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (15)](#monday-nov-30-15) · [S
 |---|---|---|---|---:|---|
 | 12:00 AM | [Senior JAVA Voice Engineer (CX Platform) - Remote (New York)](https://jobs.lever.co/jobgether/b00221f9-cefa-43fb-ab45-4628e449dac3) | Jobgether | New York, NY (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:00 PM | [Senior Software Engineer, CCV Development](https://careers-cotiviti.icims.com/jobs/24117/senior-software-engineer%2c-ccv-development/job) | Cotiviti | South Jordan, UT, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
+| 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/24876/senior-software-engineer/job) | Cotiviti | South Jordan, UT, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 5:21 PM | [Senior API Support Engineer](https://www.bill.com/job?6270621004&gh_jid=6270621004) | Billcom | United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 3:01 PM | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full…](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164396560-java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 2:25 PM | [Senior Full Stack Software Engineer - Java/AWS](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214461) | DTCC | Tampa, FL, United States; Jersey City, … | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
@@ -152,7 +155,6 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (15)](#monday-nov-30-15) · [S
 | date only | [Senior Software Developer](https://autodesk.eightfold.ai/careers/job/1443154637843) | Autodesk | ON,CA (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Java Developer](https://jobs.jobvite.com/metaphaseconsulting/job/o1W9Bfwr) | MetaPhase Consulting | United States | 28 | rules: 8+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 8:37 AM | [Java AI Developer](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/202604503) | Eedu Fa Em3 Oraclecloud Com | United States | 28 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:13 AM | [Senior Data Software Engineer](https://jobs.lever.co/jobgether/16df4437-0552-48e4-975d-4af54ca18c6e) | Jobgether | US (remote) | 27 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 11:55 AM | [Automation Software Engineer](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a) | Array Behavioral Care | Nationwide Remote (remote) | 15 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 10:21 AM | [Senior Java Developer — Enterprise API Integrations](https://www.abclegal.com/job-openings/job?id=8214142003&gh_jid=8214142003) | Abclegalservices | US (Remote) (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:30 AM | [Middle Full-Stack Engineer (React, Java)](https://jobs.smartrecruiters.com/Miratech1/744000163093379-middle-full-stack-engineer-react-java-) | Miratech1 | New York, NY, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
