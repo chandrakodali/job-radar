@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**274 jobs**, newest first. Updated Tue Dec 1, 3:26 PM CST from 15,436 company job boards and other sources.
+**273 jobs**, newest first. Updated Tue Dec 1, 3:45 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 82 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,938 matching jobs that job sites and feeds listed this week, 823 (13%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 1 (56)](#tuesday-dec-1-56) · [Mon 30 (61)](#monday-nov-30-61) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (22)](#tuesday-nov-24-22)
+Jump to: [Tue 1 (56)](#tuesday-dec-1-56) · [Mon 30 (61)](#monday-nov-30-61) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (21)](#tuesday-nov-24-21)
 
 ## Tuesday, Dec 1 (56)
 
@@ -297,7 +295,7 @@ Jump to: [Tue 1 (56)](#tuesday-dec-1-56) · [Mon 30 (61)](#monday-nov-30-61) · 
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
 | 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (22)
+## Tuesday, Nov 24 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -322,7 +320,6 @@ Jump to: [Tue 1 (56)](#tuesday-dec-1-56) · [Mon 30 (61)](#monday-nov-30-61) · 
 | 5:31 PM | [Seasonal Merchandising Support Associate - Ready To Wear, Aqua, Part …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_827682) | Ebwh Fa Us2 Oraclecloud Com | Costa Mesa, CA, United States | 63 | entry-level title |
 | 4:22 PM | [Project Support Associate, Global Openings](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42294) | RH | United States | 85 | entry-level title; 1+ yrs exp |
 | 4:16 PM | [Helpdesk Associate I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201251207245_44&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 63 | entry-level title |
-| 3:31 PM | [Field Application Engineer: Model Bring-up and Inference](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270341004) | Sambanovasystems | Austin, Texas, United States | 75 | entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1220)
 
