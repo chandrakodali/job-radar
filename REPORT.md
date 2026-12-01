@@ -1,19 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**129 jobs**, newest first. Updated Tue Dec 1, 12:52 AM CST from 15,481 company job boards and other sources.
+**130 jobs**, newest first. Updated Tue Dec 1, 1:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 68 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (2)](#tuesday-dec-1-2) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (32)](#tuesday-nov-24-32)
+Coverage check: of 3,071 matching jobs that job sites and feeds listed this week, 1,726 (56%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (2)
+Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (32)](#tuesday-nov-24-32)
+
+## Tuesday, Dec 1 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 12:07 AM (seen) | [Senior Security Specialist, Infrastructure - Global Security Organiza…](https://lifeattiktok.com/search/7711367074397309237) | TikTok | New York, New York, United States of Am… | 40 | senior title, years not stated |
 | 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
+| 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
 ## Monday, Nov 30 (36)
 
@@ -177,7 +180,7 @@ Jump to: [Tue 1 (2)](#tuesday-dec-1-2) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 2:37 AM (seen) | [Embedded Linux Engineer (C/C++ & Device Drivers)](https://ats.rippling.com/cintal/jobs/b0852677-39a0-4250-a147-db0ef2c9f0c5) | Cintal | Chillicothe, IL (onsite) | 40 |  |
 | 1:18 AM | [Senior GCP Platform Engineer – FedRAMP / High-Security Environments](https://jobs.lever.co/jobgether/caa9ffeb-4bed-4523-ae80-328dc6debac3) | Jobgether | US (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (278)
 
 <details><summary>Show</summary>
 
@@ -392,7 +395,6 @@ Jump to: [Tue 1 (2)](#tuesday-dec-1-2) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 11:36 AM | [Senior Network Engineer](https://jobs.lever.co/pingwind/5c479818-3615-4b09-9a16-2620457f9a11) | PingWind | Quantico VA (onsite) | 45 | rules: senior title, years not stated; needs: Active Top Secret |
 | 11:22 AM | [Telemetry Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917101229) | Mtsi Va | Huntsville, AL, US (onsite) | 38 | rules: 3+ yrs exp; needs: security clearance |
 | 11:16 AM | [Senior Database Reliability Engineer](https://boards.greenhouse.io/justworks/jobs/8393878?gh_jid=8393878) | Justworks | New York, New York | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Azure Data Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124862EXTERNALENGLOBAL) | Quest Global | Indianapolis, Indiana, United States | 45 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
 | date only | [Senior Software Development Engineer, Validation Tools and Infrastruc…](https://www.amazon.jobs/en/jobs/10612756/senior-software-development-engineer-validation-tools-and-infrastructure-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Austin, Texas, USA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Mixed Signal IC Component and Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030449EXTERNALENGLOBAL) | Cisco | Holmdel, New Jersey, United States of A… | 45 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Network Deployment Engineer, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10612860/network-deployment-engineer-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Broomfield, Colorado, USA | 60 | rules: 1+ yrs exp; needs: security clearance |
@@ -433,7 +435,6 @@ Jump to: [Tue 1 (2)](#tuesday-dec-1-2) · [Mon 30 (36)](#monday-nov-30-36) · [S
 | 1:16 AM | [Senior Configuration Management Specialist](https://jobs.lever.co/jobgether/550c5c14-3cf6-4e37-a322-fb52aae2c0b2) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 1:05 AM | [Senior Platform Engineer - Data Platform](https://jobs.lever.co/jobgether/69f6d799-237c-4f16-bf6a-f14f6fc571fd) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; needs: Must be a U.S. citizen |
 | 1:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/viaflex/CANDIDATEPORTAL/jobs/774) | Viaflex | Sioux Falls, SD, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 12:45 AM | [DevSecOps Engineer-2](https://jobs.lever.co/jobgether/960818b4-7d7a-43d4-8878-d97839ab5dd3) | Jobgether | US (remote) | 37 | rules: 5+ yrs exp; needs: Public Trust clearance |
 | 11:00 PM | [DevOps Engineer](https://careers-bcore.icims.com/jobs/3397/devops-engineer/job) | Bcore | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Network and Computer Systems Administrator, Senior](https://careers-cayuseholdings.icims.com/jobs/5049/network-and-computer-systems-administrator%2c-senior/job) | Cayuse Holdings | Walla Walla, WA, United States | 40 | rules: senior title, years not stated; needs: Security Clearance |
 | 11:00 PM | [Expert Network Engineer](https://careers-markon.icims.com/jobs/8958/expert-network-engineer/job) | Markon | Herndon, VA, United States | 30 | rules: 11+ yrs exp; needs: security clearance |
