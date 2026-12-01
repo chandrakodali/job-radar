@@ -1,12 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**8 jobs**, newest first. Updated Tue Dec 1, 7:32 AM CST from 15,436 company job boards and other sources.
+**7 jobs**, newest first. Updated Tue Dec 1, 7:48 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Coverage check: of 916 matching jobs that job sites and feeds listed this week, 292 (31%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (2)](#sunday-nov-29-2) · [Tue 24 (4)](#tuesday-nov-24-4)
+Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (1)](#monday-nov-30-1) · [Sun 29 (2)](#sunday-nov-29-2) · [Tue 24 (3)](#tuesday-nov-24-3)
 
 ## Tuesday, Dec 1 (1)
 
@@ -27,14 +25,13 @@ Jump to: [Tue 1 (1)](#tuesday-dec-1-1) · [Mon 30 (1)](#monday-nov-30-1) · [Sun
 | 7:47 PM | [Senior Consultant - ICS/OT Cybersecurity](https://job-boards.greenhouse.io/dragos/jobs/5490136008) | Dragos | United States | 60 | 4+ yrs exp; senior title |
 | 4:56 PM (seen) | [Operational Technology Implementation Specialist](https://jerseypost.pinpointhq.com/en/postings/429f6dab-e9e0-40ab-b20d-6a75cc9f4bb9) | Jerseypost | St Saviour, Jersey (onsite) | 50 | location unclear |
 
-## Tuesday, Nov 24 (4)
+## Tuesday, Nov 24 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Performance Mechanical, Inc. - IT & OPERATIONAL TECHNOLOGY SUPPORT SP…](https://careers-emcorgroup.icims.com/jobs/56996/performance-mechanical%2c-inc.---it-%26-operational-technology--support-specialist/job) | EMCOR Group | Sacramento, CA, United States | 75 | 2+ yrs exp |
 | 5:29 PM | [Automation Engineer - Development (Tridium)](https://jobs.workable.com/view/mxc8ZUH25JGz3CiE2rhK1Q/remote-automation-engineer---development-(tridium)-in-gambrills-at-albireo-energy) | Albireo Energy | Gambrills, Maryland (remote) (remote) | 47 | OT network work in the text |
 | 10:31 AM (seen) | [SCADA Engineer (Ignition Exp Required)](https://ats.rippling.com/divcon-controls/jobs/c2cec271-3501-48f4-a818-d04074133e2b) | Divcon Controls | Remote (United States) (remote) | 47 |  |
-| 7:35 AM | [Cybersecurity Operations  Senior OT CSOC Analyst](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000498) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (7)
 
