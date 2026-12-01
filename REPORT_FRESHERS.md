@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**275 jobs**, newest first. Updated Tue Dec 1, 1:27 PM CST from 15,436 company job boards and other sources.
+**275 jobs**, newest first. Updated Tue Dec 1, 1:48 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-81 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,848 matching jobs that job sites and feeds listed this week, 767 (13%) were already found on the employers' own boards; the rest are listed from those sources.
+79 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (62)](#monday-nov-30-62) · [Sun 29 (29)](#sunday-nov-29-29) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (16)](#friday-nov-27-16) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (56)](#wednesday-nov-25-56) · [Tue 24 (31)](#tuesday-nov-24-31)
 
@@ -318,7 +316,7 @@ Jump to: [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (62)](#monday-nov-30-62) · 
 | 3:20 PM | [AI & Automation Consultant – Copilot Studio & Codex](https://job-boards.greenhouse.io/nttdatausa/jobs/8961341002) | Nttdatausa | Houston, TX | 63 | 1+ yrs exp |
 | 2:57 PM | [Operational Support Specialist](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177562) | Securitas | Downers Grove, IL, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 2:43 PM | [Epic Application Analyst I - Healthy Planet - McLeod](https://erym.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28917) | Erym Fa Us6 Oraclecloud Com | SC, United States (hybrid) | 68 | entry-level title |
-| 2:23 PM | [GIS Technician I-CC](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004187) | Edyo Fa Us2 Oraclecloud Com | Raleigh, NC, United States +1 more | 85 | entry-level title; 0-2 yrs exp |
+| 2:23 PM | [GIS Technician I-CC](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004187) | Edyo Fa Us2 Oraclecloud Com | Raleigh, NC, United States | 85 | entry-level title; 0-2 yrs exp |
 | 2:22 PM | [Technical Support Specialist](https://jobs.ashbyhq.com/opengov/78ca35d7-1a0b-46aa-8a33-599270c98f51) | OpenGov | US / Texas / Dallas (onsite) | 80 | entry level (from the text) |
 | 2:05 PM | [Associate IT Support](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310236) | Michael Baker International | United States; Alexandria, VA, United S… | 70 | entry-level title; no future H-1B sponsorship |
 | 2:05 PM | [Jr. Security Admin (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017072396-jr-security-admin-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 63 | entry-level title |
