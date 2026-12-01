@@ -1,17 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Tue Dec 1, 7:09 AM CST from 15,481 company job boards and other sources.
+**52 jobs**, newest first. Updated Tue Dec 1, 8:01 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 50 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (15)](#monday-nov-30-15) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (11)](#tuesday-nov-24-11)
+Coverage check: of 4,424 matching jobs that job sites and feeds listed this week, 2,648 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (3)
+Jump to: [Tue 1 (5)](#tuesday-dec-1-5) · [Mon 30 (15)](#monday-nov-30-15) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (10)](#tuesday-nov-24-10)
+
+## Tuesday, Dec 1 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810347) | JP Morgan Chase | Palo Alto, CA, United States | 45 | 4+ yrs exp; requires Java |
+| 7:19 AM | [Software Engineer III-Full Stack Java Trading Platform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810760) | JP Morgan Chase | Jersey City, NJ, United States | 60 | 3+ yrs exp; senior title |
 | 12:31 AM (seen) | [Senior Software Development Engineer - Data](https://lifeattiktok.com/search/7273229223958759738) | TikTok | San Jose, California, United States of … | 25 | senior title, years not stated; requires Java |
 | 12:31 AM (seen) | [Software Engineer, Ads Data Application](https://lifeattiktok.com/search/7551209523924388103) | TikTok | San Jose, California, United States of … | 30 | 3+ yrs exp; requires Java |
 | 12:31 AM (seen) | [Backend Software Engineer - Data Lifecycle Management](https://lifeattiktok.com/search/7710030288165996805) | TikTok | San Jose, California, United States of … | 35 | requires Java |
@@ -83,7 +87,7 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (15)](#monday-nov-30-15) · [S
 | date only | [Software Development Engineer II](https://careers.cargurus.com/us/en/job/CABCARUS8417873EXTERNALENUS) | CarGurus | Boston, Massachusetts, United States | 55 | 2+ yrs exp; requires Java |
 | date only | [Full Stack Developer](https://citi.eightfold.ai/careers/job/859039175584) | Citi | Irving, TX, US (hybrid) | 43 | 4+ yrs exp; requires Java |
 
-## Tuesday, Nov 24 (11)
+## Tuesday, Nov 24 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -97,7 +101,6 @@ Jump to: [Tue 1 (3)](#tuesday-dec-1-3) · [Mon 30 (15)](#monday-nov-30-15) · [S
 | date only | [Software Engineer - Level 2 - Mobility](https://careers.cintas.com/job/Mason-Software-Engineer-Level-2-Mobility-OH-45040/1453631100/) | Cintas | Mason, OH, United States | 33 | 4+ yrs exp; requires Java |
 | 10:00 AM | [Sr Software Engineer II - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014613) | American Express | New York, NY, United States (hybrid) | 40 | senior title, years not stated; requires Java |
 | 8:04 AM | [Cybersecurity Senior Software Engineer](https://mercadolibre.eightfold.ai/careers/job/43270645) | Mercadolibre | Antioquia,CO (hybrid) | 45 | senior title, years not stated; requires Java |
-| 7:14 AM | [Software Engineer I-Java/Springboot/SQL](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803021) | JP Morgan Chase | Newark, DE, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (54)
 
