@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **15,573 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,518 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Mon Nov 30, 11:54 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Tue Dec 01, 12:50 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (25)
 
@@ -34,9 +34,9 @@ Last new match: **Mon Nov 30, 11:54 PM EST**. Score is 0–100 and uses no AI: t
 | 50 | [Analog & Embedded Hardware Design Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014254) | Emerson Electric | Shakopee, MN, United States (hybrid) | Nov 30 | Functional safety, CAN/CAN FD, Code reviews | Hardware design (FPGA/PCB/analog), Cybersecurity (ISO 21434… | 2+ yrs; contract; no visa sponsorship |
 | 38 | [Robotics Engineer (Algorithms & Software)](https://ats.rippling.com/lyte/jobs/6d781383-02f4-47e5-bcf8-6d398590d476) | Lyte AI | Sunnyvale, CA (onsite) | Nov 30 |  | – | description not read |
 
-## Found in the last 60 days, posted earlier (1909)
+## Found in the last 60 days, posted earlier (1910)
 
-Showing the 400 best of 1909; the rest are in the full history file.
+Showing the 400 best of 1910; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
