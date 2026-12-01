@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**131 jobs**, newest first. Updated Mon Nov 30, 11:23 PM CST from 15,481 company job boards and other sources.
+**129 jobs**, newest first. Updated Mon Nov 30, 11:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 68 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34) · [Mon 23 (2)](#monday-nov-23-2)
+Coverage check: of 3,054 matching jobs that job sites and feeds listed this week, 1,721 (56%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (34)](#tuesday-nov-24-34)
 
 ## Monday, Nov 30 (36)
 
@@ -172,19 +174,13 @@ Jump to: [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (22)](#sunday-nov-29-22) ·
 | 12:12 AM | [Senior Devops Engineer](https://www.ycombinator.com/companies/storylane/jobs/2jBUKjt-senior-devops-engineer) | Storylane | Remote (US) (remote) | 45 | 4+ yrs exp; senior title |
 | 12:00 AM | [Middleware Engineer – DevOps / OpenShift](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32102) | Asrcfh | Arlington, VA, US | 65 |  |
 
-## Monday, Nov 23 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:26 PM | [Senior Data Platform Engineer](https://jobs.ashbyhq.com/minerva/739ad102-9ba9-42ad-8524-286bcc9b2144) | Minerva | New York City (onsite) | 60 | senior title, years not stated |
-| 11:24 PM | [Data Platform Engineer, Observability](https://jobs.ashbyhq.com/minerva/8d819b13-b714-44cf-b4cf-a7d23af76a91) | Minerva | New York City (onsite) | 70 |  |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (279)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:15 PM | [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529) | Dropbox | Remote - US: Select locations (remote) | 42 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 8:58 PM | [Network Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dbdd623-584f-49ff-9c37-77cd8670f636&ccId=19000101_000001&jobId=9200607793300_133&lang=en_US) | 1Dbdd623 584F 49Ff 9C37 77Cd8… | US | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:50 PM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698409) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:48 PM | [Agentic Development Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698391) | LeoTech | Austin, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
