@@ -12689,17 +12689,17 @@
   "workable:new-flyer": 63,
   "workable:pony-dot-ai": 8,
   "workable:vectornorthamerica": 6,
-  "workday:@magna|wd3|magna": 603,
+  "workday:@magna|wd3|magna": 578,
   "workday:@mazdausa|wd5|mazda": 16,
   "workday:@microchiphr|wd5|external": 241,
   "workday:adient|wd3|external": 40,
   "workday:allegromicro|wd5|allegrocareers": 10,
   "workday:alliance|wd3|nissanjobs": 20,
-  "workday:allisontransmission|wd1|ati-external": 87,
+  "workday:allisontransmission|wd1|ati-external": 86,
   "workday:ambarella|wd108|ambarella": 48,
   "workday:analogdevices|wd1|external": 225,
   "workday:aptiv|wd5|aptiv_careers": 40,
-  "workday:astemo|wd102|global_career_site": 366,
+  "workday:astemo|wd102|global_career_site": 368,
   "workday:borgwarner|wd5|borgwarner_careers": 155,
   "workday:brunswick|wd1|search": 80,
   "workday:carrier|wd5|jobs": 80,
@@ -12707,8 +12707,8 @@
   "workday:dtna|wd5|dtna_external": 20,
   "workday:geaerospace|wd5|ge_externalsite": 40,
   "workday:generalmotors|wd5|careers_gm": 40,
-  "workday:gentex|wd5|gentex": 68,
-  "workday:hitachi|wd1|hitachi": 180,
+  "workday:gentex|wd5|gentex": 67,
+  "workday:hitachi|wd1|hitachi": 40,
   "workday:littelfuse|wd1|littelfuse-careers": 20,
   "workday:marvell|wd1|marvellcareers": 204,
   "workday:methode|wd5|methode": 30,
@@ -12717,7 +12717,7 @@
   "workday:nidec|wd1|nidec": 20,
   "workday:nvidia|wd5|nvidiaexternalcareersite": 255,
   "workday:nxp||careers": 140,
-  "workday:oshkoshcorporation|wd5|oshkosh": 120,
+  "workday:oshkoshcorporation|wd5|oshkosh": 140,
   "workday:phinia|wd5|phinia_careers": 16,
   "workday:polaris|wd5|polarisjobs": 40,
   "workday:recar|wd108|slatecareers": 120,
@@ -14571,10 +14571,12 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3011,
+ "found_cursor": 41,
  "last_digest": "2026-12-01",
  "missed_companies": {},
  "missing_once": {
+  "workday:@magna|wd3|Magna:R00264053": "2026-12-02",
+  "workday:astemo|wd102|Global_Career_Site:J0051213": "2026-12-02",
   "workday:borgwarner|wd5|BorgWarner_Careers:R2026-3885": "2026-11-28",
   "workday:borgwarner|wd5|BorgWarner_Careers:R2026-4450": "2026-11-28",
   "workday:borgwarner|wd5|BorgWarner_Careers:R2026-4452": "2026-11-28",
@@ -21926,7 +21928,7 @@
   "workday:@guidewire|wd5|external": "2026-11-20T18:01+00:00",
   "workday:@hcahealthcare|wd3|hcacareers": "2026-11-20T18:01+00:00",
   "workday:@imeg|wd1|Imeg_Careers": "2026-11-20T18:01+00:00",
-  "workday:@magna|wd3|Magna": "2026-11-27T01:57+00:00",
+  "workday:@magna|wd3|Magna": "2026-12-02T00:14+00:00",
   "workday:@mazdausa|wd5|Mazda": "2026-12-01T12:10+00:00",
   "workday:@microchiphr|wd5|External": "2026-11-27T01:57+00:00",
   "workday:aaaie|wd1|CSAACareers2": "2026-11-20T18:01+00:00",
@@ -21936,7 +21938,7 @@
   "workday:alkami|wd12|alkami": "2026-11-20T18:01+00:00",
   "workday:allegromicro|wd5|AllegroCareers": "2026-12-01T06:06+00:00",
   "workday:alliance|wd3|nissanjobs": "2026-11-26T23:07+00:00",
-  "workday:allisontransmission|wd1|ATI-External": "2026-11-27T01:57+00:00",
+  "workday:allisontransmission|wd1|ATI-External": "2026-12-02T00:14+00:00",
   "workday:allstate|wd5|sourcing_event": "2026-11-20T20:40+00:00",
   "workday:ambarella|wd108|ambarella": "2026-11-27T01:57+00:00",
   "workday:analogdevices|wd1|External": "2026-11-30T20:18+00:00",
@@ -21945,7 +21947,7 @@
   "workday:appliedis|wd5|ais_careers": "2026-11-20T18:01+00:00",
   "workday:aptiv|wd5|aptiv_careers": "2026-11-27T16:07+00:00",
   "workday:arienscompany|wd5|external": "2026-11-20T18:01+00:00",
-  "workday:astemo|wd102|Global_Career_Site": "2026-11-27T01:57+00:00",
+  "workday:astemo|wd102|Global_Career_Site": "2026-12-02T00:14+00:00",
   "workday:asuep|wd5|ASUEP": "2026-11-20T18:01+00:00",
   "workday:athene|wd5|Apollo_Careers": "2026-11-20T18:01+00:00",
   "workday:austintexas|wd5|COA_Careers": "2026-11-20T18:01+00:00",
@@ -22015,7 +22017,7 @@
   "workday:geaerospace|wd5|GE_ExternalSite": "2026-11-30T17:15+00:00",
   "workday:generalmotors|wd5|Careers_GM": "2026-12-01T02:15+00:00",
   "workday:genesys|wd1|Genesys": "2026-11-20T18:01+00:00",
-  "workday:gentex|wd5|Gentex": "2026-11-27T01:57+00:00",
+  "workday:gentex|wd5|Gentex": "2026-12-02T00:14+00:00",
   "workday:gnw|wd1|GNW": "2026-11-20T18:01+00:00",
   "workday:goodrx|wd1|Careers": "2026-11-20T18:01+00:00",
   "workday:goodwillaz|wd1|GoodwillAZ": "2026-11-20T18:01+00:00",
@@ -22024,7 +22026,7 @@
   "workday:halifaxhealth|wd12|halifaxhealth": "2026-11-20T18:01+00:00",
   "workday:hcsc|wd1|HCSC_External": "2026-11-20T18:01+00:00",
   "workday:hec|wd5|hilcorp_energy_company": "2026-11-20T18:01+00:00",
-  "workday:hitachi|wd1|hitachi": "2026-11-27T01:57+00:00",
+  "workday:hitachi|wd1|hitachi": "2026-12-02T00:14+00:00",
   "workday:hntb|wd5|hntb_careers": "2026-11-20T18:01+00:00",
   "workday:horizonmedia|wd1|CareerOpportunities": "2026-11-20T18:01+00:00",
   "workday:illuminateusa|wd503|Illuminate_Careers": "2026-11-20T18:01+00:00",
@@ -22047,7 +22049,7 @@
   "workday:nidec|wd1|nidec": "2026-11-30T00:39+00:00",
   "workday:nvidia|wd5|NVIDIAExternalCareerSite": "2026-11-30T20:18+00:00",
   "workday:nxp||careers": "2026-11-27T01:57+00:00",
-  "workday:oshkoshcorporation|wd5|Oshkosh": "2026-11-27T01:57+00:00",
+  "workday:oshkoshcorporation|wd5|Oshkosh": "2026-12-02T00:14+00:00",
   "workday:ourhrconnect|wd501|SCBlues": "2026-11-20T18:01+00:00",
   "workday:phinia|wd5|PHINIA_Careers": "2026-11-27T01:57+00:00",
   "workday:polaris|wd5|PolarisJobs": "2026-11-27T05:04+00:00",
@@ -22183,7 +22185,7 @@
   },
   "chronosphere": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "circleci": {
    "ats": "greenhouse",
@@ -22195,7 +22197,7 @@
   },
   "confluent": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "coreweave": {
    "ats": "greenhouse",
@@ -22211,7 +22213,7 @@
   },
   "dbtlabsinc": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "digitalocean98": {
    "ats": "greenhouse",
@@ -22247,7 +22249,7 @@
   },
   "flyio": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "gitlab": {
    "ats": "greenhouse",
@@ -22255,7 +22257,7 @@
   },
   "grammarly": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "gusto": {
    "ats": "greenhouse",
@@ -22263,7 +22265,7 @@
   },
   "harness": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "harnessinc": {
    "ats": "greenhouse",
@@ -22275,7 +22277,7 @@
   },
   "hubspot": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "instacart": {
    "ats": "greenhouse",
@@ -22335,11 +22337,11 @@
   },
   "retool": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "rippling": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "samsara": {
    "ats": "greenhouse",
@@ -22347,11 +22349,11 @@
   },
   "soloio": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "sourcegraph": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "sourcegraph91": {
    "ats": "greenhouse",
@@ -22383,11 +22385,11 @@
   },
   "teleport": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "temporaltechnologies": {
    "ats": null,
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   "toast": {
    "ats": "greenhouse",
@@ -92320,9 +92322,12 @@
   "workday:astemo|wd102|Global_Career_Site:J0052305": "2026-11-11",
   "workday:astemo|wd102|Global_Career_Site:J0052336": "2026-11-11",
   "workday:astemo|wd102|Global_Career_Site:J0052365": "2026-11-11",
+  "workday:astemo|wd102|Global_Career_Site:J0052414": "2026-12-02",
   "workday:astemo|wd102|Global_Career_Site:J0052462": "2026-11-18",
   "workday:astemo|wd102|Global_Career_Site:J0052466": "2026-11-11",
+  "workday:astemo|wd102|Global_Career_Site:J0052521": "2026-12-02",
   "workday:astemo|wd102|Global_Career_Site:J0052525": "2026-11-27",
+  "workday:astemo|wd102|Global_Career_Site:J0052675": "2026-12-02",
   "workday:astemo|wd102|Global_Career_Site:R0046092": "2026-11-11",
   "workday:astemo|wd102|Global_Career_Site:R0053562": "2026-11-11",
   "workday:astemo|wd102|Global_Career_Site:R0058471": "2026-11-11",
@@ -95359,6 +95364,7 @@
   "workday:oshkoshcorporation|wd5|Oshkosh:R50891": "2026-11-11",
   "workday:oshkoshcorporation|wd5|Oshkosh:R50892": "2026-11-11",
   "workday:oshkoshcorporation|wd5|Oshkosh:R50919": "2026-11-11",
+  "workday:oshkoshcorporation|wd5|Oshkosh:R50952": "2026-12-02",
   "workday:oshkoshcorporation|wd5|Oshkosh:R51095": "2026-11-11",
   "workday:oshkoshcorporation|wd5|Oshkosh:R51136": "2026-11-11",
   "workday:oshkoshcorporation|wd5|Oshkosh:R51146": "2026-11-11",
@@ -95389,6 +95395,7 @@
   "workday:oshkoshcorporation|wd5|Oshkosh:R52061": "2026-11-19",
   "workday:oshkoshcorporation|wd5|Oshkosh:R52081": "2026-11-19",
   "workday:oshkoshcorporation|wd5|Oshkosh:R52176": "2026-11-27",
+  "workday:oshkoshcorporation|wd5|Oshkosh:R52398": "2026-12-02",
   "workday:pae|wd1|amentum_careers:R0173089": "2026-11-15",
   "workday:pernodricard|wd3|pernod-ricard:United Kingdom": "2026-11-12",
   "workday:philips|wd3|jobs-and-careers:580470": "2026-11-15",
@@ -95919,7 +95926,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 21,
+ "term_cursor": 31,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
