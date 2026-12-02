@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**160 jobs**, newest first. Updated Wed Dec 2, 4:37 PM CST from 15,436 company job boards and other sources.
+**158 jobs**, newest first. Updated Wed Dec 2, 4:54 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 63 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,272 matching jobs that job sites and feeds listed this week, 1,557 (47%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 2 (31)](#wednesday-dec-2-31) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (2)](#wednesday-nov-25-2)
+Jump to: [Wed 2 (31)](#wednesday-dec-2-31) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9)
 
 ## Wednesday, Dec 2 (31)
 
@@ -202,13 +200,6 @@ Jump to: [Wed 2 (31)](#wednesday-dec-2-31) · [Tue 1 (48)](#tuesday-dec-1-48) ·
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/4EE5E20CFC/) | Raydar | San Francisco, California, United States | 75 | 1+ yrs exp; repost |
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
-
-## Wednesday, Nov 25 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 4:43 PM | [Research Engineer, Infrastructure, RL Infra / Systems](https://jobs.ashbyhq.com/ThinkingMachines/c09f086c-b34b-4d34-b1fb-e5672c666dd8) | ThinkingMachines | San Francisco (onsite) | 70 |  |
-| 4:39 PM | [Azure Advanced Cloud Engineer 2 - Customer Focused](https://microsoft.eightfold.ai/careers/job/1970393556971484) | Microsoft | Redmond, WA, US; Dallas, TX, US; Atlant… (onsite) | 48 | 4+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (361)
 
