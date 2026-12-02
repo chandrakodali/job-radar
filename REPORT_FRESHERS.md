@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**270 jobs**, newest first. Updated Wed Dec 2, 11:23 AM CST from 15,436 company job boards and other sources.
+**269 jobs**, newest first. Updated Wed Dec 2, 11:39 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 87 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,755 matching jobs that job sites and feeds listed this week, 758 (13%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 2 (38)](#wednesday-dec-2-38) · [Tue 1 (76)](#tuesday-dec-1-76) · [Mon 30 (57)](#monday-nov-30-57) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (24)](#wednesday-nov-25-24)
+Jump to: [Wed 2 (38)](#wednesday-dec-2-38) · [Tue 1 (76)](#tuesday-dec-1-76) · [Mon 30 (57)](#monday-nov-30-57) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (23)](#wednesday-nov-25-23)
 
 ## Wednesday, Dec 2 (38)
 
@@ -291,7 +289,7 @@ Jump to: [Wed 2 (38)](#wednesday-dec-2-38) · [Tue 1 (76)](#tuesday-dec-1-76) ·
 | 3:23 AM | [Technical Business Analyst I - Alternative Investments Operations](https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman) | Neuberger Berman | New York (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Nov 25 (24)
+## Wednesday, Nov 25 (23)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -318,7 +316,6 @@ Jump to: [Wed 2 (38)](#wednesday-dec-2-38) · [Tue 1 (76)](#tuesday-dec-1-76) ·
 | 1:47 PM | [Network Operations Center (NOC) Engineer I](https://job-boards.greenhouse.io/trace3/jobs/8417899) | Trace3 | Louisville, KY | 85 | entry-level title; 1+ yrs exp |
 | 1:38 PM | [Software Engineer - Computing Platform (New Graduate)](https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002) | XPENG Motors | Santa Clara, CA | 75 | entry-level title |
 | 1:13 PM | [Associate, Software Engineer](https://job-boards.greenhouse.io/vestwell/jobs/8209363003) | Vestwell | New York, NY / Austin, TX / King of Pru… | 85 | entry-level title; 0-2 yrs exp |
-| 11:33 AM | [Associate Business Intelligence Analyst - Onsite](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/192607) | Northwell Health | Staten Island, Richmond, United States | 85 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1356)
 
