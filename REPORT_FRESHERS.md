@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**262 jobs**, newest first. Updated Wed Dec 2, 8:23 AM CST from 15,436 company job boards and other sources.
+**261 jobs**, newest first. Updated Wed Dec 2, 8:41 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 88 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,666 matching jobs that job sites and feeds listed this week, 753 (13%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (58)](#monday-nov-30-58) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (44)](#wednesday-nov-25-44)
+Jump to: [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (58)](#monday-nov-30-58) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (43)](#wednesday-nov-25-43)
 
 ## Wednesday, Dec 2 (13)
 
@@ -263,7 +261,7 @@ Jump to: [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (72)](#tuesday-dec-1-72) ·
 | 3:23 AM | [Technical Business Analyst I - Alternative Investments Operations](https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman) | Neuberger Berman | New York (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Nov 25 (44)
+## Wednesday, Nov 25 (43)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -310,7 +308,6 @@ Jump to: [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (72)](#tuesday-dec-1-72) ·
 | 9:12 AM | [Associate Analyst - Operations Performance & Analytics](https://careers.united.com/us/en/job/UAIUADUSWHQ00027108EXTERNALENUSTALEO) | United Airlines | Chicago, Illinois, United States | 80 | entry-level title; 0-2 yrs exp; no future H-1B sponsorship |
 | 8:56 AM (seen) | [Associate Software Support Specialist](https://jobs.jobvite.com/tylertech/job/oGg4Afwk) | Tyler Technologies | 4 Locations | 55 | entry-level title; location unclear |
 | 8:45 AM | [Operations Support Associate (Part-time)](https://jobs.smartrecruiters.com/SIXT/744000163703729-operations-support-associate-part-time-) | Sixt | Palm Springs, , United States +1 more | 63 | entry-level title |
-| 8:31 AM | [Remote Technical Alarm Specialist](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022637) | ADT | United States (remote) | 72 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1274)
 
