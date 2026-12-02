@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**160 jobs**, newest first. Updated Wed Dec 2, 5:07 PM CST from 15,436 company job boards and other sources.
+**160 jobs**, newest first. Updated Wed Dec 2, 5:23 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 65 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,299 matching jobs that job sites and feeds listed this week, 1,559 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 2 (32)](#wednesday-dec-2-32) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9)
 
@@ -205,7 +203,7 @@ Jump to: [Wed 2 (32)](#wednesday-dec-2-32) · [Tue 1 (49)](#tuesday-dec-1-49) ·
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (364)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (361)
 
 <details><summary>Show</summary>
 
@@ -518,11 +516,8 @@ Jump to: [Wed 2 (32)](#wednesday-dec-2-32) · [Tue 1 (49)](#tuesday-dec-1-49) ·
 | 10:42 PM | [Senior IT Systems Administrator On-Site](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d54315ba-0112-426f-98d8-8208c1c7cf6b&ccId=19000101_000001&jobId=9203201699194_110&lang=en_US) | D54315Ba 0112 426F 98D8 8208C… | York, PA | 13 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 6:29 PM | [Senior Cloud / Server Engineer, Alpharetta  GA, Sunnyvale CA, BH NJ a…](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27101) | Photon | United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 6:21 PM | [Senior Cloud Security Engineer](https://jobs.ashbyhq.com/anyscale/cdc7becf-6d38-4e1d-8ff8-ba4f84d5accc) | Anyscale | San Francisco | 50 | rules: 8+ yrs exp; senior title; E-Verify; asks for 8+ years of exper… |
-| 4:35 PM | [Agent Infrastructure Engineer](https://job-boards.greenhouse.io/heygen/jobs/5309835007) | HeyGen | San Francisco, Palo Alto | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:34 PM | [Senior IT Systems Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8216726003) | Rocket Lab USA | Long Beach, CA | 40 | rules: entry-level title; 5+ yrs exp; senior title; needs: must be a … |
 | 2:38 PM | [DevOps / Automation Engineer](https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/7154) | Ekkt Fa Us2 Oraclecloud Com | Pasadena, CA, United States | 28 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 PM | [IT - Senior FinOps & Tokenomics Technical Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2629431) | Ejhp Fa Us6 Oraclecloud Com | Cleveland, OH, United States | 13 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| date only | [Senior Systems Software Engineer - Infrastructure](https://nvidia.eightfold.ai/careers/job/893396868355) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | date only | [DSX Infrastructure Integration Engineer](https://nvidia.eightfold.ai/careers/job/893398515396) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Senior ASIC Front End Infrastructure Engineer](https://nvidia.eightfold.ai/careers/job/893395276024) | Nvidia | Santa Clara, CA, US; Durham, NC, US; Au… (onsite) | 38 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Senior HPC Support Engineer - Ethernet and AI Infrastructure](https://nvidia.eightfold.ai/careers/job/893396004875) | Nvidia | TN,US (remote) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
