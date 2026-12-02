@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**267 jobs**, newest first. Updated Tue Dec 1, 11:40 PM CST from 15,481 company job boards and other sources.
+**264 jobs**, newest first. Updated Wed Dec 2, 12:11 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (55)](#wednesday-nov-25-55) · [Tue 24 (1)](#tuesday-nov-24-1)
+Coverage check: of 5,397 matching jobs that job sites and feeds listed this week, 684 (12%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (53)](#wednesday-nov-25-53)
 
 ## Tuesday, Dec 1 (73)
 
@@ -249,7 +251,7 @@ Jump to: [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · 
 | 12:00 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39895EXTERNALENUS) | Molson Coors Beverage Company | Atlanta, US-GA, United States | 75 | entry-level title |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Nov 25 (55)
+## Wednesday, Nov 25 (53)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -306,16 +308,8 @@ Jump to: [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Mission Viejo](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827808) | Macy's | Mission Viejo, CA, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Moreno Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827807) | Macy's | Moreno Valley, CA, United States | 75 | entry-level title |
 | 2:47 AM | [Bilingual Spanish Customer Support Specialist](https://jobs.smartrecruiters.com/Experian/744000163628584-bilingual-spanish-customer-support-specialist) | Experian | Van Buren, AR, United States (remote) | 72 | 1+ yrs exp; repost |
-| 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
-| 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:55 PM | [AI Success Consultant](https://job-boards.greenhouse.io/podium81/jobs/8416283) | Podium | Lehi, Utah | 75 | 1+ yrs exp; repost |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1241)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1242)
 
 <details><summary>Show</summary>
 
@@ -326,6 +320,7 @@ Jump to: [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · 
 | date only | [Electronics Test Engineer](https://intellisensesystemsinc.applytojob.com/apply/q3cPTq4Cip/Electronics-Test-Engineer) | Intellisense Systems Inc | Torrance, CA | 75 | rules: 2+ yrs exp; needs: require U.S. Citizenship |
 | 3:12 AM | [Service Desk Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703288) | Kelli's | Coppell, TX, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:02 AM | [AI Solutions Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d2a0f70-fce2-4884-8e67-b54237b33e87&ccId=19000101_000001&jobId=9201320500431_210&lang=en_US) | 8D2A0F70 Fce2 4884 8E67 B5423… | Louisville, KY | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 11:56 PM | [Cloud Landing Zone Engineer](https://jobs.lever.co/jobgether/838f99c2-9a44-4b2d-8133-01231d509d09) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 11:23 PM (seen) | [Technical Rapid Response Analyst - Trust and Safety](https://lifeattiktok.com/search/7714424148471302453) | TikTok | San Jose, California, United States of … | 45 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:56 PM | [Financial Systems Data Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4622248) | Angel | Provo, UT, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:28 PM | [Flight Software Engineer](https://job-boards.greenhouse.io/momentus/jobs/6277107004) | Momentus Space | San Jose, CA, United States | 45 | rules: 5+ yrs exp; needs: Security Clearance |
@@ -720,6 +715,5 @@ Jump to: [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · 
 | 4:58 PM | [Software Engineer, Backend](https://job-boards.greenhouse.io/nerostechnologies/jobs/5309700007) | Neros Technologies | Torrance, California, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 4:57 PM | [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/96816505-e1c3-4c64-a11c-46604998a0e5) | Clera | San Francisco +1 more (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 4:57 PM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc) | Glimpse | NYC HQ (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:56 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557053863) | Microsoft | Redmond, WA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
