@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**151 jobs**, newest first. Updated Wed Dec 2, 10:07 AM CST from 15,436 company job boards and other sources.
+**150 jobs**, newest first. Updated Wed Dec 2, 10:25 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 43 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,151 matching jobs that job sites and feeds listed this week, 1,525 (48%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (16)](#wednesday-nov-25-16)
+Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (15)](#wednesday-nov-25-15)
 
 ## Wednesday, Dec 2 (6)
 
@@ -180,7 +178,7 @@ Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (48)](#tuesday-dec-1-48) · [
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
 
-## Wednesday, Nov 25 (16)
+## Wednesday, Nov 25 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -199,7 +197,6 @@ Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (48)](#tuesday-dec-1-48) · [
 | date only | [Cloud Operations Engineer](https://hp.eightfold.ai/careers/job/44669757) | Hp | Cambridge, England, GB; Spring, TX, US (onsite) | 65 |  |
 | date only | [Systems Development Engineer II, Mobility and Devices (MAD)](https://www.amazon.jobs/en/jobs/10613998/systems-development-engineer-ii-mobility-and-devices-mad) | Amazon.com Services LLC | Nashville, Tennessee, USA | 55 | 3+ yrs exp |
 | date only | [Senior Cloud Software Engineer - Golang](https://jungheinrich.bamboohr.com/careers/182) | Jungheinrich | Zagreb | 43 | 3+ yrs exp; senior title; location unclear |
-| 10:18 AM | [Customer Reliability Engineer (Entry level)](https://jobs.smartrecruiters.com/SmithsGroup2/744000163724880-customer-reliability-engineer-entry-level-) | Smiths Detection Group | Pasadena, TX, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (327)
 
