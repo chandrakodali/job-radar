@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**158 jobs**, newest first. Updated Wed Dec 2, 3:37 PM CST from 15,436 company job boards and other sources.
+**157 jobs**, newest first. Updated Wed Dec 2, 3:54 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-62 repeat listings (same company and title in another place or on another source) are merged into one row.
+61 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,246 matching jobs that job sites and feeds listed this week, 1,550 (47%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 2 (25)](#wednesday-dec-2-25) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (6)](#wednesday-nov-25-6)
+Jump to: [Wed 2 (25)](#wednesday-dec-2-25) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (5)](#wednesday-nov-25-5)
 
 ## Wednesday, Dec 2 (25)
 
@@ -197,7 +195,7 @@ Jump to: [Wed 2 (25)](#wednesday-dec-2-25) · [Tue 1 (48)](#tuesday-dec-1-48) ·
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
 
-## Wednesday, Nov 25 (6)
+## Wednesday, Nov 25 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -206,7 +204,6 @@ Jump to: [Wed 2 (25)](#wednesday-dec-2-25) · [Tue 1 (48)](#tuesday-dec-1-48) ·
 | 4:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift](https://bluemantis.pinpointhq.com/en/postings/a7dd369d-1c40-467b-9e0f-6d3b031e1fdf) | Bluemantis | Onsite (onsite) | 40 |  |
 | 4:25 PM (seen) | [System Administrator I](https://ats.rippling.com/jmark-careers/jobs/fda1a272-d6ca-4f1c-a0f2-c1c716e55aa0) | Jmark Careers | Tulsa, OK (onsite) | 50 | entry-level title |
 | 4:12 PM | [Senior Azure Advanced Cloud Engineer](https://microsoft.eightfold.ai/careers/job/1970393557027529) | Microsoft | Redmond, WA, US; Atlanta, GA, US; Dalla… (onsite) | 53 | 4+ yrs exp; senior title |
-| 3:43 PM | [Cloud Engineer, Service Delivery](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=08f195f0-beb6-4255-a019-dbc8691ab8e8&ccId=9200570872864_2&jobId=9201113340193_53&lang=en_US) | 08F195F0 Beb6 4255 A019 Dbc86… | USA - Virtual, US | 70 | 2+ yrs exp; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (371)
 
