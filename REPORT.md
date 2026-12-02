@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**150 jobs**, newest first. Updated Tue Dec 1, 8:07 PM CST from 15,436 company job boards and other sources.
+**149 jobs**, newest first. Updated Tue Dec 1, 8:23 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,937 matching jobs that job sites and feeds listed this week, 1,476 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (2)](#tuesday-nov-24-2)
+Jump to: [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (1)](#tuesday-nov-24-1)
 
 ## Tuesday, Dec 1 (48)
 
@@ -193,12 +191,11 @@ Jump to: [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · 
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 60 | no future H-1B sponsorship; priority company |
 | 8:49 AM | [Virtualization Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5197459007) | ALTEN Technology | Cambridge, Massachusetts, United States | 50 |  |
 
-## Tuesday, Nov 24 (2)
+## Tuesday, Nov 24 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [System Administrator II (PAM/ENTRAID)](https://careers-nyu.icims.com/jobs/15735/system-administrator-ii-%28pam-entraid%29/job) | New York University | New York, NY, United States | 33 |  |
-| 8:16 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/base-power/10772e1c-dfad-4161-9e9e-5f34728c4745) | Base Power | Austin, TX (onsite) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (303)
 
