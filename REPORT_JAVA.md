@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Tue Dec 1, 7:16 PM CST from 15,481 company job boards and other sources.
+**55 jobs**, newest first. Updated Tue Dec 1, 7:59 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 38 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,083 matching jobs that job sites and feeds listed this week, 2,349 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (1)](#tuesday-nov-24-1)
 
@@ -108,7 +110,7 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 |---|---|---|---|---:|---|
 | 8:39 PM | [Senior Java Engineer](https://jobs.ashbyhq.com/patrianna/91f139d4-afd5-43f2-b45a-f340b1c69051) | Patrianna | Ukraine; Georgia; Bulgaria; Romania (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (69)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (70)
 
 <details><summary>Show</summary>
 
@@ -134,6 +136,7 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 | date only | [Software Engineer Level 3 or 4 (AHT)](https://ngc.eightfold.ai/careers/job/1340075650536) | Ngc | Aurora, CO, US; Morrisville, NC, US (onsite) | 65 | rules: 1+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | date only | [Senior Software Engineer - 2026](https://apply.workable.com/enfos-inc/j/77DF64C44E/) | ENFOS | Durham, North Carolina, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Software Engineer (2026-0265)](https://acclaimtechnicalservices.applytojob.com/apply/rFiru7RQDF/Software-Engineer-20260265) | Acclaim Technical Services | Chantilly, VA | 50 | rules: requires Java; needs: security clearance |
+| date only | [Associate Software Engineer](https://ngc.eightfold.ai/careers/job/1340075652828) | Ngc | Hollywood, MD, US (onsite) | 68 | rules: entry-level title; 1+ yrs exp; requires Java; needs: Secret Cl… |
 | 10:54 AM (seen) | [Software Engineer III](https://jobs.jobvite.com/actionet/job/oDO9BfwV) | ActioNet |  | 15 | rules: 6+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 10:54 AM (seen) | [Software Engineer III](https://jobs.jobvite.com/actionet-review/job/oDO9BfwV) | Actionet Review |  | 15 | rules: 6+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 10:42 AM | [Software Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5311569007) | M9Solutions | McLeansville, NC - Secret clearance req… | 60 | rules: 2+ yrs exp; requires Java; needs: Secret clearance |
