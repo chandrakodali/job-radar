@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**37 jobs**, newest first. Updated Wed Dec 2, 9:19 AM CST from 15,481 company job boards and other sources.
+**36 jobs**, newest first. Updated Wed Dec 2, 10:01 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7)
+Coverage check: of 518 matching jobs that job sites and feeds listed this week, 183 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (6)](#wednesday-nov-25-6)
 
 ## Wednesday, Dec 2 (1)
 
@@ -68,7 +70,7 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mo
 |---|---|---|---|---:|---|
 | 2:28 PM | [Network Administrator (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017109296-network-administrator-korean-bilingual-) | SBTGlobalInc | Irvine, CA, United States | 53 |  |
 
-## Wednesday, Nov 25 (7)
+## Wednesday, Nov 25 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -78,14 +80,15 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mo
 | 1:47 PM | [Network Operations Center (NOC) Engineer I](https://job-boards.greenhouse.io/trace3/jobs/8417899) | Trace3 | Louisville, KY | 70 | entry-level title; 1+ yrs exp; network work in the text |
 | 11:06 AM | [Wireless Network Engineer - Device Certification Technician](https://job-boards.greenhouse.io/mettel/jobs/4732262006) | MetTel | Salt Lake City, Utah, United States | 65 |  |
 | date only | [Systems, Network & Applications Administrator](https://careers.itw.com/global/en/job/ITWITWUSJR11397EXTERNALENUS) | Illinois Tool Works | Troy, Ohio, United States of America | 50 | network work in the text |
-| 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 75 | no future H-1B sponsorship; priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (70)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (72)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:29 AM | [Senior Network Administrator (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201199008) | Data Systems Analysts | Radford, VA | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
+| 9:18 AM | [Senior Network Engineer](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364260) | Lifepoint Health | Brentwood, TN, United States (hybrid) | 45 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 9:02 AM (seen) | [Network Administrator/Network Engineer (II) / Req#4807](https://jobs.jobvite.com/actionet/job/ocP9Bfwv) | ActioNet | Germantown, Maryland | 25 | rules: 6+ yrs exp; needs: clearance required |
 | 9:02 AM (seen) | [Network Administrator/Network Engineer (II) / Req#4807](https://jobs.jobvite.com/actionet-review/job/ocP9Bfwv) | Actionet Review | Germantown, Maryland | 25 | rules: 6+ yrs exp; needs: clearance required |
 | 8:03 AM | [Sr Network Engineer](https://ballysintralotsa.recruitee.com/o/sr-network-engineer) | Ballysintralotsa | Washington DC, Maryland, United States (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
