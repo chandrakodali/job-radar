@@ -46,6 +46,7 @@ Customer Solutions Architect (NYC)
 USA - New York (dbt)
 Manager, Account Management
 Manager Account Management
+Customer Success Manager (Denver)
 Customer Support Department
 Senior Escalations Manager
 Engineering Department
@@ -71,16 +72,15 @@ Bangalore, India
 Senior Software Engineer, Metadata
 Ontario, Canada
 Senior Engineering Manager, dbt Engine
-Staff Software Engineer, Metadata
+Senior Staff Software Engineer
 Oakland, California, United States
+Staff Software Engineer, Metadata
 Senior Software Development Engineer in Test, Database Automation
 Technical Program Manager, Security
 Senior Software Engineer, Orchestration
 Senior Staff Site Reliability Engineer
 Senior Software Development Engineer in Test
 Senior Program Manager
-Senior Staff Software Engineer, SAP Connectors
-Amsterdam, North Holland, Netherlands, EMEA
 Manager Software Engineering
 Remote, New York, United States, AMER
 Senior Software Engineer, Developer Experience
@@ -94,8 +94,6 @@ Staff Software Engineer, Backend
 USA - New York
 Finance Department
 Global Payroll Analyst
-Tax Manager
-Senior International Accountant
 GTM Finance Manager
 Director, SOX Compliance & Internal Controls
 Sales Compensation Manager Systems and Analytics
@@ -119,7 +117,6 @@ Product Manager, Integrations
 Staff Product Manager, Connectors
 Staff Product Manager, AI & Developer Experience
 Senior Product Manager, Orchestration
-Oakland, California, United States; Remote, Colorado, United States, AMER; USA - Austin (dbt); USA - New York; USA - Philadelphia (dbt)
 Senior Product Manager, Adapters
 Staff Product Manager, Databases
 Remote, Any, United States, AMER
@@ -152,7 +149,6 @@ UKI Enterprise Sales AE
 Remote, United Kingdom, EMEA
 Remote, Texas, United States, AMER
 Senior Solutions Architect
-Remote, Massachusetts, United States, AMER; Remote, New York, United States, AMER
 Manager, Sales Engineering Specialists
 Principal Partner Solutions Architect (GSI)
 Senior Sales Compensation Analyst
@@ -167,6 +163,7 @@ Account Executive, Mid-Market (Denver)
 Account Executive, Mid-Market (Oakland)
 Account Executive, Commercial (Austin)
 Account Executive, Commercial (Oakland)
+Competitive Intelligence Specialist
 Sales/Business Development Team
 Business Development Representative
 Dublin, Dublin, Ireland, EMEA
@@ -186,8 +183,6 @@ Director, Enterprise Sales Field Operations, Americas
 Deal Desk Analyst
 CRI - Remote
 Systems Engineering Department
-Sr. Staff Technical Product Manager, Customer Support
-Senior Staff Software Engineer
 Senior Staff Systems Engineer, Data & Integrations
 Senior Systems Engineer, Data and Integrations
 Systems Engineer II - R&D Business Systems

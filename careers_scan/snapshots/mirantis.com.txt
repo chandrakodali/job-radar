@@ -1,5 +1,6 @@
-Introducing Prism Agent, now open source: the AI agent that keeps working after the conversation ends. Read the announcement
+Mirantis Enterprise AI Gateway is in technology preview | Request an invite
 Contact Us
+NVIDIA Partnership
 Docs
 Store
 Partners
@@ -9,13 +10,35 @@ Platform
 k0rdent AI: Provision multi-tenanted AI-ready infrastructure and core services
 WHY k0RDENT
 VIDEO: Run Anywhere. Automate Everything. k0rdent in 30 seconds.
+Products
+AI Infrastructure
+Turn GPUs into a production AI cloud
+k0rdent AI
+Developer Tools
+Manage Kubernetes from your desktop
+Lens Desktop
+AI Inference
+Give every team an approved path to AI models
+Mirantis Enterprise AI Gateway
+TECHNOLOGY PREVIEW
+AI Agents
+Run AI agents in sandboxed runtimes
+Mirantis Agent Platform
+Kubernetes & Containers
+Run secure, production-grade Kubernetes
+Mirantis Kubernetes Engine
+Run containers securely
+Mirantis Container Runtime
+Sign and scan container images
+Mirantis Secure Registry
+Private Cloud & Virtualization
+Run VMs and private clouds on hardware you own
+Mirantis OpenStack for Kubernetes
 Solutions
 FROM METAL-TO-MODEL™
 IaaS
 Unified infrastructure automation
-Multi-Cluster
-Hybrid Multicloud
-Workload Migration
+Unified Control Plane
 Virtualization
 Private Clouds
 GPU PaaS
@@ -40,6 +63,7 @@ Modern Application Delivery
 App Modernization
 Cloud Platform Operations
 AI Inferencing Platform
+Workload Migration
 Enterprise Support
 Resources
 KNOWLEDGE BASE
@@ -58,12 +82,15 @@ Press Releases
 Careers
 Leadership
 Events
-NVIDIA PARTNERSHIP
 GET STARTED
 Why k0rdent
-— Multi-Cluster
-— Hybrid Multicloud
-— Workload Migration
+AI INFRASTRUCTURE
+DEVELOPER TOOLS
+AI INFERENCE
+AI AGENTS
+KUBERNETES & CONTAINERS
+PRIVATE CLOUD & VIRTUALIZATION
+— Unified Control Plane
 — Virtualization
 — Private Clouds
 — AI cloud
@@ -78,7 +105,6 @@ Why k0rdent
 — MCP AdaptiveOps
 Services
 Get Started
-Nvidia Partnership
 CAREERS AT MIRANTIS
 If you’re ambitious and thrive on getting tough, real-world problems solved with a smart, motivated team, we’d love you to join us.
 Open Positions
@@ -103,15 +129,8 @@ Do Not Sell My Information
 UK Modern Slavery Act Statement
 Why k0rdent?
 Overview
-Products
 Mirantis k0rdent AI
 Mirantis k0rdent Enterprise
-Mirantis Kubernetes Engine
-Mirantis OpenStack for Kubernetes
-Mirantis Container Runtime
-Mirantis Secure Registry
-Mirantis Agent Platform
-Lens Desktop
 amazee.io
 Open Source
 k0rdent

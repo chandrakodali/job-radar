@@ -1,68 +1,76 @@
 Introducing
 Quantcept — institutional-grade AI research for Wall Street professionals. Built for the desk, delivered in your terminal. Explore Quantcept → Quantcept — AI research for Wall Street. Explore →
-/ Fincept
-Enterprise
-Enterprise Terminal MCP Server
-Products Pricing Compare Quantcept Open Source
-Resources
-Terminal Manual Blog Documentation FAQ GitHub
-Company
-About Us Team Careers Contact
-Schedule Demo Login Get the Terminal
-/Openings 8 roles · all remote
-INTERN 1-6 months · Remote
+Openings
+Three roles, one small team.
+Each role is a remote internship of 1–6 months, working directly with the founders. Apply opens an email with the role already in the subject line.
+01 Quant research Hiring
 Quant Researcher
-Research quantitative strategies, build factor models, and analyze market microstructure.
-Statistics/Math background
+Research quantitative strategies, build factor models and analyse market microstructure — inside the quant lab desks use, not in a notebook nobody else can run.
+You will work in
+AI Quant Lab
+Backtesting
+Alpha Arena
+Surface Analytics
+What you will do
+Research signals and factor models in the AI Quant Lab
+Backtest strategies against history and put them head to head in Alpha Arena
+Study market microstructure and the volatility surface
+What we look for
+Statistics or maths background
 Python proficiency
 Interest in financial markets
-Apply Now
+Type
+Internship
+Duration
+1–6 months
+Location
+Remote
+Apply for this role
+02 Engineering Hiring
 QA Engineer
-Design test strategies, write automated tests, and ensure product quality across platforms.
+Design test strategies, write automated tests and keep the terminal dependable across platforms — the screens a desk keeps open while the market is moving.
+Markets
+AI Chat
+Equity Research
+Portfolio
+Design test plans for the terminal’s screens, from markets to agentic research
+Write automated tests that catch regressions before a release
+Reproduce, isolate and track bugs through to the fix
 Testing methodologies
 Automation experience
 Attention to detail
-ML Engineer
-Build ML models for market prediction, sentiment analysis, and AI-powered financial tools.
-ML/DL frameworks
-Python & data pipelines
-NLP experience preferred
-Content Writer
-Create blog posts, product explainers, newsletters, and social content that communicate Fincept's vision to traders and analysts.
-Strong storytelling ability
-Interest in finance or fintech
-SEO basics a plus
+03 R&D Hiring
 Research Intern
-Deep R&D at the intersection of AI and financial systems — stress-testing economic models, studying how AI reasons about markets, and probing first-principles questions that do not yet have clear answers.
+Deep R&D at the intersection of AI and financial systems — first-principles questions that do not yet have clear answers.
+Agent Config
+Global Data
+Node Editor
+Stress-test economic models and the assumptions under them
+Study how AI reasons about markets — and where it goes wrong
+Probe the limits of our data pipelines and write up what you find
 Curiosity-driven mindset
-Background in finance, economics, CS, or math
+Background in finance, economics, CS or maths
 Comfortable with ambiguity and open-ended problems
-C++ Engineer
-Build high-performance components for market data processing, low-latency execution, and core financial engine modules.
-Strong C++ (11/14/17)
-Understanding of low-latency systems
-Interest in financial markets or HFT
-Marketing Intern
-Drive growth through campaigns, community building, and brand strategy to reach traders, analysts, and fintech enthusiasts globally.
-Digital marketing fundamentals
-Social media & campaign management
-Interest in finance or B2B SaaS
-Integrations Engineer
-Build and maintain integrations with brokers, data providers, and third-party financial APIs to expand the Fincept ecosystem.
-REST & WebSocket APIs
-Python or TypeScript
-Experience with third-party API integrations
-Why intern here
+Why Fincept
+Why intern here.
 Shipped, not sandboxed
-Your work goes into the terminal desks actually run — not an internal demo that gets archived.
+Your work ships in the terminal desks actually run.
 Founder mentorship
-You work directly with the founders. Small team, no layer between you and the decisions.
+You work directly with the founders, with no layer between.
 Public proof
-Most work now lands in the private edition, but open-source contributions stay on GitHub under your name.
-Certificate & reference
-Completion certificate and a real reference letter — written from what you shipped.
-Every role is remote and runs 1–6 months.
+Most work lands in the private edition; open-source contributions stay on GitHub under your name.
+Certificate and reference
+A completion certificate and a reference letter written from what you shipped.
 How to apply
-Hit apply on the role you want and send a CV with anything you have built — a repo, a notebook, a model, a piece of writing. That is what we read first.
-[email protected] Who You'd Work With
-No role that fits? Read what we are building and write anyway.
+How we hire.
+Pick a role
+Apply on the opening you want. It starts an email with the role in the subject line and a short outline to fill in.
+Send what you have built
+A CV and anything you have made: a repo, a notebook, a model, a piece of writing. We read that first.
+Start on the real product
+A remote internship of 1–6 months, on the terminal itself rather than a side project.
+Open application
+No role that fits? Write anyway.
+Read what we are building, then tell us at [email protected] where you would help — with something you have built.
+Write to us What we are building
+Get the Terminal Meet the team

@@ -11,10 +11,12 @@ AI helps our recruiting team assess and prioritize applications. Our team makes 
 Senior Software Engineer (Go/AWS/AWS Connect)
 Timezone: GMT-8
 Go Amazon Connect AWS REST API AWS Lambda Terraform Kubernetes
+Senior Fullstack Engineer (Node/Python + React)
+Timezone: GMT-5
+React TypeScript CI/CD AWS Python Node.js Docker Terraform LLM Claude Code
 Senior Fullstack (Ruby On Rails/TypeScript/React) Engineer
 TypeScript React Frontend Ruby on Rails
 Senior Backend Engineer
-Timezone: GMT-5
 Node.js TypeScript NestJS GCP REST API Kubernetes GitHub
 Senior Data Analyst
 Power BI Snowflake SQL Python DAX Microsoft Fabric ETL Azure Synapse DBT
@@ -33,8 +35,6 @@ Senior Backend Engineer (Golang)
 Go Apache Kafka Apache Airflow Snowflake MongoDB SQS
 Senior React Native Engineer
 React Native iOS Android TypeScript Redux CI/CD Fintech
-Senior Fullstack Engineer (Node/Python + React)
-React TypeScript CI/CD AWS Python Node.js Docker Terraform LLM Claude Code
 Senior AI/LLM Engineer (Python)
 AI Engineer AI LLM Engineering LLM Python Fast API LangChain RAG
 Senior QA Engineer – AI Agentic Workflows
@@ -107,8 +107,6 @@ Chemist with Python Proficiency - AI Trainer
 python AI Engineer chemistry
 Biologist with Python Proficiency - AI Trainer
 Biology Python AI Agents
-Senior Backend (Go) Engineer (Mexico Only)
-Go AWS Claude Code
 Senior Product Data Scientist
 SQL Python
 Senior DevOps Engineer

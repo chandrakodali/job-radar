@@ -75,30 +75,29 @@ Scale on your own terms.
 Self-hosted storage. A per-TB software license.
 Choose support separately to match your team.
 Pricing and license details
-Usage-based licensing for many clusters
+Pay-as-you-store licensing for many clusters
 $2 / TB / month
 or $20 / TB / year
 Hardware and infrastructure provided by you.
 From the engineering team
 Learn by building.
 All articles
+AI & ML
+Guide
+Vector Search, Step by Step: Your First Vector Bucket and Its Indexes
+Learn vector search with six recipes and a few AWS CLI commands, then see how indexes keep it fast as your data grows.
+Nov 30, 2026
+9 min read
 Storage
 Benchmark
 Reduce Storage by 43.9% with a Custom Zstd Dictionary
 Train on real GitHub events and measure storage savings, dictionary overhead, and S3 read performance.
 Nov 10, 2026
 10 min read
-AI & ML
 S3 over RDMA Is 5× Faster Than HTTP
 Compare S3 reads over RDMA and HTTP with measured throughput and byte-for-byte verification.
 Oct 26, 2026
 6 min read
-Analytics
-Walkthrough
-One Table Bucket, Many Engines: DuckDB and Trino via databow
-Run the same SQL against one table bucket using Trino and DuckDB, with measured timings.
-Oct 18, 2026
-8 min read
 Get started
 Put your data to work.
 Evaluate Enterprise free for development and testing under 25TB.

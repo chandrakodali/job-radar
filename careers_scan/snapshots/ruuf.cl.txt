@@ -28,19 +28,16 @@ Técnico Solar
 Operations
 Ver detalle
 Equipo Lead
-Nicolas Cuchacovich
-Sales Lead
-Maximiliano Santamaria
-Tech Lead
 Juan Pablo Sepúlveda
 Customer Service Lead
 Sofia Contardo
 FinOps Lead
 Gabriel Mardones
+Sales Lead
 Florencia Ljubetic
+Tech Lead
 Felipe Bravo
 Ops Lead
-Guillermo Figueroa
 Javiera Hales
 People & Culture Lead
 Tomás Campos

@@ -3,7 +3,23 @@ Index
 Blog - Latest articles on time tracking & e-invoices
 Discover exciting articles and current updates on time tracking, e-invoicing, controlling, and HR. Dive into our blog!
 Subscribe to new articles in your feed reader: RSS feed , Atom feed or JSON Feed .
-120 articles found
+124 articles found
+Merge expense reports: one credit note, not 15
+New in ZEIT.IO: freelancers merge their expense drafts before submitting, agencies merge pending submissions before approving. Expenses, comments and totals all end up in the oldest submission.
+Accounting CreditNotes
+Robert Reiz | December 02, 2026 - 09:04 UTC
+Resilient file storage: up to three locations
+If a data centre goes down, ZEIT.IO switches over automatically – invoices, receipts and timesheets stay available. With the audit-proof archive, invoices sit in three locations with two providers, all in Germany.
+DataPrivacy Security
+Robert Reiz | December 01, 2026 - 11:50 UTC
+Self-billing invoices for suppliers, no invoice to check
+New in ZEIT.IO: create credit notes to suppliers from scratch, e.g. for commissions or bonuses. Edit lines freely, finalize as an EN 16931 e-invoice – suppliers on ZEIT.IO receive it directly in their account.
+Accounting CreditNotes E-Invoice EN16931 ZUGFeRD
+Robert Reiz | December 01, 2026 - 08:12 UTC
+DATEV export: bookings, not retyped invoices
+ZEIT.IO exports incoming and outgoing invoices as a DATEV booking batch for SKR03 and SKR04. Together with DATEV Upload Mail your tax advisor gets document and booking – no retyping, no double export.
+Accounting Integrations
+Robert Reiz | December 01, 2026 - 07:34 UTC
 Invoice to the USA: tax category O, not AE
 Invoice to the USA or Hong Kong: ZEIT.IO sets tax category O instead of AE for company customers in 29 countries without VAT. Each organisation can edit the country list, and the e-invoice carries the exemption reason VATEX-EU-O.
 E-Invoice EN16931 XRechnung ZUGFeRD
@@ -83,17 +99,3 @@ Paid with Skonto? Now one click says so
 Credit notes with Skonto can now be marked as paid with the full or the discounted amount. ZEIT.IO books the remaining payment, keeps existing partial payments and dates a late-recorded Skonto payment within the discount window.
 Accounting
 Robert Reiz | October 12, 2026 - 04:58 UTC
-One customer, five companies – set up in minutes
-New in ZEIT.IO: copy a customer with one click. The form comes pre-filled, and aliases, dynamic fields and invoice and auto-invoicing settings are taken over too. Contact persons and departments are not copied.
-CRM
-Robert Reiz | October 09, 2026 - 07:26 UTC
-Find the hours you need in any timesheet
-New in ZEIT.IO: organisations and approvers can filter a timesheet's time records by user, project, activity, billable state and description. The sum updates instantly, and every filtered view can be shared as a link.
-Controlling TimeRecording
-Robert Reiz | October 09, 2026 - 05:22 UTC
-Budget control across company boundaries
-New in ZEIT.IO: suppliers can only book as many hours in a mirrored project as are still free in the parent project. The check covers web, timer, app, API and timesheets – with a hint when the budget gets tight.
-Robert Reiz | October 09, 2026 - 04:10 UTC
-When the mistake only shows up after approval: correcting amounts in incoming invoices
-Incoming invoices: net, tax and gross are now editable on the Settings tab, and the tax rate and Skonto are recalculated. Approved invoices can only be changed by admins, with a warning, a confirmation prompt and an audit log.
-Robert Reiz | October 07, 2026 - 04:20 UTC

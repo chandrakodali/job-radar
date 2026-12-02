@@ -1,8 +1,8 @@
 Saleor Commerce Cloud
 API Calls Hourly
-740,207
+814,114
 24h peak
-1,129,973
+1,059,669
 Handling 1B+ requests a month
 Transacting 400k orders a month
 Open Source
@@ -16,15 +16,15 @@ Decomposable
 NEW
 Paper Storefront
 Latest Releases
-14 days ago 3.23.50
-27 days ago 3.22.77
+15 days ago 3.23.50
+29 days ago 3.22.77
 2 months ago 3.21.71
 Your store's vitals → Your store's vitals, now in Saleor →
 Cloud Activity Hourly
 API Calls
 Latest releases
-3.23.50 14 days ago
-3.22.77 27 days ago
+3.23.50 15 days ago
+3.22.77 29 days ago
 3.21.71 2 months ago
 Vision Three ways to build commerce →
 You sell. We make your ecommerce platform work.
@@ -62,7 +62,7 @@ Observability. Trace every request with precision. Detect every checkout slowdow
 03 Scale as you go
 From greenfield to global. Start small, scale to cross-channel operations without switching platforms. Saleor is the last ecommerce platform that you will ever need.
 Omnichannel. Process orders from every channel—web, mobile, retail, agentic, and beyond.
-Headless/API-native. Content and context decoupled. Build commerce into any experience.
+Headless commerce platform . Build different storefronts on the same commerce backend.
 Open source. Full control and freedom to scale. No black boxes, no lock-in.
 04 Say goodbye to vendor lock-in
 Own your stack. Your code. Your data. Your choice of what runs where. Replace any part or move to self-hosting without vendor lock-in.
@@ -118,7 +118,7 @@ With over 23.6k stars on GitHub , Saleor is a popular open source ecommerce plat
 Commerce as Code
 Your commerce end-to-end
 codified, versioned, and monitored.
-Manage, evolve, and recreate your entire platform in a fully automated way.
+Manage, evolve, and recreate your entire platform in a fully automated way. See how Commerce as Code works .
 Faster deployments with automated CI/CD pipelines.
 Modern DX for strong developer productivity.
 Use AI to accelerate your development team across the entire workflow.

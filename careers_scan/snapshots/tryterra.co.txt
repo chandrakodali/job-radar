@@ -15,8 +15,6 @@ Vanessa is Chief Design Officer at Terra, having joined when the team was 95% en
 Commercial
 Anna Commercial Lead
 Anna leads Commercial Partnerships at Terra, having previously worked as a translator and interpreter before moving into HealthTech. Watch to learn more about her journey.
-Antoine Strategy & Operations
-Antoine leads Strategy and Customer Operations at Terra, having previously worked at Apple. Watch the video to learn more about his journey.
 How we work
 How we think, and what we hire for. Engineering, design, research and commercial alike.
 First principles thinking
@@ -74,15 +72,15 @@ Our process consists of 4 interviews. End-to-end, this takes less than 2 weeks.
 Designer
 Design · London or San Francisco · On-site
 Apply
-Frontend Engineer
-Engineering · London · On-site
 Commercial Lead
 London · On-site
 Forward Deployed Engineer
 Engineering · London or San Francisco · On-site or Remote
-AI Engineer
-London or San Francisco · On-site
+Frontend Engineer
+Engineering · London · On-site
 Sales Strategist
+London or San Francisco · On-site
+AI Engineer
 Senior Software Engineer
 AI and Health Researcher
 Data Science · London · On-site

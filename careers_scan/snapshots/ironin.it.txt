@@ -1,9 +1,9 @@
 Careers
-Since 2007, iRonin has built software and engineering teams for companies around the world. Today AI agents do the volume of our work, and our engineers own the result. We hire people who direct agents well, check every change and answer for what ships. All our roles are remote.
+Since 2007, iRonin has built software and engineering teams for companies around the world. Today AI agents do the volume of our work, and our engineers own the result. We hire senior engineers who direct agents well, check every change and answer for what ships. All our roles are remote.
 Contract (B2B) only. You work through your own company or as a self-employed contractor, and you invoice us. We don't offer employment.
 Why iRonin: 19 years on the market, clients around the world, and AI agents already doing real work in our own delivery, on an agent platform we build ourselves.
 Open roles
-Polyglot software engineer — AI operator (Go, Rust, TypeScript)
-Senior polyglot AI operator — financial data
-How we hire AI operators
+Senior Software Engineer, Agentic Systems
+Senior AI Engineer, Financial Data
+How we hire
 A real task done with AI agents, reviewed together with you, not a CV screen alone.

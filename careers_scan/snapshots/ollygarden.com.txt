@@ -32,19 +32,6 @@ Experience maintaining an open source project, especially in the OpenTelemetry o
 Kubernetes on AWS, Flux, or Terraform
 Enthusiasm for sharing your work in public, from blog posts to conference talks
 Read the full role →
-Founding Enterprise Account Executive
-United States
-Build OllyGarden’s first enterprise sales motion, personally source and close technical deals, and turn what works into a repeatable playbook.
-A quantified record of personally sourcing and closing complex B2B infrastructure or developer-tool deals
-Credibility with observability, SRE, platform, and engineering buyers
-Experience building pipeline without depending on a mature SDR, marketing, or RevOps organization
-US-based, with practical access to buyers and relevant observability and infrastructure communities
-Own prospecting, discovery, technical evaluations, proof-of-value conversion, negotiation, procurement, and closing
-Refine our ICP, messaging, qualification criteria, forecasting, and objection handling with the founders
-Build the lightweight systems and operating rhythm that future sellers can reuse
-Hand closed customers cleanly to Customer Success while engineering owns deep technical implementation
-OpenTelemetry® familiarity and an existing network among observability or infrastructure buyers
-Experience working directly with a technical founder
 Don’t see a matching position?
 We’re always interested in connecting with talented people who care about observability, OpenTelemetry, and building better telemetry for engineering teams. If that sounds like you, send us an open application.
 Show Us Your Growth

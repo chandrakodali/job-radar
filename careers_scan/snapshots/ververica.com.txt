@@ -20,130 +20,8 @@ HR/ Technical interview
 Final Interview
 Job offer
 Current Openings
-Technical Support Engineer (m/f/d) - Canada | Remote
-Published on: 2026-10-13 | Permanent
-ABOUT VERVERICA
-Ververica is the original creator of Apache Flink® and remains a core contributor to it. Flink is the leading open-source engine for stream and batch processing. It runs mission-critical workloads at Netflix, Alibaba, Amazon and Uber, as well as at banks, telcos and global enterprises.
-We build Ververica Unified Streaming Data Platform, an enterprise-grade platform for real-time data on top of Flink. Backed by one of the world's largest tech companies, we combine open-source innovation with long-term stability.
-WHY THIS ROLE MATTERS
-Our customers run real-time pipelines that cannot stop: fraud detection, payments, telemetry, recommendations. When something breaks, you are the engineer who gets it running again.
-As a Technical Support Engineer , you will solve real production problems on Kubernetes, in the cloud and inside Flink itself. You will work side by side with the engineers who build Flink, so every hard ticket is a chance to learn how a distributed system works under the hood.
-This role suits someone who enjoys a good puzzle, likes helping people and wants to grow into a stream processing expert.
-WHAT YOU WILL DO
-Be the first technical point of contact for customers using Ververica Unified Streaming Data Platform.
-Diagnose and fix issues across the stack, from Kubernetes and cloud infrastructure to Flink jobs, connectors and SQL.
-Reproduce tricky problems, dig through logs and metrics, and find the root cause.
-Escalate to Engineering and Product with clear, well-documented cases, and help shape fixes and product improvements.
-Explain solutions and best practices clearly to engineers and non-technical stakeholders alike.
-Keep accurate records of cases and resolutions in our ticketing system.
-Turn what you learn into knowledge base articles, tutorials and runbooks that help customers and teammates.
-Keep sharpening your skills in cloud technologies and stream processing, and share them with the team.
-WHAT YOU BRING
-2+ years in technical support or a similar hands-on role, ideally with cloud-based products.
-Solid knowledge of at least one major cloud platform (AWS, Azure or Google Cloud).
-Practical experience with containers and Kubernetes. Our product runs on Kubernetes, so this matters.
-Strong problem-solving and analytical skills. You enjoy finding out why something fails.
-Clear written and spoken English, and the patience to explain technical ideas to any audience.
-A customer-first mindset and the ability to stay calm when a customer is under pressure.
-Ability to work independently and as part of a distributed team.
-Curiosity and a drive to keep learning.
-A degree in Computer Science or a related field, or equivalent practical experience.
-NICE TO HAVE
-No one ticks every box. If you have some of these, tell us.
-Experience with stream processing, Apache Flink or Apache Kafka.
-Scripting or programming skills in Shell, Python, Java or SQL.
-Experience with Terraform or other infrastructure-as-code tools.
-Experience with cloud monitoring and observability tools.
-Cloud certifications such as AWS Certified Solutions Architect or Azure Administrator.
-LOCATION AND WORKING HOURS
-This is a remote role for someone based between UTC-4 and UTC-7. That covers US and Canadian Eastern, Central, Mountain and Pacific time, plus Latin American countries in the same range.
-Your core hours follow customers' business day in the Americas.
-You will work closely with our EMEA support team to give customers follow-the-sun coverage.
-WHAT WE OFFER
-Competitive compensation: salary, equity and performance bonus
-Remote-first culture with flexible hours
-Direct access to Flink core developers and a global open-source community
-A clear path to grow into senior support, Technical Account Manager or engineering roles
-Generous vacation, personal leave and wellness benefits
-At Ververica, we believe innovation starts with diverse perspectives. We welcome applicants of all backgrounds. If you are passionate about helping customers succeed with real-time data, we would love to hear from you.
-Apache Flink® is a trademark of the Apache Software Foundation.
-Apply Now
-Technical Account Manager (m/f/d) - Canada | Remote
-We are hiring a Technical Account Manager (TAM) to be the technical lead for our customers across North and South America. You will be their trusted advisor and hands-on partner, from first deployment through long-term production operations.
-You will work with platform owners, data engineers and architects to design, run and scale their stream processing on Ververica Unified Streaming Data Platform. Because you work in their time zone, you will be the person they reach first when something matters, during the sales process and after it.
-When you are not with customers, you will deepen your Flink expertise, feed what you learn back into our products, and help grow the Flink community.
-Own the technical relationship with a portfolio of enterprise customers in the Americas, from onboarding through renewal and expansion.
-Guide customers in designing and optimizing their stream processing architecture on Ververica Unified Streaming Data Platform.
-Advise on Flink job design, deployment models (on-premises Kubernetes, public cloud, managed service, Bring Your Own Cloud (BYOC)) and monitoring strategy.
-Troubleshoot and tune pipelines, connectors and clusters, and identify weak spots in customer architectures before they cause incidents.
-Lead incident triage and root cause analysis for your accounts, and build operational playbooks that help customers run Flink at scale.
-Support migrations from legacy or batch-based systems to real-time processing.
-Support pre-sales with technical discovery, proofs of concept and architecture reviews alongside the Sales team.
-Run regular check-ins and Quarterly Business Reviews (QBRs) with strategic customers to align on goals, feedback and roadmap priorities.
-Act as the customer's voice to Engineering and Product, and work with Sales and Marketing on account plans.
-Hand over cleanly to EMEA colleagues so customers get continuous coverage across time zones.
-Join the on-call support rotation.
-Represent Ververica in customer meetings and roadmap sessions and, if you like, at conferences and meetups.
-3+ years in a customer-facing technical role such as TAM, Solutions Engineer, Solutions Architect or Support Engineer.
-Hands-on Kubernetes experience. Our product runs on Kubernetes, so this is essential.
-Experience with at least one major public cloud (AWS, Azure or Google Cloud).
-Ability to read and reason about Java code, working knowledge of Java 11+ and a basic understanding of the JVM.
-Working knowledge of SQL, including querying streaming data.
-Experience with distributed data processing or streaming systems such as Apache Flink, Apache Kafka, Apache Spark or Redpanda.
-Proven ability to diagnose and resolve complex technical issues under time pressure.
-Ability to manage several accounts and projects at once, set priorities and meet deadlines.
-Clear written and spoken English. You are comfortable with both engineers and executives.
-Experience running Apache Flink in production, or contributions to open-source data infrastructure projects.
-Working knowledge of Python, useful for customers on PyFlink.
-Experience with observability tools such as Grafana, Prometheus, Datadog or Dynatrace.
-Familiarity with DevOps workflows and CI/CD tooling in cloud-native environments.
-Spanish or Portuguese, for customers in Latin America.
-Your core hours follow your customers' business day in the Americas.
-A few early mornings each week overlap with our EMEA team for handovers and escalations.
-Occasional travel to customer sites and events, within North and South America.
-Technical Support Engineer (m/f/d) - United States | Remote
-Technical Account Manager (m/f/d) - United States | Remote
-Senior Software Engineer (m/f/d) - Netherlands | Remote
+Senior Product Designer (m/f/d) - Remote - Poland
 Published on: 2026-11-27 | Permanent
-Description
-We are looking for motivated Software Engineers to join our dynamic development teams. In this role, you will report to the Head of Engineering, collaborate within a flat organizational structure, and contribute to cutting-edge data-intensive solutions.
-At Ververica, you will engage with one of the largest and most vibrant open-source communities while building solutions that have a global impact. You will connect with users worldwide and play a key role in addressing long-standing technical challenges using innovative approaches.
-Your Role and Responsibilities
-As a Software Engineer at Ververica, you will:
-- Take end-to-end ownership of new features, improvements, and fixes: Problem breakdown, design, implementation, testing, and documentation.
-- Take ownership of project components, influencing their technical direction.
-- Apply AI-assisted engineering daily to turn requirements into reviewed, tested production code.
-- Leverage your expertise to solve challenging data engineering and stream processing problems.
-- Hands-on experience developing or operating Apache Flink applications (DataStream or SQL) in production.
-- Understanding of Flink's operational concepts: checkpoints and savepoints, state, job lifecycle, deployment modes, configuration and resource sizing.
-- Work on both open-source and proprietary products.
-- Mentor junior developers, fostering their growth.
-- Collaborate across diverse teams of developers.
-What We’re Looking For
-You’ll thrive in this role if you:
-- Have several years of industry or academic experience in software engineering.
-- Possess deep expertise in Java and JVM mechanics .
-- Are well-versed in distributed systems and database systems .
-- Have experience building data-intensive applications or solutions.
-- Demonstrate strong programming skills, with a solid grasp of data structures and algorithms .
-- Exhibit excellent software engineering practices:
-Writing clean, testable, and maintainable code.
-Creating thorough documentation.
-Breaking down complex tasks into manageable sub-problems.
-Apply AI-assisted engineering with judgment, holding generated code to the same review and testing bar as your own.
-- Designing simple and robust APIs.
-- Are skilled in debugging and resolving issues in distributed systems.
-- Have experience mentoring other developers through collaboration.
-- Are passionate about open-source projects , engaging with users, and exploring new opportunities.
-Why Join Ververica?
-At Ververica, you’ll be part of a collaborative and innovative team at the forefront of real-time data processing technology. We offer:
-- A creative and inclusive work environment that values diversity.
-- Opportunities to shape the future of the stream processing space.
-- The chance to make a visible impact on cutting-edge technologies.
-- Engagement with one of the most active open-source communities.
-- Support for professional growth and open-source contributions.
-If you’re excited about working on streaming data , software development , and open-source technology , we want to hear from you! Your unique skills and experiences can help us drive innovation and achieve our goals.
-Senior Product Designer (m/f/d) - Spain | Remote
 About us
 Ververica builds the real-time data streaming platform from the original creators of Apache Flink. Our customers run mission-critical pipelines on it, so our product is dense, technical and unforgiving of bad UX.
 We are AI-first in how we build: our engineers work with coding agents daily, our design system ships its own MCP server, and our guidelines are written to be read by humans and machines alike. We want a designer who works the same way.
@@ -198,3 +76,129 @@ Fully remote with flexible hours.
 Competitive salary and benefits, plus budget for learning and conferences.
 How to apply
 Send your CV and a portfolio with at least one AI feature you shipped and one spec you delivered as code. A Storybook link or repo beats screenshots.
+Apply Now
+Senior Product Designer (m/f/d) - Remote - Netherlands
+Senior Product Designer (m/f/d) - Remote - Spain
+Senior Software Engineer (m/f/d) - Remote - Poland
+Description
+We are looking for motivated Software Engineers to join our dynamic development teams. In this role, you will report to the Head of Engineering, collaborate within a flat organizational structure, and contribute to cutting-edge data-intensive solutions.
+At Ververica, you will engage with one of the largest and most vibrant open-source communities while building solutions that have a global impact. You will connect with users worldwide and play a key role in addressing long-standing technical challenges using innovative approaches.
+Your Role and Responsibilities
+As a Software Engineer at Ververica, you will:
+- Take end-to-end ownership of new features, improvements, and fixes: Problem breakdown, design, implementation, testing, and documentation.
+- Take ownership of project components, influencing their technical direction.
+- Apply AI-assisted engineering daily to turn requirements into reviewed, tested production code.
+- Leverage your expertise to solve challenging data engineering and stream processing problems.
+- Hands-on experience developing or operating Apache Flink applications (DataStream or SQL) in production.
+- Understanding of Flink's operational concepts: checkpoints and savepoints, state, job lifecycle, deployment modes, configuration and resource sizing.
+- Work on both open-source and proprietary products.
+- Mentor junior developers, fostering their growth.
+- Collaborate across diverse teams of developers.
+What We’re Looking For
+You’ll thrive in this role if you:
+- Have several years of industry or academic experience in software engineering.
+- Possess deep expertise in Java and JVM mechanics .
+- Are well-versed in distributed systems and database systems .
+- Have experience building data-intensive applications or solutions.
+- Demonstrate strong programming skills, with a solid grasp of data structures and algorithms .
+- Exhibit excellent software engineering practices:
+Writing clean, testable, and maintainable code.
+Creating thorough documentation.
+Breaking down complex tasks into manageable sub-problems.
+Apply AI-assisted engineering with judgment, holding generated code to the same review and testing bar as your own.
+- Designing simple and robust APIs.
+- Are skilled in debugging and resolving issues in distributed systems.
+- Have experience mentoring other developers through collaboration.
+- Are passionate about open-source projects , engaging with users, and exploring new opportunities.
+Why Join Ververica?
+At Ververica, you’ll be part of a collaborative and innovative team at the forefront of real-time data processing technology. We offer:
+- A creative and inclusive work environment that values diversity.
+- Opportunities to shape the future of the stream processing space.
+- The chance to make a visible impact on cutting-edge technologies.
+- Engagement with one of the most active open-source communities.
+- Support for professional growth and open-source contributions.
+If you’re excited about working on streaming data , software development , and open-source technology , we want to hear from you! Your unique skills and experiences can help us drive innovation and achieve our goals.
+Senior Software Engineer (m/f/d) - Remote - Netherlands
+Senior Software Engineer (m/f/d) - Remote - Spain
+Technical Support Engineer (m/f/d) - Remote - USA - CA
+Published on: 2026-10-13 | Permanent
+ABOUT VERVERICA
+Ververica is the original creator of Apache Flink® and remains a core contributor to it. Flink is the leading open-source engine for stream and batch processing. It runs mission-critical workloads at Netflix, Alibaba, Amazon and Uber, as well as at banks, telcos and global enterprises.
+We build Ververica Unified Streaming Data Platform, an enterprise-grade platform for real-time data on top of Flink. Backed by one of the world's largest tech companies, we combine open-source innovation with long-term stability.
+WHY THIS ROLE MATTERS
+Our customers run real-time pipelines that cannot stop: fraud detection, payments, telemetry, recommendations. When something breaks, you are the engineer who gets it running again.
+As a Technical Support Engineer , you will solve real production problems on Kubernetes, in the cloud and inside Flink itself. You will work side by side with the engineers who build Flink, so every hard ticket is a chance to learn how a distributed system works under the hood.
+This role suits someone who enjoys a good puzzle, likes helping people and wants to grow into a stream processing expert.
+WHAT YOU WILL DO
+Be the first technical point of contact for customers using Ververica Unified Streaming Data Platform.
+Diagnose and fix issues across the stack, from Kubernetes and cloud infrastructure to Flink jobs, connectors and SQL.
+Reproduce tricky problems, dig through logs and metrics, and find the root cause.
+Escalate to Engineering and Product with clear, well-documented cases, and help shape fixes and product improvements.
+Explain solutions and best practices clearly to engineers and non-technical stakeholders alike.
+Keep accurate records of cases and resolutions in our ticketing system.
+Turn what you learn into knowledge base articles, tutorials and runbooks that help customers and teammates.
+Keep sharpening your skills in cloud technologies and stream processing, and share them with the team.
+WHAT YOU BRING
+2+ years in technical support or a similar hands-on role, ideally with cloud-based products.
+Solid knowledge of at least one major cloud platform (AWS, Azure or Google Cloud).
+Practical experience with containers and Kubernetes. Our product runs on Kubernetes, so this matters.
+Strong problem-solving and analytical skills. You enjoy finding out why something fails.
+Clear written and spoken English, and the patience to explain technical ideas to any audience.
+A customer-first mindset and the ability to stay calm when a customer is under pressure.
+Ability to work independently and as part of a distributed team.
+Curiosity and a drive to keep learning.
+A degree in Computer Science or a related field, or equivalent practical experience.
+NICE TO HAVE
+No one ticks every box. If you have some of these, tell us.
+Experience with stream processing, Apache Flink or Apache Kafka.
+Scripting or programming skills in Shell, Python, Java or SQL.
+Experience with Terraform or other infrastructure-as-code tools.
+Experience with cloud monitoring and observability tools.
+Cloud certifications such as AWS Certified Solutions Architect or Azure Administrator.
+LOCATION AND WORKING HOURS
+This is a remote role for someone based between UTC-4 and UTC-7. That covers US and Canadian Eastern, Central, Mountain and Pacific time, plus Latin American countries in the same range.
+Your core hours follow customers' business day in the Americas.
+You will work closely with our EMEA support team to give customers follow-the-sun coverage.
+WHAT WE OFFER
+Competitive compensation: salary, equity and performance bonus
+Remote-first culture with flexible hours
+Direct access to Flink core developers and a global open-source community
+A clear path to grow into senior support, Technical Account Manager or engineering roles
+Generous vacation, personal leave and wellness benefits
+At Ververica, we believe innovation starts with diverse perspectives. We welcome applicants of all backgrounds. If you are passionate about helping customers succeed with real-time data, we would love to hear from you.
+Apache Flink® is a trademark of the Apache Software Foundation.
+Technical Support Engineer (m/f/d) - Remote - Canada
+Technical Account Manager (m/f/d) - Remote - USA - NY
+We are hiring a Technical Account Manager (TAM) to be the technical lead for our customers across North and South America. You will be their trusted advisor and hands-on partner, from first deployment through long-term production operations.
+You will work with platform owners, data engineers and architects to design, run and scale their stream processing on Ververica Unified Streaming Data Platform. Because you work in their time zone, you will be the person they reach first when something matters, during the sales process and after it.
+When you are not with customers, you will deepen your Flink expertise, feed what you learn back into our products, and help grow the Flink community.
+Own the technical relationship with a portfolio of enterprise customers in the Americas, from onboarding through renewal and expansion.
+Guide customers in designing and optimizing their stream processing architecture on Ververica Unified Streaming Data Platform.
+Advise on Flink job design, deployment models (on-premises Kubernetes, public cloud, managed service, Bring Your Own Cloud (BYOC)) and monitoring strategy.
+Troubleshoot and tune pipelines, connectors and clusters, and identify weak spots in customer architectures before they cause incidents.
+Lead incident triage and root cause analysis for your accounts, and build operational playbooks that help customers run Flink at scale.
+Support migrations from legacy or batch-based systems to real-time processing.
+Support pre-sales with technical discovery, proofs of concept and architecture reviews alongside the Sales team.
+Run regular check-ins and Quarterly Business Reviews (QBRs) with strategic customers to align on goals, feedback and roadmap priorities.
+Act as the customer's voice to Engineering and Product, and work with Sales and Marketing on account plans.
+Hand over cleanly to EMEA colleagues so customers get continuous coverage across time zones.
+Join the on-call support rotation.
+Represent Ververica in customer meetings and roadmap sessions and, if you like, at conferences and meetups.
+3+ years in a customer-facing technical role such as TAM, Solutions Engineer, Solutions Architect or Support Engineer.
+Hands-on Kubernetes experience. Our product runs on Kubernetes, so this is essential.
+Experience with at least one major public cloud (AWS, Azure or Google Cloud).
+Ability to read and reason about Java code, working knowledge of Java 11+ and a basic understanding of the JVM.
+Working knowledge of SQL, including querying streaming data.
+Experience with distributed data processing or streaming systems such as Apache Flink, Apache Kafka, Apache Spark or Redpanda.
+Proven ability to diagnose and resolve complex technical issues under time pressure.
+Ability to manage several accounts and projects at once, set priorities and meet deadlines.
+Clear written and spoken English. You are comfortable with both engineers and executives.
+Experience running Apache Flink in production, or contributions to open-source data infrastructure projects.
+Working knowledge of Python, useful for customers on PyFlink.
+Experience with observability tools such as Grafana, Prometheus, Datadog or Dynatrace.
+Familiarity with DevOps workflows and CI/CD tooling in cloud-native environments.
+Spanish or Portuguese, for customers in Latin America.
+Your core hours follow your customers' business day in the Americas.
+A few early mornings each week overlap with our EMEA team for handovers and escalations.
+Occasional travel to customer sites and events, within North and South America.
+Technical Account Manager (m/f/d) - Remote - Canada

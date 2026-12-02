@@ -15,7 +15,7 @@ Enterprise wallets
 Offer PQ-secured custody without spending years building and auditing the underlying cryptographic stack.
 Learn more about Enterprise wallets
 Personal wallet
-Hold, swap, and move Algorand assets into native post-quantum accounts, all in Pera, with ERC-20 support and cross-chain swaps coming soon.
+Hold, swap, and move Algorand assets into native post-quantum accounts, all in Pera, with ERC-20 support and cross-chain swaps.
 Learn more about Personal wallet
 Tokenization & issuance
 Issue once and move across Ethereum, EVM chains, and Algorand, with post-quantum security at every step.

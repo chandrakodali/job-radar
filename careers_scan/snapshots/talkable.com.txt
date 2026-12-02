@@ -1,16 +1,19 @@
-Join the Talkable Team
-…and make an impact on the global eCommerce industry
+Read Talkable with your AI agent
+Talkable offers agent-friendly Markdown: a simple text format for selected pages and articles. Copy this prompt into an AI agent that can open web links, then ask your question.
+Talkable provides agent-friendly Markdown versions of selected website pages and articles.
+Open [Talkable's llms.txt index](https://www.talkable.com/llms.txt) for website pages and section indexes. Follow the relevant section indexes to find articles by title and description. Choose only the pages relevant to my question. Follow the supplied Markdown links instead of guessing URLs. Use those pages to answer my question, and cite the original web pages linked in the Markdown.
+View llms.txt
 We’re Talkable
 A group of individuals who believe that being accountable and selfless are vital to overall excellence. We have created a work environment where enthusiasm and curiosity allow us to dream big, and data-driven decisions keep us grounded and on a path to systematic growth.
 If this sounds like something that could get you excited, we’d love to meet you.
 Find out more
 Ukraine Based Openings
-Junior Growth Marketer
-Remote
+Openings preserved from the captured page. Availability has not been verified.
+Junior Growth Marketer Remote
 Love numbers, AI and building things? This is a role where you run real growth experiments from week one, with AI agents doing the heavy lifting.
 See Details
-Middle Growth Marketer
-Senior Growth Marketer
+Middle Growth Marketer Remote
+Senior Growth Marketer Remote
 Don’t See the Right Fit for You Now?
 Submit your resume here, and we’ll keep it on file for when we have something available.
 Talkable Company Perks

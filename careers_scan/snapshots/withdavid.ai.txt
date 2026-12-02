@@ -1,2 +1,9 @@
-Work with us
-Careers at David AI
+Working at David AI
+We believe people will interact with machines primarily through voice, and that billions of people will spend hours every day interacting with voice AI systems.
+For that to happen, two things need to be true: (1) voice models need to become exponentially more capable than they are today, and (2) an entire infrastructure stack needs to be built to support voice agents at scale, from evaluation to continuous improvement.
+We believe David AI is uniquely positioned to make both happen. Our datasets and evaluations already help frontier labs and Fortune 100 companies improve their models, and we’re building the platform to evaluate and improve every voice AI interaction on Earth.
+Working with us means joining researchers, engineers and operators on problems without playbooks, and seeing your work shape how the world’s leading voice models get better.
+Meet the team
+Join our team
+Interested in working with us?
+See open roles

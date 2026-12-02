@@ -1,5 +1,6 @@
-RunRL: Reinforcement learning as a service
-We provide a platform for you to improve your models with reinforcement learning.
-We have trained models for interpretability, formal verification, drug design, and automated red-teaming.
-Get in touch via email , or book a call .
-Made in San Francisco | Backed by YCombinator | Promontory
+The Aligned Model Lab
+We discover aligned model architectures, and run them faster than anyone in the world.
+Our real-time preference models generalize across small molecule drug design,
+legal drafting, and scalable oversight research.
+Get in touch via email .
+Made in San Francisco | Promontory

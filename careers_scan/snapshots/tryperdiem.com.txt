@@ -28,6 +28,7 @@ Blog
 App Launch
 Features
 E-Book
+Retention Calculator
 More
 About Us
 Monthly Plans

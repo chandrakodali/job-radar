@@ -2,10 +2,7 @@ Jobs
 Build the analytics
 that stays home
 We hire engineers, product people and go-to-market roles who care about data ownership as much as about product quality. Remote-first, async-friendly.
-Senior backend engineer Node.js, MongoDB, ClickHouse remote, EU time zones
-Mobile SDK engineer iOS / Android remote
-Solutions engineer, enterprise remote, EU or US
-Product designer remote
+We have no open roles right now. Thank you for thinking of Countly; new roles will be listed here, so please check back.
 Get started
 Turn all your product data
 into product intelligence.

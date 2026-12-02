@@ -1,22 +1,36 @@
 @exploradoresdecafe
-@tormenta.cafe
+@quentincafemx
 @myka_greek.mx
-@cafeunamuno
-@sobremesa
+@blomcafe
+@pausacafe.mx
+@nogu.frozensociety
+@sanbagel.mx
 @conejoblanco.cafe
-@hanna.coffee
+@kinis.heladeria
 @comunal.cafe
+@conxapanaderia
+@thesushicontainer
+@costramx
 @san.matcha
+@borona.panaderia
 @kiyo.cafe
+@el.aguachilon
 @creto.deli
-@quiasmo.coffeebar
+@lacabracoffee
+@motin_mx
+@constelacafe
 @cheche.cafe
-@lommalimmacafe
+@karmele.reposteria
 @lattelatte.mx
-@rakucafe_mx
+@remediosbicicafe
+@lommalimmacafe
+@aizuheladojapones
+@bodaega.oax
 @momocoffeemx
-@tomorrowgoods
-@casasimera______
+@sivana.helados
+@tacoslinajito
+@snowy.mx
+@piedraviva.tepoztlan
 @tacosdomingo
 Conejo Blanco
 CDMX
@@ -34,8 +48,10 @@ Creto
 Mexicali
 Exploradores de Café
 Green Rhino
+Qüentin Café
 Myka
 CDMX · MTY · GDL
+La Cabra
 Constela Café
 BRUTTO
 Cuernavaca

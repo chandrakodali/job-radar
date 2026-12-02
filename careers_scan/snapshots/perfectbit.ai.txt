@@ -2,6 +2,15 @@ hold to reveal
 perfectbit .ai
 San Francisco · robotics
 We're building policies for robots that do real work.
-We're early, deliberately quiet about the details, and hiring the first
-researchers who'll shape what this becomes.
-Research scientists Research engineers
+Research
+Research scientist Develop the learning methods behind our policies.
+Research engineer Build the training, data and evaluation systems.
+Hardware and deployment
+Forward deployed engineer Get policies working on robots in the field.
+Robotics hardware engineer Design and build the robots our policies run on.
+CNC machinist Machine the custom parts our robots and rigs need.
+Go-to-market
+Business development Find the partners and first deployments.
+Sales Take customers from first call to signed deployment.
+Application received.
+We'll reply to the email address you gave us.

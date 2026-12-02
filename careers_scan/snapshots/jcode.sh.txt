@@ -203,12 +203,12 @@ Default Python kernel entry point
 Default coding tools
 3,638
 gpt-5.6-sol code mode, local core (Linux)
-4,283
-Default Linux session; tools in context up front, 12 more deferred
+4,316
+Default Linux session; tools in context up front, 11 more deferred
 4,982
 CLI build / Claude Sonnet / Linux bash
 Jcode, all loaded
-7,054
+6,990
 Same session after loading every deferred tool
 Claude Code : not measured. Third-party leaked source lacks a verified default build/profile and pinned schema serializer.
 Normalized native tool definitions only · o200k_base · no MCP server tools or provider framing · method · data
@@ -226,7 +226,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 v1.2.4
-2026-11-30 · 1d ago
+2026-11-30 · 2d ago
 Release notes pending. Automatically listed from commit messages.
 feat add live BYOK Vault tab backed by AuthProxy /v1/vault/summary
 feat show runtime version and last-updated age in dashboard header

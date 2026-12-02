@@ -6,30 +6,44 @@ Join a diverse team dedicated to impacting change to the everyday lives of its c
 Join us
 Join the team
 Our recent positions
-Staff Mobile iOS Engineer
-Full-time Cairo, Egypt
-We offer on-demand services such as ride-hailing and last-mile delivery. Building on this infrastructure, we are now introducing financial services to help our users pay, save and borrow digitally.
-Product & Tech
-Operational (Direct) Marketing Manager
-Fulltime Algiers, Algeria
-Marketing
-Head Of Growth -Financial Services-
+Operations Marketplace Manager
 Full-time Algiers, Algeria
-Commercial Strategy
-Senior Performance Marketing Specialist
+E-Commerce
+Compliance Manager (Financial Services)
+Key Responsibilities
+Operations
+Store Supervisor
+We offer on-demand services such as ride-hailing and last-mile delivery. Building on this infrastructure, we are now introducing financial services to help our users pay, save and borrow digitally.
+Senior Product Manager (Growth)
+Fulltime Algiers, Algeria
+Product & Tech
 Role
 Team
 Location
 Description
-Cairo, Egypt
+Algiers, Algeria
+Yassir is looking for an experienced Compliance Manager to lead regulatory compliance for its Financial Services activities in Algeria, with a primary focus on securing the Payment Service Provider (PSP) licence from the Bank of Algeria and ensuring full compliance across wallet and payment operations.
+Lead the PSP licensing process and manage relationships with the Bank of Algeria and relevant regulatory authorities.
+Develop and implement the compliance framework, policies and procedures.
+Oversee AML/CFT, KYC, sanctions screening and transaction monitoring activities.
+Ensure compliance across payment services, agents, merchants and banking partners.
+Review new products and services to ensure regulatory compliance before launch.
+Oversee regulatory reporting, audits, risk assessments and compliance incidents.
+Lead and develop the Compliance team while promoting a strong compliance culture.
+Requirements
+7+ years of experience in Compliance, AML/CFT or Regulatory Affairs within the Algerian financial sector.
+At least 3 years in a Compliance leadership role within a bank, financial institution, payment provider or Algérie Poste.
+Strong knowledge of Algerian banking and financial regulations, particularly PSP regulations, AML/CFT requirements and Bank of Algeria instructions.
+Proven experience dealing with the Bank of Algeria, Commission Bancaire and CTRF.
+Experience developing compliance frameworks and AML programmes from scratch.
+Degree in Law, Finance, Economics or a related field.
+Fluent in Arabic and French, with good professional English.
+Nice to have: Experience in mobile money, digital wallets, payment services or fintech, as well as CAMS, ICA or equivalent certifications.
 Yassir is the leading super App in the Maghreb region set to changing the way daily services are provided. It currently operates in 45 cities across Algeria, Morocco and Tunisia with recent expansions into France, Canada and Sub-Saharan Africa. It is backed (~$200M in funding) by VCs from Silicon Valley, Europe and other parts of the world.
 Helping usher the continent into a digital economy era. We’re not just about serving people - we’re about creating a marketplace to bring people what they need while infusing social values.
-About the role
-In this role, you will be part of our engineering team, working with a high quality code base and the latest tools, where you will promote your skills to be an expert in complex frontend development in iOS (swift and swiftUI) native platforms. Your primary focus will be development of mobile applications and their integration with back-end services. You will be working alongside other engineers and developers working on different layers of the infrastructure. Therefore, a commitment to a highly dynamic environment, where root cause analysis and rapid collaborative problem solving, sophisticated design, and the creation of quality products are required.
-Algiers, Algeria
-Senior Product Manager - Super-app Financial Experience
-Motion designer
-Brand & Communication
+Ticketing Agent
+Marketing
+Technical Product Manager
 See more
 About us
 Mission

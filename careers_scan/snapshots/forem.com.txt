@@ -14,80 +14,69 @@ Nov 30
 # career
 # leadership
 # beginners
-122 reactions
-44 comments
+176 reactions
+82 comments
 7 min read
-The Third Cup: Still Unfinished Things
-Relatable dev life and leaving work unfinished
-xulingfeng
-for The Third Cup
-# programming
+Your agent takes the easy PRs. Your reviewers get only the hard ones
+Human On Mute 401
+Dec 2
 # ai
-96 reactions
-40 comments
-6 min read
-Three Projects, Three Orgs, and The Third Cup
-Ananya Soni
-# startup
-31 reactions
-21 comments
-2 min read
-How I'd Hire in the Age of AI | Coffee with Debbie #2
-Debbie O'Brien
-# devrel
-# hiring
-1 reaction
-Add Comment
-10 min read
-Score the Client, Not the Project: A 7-Factor Discovery Call for Solo Developers
-Plainwork Studio
-Dec 1
-# freelance
+# devops
 # productivity
-14 min read
-This 27-Word Client Brief Failed 10 Checks. Quote It and You'll Work for Free.
-Capafy Factory
-# freelancing
-# tutorial
-8 Years at Google, 4 Different Careers: Honest Trade-Offs of Being a Generalist Engineer
-Pujun Lun
-# learning
-5 min read
-Selling Code on Gumroad: What Works and What Doesn’t
-syncore
-WordPress certification, from a 2010 chat room "no" to a $250 exam
-Courtney Robertson
-# wordpress
-# opensource
-# webdev
-The mental toll of working in tech
-Community stories on impostor syndrome
-Klaudia Grzondziel
-Nov 25
-# mentalhealth
-153 reactions
-91 comments
-DVA-C03 starts today: what changed for the AWS Developer exam
-Jamie Davis
-# aws
-# certification
-# developer
-I corrected my job-market numbers twice. The third version is the honest one
-David Buchan
-# dataanalysis
-# jobs
-# python
+1 reaction
 1 comment
 4 min read
-Your LinkedIn headline is a search query, not a slogan
-Bhavishya Singla
-# linkedin
-One true thing
-Sariel
+AI fatigue - why the faster tool leaves you more tired
+Axel Michel
+# mentalhealth
+Add Comment
+10 min read
+The Software Engineering Job Market, 2027 to 2031: What the Data Says
+jamilxt
+# softwareengineering
+# jobs
+What is a forward deployed engineer? The 2026 guide to pay, requirements and who is hiring
+Abhishek (landed)
+# python
+20 min read
+AI tools that apply to jobs for you, compared: what each one does, what it costs and who it suits (2026)
+15 min read
+The Job Hunt
+Joel Kram
+# codenewbie
+3 min read
+Writing plain English as a non-native speaker
+Vincent Schmalbach
 # writing
-I Built a Free Tool That Roasts Your GitHub Profile (and Tells You How to Fix It)
-Ahsan Afzal
-# showdev
+Gulf Hiring Report — November 2026: three hotel groups post 17% of the open jobs I track
+Rowharbor Data
+# datascience
+665,000 open jobs on 15,900 career sites: what changed in hiring from November to December 2026
+Gleanery Works
+# hiring
+5 min read
+How to track freelance income paid in several currencies (and see what Wise and PayPal really cost)
+Peter NguyenAnh
+# freelance
+# remote
+2 min read
+MariaDB Interview Questions 2026: Practical DevOps and DBA Guide
+Naveed Ahmed
+# mariadb
+# database
+Claude Exam Vouchers in India: What Exists Today (2026)
+Szymon Paluch
+# claude
+# certification
+# india
+12 min read
+Compliance: red tape or defence?
+Emanuele Sparacca
+# security
+# compliance
+FortiRecon Analyst Exam (NSE6_FRC_AN-26): Triage an Attack-Surface Finding Like the Exam Expects, Plus a Python Helper
+Aakruthi Singh
+# cybersecurity
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Remembering Steven Schrembeck
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -105,13 +94,12 @@ AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 My AI-assisted coding interview was a lesson in reading unfamiliar code
 What an Anthropic hiring manager stopped asking candidates to do
 The 2026 Software Engineer Job Market in 6 Numbers
-Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
+Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
-No Human Will Ever Write Code Better Than LLMs? Better at What?
-DevOps / SRE Interview Master Guide
 Company career page scraper: every open job from any company, by name or domain
-TopAccess: Freelancer Review
+DevOps / SRE Interview Master Guide
+No Human Will Ever Write Code Better Than LLMs? Better at What?
 Are Frontend Developers Cooked? Is Frontend design safe?
 Emotional Deadlocks: When Two People Wait for Each Other to Change First
 We're a place where coders share, stay up-to-date and grow their careers.
