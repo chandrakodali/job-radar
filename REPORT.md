@@ -1,18 +1,23 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**151 jobs**, newest first. Updated Wed Dec 2, 10:54 AM CST from 15,481 company job boards and other sources.
+**149 jobs**, newest first. Updated Wed Dec 2, 11:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (15)](#wednesday-nov-25-15)
+Coverage check: of 3,195 matching jobs that job sites and feeds listed this week, 1,534 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (8)
+Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (10)](#wednesday-nov-25-10)
+
+## Wednesday, Dec 2 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:03 AM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4733355006?gh_jid=4733355006) | Accenture | Reston, VA | 35 | 4+ yrs exp; no future H-1B sponsorship |
 | date only | [Data Platform Engineer I](https://apply.workable.com/softheon/j/AC349CBEEB/) | Softheon | Stony Brook, New York, United States (remote) | 77 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
+| date only | [Network Engineer](https://apply.workable.com/pavago/j/6001EA1E85/) | Pavago | United States (remote) | 42 | 3+ yrs exp |
+| date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/F6770238DC/) | Thrive 7 | United States (remote) | 42 | 3+ yrs exp |
 | 9:49 AM | [Network Engineer](https://jobs.workable.com/view/v6VpXHGZCWdkvbFKtZW1mB/remote-network-engineer-in-united-states-at-pavago) | Pavago | Remote, US (remote) | 42 | 3+ yrs exp |
 | 9:23 AM | [DevSecOps Engineer](https://jobs.ashbyhq.com/kaizenlabs/d80c1afc-7b33-4488-8efc-5d34522b7502) | Kaizenlabs | New York, NY (hybrid) | 65 | 3+ yrs exp |
 | 7:48 AM | [Senior Deployment Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8437854) | DigitalOcean | New York | 55 | 4+ yrs exp; senior title; priority company |
@@ -179,7 +184,7 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (47)](#tuesday-dec-1-47) · [
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
 
-## Wednesday, Nov 25 (15)
+## Wednesday, Nov 25 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -193,22 +198,25 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (47)](#tuesday-dec-1-47) · [
 | 1:37 PM | [DevOps Engineer](https://job-boards.greenhouse.io/honeycombinsurance/jobs/4757677005) | Honeycombinsurance | Chicago, IL | 48 | 4+ yrs exp |
 | 12:32 PM | [Senior Systems Administrator](https://weworkremotely.com/remote-jobs/metamask-senior-systems-administrator) | MetaMask | Remote, US (Anywhere in the World) (remote) | 37 | senior title, years not stated |
 | 11:14 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/triumph-arcade/1f08553b-3e9b-4c31-afa0-960edf7e5d4c) | Triumph | San Francisco HQ (onsite) | 70 |  |
-| date only | [Senior Systems Development Engineer, AWS Resilience](https://www.amazon.jobs/en/jobs/10613624/senior-systems-development-engineer-aws-resilience) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | 4+ yrs exp; senior title |
-| date only | [Devops Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319452197) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 65 | 3+ yrs exp |
-| date only | [Cloud Operations Engineer](https://hp.eightfold.ai/careers/job/44669757) | Hp | Cambridge, England, GB; Spring, TX, US (onsite) | 65 |  |
-| date only | [Systems Development Engineer II, Mobility and Devices (MAD)](https://www.amazon.jobs/en/jobs/10613998/systems-development-engineer-ii-mobility-and-devices-mad) | Amazon.com Services LLC | Nashville, Tennessee, USA | 55 | 3+ yrs exp |
-| date only | [Senior Cloud Software Engineer - Golang](https://jungheinrich.bamboohr.com/careers/182) | Jungheinrich | Zagreb | 43 | 3+ yrs exp; senior title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (330)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (338)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:07 AM | [Senior Solutioner - AI CX Tech Ops](https://job-boards.greenhouse.io/bamboohr17/jobs/6190302004) | Bamboohr17 | Utah / Remote (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 11:07 AM | [Cloud Security Analyst (USA Based)](https://jobs.smartrecruiters.com/CanadianBankNoteCompany/744000164846054-cloud-security-analyst-usa-based-) | Canadian Bank Note | Danville, VA, United States (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| 11:07 AM (seen) | [Network Administrator](https://jobs.jobvite.com/jbs/job/oMpUAfwp) | JBS Foods | Carrollton, Georgia | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/122) | Michiganbroadbandservices | Marquette, Michigan +1 more | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior NPI to Mass Production Engineer](https://nvidia.eightfold.ai/careers/job/893399060315) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior QA Automation Engineer, Network Simulation Platform](https://nvidia.eightfold.ai/careers/job/893399060319) | Nvidia | Yokne'am Illit, North District, IL; Ra'… (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Product Quality and Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399060396) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [Linux System Administrator - Prime Contract](https://setofx.applytojob.com/apply/BZkqGBbszK/Linux-System-Administrator-Prime-Contract) | Set of X | Annapolis Junction, MD | 30 | rules: 5+ yrs exp; needs: TS/SCI clearance |
+| date only | [Network Engineer](https://setofx.applytojob.com/apply/IlL7qe4jbH/Network-Engineer) | Set of X | Ft Meade; Hanover, MD | 30 | rules: 12+ yrs exp; needs: TS/SCI clearance |
+| date only | [Software Engineer (DevOps Focused)](https://setofx.applytojob.com/apply/A7queK65RF/Software-Engineer-DevOps-Focused) | Set of X | Ft Meade; Hanover, MD | 45 | rules: 8+ yrs exp; needs: TS/SCI clearance |
+| 10:49 AM | [Cloud Support Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006) | Accenture | Suitland, MD | 65 | rules: 1+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
+| 10:46 AM | [Network Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917237394) | Mtsi Va | Colorado Springs, CO, US (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:39 AM | [Senior Software Infrastructure Engineer  (Copy)](https://jobs.gem.com/ultra/am9icG9zdDp--mbUzvlzcuGAu-ExjqxX) | Ultra | Brooklyn (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:37 AM (seen) | [Network Automation Engineer - AI / NetDevOps & Hybrid Infrastructure](https://jobs.jobvite.com/nutanix/job/ojw8Afwh) | Nutanix |  | 25 | rules: 8+ yrs exp; location unclear; asks for 8+ years of experience |
 | 10:11 AM | [Cloud Engineer / Back End Java Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4721353006?gh_jid=4721353006) | Accenture | Washington, DC | 35 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: Top Secret clea… |
