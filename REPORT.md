@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**149 jobs**, newest first. Updated Tue Dec 1, 7:54 PM CST from 15,481 company job boards and other sources.
+**150 jobs**, newest first. Updated Tue Dec 1, 8:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (2)](#tuesday-nov-24-2)
+Coverage check: of 2,937 matching jobs that job sites and feeds listed this week, 1,476 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (47)
+Jump to: [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (2)](#tuesday-nov-24-2)
+
+## Tuesday, Dec 1 (48)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:06 PM | [Cloud Network Engineer I](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003676) | GCI | Anchorage, AK, United States | 85 | entry-level title; 1+ yrs exp |
 | 6:53 PM | [Senior Enterprise Data Governance Platform Engineer](https://www.coupang.jobs/en/jobs/?gh_jid=8416336) | Coupang | Mountain View, USA; Seattle, USA | 60 | 4+ yrs exp; senior title |
 | 6:07 PM (seen) | [Technical Consultant-Cloud Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=145105) | IBM | Plano, United States (hybrid) | 50 |  |
 | 5:50 PM | [Senior Software Engineer - AI Infrastructure](https://microsoft.eightfold.ai/careers/job/1970393557047382) | Microsoft | Redmond, WA, US; Mountain View, CA, US … (onsite) | 65 | 4+ yrs exp; senior title |
