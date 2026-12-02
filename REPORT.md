@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**149 jobs**, newest first. Updated Wed Dec 2, 11:07 AM CST from 15,436 company job boards and other sources.
+**148 jobs**, newest first. Updated Wed Dec 2, 11:23 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,195 matching jobs that job sites and feeds listed this week, 1,534 (48%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (10)](#wednesday-nov-25-10)
+Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (9)](#wednesday-nov-25-9)
 
 ## Wednesday, Dec 2 (11)
 
@@ -184,7 +182,7 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (47)](#tuesday-dec-1-47) ·
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
 
-## Wednesday, Nov 25 (10)
+## Wednesday, Nov 25 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -197,7 +195,6 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (47)](#tuesday-dec-1-47) ·
 | 2:58 PM | [ASKUSR0147035 Site Reliability Engineer - NERSC Operations](https://jobs.workable.com/view/vsUCBHWaEV8GtkU5u5zA2e/askusr0147035-site-reliability-engineer---nersc-operations-in-berkeley-at-essnova-solutions%2C-inc.) | Essnova Solutions, Inc. | Berkeley, California (onsite) | 70 |  |
 | 1:37 PM | [DevOps Engineer](https://job-boards.greenhouse.io/honeycombinsurance/jobs/4757677005) | Honeycombinsurance | Chicago, IL | 48 | 4+ yrs exp |
 | 12:32 PM | [Senior Systems Administrator](https://weworkremotely.com/remote-jobs/metamask-senior-systems-administrator) | MetaMask | Remote, US (Anywhere in the World) (remote) | 37 | senior title, years not stated |
-| 11:14 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/triumph-arcade/1f08553b-3e9b-4c31-afa0-960edf7e5d4c) | Triumph | San Francisco HQ (onsite) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (338)
 
