@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Tue Dec 1, 8:15 PM CST from 15,481 company job boards and other sources.
+**54 jobs**, newest first. Updated Tue Dec 1, 8:59 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 38 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (1)](#tuesday-nov-24-1)
+Coverage check: of 4,099 matching jobs that job sites and feeds listed this week, 2,356 (57%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9)
 
 ## Wednesday, Dec 2 (1)
 
@@ -101,12 +103,6 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 | date only | [Backend Engineer II, Product Engineering](https://careers.cargurus.com/us/en/job/CABCARUS8243216EXTERNALENUS) | CarGurus | Boston, Massachusetts, United States | 55 | 2+ yrs exp; requires Java |
 | date only | [Software Development Engineer II](https://careers.cargurus.com/us/en/job/CABCARUS8417873EXTERNALENUS) | CarGurus | Boston, Massachusetts, United States | 55 | 2+ yrs exp; requires Java |
 | date only | [Full Stack Developer](https://citi.eightfold.ai/careers/job/859039175584) | Citi | Irving, TX, US (hybrid) | 43 | 4+ yrs exp; requires Java |
-
-## Tuesday, Nov 24 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 8:39 PM | [Senior Java Engineer](https://jobs.ashbyhq.com/patrianna/91f139d4-afd5-43f2-b45a-f340b1c69051) | Patrianna | Ukraine; Georgia; Bulgaria; Romania (remote) | 52 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (70)
 
