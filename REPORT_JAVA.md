@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Wed Dec 2, 4:11 PM CST from 15,481 company job boards and other sources.
+**56 jobs**, newest first. Updated Wed Dec 2, 4:58 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (10)](#wednesday-dec-2-10) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (2)](#wednesday-nov-25-2)
+Coverage check: of 4,656 matching jobs that job sites and feeds listed this week, 2,558 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (10)
+Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (1)](#wednesday-nov-25-1)
+
+## Wednesday, Dec 2 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:03 PM | [Fullstack Software Engineer III - Java/Spring/Cloud/ReactJS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806611) | JP Morgan Chase | OH, United States | 60 | 3+ yrs exp; senior title |
 | 3:34 PM | [Software Engineer II - Matching Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304215) | Uber | San Francisco, CA, United States; Seatt… | 40 | requires Java |
 | 1:22 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350172) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 | 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://ford.eightfold.ai/careers/job/563568454162986) | Ford | Redford Charter Twp, MI, US (onsite) | 55 | 3+ yrs exp; sponsors visas; requires Java |
@@ -97,12 +100,11 @@ Jump to: [Wed 2 (10)](#wednesday-dec-2-10) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 |---|---|---|---|---:|---|
 | 12:02 AM | [Senior Software Engineer  (Java)- US Remote](https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-senior-software-engineer-java-us-remote) | ZoomInfo Technologies LLC | Remote, US (Anywhere in the World) (remote) | 47 | senior title, years not stated; staffing/consulting firm: verify it's… |
 
-## Wednesday, Nov 25 (2)
+## Wednesday, Nov 25 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:43 PM | [Java Full Stack Pr](https://softtek.eightfold.ai/careers/job/893398846953) | Softtek | MX (remote) | 40 | 3+ yrs exp; location unclear |
-| 4:14 PM | [Software Engineer III: Full Stack](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210746076) | JP Morgan Chase | Jersey City, NJ, United States; Seattle… | 45 | 3+ yrs exp; senior title; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
 
@@ -110,6 +112,7 @@ Jump to: [Wed 2 (10)](#wednesday-dec-2-10) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:02 PM | [Java Developer](https://jobs.lever.co/purvis/07e86c64-97a7-4140-928c-21936d90224a) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:41 PM | [Software Engineer (202612N)](https://jobs.lever.co/purvis/edddfc49-895d-4ff0-9dcd-2c02c80ee425) | Purvis Systems | Newport, RI (onsite) | 35 | rules: 10+ yrs exp; requires Java; needs: security clearance |
 | 2:53 PM | [Software Engineer II - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017368) | American Express | Phoenix, AZ, United States (hybrid) | 30 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
 | 2:14 PM | [Sr Software Engineer](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6447) | Myriad Genetics | United States (remote) | 27 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
@@ -124,6 +127,7 @@ Jump to: [Wed 2 (10)](#wednesday-dec-2-10) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 | date only | [Cloud Software Engineer, Level 3](https://independentsoftware.applytojob.com/apply/ExaDyYPQto/Cloud-Software-Engineer-Level-3) | Independent Software | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; needs: active TS |
 | date only | [Software Engineer (Backend Focus)](https://setofx.applytojob.com/apply/HFOgckJMru/Software-Engineer-Backend-Focus) | Set of X | Annapolis Junction, MD | 50 | rules: requires Java; needs: TS/SCI clearance |
 | date only | [Software Integration Engineer](https://setofx.applytojob.com/apply/KWuBA6fL8u/Software-Integration-Engineer) | Set of X | Annapolis Junction, MD | 45 | rules: 4+ yrs exp; requires Java; needs: TS/SCI clearance |
+| date only | [Senior Software Engineer (Boulder)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028117EXTERNALENGLOBAL) | Cisco | Boulder, Colorado, United States of Ame… | 25 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 10:11 AM | [Cloud Engineer / Back End Java Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4721353006?gh_jid=4721353006) | Accenture | Washington, DC | 35 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: Top Secret clea… |
 | 9:40 AM | [Senior Software Development Engineer, Execution Services - Options](https://jobs.ashbyhq.com/drivewealth/8f0b8c9d-8e88-4f12-85dc-7df3621c438a) | DriveWealth | Chicago, IL +1 more (hybrid) | 30 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; require… |
 | 9:25 AM | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full…](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164821119-java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
@@ -187,8 +191,6 @@ Jump to: [Wed 2 (10)](#wednesday-dec-2-10) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 | 8:02 AM | [Full Stack Engineer, Reporting & Analytics](https://jobs.ashbyhq.com/Clera/8089a3c4-8a81-4129-8667-d9ee30342b0c) | Clera | Irving (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | date only | [Senior Full Stack Engineer](https://www.careers.zurich.com/job/Guang-Zhou-Senior-Full-Stack-Engineer/1378569157/) | Zurich Insurance |  | 25 | rules: 5+ yrs exp; senior title; location unclear; requires Java; ask… |
 | 4:55 AM | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000163850349-senior-full-stack-java-engineer-cx-domain-) | Miratech1 | Atlanta, GA, United States +6 more (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 12:53 PM | [Application Support Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215301) | DTCC | Jersey City, NJ, United States; Tampa, … | 40 | rules: entry-level title; 8+ yrs exp; senior title; requires Java; as… |
-| 10:33 AM | [Software Engineer, Core Software Engineering (2PM - 10PM)](https://job-boards.greenhouse.io/memx/jobs/5494567008) | MEMX | United States (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 7:43 PM | [Full Stack Java Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201318666888_17&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 33 | rules: 8+ yrs exp; needs: Secret clearance |
 | 3:13 PM | [Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692198) | 54Cc4802 9D48 4217 9C87 243D1… | USA | 18 | rules: 14+ yrs exp; requires Java; needs: TS/SCI clearance |
 | date only | [Java Developer](https://jobs.jobvite.com/metaphaseconsulting/job/o1W9Bfwr) | MetaPhase Consulting | United States | 28 | rules: 8+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
