@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**150 jobs**, newest first. Updated Wed Dec 2, 5:23 AM CST from 15,481 company job boards and other sources.
+**151 jobs**, newest first. Updated Wed Dec 2, 5:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (39)](#monday-nov-30-39) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19)
+Coverage check: of 3,092 matching jobs that job sites and feeds listed this week, 1,507 (48%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19)
 
 ## Wednesday, Dec 2 (2)
 
@@ -69,7 +71,7 @@ Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (49)](#tuesday-dec-1-49) · [
 | 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
 | 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
-## Monday, Nov 30 (39)
+## Monday, Nov 30 (40)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -87,6 +89,7 @@ Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (49)](#tuesday-dec-1-49) · [
 | 5:12 PM | [Sr Software Engineer – Graph AI Platform Engineering / Onsite](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27603) | Photon | United States | 55 | senior title, years not stated |
 | 3:29 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345839) | Oracle | Nashville, TN, United States +1 more | 50 | senior title, years not stated; repost |
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp |
+| 2:03 PM | [Cloud Security Engineer (Remote) - Northeast region](https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004) | GuidePoint Security | Remote (remote) | 57 | 3+ yrs exp |
 | 2:03 PM | [Site Reliability Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210747513) | JP Morgan Chase | Chicago, IL, United States | 70 | 2+ yrs exp |
 | 1:26 PM | [Network Engineer](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20012) | ACI Worldwide | Omaha, NE, United States (hybrid) | 60 | 2+ yrs exp; no future H-1B sponsorship |
 | 1:14 PM | [Site Reliability Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4539) | Akamai Technologies | United States (remote) | 67 | 2+ yrs exp; repost |
@@ -198,7 +201,7 @@ Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (49)](#tuesday-dec-1-49) · [
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 60 | no future H-1B sponsorship; priority company |
 | 8:49 AM | [Virtualization Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5197459007) | ALTEN Technology | Cambridge, Massachusetts, United States | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (313)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (314)
 
 <details><summary>Show</summary>
 
@@ -207,6 +210,7 @@ Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (49)](#tuesday-dec-1-49) · [
 | date only | [Senior NPI to Mass Production Engineer](https://nvidia.eightfold.ai/careers/job/893399060315) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior QA Automation Engineer, Network Simulation Platform](https://nvidia.eightfold.ai/careers/job/893399060319) | Nvidia | Yokne'am Illit, North District, IL; Ra'… (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Product Quality and Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399060396) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 5:32 AM | [Senior Cloud Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179951-senior-cloud-engineer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 3:42 AM | [Senior DevOps Engineer Remote (San Francisco Bay Area)](https://jobs.lever.co/jobgether/5ad5a10e-9589-4e8e-a02a-d98b8c1dba7e) | Jobgether | San Francisco Bay Area +3 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:19 AM | [Senior DevOps Engineer](https://jobs.lever.co/jobgether/56341d1a-9abb-42a2-9392-82fb89a2eae6) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:07 AM | [Senior Network Infrastructure Operations & Security Engineer - Remote…](https://jobs.lever.co/jobgether/4a3930a8-e2d1-4daf-9054-46b1c37f50af) | Jobgether | San Francisco Bay Area +1 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
