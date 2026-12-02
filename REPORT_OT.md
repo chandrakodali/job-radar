@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Tue Dec 1, 7:47 PM CST from 15,481 company job boards and other sources.
+**11 jobs**, newest first. Updated Tue Dec 1, 9:31 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 904 matching jobs that job sites and feeds listed this week, 256 (28%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (2)](#sunday-nov-29-2) · [Tue 24 (1)](#tuesday-nov-24-1)
 
@@ -37,7 +39,7 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun
 |---|---|---|---|---:|---|
 | 11:00 PM | [Performance Mechanical, Inc. - IT & OPERATIONAL TECHNOLOGY SUPPORT SP…](https://careers-emcorgroup.icims.com/jobs/56996/performance-mechanical%2c-inc.---it-%26-operational-technology--support-specialist/job) | EMCOR Group | Sacramento, CA, United States | 75 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (8)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (7)
 
 <details><summary>Show</summary>
 
@@ -50,6 +52,5 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun
 | date only | [OT Identity Engineer](https://jobs.nucor.com/job/Dallas-OT-Identity-Engineer-TX-75251/1454498600/) | Nucor | Dallas, TX, United States | 40 | rules: 6+ yrs exp; no future H-1B sponsorship; asks for 6+ years of e… |
 | 11:00 PM | [Senior SCADA & Automation Engineer 1 - Grid](https://careers-sargentlundy.icims.com/jobs/30669/senior-scada-%26-automation-engineer-1---grid/job) | Sargent & Lundy | Englewood, CO, United States | 50 | rules: entry-level title; 5+ yrs exp; senior title; no future H-1B sp… |
 | 12:35 PM | [Manufacturing Systems Engineer II (IT/OT)](https://boards.greenhouse.io/forgebiologics/jobs/6266504004?gh_jid=6266504004) | Forgebiologics | Columbus, Ohio | 40 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 8:58 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6270789004?gh_jid=6270789004) | Redwood Materials | McCarran, NV | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 
 </details>
