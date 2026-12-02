@@ -1,17 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**53 jobs**, newest first. Updated Tue Dec 1, 5:17 PM CST from 15,481 company job boards and other sources.
+**54 jobs**, newest first. Updated Tue Dec 1, 6:01 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-37 repeat listings (same company and title in another place or on another source) are merged into one row.
+38 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (1)](#tuesday-nov-24-1)
+Coverage check: of 4,010 matching jobs that job sites and feeds listed this week, 2,329 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (17)
+Jump to: [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9) · [Tue 24 (1)](#tuesday-nov-24-1)
+
+## Tuesday, Dec 1 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:22 PM | [Sr. Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=64b85cdf-e793-428c-847d-3c083156603d&ccId=1593362092_8566&jobId=9201496631650_55&lang=en_US) | 64B85Cdf E793 428C 847D 3C083… |  | 50 | 3+ yrs exp; senior title; E-Verify; requires Java |
+| 6:01 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144400) | IBM | Austin, United States +6 more (hybrid) | 50 | repost |
 | 4:26 PM | [Senior Software Engineer, Backend Java/Kotlin - REMOTE](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4529819009) | Fanatics | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 3:58 PM | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | IMC Trading | Chicago, United States | 50 | requires Java |
 | 3:02 PM | [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; senior title; E-Verify; requires Java |
@@ -66,11 +70,10 @@ Jump to: [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (13)](#monday-nov-30-13) · 
 | 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://ford.eightfold.ai/careers/job/563568453688435) | Ford | Dearborn, MI, US (onsite) | 50 | 3+ yrs exp; requires Java |
 | 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69059) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 50 | 3+ yrs exp; requires Java |
 
-## Friday, Nov 27 (4)
+## Friday, Nov 27 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 6:19 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=147058) | IBM | Austin, United States +6 more (hybrid) | 50 | repost |
 | 1:57 PM | [Software Engineer, Backend](https://stripe.com/jobs/search?gh_jid=8421387) | Stripe | South San Francisco, CA | 45 | 3+ yrs exp; requires Java |
 | 1:44 PM | [Software Engineer, Reporting Platform](https://stripe.com/jobs/search?gh_jid=8421367) | Stripe | New York, NY | 60 | 2+ yrs exp; requires Java |
 | 7:28 AM | [Desarrollador/a Java (Medios de Pago)](https://softtek.eightfold.ai/careers/job/893398928638) | Softtek | Madrid, MD, ES (hybrid) | 63 |  |
@@ -101,13 +104,14 @@ Jump to: [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (13)](#monday-nov-30-13) · 
 |---|---|---|---|---:|---|
 | 8:39 PM | [Senior Java Engineer](https://jobs.ashbyhq.com/patrianna/91f139d4-afd5-43f2-b45a-f340b1c69051) | Patrianna | Ukraine; Georgia; Bulgaria; Romania (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (68)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (69)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:28 PM | [Full Stack Software Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&ccId=19000101_000001&jobId=742084417_544&lang=en_US) | 1E214623 C126 4Ee7 A61F D4025… | Remote, US | 35 | rules: 5+ yrs exp; E-Verify; requires Java; needs: security clearance |
+| 5:09 PM | [Senior Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011685) | American Express | Phoenix, AZ, United States (hybrid) | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 3:50 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/tebra/jobs/4759623005) | Tebra | United States - Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 3:40 PM | [Senior Software Engineer- Openflow](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc) | Snowflake | US-CA-Menlo Park | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 3:08 PM | [Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75137) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
