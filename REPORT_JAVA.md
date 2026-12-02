@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Wed Dec 2, 3:15 PM CST from 15,481 company job boards and other sources.
+**56 jobs**, newest first. Updated Wed Dec 2, 3:54 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (9)](#wednesday-dec-2-9) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (2)](#wednesday-nov-25-2)
+Coverage check: of 4,640 matching jobs that job sites and feeds listed this week, 2,550 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (9)
+Jump to: [Wed 2 (10)](#wednesday-dec-2-10) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (2)](#wednesday-nov-25-2)
+
+## Wednesday, Dec 2 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:34 PM | [Software Engineer II - Matching Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304215) | Uber | San Francisco, CA, United States; Seatt… | 40 | requires Java |
 | 1:22 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350172) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 | 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://ford.eightfold.ai/careers/job/563568454162986) | Ford | Redford Charter Twp, MI, US (onsite) | 55 | 3+ yrs exp; sponsors visas; requires Java |
 | 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73967) | Ford Motor Company | Redford, MI, United States (hybrid) | 55 | 3+ yrs exp; sponsors visas; requires Java |
@@ -103,12 +106,13 @@ Jump to: [Wed 2 (9)](#wednesday-dec-2-9) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 | 6:43 PM | [Java Full Stack Pr](https://softtek.eightfold.ai/careers/job/893398846953) | Softtek | MX (remote) | 40 | 3+ yrs exp; location unclear |
 | 4:14 PM | [Software Engineer III: Full Stack](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210746076) | JP Morgan Chase | Jersey City, NJ, United States; Seattle… | 45 | 3+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (88)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:41 PM | [Software Engineer (202612N)](https://jobs.lever.co/purvis/edddfc49-895d-4ff0-9dcd-2c02c80ee425) | Purvis Systems | Newport, RI (onsite) | 35 | rules: 10+ yrs exp; requires Java; needs: security clearance |
 | 2:53 PM | [Software Engineer II - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017368) | American Express | Phoenix, AZ, United States (hybrid) | 30 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
 | 2:14 PM | [Sr Software Engineer](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6447) | Myriad Genetics | United States (remote) | 27 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 1:42 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/reddit/jobs/8433650) | Reddit | New York City, NY | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
