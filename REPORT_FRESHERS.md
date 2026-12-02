@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**270 jobs**, newest first. Updated Tue Dec 1, 8:23 PM CST from 15,436 company job boards and other sources.
+**268 jobs**, newest first. Updated Tue Dec 1, 8:40 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
+83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,310 matching jobs that job sites and feeds listed this week, 681 (12%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (59)](#monday-nov-30-59) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (55)](#wednesday-nov-25-55) · [Tue 24 (7)](#tuesday-nov-24-7)
+Jump to: [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (59)](#monday-nov-30-59) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (18)](#thursday-nov-26-18) · [Wed 25 (55)](#wednesday-nov-25-55) · [Tue 24 (5)](#tuesday-nov-24-5)
 
 ## Tuesday, Dec 1 (71)
 
@@ -308,7 +306,7 @@ Jump to: [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (59)](#monday-nov-30-59) · 
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9338) | Hightower | Chicago, IL, US | 75 | entry-level title; repost |
 | 12:00 AM | [Data Entry & Document Processing Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12048) | Landstar | Jacksonville, FL, US | 75 | entry-level title |
 
-## Tuesday, Nov 24 (7)
+## Tuesday, Nov 24 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -317,8 +315,6 @@ Jump to: [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (59)](#monday-nov-30-59) · 
 | 11:00 PM | [Associate Perioperative Support Technician - Operating Room](https://careers-dartmouth-hitchcock.icims.com/jobs/43332/associate-perioperative-support-technician---operating-room/job) | Dartmouth Health | Lebanon, NH, United States | 75 | entry-level title; repost |
 | 11:00 PM | [Underwriting Data Analyst](https://careers-mercuryinsurance.icims.com/jobs/7882/underwriting-data-analyst/job) | Mercury Insurance | Remote, United States | 75 | 1+ yrs exp |
 | 11:00 PM | [Operations Support Associate- Tracker](https://careers-casella.icims.com/jobs/13403/operations-support-associate--tracker/job) | Casella Waste Systems, Inc. | Quakertown, PA, United States | 63 | entry-level title |
-| 8:30 PM | [Junior Engineer (Transportation) (5201) - Citywide (Eligible List ID …](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017080086-junior-engineer-transportation-5201-citywide-eligible-list-id-c00500-) | City and County of San Franci… | San Francisco, CA, United States | 85 | entry-level title; 1+ yrs exp |
-| 8:24 PM | [Technical Support Analyst - Tier I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=53abd855-df3a-4397-96fc-7f8c12a795de&ccId=19000101_000001&jobId=9201465910191_56&lang=en_US) | 53Abd855 Df3A 4397 96Fc 7F8C1… | Nashville, TN | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1234)
 
