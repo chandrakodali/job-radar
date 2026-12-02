@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**277 jobs**, newest first. Updated Wed Dec 2, 3:24 PM CST from 15,436 company job boards and other sources.
+**277 jobs**, newest first. Updated Wed Dec 2, 3:40 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-102 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,848 matching jobs that job sites and feeds listed this week, 763 (13%) were already found on the employers' own boards; the rest are listed from those sources.
+101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Wed 2 (53)](#wednesday-dec-2-53) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (57)](#monday-nov-30-57) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (18)](#wednesday-nov-25-18)
 
@@ -52,7 +50,7 @@ Jump to: [Wed 2 (53)](#wednesday-dec-2-53) · [Tue 1 (74)](#tuesday-dec-1-74) ·
 | 9:46 AM | [Epic Applications Analyst - Healthy Planet](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/191008) | Northwell Health | Melville, Suffolk, United States | 75 | 1+ yrs exp |
 | 9:23 AM (seen) | [Data Acquisition Associate Imaging - Contract - 26430](https://jobs.jobvite.com/drillinginfo/job/oKj0Afwn) | Drillinginfo |  | 70 | entry-level title; 0-2 yrs exp |
 | 9:07 AM | [Quality Assurance Engineer](https://job-boards.greenhouse.io/racapitalmanagementllc/jobs/5496886008) | RA Capital Management | Boston, MA | 70 | 1+ yrs exp; no future H-1B sponsorship |
-| 8:46 AM | [Application Engineer Analytical Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000164811120-application-engineer-analytical-instrumentation) | Anton Paar | Ashland, VA, United States +1 more | 85 | 1+ yrs exp; entry level (from the text) |
+| 8:46 AM | [Application Engineer Analytical Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000164811120-application-engineer-analytical-instrumentation) | Anton Paar | Ashland, VA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 8:04 AM | [Data Center Technician I - Entry Level](https://ericsson.eightfold.ai/careers/job/563121777263747) | Ericsson | New Albany, OH, US; Worthington, OH, US… (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 | 7:32 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/693739) | Elar Fa Us2 Oraclecloud Com | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp |
 | 7:07 AM | [Test Administrator (255 Greenwich Street, NYC)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26525) | Pearson | New York, NY, United States +1 more (onsite) | 80 | 1+ yrs exp |
