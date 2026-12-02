@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**151 jobs**, newest first. Updated Wed Dec 2, 9:53 AM CST from 15,481 company job boards and other sources.
+**151 jobs**, newest first. Updated Wed Dec 2, 10:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 43 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,151 matching jobs that job sites and feeds listed this week, 1,525 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (16)](#wednesday-nov-25-16)
 
@@ -199,7 +201,7 @@ Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (48)](#tuesday-dec-1-48) · [
 | date only | [Senior Cloud Software Engineer - Golang](https://jungheinrich.bamboohr.com/careers/182) | Jungheinrich | Zagreb | 43 | 3+ yrs exp; senior title; location unclear |
 | 10:18 AM | [Customer Reliability Engineer (Entry level)](https://jobs.smartrecruiters.com/SmithsGroup2/744000163724880-customer-reliability-engineer-entry-level-) | Smiths Detection Group | Pasadena, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (325)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (327)
 
 <details><summary>Show</summary>
 
@@ -209,6 +211,8 @@ Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (48)](#tuesday-dec-1-48) · [
 | date only | [Senior NPI to Mass Production Engineer](https://nvidia.eightfold.ai/careers/job/893399060315) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior QA Automation Engineer, Network Simulation Platform](https://nvidia.eightfold.ai/careers/job/893399060319) | Nvidia | Yokne'am Illit, North District, IL; Ra'… (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Product Quality and Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399060396) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 10:11 AM | [Cloud Engineer / Back End Java Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4721353006?gh_jid=4721353006) | Accenture | Washington, DC | 35 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: Top Secret clea… |
+| 9:59 AM | [Cloud Security Engineer](https://jobs.ashbyhq.com/kaizenlabs/e7d6c0e3-7d00-473e-b8aa-7ab70f61c101) | Kaizenlabs | Washington, D.C. (hybrid) | 65 | rules: 3+ yrs exp; needs: security clearance |
 | 9:29 AM | [Senior Storage Administrator (Systems Administrator – Senior)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201175008) | Data Systems Analysts | Radford, VA | 50 | rules: 3+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
 | 9:29 AM | [Senior Network Administrator (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201199008) | Data Systems Analysts | Radford, VA | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
 | 9:25 AM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164818284-window-system-administrator-emm-knox-admin-) | Syncreon Consulting | Plano, TX, United States | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; adjace… |
