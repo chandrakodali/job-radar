@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-11-30.
+Updated 2026-12-02.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
 
@@ -8,41 +8,41 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 
 ## By tier
 
-- 1: 21869
-- 2: 108572
-- 3: 305038
-- 4: 94680
-- 5: 32424
-- 9: 92711
+- 1: 21748
+- 2: 108662
+- 3: 305212
+- 4: 94707
+- 5: 32437
+- 9: 92528
 
 ## By category
 
-- unknown: 92711
-- ats: 44270
-- blocked: 2799
-- careers_page_unclear: 283735
-- doc: 1294
-- email: 53868
-- external_board: 7306
-- form: 75279
-- js_only: 462
-- no_careers_page: 43104
-- no_openings: 21303
-- robots_disallowed: 8358
-- unreachable: 20805
+- unknown: 92528
+- ats: 44281
+- blocked: 2802
+- careers_page_unclear: 283886
+- doc: 1291
+- email: 53856
+- external_board: 7310
+- form: 75263
+- js_only: 463
+- no_careers_page: 43116
+- no_openings: 21326
+- robots_disallowed: 8361
+- unreachable: 20811
 
 ## By us
 
-- unknown: 92711
-- non_us: 37218
-- unknown: 291870
-- us: 233495
+- unknown: 92528
+- non_us: 37236
+- unknown: 291963
+- us: 233567
 
 ## By via
 
-- unknown: 92711
-- archive: 43910
-- live: 518673
+- unknown: 92528
+- archive: 43964
+- live: 518802
 
 ## Tier 1 sites
 
@@ -127,10 +127,10 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 1903 Design Studio (1903designstudio.com)
 - 1A First Alternative (1afa.com)
 - 1Datagroup (1datagroup.com)
+- 1Kings (1st-kings.com)
 - 1Money (1money.com)
 - 1Plan (1plan.com)
 - 1st Choice Beauty Supply - Beauty One Stop (1stchoicebeauty.com)
-- 1stkings Ltd (1st-kings.com)
 - 1stopVAT (1stopvat.com)
 - 1Trooper (1trooper.com)
 - 1xBet (1xbetcasinoca.com)
@@ -211,7 +211,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 42 milligrams (42mg.com)
 - 42 milligrams (42milligrams.com)
 - 42dot (42dot.ai)
-- 42Gears (42gears.com)
 - 4411 Inn & Suites (4411innandsuites.com)
 - 48Taxi & Limo - (48taxi.co)
 - 4:59 Barber Lounge - Indianapolis & Westfield (459online.com)
@@ -246,3 +245,4 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 504ENSICS Labs (504ensics.com)
 - 5Brand - Dijitalde Markalaşmanın Gücü (5brand.co)
 - 5Exceptions (5exceptions.com)
+- 5Group (5groupbd.com)
