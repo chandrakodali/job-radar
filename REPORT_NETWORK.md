@@ -1,14 +1,22 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**37 jobs**, newest first. Updated Wed Dec 2, 8:17 AM CST from 15,481 company job boards and other sources.
+**37 jobs**, newest first. Updated Wed Dec 2, 9:02 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-7 repeat listings (same company and title in another place or on another source) are merged into one row.
+8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7)
+Coverage check: of 518 matching jobs that job sites and feeds listed this week, 183 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 1 (9)
+Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (7)](#wednesday-nov-25-7)
+
+## Wednesday, Dec 2 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/122) | Michiganbroadbandservices | Marquette, Michigan +1 more | 75 | 2+ yrs exp |
+
+## Tuesday, Dec 1 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -17,7 +25,6 @@ Jump to: [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (13)](#monday-nov-30-13) · [S
 | 4:47 PM | [Senior C#/.NET Engineer](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/92434) | Edmn Fa Us2 Oraclecloud Com | Jersey City, NJ, United States (remote) | 47 | senior title, years not stated |
 | 3:32 PM | [IT Security & Infrastructure Engineer](https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8) | Easy Street Capital | Irvine, California (onsite) | 55 | network work in the text |
 | 11:14 AM | [Junior Network Administrator](https://news.ycombinator.com/item?id=50717722) | Synteq | Austin, TX & Chicago, IL | 75 | entry-level title |
-| date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/121) | Michiganbroadbandservices | Iron Mountain, Michigan | 75 | 2+ yrs exp |
 | date only | [Network Security Administrator](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5012) | UCSF | San Francisco, CA, United States | 45 | 3+ yrs exp; network work in the text |
 | 10:31 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 45 | 3+ yrs exp |
 | 9:38 AM | [Associate Systems Engineer](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009) | Custom Computer Specialists | Willmington, Delaware | 60 | entry-level title; network work in the text |
@@ -75,12 +82,14 @@ Jump to: [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (13)](#monday-nov-30-13) · [S
 | date only | [Systems, Network & Applications Administrator](https://careers.itw.com/global/en/job/ITWITWUSJR11397EXTERNALENUS) | Illinois Tool Works | Troy, Ohio, United States of America | 50 | network work in the text |
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 75 | no future H-1B sponsorship; priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (68)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (70)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:02 AM (seen) | [Network Administrator/Network Engineer (II) / Req#4807](https://jobs.jobvite.com/actionet/job/ocP9Bfwv) | ActioNet | Germantown, Maryland | 25 | rules: 6+ yrs exp; needs: clearance required |
+| 9:02 AM (seen) | [Network Administrator/Network Engineer (II) / Req#4807](https://jobs.jobvite.com/actionet-review/job/ocP9Bfwv) | Actionet Review | Germantown, Maryland | 25 | rules: 6+ yrs exp; needs: clearance required |
 | 8:03 AM | [Sr Network Engineer](https://ballysintralotsa.recruitee.com/o/sr-network-engineer) | Ballysintralotsa | Washington DC, Maryland, United States (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:07 AM | [Senior Network Infrastructure Operations & Security Engineer - Remote…](https://jobs.lever.co/jobgether/4a3930a8-e2d1-4daf-9054-46b1c37f50af) | Jobgether | San Francisco Bay Area +1 more (remote) | 27 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 12:52 AM | [Network Engineer](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/6975) | Black Box | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
