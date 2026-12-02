@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**263 jobs**, newest first. Updated Wed Dec 2, 3:23 AM CST from 15,436 company job boards and other sources.
+**260 jobs**, newest first. Updated Wed Dec 2, 3:42 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
+83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,485 matching jobs that job sites and feeds listed this week, 690 (12%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (17)](#thursday-nov-26-17) · [Wed 25 (52)](#wednesday-nov-25-52)
+Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (17)](#thursday-nov-26-17) · [Wed 25 (49)](#wednesday-nov-25-49)
 
 ## Wednesday, Dec 2 (1)
 
@@ -185,7 +183,7 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 4:56 PM (seen) | [software Engineer](https://app.dover.com/apply/aark/c470ccbf-7631-412a-a383-cfc216cb845e) | Aark | Raleigh, NC (onsite) | 60 | 1+ yrs exp; no future H-1B sponsorship |
 | 4:56 PM (seen) | [CPython Developer in Residence](https://pythonsoftwarefoundation.applytojob.com/apply/or9un7DlwI/CPython-Developer-In-Residence) | Pythonsoftwarefoundation | Beaverton, OR | 60 | 1+ yrs exp |
 | 4:56 PM (seen) | [Software Engineer](https://app.dover.com/apply/getcrate/b2a2069c-98d3-44f6-b961-babb76601f19) | Getcrate | United States; San Francisco, CA (hybrid) | 65 | entry level (from the text); repost |
-| 3:28 AM | [Seasonal Administrative Support Associate, Part Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828532) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States +3 more | 85 | entry-level title; 1+ yrs exp |
+| 3:28 AM | [Seasonal Administrative Support Associate, Part Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828532) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States +2 more | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Administrative Support Team Associate, King of Prussia - The Court - …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828434) | Macy's | King of Prussia, PA, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Seasonal Administrative Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828414) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Citrus Park](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828406) | Macy's | Tampa, FL, United States | 75 | entry-level title |
@@ -256,7 +254,7 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 3:23 AM | [Technical Business Analyst I - Alternative Investments Operations](https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman) | Neuberger Berman | New York (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Nov 25 (52)
+## Wednesday, Nov 25 (49)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -309,9 +307,6 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 6:32 AM | [Associate Customer Support Specialist](https://job-boards.greenhouse.io/fleetio/jobs/5308396007) | Fleetio | Remote - USA, CAN (remote) | 72 | entry-level title |
 | 6:21 AM | [Cybersecurity Analyst /  Engineer // USC/GC/GC-EAD/H4-EAD](https://hudsonmanpower.recruitee.com/o/cybersecurity-analyst-engineer-uscgcgc-eadh4-ead) | Hudsonmanpower | New York, New York, United States; San … (hybrid) | 80 | entry level (from the text) |
 | 3:45 AM | [Post Peer Support Specialist (Buncombe County, NC)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=11234a05-dd20-44aa-9b1f-ca7bb9f6eba3&ccId=19000101_000001&jobId=9201256990292_80&lang=en_US) | 11234A05 Dd20 44Aa 9B1F Ca7Bb… | Remote, NC; Asheville, NC | 75 | 1+ yrs exp |
-| 3:27 AM | [Seasonal Fulfillment and Receiving Support Associate, Scottsdale Fash…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827841) | Macy's | Scottsdale, AZ, United States | 75 | entry-level title |
-| 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Mission Viejo](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827808) | Macy's | Mission Viejo, CA, United States | 75 | entry-level title |
-| 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Moreno Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827807) | Macy's | Moreno Valley, CA, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1246)
 
