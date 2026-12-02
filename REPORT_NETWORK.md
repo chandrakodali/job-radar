@@ -1,18 +1,23 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**36 jobs**, newest first. Updated Wed Dec 2, 10:18 AM CST from 15,481 company job boards and other sources.
+**38 jobs**, newest first. Updated Wed Dec 2, 11:01 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (6)](#wednesday-nov-25-6)
+Coverage check: of 518 matching jobs that job sites and feeds listed this week, 183 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (1)
+Jump to: [Wed 2 (4)](#wednesday-dec-2-4) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (5)](#wednesday-nov-25-5)
+
+## Wednesday, Dec 2 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:03 AM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4733355006?gh_jid=4733355006) | Accenture | Reston, VA | 50 | 4+ yrs exp; no future H-1B sponsorship |
 | date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/122) | Michiganbroadbandservices | Marquette, Michigan +1 more | 75 | 2+ yrs exp |
+| date only | [Network Engineer](https://apply.workable.com/pavago/j/6001EA1E85/) | Pavago | United States (remote) | 57 | 3+ yrs exp |
+| 10:46 AM | [Network Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917237394) | Mtsi Va | Colorado Springs, CO, US (onsite) | 55 | network work in the text |
 
 ## Tuesday, Dec 1 (8)
 
@@ -68,7 +73,7 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mo
 |---|---|---|---|---:|---|
 | 2:28 PM | [Network Administrator (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017109296-network-administrator-korean-bilingual-) | SBTGlobalInc | Irvine, CA, United States | 53 |  |
 
-## Wednesday, Nov 25 (6)
+## Wednesday, Nov 25 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -77,14 +82,14 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (8)](#tuesday-dec-1-8) · [Mo
 | 1:51 PM | [IT Network Technical Planning and Engineering Specialist](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73960) | Ford Motor Company | United States (remote) | 47 | network work in the text |
 | 1:47 PM | [Network Operations Center (NOC) Engineer I](https://job-boards.greenhouse.io/trace3/jobs/8417899) | Trace3 | Louisville, KY | 70 | entry-level title; 1+ yrs exp; network work in the text |
 | 11:06 AM | [Wireless Network Engineer - Device Certification Technician](https://job-boards.greenhouse.io/mettel/jobs/4732262006) | MetTel | Salt Lake City, Utah, United States | 65 |  |
-| date only | [Systems, Network & Applications Administrator](https://careers.itw.com/global/en/job/ITWITWUSJR11397EXTERNALENUS) | Illinois Tool Works | Troy, Ohio, United States of America | 50 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (72)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:01 AM (seen) | [Network Automation Engineer - AI / NetDevOps & Hybrid Infrastructure](https://jobs.jobvite.com/nutanix/job/ojw8Afwh) | Nutanix |  | 25 | rules: 8+ yrs exp; location unclear; asks for 8+ years of experience |
 | 9:29 AM | [Senior Network Administrator (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201199008) | Data Systems Analysts | Radford, VA | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
 | 9:18 AM | [Senior Network Engineer](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364260) | Lifepoint Health | Brentwood, TN, United States (hybrid) | 45 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 9:02 AM (seen) | [Network Administrator/Network Engineer (II) / Req#4807](https://jobs.jobvite.com/actionet/job/ocP9Bfwv) | ActioNet | Germantown, Maryland | 25 | rules: 6+ yrs exp; needs: clearance required |
