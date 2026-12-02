@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**148 jobs**, newest first. Updated Tue Dec 1, 8:54 PM CST from 15,481 company job boards and other sources.
+**148 jobs**, newest first. Updated Tue Dec 1, 9:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,945 matching jobs that job sites and feeds listed this week, 1,479 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (39)](#monday-nov-30-39) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (1)](#tuesday-nov-24-1)
 
@@ -196,7 +198,7 @@ Jump to: [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (39)](#monday-nov-30-39) · 
 |---|---|---|---|---:|---|
 | 11:00 PM | [System Administrator II (PAM/ENTRAID)](https://careers-nyu.icims.com/jobs/15735/system-administrator-ii-%28pam-entraid%29/job) | New York University | New York, NY, United States | 33 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (303)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (304)
 
 <details><summary>Show</summary>
 
@@ -258,6 +260,7 @@ Jump to: [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (39)](#monday-nov-30-39) · 
 | date only | [Platform Software Engineer – AI/ML & GPU Infrastructure](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028119EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Reliability Engineer, Senior](https://qualcomm.eightfold.ai/careers/job/446722454800) | Qualcomm | San Diego, CA, US (onsite) | 33 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | date only | [DevOps Engineer - Level 3 (AHT)](https://ngc.eightfold.ai/careers/job/1340072943037) | Ngc | Colorado Springs, CO, US (onsite) | 58 | rules: 3+ yrs exp; senior title; needs: security clearance |
+| date only | [Senior Software Engineer - DGX Cloud Production Engineering](https://nvidia.eightfold.ai/careers/job/893395177095) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 10:37 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:07 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/blitzy/86fba319-cab0-4e87-887d-5a496a09b989) | Blitzy | Cambridge, MA (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
