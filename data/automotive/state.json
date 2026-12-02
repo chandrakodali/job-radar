@@ -12727,7 +12727,7 @@
   "workday:terex|wd1|terexcareers": 40,
   "workday:toyota|wd503|tmna": 117,
   "workday:valeo|wd3|valeo_jobs": 40,
-  "workday:woodward|wd5|woodward": 96
+  "workday:woodward|wd5|woodward": 80
  },
  "fails": {
   "ashby:Airweave": {
@@ -14570,7 +14570,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3071,
+ "found_cursor": 101,
  "last_digest": "2026-12-01",
  "missed_companies": {},
  "missing_once": {
@@ -22065,7 +22065,7 @@
   "workday:upbound|wd501|Acima": "2026-11-20T20:40+00:00",
   "workday:valeo|wd3|valeo_jobs": "2026-11-29T11:08+00:00",
   "workday:wisk|wd108|Wisk_Careers": "2026-11-27T01:57+00:00",
-  "workday:woodward|wd5|woodward": "2026-11-27T01:57+00:00",
+  "workday:woodward|wd5|woodward": "2026-12-02T06:15+00:00",
   "zoho:agileengine": "2026-11-20T20:27+00:00",
   "zoho:airpay": "2026-11-20T20:27+00:00",
   "zoho:aspire": "2026-11-20T20:27+00:00",
@@ -95897,7 +95897,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 13,
+ "term_cursor": 23,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -96023,7 +96023,7 @@
   "workday:toyota|wd503|tmna:10341168": 1,
   "workday:valeo|wd3|valeo_jobs:REQ2026076831": 1,
   "workday:valeo|wd3|valeo_jobs:REQ2026080485": 1,
-  "workday:woodward|wd5|woodward:JR114280": 1
+  "workday:woodward|wd5|woodward:JR114280": 2
  },
  "title_rules": "732b30d1a5a9",
  "version": 1
