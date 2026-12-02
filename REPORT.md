@@ -1,17 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**151 jobs**, newest first. Updated Wed Dec 2, 7:54 AM CST from 15,481 company job boards and other sources.
+**153 jobs**, newest first. Updated Wed Dec 2, 8:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (3)](#wednesday-dec-2-3) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19)
+Coverage check: of 3,135 matching jobs that job sites and feeds listed this week, 1,520 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (3)
+Jump to: [Wed 2 (5)](#wednesday-dec-2-5) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (40)](#monday-nov-30-40) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19)
+
+## Wednesday, Dec 2 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:48 AM | [Senior Deployment Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8437854) | DigitalOcean | New York | 55 | 4+ yrs exp; senior title; priority company |
+| 7:31 AM | [Senior Data and Cloud Engineer, AI for Science](https://microsoft.eightfold.ai/careers/job/1970393557050065) | Microsoft | Berlin, BE, DE; Amsterdam, NH, NL; Lond… (onsite) | 60 | senior title, years not stated |
 | 5:55 AM | [Senior Infrastructure Engineer](https://jobs.lever.co/jobgether/6960e0fe-4a77-4a4d-9cb1-a8e362db9734) | Jobgether | US (remote) | 52 | senior title, years not stated |
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
@@ -199,7 +203,7 @@ Jump to: [Wed 2 (3)](#wednesday-dec-2-3) · [Tue 1 (48)](#tuesday-dec-1-48) · [
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 60 | no future H-1B sponsorship; priority company |
 | 8:49 AM | [Virtualization Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5197459007) | ALTEN Technology | Cambridge, Massachusetts, United States | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (314)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
 
 <details><summary>Show</summary>
 
@@ -208,6 +212,10 @@ Jump to: [Wed 2 (3)](#wednesday-dec-2-3) · [Tue 1 (48)](#tuesday-dec-1-48) · [
 | date only | [Senior NPI to Mass Production Engineer](https://nvidia.eightfold.ai/careers/job/893399060315) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior QA Automation Engineer, Network Simulation Platform](https://nvidia.eightfold.ai/careers/job/893399060319) | Nvidia | Yokne'am Illit, North District, IL; Ra'… (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Product Quality and Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399060396) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 8:07 AM | [Senior DevSecOps Engineer - DLA DeVSecOps](https://jobs.lever.co/jobgether/3e1b1ad6-1e40-4344-8e59-e923244b5cc1) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; needs: security clearance |
+| 8:03 AM | [Sr Network Engineer](https://ballysintralotsa.recruitee.com/o/sr-network-engineer) | Ballysintralotsa | Washington DC, Maryland, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 7:53 AM | [OpenShift Platform Engineer](https://jobs.lever.co/jobgether/8d37ac42-0d72-492a-a34a-0e2b4764b0b5) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 7:43 AM | [Senior Windows Systems Administrator](https://job-boards.greenhouse.io/assystinc/jobs/4530352009) | ASSYST | Washington, DC | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:32 AM | [Senior Cloud Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179951-senior-cloud-engineer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 3:42 AM | [Senior DevOps Engineer Remote (San Francisco Bay Area)](https://jobs.lever.co/jobgether/5ad5a10e-9589-4e8e-a02a-d98b8c1dba7e) | Jobgether | San Francisco Bay Area +3 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:19 AM | [Senior DevOps Engineer](https://jobs.lever.co/jobgether/56341d1a-9abb-42a2-9392-82fb89a2eae6) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
