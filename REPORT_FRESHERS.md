@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**265 jobs**, newest first. Updated Wed Dec 2, 5:39 AM CST from 15,481 company job boards and other sources.
+**264 jobs**, newest first. Updated Wed Dec 2, 6:24 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-83 repeat listings (same company and title in another place or on another source) are merged into one row.
+84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (17)](#thursday-nov-26-17) · [Wed 25 (48)](#wednesday-nov-25-48)
+Coverage check: of 5,575 matching jobs that job sites and feeds listed this week, 696 (12%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (8)
+Jump to: [Wed 2 (9)](#wednesday-dec-2-9) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (17)](#thursday-nov-26-17) · [Wed 25 (47)](#wednesday-nov-25-47)
+
+## Wednesday, Dec 2 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:27 AM | [Visual Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829013) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States +2 more | 75 | entry-level title |
 | 5:33 AM | [Quality Assurance Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180316-quality-assurance-specialist) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 3:26 AM | [Vendor Stock Support Associate, Galleria at Houston - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829122) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Westland](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829108) | Macy's | Hialeah, FL, United States | 75 | entry-level title; repost |
@@ -21,7 +24,7 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Altamonte](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829065) | Macy's | Altamonte Springs, FL, United States | 75 | entry-level title |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States +1 more | 75 | entry-level title |
 
-## Tuesday, Dec 1 (73)
+## Tuesday, Dec 1 (72)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -71,7 +74,6 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 10:27 AM | [Technology Technician - Woodland Elementary School](https://enmv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1015024) | Enmv Fa Us2 Oraclecloud Com | CO, United States | 75 | 1+ yrs exp |
 | 10:27 AM | [IT Operations Specialist](https://jobs.ashbyhq.com/contoro/08be7696-95e6-4b53-b459-7964d6102e28) | Contoro | Austin, TX (onsite) | 80 | 1+ yrs exp |
 | 10:10 AM | [Support Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345427) | Oracle | Kansas City, MO, United States; Orlando… | 75 | entry-level title |
-| 10:02 AM | [Visual Support Associate, Full Time - Lenox Square](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828806) | Ebwh Fa Us2 Oraclecloud Com | Atlanta, GA, United States +1 more | 75 | entry-level title |
 | 10:02 AM | [Seasonal Receiving Support Associate, Part Time - North Michigan](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828849) | Ebwh Fa Us2 Oraclecloud Com | Chicago, IL, United States +1 more | 75 | entry-level title |
 | 10:02 AM | [Administrative Support Team Associate, Herald Square - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828775) | Macy's | New York, NY, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 10:02 AM | [Seasonal Fulfillment and Receiving Support Associate, Parks at Arling…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828745) | Macy's | Arlington, TX, United States | 75 | entry-level title |
@@ -260,7 +262,7 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 3:23 AM | [Technical Business Analyst I - Alternative Investments Operations](https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman) | Neuberger Berman | New York (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Nov 25 (48)
+## Wednesday, Nov 25 (47)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -311,7 +313,6 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 7:54 AM | [Housekeeping Quality Assurance (Full-Time; Varied Shift)](https://epgr.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/7845) | Epgr Fa Us6 Oraclecloud Com | Cherokee, NC, United States | 73 | 1+ yrs exp; entry level (from the text) |
 | 7:49 AM | [Weekend Test Engineering Technician](https://eaton.eightfold.ai/careers/job/687240486949) | Eaton | El Paso, TX, US (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 | 6:32 AM | [Associate Customer Support Specialist](https://job-boards.greenhouse.io/fleetio/jobs/5308396007) | Fleetio | Remote - USA, CAN (remote) | 72 | entry-level title |
-| 6:21 AM | [Cybersecurity Analyst /  Engineer // USC/GC/GC-EAD/H4-EAD](https://hudsonmanpower.recruitee.com/o/cybersecurity-analyst-engineer-uscgcgc-eadh4-ead) | Hudsonmanpower | New York, New York, United States; San … (hybrid) | 80 | entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1254)
 
@@ -325,7 +326,10 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | date only | [Software Engineer, Networking](https://nvidia.eightfold.ai/careers/job/893399060502) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Reference Data Services Intermediate Analyst - Officer](https://citi.eightfold.ai/careers/job/859039314369) | Citi | SG (hybrid) | 75 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [Specialized Front-End UI Developer / Accessibility Expert](https://coventek.bamboohr.com/careers/713) | Coventek | DesMoines, Iowa, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| date only | [CAM Programmer](https://apply.workable.com/weekday-1/j/008A2EE1A7/) | Weekday AI | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:29 AM | [IT Support Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703330) | CHRIST PANOS FOOD CORPORATION | Itasca, IL, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:33 AM | [Software Quality Assurance Engineer Remote (San Francisco Bay Area)](https://jobs.lever.co/jobgether/be4fae76-f3fb-4d81-b885-0d0fb7005d95) | Jobgether | San Francisco Bay Area +4 more (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
+| 6:15 AM | [AI Forward Deployed Engineer (Claude, AWS)](https://jobs.lever.co/provectus/ff3fbf22-a485-4813-b9c3-27d712dc6260) | Provectus | New York; New Jersey; Connecticut; Penn… (hybrid) | 45 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | 5:32 AM | [Desktop Support Engineer, Family Justice Center](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180166-desktop-support-engineer-family-justice-center) | Cityofnewyork | New York City, NY, United States +1 more | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 5:21 AM | [Space Planner Technology Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179866-space-planner-technology-specialist) | Cityofnewyork | New York City, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 5:19 AM | [Solutions Engineer](https://jobs.ashbyhq.com/choco/ea183e2b-a163-492f-86ae-b5aa0454d442) | Choco | Chicago (hybrid) | 75 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
@@ -716,8 +720,5 @@ Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 6:58 PM | [Workday Developer - Hybrid - Washington, DC](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&ccId=19000101_000001&jobId=9201705353600_4&lang=en_US) | 4C9A1F1D Ff7A 41E9 9B4A Aecb5… | Falls Church, VA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:57 PM | [Embedded Software Test Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014236) | Emerson Electric | Shakopee, MN, United States (hybrid) | 75 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 6:41 PM | [Firmware Validation Engineer](https://jobs.smartrecruiters.com/Solidigm/744000164422909-firmware-validation-engineer) | Solidigm | Sacramento, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:17 PM | [Network Infrastructure Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/911) | Akamai Technologies | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 6:16 PM | [Network Engineer](https://job-boards.greenhouse.io/botauto/jobs/5497230008) | Bot Auto | Houston, TX | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 6:03 PM | [Software Engineer, iOS/Mobile](https://jobs.ashbyhq.com/beaconai/7b0ab07f-3a5d-4ba1-9728-36cc3d69f44f) | Beacon AI | San Carlos  - Hybrid | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; needs: export control … |
 
 </details>
