@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**149 jobs**, newest first. Updated Tue Dec 1, 10:54 PM CST from 15,481 company job boards and other sources.
+**148 jobs**, newest first. Updated Tue Dec 1, 11:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (39)](#monday-nov-30-39) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19) · [Tue 24 (1)](#tuesday-nov-24-1)
+Coverage check: of 2,992 matching jobs that job sites and feeds listed this week, 1,486 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (39)](#monday-nov-30-39) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19)
 
 ## Tuesday, Dec 1 (49)
 
@@ -191,13 +193,7 @@ Jump to: [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (39)](#monday-nov-30-39) · 
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 60 | no future H-1B sponsorship; priority company |
 | 8:49 AM | [Virtualization Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5197459007) | ALTEN Technology | Cambridge, Massachusetts, United States | 50 |  |
 
-## Tuesday, Nov 24 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [System Administrator II (PAM/ENTRAID)](https://careers-nyu.icims.com/jobs/15735/system-administrator-ii-%28pam-entraid%29/job) | New York University | New York, NY, United States | 33 |  |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (304)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (303)
 
 <details><summary>Show</summary>
 
@@ -442,7 +438,6 @@ Jump to: [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (39)](#monday-nov-30-39) · 
 | 12:17 PM | [Configuration Management Specialist](https://jobs.lever.co/erg/99b55df9-3836-4e14-a839-c7211ba69277) | Eastern Research Group | Wallops Island, VA (onsite) | 35 | rules: 5+ yrs exp; needs: security clearance |
 | 12:09 PM | [Senior Supply Reliability Engineer](https://jobs.ashbyhq.com/radiant-industries/dbeb1be8-4703-4c98-8826-3858ffc9caa4) | Radiant | El Segundo, CA (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:38 AM | [Reliability Engineer](https://jobs.smartrecruiters.com/AveryDennison/744000163740399-reliability-engineer) | Avery Dennison | Peachtree City, GA, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| date only | [Senior Forward Deployed Engineer, Sr Forward Deployment Engineering](https://www.amazon.jobs/en/jobs/10609077/senior-forward-deployed-engineer-sr-forward-deployment-engineering) | Amazon Web Services, Inc. | New York, New York, USA | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Cloud Network Engineer](https://spacedynamicslaboratory.applytojob.com/apply/EXfmjnIIX6/Senior-Cloud-Network-Engineer) | Space Dynamics Laboratory | Colorado Springs, CO +2 more | 45 | rules: 8+ yrs exp; senior title; needs: security clearance |
 | date only | [Production Engineer Job](https://jobs.arkema.com/job/Courtland-%28Franklin%29-Production-Engineer-Job-VA/1460818933/) | Arkema Global | Courtland (Franklin), VA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Storage Platform Engineer](https://nvidia.eightfold.ai/careers/job/893397640607) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
