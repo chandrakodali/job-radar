@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**264 jobs**, newest first. Updated Wed Dec 2, 2:39 AM CST from 15,481 company job boards and other sources.
+**263 jobs**, newest first. Updated Wed Dec 2, 3:23 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (17)](#thursday-nov-26-17) · [Wed 25 (53)](#wednesday-nov-25-53)
+Coverage check: of 5,485 matching jobs that job sites and feeds listed this week, 690 (12%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [Mon 30 (60)](#monday-nov-30-60) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (17)](#saturday-nov-28-17) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (17)](#thursday-nov-26-17) · [Wed 25 (52)](#wednesday-nov-25-52)
 
 ## Wednesday, Dec 2 (1)
 
@@ -254,7 +256,7 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 3:23 AM | [Technical Business Analyst I - Alternative Investments Operations](https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman) | Neuberger Berman | New York (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Nov 25 (53)
+## Wednesday, Nov 25 (52)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -310,9 +312,8 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 3:27 AM | [Seasonal Fulfillment and Receiving Support Associate, Scottsdale Fash…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827841) | Macy's | Scottsdale, AZ, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Mission Viejo](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827808) | Macy's | Mission Viejo, CA, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Moreno Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_827807) | Macy's | Moreno Valley, CA, United States | 75 | entry-level title |
-| 2:47 AM | [Bilingual Spanish Customer Support Specialist](https://jobs.smartrecruiters.com/Experian/744000163628584-bilingual-spanish-customer-support-specialist) | Experian | Van Buren, AR, United States (remote) | 72 | 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1245)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1246)
 
 <details><summary>Show</summary>
 
@@ -321,6 +322,8 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 12:13 AM | [IT Business Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=9201652481257_394&lang=en_US) | 86242Cb5 2Fdf 4468 B205 D8Aef… | NC; *Trillium office based location as … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Data Center Engineering Operations Water Tech](https://www.amazon.jobs/en/jobs/10618512/data-center-engineering-operations-water-tech) | Amazon Data Services, Inc. | Umatilla, Oregon, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Electronics Test Engineer](https://intellisensesystemsinc.applytojob.com/apply/q3cPTq4Cip/Electronics-Test-Engineer) | Intellisense Systems Inc | Torrance, CA | 75 | rules: 2+ yrs exp; needs: require U.S. Citizenship |
+| date only | [Software Engineer, Networking](https://nvidia.eightfold.ai/careers/job/893399060502) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Reference Data Services Intermediate Analyst - Officer](https://citi.eightfold.ai/careers/job/859039314369) | Citi | SG (hybrid) | 75 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 3:12 AM | [Service Desk Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703288) | Kelli's | Coppell, TX, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:17 AM | [Client Support Specialist](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13393) | Cooper Companies | Tucson, AZ, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:03 AM | [ServiceNow Scrum Master with SAFe 6.0 & Azure DevOps  Remote (San Fra…](https://jobs.lever.co/jobgether/2231412e-37fb-4ba5-a644-d170807c365e) | Jobgether | San Francisco Bay Area +3 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -716,7 +719,5 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (73)](#tuesday-dec-1-73) · [
 | 5:23 PM (seen) | [5G Field Integration & Security Engineer](https://jobs.jobvite.com/actionet/job/oOT9Bfwb) | ActioNet |  | 30 | rules: 8+ yrs exp; needs: SECRET clearance |
 | 5:23 PM (seen) | [5G Field Integration & Security Engineer](https://jobs.jobvite.com/actionet-review/job/oOT9Bfwb) | Actionet Review |  | 30 | rules: 8+ yrs exp; needs: SECRET clearance |
 | 5:20 PM | [Cloud Software Engineeer, XFRA](https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371) | Span | San Francisco | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 5:14 PM | [AI Research Scientist (Evaluation)](https://jobs.ashbyhq.com/pangramlabs/7294a288-cf7f-417c-ab4e-51a156e7d67f) | Pangram Labs | Brooklyn (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 5:01 PM | [Application Support Specialist - AECOM Hunt (Remote)](https://jobs.smartrecruiters.com/AECOM2/744000164411190-application-support-specialist-aecom-hunt-remote-) | AECOM | Phoenix, AZ, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
