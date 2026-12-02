@@ -1,25 +1,29 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Wed Dec 2, 8:20 AM CST from 15,481 company job boards and other sources.
+**56 jobs**, newest first. Updated Wed Dec 2, 8:59 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9)
+Coverage check: of 4,410 matching jobs that job sites and feeds listed this week, 2,468 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (2)
+Jump to: [Wed 2 (3)](#wednesday-dec-2-3) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9)
+
+## Wednesday, Dec 2 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer II, AWS Compliance & Security Assurance…](https://www.amazon.jobs/en/jobs/10618513/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
+| date only | [Software Development Engineer II, FAE](https://www.amazon.jobs/en/jobs/10618911/software-development-engineer-ii-fae) | Amazon.com Services LLC | Bellevue, Washington, USA | 40 | 3+ yrs exp; requires Java |
 | 12:57 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144411) | IBM | Dallas, United States +7 more (hybrid) | 50 | repost |
 
-## Tuesday, Dec 1 (18)
+## Tuesday, Dec 1 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:22 PM | [Sr. Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=64b85cdf-e793-428c-847d-3c083156603d&ccId=1593362092_8566&jobId=9201496631650_55&lang=en_US) | 64B85Cdf E793 428C 847D 3C083… |  | 50 | 3+ yrs exp; senior title; E-Verify; requires Java |
+| 11:00 PM | [Associate Software Engineer](https://careers-cotiviti.icims.com/jobs/20757/associate-software-engineer/job) | Cotiviti | Remote, United States | 70 | entry-level title; 0-2 yrs exp; requires Java |
 | 4:26 PM | [Senior Software Engineer, Backend Java/Kotlin - REMOTE](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4529819009) | Fanatics | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 3:58 PM | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | IMC Trading | Chicago, United States | 50 | requires Java |
 | 3:02 PM | [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; senior title; E-Verify; requires Java |
@@ -102,12 +106,13 @@ Jump to: [Wed 2 (2)](#wednesday-dec-2-2) · [Tue 1 (18)](#tuesday-dec-1-18) · [
 | date only | [Software Development Engineer II](https://careers.cargurus.com/us/en/job/CABCARUS8417873EXTERNALENUS) | CarGurus | Boston, Massachusetts, United States | 55 | 2+ yrs exp; requires Java |
 | date only | [Full Stack Developer](https://citi.eightfold.ai/careers/job/859039175584) | Citi | Irving, TX, US (hybrid) | 43 | 4+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (72)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:44 AM | [Senior Software Engineering](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25308) | Pearson | United States (remote) | 27 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 5:11 AM | [Java Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179481-java-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 4:33 AM | [Java Developer](https://jobs.lever.co/jobgether/9e4ec84f-bbd7-4a65-8d60-8ccefa3587ac) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; needs: security clearance |
 | 5:28 PM | [Full Stack Software Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&ccId=19000101_000001&jobId=742084417_544&lang=en_US) | 1E214623 C126 4Ee7 A61F D4025… | Remote, US | 35 | rules: 5+ yrs exp; E-Verify; requires Java; needs: security clearance |
