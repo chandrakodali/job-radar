@@ -1,17 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**40 jobs**, newest first. Updated Wed Dec 2, 12:25 PM CST from 15,481 company job boards and other sources.
+**42 jobs**, newest first. Updated Wed Dec 2, 1:01 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-8 repeat listings (same company and title in another place or on another source) are merged into one row.
+9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (4)](#wednesday-nov-25-4)
+Coverage check: of 530 matching jobs that job sites and feeds listed this week, 184 (34%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (6)
+Jump to: [Wed 2 (8)](#wednesday-dec-2-8) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (4)](#wednesday-nov-25-4)
+
+## Wednesday, Dec 2 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp; network work in the text |
+| 12:08 PM | [Infrastructure Engineer - IT Operations](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118410) | INTEGRIS Health | OK, United States (onsite) | 50 | 4+ yrs exp; network work in the text |
 | 12:02 PM (seen) | [Network Administrator](https://jobs.jobvite.com/jbs/job/oMpUAfwp) | JBS Foods | Carrollton, Georgia | 45 | 3+ yrs exp |
 | 11:03 AM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4733355006?gh_jid=4733355006) | Accenture | Reston, VA | 50 | 4+ yrs exp; no future H-1B sponsorship |
 | date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/122) | Michiganbroadbandservices | Marquette, Michigan +1 more | 75 | 2+ yrs exp |
@@ -83,12 +87,13 @@ Jump to: [Wed 2 (6)](#wednesday-dec-2-6) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mo
 | 1:51 PM | [IT Network Technical Planning and Engineering Specialist](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73960) | Ford Motor Company | United States (remote) | 47 | network work in the text |
 | 1:47 PM | [Network Operations Center (NOC) Engineer I](https://job-boards.greenhouse.io/trace3/jobs/8417899) | Trace3 | Louisville, KY | 70 | entry-level title; 1+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (74)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (75)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:14 PM | [Senior Network Security & Automation Engineer (L 3)](https://job-boards.greenhouse.io/rocketems/jobs/4530960009) | Rocket EMS | San Jose,CA | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: ITAR |
 | 11:01 AM (seen) | [Network Automation Engineer - AI / NetDevOps & Hybrid Infrastructure](https://jobs.jobvite.com/nutanix/job/ojw8Afwh) | Nutanix |  | 25 | rules: 8+ yrs exp; location unclear; asks for 8+ years of experience |
 | date only | [Network Engineer](https://setofx.applytojob.com/apply/IlL7qe4jbH/Network-Engineer) | Set of X | Ft Meade; Hanover, MD | 45 | rules: 12+ yrs exp; needs: TS/SCI clearance |
 | 9:29 AM | [Senior Network Administrator (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201199008) | Data Systems Analysts | Radford, VA | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
