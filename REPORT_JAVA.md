@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Tue Dec 1, 11:17 PM CST from 15,481 company job boards and other sources.
+**54 jobs**, newest first. Updated Tue Dec 1, 11:49 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-38 repeat listings (same company and title in another place or on another source) are merged into one row.
+39 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,163 matching jobs that job sites and feeds listed this week, 2,377 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9)
 
@@ -18,8 +20,8 @@ Jump to: [Wed 2 (1)](#wednesday-dec-2-1) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:49 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144185) | IBM | No City, United States +6 more (hybrid) | 50 | repost |
 | 11:22 PM | [Sr. Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=64b85cdf-e793-428c-847d-3c083156603d&ccId=1593362092_8566&jobId=9201496631650_55&lang=en_US) | 64B85Cdf E793 428C 847D 3C083… |  | 50 | 3+ yrs exp; senior title; E-Verify; requires Java |
-| 6:01 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144400) | IBM | Austin, United States +6 more (hybrid) | 50 | repost |
 | 4:26 PM | [Senior Software Engineer, Backend Java/Kotlin - REMOTE](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4529819009) | Fanatics | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 3:58 PM | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | IMC Trading | Chicago, United States | 50 | requires Java |
 | 3:02 PM | [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; senior title; E-Verify; requires Java |
