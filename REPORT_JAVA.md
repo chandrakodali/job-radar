@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Wed Dec 2, 10:16 AM CST from 15,481 company job boards and other sources.
+**57 jobs**, newest first. Updated Wed Dec 2, 10:58 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,473 matching jobs that job sites and feeds listed this week, 2,492 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 2 (4)](#wednesday-dec-2-4) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (9)](#wednesday-nov-25-9)
 
@@ -23,6 +25,7 @@ Jump to: [Wed 2 (4)](#wednesday-dec-2-4) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 |---|---|---|---|---:|---|
 | 11:22 PM | [Sr. Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=64b85cdf-e793-428c-847d-3c083156603d&ccId=1593362092_8566&jobId=9201496631650_55&lang=en_US) | 64B85Cdf E793 428C 847D 3C083… |  | 50 | 3+ yrs exp; senior title; E-Verify; requires Java |
 | 11:00 PM | [Associate Software Engineer](https://careers-cotiviti.icims.com/jobs/20757/associate-software-engineer/job) | Cotiviti | Remote, United States | 70 | entry-level title; 0-2 yrs exp; requires Java |
+| 11:00 PM | [Software Engineer-Compliance Engineering](https://careers-cotiviti.icims.com/jobs/23820/software-engineer-compliance-engineering/job) | Cotiviti | Remote, United States | 60 | 2+ yrs exp; requires Java |
 | 4:26 PM | [Senior Software Engineer, Backend Java/Kotlin - REMOTE](https://job-boards.greenhouse.io/fanaticsfbg/jobs/4529819009) | Fanatics | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 3:58 PM | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | IMC Trading | Chicago, United States | 50 | requires Java |
 | 3:02 PM | [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; senior title; E-Verify; requires Java |
@@ -30,7 +33,6 @@ Jump to: [Wed 2 (4)](#wednesday-dec-2-4) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 | 11:02 AM | [Full Stack Java Developer](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/34212) | Navy Federal | Vienna, VA, United States; Winchester, … (hybrid) | 65 | no future H-1B sponsorship |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031791EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | 3+ yrs exp; requires Java |
 | 10:34 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352220) | Oracle | Seattle, WA, United States | 40 | 4+ yrs exp; senior title; requires Java |
-| 9:36 AM | [Software Engineer III, Metadata Platform](https://job-boards.greenhouse.io/boxinc/jobs/8351020) | Box | Redwood City, CA, United States | 45 | 3+ yrs exp; senior title; requires Java |
 | 9:32 AM | [Senior Software Engineer, Platform](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351318) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 9:31 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351320) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 8:44 AM | [Java Full Stack Engineer - Professional](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/705364) | HEXAWARE | United States | 65 | repost |
@@ -105,12 +107,14 @@ Jump to: [Wed 2 (4)](#wednesday-dec-2-4) · [Tue 1 (19)](#tuesday-dec-1-19) · [
 | date only | [Software Development Engineer II](https://careers.cargurus.com/us/en/job/CABCARUS8417873EXTERNALENUS) | CarGurus | Boston, Massachusetts, United States | 55 | 2+ yrs exp; requires Java |
 | date only | [Full Stack Developer](https://citi.eightfold.ai/careers/job/859039175584) | Citi | Irving, TX, US (hybrid) | 43 | 4+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (75)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:07 AM | [Software Engineer](https://job-boards.greenhouse.io/navapbc/jobs/4529586009) | Navapbc | Remote (remote) | 32 | rules: 5+ yrs exp; E-Verify; requires Java; needs: security clearance |
+| 10:11 AM | [Cloud Engineer / Back End Java Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4721353006?gh_jid=4721353006) | Accenture | Washington, DC | 35 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: Top Secret clea… |
 | 9:40 AM | [Senior Software Development Engineer, Execution Services - Options](https://jobs.ashbyhq.com/drivewealth/8f0b8c9d-8e88-4f12-85dc-7df3621c438a) | DriveWealth | Chicago, IL +1 more (hybrid) | 30 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; require… |
 | 9:25 AM | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full…](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164821119-java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 8:44 AM | [Senior Software Engineering](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25308) | Pearson | United States (remote) | 27 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
