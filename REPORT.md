@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**148 jobs**, newest first. Updated Wed Dec 2, 1:54 AM CST from 15,481 company job boards and other sources.
+**148 jobs**, newest first. Updated Wed Dec 2, 2:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 44 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,035 matching jobs that job sites and feeds listed this week, 1,497 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (39)](#monday-nov-30-39) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9) · [Wed 25 (19)](#wednesday-nov-25-19)
 
@@ -191,12 +193,13 @@ Jump to: [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (39)](#monday-nov-30-39) · 
 | 9:32 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8407666?gh_jid=8407666) | Cloudflare | Hybrid (hybrid) | 60 | no future H-1B sponsorship; priority company |
 | 8:49 AM | [Virtualization Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5197459007) | ALTEN Technology | Cambridge, Massachusetts, United States | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (307)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (308)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:07 AM | [Senior Network Infrastructure Operations & Security Engineer - Remote…](https://jobs.lever.co/jobgether/4a3930a8-e2d1-4daf-9054-46b1c37f50af) | Jobgether | San Francisco Bay Area +1 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:03 AM | [ServiceNow Scrum Master with SAFe 6.0 & Azure DevOps  Remote (San Fra…](https://jobs.lever.co/jobgether/2231412e-37fb-4ba5-a644-d170807c365e) | Jobgether | San Francisco Bay Area +3 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:52 AM | [Network Engineer](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/6975) | Black Box | United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:49 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/syntro/05f0976c-b5bf-476e-8c3f-36d08044918a) | Syntro | San Francisco (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
