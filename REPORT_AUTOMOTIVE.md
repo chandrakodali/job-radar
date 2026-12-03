@@ -1,6 +1,6 @@
 # Auto Radar: latest matches
 
-Watching **15,518 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,573 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Thu Dec 03, 12:23 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
@@ -30,9 +30,9 @@ Last new match: **Thu Dec 03, 12:23 AM EST**. Score is 0–100 and uses no AI: t
 | 42 | [Sr. Staff Electrical Engineer, MCU & Sensors](https://job-boards.greenhouse.io/archer56/jobs/8214216003) | Archer Aviation | San Jose, California, United States | Dec 02 | Functional safety, Embedded software | Inverter/power electronics, Microcontrollers, Debugging har… | 8+ yrs; stretch: senior-level title |
 | 38 | [Staff Firmware Engineer](https://job-boards.greenhouse.io/oura/jobs/4526393009) | Oura | Hybrid - San Francisco, California (hybrid) | Dec 02 |  | RTOS | 7+ yrs; stretch: senior-level title |
 
-## Found in the last 60 days, posted earlier (1953)
+## Found in the last 60 days, posted earlier (1951)
 
-Showing the 400 best of 1953; the rest are in the full history file.
+Showing the 400 best of 1951; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
