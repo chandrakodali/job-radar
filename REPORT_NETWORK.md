@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Thu Dec 3, 4:09 PM CST from 15,481 company job boards and other sources.
+**45 jobs**, newest first. Updated Thu Dec 3, 4:59 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 579 matching jobs that job sites and feeds listed this week, 166 (28%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (5)](#thursday-dec-3-5) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4)
 
@@ -83,12 +85,13 @@ Jump to: [Thu 3 (5)](#thursday-dec-3-5) · [Wed 2 (12)](#wednesday-dec-2-12) · 
 | 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 70 |  |
 | date only | [IT Support & Network Technician](https://ckcs.bamboohr.com/careers/55) | Ckcs | Parker, Colorado | 58 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:59 PM (seen) | [System Administrator - JobID-0358](https://idtus.pinpointhq.com/en/postings/1bd9cf79-891c-4ca5-9475-93a5dddf512d) | Innovative Defense Technologi… | Arlington, VA (onsite) | 35 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
 | 3:03 PM | [Global Network Engineer III](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261233) | GM financial | Arlington, TX, United States (hybrid) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:59 PM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16875468-Network-Engineer-2/) | Unisityllc |  | 25 | rules: 5+ yrs exp; needs: security clearance |
 | 1:24 PM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6278286004) | Two Six Technologies | Arlington, Virginia (onsite) | 40 | rules: 5+ yrs exp; senior title; E-Verify; network work in the text; … |
