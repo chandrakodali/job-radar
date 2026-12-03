@@ -8,17 +8,17 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 985 jobs (53%) | 707 (38%) |
+| Embedded software | 985 jobs (53%) | 708 (38%) |
 | C++ | 852 jobs (45%) | 564 (30%) |
-| Python | 743 jobs (40%) | 461 (25%) |
+| Python | 742 jobs (40%) | 461 (25%) |
 | C | 621 jobs (33%) | 417 (22%) |
-| Controls/algorithms | 609 jobs (32%) | 296 (16%) |
-| CAN/CAN FD | 526 jobs (28%) | 282 (15%) |
+| Controls/algorithms | 608 jobs (32%) | 296 (16%) |
+| CAN/CAN FD | 525 jobs (28%) | 282 (15%) |
 | Functional safety | 488 jobs (26%) | 209 (11%) |
 | Requirements engineering | 424 jobs (23%) | 140 (7%) |
-| MATLAB | 399 jobs (21%) | 224 (12%) |
-| Requirements-based testing | 343 jobs (18%) | 49 (3%) |
-| Simulink | 334 jobs (18%) | 178 (9%) |
+| MATLAB | 398 jobs (21%) | 224 (12%) |
+| Requirements-based testing | 342 jobs (18%) | 49 (3%) |
+| Simulink | 333 jobs (18%) | 178 (9%) |
 | Automotive software | 318 jobs (17%) | 117 (6%) |
 | Git | 306 jobs (16%) | 179 (10%) |
 | Agile/Scrum/Jira | 299 jobs (16%) | 138 (7%) |
@@ -40,7 +40,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| HIL testing | 486 jobs (26%) | 166 (9%) |
+| HIL testing | 485 jobs (26%) | 166 (9%) |
 | Hardware design (FPGA/PCB/analog) | 395 jobs (21%) | 222 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 356 jobs (19%) | 214 (11%) |
 | RTOS | 341 jobs (18%) | 217 (12%) |
