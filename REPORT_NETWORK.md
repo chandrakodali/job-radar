@@ -1,12 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**41 jobs**, newest first. Updated Thu Dec 3, 8:15 AM CST from 15,481 company job boards and other sources.
+**41 jobs**, newest first. Updated Thu Dec 3, 8:59 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-9 repeat listings (same company and title in another place or on another source) are merged into one row.
+10 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1)
+Coverage check: of 549 matching jobs that job sites and feeds listed this week, 156 (28%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1)
+
+## Thursday, Dec 3 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 8:37 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017215396-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
 
 ## Wednesday, Dec 2 (11)
 
@@ -38,7 +46,7 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9) · [
 | 10:31 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 45 | 3+ yrs exp |
 | 9:38 AM | [Associate Systems Engineer](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009) | Custom Computer Specialists | Willmington, Delaware | 60 | entry-level title; network work in the text |
 
-## Monday, Nov 30 (13)
+## Monday, Nov 30 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -53,7 +61,6 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9) · [
 | 1:26 PM | [Network Engineer](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20012) | ACI Worldwide | Omaha, NE, United States (hybrid) | 75 | 2+ yrs exp; no future H-1B sponsorship |
 | 11:16 AM | [IT Lab Systems Administrator](https://jobs.gem.com/helix/am9icG9zdDo8OdNRIc1rMKdkAvH_--gK) | Helix | San Diego, CA (onsite) | 55 | network work in the text |
 | 10:46 AM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349804) | Oracle | Reston, VA, United States; Seattle, WA,… | 50 | senior title, years not stated |
-| 8:30 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017126346-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
 | 1:00 AM | [Network Support Tier 2 Level 1](https://jobs.dayforcehcm.com/en-US/sonifi/CANDIDATEPORTAL/jobs/5928) | Sonifi | Sioux Falls, SD, US | 65 | entry-level title; E-Verify; network work in the text |
 
 ## Sunday, Nov 29 (3)
@@ -79,14 +86,16 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9) · [
 |---|---|---|---|---:|---|
 | 2:28 PM | [Network Administrator (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017109296-network-administrator-korean-bilingual-) | SBTGlobalInc | Irvine, CA, United States | 53 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (81)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:18 AM | [Senior .NET Engineer](https://jobs.lever.co/jobgether/f1761f1e-3998-47ba-a3f2-04a617ac91e2) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:58 AM | [Senior Infrastructure Engineer](https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009) | Nimble Robotics | San Francisco, CA | 30 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 60 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
 | 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 45 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
 | 5:28 PM | [Senior Engineer, Backbone Network](https://coreweave.com/careers/job?4733490006&board=coreweave&gh_jid=4733490006) | CoreWeave | Sunnyvale, CA | 40 | rules: 7+ yrs exp; senior title; priority company; network work in th… |
 | 5:19 PM | [Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917242864) | Mtsi Va | Crane, IN, US +1 more (onsite) | 35 | rules: 5+ yrs exp; network work in the text; needs: active secret |
