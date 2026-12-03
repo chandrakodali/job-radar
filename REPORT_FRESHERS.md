@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**276 jobs**, newest first. Updated Thu Dec 3, 4:39 AM CST from 15,481 company job boards and other sources.
+**278 jobs**, newest first. Updated Thu Dec 3, 5:27 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (11)](#thursday-nov-26-11)
+Coverage check: of 5,804 matching jobs that job sites and feeds listed this week, 842 (14%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (3)
+Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (56)](#monday-nov-30-56) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (11)](#thursday-nov-26-11)
+
+## Thursday, Dec 3 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:39 AM | [Operations Consulting Junior Consultant](https://jobs.smartrecruiters.com/prosidianconsulting/744000165004404-operations-consulting-junior-consultant-) | Prosidian Consulting | Atlanta, GA, United States | 80 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 | 3:29 AM | [Seasonal Receiving Support Associate, Part Time - Willow Grove](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829366) | Ebwh Fa Us2 Oraclecloud Com | Willow Grove, PA, United States +3 more | 75 | entry-level title |
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 | 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
@@ -175,7 +178,7 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (55)
+## Monday, Nov 30 (56)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -196,6 +199,7 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | 5:33 PM | [RN - Quality Assurance](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/470688) | Evac Fa Us2 Oraclecloud Com | Spokane, WA, United States (onsite) | 80 | entry level (from the text) |
 | 5:31 PM | [Data Entry and Annotation Specialist](https://jobs.ashbyhq.com/pangramlabs/893cddf5-fab2-471a-accc-255d84341070) | Pangram Labs | Brooklyn (onsite) | 80 | entry-level title |
 | 5:14 PM | [IT Technician](https://jobs.ashbyhq.com/TerraFirma-Inc/c53908c0-bf1e-46f4-bf16-472d32fae684) | TerraFirma Inc | Robot Ranch (Austin, TX) (onsite) | 80 | 1+ yrs exp |
+| 4:59 PM | [Temporary Program Support Associate](https://jobs.workable.com/view/jxBM29g81MWKDm3sLp7FST/temporary-program-support-associate-in-los-angeles-at-sola-impact) | SoLa Impact | Los Angeles, California (onsite) | 73 | entry-level title |
 | 4:51 PM | [International Graduate Program – System Application Engineer for AI P…](https://infineon.eightfold.ai/careers/job/563808971774409) | Infineon | San Jose, CA, US (onsite) | 90 | entry-level title; 0-2 yrs exp |
 | 4:42 PM | [Technical Support Associate](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3fd9ccdd-18fd-4994-b2d1-404785913405&ccId=19000101_000001&jobId=9202129638566_41&lang=en_US) | 3Fd9Ccdd 18Fd 4994 B2D1 40478… | Sulphur Springs, TX | 75 | entry-level title |
 | 3:35 PM | [People Data Analyst](https://job-boards.greenhouse.io/braze/jobs/8400152) | Braze | New York City +1 more | 75 | entry level (from the text) |
@@ -324,7 +328,7 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | date only | [Support Analyst (Entry Level)](https://virtuoso.bamboohr.com/careers/173) | Virtuoso | Albany, Auckland | 63 | entry-level title |
 | date only | [Solutions Engineer](https://enaimco.bamboohr.com/careers/42) | Enaimco | St. John's, Newfoundland and Labrador | 58 | 1+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1426)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1427)
 
 <details><summary>Show</summary>
 
@@ -336,6 +340,7 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | date only | [Programmer Analyst, Expert - GIS Platforms](https://careers.pge.com/job/Oakland-Programmer-Analyst%2C-Expert-GIS-Platforms-CA-94612/1455440400/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Database Administrator (DBA)](https://apply.workable.com/avint/j/F6F33A2261/) | Avint | Fort Meade, Maryland, United States | 45 | rules: 10+ yrs exp; needs: TS/SCI Clearance |
 | date only | [Security and Compliance Engineer](https://ninthwave.bamboohr.com/careers/166) | Ninthwave | New York, New York | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 5:32 AM | [Data Analytics & Automation Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211256-data-analytics-automation-analyst) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:58 AM | [Full Stack Engineer](https://jobs.lever.co/sonarsource/5341371c-436e-4e0e-8542-458e18ba8a5d) | Sonarsource | Austin, Texas (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:21 AM (seen) | [Software Engineer on Hybrid Cloud DataStore](https://jobs.jobvite.com/nutanix/job/o6G9Bfwg) | Nutanix |  | 25 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 2:06 AM | [Mid Exploitation Specialist / Data Scientist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706818) | Accora | Springfield, VA, United States | 50 | rules: 9+ yrs exp; E-Verify; needs: Security Clearance |
@@ -729,6 +734,5 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | 5:53 PM | [Data Infra Engineer, New Grad](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) | NewsBreak | Mountain View, California, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 5:49 PM | [Application Developer – Atlassian](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154689) | Uber | San Francisco, CA, United States; Sunny… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:40 PM | [Quality Assurance Specialist](https://boards.greenhouse.io/sanmar/jobs/5313791007?gh_jid=5313791007) | SanMar | Remote (remote) | 57 | rules: 4+ yrs exp; location unclear; E-Verify; asks for 4+ years of e… |
-| 5:39 PM | [Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&ccId=19000101_000001&jobId=742004712_473&lang=en_US) | 1E214623 C126 4Ee7 A61F D4025… | Arlington, VA | 65 | rules: 3+ yrs exp; E-Verify; needs: Public Trust Clearance |
 
 </details>
