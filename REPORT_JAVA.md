@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**58 jobs**, newest first. Updated Thu Dec 3, 2:43 AM CST from 15,481 company job boards and other sources.
+**58 jobs**, newest first. Updated Thu Dec 3, 3:29 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-41 repeat listings (same company and title in another place or on another source) are merged into one row.
+40 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,380 matching jobs that job sites and feeds listed this week, 2,293 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
 
@@ -31,7 +33,7 @@ Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (13)](#wednesday-dec-2-13) · 
 | date only | [Backend Full Stack Developer (Java/Angular/React)](https://citi.eightfold.ai/careers/job/859038851584) | Citi | Seef, Capital Governorate, BH (hybrid) | 65 | location unclear |
 | date only | [Digital Software Engineer Intermediate Analyst Officer](https://citi.eightfold.ai/careers/job/859039178228) | Citi | Irving, TX, US (hybrid) | 58 | 2+ yrs exp; requires Java |
 | 9:18 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/kayak/fd8e3038-dde9-40ed-9dba-6b3b49ecb7d3) | KAYAK | Concord Office (hybrid) | 45 | senior title, years not stated; requires Java |
-| 12:57 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144411) | IBM | Dallas, United States +7 more (hybrid) | 50 | repost |
+| 12:57 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144411) | IBM | Dallas, United States +6 more (hybrid) | 50 | repost |
 
 ## Tuesday, Dec 1 (19)
 
