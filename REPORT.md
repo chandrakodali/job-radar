@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**160 jobs**, newest first. Updated Wed Dec 2, 5:53 PM CST from 15,481 company job boards and other sources.
+**161 jobs**, newest first. Updated Wed Dec 2, 6:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (32)](#wednesday-dec-2-32) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9)
+Coverage check: of 2,952 matching jobs that job sites and feeds listed this week, 1,309 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (32)
+Jump to: [Wed 2 (33)](#wednesday-dec-2-33) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9)
+
+## Wednesday, Dec 2 (33)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp |
+| 5:45 PM | [Senior Backend Software Engineer, Platform Engineering](https://jobs.apple.com/en-us/details/200697575/senior-backend-software-engineer-platform-engineering) | Apple | United States of America | 55 | senior title, years not stated |
 | 5:07 PM (seen) | [IT Operations Engineer -  Mt Laurel NJ Area  PR.](https://bluemantis.pinpointhq.com/en/postings/53371cf8-1369-4555-b870-8e1f09a84a90) | Bluemantis | Onsite (onsite) | 40 |  |
 | 4:56 PM | [Software Engineer, MetalDev Infrastructure](https://coreweave.com/careers/job?4732095006&board=coreweave&gh_jid=4732095006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | 85 | 2+ yrs exp; priority company |
 | date only | [Cloud Engineer - Remote - US](https://apply.workable.com/valsoft-corp/j/F3FC8F736A/) | Valsoft Corporation | United States +1 more (remote) | 57 | 3+ yrs exp |
@@ -203,13 +206,15 @@ Jump to: [Wed 2 (32)](#wednesday-dec-2-32) · [Tue 1 (49)](#tuesday-dec-1-49) ·
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (361)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (363)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:01 PM | [Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4505898) | CloudHQ LLC | Ashburn, VA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:47 PM | [Senior Site Reliability Engineer](https://job-boards.greenhouse.io/pingidentity/jobs/8950766002) | Ping Identity | USA - Remote (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
+| 5:41 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/hadrian-automation/e8c6948b-7047-4aa2-95bd-268b08bf3626) | Hadrian | Los Angeles, CA; San Francisco Bay Area… (onsite) | 50 | rules: 8+ yrs exp; needs: must be a U.S. citizen |
 | 5:34 PM | [Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4461015) | Systech Federal | Chantilly, VA, United States | 65 | rules: needs: active TS/SCI |
 | 5:19 PM | [Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917242864) | Mtsi Va | Crane, IN, US +2 more (onsite) | 35 | rules: 5+ yrs exp; needs: active secret |
 | 5:18 PM | [Senior Data Platform Engineer, Enterprise Data](https://jobs.ashbyhq.com/radiant-industries/2223509e-53a4-4253-b0b1-ffe9ddb25f36) | Radiant | El Segundo, CA (onsite) | 50 | rules: 5+ yrs exp; senior title; needs: ITAR |
