@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Thu Dec 3, 1:15 PM CST from 15,481 company job boards and other sources.
+**45 jobs**, newest first. Updated Thu Dec 3, 2:00 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 10 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1)
+Coverage check: of 567 matching jobs that job sites and feeds listed this week, 161 (28%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (3)
+Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1)
+
+## Thursday, Dec 3 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:51 PM | [Data Center Engineer](https://iex.io/careers/apply?gh_jid=8439434) | Iex | Secaucus, NJ | 60 | 1+ yrs exp; network work in the text |
 | date only | [Network Infrastructure Engineer](https://applied.bamboohr.com/careers/533) | Applied | Woking, Surrey | 60 | location unclear |
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; network work in the text |
 | 8:37 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017215396-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
@@ -87,12 +90,13 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (12)](#wednesday-dec-2-12) · 
 |---|---|---|---|---:|---|
 | 2:28 PM | [Network Administrator (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017109296-network-administrator-korean-bilingual-) | SBTGlobalInc | Irvine, CA, United States | 53 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (87)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (88)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:24 PM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6278286004) | Two Six Technologies | Arlington, Virginia (onsite) | 40 | rules: 5+ yrs exp; senior title; E-Verify; network work in the text; … |
 | 12:20 PM | [Networking Engineer](https://job-boards.greenhouse.io/alarmcom/jobs/8916836002) | Alarm.com | Tysons, Virginia | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:55 AM | [Network Administrator - Senior (SMDC)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5500402008) | Data Systems Analysts | Colorado Springs, CO | 60 | rules: senior title, years not stated; E-Verify; needs: security clea… |
 | 10:16 AM | [Network Engineer Senior Level](https://job-boards.greenhouse.io/eleviassociates/jobs/8223373003) | Eleviassociates | Fort Meade, MD | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
