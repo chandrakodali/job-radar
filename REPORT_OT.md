@@ -1,10 +1,19 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**10 jobs**, newest first. Updated Thu Dec 3, 8:48 AM CST from 15,481 company job boards and other sources.
+**12 jobs**, newest first. Updated Thu Dec 3, 10:31 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (2)](#sunday-nov-29-2)
+Coverage check: of 1,050 matching jobs that job sites and feeds listed this week, 263 (25%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (2)](#sunday-nov-29-2)
+
+## Thursday, Dec 3 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 10:18 AM | [Appeals Specialist II - RN/PT/OT/SLP (Litigation Team)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172550) | Community Health Systems | United States | 55 | 3+ yrs exp |
+| 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; OT network work in the text |
 
 ## Tuesday, Dec 1 (4)
 
@@ -31,12 +40,13 @@ Jump to: [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun
 | 7:47 PM | [Senior Consultant - ICS/OT Cybersecurity](https://job-boards.greenhouse.io/dragos/jobs/5490136008) | Dragos | United States | 60 | 4+ yrs exp; senior title |
 | 4:56 PM (seen) | [Operational Technology Implementation Specialist](https://jerseypost.pinpointhq.com/en/postings/429f6dab-e9e0-40ab-b20d-6a75cc9f4bb9) | Jerseypost | St Saviour, Jersey (onsite) | 50 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (10)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (11)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:56 AM | [Senior Engineer, Operational Technology](https://eaton.eightfold.ai/careers/job/687240154930) | Eaton | Charlotte, NC, US; Beachwood, OH, US; J… (onsite) | 50 | rules: 5+ yrs exp; senior title; needs: must be a U.S. person |
 | 4:01 PM | [Network Security Engineer, Operational Technology](https://coreweave.com/careers/job?4733366006&board=coreweave&gh_jid=4733366006) | CoreWeave | New York, NY | 55 | rules: 5+ yrs exp; priority company; asks for 5+ years of experience |
 | 2:02 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6278401004?gh_jid=6278401004) | Redwood Materials | San Francisco, California, United States | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 | date only | [Associate Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075667910) | Ngc | El Segundo, CA, US (onsite) | 75 | rules: entry-level title; 4+ yrs exp; needs: security clearance |
