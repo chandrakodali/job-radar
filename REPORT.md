@@ -1,19 +1,24 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**173 jobs**, newest first. Updated Thu Dec 3, 4:54 AM CST from 15,481 company job boards and other sources.
+**176 jobs**, newest first. Updated Thu Dec 3, 5:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
+Coverage check: of 3,150 matching jobs that job sites and feeds listed this week, 1,367 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (3)
+Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
+
+## Thursday, Dec 3 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Infrastructure Security Engineer](https://windcave.bamboohr.com/careers/177) | Windcave | New York, New York +1 more | 65 |  |
 | 4:07 AM (seen) | [SMPO Delivery Consultant (DevOps / SCM Modernization)](https://careers.ibm.com/careers/JobDetail?jobId=147668) | IBM | Detroit, United States (hybrid) | 50 |  |
+| 2:20 AM | [Platform Engineer](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
+| 2:20 AM | [SRE](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
+| 2:20 AM | [DevOps Engineer](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
 | 12:03 AM | [Enterprise Platform Engineer, EMEA](https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea) | Abnormal | Remote, US (Anywhere in the World) (remote) | 62 |  |
 
 ## Wednesday, Dec 2 (43)
