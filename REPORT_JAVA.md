@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Thu Dec 3, 4:43 PM CST from 15,481 company job boards and other sources.
+**70 jobs**, newest first. Updated Thu Dec 3, 5:31 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 41 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (14)](#wednesday-dec-2-14) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+Coverage check: of 4,848 matching jobs that job sites and feeds listed this week, 2,514 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (15)
+Jump to: [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (14)](#wednesday-dec-2-14) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+
+## Thursday, Dec 3 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:28 PM | [Software Engineer Web Java Pr](https://softtek.eightfold.ai/careers/job/893399088405) | Softtek | MX (onsite) | 65 | location unclear |
 | 4:03 PM | [Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806526) | JP Morgan Chase | Plano, TX, United States; Columbus, OH,… | 45 | 3+ yrs exp; senior title; requires Java |
 | 3:54 PM | [Software Engineer, Data Platform](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) | Sofi | Seattle, Washington | 60 | 0-2 yrs exp; requires Java |
 | 3:19 PM | [Senior Software Engineer - Simulation Data Platform](https://jobs.lever.co/zoox/17553007-7510-462d-b51f-be00606f7265) | Zoox | Foster City, CA (hybrid) | 45 | senior title, years not stated; requires Java |
