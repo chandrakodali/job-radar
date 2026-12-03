@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**41 jobs**, newest first. Updated Thu Dec 3, 6:15 AM CST from 15,481 company job boards and other sources.
+**41 jobs**, newest first. Updated Thu Dec 3, 6:59 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 532 matching jobs that job sites and feeds listed this week, 151 (28%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4) · [Thu 26 (1)](#thursday-nov-26-1)
 
@@ -79,12 +81,13 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9) · [
 |---|---|---|---|---:|---|
 | 2:28 PM | [Network Administrator (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017109296-network-administrator-korean-bilingual-) | SBTGlobalInc | Irvine, CA, United States | 53 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:58 AM | [Senior Infrastructure Engineer](https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009) | Nimble Robotics | San Francisco, CA | 30 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 45 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
 | 5:28 PM | [Senior Engineer, Backbone Network](https://coreweave.com/careers/job?4733490006&board=coreweave&gh_jid=4733490006) | CoreWeave | Sunnyvale, CA | 40 | rules: 7+ yrs exp; senior title; priority company; network work in th… |
