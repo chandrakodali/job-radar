@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**168 jobs**, newest first. Updated Wed Dec 2, 8:23 PM CST from 15,481 company job boards and other sources.
+**169 jobs**, newest first. Updated Wed Dec 2, 8:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (40)](#wednesday-dec-2-40) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9)
+Coverage check: of 2,988 matching jobs that job sites and feeds listed this week, 1,316 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (40)
+Jump to: [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9)
+
+## Wednesday, Dec 2 (41)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:17 PM | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200697616/embedded-software-infrastructure-engineer) | Apple | United States of America | 65 |  |
 | 7:07 PM (seen) | [Azure API Developer](https://ats.rippling.com/mission-underwriting-services/jobs/547deb0d-4216-409e-8e68-2fd726aeecec) | Mission Underwriting Services | Remote (United States) (remote) | 47 |  |
 | 7:03 PM | [Senior Security Engineer, AI and Cloud](https://jobs.ashbyhq.com/simspace-corporation/5daa568c-fc30-4665-890d-1ed5c87e9d44) | Simspace Corporation | Remote - U.S. (remote) | 52 | senior title, years not stated |
 | 7:01 PM | [1214 - AWS Java Developer](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) | Gofasti | Remote (remote) | 52 | 3+ yrs exp; location unclear |
