@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**176 jobs**, newest first. Updated Thu Dec 3, 5:53 AM CST from 15,481 company job boards and other sources.
+**176 jobs**, newest first. Updated Thu Dec 3, 6:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,157 matching jobs that job sites and feeds listed this week, 1,370 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
 
@@ -224,7 +226,7 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/4EE5E20CFC/) | Raydar | San Francisco, California, United States | 75 | 1+ yrs exp; repost |
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (371)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (372)
 
 <details><summary>Show</summary>
 
@@ -234,6 +236,7 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | date only | [Software Development Engineer, Network Observability, Leo Networking …](https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Amazon Leo - Network Observability](https://www.amazon.jobs/en/jobs/10619593/senior-software-engineer-amazon-leo-network-observability) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [IC Package Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399076138) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 6:43 AM | [Site Reliability Engineer - SWE](https://jobs.lever.co/jobgether/c8f36859-6431-44ba-9ba7-7f8f07e4bebd) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 27 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:06 AM | [Data Science Operations / MLOps Engineer](https://jobs.lever.co/jobgether/2c6d010c-8c06-47ab-8e84-d97685e37e6f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:58 PM | [Senior Site Reliability Engineer](https://jobs.lever.co/jobgether/d7ef3b60-e23e-4147-b4e3-6e2d3fa5e349) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; needs: U.S. citizenship is required |
