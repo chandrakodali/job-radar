@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **15,573 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,518 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Thu Dec 03, 12:23 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Thu Dec 03, 03:24 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (21)
 
@@ -30,9 +30,9 @@ Last new match: **Thu Dec 03, 12:23 AM EST**. Score is 0–100 and uses no AI: t
 | 42 | [Sr. Staff Electrical Engineer, MCU & Sensors](https://job-boards.greenhouse.io/archer56/jobs/8214216003) | Archer Aviation | San Jose, California, United States | Dec 02 | Functional safety, Embedded software | Inverter/power electronics, Microcontrollers, Debugging har… | 8+ yrs; stretch: senior-level title |
 | 38 | [Staff Firmware Engineer](https://job-boards.greenhouse.io/oura/jobs/4526393009) | Oura | Hybrid - San Francisco, California (hybrid) | Dec 02 |  | RTOS | 7+ yrs; stretch: senior-level title |
 
-## Found in the last 60 days, posted earlier (1951)
+## Found in the last 60 days, posted earlier (1952)
 
-Showing the 400 best of 1951; the rest are in the full history file.
+Showing the 400 best of 1952; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -299,7 +299,7 @@ Showing the 400 best of 1951; the rest are in the full history file.
 | 76 | [Embedded Systems Software Engineer](https://jobs.ashbyhq.com/REGENT/5cad0e4a-c190-4021-8c86-efd7e31d3740) | REGENT | North Kingstown, Rhode Island, USA | Sep 15 | MATLAB, SIL testing, CAN/CAN FD, Embedded software, C++, Simulink, ISO 26262, Functional … | Device drivers/BSP, Hardware design (FPGA/PCB/analog), Moto… | open 78 days |
 | 76 | [ADAS Test Engineer](https://careers.honda.com/us/en/job/AHMAHMUS12684EXTERNALENUS) | Honda | 21001 State Route 739, Raymond, Ohio, U… | Sep 16 | ISO 26262, ADAS, Functional safety, MATLAB, Requirements engineering, CAN/CAN FD, C++, Co… | – | open 77 days |
 | 76 | [Electric Drives Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP122882EXTERNALENGLOBAL) | Quest Global | Erie, Pennsylvania, United States | Sep 18 | Simulink, Model-based design, MATLAB, Requirements engineering, Stateflow, Embedded Coder… | HIL testing, Motor control, Inverter/power electronics | 3+ yrs; open 75 days |
-| 76 | [Senior Embedded Firmware Engineer - Battery Software](https://lucidmotors.com/careers/search/5215459007?gh_jid=5215459007) | Lucid Motors | Newark, CA | Sep 19 | Functional safety, Embedded software, Simulink, AUTOSAR Classic, Controls/algorithms, MAT… | Hardware design (FPGA/PCB/analog), Multicore/concurrency | 5+ yrs; open 74 days |
+| 76 | [Senior Embedded Firmware Engineer - Battery Software](https://lucidmotors.com/careers/search/5215459007?gh_jid=5215459007) | Lucid Motors | Newark, CA | Sep 19 | Functional safety, Embedded software, Simulink, AUTOSAR Classic, Controls/algorithms, MAT… | Hardware design (FPGA/PCB/analog), Multicore/concurrency | 5+ yrs; open 75 days |
 | 76 | [Senior Autonomy Engineer](https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Jefferson-City-Tennessee-United-States/Senior-Autonomy-Engineer_R48992) | Oshkosh | Jefferson City, Tennessee, United States | Sep 20 | Simulink, TargetLink, Model-based design, C, Embedded software, MATLAB, C++, Python | C#/.NET, Multicore/concurrency | 3+ yrs; open 73 days |
 | 76 | [Core MBSE Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71426) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Sep 22 | Model-based design, Simulink, Auto code generation, MATLAB, Jenkins/CI, Simulation and mo… | C#/.NET | 3+ yrs; open 71 days |
 | 76 | [Senior Embedded Software Engineer](https://jobs.smartrecruiters.com/Intuitive/744000152495382-senior-embedded-software-engineer) | Intuitive Surgical | Sunnyvale, CA, United States | Sep 29 | Functional safety, Requirements engineering, C, CAN/CAN FD, Embedded software, C++, Jenki… | Embedded Linux/kernel, Hardware design (FPGA/PCB/analog), C… | 4+ yrs (MS path); open 64 days |
@@ -437,7 +437,7 @@ Showing the 400 best of 1951; the rest are in the full history file.
 | 73 | [ADAS Warranty Acceleration Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211367007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | ADAS, Functional safety, CAN/CAN FD, Embedded software, ISO 26262, ASPICE, Software integ… | LIN | open 111 days |
 | 73 | [System Safety Engineer, Mining/Industrial](https://jobs.ashbyhq.com/applied/12fc5adf-1827-45d4-83d9-3856064dd25e) | Applied Intuition | Sunnyvale (onsite) | Aug 14 | ISO 26262, Steer-by-wire, Functional safety, ADAS, V-model, Controls/algorithms, Requirem… | – | 3+ yrs; open 110 days; contract |
 
-## Hidden from alerts: clearance/citizenship or rejected by the AI check (1132 in the last 60 days)
+## Hidden from alerts: clearance/citizenship or rejected by the AI check (1133 in the last 60 days)
 
 Jobs that need a security clearance, US citizenship or ITAR status, jobs asking for 10+ years of experience, jobs whose text names none of the resume's tools, and jobs the AI check of the full description against the resume judged a different kind of job. The reason is in the Notes column. Listed so nothing is dropped silently.
 
