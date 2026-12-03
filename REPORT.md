@@ -1,19 +1,23 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**178 jobs**, newest first. Updated Thu Dec 3, 8:23 AM CST from 15,481 company job boards and other sources.
+**179 jobs**, newest first. Updated Thu Dec 3, 8:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-66 repeat listings (same company and title in another place or on another source) are merged into one row.
+67 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (9)](#thursday-dec-3-9) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
+Coverage check: of 3,191 matching jobs that job sites and feeds listed this week, 1,386 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (9)
+Jump to: [Thu 3 (11)](#thursday-dec-3-11) · [Wed 2 (42)](#wednesday-dec-2-42) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
+
+## Thursday, Dec 3 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Infrastructure Security Engineer](https://windcave.bamboohr.com/careers/177) | Windcave | New York, New York +1 more | 65 |  |
 | date only | [System Engineer - Linux, Shell Scripting, Perl / Python, Java](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125063EXTERNALENGLOBAL) | Quest Global | Waukesha, Wisconsin, United States | 60 | 1+ yrs exp |
+| 8:19 AM | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200697615/embedded-software-infrastructure-engineer) | Apple | United States of America | 65 | repost |
+| 8:15 AM | [DevOps Engineer](https://ericsson.eightfold.ai/careers/job/563121777484571) | Ericsson | Austin, TX, US (hybrid) | 70 |  |
 | 7:11 AM | [Senior Oracle EPM Cloud Developer – Planning (PBCS/EPBCS)](https://job-boards.greenhouse.io/formativgroup/jobs/4531634009) | Formativgroup | Remote/United States - Full Time - Proj… (remote) | 52 | 4+ yrs exp; senior title; no future H-1B sponsorship |
 | 6:50 AM | [Release Engineer](https://jobs.smartrecruiters.com/CieloProjects/744000165030399-release-engineer) | Cieloprojects | New York, NY, United States | 45 | 3+ yrs exp |
 | 4:07 AM (seen) | [SMPO Delivery Consultant (DevOps / SCM Modernization)](https://careers.ibm.com/careers/JobDetail?jobId=147668) | IBM | Detroit, United States (hybrid) | 50 |  |
@@ -22,13 +26,12 @@ Jump to: [Thu 3 (9)](#thursday-dec-3-9) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | 2:20 AM | [DevOps Engineer](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
 | 12:03 AM | [Enterprise Platform Engineer, EMEA](https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea) | Abnormal | Remote, US (Anywhere in the World) (remote) | 62 |  |
 
-## Wednesday, Dec 2 (43)
+## Wednesday, Dec 2 (42)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Site Reliability Engineer SRE](https://careers-mercuryinsurance.icims.com/jobs/8376/site-reliability-engineer-sre/job) | Mercury Insurance | CA, United States | 60 | 4+ yrs exp |
 | 10:40 PM | [Senior ML Infrastructure Engineer - VE Algorithms](https://jobs.apple.com/en-us/details/200697359/senior-ml-infrastructure-engineer-ve-algorithms) | Apple | United States of America | 55 | senior title, years not stated |
-| 8:17 PM | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200697616/embedded-software-infrastructure-engineer) | Apple | United States of America | 65 |  |
 | 7:07 PM (seen) | [Azure API Developer](https://ats.rippling.com/mission-underwriting-services/jobs/547deb0d-4216-409e-8e68-2fd726aeecec) | Mission Underwriting Services | Remote (United States) (remote) | 47 |  |
 | 7:03 PM | [Senior Security Engineer, AI and Cloud](https://jobs.ashbyhq.com/simspace-corporation/5daa568c-fc30-4665-890d-1ed5c87e9d44) | Simspace Corporation | Remote - U.S. (remote) | 52 | senior title, years not stated |
 | 7:01 PM | [1214 - AWS Java Developer](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) | Gofasti | Remote (remote) | 52 | 3+ yrs exp; location unclear |
@@ -226,7 +229,7 @@ Jump to: [Thu 3 (9)](#thursday-dec-3-9) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/4EE5E20CFC/) | Raydar | San Francisco, California, United States | 75 | 1+ yrs exp; repost |
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (373)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (374)
 
 <details><summary>Show</summary>
 
@@ -237,6 +240,8 @@ Jump to: [Thu 3 (9)](#thursday-dec-3-9) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | date only | [Senior Software Engineer, Amazon Leo - Network Observability](https://www.amazon.jobs/en/jobs/10619593/senior-software-engineer-amazon-leo-network-observability) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [IC Package Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399076138) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 8:40 AM | [Senior Mission Owner Cloud Engineer](https://jobs.lever.co/jobgether/ed877be5-4aa6-4f5b-b8fe-805bcee5e88e) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; senior title; needs: security clearance |
+| 8:37 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017215396-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 8:15 AM | [Sr. Microsoft O365 Cloud Engineer](https://jobs.lever.co/jobgether/5f670432-2e5f-492b-8cd3-a7ee64ab256b) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 8:12 AM | [Senior Cloud Automation Engineer](https://jobs.lever.co/jobgether/1f2a7b4c-2850-4827-a934-22edec78207d) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:58 AM | [Senior Infrastructure Engineer](https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009) | Nimble Robotics | San Francisco, CA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:43 AM | [Site Reliability Engineer - SWE](https://jobs.lever.co/jobgether/c8f36859-6431-44ba-9ba7-7f8f07e4bebd) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -495,7 +500,6 @@ Jump to: [Thu 3 (9)](#thursday-dec-3-9) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | 9:52 AM | [Azure DevOps Platform Engineer](https://careers.akima.com/jobs/30435?lang=en-us) | Akima | North Charleston, South Carolina | 60 | rules: 4+ yrs exp; needs: Secret clearance |
 | 9:38 AM | [Senior IT Systems Engineer](https://jobs.lever.co/jobgether/482547c6-9a49-4143-bcd6-18542867ce04) | Jobgether | US (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:27 AM | [M365 & AI Infrastructure Engineer](https://job-boards.greenhouse.io/meriton/jobs/5483134008) | Meriton | Tampa, FL | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 8:30 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017126346-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Enterprise System Administrator I](https://careers-microtechnologies.icims.com/jobs/2150/enterprise-system-administrator-i/job) | MicroTech | Sumter, SC, United States | 55 | rules: entry-level title; 4+ yrs exp; needs: Secret Clearance |
 | 11:00 PM | [DevSecOps Engineer](https://careers-steampunk.icims.com/jobs/9442/devsecops-engineer/job) | Steampunk | McLean, VA, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Public Trust Clearance |
 | 11:00 PM | [Network Engineer](https://careers-dminc.icims.com/jobs/29262/network-engineer/job) | DMI | Newark, NJ, United States | 30 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
