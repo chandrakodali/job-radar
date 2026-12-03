@@ -1,19 +1,22 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**58 jobs**, newest first. Updated Thu Dec 3, 5:47 AM CST from 15,481 company job boards and other sources.
+**59 jobs**, newest first. Updated Thu Dec 3, 6:27 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-41 repeat listings (same company and title in another place or on another source) are merged into one row.
+40 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+Coverage check: of 4,462 matching jobs that job sites and feeds listed this week, 2,335 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (3)
+Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+
+## Thursday, Dec 3 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Developer-Java/3267) | Bravura Avature Net |  | 60 | location unclear |
 | date only | [Senior Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Senior-Developer-Java/3268) | Bravura Avature Net |  | 50 | senior title, years not stated; location unclear |
+| date only | [Full Stack Java Developer - Web](https://coventek.bamboohr.com/careers/714) | Coventek | Taylorsville, Utah | 60 | 4+ yrs exp |
 | 5:09 AM | [Software Engineer III - Java AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813385) | JP Morgan Chase | Columbus, OH, United States +1 more | 60 | 3+ yrs exp; senior title |
 
 ## Wednesday, Dec 2 (13)
