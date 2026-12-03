@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**61 jobs**, newest first. Updated Thu Dec 3, 9:45 AM CST from 15,481 company job boards and other sources.
+**61 jobs**, newest first. Updated Thu Dec 3, 10:27 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 39 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,620 matching jobs that job sites and feeds listed this week, 2,398 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (7)](#sunday-nov-29-7) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
 
@@ -104,12 +106,15 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (13)](#wednesday-dec-2-13) · 
 | 1:44 PM | [Software Engineer, Reporting Platform](https://stripe.com/jobs/search?gh_jid=8421367) | Stripe | New York, NY | 60 | 2+ yrs exp; requires Java |
 | 7:28 AM | [Desarrollador/a Java (Medios de Pago)](https://softtek.eightfold.ai/careers/job/893398928638) | Softtek | Madrid, MD, ES (hybrid) | 63 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:24 PM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205257546885_77&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 8+ yrs exp; senior title; needs: TS/SCI clearance |
+| 3:15 PM | [Senior Software Engineer - Cryptography](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205256829872_104&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; needs: TS/SCI cleara… |
+| 10:05 AM | [Senior Software Engineer](https://careers.empowerpharmacy.com/jobs/?gh_jid=4531679009) | Empowerpharmacy | US Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 7:28 AM | [Senior Software Engineer - Middle Office Technology](https://job-boards.greenhouse.io/worldquant/jobs/4733021006) | WorldQuant | Chicago OR New York OR Old Greenwich | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 1:03 AM | [Sr Software Engineer](https://jobs.lever.co/jobgether/e36890ea-1dc3-4127-b051-094da0329047) | Jobgether | US (remote) | 27 | rules: 8+ yrs exp; senior title; requires Java; needs: Must be a U.S.… |
 | 6:24 PM | [Full Stack Developer](https://job-boards.greenhouse.io/trace3/jobs/8439954) | Trace3 | Colorado Springs, CO | 45 | rules: 4+ yrs exp; requires Java; needs: Secret Clearance |
