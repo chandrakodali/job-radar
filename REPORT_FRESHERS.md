@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**275 jobs**, newest first. Updated Wed Dec 2, 8:40 PM CST from 15,481 company job boards and other sources.
+**276 jobs**, newest first. Updated Wed Dec 2, 9:23 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 111 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (1)](#wednesday-nov-25-1)
+Coverage check: of 5,475 matching jobs that job sites and feeds listed this week, 720 (13%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (1)](#wednesday-nov-25-1)
 
 ## Thursday, Dec 3 (1)
 
@@ -14,7 +16,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · 
 |---|---|---|---|---:|---|
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 
-## Wednesday, Dec 2 (70)
+## Wednesday, Dec 2 (71)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -60,6 +62,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · 
 | date only | [Power GaN TD Integration Engineer (2027 New College Graduate)](https://globalfoundries.eightfold.ai/careers/job/563980770506143) | Globalfoundries | Essex, VT, US (onsite) | 80 | entry-level title |
 | date only | [Data Scientist (Entry Level) - LLMs for Fraud Detection](https://apply.workable.com/datavisor-jobs/j/26662D53C4/) | DataVisor | Mountain View, California, United States | 75 | entry-level title |
 | date only | [Data Scientist, Fraud Analytics](https://apply.workable.com/datavisor-jobs/j/FC5ABB4A50/) | DataVisor | Mountain View, California, United States | 68 | 1+ yrs exp |
+| date only | [Campus C&CA - Associate Application Consultant](https://careers.capgemini.com/job/Bridgewater%2C-NJ-Campus-C&CA-Associate-Application-Consultant-NJ/1462768933/) | Capgemini | Bridgewater, NJ, United States | 68 | entry-level title |
 | 10:57 AM | [Workforce AI Transformation Associate](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5094) | Verisk | Jersey City, NJ, United States (remote) | 72 | entry-level title |
 | 10:55 AM | [Vendor Support Specialist](https://place.com/corporate-careers/4760112005?gh_jid=4760112005) | Place | Remote (remote) | 67 | 1+ yrs exp; location unclear |
 | 10:51 AM | [Software Engineer, Modeling and Simulation](https://job-boards.greenhouse.io/kairospower/jobs/6240950004) | Kairos Power | Alameda, CA or Remote (remote) | 77 | entry level (from the text); E-Verify |
@@ -328,7 +331,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · 
 |---|---|---|---|---:|---|
 | 11:00 PM | [Diagnostic Imaging Technical Specialist (Xray and CT)](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693534) | Inova | Leesburg, VA, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1419)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1421)
 
 <details><summary>Show</summary>
 
@@ -338,6 +341,8 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · 
 | date only | [Software Development Engineer, Network Observability, Leo Networking …](https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Software Development Engineer, Network Operations](https://www.amazon.jobs/en/jobs/10619653/software-development-engineer-network-operations) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Programmer Analyst, Expert - GIS Platforms](https://careers.pge.com/job/Oakland-Programmer-Analyst%2C-Expert-GIS-Platforms-CA-94612/1455440400/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| date only | [Database Administrator (DBA)](https://apply.workable.com/avint/j/F6F33A2261/) | Avint | Fort Meade, Maryland, United States | 45 | rules: 10+ yrs exp; needs: TS/SCI Clearance |
+| date only | [Security and Compliance Engineer](https://ninthwave.bamboohr.com/careers/166) | Ninthwave | New York, New York | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:06 AM | [Mid Exploitation Specialist / Data Scientist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706818) | Accora | Springfield, VA, United States | 50 | rules: 9+ yrs exp; E-Verify; needs: Security Clearance |
 | 12:13 AM | [IT Business Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=9201652481257_394&lang=en_US) | 86242Cb5 2Fdf 4468 B205 D8Aef… | NC; *Trillium office based location as … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:26 PM | [Helpdesk Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706453) | Enchanted Rock Management LLC | Cypress, TX, United States +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -732,7 +737,5 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · 
 | 4:12 PM | [ServiceNow Business Analyst](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498418008) | Lightfeatheriollc | United States | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 4:07 PM | [Validation Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b01b1ef-1960-4219-8f3f-6c0652a81377&ccId=19000101_000001&jobId=9201319606613_102&lang=en_US) | 4B01B1Ef 1960 4219 8F3F 6C065… | Longmont, CO | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:05 PM | [Oracle Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498402008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
-| 4:00 PM | [Infrastructure Support Engineer (Windows & VMware)](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7142) | Black Box | NEWARK, NJ, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 4:00 PM | [Data Scientist, Data Understanding](https://jobs.ashbyhq.com/bedrock-robotics/ea455d95-01ef-4a48-a3ad-1d8b05a93b0b) | Bedrock Robotics | New York, NY; San Francisco, CA (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
