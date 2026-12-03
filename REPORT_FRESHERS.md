@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**276 jobs**, newest first. Updated Wed Dec 2, 9:39 PM CST from 15,481 company job boards and other sources.
+**276 jobs**, newest first. Updated Wed Dec 2, 10:29 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 111 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,580 matching jobs that job sites and feeds listed this week, 728 (13%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (1)](#wednesday-nov-25-1)
 
@@ -329,7 +331,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (71)](#wednesday-dec-2-71) · 
 |---|---|---|---|---:|---|
 | 11:00 PM | [Diagnostic Imaging Technical Specialist (Xray and CT)](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693534) | Inova | Leesburg, VA, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1421)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1419)
 
 <details><summary>Show</summary>
 
@@ -550,6 +552,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (71)](#wednesday-dec-2-71) · 
 | date only | [Systems Engineer, Amazon Leo for Government (ALG), SEIT / MFG](https://www.amazon.jobs/en/jobs/10619620/systems-engineer-amazon-leo-for-government-alg-seit-mfg) | KGS LLC | Northridge, California, USA | 38 | rules: 5+ yrs exp; needs: security clearance |
 | date only | [.NET Developer Full Stack (Angular, Microservices)](https://citi.eightfold.ai/careers/job/859039038672) | Citi | Irving, TX, US; Jacksonville, FL, US; T… (hybrid) | 43 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Digital Software Engineer Intermediate Analyst Officer](https://citi.eightfold.ai/careers/job/859039178228) | Citi | Irving, TX, US (hybrid) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Software Verification Engineer - Networking](https://nvidia.eightfold.ai/careers/job/893399076119) | Nvidia | Westford, MA, US (onsite) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:50 AM | [Helpdesk Engineer](https://job-boards.greenhouse.io/kodiaksolutions/jobs/4504043009) | Kodiaksolutions | Hybrid (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:49 AM | [Cloud Support Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006) | Accenture | Suitland, MD | 80 | rules: 1+ yrs exp; entry level (from the text); no future H-1B sponso… |
 | 10:46 AM | [Autonomous Vehicle Test Engineer supporting Nvidia](https://job-boards.greenhouse.io/sustainabletalent/jobs/4759982005) | Sustainabletalent | United States | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -734,6 +737,5 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (71)](#wednesday-dec-2-71) · 
 | 4:15 PM | [ServiceNow Platform Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498436008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | 4:12 PM | [ServiceNow Business Analyst](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498418008) | Lightfeatheriollc | United States | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 4:07 PM | [Validation Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b01b1ef-1960-4219-8f3f-6c0652a81377&ccId=19000101_000001&jobId=9201319606613_102&lang=en_US) | 4B01B1Ef 1960 4219 8F3F 6C065… | Longmont, CO | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:05 PM | [Oracle Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498402008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 
 </details>
