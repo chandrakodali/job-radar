@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**275 jobs**, newest first. Updated Wed Dec 2, 8:23 PM CST from 15,436 company job boards and other sources.
+**275 jobs**, newest first. Updated Wed Dec 2, 8:40 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 111 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,475 matching jobs that job sites and feeds listed this week, 720 (13%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16) · [Wed 25 (1)](#wednesday-nov-25-1)
 
@@ -330,7 +328,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (70)](#wednesday-dec-2-70) · 
 |---|---|---|---|---:|---|
 | 11:00 PM | [Diagnostic Imaging Technical Specialist (Xray and CT)](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693534) | Inova | Leesburg, VA, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1420)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1419)
 
 <details><summary>Show</summary>
 
