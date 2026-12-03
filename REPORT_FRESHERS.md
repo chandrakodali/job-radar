@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**277 jobs**, newest first. Updated Wed Dec 2, 11:45 PM CST from 15,481 company job boards and other sources.
+**277 jobs**, newest first. Updated Thu Dec 3, 12:24 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-110 repeat listings (same company and title in another place or on another source) are merged into one row.
+109 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (73)](#wednesday-dec-2-73) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (16)](#thursday-nov-26-16)
+Coverage check: of 5,580 matching jobs that job sites and feeds listed this week, 728 (13%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (1)
+Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (73)](#wednesday-dec-2-73) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (15)](#thursday-nov-26-15)
+
+## Thursday, Dec 3 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
+| 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
 ## Wednesday, Dec 2 (73)
 
@@ -90,7 +93,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Chapel Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829056) | Macy's | Colorado Springs, CO, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Altamonte](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829065) | Macy's | Altamonte Springs, FL, United States | 75 | entry-level title |
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
-| 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States +1 more | 75 | entry-level title |
+| 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
 ## Tuesday, Dec 1 (74)
 
@@ -304,7 +307,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
 
-## Thursday, Nov 26 (16)
+## Thursday, Nov 26 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -323,9 +326,8 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Newport Fashion…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828044) | Macy's | Newport Beach, CA, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Roseville Galle…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828037) | Macy's | Roseville, CA, United States | 75 | entry-level title |
 | 3:23 AM | [Technical Business Analyst I - Alternative Investments Operations](https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman) | Neuberger Berman | New York (onsite) | 75 | entry-level title; no future H-1B sponsorship |
-| 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12053) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1423)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1421)
 
 <details><summary>Show</summary>
 
@@ -338,7 +340,11 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | date only | [Database Administrator (DBA)](https://apply.workable.com/avint/j/F6F33A2261/) | Avint | Fort Meade, Maryland, United States | 45 | rules: 10+ yrs exp; needs: TS/SCI Clearance |
 | date only | [Security and Compliance Engineer](https://ninthwave.bamboohr.com/careers/166) | Ninthwave | New York, New York | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:06 AM | [Mid Exploitation Specialist / Data Scientist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706818) | Accora | Springfield, VA, United States | 50 | rules: 9+ yrs exp; E-Verify; needs: Security Clearance |
+| 12:25 AM | [Business Intelligence Developer](https://jobs.lever.co/jobgether/138de245-badf-49c5-bf36-12f4e18bf2b6) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:13 AM | [IT Business Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=9201652481257_394&lang=en_US) | 86242Cb5 2Fdf 4468 B205 D8Aef… | NC; *Trillium office based location as … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 12:12 AM | [Contract NetSuite Integrations Developer](https://jobs.lever.co/jobgether/3cffccff-ac86-4ddb-89b1-d2c93c7a3e6d) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 12:05 AM | [Information Security Analyst I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4448) | City of Oklahoma City | Oklahoma  City, OK, United States (hybrid) | 75 | rules: entry-level title; 4+ yrs exp; asks for 4+ years of experience |
+| 11:54 PM | [Chef Automation Specialist](https://jobs.lever.co/jobgether/1efc5698-7a65-4d5b-89b2-042a767b589e) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 11:36 PM | [Specialized Front-End UI Developer / Accessibility Expert](https://jobs.lever.co/jobgether/1391614a-6401-4c70-a872-b1bcc7a0a733) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [AWA- Infrastructure Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7151) | Black Box | BOWLING GREEN, OH, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 10:47 PM | [Solutions Engineer](https://jobs.dropbox.com/listing/8411560?gh_jid=8411560) | Dropbox | Remote - US: All locations (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
@@ -727,9 +733,5 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | 5:10 PM | [Missile Defense System Architecture Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9e26f425-d064-4c19-9e7b-cc8236837a7c&ccId=19000101_000001&jobId=9200921522812_38&lang=en_US) | 9E26F425 D064 4C19 9E7B Cc823… | Huntsville, AL | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 5:03 PM | [DevSecOps Engineer, Mid](https://job-boards.greenhouse.io/ntconcepts/jobs/6276846004) | Ntconcepts | Chantilly, VA; Vienna, VA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:00 PM | [Network and Computer Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700553) | Accora | Fort Belvoir, VA, United States | 50 | rules: 6+ yrs exp; E-Verify; needs: Security Clearance |
-| 4:44 PM | [Mobile General Skilled Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234598) | BGIS | Burlington, VT, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:38 PM | [Cable and Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700138) | Essintial Enterprise Solution… | Crofton, MD, United States +4 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 4:24 PM | [IT Operations Specialist](https://mtsi-va.eightfold.ai/careers/job/1133917221385) | Mtsi Va | Aberdeen Proving Ground, MD, US (onsite) | 65 | rules: 3+ yrs exp; needs: Secret clearance |
-| 4:19 PM | [AI Business Process Digital Specialist](https://microsoft.eightfold.ai/careers/job/1970393557079311) | Microsoft | US; Dallas, TX, US; Fargo, ND, US; Moun… (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 
 </details>
