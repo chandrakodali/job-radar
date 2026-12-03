@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**277 jobs**, newest first. Updated Thu Dec 3, 12:46 AM CST from 15,481 company job boards and other sources.
+**277 jobs**, newest first. Updated Thu Dec 3, 1:23 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 109 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,580 matching jobs that job sites and feeds listed this week, 728 (13%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (73)](#wednesday-dec-2-73) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (15)](#thursday-nov-26-15)
 
@@ -325,7 +327,7 @@ Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Roseville Galle…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828037) | Macy's | Roseville, CA, United States | 75 | entry-level title |
 | 3:23 AM | [Technical Business Analyst I - Alternative Investments Operations](https://jobs.workable.com/view/d4kJu5AAQM7hzm9cYVwrQH/technical-business-analyst-i---alternative-investments-operations-in-new-york-at-neuberger-berman) | Neuberger Berman | New York (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1421)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1424)
 
 <details><summary>Show</summary>
 
@@ -338,6 +340,10 @@ Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | date only | [Database Administrator (DBA)](https://apply.workable.com/avint/j/F6F33A2261/) | Avint | Fort Meade, Maryland, United States | 45 | rules: 10+ yrs exp; needs: TS/SCI Clearance |
 | date only | [Security and Compliance Engineer](https://ninthwave.bamboohr.com/careers/166) | Ninthwave | New York, New York | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:06 AM | [Mid Exploitation Specialist / Data Scientist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706818) | Accora | Springfield, VA, United States | 50 | rules: 9+ yrs exp; E-Verify; needs: Security Clearance |
+| 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| 1:17 AM | [SDET Contractor](https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6266935004) | PlayStation | United States, San Mateo, CA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 1:06 AM | [Data Science Operations / MLOps Engineer](https://jobs.lever.co/jobgether/2c6d010c-8c06-47ab-8e84-d97685e37e6f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 12:50 AM | [Technical Support Engineer (Inference)](https://jobs.lever.co/jobgether/e518f469-6901-4357-a8b9-20ee3b91fd43) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:25 AM | [Business Intelligence Developer](https://jobs.lever.co/jobgether/138de245-badf-49c5-bf36-12f4e18bf2b6) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:13 AM | [IT Business Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=9201652481257_394&lang=en_US) | 86242Cb5 2Fdf 4468 B205 D8Aef… | NC; *Trillium office based location as … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:12 AM | [Contract NetSuite Integrations Developer](https://jobs.lever.co/jobgether/3cffccff-ac86-4ddb-89b1-d2c93c7a3e6d) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -727,9 +733,5 @@ Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (73)](#wednesday-dec-2-73) · 
 | 5:27 PM | [Ford Racing Motorsports Electronics and Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74333) | Ford Motor Company | Allen Park, MI, United States; Concord,… (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:23 PM (seen) | [Community Support Specialist ERE](https://compasshealthnetwork.pinpointhq.com/en/postings/c1a2e0be-c08f-4605-90a2-83b7a7144990) | Compasshealthnetwork | Wentzville - 1032 Crosswinds Court (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 5:16 PM | [Business Applications Developer (Power Platform)](https://job-boards.greenhouse.io/hermansoncompany/jobs/5498480008) | Hermansoncompany | Remote (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 5:15 PM | [Software Developer (Frontend/ Backend/ Full-Stack)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9e26f425-d064-4c19-9e7b-cc8236837a7c&ccId=19000101_000001&jobId=9200921522808_41&lang=en_US) | 9E26F425 D064 4C19 9E7B Cc823… | Wright-Patterson AFB, OH | 45 | rules: 5+ yrs exp; needs: security clearance |
-| 5:10 PM | [Missile Defense System Architecture Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9e26f425-d064-4c19-9e7b-cc8236837a7c&ccId=19000101_000001&jobId=9200921522812_38&lang=en_US) | 9E26F425 D064 4C19 9E7B Cc823… | Huntsville, AL | 60 | rules: 3+ yrs exp; needs: Security Clearance |
-| 5:03 PM | [DevSecOps Engineer, Mid](https://job-boards.greenhouse.io/ntconcepts/jobs/6276846004) | Ntconcepts | Chantilly, VA; Vienna, VA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 5:00 PM | [Network and Computer Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700553) | Accora | Fort Belvoir, VA, United States | 50 | rules: 6+ yrs exp; E-Verify; needs: Security Clearance |
 
 </details>
