@@ -1,20 +1,23 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**59 jobs**, newest first. Updated Thu Dec 3, 7:46 AM CST from 15,481 company job boards and other sources.
+**60 jobs**, newest first. Updated Thu Dec 3, 8:29 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 41 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (5)](#thursday-dec-3-5) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+Coverage check: of 4,556 matching jobs that job sites and feeds listed this week, 2,367 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (5)
+Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+
+## Thursday, Dec 3 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Developer-Java/3267) | Bravura Avature Net |  | 60 | location unclear |
 | date only | [Senior Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Senior-Developer-Java/3268) | Bravura Avature Net |  | 50 | senior title, years not stated; location unclear |
 | date only | [Full Stack Java Developer - Web](https://coventek.bamboohr.com/careers/714) | Coventek | Taylorsville, Utah | 60 | 4+ yrs exp |
+| date only | [System Engineer - Linux, Shell Scripting, Perl / Python, Java](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125063EXTERNALENGLOBAL) | Quest Global | Waukesha, Wisconsin, United States | 75 | 1+ yrs exp |
 | 7:00 AM | [Senior Software Engineer - Corporate Systems](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/95150) | Macy's | Johns Creek, GA, United States | 40 | senior title, years not stated; requires Java |
 | 5:09 AM | [Software Engineer III - Java AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813385) | JP Morgan Chase | Columbus, OH, United States +1 more | 60 | 3+ yrs exp; senior title |
 
