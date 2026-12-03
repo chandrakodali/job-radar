@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1876 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **1877 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,7 +8,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 985 jobs (53%) | 708 (38%) |
+| Embedded software | 986 jobs (53%) | 709 (38%) |
 | C++ | 852 jobs (45%) | 564 (30%) |
 | Python | 742 jobs (40%) | 461 (25%) |
 | C | 621 jobs (33%) | 417 (22%) |
@@ -41,16 +41,16 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | HIL testing | 485 jobs (26%) | 166 (9%) |
-| Hardware design (FPGA/PCB/analog) | 395 jobs (21%) | 222 (12%) |
+| Hardware design (FPGA/PCB/analog) | 396 jobs (21%) | 223 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 356 jobs (19%) | 214 (11%) |
 | RTOS | 341 jobs (18%) | 217 (12%) |
 | Test automation scripting | 317 jobs (17%) | 133 (7%) |
 | Microcontrollers | 312 jobs (17%) | 170 (9%) |
-| Device drivers/BSP | 300 jobs (16%) | 188 (10%) |
+| Device drivers/BSP | 301 jobs (16%) | 189 (10%) |
 | Vehicle/bench testing | 295 jobs (16%) | 87 (5%) |
 | Perception/computer vision | 224 jobs (12%) | 92 (5%) |
 | Powertrain/engine/transmission | 216 jobs (12%) | 109 (6%) |
-| Embedded Linux/kernel | 215 jobs (11%) | 141 (8%) |
+| Embedded Linux/kernel | 216 jobs (12%) | 142 (8%) |
 | Vector CANoe/CANalyzer | 214 jobs (11%) | 117 (6%) |
 | Multicore/concurrency | 212 jobs (11%) | 108 (6%) |
 | Cybersecurity (ISO 21434) | 190 jobs (10%) | 76 (4%) |
