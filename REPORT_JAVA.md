@@ -1,14 +1,16 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Wed Dec 2, 10:18 PM CST from 15,481 company job boards and other sources.
+**57 jobs**, newest first. Updated Wed Dec 2, 10:59 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 41 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1)
+Coverage check: of 4,251 matching jobs that job sites and feeds listed this week, 2,240 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 2 (12)
+Jump to: [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1)
+
+## Wednesday, Dec 2 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -22,6 +24,7 @@ Jump to: [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 | date only | [Software Development Engineer II, AWS Compliance & Security Assurance…](https://www.amazon.jobs/en/jobs/10618513/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
 | date only | [Software Development Engineer II, FAE](https://www.amazon.jobs/en/jobs/10618911/software-development-engineer-ii-fae) | Amazon.com Services LLC | Bellevue, Washington, USA | 40 | 3+ yrs exp; requires Java |
 | date only | [Backend Full Stack Developer (Java/Angular/React)](https://citi.eightfold.ai/careers/job/859038851584) | Citi | Seef, Capital Governorate, BH (hybrid) | 65 | location unclear |
+| date only | [Digital Software Engineer Intermediate Analyst Officer](https://citi.eightfold.ai/careers/job/859039178228) | Citi | Irving, TX, US (hybrid) | 58 | 2+ yrs exp; requires Java |
 | 9:18 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/kayak/fd8e3038-dde9-40ed-9dba-6b3b49ecb7d3) | KAYAK | Concord Office (hybrid) | 45 | senior title, years not stated; requires Java |
 | 12:57 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144411) | IBM | Dallas, United States +7 more (hybrid) | 50 | repost |
 
