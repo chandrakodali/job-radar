@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**187 jobs**, newest first. Updated Thu Dec 3, 12:23 PM CST from 15,481 company job boards and other sources.
+**186 jobs**, newest first. Updated Thu Dec 3, 12:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (24)](#sunday-nov-29-24) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (3)](#thursday-nov-26-3)
+Coverage check: of 3,257 matching jobs that job sites and feeds listed this week, 1,408 (43%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (24)](#sunday-nov-29-24) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (2)](#thursday-nov-26-2)
 
 ## Thursday, Dec 3 (22)
 
@@ -227,15 +229,14 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 10:54 AM | [Security Engineer II - Endpoint Security Platforms (Employee Compute …](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809992) | JP Morgan Chase | OH, United States | 55 | 3+ yrs exp |
 | 7:12 AM | [DevOps Engineer](https://sportec-solutions.jobs.personio.de/job/2909928) | Sportec Solutions Jobs Person… | Unterföhring | 70 | 2+ yrs exp; location unclear |
 
-## Thursday, Nov 26 (3)
+## Thursday, Nov 26 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:37 PM (seen) | [SRE II – (Enterprise Technical Support Linux Virtualizations / Networ…](https://jobs.jobvite.com/nutanix/job/oAFMzfwk) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57780) | Corpay | Beaverton, OR, US | 60 | 1+ yrs exp |
-| 12:33 PM | [Cloud Platform Engineer](https://weworkremotely.com/remote-jobs/gitlab-cloud-platform-engineer) | GitLab | Remote, US (Anywhere in the World) (remote) | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (408)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (414)
 
 <details><summary>Show</summary>
 
@@ -245,6 +246,11 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 3:24 PM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205257546885_77&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 8+ yrs exp; senior title; needs: TS/SCI clearance |
 | 3:01 PM | [Senior Linux Systems Administrator - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205256838752_44&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
 | 2:38 PM | [Linux Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=199260cf-4b15-410c-9970-1d94a408c2d5&ccId=19000101_000001&jobId=9201502828146_69&lang=en_US) | 199260Cf 4B15 410C 9970 1D94A… | Laurel, MD | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 12:36 PM | [Infrastructure Reliability Engineer](https://job-boards.greenhouse.io/commvault/jobs/5496507008) | Commvault | Tinton Falls, New Jersey, United States… | 60 | rules: 3+ yrs exp; needs: Must be a US Citizen |
+| 12:19 PM | [Senior Cloud Engineer IS - Hybrid](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/476627) | Evac Fa Us2 Oraclecloud Com | Fullerton, CA, United States; WA, Unite… (hybrid) | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 12:14 PM | [Build and Release Engineer - HSS](https://jobs.apple.com/en-us/details/200689510/build-and-release-engineer-hss) | Apple | United States of America | 50 | rules: adjacent title, little DevOps/cloud work in the text |
+| 12:14 PM | [Senior Platform Engineer (GCP)](https://job-boards.greenhouse.io/rise8/jobs/5316178007) | Rise8 | Remote (remote) | 37 | rules: 6+ yrs exp; senior title; location unclear; needs: requires U.… |
+| 12:10 PM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SyncreonConsulting/744000165105009-window-system-administrator-emm-knox-admin-) | Syncreon Consulting | Plano, TX, United States | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; adjace… |
 | 11:44 AM | [IT Operations Engineer](https://jobs.ashbyhq.com/coderabbit/75ce917d-dc5a-40ff-8f64-9108bf1b73ed) | Coderabbit | San Francisco (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:44 AM | [DevSecOps Engineer](https://job-boards.greenhouse.io/zone5technologies/jobs/5499900008) | Zone 5 Technologies | United States (remote) | 47 | rules: 5+ yrs exp; E-Verify; needs: security clearance |
 | 11:37 AM (seen) | [Enterprise DevOps Engineer Kubernetes Terraform AWS](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16878702-Enterprise--DevOps-Engineer--Kubernetes-Terraform-AWS/) | Erias |  | 30 | rules: 14+ yrs exp; needs: security clearance |
@@ -261,6 +267,7 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | date only | [Application System Administrator](https://mhvfcu.bamboohr.com/careers/676) | Mhvfcu | Kingston, New York | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Systems Administrator 3rd Shift](https://apply.workable.com/ignite-33/j/86620659F8/) | Ignite 33 | Memphis, Tennessee, United States | 45 | rules: 3+ yrs exp; needs: U.S. Citizenship Required |
 | date only | [Senior DevSecOps and Security Engineer](https://apply.workable.com/c-serv/j/D8071F47BC/) | C Serv | New Mexico, United States +4 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| date only | [Azure DevOps Engineer](https://careers.capgemini.com/job/Irving%2C-TX-Azure-DevOps-Engineer-TX-75014/1463153733/) | Capgemini | Irving, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:55 AM | [Network Administrator - Senior (SMDC)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5500402008) | Data Systems Analysts | Colorado Springs, CO | 45 | rules: senior title, years not stated; E-Verify; needs: security clea… |
 | 10:49 AM | [Senior Robotics Infrastructure Engineer](https://jobs.lever.co/multiplylabs/9f84f79a-a49a-421e-8844-01f698497b4b) | Multiply Labs | San Francisco (onsite) | 55 | rules: 5+ yrs exp; senior title; sponsors visas; asks for 5+ years of… |
 | 10:27 AM | [Cloud Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917257316) | Mtsi Va | Dayton, OH, US (onsite) | 50 | rules: 6+ yrs exp; needs: security clearance |
@@ -292,6 +299,7 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 45 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
 | 11:00 PM | [Linux System Administrator III](https://careers-simventions.icims.com/jobs/1739/linux-system-administrator-iii/job) | SimVentions | Patuxent River, MD, United States | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret Clearance |
 | 11:00 PM | [Cloud Engineer](https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7630) | Cna | Arlington, VA, US | 45 | rules: 7+ yrs exp; needs: security clearance |
+| 11:00 PM | [Senior System Administrator](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16912) | Kgs | Stennis Space Center, MS, US | 30 | rules: 6+ yrs exp; senior title; needs: security clearance |
 | 8:02 PM | [DevSecOps Engineer](https://jobs.ashbyhq.com/northwoodspace/bf5f2418-3f14-4b89-8e2b-e286371f10f2) | Northwood Space | Torrance, CA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 7:00 PM | [Fleet Reliability Engineer](https://jobs.ashbyhq.com/applied/144b24d2-49b6-4dc7-8e39-996d02c69c5b) | Applied Intuition | Sunnyvale (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 30 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
@@ -353,7 +361,6 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 9:59 AM | [Cloud Security Engineer](https://jobs.ashbyhq.com/kaizenlabs/e7d6c0e3-7d00-473e-b8aa-7ab70f61c101) | Kaizenlabs | Washington, D.C. (hybrid) | 65 | rules: 3+ yrs exp; needs: security clearance |
 | 9:29 AM | [Senior Storage Administrator (Systems Administrator – Senior)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201175008) | Data Systems Analysts | Radford, VA | 50 | rules: 3+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
 | 9:29 AM | [Senior Network Administrator (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201199008) | Data Systems Analysts | Radford, VA | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
-| 9:25 AM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SyncreonConsulting/744000164818284-window-system-administrator-emm-knox-admin-) | Syncreon Consulting | Plano, TX, United States | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; adjace… |
 | 9:25 AM | [Cloud Landing Zone Engineer - Remote (Seattle)](https://jobs.lever.co/jobgether/feacb899-734d-45be-bd66-ddaba39da91a) | Jobgether | Seattle, WA +6 more (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 9:22 AM | [Senior Cloud Engineer (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5231471008) | Data Systems Analysts | Radford, VA | 60 | rules: senior title, years not stated; E-Verify; needs: Secret Cleara… |
 | 9:18 AM | [Senior Network Engineer](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364260) | Lifepoint Health | Brentwood, TN, United States (hybrid) | 30 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
@@ -635,12 +642,6 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 11:00 PM | [Homecare Homebase System Administrator](https://careers-goodshepherdhospice.icims.com/jobs/2170/homecare-homebase-system-administrator/job) | Good Shepherd Hospice | Oklahoma City, OK, United States (remote) | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:24 PM | [Senior Cloud Systems Administrator](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5491572008) | Denverbroncosteamllc | Englewood, CO | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:28 PM | [Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4568677) | Azure Farms Inc | Moro, OR, United States | 15 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 3:14 PM | [Senior GIS Infrastructure Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8312d029-992c-42a9-9f74-c83d7699e08a&ccId=19000101_000001&jobId=9205190212547_1&lang=en_US) | 8312D029 992C 42A9 9F74 C83D7… | Roswell, GA | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 12:58 PM | [Dir Cloud FinOps](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/20445) | Ebwg Fa Us2 Oraclecloud Com | Norcross, GA, United States (hybrid) | 10 | rules: 10+ yrs exp; no future H-1B sponsorship; asks for 10+ years of… |
-| 11:35 AM | [Senior Infrastructure & Platform Engineer](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000162788394-senior-infrastructure-platform-engineer) | ApexCleanEnergy | Charlottesville, VA, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| date only | [System Administrator (GA-2-3)](https://legato.bamboohr.com/careers/171) | Legato | Annapolis Junction, Maryland | 10 | rules: 15+ yrs exp; needs: Security Clearance |
-| 10:28 AM | [DevOps Engineer](https://jobs.smartrecruiters.com/NemetschekSE2/744000162777359-devops-engineer) | NemetschekSE2 | Dallas, Texas, United States (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 5:00 AM | [System Administrator](https://jobs.dayforcehcm.com/en-US/goodwillhome/CANDIDATEPORTAL/jobs/24058) | Goodwillhome | Seattle, WA, US | 45 | rules: 1+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 
 </details>
 
