@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-02.
+Updated 2026-12-03.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
 
@@ -8,41 +8,41 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 
 ## By tier
 
-- 1: 21748
-- 2: 108662
-- 3: 305212
-- 4: 94707
-- 5: 32437
-- 9: 92528
+- 1: 21661
+- 2: 108718
+- 3: 305363
+- 4: 94722
+- 5: 32459
+- 9: 92371
 
 ## By category
 
-- unknown: 92528
-- ats: 44281
-- blocked: 2802
-- careers_page_unclear: 283886
-- doc: 1291
-- email: 53856
-- external_board: 7310
-- form: 75263
+- unknown: 92371
+- ats: 44287
+- blocked: 2804
+- careers_page_unclear: 284022
+- doc: 1289
+- email: 53850
+- external_board: 7314
+- form: 75240
 - js_only: 463
-- no_careers_page: 43116
-- no_openings: 21326
-- robots_disallowed: 8361
-- unreachable: 20811
+- no_careers_page: 43121
+- no_openings: 21341
+- robots_disallowed: 8368
+- unreachable: 20824
 
 ## By us
 
-- unknown: 92528
-- non_us: 37236
-- unknown: 291963
-- us: 233567
+- unknown: 92371
+- non_us: 37245
+- unknown: 292043
+- us: 233635
 
 ## By via
 
-- unknown: 92528
-- archive: 43964
-- live: 518802
+- unknown: 92371
+- archive: 44025
+- live: 518898
 
 ## Tier 1 sites
 
@@ -155,14 +155,12 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 2B Cloud Solutions (2b-cs.com)
 - 2D Soft (2dsoft.com)
 - 2muchcoffee (2muchcoffee.com)
-- 2PCS Solutions GmbH (2pcs-solutions.com)
 - 2Ring (2ring.com)
 - 2RW / Mechanical, Electrical, Plumbing and Fire Protection … (2rw.com)
 - 2Wtrade (2wtrade.com)
 - 3 Bigs - (3bigs.com)
 - 3 Day Weekends 4 L 1 (mastercourseportal.wixsite.com)
 - 3 Percent Media (3percentmedia.com)
-- 3 Square Technolgoy (3squaredtechnology.com)
 - 3000 Miles to a Cure (3000milestoacure.com)
 - 300Feetout (300feetout.com)
 - 301 Moved Permanently (stars-edu.com)
@@ -246,3 +244,5 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 5Brand - Dijitalde Markalaşmanın Gücü (5brand.co)
 - 5Exceptions (5exceptions.com)
 - 5Group (5groupbd.com)
+- 5xUP Venture Builder (5xup.com)
+- 6/4 Studios (64studiosllc.com)
