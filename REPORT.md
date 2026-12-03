@@ -1,18 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**176 jobs**, newest first. Updated Thu Dec 3, 6:53 AM CST from 15,481 company job boards and other sources.
+**178 jobs**, newest first. Updated Thu Dec 3, 7:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-67 repeat listings (same company and title in another place or on another source) are merged into one row.
+66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
+Coverage check: of 3,164 matching jobs that job sites and feeds listed this week, 1,373 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (6)
+Jump to: [Thu 3 (8)](#thursday-dec-3-8) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
+
+## Thursday, Dec 3 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Infrastructure Security Engineer](https://windcave.bamboohr.com/careers/177) | Windcave | New York, New York +1 more | 65 |  |
+| 7:11 AM | [Senior Oracle EPM Cloud Developer – Planning (PBCS/EPBCS)](https://job-boards.greenhouse.io/formativgroup/jobs/4531634009) | Formativgroup | Remote/United States - Full Time - Proj… (remote) | 52 | 4+ yrs exp; senior title; no future H-1B sponsorship |
+| 6:50 AM | [Release Engineer](https://jobs.smartrecruiters.com/CieloProjects/744000165030399-release-engineer) | Cieloprojects | New York, NY, United States | 45 | 3+ yrs exp |
 | 4:07 AM (seen) | [SMPO Delivery Consultant (DevOps / SCM Modernization)](https://careers.ibm.com/careers/JobDetail?jobId=147668) | IBM | Detroit, United States (hybrid) | 50 |  |
 | 2:20 AM | [Platform Engineer](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
 | 2:20 AM | [SRE](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
@@ -234,6 +238,7 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | date only | [Software Development Engineer, Network Observability, Leo Networking …](https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Amazon Leo - Network Observability](https://www.amazon.jobs/en/jobs/10619593/senior-software-engineer-amazon-leo-network-observability) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [IC Package Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399076138) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 6:58 AM | [Senior Infrastructure Engineer](https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009) | Nimble Robotics | San Francisco, CA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:43 AM | [Site Reliability Engineer - SWE](https://jobs.lever.co/jobgether/c8f36859-6431-44ba-9ba7-7f8f07e4bebd) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 27 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:06 AM | [Data Science Operations / MLOps Engineer](https://jobs.lever.co/jobgether/2c6d010c-8c06-47ab-8e84-d97685e37e6f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -548,7 +553,6 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | 11:00 PM | [TTC Systems Administrator II](https://careers-microtechnologies.icims.com/jobs/2125/ttc-systems-administrator-ii/job) | MicroTech | Sumter, SC, United States | 18 | rules: 8+ yrs exp; needs: Secret clearance |
 | 11:00 PM | [Cloud Platform Administrator Support](https://careers-microtechnologies.icims.com/jobs/2094/cloud-platform-administrator-support/job) | MicroTech | Sumter, SC, United States | 68 | rules: 2+ yrs exp; needs: Secret clearance |
 | 2:28 PM | [Network Administrator (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017109296-network-administrator-korean-bilingual-) | SBTGlobalInc | Irvine, CA, United States | 38 | rules: adjacent title, little DevOps/cloud work in the text |
-| 7:07 AM (seen) | [Senior Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/oajSAfwF) | Nutanix |  | 25 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
 | 10:42 PM | [Senior IT Systems Administrator On-Site](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d54315ba-0112-426f-98d8-8208c1c7cf6b&ccId=19000101_000001&jobId=9203201699194_110&lang=en_US) | D54315Ba 0112 426F 98D8 8208C… | York, PA | 13 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 2:38 PM | [DevOps / Automation Engineer](https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/7154) | Ekkt Fa Us2 Oraclecloud Com | Pasadena, CA, United States | 28 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 PM | [IT - Senior FinOps & Tokenomics Technical Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2629431) | Ejhp Fa Us6 Oraclecloud Com | Cleveland, OH, United States | 13 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
