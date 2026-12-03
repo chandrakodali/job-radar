@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**173 jobs**, newest first. Updated Thu Dec 3, 4:23 AM CST from 15,481 company job boards and other sources.
+**173 jobs**, newest first. Updated Thu Dec 3, 4:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,123 matching jobs that job sites and feeds listed this week, 1,364 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (8)](#thursday-nov-26-8)
 
@@ -221,7 +223,7 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/4EE5E20CFC/) | Raydar | San Francisco, California, United States | 75 | 1+ yrs exp; repost |
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (372)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (371)
 
 <details><summary>Show</summary>
 
@@ -546,7 +548,6 @@ Jump to: [Thu 3 (3)](#thursday-dec-3-3) · [Wed 2 (43)](#wednesday-dec-2-43) · 
 | 2:28 PM | [Network Administrator (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017109296-network-administrator-korean-bilingual-) | SBTGlobalInc | Irvine, CA, United States | 38 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [AI Infrastructure Engineer - NVIS](https://nvidia.eightfold.ai/careers/job/893398972095) | Nvidia | TX,US; Washington, DC, US; US; TN,US (remote) | 37 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:07 AM (seen) | [Senior Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/oajSAfwF) | Nutanix |  | 25 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
-| 4:25 AM | [CI/CD Engineer - Remote (San Francisco Bay Area)](https://jobs.lever.co/jobgether/93da3915-8c11-468f-9946-2eae5fef4791) | Jobgether | San Francisco Bay Area +5 more (remote) | 27 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 10:42 PM | [Senior IT Systems Administrator On-Site](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d54315ba-0112-426f-98d8-8208c1c7cf6b&ccId=19000101_000001&jobId=9203201699194_110&lang=en_US) | D54315Ba 0112 426F 98D8 8208C… | York, PA | 13 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 2:38 PM | [DevOps / Automation Engineer](https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/7154) | Ekkt Fa Us2 Oraclecloud Com | Pasadena, CA, United States | 28 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 PM | [IT - Senior FinOps & Tokenomics Technical Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2629431) | Ejhp Fa Us6 Oraclecloud Com | Cleveland, OH, United States | 13 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
