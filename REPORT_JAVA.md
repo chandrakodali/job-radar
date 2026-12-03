@@ -1,12 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Thu Dec 3, 12:13 AM CST from 15,481 company job boards and other sources.
+**58 jobs**, newest first. Updated Thu Dec 3, 12:57 AM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 41 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+Coverage check: of 4,318 matching jobs that job sites and feeds listed this week, 2,269 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 3 (2)](#thursday-dec-3-2) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+
+## Thursday, Dec 3 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Developer-Java/3267) | Bravura Avature Net |  | 60 | location unclear |
+| date only | [Senior Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Senior-Developer-Java/3268) | Bravura Avature Net |  | 50 | senior title, years not stated; location unclear |
 
 ## Wednesday, Dec 2 (13)
 
@@ -94,12 +103,13 @@ Jump to: [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 | 1:44 PM | [Software Engineer, Reporting Platform](https://stripe.com/jobs/search?gh_jid=8421367) | Stripe | New York, NY | 60 | 2+ yrs exp; requires Java |
 | 7:28 AM | [Desarrollador/a Java (Medios de Pago)](https://softtek.eightfold.ai/careers/job/893398928638) | Softtek | Madrid, MD, ES (hybrid) | 63 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:03 AM | [Sr Software Engineer](https://jobs.lever.co/jobgether/e36890ea-1dc3-4127-b051-094da0329047) | Jobgether | US (remote) | 27 | rules: 8+ yrs exp; senior title; requires Java; needs: Must be a U.S.… |
 | 6:24 PM | [Full Stack Developer](https://job-boards.greenhouse.io/trace3/jobs/8439954) | Trace3 | Colorado Springs, CO | 45 | rules: 4+ yrs exp; requires Java; needs: Secret Clearance |
 | 5:34 PM | [Senior Software Engineer - IAM](https://careers.roblox.com/jobs/8265850?gh_jid=8265850) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 4:02 PM | [Java Developer](https://jobs.lever.co/purvis/07e86c64-97a7-4140-928c-21936d90224a) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
