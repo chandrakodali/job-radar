@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Wed Dec 2, 5:14 PM CST from 15,481 company job boards and other sources.
+**56 jobs**, newest first. Updated Wed Dec 2, 5:59 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,672 matching jobs that job sites and feeds listed this week, 2,566 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (19)](#tuesday-dec-1-19) · [Mon 30 (13)](#monday-nov-30-13) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3) · [Thu 26 (1)](#thursday-nov-26-1) · [Wed 25 (1)](#wednesday-nov-25-1)
 
@@ -104,12 +106,13 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 |---|---|---|---|---:|---|
 | 6:43 PM | [Java Full Stack Pr](https://softtek.eightfold.ai/careers/job/893398846953) | Softtek | MX (remote) | 40 | 3+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:34 PM | [Senior Software Engineer - IAM](https://careers.roblox.com/jobs/8265850?gh_jid=8265850) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 4:02 PM | [Java Developer](https://jobs.lever.co/purvis/07e86c64-97a7-4140-928c-21936d90224a) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:41 PM | [Software Engineer (202612N)](https://jobs.lever.co/purvis/edddfc49-895d-4ff0-9dcd-2c02c80ee425) | Purvis Systems | Newport, RI (onsite) | 35 | rules: 10+ yrs exp; requires Java; needs: security clearance |
 | 2:53 PM | [Software Engineer II - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017368) | American Express | Phoenix, AZ, United States (hybrid) | 30 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
@@ -118,6 +121,7 @@ Jump to: [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (19)](#tuesday-dec-1-19) ·
 | 12:24 PM | [Cloud Software Engineer Sr](https://job-boards.greenhouse.io/eleviassociates/jobs/8222547003) | Eleviassociates | Fort Meade, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 12:04 PM | [Sr Software Engineer](https://job-boards.greenhouse.io/eleviassociates/jobs/8222513003) | Eleviassociates | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 11:39 AM | [Senior Software Engineer](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26016262) | Egug Fa Us2 Oraclecloud Com | Phoenix, AZ, United States (hybrid) | 30 | rules: 10+ yrs exp; senior title; requires Java; asks for 10+ years o… |
+| 11:30 AM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352476) | Oracle | United States | 25 | rules: 6+ yrs exp; senior title; requires Java; needs: security clear… |
 | 11:07 AM | [Software Engineer](https://job-boards.greenhouse.io/navapbc/jobs/4529586009) | Navapbc | Remote (remote) | 32 | rules: 5+ yrs exp; E-Verify; requires Java; needs: security clearance |
 | date only | [Java Developer](https://setofx.applytojob.com/apply/xIflKsuuw2/Java-Developer) | Set of X | Annapolis Junction, MD | 45 | rules: 15+ yrs exp; needs: TS/SCI clearance |
 | date only | [Java Software Engineer with Python experience](https://setofx.applytojob.com/apply/69wc5MhGtR/Java-Software-Engineer-With-Python-Experience) | Set of X | Ft Meade; Hanover, MD | 60 | rules: 4+ yrs exp; needs: TS/SCI clearance |
