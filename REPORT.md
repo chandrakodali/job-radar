@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**170 jobs**, newest first. Updated Wed Dec 2, 10:29 PM CST from 15,481 company job boards and other sources.
+**170 jobs**, newest first. Updated Wed Dec 2, 10:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,021 matching jobs that job sites and feeds listed this week, 1,324 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (49)](#tuesday-dec-1-49) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (9)](#thursday-nov-26-9)
 
@@ -218,7 +220,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (41)](#wednesday-dec-2-41) · 
 | 8:41 AM | [Cloud Systems Engineer - US Based](https://careers.opennebula.io/jobs/8801569-cloud-systems-engineer-us-based) | OpenNebula | Burlington, United States | 65 |  |
 | 2:37 AM (seen) | [Senior Production Engineer - Terraform](https://careers.ibm.com/careers/JobDetail?jobId=143377) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (368)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (369)
 
 <details><summary>Show</summary>
 
@@ -227,6 +229,7 @@ Jump to: [Thu 3 (1)](#thursday-dec-3-1) · [Wed 2 (41)](#wednesday-dec-2-41) · 
 | date only | [Electronic Engineer - SW Infrastructure](https://ngc.eightfold.ai/careers/job/1340075527444) | Ngc | San Diego, CA, US (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret Clearance |
 | date only | [Software Development Engineer, Network Observability, Leo Networking …](https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Amazon Leo - Network Observability](https://www.amazon.jobs/en/jobs/10619593/senior-software-engineer-amazon-leo-network-observability) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
+| date only | [IC Package Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399076138) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 8:02 PM | [DevSecOps Engineer](https://jobs.ashbyhq.com/northwoodspace/bf5f2418-3f14-4b89-8e2b-e286371f10f2) | Northwood Space | Torrance, CA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 7:00 PM | [Fleet Reliability Engineer](https://jobs.ashbyhq.com/applied/144b24d2-49b6-4dc7-8e39-996d02c69c5b) | Applied Intuition | Sunnyvale (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 30 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
