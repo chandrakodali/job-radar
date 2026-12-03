@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**278 jobs**, newest first. Updated Thu Dec 3, 5:45 AM CST from 15,481 company job boards and other sources.
+**278 jobs**, newest first. Updated Thu Dec 3, 6:23 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,804 matching jobs that job sites and feeds listed this week, 842 (14%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (74)](#tuesday-dec-1-74) · [Mon 30 (56)](#monday-nov-30-56) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15) · [Thu 26 (11)](#thursday-nov-26-11)
 
@@ -326,7 +328,7 @@ Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | date only | [Support Analyst (Entry Level)](https://virtuoso.bamboohr.com/careers/173) | Virtuoso | Albany, Auckland | 63 | entry-level title |
 | date only | [Solutions Engineer](https://enaimco.bamboohr.com/careers/42) | Enaimco | St. John's, Newfoundland and Labrador | 58 | 1+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1427)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1428)
 
 <details><summary>Show</summary>
 
@@ -338,6 +340,9 @@ Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | date only | [Programmer Analyst, Expert - GIS Platforms](https://careers.pge.com/job/Oakland-Programmer-Analyst%2C-Expert-GIS-Platforms-CA-94612/1455440400/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Database Administrator (DBA)](https://apply.workable.com/avint/j/F6F33A2261/) | Avint | Fort Meade, Maryland, United States | 45 | rules: 10+ yrs exp; needs: TS/SCI Clearance |
 | date only | [Security and Compliance Engineer](https://ninthwave.bamboohr.com/careers/166) | Ninthwave | New York, New York | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| date only | [Full Stack Java Developer - Web](https://coventek.bamboohr.com/careers/714) | Coventek | Taylorsville, Utah | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 6:43 AM | [Site Reliability Engineer - SWE](https://jobs.lever.co/jobgether/c8f36859-6431-44ba-9ba7-7f8f07e4bebd) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 6:22 AM | [Security Operations Engineer](https://jobs.smartrecruiters.com/CieloProjects/744000165024159-security-operations-engineer) | Cieloprojects | New York, NY, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:32 AM | [Data Analytics & Automation Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211256-data-analytics-automation-analyst) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:58 AM | [Full Stack Engineer](https://jobs.lever.co/sonarsource/5341371c-436e-4e0e-8542-458e18ba8a5d) | Sonarsource | Austin, Texas (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:21 AM (seen) | [Software Engineer on Hybrid Cloud DataStore](https://jobs.jobvite.com/nutanix/job/o6G9Bfwg) | Nutanix |  | 25 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
@@ -729,8 +734,5 @@ Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Wed 2 (75)](#wednesday-dec-2-75) · 
 | 6:10 PM | [Software Engineer (Implementation)](https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800) | Quanta | San Francisco, CA (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:05 PM | [Technical Support Engineer](https://jobs.ashbyhq.com/nooks/8625ce5c-b3ee-4cbf-ae38-a9def512114a) | Nooks | Pacific Time Zone (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:59 PM | [Cloud Infrastructure Security SWE](https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b) | Arena | SF Bay Area (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 5:53 PM | [Data Infra Engineer, New Grad](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) | NewsBreak | Mountain View, California, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
-| 5:49 PM | [Application Developer – Atlassian](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/154689) | Uber | San Francisco, CA, United States; Sunny… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 5:40 PM | [Quality Assurance Specialist](https://boards.greenhouse.io/sanmar/jobs/5313791007?gh_jid=5313791007) | SanMar | Remote (remote) | 57 | rules: 4+ yrs exp; location unclear; E-Verify; asks for 4+ years of e… |
 
 </details>
