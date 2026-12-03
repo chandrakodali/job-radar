@@ -1,5 +1,8 @@
 Careers
-Join the amazing Skypher team today!
+Help teams get through security reviews without the busywork
+Skypher answers security questionnaires, RFPs and DDQs from the content a company already approved. We are a small, product-minded team, and every person here shapes the product.
+See open roles About Skypher
+Open roles
 Growth & Marketing Associate — Part-Time
 New York
 Part-Time · Approx. 15 hours/week
@@ -11,24 +14,15 @@ Full Time
 We are looking for an energetic data scientist with an entrepreneurial mindset to join our growing team of engineers working on cutting-edge technologies to mix cybersecurity and AI. No cybersecurity experience is required for this internship.
 Founding Designer - Full Time
 We are seeking a talented Founding Designer with a strong background in SaaS to shape our product.
-We’re always hiring, don’t miss your next big opportunity
-If you can’t find your job here, it doesn’t matter, we are always adding new people to our team.
-Our mission
-Skypher is built by people that have experienced the challenges of implementing information security best practices and responding to lengthy and complex security reviews. We understand what it takes for software companies to meet the ever-increasing demands of customer and regulatory-driven security requirements. Our mission is to help tech companies become more secure organizations while removing the huge amount of unnecessary pain and busywork involved in cybersecurity compliance.
-Meet our team
-Louis Mutricy
-Co-founder & CTO
-Gaspard de Lacroix
-Co-founder & CEO
-Antoine Le Dû
-Founding Engineer
-Hamza Gharbi
-Machine Learning Engineer
-Martin Van Elslande
-Full-Stack Engineer
-Marco Rubelj
-Software Engineer
-Alain Delaët
-Data Scientist
-Our Investors
-Proudly Backed by
+Don't see your role?
+We are always happy to meet people who care about security and great products. Tell us what you would like to work on.
+Email jobs@skypher.co
+Why Skypher
+What working here looks like
+A problem we lived
+Our founders filled out security reviews in previous SaaS companies. We build the tool we wished we had, for security, compliance and sales teams.
+Small team, real ownership
+You work directly with the founders and with customers, so what you build reaches the people who use it.
+Product first
+We care about the details: answers people can trust, a product that is simple to use, and work that removes busywork instead of adding it.
+Backed by

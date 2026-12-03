@@ -14,94 +14,107 @@ Nov 30
 # career
 # leadership
 # beginners
-176 reactions
-82 comments
+202 reactions
+122 comments
 7 min read
-Your agent takes the easy PRs. Your reviewers get only the hard ones
-Human On Mute 401
-Dec 2
+The Third Cup: A Place to Land
+A midnight espresso and tech talk
+xulingfeng
+for The Third Cup
+Dec 3
+# programming
+# testing
+81 reactions
+34 comments
+8 min read
+I Studied Every Solo Founder Who Publishes Revenue. They All Run One of 4 Patterns.
+Debashish Ghosal
 # ai
-# devops
-# productivity
-1 reaction
-1 comment
+# showdev
+14 reactions
+4 comments
 4 min read
-AI fatigue - why the faster tool leaves you more tired
-Axel Michel
-# mentalhealth
-Add Comment
-10 min read
-The Software Engineering Job Market, 2027 to 2031: What the Data Says
-jamilxt
-# softwareengineering
-# jobs
-What is a forward deployed engineer? The 2026 guide to pay, requirements and who is hiring
-Abhishek (landed)
-# python
-20 min read
-AI tools that apply to jobs for you, compared: what each one does, what it costs and who it suits (2026)
+Director vs Head of Engineering: I Counted 99 Leaders and Got 63 Titles
+Marian Kamenistak
+# management
+# engineering
+1 comment
 15 min read
-The Job Hunt
-Joel Kram
-# codenewbie
+A civil engineer, an AI and 75,000 lines of code: how I built HidroLivros
+Eunice Porto Camara
+# webdev
+# typescript
+Add Comment
+6 min read
+Fifty code reviews of junior React projects taught me one thing
+Shireff Nady
+# javascript
+# react
 3 min read
-Writing plain English as a non-native speaker
-Vincent Schmalbach
-# writing
-Gulf Hiring Report — November 2026: three hotel groups post 17% of the open jobs I track
-Rowharbor Data
-# datascience
-665,000 open jobs on 15,900 career sites: what changed in hiring from November to December 2026
-Gleanery Works
-# hiring
+Digital Employee Onboarding: How to Get New Developers to Their First Meaningful Pull Request
+Gurukiran Mg
+# productivity
+# softwaredevelopment
+# softwareengineering
 5 min read
-How to track freelance income paid in several currencies (and see what Wise and PayPal really cost)
-Peter NguyenAnh
-# freelance
-# remote
-2 min read
-MariaDB Interview Questions 2026: Practical DevOps and DBA Guide
-Naveed Ahmed
-# mariadb
-# database
-Claude Exam Vouchers in India: What Exists Today (2026)
-Szymon Paluch
-# claude
-# certification
-# india
-12 min read
-Compliance: red tape or defence?
-Emanuele Sparacca
+Your skills section isn’t a static list of tools
+Sarah Mitchell
+# resume
+# jobs
+Snowflake Up 45%, New Relic Cut 35%: Data Engineer Cost Skills
+DataDriven
+# dataengineering
+# snowflake
+# interview
+1 reaction
+9 min read
+CySA+ CS0-004 cheat sheet: the 4 domains, what they weigh, and what to actually memorize
+Half-Open Notes
 # security
-# compliance
-FortiRecon Analyst Exam (NSE6_FRC_AN-26): Triage an Attack-Surface Finding Like the Exam Expects, Plus a Python Helper
-Aakruthi Singh
 # cybersecurity
+年末調整 (nenmatsu chousei): why your December pay in Japan looks weird
+The Paste-Ready Engineer
+# japan
+CVSS vs EPSS vs KEV: how to prioritize vulnerabilities (and answer the CS0-004 question)
+# devops
+Free in 45 minutes, or $135 a year: what it costs to keep a certification
+Exametics
+# certification
+# aws
+12 min read
+2026 estimated tax for freelancers: the safe harbor is the number that decides January 15
+Vale
+# taxes
+# freelance
+# finance
+The $50 version of a $399 exam, and who is locked out of it
+# cloud
+11 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Remembering Steven Schrembeck
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 The Software Entropy in the AI Era
+The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
+Want to make DEV your full-time job? We're hiring a Community Manager!
 Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
-Want to make DEV your full-time job? We're hiring a Community Manager!
-The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Don't Be a Proxy Between Me and Your AI
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
+CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 My AI-assisted coding interview was a lesson in reading unfamiliar code
 What an Anthropic hiring manager stopped asking candidates to do
 The 2026 Software Engineer Job Market in 6 Numbers
-CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
+Why Learn Rust in 2026? A Developer's Guide
 Company career page scraper: every open job from any company, by name or domain
 DevOps / SRE Interview Master Guide
-No Human Will Ever Write Code Better Than LLMs? Better at What?
 Are Frontend Developers Cooked? Is Frontend design safe?
-Emotional Deadlocks: When Two People Wait for Each Other to Change First
+No Human Will Ever Write Code Better Than LLMs? Better at What?
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

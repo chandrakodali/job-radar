@@ -49,3 +49,26 @@ No-nonsense DevOps tactics
 Cost, security & compliance patterns
 Expert guidance
 Your subscription has been successful!
+Strictly necessary
+Needed for the site to work. Always on.
+Name
+Provider
+Purpose
+Duration
+fivexl-consent
+FivexL (local storage)
+12 months
+banner-dismissed-until
+Keeps the top banner closed after you close it
+1 hour
+Turnstile
+Cloudflare
+Spam check that runs when you use one of our forms
+Analytics
+Helps us see how visitors use our site.
+_ga
+Google
+Tells visits apart
+Up to 2 years
+_ga_<ID>
+Keeps the state of a visit

@@ -170,9 +170,9 @@ Concurrent requests
 Geotargeting
 Screenshots & Extraction Rules
 Dedicated Scraping APIs
+Team Management
 Priority Email Support
 Dedicated Account Manager
-Team Management
 Standard plans
 Hobby
 $19 /mo
@@ -181,9 +181,9 @@ Concurrent requests: 25
 Geotargeting: Included
 Screenshots & Extraction Rules: Included
 Dedicated Scraping APIs: Included
+Team Management: Included
 Priority Email Support: Not included
 Dedicated Account Manager: Not included
-Team Management: Not included
 Try now with the Hobby plan
 Freelance
 $49 /mo
@@ -201,7 +201,6 @@ API Credits: 3,000,000
 Concurrent requests: 200
 Priority Email Support: Included
 Dedicated Account Manager: Included
-Team Management: Included
 Try now with the Business plan
 Business +
 $599 /mo

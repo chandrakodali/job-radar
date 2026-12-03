@@ -39,15 +39,14 @@ Data Center Lab Engineer
 IT Operations Administrator
 Senior Accountant
 Finance
-Software Architect
-Engineering
 Staff Software Engineer – Network Automation & Distributed Systems
+Engineering
+Senior DevOps/Integration Engineer – AI Infrastructure Platform
 Network Architect – Arista EOS & SONiC
 Network Architect – Linux & XDP Dataplane
-Senior DevOps/Integration Engineer – AI Infrastructure Platform
+Software Architect
 Senior Software Engineer
 Remote, Armenia
-VP of Engineering
 Senior Network Engineer
 Customer Success
 Senior DevOps Engineer

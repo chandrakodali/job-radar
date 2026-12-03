@@ -1,19 +1,20 @@
 Ordering
 Mobile Apps
-Catering
 Web Ordering
-Delivery
+Catering
+Delivery & Shipping
 Franchises App
+Merchant App
 Merchant Dashboard
-Marketing
-AI Copilot
-CRM & Marketing
 Loyalty
-Waitlist
+Loyalty & Rewards
+Marketing
+Guest Engagement Platform
 Push Notifications
 Website Builder & SEO
-SMS
 Email Marketing
+AI Copilot
+SMS
 Solutions
 Coffee Shops
 Restaurants
@@ -36,6 +37,7 @@ Custom Development
 Help Center
 Webinars
 Partner
+Per Diem's Guides
 Newsroom
 Releases
 Download App

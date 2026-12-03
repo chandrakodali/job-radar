@@ -2,10 +2,12 @@ About us
 We build the PDF editor you can run on your own servers
 See open roles
 Our story
-Stirling PDF is an open core PDF editor. It started as a 24-hour experiment over one weekend: one engineer, four features, posted to Reddit. Today it has more than 44 million downloads and runs inside 55,000 companies. While we serve everyone, we focus on people and organizations in regulated industries.
-44M+
+Stirling PDF is the open core PDF editor.
+It started as a 24-hour experiment over one weekend: one engineer, four features, released on GitHub.
+Today it has more than 46 million downloads and runs inside 60,000 companies. While we serve everyone, we focus on people and organizations in regulated industries.
+46M+
 Downloads
-55,000
+60,000
 Companies running Stirling PDF
 2024
 The year the company was founded
@@ -14,7 +16,7 @@ How we got here
 Rev. 01
 The start
 A weekend experiment
-Built in 24 hours by one engineer. Four features, posted to Reddit.
+Built in 24 hours by one engineer. Four features, released on GitHub.
 Rev. 02
 Stirling PDF founded
 The company behind the editor was founded.

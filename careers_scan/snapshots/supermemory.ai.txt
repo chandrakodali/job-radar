@@ -59,12 +59,12 @@ See the exact traces and results here
 71.2% Zep
 60.2% Full context
 LongMemEval-S GPT-4o answering
-81.5% supermemory
-71.6% Mem0
-71.6% Hindsight
-71% Honcho
-64.8% Hermes built-in
-DolphinBench pass rate, 162 tests
+83.8% supermemory
+73.1% Mem0
+69.3% Hindsight
+68.9% Honcho
+63.1% Hermes built-in
+DolphinBench pass rate, 309 tests
 “Supermemory performs best overall , achieving FAIL_TO_PASS test rate of 55.95% and the highest resolution rate of 30.30%.”
 30.3% supermemory
 26.26% No memory
@@ -119,9 +119,9 @@ supermemory is SOC 2 certified, HIPAA compliant and GDPR aligned. We will sign y
 Trust center Self-hosting in the docs
 Writing
 Engineering notes, reports and launches from the team. We’re a small team in San Francisco. See open roles .
+November 25, 2026 We cracked open ChatGPT's memory and built a plugin that makes it insane
 November 3, 2026 How we built insanely good memory for grok bot (by making it a teammate instead)
 October 28, 2026 We dug into Claude Code's memory. Here's exactly how it works
-October 9, 2026 AI memory: a beginner's guide to how it actually works
 See all writing
 Intelligence without memory is just randomness.
 supermemory gives your agent long-term memory of every user. Paste one prompt into your coding agent and it wires memory into your project.

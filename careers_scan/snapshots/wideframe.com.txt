@@ -11,7 +11,7 @@ Searching 3 interview transcripts
 Adding markers
 Found 9 moments across 3 interviews
 Marked in the interview sequence.
-Start 7-day free trial
+Start for $20
 How Wideframe helps editors
 Prep Premiere projects from raw footage
 Drop in a shoot. Get back a Premiere project with synced cameras and organized bins, linked to your original media.
@@ -144,8 +144,8 @@ Does Wideframe replace Premiere Pro?
 No. Wideframe writes Premiere Pro projects (.prproj) with your original media linked. You open them in Premiere and do the creative edit, color and export the way you always have.
 What do I need to run it?
 A Mac with Apple Silicon (M1 or later). Wideframe analyzes your footage in the cloud to transcribe it and describe each shot. Your original files stay on your drives, and the projects it writes link back to them.
-What does the free trial include, and when am I charged?
-Full access for 7 days. Your card is saved when the trial starts and nothing is charged today. The first $100 charge happens when the trial ends. Cancel before then and you pay nothing.
+What does the first month include, and when am I charged?
+Full access for a month for $20, charged when you start. Then $100 a month from the same date next month. Cancel before then and you won’t be charged again.
 How do I cancel?
 With the Wideframe app open, go to Account > Billing in the Mac menu bar, or email [email protected] . Cancellation takes effect right away and stops the next bill.
 Do you have team pricing?
@@ -153,9 +153,9 @@ Yes, priced per team. Email [email protected] with your team size and how you wo
 Get started
 Mac app
 Download Wideframe for Mac
-Get the app and start your 7-day free trial. Needs a Mac with Apple Silicon (M1 or later).
-Free trial
-Start a 7-day free trial
-Full access for 7 days, then $100 a month. Cancel anytime.
-Start 7-day free trial No charge today
-7 days free, then $100 a month
+Get the app and start your first month for $20. Needs a Mac with Apple Silicon (M1 or later).
+First month
+Start your first month for $20
+Full access for a month, then $100 a month. Cancel anytime.
+Start for $20 $20 today
+$20 for your first month, then $100 a month

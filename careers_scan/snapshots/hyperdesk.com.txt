@@ -1,46 +1,92 @@
-What
-Hiring a performance marketer
-Hyperdesk
-Getting started
-A search, interviews and time to ramp up
-The first review runs when you connect your Google Ads account
-The weekly review
-As thorough as one person’s week allows
-The same checks every week, and whenever you ask
-Landing pages
-Needs design and engineering time
-A page per ad group, written from your site and A/B tested
-Judgment and strategy
-A person who can weigh everything
-Proposes; your team decides
-Channels
-Whatever the person knows
-Google Ads today; LinkedIn Ads and Meta Ads coming soon
-When they’re away
-The work waits
-The review runs every week
-Hiring a performance marketer fits when
-No one owns paid acquisition yet
-You need someone to set strategy across many channels
-You need someone to manage creative, partners and budget
-Hyperdesk fits when
-You have a growth lead and need their time back
-Google Ads and landing pages take most of the weekly work
-You want every change proposed with its numbers, ready to approve
-Most of the time it isn’t either-or: the person decides, and Hyperdesk does the weekly reading and the pages for them to approve.
-Does Hyperdesk replace a growth lead?
-No. It proposes changes; someone on your team decides. It takes the repetitive Google Ads and landing page work off that person’s week.
-How much of our time does it need?
-The time it takes to read and approve the week’s moves in the Inbox. Each one comes with the numbers behind it.
-The product
-Inbox and approvals
-Landing pages and tests
-Leads
-SEO
-Compare
-All comparisons
-Hyperdesk vs a performance marketing agency
-Hyperdesk vs hiring a performance marketer
-Hyperdesk vs running Google Ads yourself
-See what the agents would change in your account.
+Backed by Y Combinator
+The ATS for humans
+and agents.
+The better AI alternative to Ashby, Greenhouse and Lever.
+Book a demo
+Everyone who applied
+Agents found who fits
+Your team let them through
+Sourcing Agent
+Ashby Import
+Review Agent
+Scheduling Agent
+Lever Import
+Greenhouse
+Grok
+Notes Agent
+Humans and agents
+Agents do the recruiting. They bring every move, with its evidence, and your team makes the calls.
+to evidence
+Who fits the founding engineer role?
+Priya has all 3 must-haves. Each one shows the line it came from.
+Priya 3 of 3 must-haves Advanced
+Is Ana missing anything?
+Ana has 2 of 3. Time with customers isn’t in the résumé, so ask first.
+Ana 2 of 3, one to ask Question sent
+Why not Sam?
+Sam has 1 of 3. The other two aren’t in the résumé.
+Sam 1 of 3 must-haves Declined
+Ask your agents about any role
+Found Runs services On call for a payments service
+Found Shipped end to end Led a ledger rewrite to launch
+Found Time with customers Joined weekly customer calls
+Found Runs services On call for three services
+Found Shipped end to end Shipped a database move
+To ask Time with customers Not in the résumé
+To ask Runs services Not in the résumé
+Found Shipped end to end Rebuilt a checkout page
+Each must-have, with its line
+Sample data
+First email to Maya Drafted from the profile Sent
+Found Runs services in production On call for a payments service
+Found Shipped a project end to end Led a ledger rewrite to launch
+Applied
+Screen
+Onsite
+Find
+Find people, and review
+every application
+Agents find people for the role, draft the first email and check every application against the must-haves.
+Book a demo See the evidence
+Screen with Priya Thu 14:00 , free for both Booked
+Priya asked to move Thu 14:00 to Wed 11:30 Moved
+Interview
+Line up interviews,
+and keep the notes
+Agents find times that work for the candidate and the panel, and write down what was said.
+Advance Priya to a screen? 3 of 3 must-haves, with sources Approved in Slack
+From Ashby Jobs, candidates and history Book a demo
+Where you work
+Approve from Slack,
+and bring your data
+Say yes where you already work. Your jobs, candidates and history come with you.
+Book a demo How switching works
+Works with your tools and your agents
+Approve from Slack, keep your email and calendar, and connect the AI agents your team already uses through MCP.
+Slack Channel
+WhatsApp Channel
+Gmail Email
+Outlook Email
+Google Calendar Calendar
+Google Meet Calls
+Claude Agent
+ChatGPT Agent
+Codex Agent
+Cursor Agent
+MCP Model Context Protocol
+Names and marks belong to their owners. Shown as what Hyperdesk works with.
+Switching
+Move from Ashby, Greenhouse or Lever
+We import your jobs, candidates and history, and walk you through the move on a call.
+Your jobs
+Your candidates
+Your history
+The move
+How is Hyperdesk different from Ashby?
+Hyperdesk is built around agents. They do the sourcing, application review, scheduling and interview notes inside the ATS, and bring every move to your team to approve, with the evidence behind it.
+Does the AI decide who we hire?
+No. The agents propose moves and show their sources. Nothing reaches a candidate until someone on your team approves it, in Hyperdesk or in Slack.
+We use Ashby, Greenhouse or Lever. Can we switch?
+Yes. We import your jobs, candidates and history, and walk you through the move on a call.
+Meet your agents
 15 minutes, pricing included.

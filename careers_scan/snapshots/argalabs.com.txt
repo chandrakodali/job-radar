@@ -1,4 +1,4 @@
-Train your own self-improving agents
+Introducing Pantheon Train your own self-improving agent
 No public openings right now.
 We are still interested in people who care deeply about infrastructure, agent reliability, and unusually good developer tools.
 Introduce yourself

@@ -45,7 +45,6 @@ Denver, Colorado, United States, AMER
 Customer Solutions Architect (NYC)
 USA - New York (dbt)
 Manager, Account Management
-Manager Account Management
 Customer Success Manager (Denver)
 Customer Support Department
 Senior Escalations Manager
@@ -86,6 +85,7 @@ Remote, New York, United States, AMER
 Senior Software Engineer, Developer Experience
 Novi Sad, South Bačka, Serbia, EMEA
 Senior Site Reliability Engineer
+Senior Software Engineer - Fusion Adapters
 Lead Full Stack Engineer
 Senior Full Stack Engineer
 Staff Program Manager, Knowledge Management
@@ -112,21 +112,22 @@ Enterprise Growth Marketing Lead, EMEA
 London, England, United Kingdom
 Dublin, Dublin, Ireland
 Staff Web Designer
+Senior Web Growth & Analytics Manager
 Product Department
 Product Manager, Integrations
 Staff Product Manager, Connectors
 Staff Product Manager, AI & Developer Experience
+Senior Product Design Manager
 Senior Product Manager, Orchestration
 Senior Product Manager, Adapters
 Staff Product Manager, Databases
 Remote, Any, United States, AMER
 Staff Technical Writer
 Senior Product Designer
-Senior Pricing & Monetization Data Scientist
 Product Designer
+Staff Product Operations Manager
+Senior Product Operations Manager
 Professional Services Team
-Senior Technical Instructor (US East)
-Remote, Connecticut, United States, AMER
 Resident Solution Architect
 Lead Technical Instructor
 Sales Department
@@ -177,8 +178,6 @@ Business Development Rep, Enterprise, German Speaking
 Strategy & Operations Department
 Revenue Operations Manager
 Global Head of Deal Strategy and Operations
-Senior Partner Operations Manager
-Remote, Georgia, United States, AMER
 Director, Enterprise Sales Field Operations, Americas
 Deal Desk Analyst
 CRI - Remote

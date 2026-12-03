@@ -3,10 +3,22 @@ Join the SnapTrade team .
 Help build better investing products.
 We're looking for curious, thoughtful people who take ownership of their work and care about the people who use what we build.
 Open Positions
-Who we are
+Who We Are
 SnapTrade builds infrastructure for developers building investing products. Our APIs connect apps to brokerage accounts, giving developers access to investment data and trading without building and maintaining each brokerage integration themselves.
 We're a small team backed by Y Combinator . We work across engineering, marketing, customer success, and operations to help developers build reliable products.
 We value curiosity, clear thinking, and following through. You'll have room to learn, take responsibility, and contribute beyond your job title.
+Most of our team works remotely. We also have an office in Fredericton, New Brunswick.
+Benefits & Perks
+We want our team to have the support and tools they need to do their best work.
+Health & Dental
+Comprehensive health and dental coverage.*
+Paid Time Off
+Three weeks of Paid Time-Off with sick and bereavement leave.
+Stock Options
+Share in the long-term success of the company you're helping build.
+Equipment
+We provide the equipment and tools you need to do your best work.
+*For eligible Canadian and US employees.
 Find a role that fits your strengths and what you want to learn next.
 Engineering Product Engineer
 Email jobs@snaptrade.com if you have questions about the process or want to introduce yourself.

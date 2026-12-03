@@ -1,49 +1,207 @@
-Applications are paused. We're not reviewing new applications right now. Roles stay listed so you know what's coming — join the list below and we'll email you when they reopen.
-Submit for future roles
-Applications are not open right now. Join the list and we'll email you when they reopen.
-Careers
-Join Loopfour
-We're building workflow automation for finance operations. Our software takes the manual, repetitive work off finance teams so they can focus on the decisions that matter. If that sounds like a problem worth solving, we'd love to talk.
-Open positions
-Find your next role
-Roles listed below reflect what we plan to hire for next. Applications are not open right now.
-Engineering
-Full Stack Software Engineer Remote · Full time
-View role
-Forward Deployed Engineer California / Remote · Full time
-Technical Implementations Engineer Remote · Full time
-Full Stack Software Developer Mountain View / San Francisco / Sunnyvale, CA · Full time
-Sales
-Remote Sales Representative Remote · Full time
-Sales & Support
-Finance Implementation & Customer Success Manager Remote · Contract
-Marketing
-Social Media Intern Remote (US) · Internship
-Our mission
-Make finance operations run themselves
-Finance teams spend their days moving documents between tools, chasing approvals, and reconciling numbers that already exist somewhere. Software should handle that work so people can step in only where judgment is genuinely needed.
-That's what we're building: automation that fits how a business actually operates, in the tools teams already use, with a full audit trail behind every action.
-Why Loopfour
-Why people join
-High-impact work
-The workflows you build run real finance operations. Ship something on Monday and watch a team stop doing it by hand on Tuesday.
-AI where it earns its place
-We use AI to automate the tedious parts of finance work, including document processing, routing, and reconciliation. Not as a demo. You build the parts that actually hold up.
-Room to grow fast
-We're early. You'll wear several hats, own meaningful surface area, and grow as quickly as you're willing to.
-Benefits
-How we take care of the team
-Competitive comp + equity
-Market-rate salary and real ownership in an early-stage company.
-Health & wellness
-Comprehensive health, dental, and vision coverage.
-Flexible PTO
-Take the time you need to rest and do your best work.
-Remote-first
-Work from anywhere with a team that measures output, not hours online.
-Learning budget
-Space and budget to keep getting sharper at what you do.
-Early-stage impact
-A high-agency seat solving real problems for real finance teams.
-Get in touch
-Want to hear when we're hiring again?
+Backed by Combinator (W23)
+Deterministic AI agents
+for finance workflows
+Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and maintain it for you.
+Build a workflow
+Deterministic AI agents, not black-box AI
+SOC 2 Type II certified · SOC 1 Type I certified
+Every run logged, with approvals
+Build a workflow See the controls
+The real AI risk in finance isn’t slowness. It’s exposure.
+Your board wants AI in finance, and your auditors want it to hold up. But finance does not run on “probably.” An LLM that invents a number, silently cuts a corner, or cannot show its work is not an efficiency gain. It is a liability you have to sign your name to at close.
+There is a fourth option: deterministic AI agents, with a full evidence trail under every action.
+Rigid finance AI tools
+Template-first products may satisfy a checklist, but they force your process into somebody else’s template.
+Open-ended AI agents and scripts
+An agent that generates its own steps at runtime, or a script one operator wrote on the side, can work until it drifts, breaks, or leaves with the person who built it. Then nobody can show how a number was produced.
+Doing nothing
+Your control environment stays exactly as thin as it is today, while your team keeps burning days on report pulls, reconciliations, and copy-paste between systems.
+Deterministic AI agents for finance.
+A Loopfour agent runs one finance workflow end to end on the tools you already use. It reads the inputs, applies your rules, writes to your systems and routes exceptions to an owner. It runs only the steps you approved and logs every one. Deterministic means the same input gets the same approved steps on every run. Our finance engineers build, run and maintain each agent for you. See which workflows to start with in our guide to finance workflow automation .
+Runs the workflow end to end
+Starts on a signed contract, a payment or an email, and carries the work across your ERP, CRM and bank until it posts.
+Runs only approved steps
+A fixed, versioned set of steps: same input, same steps, every run. AI reads a contract or classifies a document inside a step, with confidence thresholds and human fallback. It never adds, skips or reorders a step.
+Logs every run
+Every action, approval, exception and system write is logged, so finance leaders and auditors can inspect the run instead of trusting a black box.
+The finance workflows teams hand us first.
+Each one runs as deterministic code on the systems you already use, with approvals where you want them and an audit trail underneath all of it.
+Accounts Receivable & Collections
+Automated invoicing, dunning, and cash application across the order-to-cash cycle. Every reminder sent and every payment matched is logged against the invoice.
+Accounts receivable automation
+Accounts Payable & Invoice Processing
+Capture the invoice, run the match against the PO and receipt, route approvals to the person who owns the spend, and keep the evidence attached to the payment.
+See AP workflows
+Revenue Recognition & Contract-to-Cash
+ASC 606 schedules derived from the contract, deferred revenue tracked as it releases, and the same journal entries booked the same way every period.
+Revenue recognition automation
+Payment Reconciliation & Cash Application
+Deterministic matching across your bank, ERP, and payment rails. Exceptions route to a person with the context attached instead of landing in a spreadsheet.
+Account reconciliation automation
+Month-End Close
+Reconciliations, journal entries, and close checklists that run on schedule, with the audit evidence captured as the work happens rather than reassembled afterward.
+Month-end close automation
+Auditors test controls, not tools. Loopfour gives them a versioned workflow, an approval record and a log of every run.
+AI reads documents inside a step, such as a contract. It never changes which steps run.
+For public companies, AS 2201, an audit of internal control over financial reporting (opens in a new tab) sets out how an audit of internal control over financial reporting is performed.
+General-purpose AI agents
+Loopfour deterministic agents
+Generate their next step at runtime and can invent a step or tool.
+Run predefined, programmatic steps. No surprise actions.
+Drift or cut corners after enough runs.
+Runs a fixed, versioned set of steps. Every change creates a new version.
+Keep the path from input to action inside the model.
+Surfaces every step in an execution tree and audit trail.
+Ask you to trust that the right thing happened.
+Leaves you with proof that the right thing happened.
+See the full comparison
+Deployed in companies that get audited. Built by finance operators.
+Audit-ready by default
+Public-company controls
+A public company on Workday runs Loopfour with SOC 1 evidence captured on every workflow run. Loopfour is SOC 2 Type II certified. Loopfour is SOC 1 Type I certified.
+Evidence packet
+SOC 2
+Control evidence
+Run log
+Step-by-step trace
+Approval
+Reviewer + timestamp
+6 days -> 18 minutes
+Billing process compressed
+A $75M ad company moved a billing process that touched 25 people over six days into an 18-minute workflow where only exceptions reach a human.
+Before: calendar time from first report pull to last invoice posted in one monthly billing cycle, as reported by the customer's finance lead, with 25 people involved. After: median run time of the Loopfour workflow from trigger to final post in one billing cycle about 30 days after go-live, exceptions excluded. Six days is elapsed calendar time, not labor hours. Exception handling is additional.
+Billing Workflow
+Before
+6 days
+25 touches
+After
+18 min
+exceptions only
+intake
+validate
+post
+No API? No problem.
+Homegrown billing automated
+An approximately $85M legal marketplace automated billing from a homegrown system with no API through secure browser automation.
+Browser automation
+1 Secure login
+2 Read billing table
+3 Post approved invoice
+Works with the stack you already have.
+Connect Workday, NetSuite, Sage Intacct, QuickBooks, Rillet, Salesforce, HubSpot, Stripe, Slack, Microsoft Teams, Box, Dropbox, DocuSign, Ironclad, Google Sheets, Excel, and the internal systems around them.
+Native connectors where APIs are available
+Secure browser automation when a missing API would otherwise block the workflow
+Deterministic rules for decisions that need control and audit-ready routing
+ERP & Accounting
+CRM & Sales
+Communication
+Spreadsheets
+Contracts & Docs
+Workflow Engine
+Your controls stay yours. We carry the maintenance.
+Loopfour sits between the systems you already trust and turns repeatable finance work into governed workflows that you and your auditors can inspect.
+Permissions, approvals, impact analysis, and a full audit trail: see how governance works.
+A SOC 2 report is the result of an examination performed under AICPA attestation standards (opens in a new tab) , and the AICPA publishes an overview of the SOC suite (opens in a new tab) .
+Explore governance Security and compliance
+No rip-and-replace
+Keep the ERP, CRM, payment processor, document tools, and approval process your team already uses.
+No key-person risk
+Workflows live in a managed platform with version history, not in one analyst’s local script or private prompt chain.
+No maintenance burden
+When an upstream tool changes or repeated exceptions show a rule needs to change, Loopfour handles the update with your approval. The result is self-improving agents: every improvement is a change you approved, saved as a new version.
+Gated by design
+No workflow goes live without the approvals your controls require, and exceptions wait for the right owner before anything posts.
+Bring the finance workflow you have to defend at audit. We will map the automation path.
+In 45 minutes, walk through billing, cash application, reconciliation, or whichever process carries the most close and audit risk. You leave with a scoped plan for how Loopfour would run it on your stack with deterministic controls and audit-ready evidence.
+Live walkthrough on your actual tools Scoped implementation plan included No sales pressure, no vendor pitch
+Fast workflow scoping
+Bring the workflow with the most exposure.
+Built by finance engineers
+Custom implementation and maintenance on your stack.
+Audit-ready execution
+Deterministic runs, exception gates, and retained evidence.
+You name the workflow. Loopfour builds it, runs it, and keeps it running.
+A screen-share or Loom is enough. Our finance engineers deploy against your existing stack, including tools with no API, then maintain the workflow as your systems change.
+Walk us through the month-end pull, credit-memo back-and-forth, AR inbox, or any other process you sign off on at close. You do not build anything.
+When a contract is signed, extract billing terms, match the CRM account, generate the invoice, and route anything uncertain to the controller.
+Parsed into trigger, extraction, validation, exception, and sync steps
+I want to build a workflow for managing invoices and dunning emails obtained from stripe
+Processing
+01 Reasoning
+02 Browsing templates
+03 Checking integrations
+04 Reasoning
+05 Reading available blocks
+Loopfour turns the walkthrough into deterministic workflow code with triggers, extraction, validation, exception routes, and sync steps.
+Event trigger configured
+Rules and thresholds mapped
+Exception route added
+Dry run ready for approval
+Deterministic pipeline
+Trigger
+Contract signed
+Extract
+Terms parsed
+Validate
+Policy checked
+Exception
+Route uncertain
+Sync
+GL updated
+Approve a dry run, watch it in observability mode, then let it run on events while exceptions wait for human approval.
+Live runs
+Event-triggered
+Live
+Recent runs last 12
+Exceptions
+Invoice #8842 over threshold Waiting approval
+Audit trail updated
+Workflow walkthrough Deterministic code Approved dry run
+If a person does it the same way every time, Loopfour can run it.
+These are starting templates. Every one is customized to how your company actually works.
+Signed Contract to Cash, Automatically
+Detect a signed contract, extract billing terms, match CRM data, send the invoice, and book revenue with every action logged.
+trigger
+Extract terms
+billing data parsed
+Invoice sent
+customer notified
+Revenue booked
+ERP updated
+Contract-to-cash
+Acme Corp - order form signed
+Billing workflow generated from approved contract terms
+Plan: Enterprise Annual
+Billing start: Jun 1, 2026
+Amount: $42,000
+Status Booked with audit trail
+Stop running finance across five disconnected tools.
+Your automations are scattered across AI tools, scripts, and spreadsheets. Loopfour unifies finance workflows into one governed portal with live triggers, controls, and audit-ready exception handling.
+A workflow run your auditors can inspect.
+Not a chatbot. A deterministic AI agent for finance operations that follows configured rules, routes exceptions, and keeps every action reviewable.
+Workflow run
+Cash application flow
+Ready
+“What used to take a 3-person team full days is now fully automated. Discrepancies get caught before posting, not at month-end.”
+Everyset finance team
+Read the case study
+Entertainment & Media
+900+
+workflow runs in a single day
+Completed workflow runs in Loopfour's run log for Everyset during one peak production day (24 hours UTC) in late July 2026. Typical active days run in the hundreds.
+manual data entry required
+Since the first full month after go-live, no Everyset finance user re-keys invoice line items into QuickBooks Online. Customer, invoice and journal entry records are written by the workflow. People review the exceptions the workflow flags and approve each daily batch before it posts.
+FAQ
+Common questions from finance leaders.
+No. A Loopfour agent runs programmatic, deterministic steps that you approved. AI is called only inside steps that need interpretation, such as reading a contract, with confidence thresholds and human fallback. It never adds, skips or reorders a step.
+It runs a whole workflow end to end across your systems, from the trigger to the final post, and routes exceptions to the right owner with the context attached. What it does at each step is fixed in advance and logged.
+No. Loopfour automates the work between your existing tools. If everything already lives in your ERP, you may not need a separate billing system at all.
+Where API calls are metered, expensive, or unavailable, Loopfour can connect through secure browser automation instead.
+Loopfour does. We build, monitor, and maintain the workflows. When repeated exceptions show that a rule needs to change, we flag it and update the workflow with your approval.
+A simple workflow can deploy in a couple of days; complex, multi-system workflows typically take a few weeks. We start with one high-exposure workflow and a fast win.
+Yes. Every run is logged with an execution tree, approvals, and a record of who did what, so an auditor can see what ran, who approved it, and what was written to your systems. Logs are filterable by workflow, date, amount, and entity.
+Yes. Workflows are deployed per environment today, and we set up the structure that fits your organization, entities, clients, and approval model.
+Still evaluating a workflow? Contact sales and we will map the first automation path with you.
+Not ready to talk? Read first.
+Close, AR, and rev rec, automated with the audit trail intact.
+No spam. Unsubscribe anytime.

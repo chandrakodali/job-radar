@@ -9,12 +9,17 @@ George Head of Engineering Strategy
 George leads engineering strategy at Terra, having previously co-founded and sold Foody in his country's biggest ever tech acquisition. Watch the video to learn more.
 Alex Head of Product Engineering
 Alex leads product engineering at Terra, having joined when the company had zero customers, and competes in dance battles. Watch the video to learn more.
+Cameron AI Engineer
+Cameron builds the tools that let AI make sense of health data at Terra, and spent two years at university writing a poem a week. Watch the video to learn more.
 Design
 Vanessa Chief Design Officer
 Vanessa is Chief Design Officer at Terra, having joined when the team was 95% engineers and design was an afterthought. Watch the video to learn more about her journey.
 Commercial
 Anna Commercial Lead
 Anna leads Commercial Partnerships at Terra, having previously worked as a translator and interpreter before moving into HealthTech. Watch to learn more about her journey.
+Research
+Alistair Head of Research
+Alistair leads research at Terra, having won two Olympic golds in triathlon over an 18-year professional career. Watch the video to learn more.
 How we work
 How we think, and what we hire for. Engineering, design, research and commercial alike.
 First principles thinking
@@ -72,14 +77,14 @@ Our process consists of 4 interviews. End-to-end, this takes less than 2 weeks.
 Designer
 Design · London or San Francisco · On-site
 Apply
-Commercial Lead
-London · On-site
 Forward Deployed Engineer
 Engineering · London or San Francisco · On-site or Remote
-Frontend Engineer
-Engineering · London · On-site
+Commercial Lead
+London · On-site
 Sales Strategist
 London or San Francisco · On-site
+Frontend Engineer
+Engineering · London · On-site
 AI Engineer
 Senior Software Engineer
 AI and Health Researcher

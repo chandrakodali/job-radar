@@ -45,7 +45,7 @@ Are up for up to 30% travel for conferences and customer meetings
 Why JustAI
 Join an early sales team with real ownership over how we grow revenue
 Sell a product that proves its own ROI
-Work directly with founders who led growth at Twitter and Pinterest
+Work directly with a founder who led growth at Twitter and Pinterest
 Competitive base, commission and meaningful equity
 Our culture and how we work
 We’re a sports team. We play to win, together.
@@ -114,6 +114,7 @@ What we look for
 2+ years of full-stack experience with strong backend skills.
 You’ve built platforms end to end with a focus on product requirements.
 A quick learner who thrives in a fast-paced, constantly evolving environment.
+The team
 Working at JustAI
 How we work
 Design, implement and QA large customer features end to end, from scoping new customer
@@ -124,8 +125,8 @@ Own top-of-funnel pipeline and the number of qualified meetings booked for our A
 One room in San Francisco
 Every seat is in person and full time. We build shoulder to shoulder.
 Account Executive and Demand Generation: on site, 5 days a week, with up to 30% travel.
-You work with the founders
-Every role works directly with Neha and Jeff, on problems customers have today.
+You work with the CEO
+Every role works directly with Neha, on problems customers have today.
 The office in San Francisco
 Launch event at J.P. Morgan, October 28, 2026
 What you get
@@ -144,11 +145,9 @@ $120K–$160K
 The company
 Strong backing
 Base10, Y Combinator and Peak XV back JustAI, with a $17.5M Series A led by Base10.
-Founders who’ve done it
-Work directly with founders who led growth at Twitter and Pinterest.
-Neha Mittal, Co-founder and CEO. Pinterest, Twitter.
-Jeff Hara, Co-founder and
-CTO. Twitter, Automattic, Mercari.
+A founder who’s done it
+Work directly with Neha Mittal, Co-founder and CEO, who led growth at Pinterest and
+Twitter.
 Customers
 Brands like Coursera, Notion, Experian and Acorns rely on JustAI to reach their
 customers.

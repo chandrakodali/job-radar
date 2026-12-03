@@ -1,8 +1,8 @@
 Saleor Commerce Cloud
 API Calls Hourly
-814,114
+1,131,949
 24h peak
-1,059,669
+1,214,436
 Handling 1B+ requests a month
 Transacting 400k orders a month
 Open Source
@@ -16,15 +16,15 @@ Decomposable
 NEW
 Paper Storefront
 Latest Releases
-15 days ago 3.23.50
-29 days ago 3.22.77
+1 day ago 3.23.51
+30 days ago 3.22.77
 2 months ago 3.21.71
 Your store's vitals → Your store's vitals, now in Saleor →
 Cloud Activity Hourly
 API Calls
 Latest releases
-3.23.50 15 days ago
-3.22.77 29 days ago
+3.23.51 1 day ago
+3.22.77 30 days ago
 3.21.71 2 months ago
 Vision Three ways to build commerce →
 You sell. We make your ecommerce platform work.
@@ -74,7 +74,7 @@ Open standards only. Built on open standards, not proprietary tech and throwaway
 No hostages. Never get trapped by a SaaS platform again.
 🏴‍☠️ Great for any complex commerce
 But let's be honest — not for everyone
-Saleor is for commerce teams that want control and flexibility. More freedom, more power… and yes, a bit more responsibility and commitment. We might not be for you if:
+Saleor is an open source ecommerce platform for teams that want control and flexibility. More freedom, more power… and yes, a bit more responsibility and commitment. We might not be for you if:
 Love tight coupling
 Your engineers may not want to work in the programming language they're already proficient with, right? Maybe they don't care about industry standards either. And maybe they love all those obscure DSLs to be part of their job.
 Love proprietary standards

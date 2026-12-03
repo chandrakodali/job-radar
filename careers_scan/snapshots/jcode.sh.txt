@@ -165,7 +165,7 @@ Self dev mode
 Jcode is inventing a new form of customizability. One that doesn't limit you to what a plugin or extension can do. Tell your jcode agent to enter self dev mode, and it will start modifying its own source code. Jcode is optimized to iterate on itself. There is significant infrastructure around self development, which allows it to edit, build, and test its own source code, then reload its own binary and continue work in your (potentially many) sessions, fully automatically.
 System prompt.
 The base prompt in every Jcode session, live from master. AGENTS.md, CLAUDE.md, and self-dev mode add to it.
-248 tokens in v0.95.0 · source
+194 tokens in v1.4.0 · source
 Fetching the current base prompt from GitHub…
 System prompt size over time
 Tokens per release (o200k_base) method
@@ -174,11 +174,11 @@ Think our prompt is too big? Compare it against your favorite coding agent.
 Harness
 Core tokens
 Measured scope
+Jcode
+194
+normal core
 336
 default core; normalized docs paths; no tool descriptions
-Jcode
-671
-normal core
 1,766
 provider fallback
 ≈2,300
@@ -225,34 +225,31 @@ Super+N opens a session beside the one you are in.
 Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
-v1.2.4
-2026-11-30 · 2d ago
-Release notes pending. Automatically listed from commit messages.
-feat add live BYOK Vault tab backed by AuthProxy /v1/vault/summary
-feat show runtime version and last-updated age in dashboard header
-feat add explicit session counts and per-component RAM profile breakdown
-commit Clear stale goal cannot_complete when resuming or adding work
-v1.2.3
-feat wire BYOK OAuth import, ByokTenantProvider, and full Jcode TUI for --serverless
-feat add event-driven release reload (/v1/admin/reload) and checkpoint-resume on boot
-v1.2.2
-chore point desktop launcher at https://runtime.jcode.sh
-fix explicitly strip selfdev, desktop_selfdev, and debug_socket from serverless registry
+Unreleased
+2026-12-02 · 1d ago
+Changes since v1.4.0
+Automatically listed from commit messages.
 docs update downloads badge
-fix point DEFAULT_SERVERLESS_URL at https://runtime.jcode.sh
-v1.2.1
-commit Update README mark to front-angle GPU SDF render
-feat include hosted Linux ARM64 in direct self-dev releases
-feat wire live Jcode account verifier (api.jcode.sh/v1/me) into start_agent_gateway
-fix give FreeBSD release VM 10 GB RAM + 4 GB swap to prevent OOM
-commit Render assistant transcript messages in cyan labeled boxes
-commit Revert "Render assistant transcript messages in cyan labeled boxes"
-feat switch jcode --serverless to SSH-free HTTPS /v1/auth/exchange client
-v1.2.0
-tui auto-normalize voice waveform height to visible peak
-commit Update README mark to GPU SDF drafted + cross-hatch style
-fix propagate exit code in run_with_mirror_retry and verify macOS asset before titling
-chore bump version to 1.2.0 and sync Cargo.lock
-v1.1.9
+v1.4.0
+ACP images, faster startup, and reliable recovery
+Release highlights.
+highlight Antigravity now connects and signs in through its official ACP integration
+highlight ACP conversations support image attachments and durable session restoration
+v1.3.2
+2026-12-01 · 2d ago
+Release notes pending. Automatically listed from commit messages.
+fix prefer discovered future GPT frontier models in fallback ranking
+v1.3.1
+feat delegate Antigravity tasks through official ACP runtime
+v1.3.0
+Serverless HTTPS TUI & BYOK Vault, plus multi-platform release
+highlight Serverless mode (jcode --serverless) now connects over HTTPS (/v1/auth/exchange) without SSH, supports BYOK OAuth import, and runs the full Jcode TUI.
+highlight Added a live BYOK Vault tab and dashboard header showing runtime version, last-updated age, explicit session counts, and per-component RAM breakdown in the serverless TUI.
+highlight Added event-driven release reload (/v1/admin/reload) with checkpoint-resume on boot for serverless runtimes.
+v1.2.5
+docs update weekly stars chart
+commit Refresh Account router UI after banked usage resets
+v1.2.4
+2026-11-30 · 3d ago
 release View the full release on GitHub
 in maintenance

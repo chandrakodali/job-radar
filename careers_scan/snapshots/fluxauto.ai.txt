@@ -2,7 +2,7 @@ We're hiring
 Build the future of
 autonomous mobility
 The Flux Auto Team is deploying physical AI in warehouses and factories across forklifts, pallet jacks and tow trucks. We move fast, ship real solutions, and give our team outsized ownership.
-Apply Now →
+See Open Roles →
 "We're automating the backbone of global industry - one forklift at a time. "
 Every warehouse, factory, and distribution centre in the world runs on manual labour that's increasingly hard to find, expensive to retain, and dangerous in tight spaces. We're the team building the technology that fixes this - and we want people who are obsessed with real-world impact, not just demos.
 How we hire
@@ -31,8 +31,52 @@ Go to the floor
 The best insights come from being in the warehouse, not in a meeting room. We talk to operators, watch how the machines behave, and build for what's actually needed - not what we assumed in a spec doc. One size does not fit all.
 Raise the bar
 We hold the work to a high standard because our machines operate in real environments around real people. Good enough isn't good enough. If something can be more reliable, safer, or faster - we make it so.
+Open positions
+14 roles open now
+We hire for skill, drive, and fit — not pedigree. Pick a role to read the full description, then apply right here.
+AI & Robotics
+AI Research Engineer
+Develop new algorithms and methods for training general-purpose robot foundation models.
+Bengaluru, India Full-time
+Deep Learning & Perception Engineer
+Build deep learning perception for robotics: object detection, tracking and segmentation on image and point cloud data.
+Bengaluru, India Full-time Exp: 2 years
+Path Planning Engineer
+Develop AI-based motion planning and decision-making for self-driving vehicles in dynamic, heterogeneous environments.
+Bengaluru, India Full-time Exp: 2+ years
+Control Systems Engineer
+Develop and validate control algorithms for autonomy levels 3 and 4, from architecture design to deployment.
+Bengaluru, India Full-time Exp: 4+ years
+Mapping & Localization Engineer
+Build the maps and localization that let our retrofitted industrial vehicles know exactly where they are, in warehouses and yards.
+Simulation Engineer
+Build the simulation environments that let us test and validate autonomy before it reaches a real vehicle.
+Hardware & Embedded
+Embedded Systems Engineer – Firmware
+Build and debug firmware for autonomous vehicles and industrial systems, from drivers and RTOS to CAN, sensors and board bring-up.
+Bengaluru, India Full-time Exp: Fresher to 7 years
+PCB Assembly & Electronics Technician
+Hands-on PCB assembly, BGA rework, harness and crimping, and basic hardware troubleshooting for prototype and product development.
+Mechanical Engineer
+Design and build the mechanical systems that retrofit autonomy kits onto industrial vehicles, from concept to field deployment.
+Software
+Full-Stack Engineer – Fleet Dashboard
+Build the fleet dashboard that lets customers monitor, manage and get insight from their autonomous vehicles.
+Field Operations
+Robotics Deployment & Validation Engineer – Field Operations
+Validate and verify robotic systems with the Embedded Hardware and Product Design teams, from test design to on-site deployment.
+Bengaluru, India Full-time Immediate joiner Travel required
+Business & Operations
+Business Development Executive – Logistics & Manufacturing
+Find and win new partners and clients by presenting Flux Auto’s autonomous driving technology.
+Project Manager / Project Coordinator
+Plan, coordinate and track projects across teams, and help them work in Scrum.
+Human Resource Executive
+Support talent acquisition and talent management, from sourcing and onboarding to engagement and HR policy.
+Bengaluru, India Full-time Exp: 1 year
+Don't see your role? Choose “General / Other” in the form below, or email careers@fluxauto.ai .
+Application received
+Thanks for applying. Someone from our team will review your application and get back to you within 5 business days.
 Apply now
 Join Us in our Mission
 Prefer to reach out directly? Email us at careers@fluxauto.ai
-Application received
-Thanks for applying. Someone from our team will review your application and get back to you within 5 business days.

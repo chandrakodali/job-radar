@@ -1,5 +1,5 @@
-Introducing DeepSWE benchmark
-Introducing DeepSWE , our long-horizon coding benchmark
+Read about our long-horizon RL infrastructure
+Read our new post: Scaling our RL infrastructure to long-horizon software tasks
 Careers
 Come build the machinery that makes models more capable.
 We're a small group of intense, driven, relentlessly-curious technologists pouring our energy into the most important problems in AI. We're looking for people that allow us to stay that way.

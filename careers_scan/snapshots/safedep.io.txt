@@ -71,7 +71,7 @@ Confirmed: 2026-11-18 Type: URL Indicator: hxxps://webhook[.]site/d381fd80-ec62-
 Confirmed: 2026-09-23 Type: domain Indicator: skyleen[.]fr Campaign: sckit
 Confirmed: 2026-09-23 Type: npm Indicator: @memtensor/memos-cloud-openclaw-plugin@0.1.21 Campaign: sckit
 Confirmed: 2026-09-30 Type: IP Indicator: 23.27.20[.]187 Campaign: PolinRider
-Download a free sample: ioc.csv, 1,066 indicators
+Download a free sample: ioc.csv, 1,065 indicators
 Open source
 Open source you can verify.
 A unified platform for your team.

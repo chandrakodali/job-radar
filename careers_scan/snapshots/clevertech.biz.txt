@@ -16,6 +16,17 @@ Coached, not managed
 Two dedicated coaches from day one: one for technical mastery, and one for the skills that make you a trusted partner to clients.
 Open positions. Find your specialty.
 Roles for engineers, data and AI specialists, architects, designers, product analysts, quality specialists, and business services teams. Build your career from anywhere.
+Loading Jobs...
+How we hire
+Frequently asked questions
+What is the difference between a ‘hot’ and an ‘evergreen’ role?
+What does the interview process look like, and how long does it take?
+What areas of IT and software does Lumenalta specialize in?
+See firsthand what it’s like to work here.
+AI WRAPPED 2026
+What did AI actually do for you this year?
+10 questions. 2 minutes. No email.
+Get your profile
 Select a specialization
 Select a seniority
 Senior AI Engineer
@@ -54,9 +65,3 @@ Senior Databricks Engineer
 Agentic Quality Engineering
 Quality Assurance and Testing
 Senior Azure Databricks Engineer
-How we hire
-Frequently asked questions
-What is the difference between a ‘hot’ and an ‘evergreen’ role?
-What does the interview process look like, and how long does it take?
-What areas of IT and software does Lumenalta specialize in?
-See firsthand what it’s like to work here.

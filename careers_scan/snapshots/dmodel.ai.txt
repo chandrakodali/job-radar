@@ -9,6 +9,9 @@ Open Roles
 Member of Technical Staff: Alignment
 Member of Technical Staff: Generalist - Supercompute
 Member of Technical Staff: Training & RL Research
+Contact
+Questions? Email us at
+info@dmodel.ai
 Blog
 Discovering Concept-Editing Algorithms With LLM Agents
 Scherlis and Bishka, et al., July 2026
@@ -55,22 +58,3 @@ operations
 singer
 alexana
 curry
-summer 2027 interns
-aarush
-aayan
-abhishek
-albert
-angela
-austin
-avni
-avnith
-bill
-clinton
-jaydon
-josh
-mihir
-nived
-smaran
-spencer
-raymond
-tristan
