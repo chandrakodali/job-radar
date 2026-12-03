@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**186 jobs**, newest first. Updated Thu Dec 3, 12:53 PM CST from 15,481 company job boards and other sources.
+**187 jobs**, newest first. Updated Thu Dec 3, 1:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (24)](#sunday-nov-29-24) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (2)](#thursday-nov-26-2)
+Coverage check: of 3,263 matching jobs that job sites and feeds listed this week, 1,410 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (22)
+Jump to: [Thu 3 (23)](#thursday-dec-3-23) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (38)](#monday-nov-30-38) · [Sun 29 (24)](#sunday-nov-29-24) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (2)](#thursday-nov-26-2)
+
+## Thursday, Dec 3 (23)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:42 PM | [Cloud Infrastructure Software Engineer](https://jobs.apple.com/en-us/details/200697748/cloud-infrastructure-software-engineer) | Apple | United States of America | 65 |  |
 | 12:07 PM (seen) | [CISO Infrastructure Site Reliability Engineer](https://careers.ibm.com/careers/JobDetail?jobId=147408) | IBM | Austin, United States | 45 |  |
 | 11:24 AM | [DevOps](https://job-boards.greenhouse.io/trace3/jobs/596239) | Trace3 | United States | 65 |  |
 | 11:08 AM | [Security Engineer (Platform) - own all things data, apps, agent, cloud](https://news.ycombinator.com/item?id=50748914) | Somana | EE, Robotics, FE, FDE, & Security Eng's | 65 |  |
@@ -234,7 +237,7 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 11:37 PM (seen) | [SRE II – (Enterprise Technical Support Linux Virtualizations / Networ…](https://jobs.jobvite.com/nutanix/job/oAFMzfwk) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57780) | Corpay | Beaverton, OR, US | 60 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (414)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (415)
 
 <details><summary>Show</summary>
 
@@ -244,6 +247,7 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 3:24 PM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205257546885_77&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 8+ yrs exp; senior title; needs: TS/SCI clearance |
 | 3:01 PM | [Senior Linux Systems Administrator - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205256838752_44&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
 | 2:38 PM | [Linux Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=199260cf-4b15-410c-9970-1d94a408c2d5&ccId=19000101_000001&jobId=9201502828146_69&lang=en_US) | 199260Cf 4B15 410C 9970 1D94A… | Laurel, MD | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 12:43 PM | [Senior Systems Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6278181004) | Two Six Technologies | Herndon, Virginia (onsite) | 40 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
 | 12:36 PM | [Infrastructure Reliability Engineer](https://job-boards.greenhouse.io/commvault/jobs/5496507008) | Commvault | Tinton Falls, New Jersey, United States… | 60 | rules: 3+ yrs exp; needs: Must be a US Citizen |
 | 12:19 PM | [Senior Cloud Engineer IS - Hybrid](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/476627) | Evac Fa Us2 Oraclecloud Com | Fullerton, CA, United States; WA, Unite… (hybrid) | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:14 PM | [Build and Release Engineer - HSS](https://jobs.apple.com/en-us/details/200689510/build-and-release-engineer-hss) | Apple | United States of America | 50 | rules: adjacent title, little DevOps/cloud work in the text |
@@ -639,7 +643,6 @@ Jump to: [Thu 3 (22)](#thursday-dec-3-22) · [Wed 2 (43)](#wednesday-dec-2-43) �
 | 9:06 AM | [Linux Server Admin for Patching and Vulverability Management](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/22896) | Emje Fa Us6 Oraclecloud Com | Atlanta, GA, United States; Birmingham,… | 13 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 11:00 PM | [Homecare Homebase System Administrator](https://careers-goodshepherdhospice.icims.com/jobs/2170/homecare-homebase-system-administrator/job) | Good Shepherd Hospice | Oklahoma City, OK, United States (remote) | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:24 PM | [Senior Cloud Systems Administrator](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5491572008) | Denverbroncosteamllc | Englewood, CO | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 5:28 PM | [Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4568677) | Azure Farms Inc | Moro, OR, United States | 15 | rules: 6+ yrs exp; asks for 6+ years of experience |
 
 </details>
 
