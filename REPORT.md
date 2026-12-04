@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**203 jobs**, newest first. Updated Thu Dec 3, 7:23 PM CST from 15,481 company job boards and other sources.
+**204 jobs**, newest first. Updated Thu Dec 3, 7:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (44)](#thursday-dec-3-44) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (2)](#thursday-nov-26-2)
+Coverage check: of 2,912 matching jobs that job sites and feeds listed this week, 1,112 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (44)
+Jump to: [Thu 3 (45)](#thursday-dec-3-45) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (2)](#thursday-nov-26-2)
+
+## Thursday, Dec 3 (45)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:19 PM | [Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure](https://jobs.apple.com/en-us/details/200697870/senior-site-reliability-engineer-cloud-platform-ml-infrastructure) | Apple | United States of America | 55 | senior title, years not stated |
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 60 |  |
 | 6:34 PM | [DevOps Engineer, G&A Solutions Engineering (GSE)](https://jobs.apple.com/en-us/details/200697414/devops-engineer-g-a-solutions-engineering-gse) | Apple | United States of America | 65 |  |
 | 6:32 PM | [Cloud Engineer II](https://job-boards.greenhouse.io/trace3/jobs/8444465?gh_jid=8444465) | Trace3 | Denver, CO | 55 | 3+ yrs exp |
@@ -251,17 +254,19 @@ Jump to: [Thu 3 (44)](#thursday-dec-3-44) · [Wed 2 (41)](#wednesday-dec-2-41) �
 | 11:37 PM (seen) | [SRE II – (Enterprise Technical Support Linux Virtualizations / Networ…](https://jobs.jobvite.com/nutanix/job/oAFMzfwk) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57780) | Corpay | Beaverton, OR, US | 60 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (443)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (445)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer, Region Reliability](https://www.amazon.jobs/en/jobs/10620608/software-development-engineer-region-reliability) | Amazon Development Center U.S… | Denver, Colorado, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
+| 1:11 AM | [Engineer II, Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618443) | Enchanted Rock Management LLC | Houston, TX, United States | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:58 PM | [Senior DevSecOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=750c862e-b802-49e4-952d-5049b07cf887&ccId=19000101_000001&jobId=9204627206187_7&lang=en_US) | 750C862E B802 49E4 952D 5049B… | US | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:53 PM | [Senior DevOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=750c862e-b802-49e4-952d-5049b07cf887&ccId=19000101_000001&jobId=9204627204945_103&lang=en_US) | 750C862E B802 49E4 952D 5049B… | US | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:37 PM (seen) | [Enterprise Cloud Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/14202002-Enterprise-Cloud-Engineer/) | Beyondsof |  | 60 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 6:35 PM | [Cloud Engineer III](https://job-boards.greenhouse.io/trace3/jobs/8444548?gh_jid=8444548) | Trace3 | Denver, CO | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| 5:59 PM | [Mainframe Site Reliability Engineer / Observability SME](https://jobs.workable.com/view/5eHcdsCtWXFiMC927Cv7Xs/mainframe-site-reliability-engineer-%2F-observability-sme-in-johnston-at-wavestrong%2C-inc.) | WaveStrong, Inc. | Johnston, Rhode Island (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:56 PM | [AWS Engineer / DevOps & Cloud Infrastructure](https://jobs.ashbyhq.com/Elveo/76004804-0652-458b-abc0-8f05ecc7287f) | Elveo | Remote (remote) | 52 | rules: 4+ yrs exp; location unclear; needs: ITAR |
 | 5:56 PM | [Network Engineer](https://jobs.ashbyhq.com/Elveo/3a3d773e-b5d5-46ee-8fc6-712666806c1f) | Elveo | Hybrid; Chantilly, VA; Lynk US Headquar… (hybrid) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 5:17 PM | [Senior IT Systems Administrator](https://jobs.ashbyhq.com/abby-care/1fa986b4-80c9-439f-903e-f5a3d9a7e246) | Abby Care | San Francisco (hybrid) | 40 | rules: 6+ yrs exp; senior title; E-Verify; asks for 6+ years of exper… |
@@ -655,8 +660,6 @@ Jump to: [Thu 3 (44)](#thursday-dec-3-44) · [Wed 2 (41)](#wednesday-dec-2-41) �
 | 1:25 PM | [IT - Senior FinOps & Tokenomics Technical Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2629431) | Ejhp Fa Us6 Oraclecloud Com | Cleveland, OH, United States | 13 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Systems Software Engineer - Infrastructure](https://nvidia.eightfold.ai/careers/job/893396868931) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Storage Production Engineer - DGX Cloud](https://nvidia.eightfold.ai/careers/job/893395627141) | Nvidia | Santa Clara, CA, US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| date only | [Senior FPGA Prototyping Platform Engineer](https://nvidia.eightfold.ai/careers/job/893395108743) | Nvidia | Santa Clara, CA, US (onsite) | 33 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Senior DGX Cloud AI Infrastructure Software Engineer](https://nvidia.eightfold.ai/careers/job/893393115205) | Nvidia | Santa Clara, CA, US; Austin, TX, US; WA… (remote) | 25 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
