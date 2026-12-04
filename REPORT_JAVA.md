@@ -1,12 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Fri Dec 4, 12:53 AM CST from 15,481 company job boards.
+**71 jobs**, newest first. Updated Fri Dec 4, 12:54 AM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-41 repeat listings (same company and title in another place or on another source) are merged into one row.
+42 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+Coverage check: of 4,388 matching jobs that job sites and feeds listed this week, 2,186 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
+
+## Friday, Dec 4 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 12:44 AM | [Software Engineer II - Backend](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302438) | Uber | San Francisco, CA, United States; New Y… | 35 | 3+ yrs exp; requires Java |
 
 ## Thursday, Dec 3 (18)
 
@@ -31,13 +39,12 @@ Jump to: [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (13)](#wednesday-dec-2-13) �
 | 10:40 AM | [Software Engineer III](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5316099007) | Tracelinkinc | US - MA - Wilmington | 45 | 3+ yrs exp; senior title; requires Java |
 | 7:00 AM | [Senior Software Engineer - Corporate Systems](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/95150) | Macy's | Johns Creek, GA, United States | 40 | senior title, years not stated; requires Java |
 
-## Wednesday, Dec 2 (13)
+## Wednesday, Dec 2 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:01 PM | [1214 - AWS Java Developer](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) | Gofasti | Remote (remote) | 52 | 3+ yrs exp; location unclear |
 | 4:03 PM | [Fullstack Software Engineer III - Java/Spring/Cloud/ReactJS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806611) | JP Morgan Chase | OH, United States | 60 | 3+ yrs exp; senior title |
-| 3:34 PM | [Software Engineer II - Matching Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304215) | Uber | San Francisco, CA, United States; Seatt… | 40 | requires Java |
 | 1:22 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350172) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 | 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://ford.eightfold.ai/careers/job/563568454162986) | Ford | Redford Charter Twp, MI, US (onsite) | 55 | 3+ yrs exp; sponsors visas; requires Java |
 | 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73967) | Ford Motor Company | Redford, MI, United States (hybrid) | 55 | 3+ yrs exp; sponsors visas; requires Java |
