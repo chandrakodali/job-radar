@@ -1,17 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Fri Dec 4, 6:08 AM CST from 15,481 company job boards and other sources.
+**343 jobs**, newest first. Updated Fri Dec 4, 6:51 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 161 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (14)](#friday-nov-27-14)
+Coverage check: of 5,680 matching jobs that job sites and feeds listed this week, 1,066 (18%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 4 (10)
+Jump to: [Fri 4 (12)](#friday-dec-4-12) · [Thu 3 (73)](#thursday-dec-3-73) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (14)](#friday-nov-27-14)
+
+## Friday, Dec 4 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:44 AM | [Rotational Analyst, 2027 Leadership Development Program, Chicago](https://jobs.lever.co/ion/ab52a1a4-0523-43fc-8b56-d4bad6a83ea8) | ION Group | Chicago (onsite) | 80 | entry-level title |
+| 6:23 AM | [Merchandising Support Associate - Mens, Polo, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829440) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Orchard Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829570) | Macy's | Westminster, CO, United States | 75 | entry-level title; repost |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Mayfair](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829548) | Macy's | Wauwatosa, WI, United States | 75 | entry-level title |
 | 3:29 AM | [Administrative Support Team Associate, South Coast Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829550) | Macy's | Costa Mesa, CA, United States | 85 | entry-level title; 1+ yrs exp |
@@ -389,7 +393,7 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1715)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1717)
 
 <details><summary>Show</summary>
 
@@ -406,6 +410,9 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | date only | [Technical Support Engineer (Pacific Time)](https://apply.workable.com/laravel/j/068B7DB9E9/) | Laravel | Oregon, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [QA Engineer](https://capcade.bamboohr.com/careers/64) | Capcade | Novi Sad, Vojvodina | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [Apps Dev Intmd Programmer Analyst -Officer](https://citi.eightfold.ai/careers/job/859039281954) | Citi | Tampa, FL, US (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:36 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84405) | BNY | New York, NY, United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
+| 6:12 AM | [00715 - GIS Specialist](https://ertd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35491) | DeKalb County | Decatur, GA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:07 AM | [Implementation Consultant](https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457) | Samsara | Remote - CA; Remote - IL; Remote - Seat… (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:36 AM | [ServiceNow Configuration Admin](https://jobs.lever.co/jobgether/9afbb409-f623-41bf-aa02-dd31900c0a49) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: security clearance |
 | 5:33 AM | [Oracle Platform Developer / Administrator](https://jobs.lever.co/jobgether/5fd24bbb-f27e-4187-a8d4-754f9cdebc03) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:14 AM | [DevOps/Ansible Engineer](https://jobs.lever.co/jobgether/af3bd4ed-6228-480d-9402-4ea60953bc53) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Secret clearance |
@@ -424,7 +431,10 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | 12:30 AM | [R&D Beverage Developer](https://careers.molsoncoors.com/global/en/job/MQXMOLUS40773EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 12:25 AM | [.Net Developer](https://jobs.lever.co/jobgether/39e23a39-a06c-4685-a4d3-ea9996a78be1) | Jobgether | US (remote) | 37 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 11:54 PM | [Helpdesk Analyst (Multiple Positions & Locations)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710185) | Enchanted Rock Management LLC | Cypress, TX, United States +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:00 PM | [Engineering Automation Engineer](https://jobs.dayforcehcm.com/en-US/cokeflorida/CANDIDATEPORTAL/jobs/79993) | Cokeflorida | Tampa, FL, US | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 11:00 PM | [Application Analyst, Supply Chain and Logistics](https://jobs.dayforcehcm.com/en-US/cokeflorida/CANDIDATEPORTAL/jobs/79997) | Cokeflorida | Tampa, FL, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Intermediate Azure Software Developer](https://careers-quest.icims.com/jobs/13731/intermediate-azure-software-developer/job) | Quest Software | Remote, NS, Canada; Nationwide, Canada | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:00 PM | [Software Engineer](https://careers-emcorgroup.icims.com/jobs/57953/software-engineer/job) | EMCOR Group | Cranston, RI, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:06 PM | [Super SWE - AI Factory](https://jobs.lever.co/jobgether/4e23c244-db0f-4f3a-b818-a7c10aa52570) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:34 PM | [Tier 2 Help Desk Specialist](https://jobs.workable.com/view/jTNj2286ceFCJ3GUV9g9gs/tier-2-help-desk-specialist-in-alexandria-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Alexandria, Virginia (onsite) | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 9:27 PM | [Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=562ad1b1-8950-4d30-831c-5e0d165d3d28&ccId=19000101_000001&jobId=9201163314383_85&lang=en_US) | 562Ad1B1 8950 4D30 831C 5E0D1… | Waukesha, WI | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -789,11 +799,5 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | 4:35 PM | [Contract Data Curation Specialist](https://genedx.com/careers/openings?gh_jid=4760244005) | Genedx | Remote (remote) | 52 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | 4:25 PM (seen) | [Business Systems Analyst](https://app.careerpuck.com/job-board/avalara/job/6mHg_keL) | Avalara | Remote, United States (remote) | 27 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 4:23 PM | [Associate, Cybersecurity](https://job-boards.greenhouse.io/brunswickgroup/jobs/8948804002) | Brunswick Group | Washington, District of Columbia, Unite… | 55 | rules: entry-level title; 7+ yrs exp; asks for 7+ years of experience |
-| 4:21 PM | [Full Stack Software Engineer](https://boards.greenhouse.io/abacusinsights/jobs/8969933002?gh_jid=8969933002) | Abacus Insights | United States (remote) | 52 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
-| 4:12 PM | [On-Call Recovery Support Specialist](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164905899-on-call-recovery-support-specialist) | Northwestern Medicine | DeKalb, IL, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:10 PM | [Hardware and Software Test Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5315038007) | ALTEN Technology | Wilmington, MA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:03 PM | [Front-End Developer](https://jobs.lever.co/redhorsecorp/3d17b742-5f9e-4dd7-8816-1935c765a64d) | Redhorse | Alexandria, VA (onsite) | 65 | rules: 3+ yrs exp; needs: security clearance |
-| 4:02 PM | [Support Analyst 1 - Plant Operations](https://ekgz.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1909) | Ekgz Fa Us6 Oraclecloud Com | Cold Spring, KY, United States (onsite) | 75 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
-| 4:02 PM | [Java Developer](https://jobs.lever.co/purvis/07e86c64-97a7-4140-928c-21936d90224a) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
