@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**369 jobs**, newest first. Updated Fri Dec 4, 10:51 AM CST from 15,436 company job boards and other sources.
+**368 jobs**, newest first. Updated Fri Dec 4, 11:07 AM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-168 repeat listings (same company and title in another place or on another source) are merged into one row.
+165 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,766 matching jobs that job sites and feeds listed this week, 1,103 (19%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 4 (31)](#friday-dec-4-31) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (13)](#friday-nov-27-13)
+Jump to: [Fri 4 (31)](#friday-dec-4-31) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (16)](#saturday-nov-28-16) · [Fri 27 (12)](#friday-nov-27-12)
 
 ## Friday, Dec 4 (31)
 
@@ -245,9 +243,8 @@ Jump to: [Fri 4 (31)](#friday-dec-4-31) · [Thu 3 (80)](#thursday-dec-3-80) · [
 | 12:54 PM | [Test Technician](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/175290) | Eiqg Fa Us2 Oraclecloud Com | Cumming, GA, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 | 12:04 PM | [Embedded Software Engineer - University Graduate 2027](https://job-boards.greenhouse.io/verkada/jobs/5298961007) | Verkada | San Mateo, CA United States | 85 | entry-level title; priority company |
 | 11:06 AM | [Field Support Technician](https://job-boards.greenhouse.io/xpanner/jobs/4528927009) | Xpanner | Remote - US (remote) | 72 | 1+ yrs exp |
-| date only | [Trainee Associate Engineer (Factory Automation)](https://globalfoundries.eightfold.ai/careers/job/563980770478488) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
-| date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/992B062AFD/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [New College Grad - Process Integration Engineer, DRAM](https://micron.eightfold.ai/careers/job/45530223) | Micron | Boise, ID, US +1 more (onsite) | 80 | entry-level title |
+| date only | [Trainee Associate Engineer (Factory Automation)](https://globalfoundries.eightfold.ai/careers/job/563980770478488) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
 | date only | [Data Scientist](https://paypal.eightfold.ai/careers/job/274923665651) | PayPal | Chicago, IL, US; Austin, TX, US; Omaha,… (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 | date only | [Associate Machine Learning Engineer](https://apply.workable.com/coldquanta/j/F1497F18F3/) | Infleqtion | Chicago, Illinois, United States +1 more | 70 | entry-level title; no future H-1B sponsorship |
 | date only | [Data Engineer](https://jobs.paccar.com/job/Renton-Data-Engineer-WA-98055/1462241033/) | Paccar | Renton, WA, United States | 80 | 1+ yrs exp; E-Verify |
@@ -258,6 +255,7 @@ Jump to: [Fri 4 (31)](#friday-dec-4-31) · [Thu 3 (80)](#thursday-dec-3-80) · [
 | date only | [Data Center Logistics Associate - Weekend Night](https://jobs.gxo.com/job/Moncks-Corner-Data-Center-Logistics-Associate-Weekend-Night-SC-29461-6601/1454894500/) | GXO Logistics | Moncks Corner, SC, US | 85 | entry-level title; 1+ yrs exp |
 | date only | [Cone Health HeartCare Data Analyst](https://careers.conehealth.com/us/en/job/CHPCHVUSJR157595EXTERNALENUS) | Cone Health | 4810 West Wendover Avenue,Jamestown, NC… (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
 | date only | [Optical Test Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319836337) | Appliedmaterials | Santa Clara, CA, US (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
+| date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/992B062AFD/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Security Team Specialist I- Per Diem](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600077N&lang=en) | Commonwealth of Massachusetts | Massachusetts-Holyoke | 85 | entry-level title; 1+ yrs exp |
 | date only | [#Software Engineer](https://qualcomm.eightfold.ai/careers/job/446722449905) | Qualcomm | Santa Clara, CA, US (onsite) | 83 | 0-2 yrs exp; entry level (from the text) |
 | date only | [New Jersey United States Associate engineer](https://wilsonhcg.avature.net/ctscareers/JobDetail/New-Jersey-United-States-Associate-engineer/183207) | Wilsonhcg Avature Net |  | 63 | entry-level title; location unclear |
@@ -401,7 +399,7 @@ Jump to: [Fri 4 (31)](#friday-dec-4-31) · [Thu 3 (80)](#thursday-dec-3-80) · [
 | date only | [IT Field Service Technician](https://accuratenetworks.bamboohr.com/careers/56) | Accuratenetworks | Edmonton, Alberta | 73 | 1+ yrs exp; entry level (from the text); location unclear |
 | date only | [Job Title: Jr. Business Analyst](https://jobs.bmwgroup.com/job/Rijswijk-Jr_-Business-Analyst/1463436033/) | Rolls-Royce Motorcars |  | 58 | entry-level title; location unclear |
 
-## Friday, Nov 27 (13)
+## Friday, Nov 27 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -417,7 +415,6 @@ Jump to: [Fri 4 (31)](#friday-dec-4-31) · [Thu 3 (80)](#thursday-dec-3-80) · [
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, South Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828157) | Macy's | Miami Beach, FL, United States | 75 | entry-level title |
 | 3:13 PM | [Associate Software Engineer (Remote) / United States](https://jobs.workable.com/view/1vQzJ6gKsgLcBzt5g8wCEU/associate-software-engineer-(remote)-%7C-united-states-in-chicago-at-hirehawk) | HireHawk | Chicago, Illinois (remote) (remote) | 72 | entry-level title |
 | 12:44 PM | [Cybersecurity Analyst](https://jobs.ashbyhq.com/tenex/fe1d3543-ed81-4d64-bf14-e5bbadf5cb00) | Tenex | Kansas City, MO SOC (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
-| date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1779)
 
