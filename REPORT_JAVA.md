@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Fri Dec 4, 12:45 PM CST from 15,481 company job boards.
+**74 jobs**, newest first. Updated Fri Dec 4, 1:30 PM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 48 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,813 matching jobs that job sites and feeds listed this week, 2,397 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (17)](#thursday-dec-3-17) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2)
 
@@ -129,6 +131,7 @@ Jump to: [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (17)](#thursday-dec-3-17) · [We
 | 9:08 AM | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full…](https://jobs.smartrecruiters.com/SyncreonConsulting/744000165264741-java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 8:32 AM | [Backend Engineer](https://jobs.ashbyhq.com/lilt-corporate/cba620d3-a2dd-40f9-9e3b-239465162505) | Lilt Corporate | Washington D.C.; Boston, MA; Indianapol… (hybrid) | 65 | rules: 2+ yrs exp; requires Java; needs: requires US citizenship |
 | 7:26 AM | [API Engineer / Developer](https://job-boards.greenhouse.io/etelligentgroup/jobs/6280642004) | Etelligentgroup | Lanham, Maryland, United States (remote) | 42 | rules: 3+ yrs exp; requires Java; needs: Security Clearance |
+| 11:00 PM | [Full-Stack Developer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32440) | Asrcfh | Egg Harbor Township, NJ, US | 50 | rules: requires Java; needs: security clearance |
 | 11:00 PM | [Software Developer I](https://careers-simventions.icims.com/jobs/1769/software-developer-i/job) | SimVentions | King George, VA, United States (remote) | 57 | rules: entry-level title; requires Java; needs: Secret Clearance |
 | 9:47 PM | [Senior Software Engineer, Partner Integrations](https://job-boards.greenhouse.io/boxinc/jobs/8306361) | Box | Redwood City, CA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 6:57 PM | [Senior Software Engineer](https://githubinc.jibeapply.com/jobs/8889?lang=en-us) | GitHub | United States | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
@@ -199,7 +202,6 @@ Jump to: [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (17)](#thursday-dec-3-17) · [We
 | 12:00 AM | [Senior JAVA Voice Engineer (CX Platform) - Remote (New York)](https://jobs.lever.co/jobgether/b00221f9-cefa-43fb-ab45-4628e449dac3) | Jobgether | New York, NY (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:00 PM | [Senior Software Engineer, CCV Development](https://careers-cotiviti.icims.com/jobs/24117/senior-software-engineer%2c-ccv-development/job) | Cotiviti | South Jordan, UT, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/24876/senior-software-engineer/job) | Cotiviti | South Jordan, UT, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
-| 11:00 PM | [Full Stack Developer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32234) | Asrcfh | Egg Harbor Township, NJ, US | 45 | rules: no future H-1B sponsorship; requires Java; needs: security cle… |
 | 5:21 PM | [Senior API Support Engineer](https://www.bill.com/job?6270621004&gh_jid=6270621004) | Billcom | United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 2:25 PM | [Senior Full Stack Software Engineer - Java/AWS](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214461) | DTCC | Tampa, FL, United States; Jersey City, … | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:42 PM | [Senior Software Engineer  (Data Pipeline Team)](https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807) | Amplitude | San Francisco | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
