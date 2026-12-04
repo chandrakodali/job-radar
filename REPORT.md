@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**209 jobs**, newest first. Updated Fri Dec 4, 7:07 AM CST from 15,436 company job boards and other sources.
+**208 jobs**, newest first. Updated Fri Dec 4, 7:20 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 91 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,134 matching jobs that job sites and feeds listed this week, 1,199 (38%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 4 (6)](#friday-dec-4-6) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8)
+Jump to: [Fri 4 (6)](#friday-dec-4-6) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (7)](#friday-nov-27-7)
 
 ## Friday, Dec 4 (6)
 
@@ -246,7 +244,7 @@ Jump to: [Fri 4 (6)](#friday-dec-4-6) · [Thu 3 (47)](#thursday-dec-3-47) · [We
 |---|---|---|---|---:|---|
 | 2:07 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 50 |  |
 
-## Friday, Nov 27 (8)
+## Friday, Nov 27 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -257,7 +255,6 @@ Jump to: [Fri 4 (6)](#friday-dec-4-6) · [Thu 3 (47)](#thursday-dec-3-47) · [We
 | 12:32 PM | [Google Cloud & Gemini Enterprise Administrator](https://weworkremotely.com/remote-jobs/keeper-security-google-cloud-gemini-enterprise-administrator) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 67 | E-Verify |
 | date only | [Senior Cyber Security Engineer (Platform Security)](https://careers.tesco.com/cs_CZ/careers/JobDetail/Senior-Cyber-Security-Engineer-Platform-Security/221642) | Tesco | Welwyn Garden City, Spojené království … | 50 | senior title, years not stated; location unclear |
 | 10:54 AM | [Security Engineer II - Endpoint Security Platforms (Employee Compute …](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809992) | JP Morgan Chase | OH, United States | 55 | 3+ yrs exp |
-| 7:12 AM | [DevOps Engineer](https://sportec-solutions.jobs.personio.de/job/2909928) | Sportec Solutions Jobs Person… | Unterföhring | 70 | 2+ yrs exp; location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (443)
 
