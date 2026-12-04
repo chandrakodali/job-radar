@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Fri Dec 4, 10:18 AM CST from 15,481 company job boards and other sources.
+**14 jobs**, newest first. Updated Fri Dec 4, 11:58 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,192 matching jobs that job sites and feeds listed this week, 306 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (2)](#sunday-nov-29-2)
 
@@ -40,12 +42,14 @@ Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon
 | 7:47 PM | [Senior Consultant - ICS/OT Cybersecurity](https://job-boards.greenhouse.io/dragos/jobs/5490136008) | Dragos | United States | 60 | 4+ yrs exp; senior title |
 | 4:56 PM (seen) | [Operational Technology Implementation Specialist](https://jerseypost.pinpointhq.com/en/postings/429f6dab-e9e0-40ab-b20d-6a75cc9f4bb9) | Jerseypost | St Saviour, Jersey (onsite) | 50 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (13)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (15)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; needs: Security Clear… |
+| 11:32 AM | [Sr. OT Security Engineer](https://cbdt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/43311) | Cbdt Fa Us2 Oraclecloud Com | Columbus, OH, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [SCADA Patch Validation Lab Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125186EXTERNALENGLOBAL) | Quest Global | Schenectady, New York, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:34 AM | [Digital Power Controls Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4628499) | 4D265716 84A9 4C4E 85D8 1382F… | USA | 30 | rules: 10+ yrs exp; OT network work in the text; asks for 10+ years o… |
 | 9:56 AM | [Senior Engineer, Operational Technology](https://eaton.eightfold.ai/careers/job/687240154930) | Eaton | Charlotte, NC, US; Beachwood, OH, US; J… (onsite) | 50 | rules: 5+ yrs exp; senior title; needs: must be a U.S. person |
