@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Thu Dec 3, 10:46 PM CST from 15,481 company job boards and other sources.
+**71 jobs**, newest first. Updated Thu Dec 3, 11:31 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-46 repeat listings (same company and title in another place or on another source) are merged into one row.
+43 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,368 matching jobs that job sites and feeds listed this week, 2,172 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
 
@@ -13,7 +15,7 @@ Jump to: [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (13)](#wednesday-dec-2-13) �
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 45 | requires Java |
-| 6:27 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=145131) | IBM | Dallas, United States +6 more (hybrid) | 50 | repost |
+| 6:27 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=145131) | IBM | Dallas, United States +4 more (hybrid) | 50 | repost |
 | 4:28 PM | [Software Engineer Web Java Pr](https://softtek.eightfold.ai/careers/job/893399088405) | Softtek | MX (onsite) | 65 | location unclear |
 | 4:03 PM | [Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806526) | JP Morgan Chase | Plano, TX, United States; Columbus, OH,… | 45 | 3+ yrs exp; senior title; requires Java |
 | 3:54 PM | [Software Engineer, Data Platform](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) | Sofi | Seattle, Washington | 60 | 0-2 yrs exp; requires Java |
