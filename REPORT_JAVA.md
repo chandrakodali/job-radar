@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Fri Dec 4, 10:43 AM CST from 15,481 company job boards.
+**72 jobs**, newest first. Updated Fri Dec 4, 11:01 AM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-46 repeat listings (same company and title in another place or on another source) are merged into one row.
+47 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (2)](#friday-nov-27-2)
+Coverage check: of 4,734 matching jobs that job sites and feeds listed this week, 2,354 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2)
 
 ## Friday, Dec 4 (5)
 
@@ -114,13 +116,6 @@ Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (18)](#thursday-dec-3-18) · [We
 |---|---|---|---|---:|---|
 | 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://ford.eightfold.ai/careers/job/563568453688435) | Ford | Dearborn, MI, US (onsite) | 50 | 3+ yrs exp; requires Java |
 | 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69059) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 50 | 3+ yrs exp; requires Java |
-
-## Friday, Nov 27 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 1:57 PM | [Software Engineer, Backend](https://stripe.com/jobs/search?gh_jid=8421387) | Stripe | South San Francisco, CA | 45 | 3+ yrs exp; requires Java |
-| 1:44 PM | [Software Engineer, Reporting Platform](https://stripe.com/jobs/search?gh_jid=8421367) | Stripe | New York, NY | 60 | 2+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (108)
 
