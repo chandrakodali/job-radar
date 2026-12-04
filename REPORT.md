@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**215 jobs**, newest first. Updated Fri Dec 4, 10:20 AM CST from 15,481 company job boards and other sources.
+**215 jobs**, newest first. Updated Fri Dec 4, 10:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 92 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,204 matching jobs that job sites and feeds listed this week, 1,232 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (14)](#friday-dec-4-14) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (7)](#friday-nov-27-7)
 
@@ -263,20 +265,25 @@ Jump to: [Fri 4 (14)](#friday-dec-4-14) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | date only | [Senior Cyber Security Engineer (Platform Security)](https://careers.tesco.com/cs_CZ/careers/JobDetail/Senior-Cyber-Security-Engineer-Platform-Security/221642) | Tesco | Welwyn Garden City, Spojené království … | 50 | senior title, years not stated; location unclear |
 | 10:54 AM | [Security Engineer II - Endpoint Security Platforms (Employee Compute …](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809992) | JP Morgan Chase | OH, United States | 55 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (457)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (462)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:26 PM | [Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4402865) | Accora | Pearl Harbor, HI, United States | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
 | date only | [Software Development Engineer, Region Reliability](https://www.amazon.jobs/en/jobs/10620608/software-development-engineer-region-reliability) | Amazon Development Center U.S… | Denver, Colorado, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859038830541) | Citi | Irving, TX, US (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| date only | [Senior Site Reliability Engineer](https://apply.workable.com/raydar/j/7677CBFE30/) | Raydar | New York, New York, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 10:37 AM (seen) | [Network Engineer 1](https://unisityllc.catsone.com/careers/118468-General/jobs/16879062-Network-Engineer-1/) | Unisityllc |  | 40 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
+| 10:29 AM | [Telecommunications Network Engineer – Basic](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563649) | B0291521 07E0 416D A243 75569… | USA (remote) | 47 | rules: 3+ yrs exp; E-Verify; needs: security clearance |
 | 10:07 AM (seen) | [System Administrator](https://unisityllc.catsone.com/careers/118468-General/jobs/16879026-System-Administrator-L1/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
 | 10:07 AM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16879030-Network-Engineer-2/) | Unisityllc |  | 10 | rules: 5+ yrs exp; needs: security clearance |
 | 9:41 AM | [Cloud Platform Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4733537006?gh_jid=4733537006) | Accenture | Fort Meade, MD | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: active TS/SCI |
 | 9:37 AM | [Senior Software Engineer - Platform and Reliability](https://jobs.lever.co/woven-by-toyota/f01f446a-d465-42e8-b495-084a57f91806) | Woven | Ann Arbor, MI (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:37 AM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710947) | 579F3Dbe 7362 4C54 9324 E9095… | USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
+| 9:30 AM | [AWS Cloud Systems Engineer - Mid](https://jobs.workable.com/view/9YB6tEkSbrkNZE1d5sYxEp/hybrid-aws-cloud-systems-engineer---mid-in-boston-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Boston, Massachusetts (hybrid) | 50 | rules: 6+ yrs exp; needs: Secret clearance |
 | 9:17 AM | [Senior DevOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5262571007) | Scout Motors | Charlotte, North Carolina, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:11 AM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SyncreonConsulting/744000165265101-window-system-administrator-emm-knox-admin-) | Syncreon Consulting | Plano, TX, United States | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; adjace… |
 | 9:07 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 15 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
@@ -664,11 +671,6 @@ Jump to: [Fri 4 (14)](#friday-dec-4-14) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 11:10 AM | [Platform Engineer, Kubernetes](https://jobs.ashbyhq.com/Clera/8370e5f3-185a-44ef-8900-d9e063b6b7d9) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:05 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/f0b87974-07a5-4e48-9868-cc52e99183a7) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | 10:30 PM | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120849-copy-of-copy-of-network-engineer) | Jobs for Humanity | Omaha, NE, United States (hybrid) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
-| 10:29 PM | [Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120809-copy-of-network-engineer) | Jobs for Humanity | Las Vegas, NV, United States (hybrid) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
-| 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
-| 6:42 PM | [Sr. Client Platform Engineer](https://www.zipline.com/open-roles/8217395003?gh_jid=8217395003) | Flyzipline | South San Francisco, California, USA | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 5:59 PM | [MDX000121 System Administrator (A)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7d0583a-068e-4433-ae66-535fa5887aa1&ccId=19000101_000001&jobId=9202112931493_3&lang=en_US) | F7D0583A 068E 4433 Ae66 535Fa… | Huntsville, AL; Lompoc, CA; Colorado Sp… | 50 | rules: needs: Security Clearance |
-| 5:00 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695558) | Soliel LLC | Laurel, MD, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
 
