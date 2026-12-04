@@ -2,7 +2,7 @@ Blog home
 Join us in New York City on June 28-29th for OpenCommerce Conf 2016: http://opencommerceconf.org/
 It’s a 2-day event on E-Commerce with great speakers, Spree success stories, discussion panels for both developers and business people and of course drinks in the afternoon.
 There are thousands of Spree store owners and developers all over the world invested in Spree over the years. Thousands of stores and developers rely on a lean, flexible, extendible Spree open-source software being developed. That is a large community and a foundation of all our open-source efforts.
-Over the past 4 months, we’ve observed increasing interest in Spree 3.1 for new E-Commerce projects big and small. The official Spree Slack channel reached over 555+ members from 20 timezones in only 4 month which is by far a strong choice result during that period among all the Spree-related open-source projects.
+Over the past 4 months, we’ve observed increasing interest in Spree 3.1 for new E-Commerce projects big and small. The official Spree Slack channel reached over 555+ members from 20 timezones in only 4 month which is by far the best result during that period among all the Spree-related open-source projects.
 New Spree extensions pop up, including the official Braintree v.zero & PayPal extension for Spree 2.4, 3.0, 3.1 developed in cooperation with PayPal: https://github.com/spree-contrib/spree_braintree_vzero
 Spree open source project is becoming truly community-driven, transparent and open .
 That is why we organize OpenCommerce Conf – the first Spree-community event since SpreeConf 2014.

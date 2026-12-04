@@ -1,8 +1,6 @@
 Your Career Fulfilled
 Building the world’s leading full-stack fulfillment platform is challenging work. The problems we solve are complex, the pace is fast, and the bar is high. That means ShipBob’s environment isn’t the right fit for everyone, and that’s okay. If you are ready to take ownership, push boundaries, and grow alongside a team that genuinely supports each other, we would love to hear from you.
 See all open positions
-.theme-cobalt .btn-primary {
-background-color: var(–secondary) !important;
 What Is ShipBob?
 ShipBob is a full-stack logistics platform delivering best-in-class fulfillment solutions. There are over thousands of brands who trust our fulfillment services and global network to help scale their ecommerce businesses.
 Our Mission

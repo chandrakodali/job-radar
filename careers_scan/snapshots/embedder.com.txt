@@ -71,7 +71,7 @@ FAQ
 Hardware fit, verified workflows, data handling, and deployment.
 01 Coverage
 Which platforms and peripherals does Embedder support?
-Embedder's catalog covers 600+ platforms from 14 chip and board manufacturers, including ST, NXP, Nordic, Espressif, Infineon, Renesas, Silicon Labs, TI, Microchip, XMOS, and Raspberry Pi, plus 5,800+ peripherals: sensors, radios, power, drivers, converters, displays, memory, connectors, and more. Enterprise teams can add custom platforms and peripherals from their own documentation and target details.
+Embedder's catalog covers 600+ platforms from 14 chip and board manufacturers, including ST, NXP, Nordic, Espressif, Infineon, Renesas, Silicon Labs, TI, Microchip, XMOS, and Raspberry Pi, plus 6,000+ peripherals: sensors, radios, power, drivers, converters, displays, memory, connectors, and more. Enterprise teams can add custom platforms and peripherals from their own documentation and target details.
 Which debug probes and lab instruments does Embedder work with?
 Embedder flashes and debugs through SEGGER J-Link and J-Trace, ST-Link and CMSIS-DAP via OpenOCD, probe-rs, TI XDS, and XMOS xTAG. On the bench it drives Saleae and DSLogic logic analyzers, Digilent WaveForms devices, Nordic PPK2 and Joulescope power analyzers, PicoScope and Siglent oscilloscopes, and SCPI scopes from Rigol, Tektronix, Keysight, Rohde & Schwarz, Teledyne LeCroy, and GW Instek. It also works with CAN adapters and Bluetooth LE devices, and hardware scripts and MCP servers extend it to custom rigs.
 Which EDA tools do you support for schematics?

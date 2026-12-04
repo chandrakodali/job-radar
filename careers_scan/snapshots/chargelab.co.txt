@@ -1,13 +1,47 @@
-Work at ChargeLab
-ChargeLab builds tools that make EV chargers smarter, easier to use, and more sustainable. We're helping businesses, individuals, and governments imagine a cleaner future.
-Why work with us?
-Do your best work at ChargeLab
-We're building critical infrastructure that already impacts thousands of people and will one day touch millions. There is no mission more important than the future of our planet, and that's what we work on every day at ChargeLab.
-Mission-driven
-If you are motivated by breathing clean air, fighting global warming, or developing disruptive technology, ChargeLab's mission aligns with what you believe.
-Once-per-century opportunity
-Automobiles have been powered by petrol since 1892. The switch to electric vehicles is a once-per-century economic and cultural shift.
-Competitive compensation
-Our goal is to attract the best and brightest engineers, developers, and operators. We offer the compensation packages needed to retain top talent.
-Growth mindset
-We are constantly challenging each other to reach higher. ChargeLab is a workplace where ambitious individuals collaborate, learn, and grow.
+Careers
+Build the future of EV charging with us
+ChargeLab is a Toronto-headquartered, North American team building real software for a real industry transition. We hire people who care about the work and the people they do it with.
+See open roles
+Our mission is building EV charging solutions that scale
+In the next 20 years, EVs will replace ICE vehicles as the main way people move around. Switching from gas to electric fuel for transportation requires the largest infrastructure overhaul of our lives.
+ChargeLab's mission is to build EV charging solutions that scale. That means making EV charger deployment fast and affordable, and making charging easy and reliable for every driver.
+ChargeLab sits at the nexus between vehicles, buildings, and the grid. We are pioneers in the new era of transportation and energy.
+OUR VALUES
+How we work
+Be an owner
+Take responsibility for outcomes, not just tasks. Drive end-to-end. Spot problems before they become obvious. Sweat the details, because great work starts with high standards.
+Care personally, challenge directly
+We give clear, direct feedback and treat each other as we'd want to be treated.
+Find the root cause
+Challenges are rarely as they appear on the surface. Be curious. Ask "why?" Pursue the truth. Use data as your compass.
+Increase the speed of learning
+Excellence compounds. The faster we ship, the faster we learn. Focus on MVPs, rapid iteration, and the shortest feedback loop. We win by learning faster than anyone else.
+Be customer-obsessed
+We focus relentlessly on customer needs. What would make their eyes light up? How do we solve problems before they ask? Hold customer empathy above all.
+WHY WORK HERE
+Why ChargeLab
+Real impact
+What you build, sell or support reaches thousands of chargers, and the drivers who rely on them, often within weeks.
+Smart teammates
+A small team that punches well above its weight, with low ego and high standards.
+Hard problems
+EV charging is a new, fast-moving industry: real-time systems, hardware, AI and changing regulations. Whether you're in engineering, sales, operations or support, you'll work on problems no one has solved before.
+Climate aligned
+Everything we do helps electrify transportation. That matters to us.
+BENEFITS
+How we take care of our people
+Generous vacation & time off
+Team members start with 15 vacation days a year (which increases with tenure), plus flexible sick time and a two-week company-wide closure over the year-end holidays.
+Personal and professional growth
+Through ongoing feedback, mentorship, and coaching, work with peers and leaders who are invested in your growth and success.
+Comprehensive health benefits
+All team members receive medical, dental, and vision coverage for themselves and their dependents starting on day one, with no waiting period. We also offer paid parental leave.
+Social connection
+We celebrate our wins together with annual company-wide gatherings, quarterly team events, and casual hangouts. Team members also connect with industry leaders at special events and networking sessions.
+Competitive compensation and equity
+We believe great work deserves great rewards. ChargeLab offers pay and equity that are competitive with the market, helping us attract, retain, and grow with the industry's top talent.
+Recognized as a great place to work
+ChargeLab is certified by Great Place to Work® in Canada. Our team consistently rates us highly on culture, leadership, and growth opportunity.
+Open Positions
+Come work with us
+See all open roles

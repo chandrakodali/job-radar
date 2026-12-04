@@ -1,909 +1,486 @@
 # Careers page changes
 
-Checked 2026-12-04 13:42 UTC: 1757 pages, 85 changed, 46 look like new postings.
+Checked 2026-12-04 21:43 UTC: 1757 pages, 53 changed, 28 look like new postings.
 
-## [Andon Labs](https://andonlabs.com/join)
+## [Amera](https://www.amerahealthsolutions.com/careers)
 
-- added: Join the lab
-- added: We are hiring exceptional engineers and scientists.
-- added: 5 open roles
-- added: Research/Engineering: AI safety and evals San Francisco · $120k–$230k
-- added: Junior AI safety researcher San Francisco · $120k–$230k
-- added: Software/Entrepreneurial: Scaling SAOs San Francisco · $120k–$230k
-- added: Design engineer San Francisco · $120k–$230k
-- added: Member of operations staff San Francisco · $100k–$160k
-- added: Almost no one has priced in what is about to happen. Even startups that say they believe
-- added: in transformative AI don’t act that way.
-- added: If the development of AI goes right, most of humanity’s biggest problems will be solved.
-- added: But there are many potential missteps, with consequences ranging from “missed opportunity”
-- added: to “doom”. The upside only arrives if we avoid them. So in our view, AI safety is not
-- added: opposed to AI progress, it is the key to it.
-- added: With every new model, AI is given more responsibility and freedom to act in the real
-- removed: Join the Lab
-- removed: We are hiring for exceptional engineers and scientists
-- removed: Almost no one has priced in what is about to happen. Even startups that say that they believe in
-- removed: transformative AI don't act that way. As we get closer to a world where the cost of writing
-- removed: software goes to zero, it becomes more important than ever for hackers to be mindful of what
+- added: We'd love to hear from exceptional people within the United States who want to transform healthcare operations. Send us your resume and tell us what role interests you most.
+- removed: We'd love to hear from exceptional people who want to transform healthcare operations. Send us your resume and tell us what role interests you most.
+
+## [Anjuna](https://www.anjuna.io/careers)
+
+- added: Market Development Manager
+- added: United States; Central Time preferred
+- added: Own how new pipeline gets created at Anjuna, from account strategy to the first meeting. Run account-based campaigns with our Account Executives in financial services, fintech, critical infrastructure
+
+## [Artificial Societies](https://societies.ai/company)
+
+- added: Sales
+- added: Founding Account Executive London, New York City
+- removed: Research
+- removed: Commercial
+- removed: Founding Account Executive London, New York
 
 ## [Aspora](https://aspora.com/)
 
-- added: Two homes.
-- added: One financial life.
-- added: Send money home at the live Google rate. Build your savings in India.
-- added: Grow your wealth with 24K digital gold. All your money, connected across both homes, in one place.
-- added: Send money See how it connects
-- added: Send money ?
-- added: You send
-- added: GBP .00
-- added: £1 = ₹120.45
-- added: INR 1,20,450 .00
-- added: Remitly gives ₹ 350.00 less
-- added: Zero fee transfers*
-- added: 2 million+ users have trusted us
-- added: with their finances
-- added: $8 Bn+ Transferred securely
-- removed: Global finance for global Indians
-- removed: Secure, lightning fast transfers at guaranteed Google rates.
-- removed: Send money
-- removed: You Send
-- removed: Live Google rate:
+- added: £1 = ₹120.77
+- added: INR 1,20,770 .00
+- added: Remitly gives ₹ 260.00 less
+- added: ₹1,20,770
+- added: + ₹1,20,770.00
+- added: ₹ 1,20,770.00
+- added: ₹ 1,20,510.00
+- added: ₹ 1,20,237.57
+- added: ₹ 1,19,970.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 4 Dec 2026, 9:40 PM UK time.
+- removed: £1 = ₹120.45
+- removed: INR 1,20,450 .00
+- removed: Remitly gives ₹ 350.00 less
+- removed: ₹1,20,450
+- removed: + ₹1,20,450.00
 
-## [Avoca Systems](https://www.avocasystems.com/careers)
+## [Care Weather](https://www.careweather.com/careers)
 
-- added: Forward Deployed Engineer View role Sydney · Full time, in office Full time, in office
+- added: Explore 8 open roles
+- added: View internship program
+- added: 8 roles shown
+- added: Engineering Internship/Co-op
+- added: Own flight hardware or ground systems, with mentorship from concept to test.
+- added: Springville, UT · Internship / co-op · View opportunity ->
+- added: Full-stack Spacecraft Engineer - GNC
+- added: Take spacecraft pointing and collision avoidance from simulation to orbit.
+- added: Springville, UT · Full time · View opportunity ->
+- added: Full-stack Spacecraft Engineer - Compute and Networking
+- added: Build flight software and satellite mesh networks, then test them in orbit.
+- added: Full-stack Spacecraft Engineer - RF/Microwave
+- added: Build radar and antennas to map ocean winds from space.
+- added: Full-stack Spacecraft Engineer
+- added: Build flight electronics, software, and mechanisms from concept to orbit.
+- removed: Explore 0 open roles
+- removed: 0 roles shown
+- removed: No open roles in this category right now. Check back for future opportunities.
 
-## [Cognizant](https://careers.cognizant.com/india-en/)
+## [ChargeLab](https://chargelab.co/jobs)
 
-- added: Solution Architect
-- added: Enterprise Solution Architect
-- added: BANGALORE, Karnataka, India
-- added: Senior Manager - Legal
-- added: Commercial Legal - Senior Manager
-- removed: Senior Associate - GST
-- removed: Frontier Transformation Lead
-- removed: Chennai, Tamil Nadu, India / BANGALORE, Karnataka, India
-- removed: Director – Alliances Partner Development Lead
-- removed: MUMBAI, Maharashtra, India
-
-## [Coingape](https://coingape.com/careers/)
-
-- added: $52,220
-- added: ▲ 0.49%
-- added: $1,587
-- added: ▲ 4.98%
-- added: $507
-- added: ▲ 0.03%
-- added: $67
-- added: ▲ 5.53%
-- added: $0.8298
-- added: ▼ 3.43%
-- added: $0.9991
-- added: ▲ 0.00%
-- added: $0.1407
-- added: ▲ 3.84%
-- added: $0.0560
-- removed: $51,063
-- removed: ▼ 14.87%
-- removed: $1,502
-- removed: ▼ 10.76%
-- removed: $500
-
-## [dbt Labs](https://www.getdbt.com/about-us/careers)
-
-- added: Principal Software Engineer
-- added: Remote, Arizona, United States, AMER
-- added: Senior Staff Forward Deployed Engineer
-- added: Lead, Competitive Intelligence Specialist
-- removed: Competitive Intelligence Specialist
-
-## [e2e](https://e2e.com/careers)
-
-- added: developer relations engineer devrel worldwide
-- added: growth growth worldwide
-- added: sales sales worldwide
-
-## [Employment Hero](https://employmenthero.com/jobs/)
-
-- added: General Practitioner – Casual FIFO Pool
-- added: Red Lily Health Board (Aboriginal Corporation)
-- added: West Arnhem Region, Northern Territory 0822
-- added: Posted 2 hours ago
-- added: Lifestyle Support Worker
-- added: Autism Queensland
-- added: Sunnybank Hills, Queensland 4109
-- added: Compliance / Legal Specialist
-- added: Climate Friendly Pty Ltd
-- added: Sydney, New South Wales 2000
-- added: Communications Consultant, Digital
-- added: SEC Newgate Pty Limited
-- added: Sydney CBD, New South Wales 2000
-- added: Operations Manager
-- added: Benara Nurseries
-- removed: Support Worker
-- removed: Helping Solutions
-- removed: Bunbury, Western Australia 6230
-- removed: Posted 8 hours ago
-- removed: Operator
+- added: Careers
+- added: Build the future of EV charging with us
+- added: ChargeLab is a Toronto-headquartered, North American team building real software for a real industry transition. We hire people who care about the work and the people they do it with.
+- added: See open roles
+- added: Our mission is building EV charging solutions that scale
+- added: In the next 20 years, EVs will replace ICE vehicles as the main way people move around. Switching from gas to electric fuel for transportation requires the largest infrastructure overhaul of our lives
+- added: ChargeLab's mission is to build EV charging solutions that scale. That means making EV charger deployment fast and affordable, and making charging easy and reliable for every driver.
+- added: ChargeLab sits at the nexus between vehicles, buildings, and the grid. We are pioneers in the new era of transportation and energy.
+- added: OUR VALUES
+- added: How we work
+- added: Be an owner
+- added: Take responsibility for outcomes, not just tasks. Drive end-to-end. Spot problems before they become obvious. Sweat the details, because great work starts with high standards.
+- added: Care personally, challenge directly
+- added: We give clear, direct feedback and treat each other as we'd want to be treated.
+- added: Find the root cause
+- removed: Work at ChargeLab
+- removed: ChargeLab builds tools that make EV chargers smarter, easier to use, and more sustainable. We're helping businesses, individuals, and governments imagine a cleaner future.
+- removed: Why work with us?
+- removed: Do your best work at ChargeLab
+- removed: We're building critical infrastructure that already impacts thousands of people and will one day touch millions. There is no mission more important than the future of our planet, and that's what we wo
 
 ## [Etsy](https://careers.etsy.com/)
 
-- added: Software Engineer II, Seller Promotions
-- added: Software Engineer
-- removed: Senior Manager, Product Research
-- removed: Research
+- added: Staff Product Manager
+- added: Product Mgmt
+- removed: Senior Analyst, Global Mobility & Immigration
+- removed: HR Operations
 
-## [FalkorDB](https://www.falkordb.com/jobs/)
+## [Eyeo](https://eyeo.com/careers/)
 
-- added: Frequently Asked Questions
-- added: Job Opportunities & Application Process
-- added: What job positions are currently open at FalkorDB?
-- added: FalkorDB is hiring for several roles, including Core Developer, Technical Writer, Cloud Architect, Developer Relations Advocate, and Account Executive. Each position is designed to contribute to the g
-- added: Where are FalkorDB's job positions located?
-- added: Most roles are based in Tel Aviv, Israel (Hybrid), with some positions available in the San Francisco Bay Area and Bay Area (Hybrid/Remote PT). Check each job listing for specific location and remote 
-- added: How do I apply for a job at FalkorDB?
-- added: You can apply for open positions directly through the FalkorDB job board. Each job listing includes an application form powered by Formspree. After submitting your application, you will receive a conf
-- added: What is the application process like at FalkorDB?
-- added: After submitting your application via the online form, FalkorDB's team will review your credentials. If your profile matches the requirements, you may be contacted for further interviews or assessment
-- added: What skills are required for technical roles at FalkorDB?
-- added: Technical roles such as Core Developer and Cloud Architect require skills in enterprise solutions, AI/ML frameworks, cloud platforms, containerization, infrastructure as code, CI/CD, and Linux system 
-- added: What makes working at FalkorDB attractive for candidates?
-- added: FalkorDB offers the opportunity to work on cutting-edge graph database technology, direct access to founders and product leadership, a strong product-market fit, and a competitive compensation plan. E
-- added: What is the work environment like at FalkorDB?
+- added: Open roles
+- added: Location
+- added: Role
+- added: Customer Support Specialist, Chinese and English (APAC) (M/F/D) (Freelance)
+- added: Hong Kong / Taiwan
+- removed: We don’t have any open roles at the moment. Please check back soon.
+
+## [Fire Engine Red](https://www.carnegiehighered.com/about/careers/)
+
+- added: Slate Communications Strategist
+- added: Learn More : Slate Communications Strategist
 
 ## [Forem](https://dev.to/t/career)
 
-- added: Your 400 Bookmarked Articles Are Not a Knowledge Base
-- added: The psychological trap of the read-later button
-- added: 𝗝𝗼𝗵𝗻
-- added: for Necoz
-- added: # learning
-- added: # necoz
-- added: 52 reactions
-- added: 8 comments
-- added: What Becoming a Developer Taught Me
-- added: Domenico Tenace
-- added: for The Startup Café
-- added: Dec 4
-- added: # motivation
-- added: 18 reactions
-- added: The More I Learn About Programming, the Less I Feel I Know
-- removed: Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
-- removed: Real-world career advice from a serial tech lead
-- removed: Sylwia Laskowska
-- removed: Nov 30
-- removed: # leadership
-
-## [Future Fields](https://futurefields.io/company/careers/)
-
-- added: Head of Marketing
-- removed: Marketing Lead
-
-## [Giant Swarm](https://www.giantswarm.io/careers#open-positions)
-
-- added: Products
-- added: Curated Platform Stack
-- added: Overview
-- added: Industrial IoT
-- added: Agent Platform
-- added: Manufacturing
-- added: Coding
-
-## [Guesty](https://www.guesty.com/careers/)
-
-- added: Commercial Analyst
-- removed: Business Data Analyst
-
-## [HealthKey](https://gethealthkey.com/)
-
-- added: Time's up
-- added: 0 reviewed 0 passing
-- added: At Oregon Urology Institute, HealthKey reviewed 5,360 patients for PSMA-DC and found 48 who qualified (0.9%) in one week.
-- added: Read the case study
-- added: AI-Powered Patient Identification for Clinical Trial Teams
-- added: Integrate with your EHR and get emailed eligible patients for your clinical trials every day
-- added: ✓ Boost Enrollment ✓ Slash Screen Failures ✓ Maximize Revenue
-- added: ✓ Male, 18 or older
-- added: ✓ Histologically confirmed prostate adenocarcinoma
-- added: ✓ Prior radical prostatectomy or radiation therapy
-- added: ✓ No chemotherapy for prostate cancer
-- added: ✓ ECOG 0–1
-- added: ✓ No visceral metastases
-- added: ✓ Rising PSA after definitive therapy
-- added: ✓ No prior PSMA radioligand therapy
-- removed: AI-Powered
-- removed: Patient Identification
-- removed: for Clinical Trial Teams
-- removed: Integrate with your EHR and get emailed eligible patients for your clinical trials every day ✓ Boost Enrollment
-- removed: ✓ Slash Screen Failures
-
-## [HealthSpark](https://joinhealthspark.com/careers)
-
-- added: Clinical: Greater Los Angeles
-- added: Clinical: California
-- added: Physical Therapist - Build Your Independent Practice with Insurance - San Diego
-- added: San Diego, CA
-- added: Physical Therapist - Build Your Independent Practice with Insurance - Chula Vista
-- added: Chula Vista, CA
-- added: Physical Therapist - Build Your Independent Practice with Insurance - Oceanside
-- added: Oceanside, CA
-- added: Physical Therapist - Build Your Independent Practice with Insurance - Irvine
-- added: Irvine, CA
-- added: Physical Therapist - Build Your Independent Practice with Insurance - Anaheim
-- added: Anaheim, CA
-- added: Physical Therapist - Build Your Independent Practice with Insurance - Santa Ana
-- added: Santa Ana, CA
-- added: Physical Therapist - Build Your Independent Practice with Insurance - Huntington Beach
-- removed: Clinical
+- added: 53 reactions
+- added: 28 reactions
+- added: 2 comments
+- added: What's new on Interviews: a real job-search agent on the homepage
+- added: Alexandr K
+- added: Which UK companies sponsor Skilled Worker visas for software engineers in 2026?
+- added: Abhishek (landed)
+- added: # immigration
+- added: # uk
+- added: 13 min read
+- added: Where to find startup jobs in 2026: the job boards and sources compared
+- added: # startup
+- added: # jobs
+- added: 15 min read
+- added: Netherlands highly skilled migrant visa 2026: which tech companies sponsor, and what they pay
+- removed: 52 reactions
+- removed: 18 reactions
+- removed: I am not an expert. Should I still write?
+- removed: Yonka Ivanova
+- removed: # writing
 
 ## [Hubspot](https://www.hubspot.com/careers/jobs?hubs_signup-url=www.hubspot.com%2Fcareers%2Fremote&hubs_signup-cta=careers-location-hero&page=1)
 
-- added: 64 jobs found
-- added: Partner Development Manager, Growth Accounts
-- added: Locations : Sydney, Australia
-- added: Graduate Opportunity: Business Development Representative
-- added: Outbound Business Development Representative - ANZ
-- added: Locations : Flex - Sydney, Australia
-- added: Vertriebsmitarbeiter/in | Sales Manager - Mittelstand, DACH (Remote)
-- added: Locations : Remote - Germany
-- added: Lead Solutions Engineer - German Speaking
-- added: Locations : Flex - Berlin, Germany
-- added: Lead Solutions Engineer | Upmarket, ANZ
-- added: Locations : Remote - Australia
-- added: Senior Account Executive - Mid Market, UK/I Market (Ireland Based: Office, Flex or Remote)
-- added: Locations : Dublin, Ireland
-- added: Senior Solutions Engineer - Polish speaking
-- removed: 69 jobs found
-- removed: Lead Corporate Account Executive - France
-- removed: Locations : Paris, France
-- removed: Locations : Remote - France
-- removed: Locations : Flex - Paris, France
-
-## [InfraCloud](https://www.improving.com/careers/)
-
-- added: How Intelligent Document Processing Decides What to Trust
-- added: What is intelligent document processing worth if nobody trusts the output?
-- added: Software Development
-- added: Building the Right Team: How Enterprises Choose Custom Software Partners
-- added: How enterprise leaders assess custom software vendors, compare delivery models, and select a build partner with the depth their roadmap requires.
-- removed: RAG vs Fine Tuning for Enterprise AI Systems
-- removed: RAG vs fine tuning comes down to what your team can measure after launch. Compare governance, cost, and evaluation to pick the right approach for enterprise AI.
-- removed: Cloud
-- removed: Integration That Scales: Evaluating API and System Integration Partners
-- removed: Learn how to evaluate API and system integration partners on architecture, governance, and delivery model, with eight firms compared side by side.
+- added: 65 jobs found
+- added: Head of Growth Marketing
+- added: Teams : Marketing
+- added: Locations : Remote - USA
+- added: Principal Software Engineer- Data Infrastructure (SQL)
+- added: Locations : Flex - Cambridge, Massachusetts
+- added: Quote-to-Cash Coordinator - English Speaking
+- added: Teams : Finance
+- added: Locations : Sofia, Bulgaria
+- removed: 64 jobs found
+- removed: Senior Solutions Engineer - Polish speaking
+- removed: Locations : Remote - Ireland
+- removed: Corporate Account Executive (Based in Colombia)
+- removed: Locations : Remote - Colombia
 
 ## [Jcode](https://jcode.sh/careers)
 
-- added: 2026-12-03 · 1d ago
-- added: commit Retry Anthropic pre-header H2 keepalive failures over HTTP/1.1
-- added: commit Add opt-in on-demand MCP tool exposure
-- added: commit Resume picker: keep search results visible across session list refreshes
-- added: commit Replace vague 'finalizing' status with concrete post-response turn steps
-- added: commit Show running tool on ToolExec so long tools never render as post-response step
-- added: desktop_selfdev add before-after UI diff action with release attachment
-- added: commit Compress eligible Anthropic HTTP/1 fallback retries in auto mode
-- added: commit Do not mistake buffered request bodies for a fast uplink
-- added: fix stop requesting urxvt 1015 mouse mode on Windows
-- added: gemini retry transient 429/5xx on API-key interactions and stream paths
-- added: 2026-12-02 · 2d ago
-- added: 2026-12-01 · 3d ago
-- added: 2026-11-30 · 4d ago
-- removed: 2026-12-02 · 1d ago
-- removed: 2026-12-01 · 2d ago
-- removed: 2026-11-30 · 3d ago
+- added: 2026-12-04 · today
+- added: fix start the macOS menu bar helper from the daemon so Desktop-only users get it
+- added: style cargo fmt
+- added: fix retry ACP spawn on transient ETXTBSY
+- added: commit Default interactive sessions to serverless runtime; add --no-serverless / JCODE_SERVERLESS=0 opt-out
+- added: ci allow 4 hosted compiler jobs instead of 1 (CI build ran serially for 22 min)
+- added: commit Show serverless badge pinned left in overscroll line; label default serverless sessions
+- added: serverless named execution environments with env list/switch/wait tool
+- added: serverless TLS worker attach, auto grant, --env-name and --persist for exec-worker
+- added: chore restore code-size, test-size and swallowed-error ratchets
+- added: commit Make serverless opt-in until onboarding is ready (JCODE_SERVERLESS=1 / --serverless)
+- added: chore split remote_exec and cli args under code-size ratchet
+- added: onboarding serverless runtime toggle (on by default, Space flips), saved to features.serverless
+- added: fix refresh Cargo.lock, clippy fixes, update jobs default test
+- removed: 2026-12-03 · 1d ago
 
 ## [Kake](https://kake.co/jobs)
 
-- added: Senior Software Engineer (Go/AWS)
-- removed: Senior Software Engineer (Go/AWS/AWS Connect)
+- added: Microsoft Dynamics (Great Plains) Specialist
+- added: Great Plains SQL
 
 ## [Luxoft](https://career.luxoft.com/)
 
-- added: Senior C#/.NET Developer
-- added: Remote Poland, Poland
-- added: C#/VB.NET
-- added: Senior AI Platform Infrastructure Engineer
-- added: AI/ML
-- added: Krakow, Poland
-- added: Senior Python Developer
-- added: Bengaluru, India
-- added: Python
-- added: Senior Hogan Umbrella Developer
-- added: Hogan
-- added: Remote United Kingdom, United Kingdom of Great Britain and Northern Ireland
-- removed: Lead Software Engineer – Java / React / Agentic AI
-- removed: Java Full Stack
-- removed: Program Release Manager
-- removed: Integration Engineering
-- removed: Data Engineer
+- added: Senior AI Engineer
+- added: AI Solutions
+- added: ML Engineer
+- added: Gothenburg, Sweden
+- added: Anywhere, Anywhere
+- added: Senior Java Developer
+- added: London, United Kingdom of Great Britain and Northern Ireland
+- added: Java
+- added: Senior Full Stack Developer (SQL & OracleDB & Javascript)
+- added: Remote Ukraine, Ukraine
+- added: SQL (PL/SQL - Oracle)
+- added: System Test Engineer - Driving
+- added: Prague, Czechia
+- added: Manual Testing
+- removed: Senior C#/.NET Developer
+- removed: Remote Poland, Poland
+- removed: C#/VB.NET
+- removed: Senior AI Platform Infrastructure Engineer
+- removed: Senior Python Developer
 
-## [Mobius Materials](https://www.mobiusmaterials.com/jobs)
+## [MailerLite](https://www.mailerlite.com/jobs)
 
-- added: Head of Sales
-- removed: Director of Sales
+- added: Engineering Manager
 
-## [Muzz](https://muzz.com/us/en/careers/)
+## [Muse Group](https://www.mu.se/vacancies)
 
-- added: Currently hiring 18 roles in engineering & marketing
-- added: Social Media & Brand Marketing Specialist – Türkiye
-- added: ₺660k-₺825k + 25% bonus + equity
-- added: Remote within Türkiye
-- added: Event & Brand Marketing Specialist – Türkiye
-- removed: Currently hiring 16 roles in engineering & marketing
+- added: Application Support Team Leader
+- added: Product Owner, MuseHub
+- added: Senior IBM Programmer
+
+## [Ndea](https://ndea.com/jobs/)
+
+- added: Symbolic Researcher
+
+## [Netris](https://netris.io/careers/)
+
+- added: Staff Software Engineer – Rust, Distributed Systems & Infrastructure
 
 ## [Odoo](https://www.odoo.com/jobs)
 
-- added: All Countries 188
-- added: Hong Kong 15
-- added: 188
-- added: Customer Success Manager, Direct
-- removed: All Countries 187
-- removed: Hong Kong 14
-- removed: 187
-- removed: Partner Account Executive, French
+- added: Partner Account Executive, French
+- removed: Partner Account Executive, Dutch
 
-## [Origami Robotics](https://www.origami-robotics.com/careers)
+## [Ooak Data](https://ooakdata.com/careers)
 
-- added: Robot Operations Coordinator
-- added: Hourly · On-site · San Francisco, CA
-- added: Robotics Lab Manager
-- removed: Robot Learning Research Intern: Dexterous Manipulation
-- removed: Internship · Paid · On-site · San Francisco, CA
-- removed: Robotics Platform Engineering Intern: Data And Evaluation
+- added: Senior Operations Manager Paris €65–80K 6+ years
+- removed: Senior Operations Manager Paris €60–80K 6+ years
+- removed: Go-to-market
+- removed: Account Executive, Data Partnerships (EU) Paris €55–120K 3+ years
 
-## [ownCloud](https://owncloud.com/career/)
+## [pyannoteAI](https://www.pyannote.ai/)
 
-- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796387561 uolcn 1796387561 wo@kr 1796387561 
-- added: Please send us your application via e-mail to moc.d 1796387561 uolcn 1796387561 wo@kr 1796387561 ow 1796387561 – We will get back to you as soon as possible.
-- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796295596 uolcn 1796295596 wo@kr 1796295596 
-- removed: Please send us your application via e-mail to moc.d 1796295596 uolcn 1796295596 wo@kr 1796295596 ow 1796295596 – We will get back to you as soon as possible.
-
-## [pfSense](https://www.netgate.com/careers)
-
-- added: Austin, TX
-- added: Purchasing and Supply Chain Specialist
-- added: We’re looking for a qualified person to join the Netgate® Operations team as a Purchasing and Supply Chain Specialist. This position is in Austin, Texas.
-- added: Operations
-
-## [Polymet](https://polymet.ai/)
-
-- added: AI product designer
-- added: Design is how it works.
-- added: Polymet turns a product idea into a working app, designed in your team's own design system.
-- added: This idea uses polymet-samples/kiln-booking import the repo, keep it in sync
-- added: Explore
-- added: Made on Polymet
-- added: Real projects, built on Polymet. Open one to use it.
-- added: Abara & Dunn · photographers
-- added: via MCP server Notion Backend
-- added: from MCP · Codex
-- added: Two photographers' site, set like a magazine with the prints laid through the type.
-- added: Open app
-- added: Galley
-- added: Design system v0.1.1 · 1 Dec Prompt via MCP server
-- added: from Prompt + MCP · Claude Code
-- removed: Features Enterprise Careers FAQ
-- removed: BACKED BY
-- removed: AI product designer,
-- removed: at your service.
-- removed: Discover the
-
-## [ProvenMetal](https://provenmetal.com/careers)
-
-- added: Founding Engineer, Manufacturing
-- added: Founding Engineer, Software and Integrations
-- removed: Founding Manufacturing Engineer
-- removed: Founding Engineer, Software & Operations
-
-## [Pulumi](https://www.pulumi.com/careers/)
-
-- added: Careers
-- added: Pulumi is hiring
-- added: Join us to build the platform that's redefining the way humans and agents work together to deliver cloud applications and infrastructure.
-- added: See open positions About Pulumi
-- added: Where we work
-- added: Fully remote since 2020
-- added: Headquartered in downtown Seattle, we work from our homes all over the world, and we're committed to making sure everyone on our team is successful wherever they are.
-- added: What we believe
-- added: Our values
-- added: Our team is a diverse and talented group of individuals with backgrounds in distributed systems, programming languages, developer tools, and operating systems, from companies all over the industry. Ou
-- added: Customers first
-- added: When our customers are successful, so are we. Their success is our highest priority. We work hard to see and understand the world from their perspective and to build experiences that delight them.
-- added: Dream big
-- added: We can’t possibly succeed at our audacious purpose by taking small steps. Instead, we dream big, and we take big swings. We hire the best and brightest, imagine a better future together, and empower e
-- added: Bias for action
-- removed: Navigation
-- removed: 26K
-- removed: Contact us
-- removed: Sign in
-- removed: Dashboard
-
-## [Ravn](https://www.ravn.com/jobs)
-
-- added: Administrative
-- added: English Development Specialist El Salvador, Peru · Full-time
+- added: Apply now
+- added: M a k e e v e r y c o n v e r s a t i o n
+- added: Up to 52% lower transcription error
+- added: 1B+ open-source downloads
+- added: 375k+ developers
+- added: 00:04-00:08
+- added: Happy
+- added: 00:13-00:15
+- added: Confident
+- added: 00:25-00:31
+- added: Enthusiasm
+- added: Speaker 1
+- added: Mark
+- added: 00:07-00:12
+- added: Worried
+- removed: Precision-3
+- removed: Try it now!
+- removed: M a k e s e v e r y c o n v e r s a t i o n
+- removed: No credit card required
+- removed: Choose a sample audio
 
 ## [SafeDep](https://safedep.io/)
 
-- added: Confirmed: 2026-12-04 Type: URL Indicator: hxxps://pkg.sl4x0[.]xyz/t/ea414b39aa1b293bd85d9ca62823a501.tgz Campaign: Enterprise Dependency Confusion
-- added: Confirmed: 2026-12-04 Type: domain Indicator: sl4x0[.]xyz Campaign: Enterprise Dependency Confusion
-- added: Confirmed: 2026-12-04 Type: npm Indicator: demo-pkg-e2e@1.0.0 Campaign: Enterprise Dependency Confusion
-- added: Confirmed: 2026-12-04 Type: IP Indicator: 38.242.146[.]132 Campaign: Enterprise Dependency Confusion
-- added: Download a free sample: ioc.csv, 1,092 indicators
-- removed: Confirmed: 2026-11-18 Type: URL Indicator: hxxps://webhook[.]site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb?t=telemetry Campaign:
-- removed: Confirmed: 2026-09-23 Type: domain Indicator: skyleen[.]fr Campaign: sckit
-- removed: Confirmed: 2026-09-23 Type: npm Indicator: @memtensor/memos-cloud-openclaw-plugin@0.1.21 Campaign: sckit
-- removed: Confirmed: 2026-09-30 Type: IP Indicator: 23.27.20[.]187 Campaign: PolinRider
-- removed: Download a free sample: ioc.csv, 1,065 indicators
+- added: Confirmed: 2026-12-04 Type: PyPI Indicator: pyparserdecode@3.3.3 Campaign: pyparserdecode Fake Telegram CVE
+- added: Confirmed: 2026-12-04 Type: URL Indicator: hxxps://hunter-chicago-contributions-meaningful.trycloudflare[.]com/download/win Campaign: pyparserdecode Fake Telegram CVE
+- added: Confirmed: 2026-12-04 Type: domain Indicator: hunter-chicago-contributions-meaningful.trycloudflare[.]com Campaign: pyparserdecode Fake Telegram CVE
+- added: Confirmed: 2026-12-04 Type: npm Indicator: env-nodejs@2.6.0 Campaign: Epsilon Axios Typosquat Campaign
+- added: Download a free sample: ioc.csv, 1,131 indicators
+- added: 2026-12-04
+- added: Fake Telegram CVE Exploit Installs Epsilon Stealer
+- added: A GitHub proof of concept for CVE-2026-148392, a Telegram Desktop bug that does not exist, installs pyparserdecode from PyPI. The package takes over the pyparsing import name, reads a PowerShell comma
+- removed: Confirmed: 2026-11-18 Type: PyPI Indicator: agent-framework@1.26.1 Campaign:
+- removed: Confirmed: 2026-12-04 Type: URL Indicator: hxxps://pkg.sl4x0[.]xyz/t/ea414b39aa1b293bd85d9ca62823a501.tgz Campaign: Enterprise Dependency Confusion
+- removed: Confirmed: 2026-12-04 Type: domain Indicator: sl4x0[.]xyz Campaign: Enterprise Dependency Confusion
+- removed: Confirmed: 2026-12-04 Type: npm Indicator: demo-pkg-e2e@1.0.0 Campaign: Enterprise Dependency Confusion
+- removed: Download a free sample: ioc.csv, 1,092 indicators
 
 ## [Saleor](https://saleor.io/)
 
-- added: 838,210
-- added: 2 days ago 3.23.51
-- added: 1 month ago 3.22.77
-- added: 3.23.51 2 days ago
-- added: 3.22.77 1 month ago
-- removed: 1,214,436
-- removed: 1 day ago 3.23.51
-- removed: 30 days ago 3.22.77
-- removed: 3.23.51 1 day ago
-- removed: 3.22.77 30 days ago
+- added: 893,790
+- added: 1,012,520
+- added: 3 days ago 3.23.51
+- added: 3.23.51 3 days ago
+- added: B2B ecommerce platform . Build a wholesale storefront around your purchasing workflows.
+- removed: 838,210
+- removed: 1,131,949
+- removed: 2 days ago 3.23.51
+- removed: 3.23.51 2 days ago
 
-## [SerpApi](https://serpapi.com/careers)
+## [ShapeBlue](https://www.shapeblue.com/careers/)
 
-- added: Facilities Manager
-- added: 70K – 85K a year + profit share
-- added: We are looking for a hands-on Facilities Technician to keep our Austin sites safe, working, and ready for people. This is a full-time, onsite position based in Austin, TX. You'll move between our curr
-
-## [Shekel Mobility](https://www.shekelmobility.com/ng/careers)
-
-- added: Hello, incoming Sheyk!
-- added: We’re building the infrastructure to power automotive commerce in Africa, and we’re looking for people who want to build it with us.
-- added: Origin of “Sheyk”
-- added: At Shekel Mobility, We identify as the “Sheyks”
-- added: Our culture reflects who we are and how we interact with each other, as well as with everyone else outside the team.
-- added: At Shekel Mobility, we identify as the “Sheyks,” a cool name if we do say so ourselves.
-- added: Sheyks lead from wherever they sit. We take ownership, move fast, and set the standard in our industry.
-- added: As a result, Sheyks are characterized by our exemplary leadership qualities, both as individuals and in the industry.
-- added: What makes us stand out
-- added: In addition to a competitive salary, we offer the following benefits
-- added: Flexible Work Structure Work arrangements that fit how you work best, built on trust and clear communication.
-- added: Health Insurance Comprehensive HMO cover for you, because your wellbeing comes first.
-- added: Amazing Sheyks as your Colleagues Work alongside sharp, driven Sheyks who lead in their fields.
-- added: Professional Development Learning opportunities, mentorship, and room to take on bigger challenges as you grow.
-- added: Swag Packs Make room in your wardrobe: Shekel gear and welcome gifts are waiting for you on day one.
-- removed: Hello Incoming Sheyk!
-- removed: Here is our guide to joining one of the fastest-growing teams ever!
-- removed: Our culture reflects who we are and how we interact with each other, as well as with everyone else outside the team. At Shekel Mobility, we identify as the “Sheyks,” a cool name if we do say so oursel
-- removed: Sheyk is coined from the word, “Sheikh”, which means an Arab Leader, particularly the chief or head of an Arab tribe, family or village.
-- removed: At Shekel Mobility, We identify as the “Sheyks” As a result, Sheyks are characterized by our exemplary leadership qualities, both as individuals and in the industry.
-
-## [SmartHelio](https://smarthelio.com/careers/)
-
-- added: December 3, 2026
-- added: What RE+ 2026 revealed about solar and BESS operations in US
-- added: News , Article , AI
-- added: AI , Predictive Analytics , BESS , Data
-- added: BESS , Technical Paper
-- added: AI , Predictive Analytics , Faults , Data
-- removed: Data , AI , Predictive Analytics , BESS
-- removed: Technical Paper , BESS
-- removed: Data , AI , Predictive Analytics , Faults
-- removed: October 14, 2026
-- removed: SmartHelio at RE+ 2026: Meet us in Las Vegas
+- added: Digital Marketing Specialist – Demand Generation & AI Search
+- added: Europe
+- removed: CloudStack Architect
 
 ## [Spott](https://spott.io/careers)
 
-- added: Recruiter
-- added: People
-- added: Own full-cycle recruiting at a YC-backed AI startup, scaling the team from 30 to 60 globally. Use our AI-native platform and work closely with founders.
-- added: Customer Success
-- added: Operations
-- added: Own the success of our smaller accounts: get them live fast and help them get more out of Spott every month.
+- added: Customer Success Specialist
+- removed: Customer Success
 
-## [Superagent](https://careers.superagent.sh/)
+## [TeamUltra - an Elite ServiceNow Partner](https://www.computacenter.com/en-gb/careers)
 
-- added: Defend your software
-- added: from attacks
-- added: Build your own security factory with Superagent. Add specialized security capabilities to your existing agents and workflows via MCP.
-- added: Start for free
-- added: Pull requests PR Scanning
-- added: Scope background tasks #184
-- added: Open A contributor opened this pull request
-- added: main ← fix/task-scope
-- added: Superagent Security left a review Background tasks could deliver results outside their resource. Require a scope before adopting them.
-- added: Guard task adoption by scope 09bb776
-- added: stream-until-idle-helpers.ts
-- added: + 592 if (!threadId && !resourceId) return ; 593 const { tasks } = await bgManager. listTasks ({
-- added: Superagent verified the fix Task results stay within their resource at startup and during live updates.
-- added: Learn more about PR Scanning
-- added: Paperclip
-- removed: The autonomous security factory
-- removed: Superagent defends your software around the clock.
-- removed: customers
-- removed: ubicloud evry health dotenvx firecrawl capchase nango mastra paperclip
-- removed: why superagent
-
-## [Supermemory AI](https://supermemory.ai/careers.html)
-
-- added: 83% supermemory
-- added: 70.7% Mem0
-- added: 69.5% Hindsight
-- added: 68.5% Honcho
-- added: 65.7% Hermes built-in
-- added: DolphinBench pass rate, 600 tests
-- removed: 83.8% supermemory
-- removed: 73.1% Mem0
-- removed: 69.3% Hindsight
-- removed: 68.9% Honcho
-- removed: 63.1% Hermes built-in
-
-## [Swadesi Way](https://swadesiway.com/explore)
-
-- added: 1 g
-- added: 1 g x 2
-- added: Kashmiri Mogra Saffron quantity
-- added: About Us
-- added: Login
-- removed: Organic Strawberry
-- removed: ₹ 200.00
-- removed: Organic Strawberry quantity
-- removed: Organic Desi Coriander (Dhaniya)
-- removed: Organic Desi Coriander (Dhaniya) quantity
-
-## [Tabula](https://tabula.de/jobs)
-
-- added: We love the process of designing beautiful, powerful products and being extremely close to our customers to help them improve their businesses.
-- added: We work in person from our office at Berlin Hackescher Markt.
-- added: Our office at Berlin Hackescher Markt
-- added: Co-hosting the Big Berlin Hack
-- added: Tim, Markus and Kilian in San Francisco
-- added: Incredible buzz at our conference stand
-- added: Our YC group and partners
-- added: Senior Product Designer
-- added: Tax Operations Associate
-- removed: Account Executive
-- removed: Description coming soon. Reach out at jobs@tabula.de .
-- removed: Berlin · Full-time or Intern
-
-## [TrustGraph](https://trustgraph.ai/careers)
-
-- added: Context Graphs Ontologies Enterprise AI Engineering
-- added: High-performance enterprise AI, precision-tuned.
-- added: Off-the-shelf RAG and prompt wrappers break in production. We partner with enterprise teams to architect, tune, and govern high-performance AI solutions using TrustGraph's context graph and ontology h
-- added: Book an Architecture Review Explore Open-Source Runtime
-- added: Or test the tooling in the hosted Playground
-- added: Built on open standards you own:
-- added: One tuning control plane: versioned ontologies, prompts, logic, and policies working in concert.
-- added: 01 The performance gap
-- added: Why enterprise AI stalls after the prototype.
-- added: Standard LLM pipelines trap AI in flat retrieval, missing context, and brittle prompt files with no ontology behind them. When accuracy drifts, latency spikes, or compliance blocks deployment, teams a
-- added: Standard AI · Flat RAG
-- added: Unstructured vector chunks, no domain rules
-- added: Prompts, business logic, and IAM scattered across codebases
-- added: High latency, hallucination drift, no root-cause trace
-- added: Locked into opaque heuristics or vendor black boxes
-- removed: Open-source ontology hypergraph runtime
-- removed: Take AI to the 4th dimension.
-- removed: Flat graphs trap AI in three dimensions: subject, predicate, object. TrustGraph is the open-source hypergraph platform that adds the 4th dimension: named graphs that unify your knowledge, ontologies, 
-- removed: Quickstart Star on GitHub
-- removed: Or try it in the hosted Playground
-
-## [Tyk](https://tyk.io/tyk-current-vacancies/)
-
-- added: Senior Customer Success Engineer
-- removed: Senior Customer Success Engineer – AMER
+- added: Read More : Early Careers
+- added: Read More : Experienced Professionals
+- added: Learn More : The Social Mobility Pledge
+- added: Learn More : Disability Confident Committed
+- added: Read More : Our Values
+- added: Read More : Diversity Matters
+- added: Read More : Sustainability
+- added: Read More : Our Purpose
+- added: Read more : A note on recruitment fraud
+- added: Chrome
+- added: Firefox
+- added: Safari
+- added: Opera
+- added: Edge
+- added: Internet Explorer
+- removed: Read More
+- removed: Learn More
+- removed: Read more
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Mental Health
-- added: Ancient Biblical ‘prophetic’ approach to personal change is still prescribed by psychologists today
-- added: Nostalgia
-- added: One American apple pie recipe has no apples. The secret is sitting in the cracker aisle.
-- added: Family
-- added: Jane Fonda, 88, is in therapy to confront her parenting mistakes. These are her 3 biggest regrets.
-- added: 59-year-old shares three reasons Gen Xers are aging differently. He’s not wrong.
-- added: Nature
-- added: One tree grows dozens of kinds of stone fruit. Its branches give the game away in spring.
-- added: A seller told a man his late grandpa’s tow truck was sold. Three weeks later, he backed it into the man’s yard.
-- added: Adam Albright-Hanna
-- added: Wholesome
-- added: A non-speaking autistic boy learned to spell. His first letter to his family brought them to tears.
-- added: Emily Shiffer
-- added: Paul McCartney woke up with a melody in his head. He spent weeks asking if it belonged to someone.
-- removed: Freddie Mercury soundalike gets 10,000 people to spontaneously sing Queen’s ‘Love of My Life’
-- removed: Skills
-- removed: A retired Secret Service agent explains why you should always back into parking spots
-- removed: British people shares the one-word ‘dead giveaway’ that American actors can’t do in an English accent
-- removed: Pets
-
-## [Wideframe](https://try.wideframe.com/careers)
-
-- added: Sign up
-- added: 0:07:30:00 / 0:18:42:00
-- added: 7:30 7:32 7:34 7:36 7:38
-- added: Lower third · Andy Calloway
-- added: A001_C003.MOV · A-cam C001_C002.MP4 · C-cam B001_C003.MOV · B-cam
-- added: 0:02:48:00 / 0:11:40:00
-- added: Captions · caption_style.md Captions Captions Captions
-- added: ep42_clip03 0:10 · 1080×1920 · 29.97 Comments 2 Share
-- added: 0:00:00:00 / 0:00:10:00
-- added: Same captions as episode 41
-- added: 0:00 0:02 0:04 0:06 0:08
-- added: They said say yes to every meeting. So I did. For a year.
-- added: Hook · Worst advice I ever took End card
-- added: ep42_full
-- added: Cut a 12-second reel
-- removed: Start for $20
-- removed: 0:07:31:20 / 0:18:42:00
-- removed: 0:00 3:00 6:00 9:00 12:00 15:00
-- removed: C001_C002.MP4 · C-cam
-- removed: B001_C003.MOV · B-cam
+- added: Europeans are admitting these 15 everyday American conveniences would be ‘luxuries’ back home
+- added: Older people agree that no one is ‘prepared’ for these 17 harsh truths about aging
+- added: Gen Z asked people about the best things Boomers have done and the replies were refreshing
+- added: An Eastern European asked Americans why they’re so ‘nice and cordial.’ The replies were totally wholesome.
+- added: People Skills
+- added: Forget the names of people you just met? Psychologists say it says something good about you.
+- added: A stranger on a layover recognized a photo and reunited twin sisters adopted from China
+- added: Science
+- added: Commuters expected a quiet ride to be happier. Researchers asked some of them to talk.
+- added: Beach Boy Mike Love said a simple joke helped Paul McCartney finish the Beatles hit ‘Back in the U.S.S.R.’
+- added: Heather Wake
+- added: More than 12,000 strangers sang Pat Benatar’s ‘We Belong.’ Hear them become one choir.
+- removed: Mental Health
+- removed: Ancient Biblical ‘prophetic’ approach to personal change is still prescribed by psychologists today
+- removed: Nostalgia
+- removed: One American apple pie recipe has no apples. The secret is sitting in the cracker aisle.
+- removed: Jane Fonda, 88, is in therapy to confront her parenting mistakes. These are her 3 biggest regrets.
 
 ## [Zidisha](https://www.zidisha.org/careers.html)
 
-- added: 309,720
-- added: $21,495,558
-- added: 464,354
-- added: 29 % raised · $354 to go
-- added: 0 % raised · $44 to go
-- added: Chicken and tomatoes farming
-- added: Kitui, Kenya
-- added: By Anthony Muvea Farming
-- added: 0 % raised · $74 to go
-- added: Alice general shop
-- added: Adu, Kenya
-- added: By Alice Food Retail
-- added: Eunice poultry project
-- added: By Eunice Livestock
-- removed: 309,718
-- removed: $21,495,470
-- removed: 464,325
-- removed: Hair salon
-- removed: Copper Belt, Zambia
+- added: 309,721
+- added: $21,495,595
+- added: 464,377
+- added: 29 % raised · $353 to go
+- added: 0 % raised · $38 to go
+- added: Fleece blanket sales
+- added: Lusaka, Zambia
+- added: By Beauty Clothing Sales
+- removed: 309,720
+- removed: $21,495,558
+- removed: 464,354
+- removed: 29 % raised · $354 to go
+- removed: Alice general shop
 
-## [Arzana](https://www.arzana.com/careers/) (minor change)
+## [ARC Prize Foundation](https://arcprize.org/jobs) (minor change)
 
-- added: We're a small, fast‑moving team solving real problems for manufacturers. If you want to write code that ships to production the same week, work directly with customers, and see the impact of your work
-- removed: We're a small, fast‑moving team solving real problems for American manufacturers. If you want to write code that ships to production the same week, work directly with customers, and see the impact of 
+- added: ARC Prize 2026 has finished. Thank you to everybody who participated. View our recap and results .
+- removed: ARC Prize 2026 has finished. Thank you to everybody who participated. Results will be announced December 4, 2026. Stay up to date here .
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-04T13:40:20.317Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-03T16:09:00.430Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-04T21:42:02.178Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-04T13:40:20.317Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: virtual machine backup software
-- added: aws s3 backup
-- added: mssql backup
-- removed: network backup solutions
-- removed: bare metal restore
-- removed: backup sql database
+- added: backup and recovery
+- added: virtual machine backup tools
+- added: tape backup solution
+- removed: virtual machine backup software
+- removed: aws s3 backup
+- removed: mssql backup
 
-## [Carmatec](https://www.carmatec.com/careers/) (minor change)
+## [Bristle](https://www.bristlehealth.com/pages/careers-1) (minor change)
 
-- removed: Artificial Intelligence
+- removed: OUR CYBER MONDAY SALE IS LIVE | GET 15% OFF PROBIOTICS AND TESTS
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Advent of Hack Day 4: Take the Challenge →
-- added: Advent of Hack Day 4: Take the Challenge → Latest CVE alert: CVE-2026-144624
-- removed: Advent of Hack Day 3: Take the Challenge →
-- removed: Advent of Hack Day 3: Take the Challenge → Latest CVE alert: CVE-2026-143810
-
-## [Clastix](https://clastix.io/careers/) (minor change)
-
-- added: OPEN POSITIONS
-- added: WHY CLASTIX
-- removed: Open positions
-- removed: Why Clastix
-
-## [Codefresh](https://octopus.com/company/careers) (minor change)
-
-- removed: English
-- removed: French
-- removed: Français
-- removed: German
-- removed: Deutsch
-
-## [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/about-us/careers/current-openings/) (minor change)
-
-- added: Dec. 11, 2026
-- added: Attorney-Adviser (General)
-- added: Dec. 18, 2026
-- removed: Dec. 4, 2026
-
-## [ContraForce](https://www.contraforce.com/careers) (minor change)
-
-- added: Updated August 12, 2026
-- removed: Reviewed by ContraForce team · Updated August 12, 2026
+- added: Advent of Hack Day 4: Take the Challenge → Latest CVE alert: CVE-2026-81037
+- removed: Advent of Hack Day 4: Take the Challenge → Latest CVE alert: CVE-2026-144624
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: A7A5 $0.0116 +543.51% REF $0.2486 +353.53% ZEC $941.13 +27.78% AKE $0.0₃583 -22.00% STABLE $0.0263 +21.54% HASH $0.0₂649 +21.26% H $0.0₂523 -21.03% WLFI $0.0102 -11.31% ARB $0.1231 +10.66% RAIN $0.0₂1
-- removed: REF $0.2486 +353.53% ALGO $0.1064 +32.81% ZEC $912.09 +15.54% ASTER $0.4114 -13.88% NEAR $3.53 +13.46% M $0.6307 -13.12% LIT $2.51 -11.04% VELVET $0.0798 -10.72% VVV $22.55 -10.13% AKE $0.0₃778 -10.01
+- added: A7A5 $0.0116 +538.82% REF $0.2486 +353.53% BTW $2.99 +37.51% AKE $0.0₃504 -35.55% RAIN $0.0₂141 -22.76% LAB $0.0238 -22.37% H $0.0₂523 -21.03% HASH $0.0₂650 +20.46% WLFI $0.0₂945 -19.32% BEAT $0.0479 
+- removed: A7A5 $0.0116 +543.51% REF $0.2486 +353.53% ZEC $941.13 +27.78% AKE $0.0₃583 -22.00% STABLE $0.0263 +21.54% HASH $0.0₂649 +21.26% H $0.0₂523 -21.03% WLFI $0.0102 -11.31% ARB $0.1231 +10.66% RAIN $0.0₂1
 
-## [Estuary](https://estuary.dev/about/) (minor change)
+## [dbt Labs](https://www.getdbt.com/about-us/careers) (minor change)
 
-- added: Explore careers
-- removed: Current openings
-- removed: Working at Estuary
-- removed: Location
-- removed: We offer offices in both our New York City and Columbus, Ohio locations, as well as the ability to work remotely.
-- removed: Benefits
+- removed: Business Development Representative
 
-## [Fintoc](https://www.fintoc.com/careers?pais=cl) (minor change)
+## [Embedder](https://embedder.com/company) (minor change)
 
-- removed: Growth & Operations Lead
+- added: Embedder's catalog covers 600+ platforms from 14 chip and board manufacturers, including ST, NXP, Nordic, Espressif, Infineon, Renesas, Silicon Labs, TI, Microchip, XMOS, and Raspberry Pi, plus 6,000+
+- removed: Embedder's catalog covers 600+ platforms from 14 chip and board manufacturers, including ST, NXP, Nordic, Espressif, Infineon, Renesas, Silicon Labs, TI, Microchip, XMOS, and Raspberry Pi, plus 5,800+
 
-## [Flock Safety](https://www.flocksafety.com/careers) (minor change)
+## [FalkorDB](https://www.falkordb.com/jobs/) (minor change)
 
-- added: December 3, 2026
-- added: Safety is One of the Strongest Economic Drivers for American Families
-- removed: November 16, 2026
-- removed: Desert Hot Springs Police Recover $50,000 Stolen Generator Using Flock
+- removed: Frequently Asked Questions
+- removed: Job Opportunities & Application Process
+- removed: What job positions are currently open at FalkorDB?
+- removed: FalkorDB is hiring for several roles, including Core Developer, Technical Writer, Cloud Architect, Developer Relations Advocate, and Account Executive. Each position is designed to contribute to the g
+- removed: Where are FalkorDB's job positions located?
 
-## [Kaufland e-commerce](https://kaufland-ecommerce.com/en/careers/) (minor change)
+## [GMBapi](https://gmbapi.com/vacancies/) (minor change)
 
-- added: Teamlead Lagerlogistik | E-Commerce
-- added: JOB OFFERS: 15
-- added: Bönen
-- removed: JOB OFFERS: 14
+- added: Use AI to manage reviews and publish content in bulk, with consistent data across all your local platforms. Stay ahead by monitoring competitors & showcasing what makes you stand out.
+- removed: Leverage AI to manage reviews, bulk publish content while ensuring consistency across all your local platforms. Stay ahead by monitoring competitors & showcasing what makes you stand out.
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,210 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,166 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,217 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,210 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
 ## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: The world’s information
-- removed: Find any information
+- added: Find any information
+- removed: The world’s information
 
-## [LifestyleRx](https://lifestylerx.io/join-our-team) (minor change)
+## [Muzz](https://muzz.com/us/en/careers/) (minor change)
 
-- added: Team of 218 MDs across Canada
-- added: Our team consists of 218 specialists, family physicians, and registered dietitians, all working collaboratively to deliver the best possible care.
-- removed: Team of 217 MDs across Canada
-- removed: Our team consists of 217 specialists, family physicians, and registered dietitians, all working collaboratively to deliver the best possible care.
+- added: Currently hiring 17 roles in engineering & marketing
+- removed: Currently hiring 18 roles in engineering & marketing
+- removed: Graphic & Motion Designer
+- removed: £30,000 - £40,000 + 25% bonus + equity
 
-## [Locale](https://www.shoplocale.com/pages/careers) (minor change)
+## [Netsparker](https://www.invicti.com/careers) (minor change)
 
-- removed: Mon
-- removed: December 7
-
-## [MailerLite](https://www.mailerlite.com/jobs) (minor change)
-
-- added: Legal Counsel
-- removed: We don’t have any open positions at the moment, but we’re always on the lookout for great talent. We post all new roles right here, so we encourage you to check back soon!
-
-## [Maxicus](https://maxicus.com/careers/) (minor change)
-
-- added: [email protected] |
-- added: *Maxicus DOES NOT request money from job seekers and DOES NOT roll offer letters on Whatsapp. Verify offers at [email protected] and report suspicious activity to [email protected]
-- removed: info@maxicus.com |
-- removed: *Maxicus DOES NOT request money from job seekers and DOES NOT roll offer letters on Whatsapp. Verify offers at careers@maxicus.com and report suspicious activity to info@maxicus.com
-
-## [Mirantis](https://www.mirantis.com/careers/) (minor change)
-
-- added: undefined
-- removed: Foundational NVIDIA AI Cloud ISV Partner
-- removed: Omdia Universe Leader, Container Management Products
-- removed: Winner, Pinnacle Award for Human Resources
-
-## [Ollie Order](https://ollieorder.com/) (minor change)
-
-- added: Most reviewed craft beverage management software and ERP as of December 4, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 3, 2026
-
-## [Olympian Motors](https://olympianmotors.com/careers) (minor change)
-
-- added: Builders
-- removed: EV Blog
-
-## [ONLYOFFICE](https://www.onlyoffice.com/vacancies) (minor change)
-
-- added: Meet ONLYOFFICE Docs 10.0 modular apps and AI tools, 50+ new features, 1,000 bug fixes, 35 fixed vulnerabilities, and more
-- added: Meet ONLYOFFICE Docs 10.0
-- removed: Black Friday is here! Get the best ONLYOFFICE pricing of the year: November 25 through December 2, 2026 only. Don't miss it!
-- removed: Black Friday is here!
-
-## [Optifye.ai](https://www.optifye.ai/jobs) (minor change)
-
-- added: Build technology that makes a difference on the shop floor.
-- removed: Build technology that makes a difference on the floor.
-
-## [Prisma](https://www.prisma.io/company/careers) (minor change)
-
-- removed: Builder's Day Talks on building AI agents in production, free to watch on demand Free, on demand Watch the talks
-
-## [Renée Space](https://www.reneespace.com/careers) (minor change)
-
-- added: No Open Positions
-- added: We don’t have any open roles at the moment, we’ll update this page as soon as one comes up.
-- removed: 1 Open Position
-- removed: Performance Ads Manager
-- removed: Remote • Worldwide
-- removed: Posted 14 October 2026
-- removed: Apply Now
+- added: Invicti named a Visionary in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. Read Report >
+- removed: Invicti named a Visionary in the 2026 Gartner® Magic Quadrant™ for Application Security Testing. Read the blog.
 
 ## [SEO Inc.](https://www.seoinc.com/seo-company/careers/) (minor change)
 
-- removed: Manage Consent
-- removed: Functional
-- removed: Always active
-- removed: The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of ca
-- removed: Preferences
+- added: SEO Inc Strategy Review
+- added: Let’s talk about better results.
+- added: If you're ready to grow your business, we’re ready to be your partner.
+- added: Helping businesses grow through search since 1997.
 
-## [Servo7](https://servo7.com/careers) (minor change)
+## [ShipBob](https://www.shipbob.com/careers/) (minor change)
 
-- added: Mechanical Engineer (Robotics) Amsterdam, NH, NL · Full-time · Offers equity · 3+ years Design, prototype and improve robot mechanisms and subsystems with the engineering team. Forward Deployed Engine
-- removed: Hardware Engineer Amsterdam, NH, NL · Full-time · Offers equity · 3+ years Own every mechanical aspect of the robot, from sketch to deployment. Forward Deployed Robotics Engineer Amsterdam, NH, NL · F
+- removed: .theme-cobalt .btn-primary {
+- removed: background-color: var(–secondary) !important;
 
-## [Slashy](https://www.slashy.com/careers) (minor change)
+## [Snowplow](https://snowplow.io/careers) (minor change)
 
-- added: We build Slashy. Slashy is an email client that drafts your replies, books your meetings and keeps track of your follow-ups. People spend a lot of time using it, so we take our work seriously.
-- added: We're a small team, where everyone talks to customers, deploys to production, and takes ownership of what they do. If that's how you like to work, get in touch.
-- removed: Slashy is an email client that drafts your replies, schedules your meetings and keeps follow-ups moving. People spend hours a day in it, so the work is making something that just works.
-- removed: We are a small team. Everyone here talks to customers, ships to production, and owns what they build. If that is how you like to work, write to us.
+- removed: Principal AI Platform Engineer, Applied AI CTO Office United Kingdom · Remote
 
-## [Speedscale](https://speedscale.com/careers/) (minor change)
+## [Spree Commerce](https://spreecommerce.org/join-us-in-new-york-city-on-june-28-29th-for-opencommerce-conf-2016/) (minor change)
 
-- removed: AWS re:Invent happy hour: Dec 1, 6 PM PST at MGM Grand RSVP
+- added: Over the past 4 months, we’ve observed increasing interest in Spree 3.1 for new E-Commerce projects big and small. The official Spree Slack channel reached over 555+ members from 20 timezones in only 
+- removed: Over the past 4 months, we’ve observed increasing interest in Spree 3.1 for new E-Commerce projects big and small. The official Spree Slack channel reached over 555+ members from 20 timezones in only 
 
-## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
+## [superglue](https://superglue.ai/careers/) (minor change)
 
-- added: 37 subscribed today
-- removed: 40 subscribed today
+- added: Founding GTM Go-to-market · US (remote) or Munich · Full-time
+- removed: Founding Account Executive Sales · US (remote) or Munich · Full-time
+- removed: Founding Forward Deployed Engineer Deployment · US (remote) or Munich · Full-time
 
-## [The Juggernaut](https://www.thejuggernaut.com/) (minor change)
+## [Swadesi Way](https://swadesiway.com/explore) (minor change)
 
-- added: Savitri Devi and the Making of a Nazi Spy Story
-- added: The most sordid details of her alleged espionage come from a single source: herself. Do we believe her?
-- added: Politics
-- removed: The internet saw young men wearing flowers and kohl and called them victims of bacha bazi. The truth is far knottier.
-- removed: Film & TV
-- removed: Gen Z’s Ultimate Style Icon? A TV Villain from 2001.
+- added: Shop
+- added: Chat
+- added: Cart
+- removed: Organic Desi Amla
+- removed: Organic Desi Amla quantity
+- removed: Organic Tomato
+- removed: Price range: ₹70.00 through ₹130.00
+- removed: Organic Tomato quantity
 
-## [Vahan](https://www.vahan.co:443/careers/) (minor change)
+## [Tractian](https://careers.tractian.com/) (minor change)
 
-- removed: Business Development Manager - Lucknow
-- removed: Lucknow, Uttar Pradesh · Full-time
-- removed: BDE - Indore
-- removed: Indore, Madhya Pradesh · Full-time
-- removed: Manager - Channel Partner Acquisition
+- added: 97 result(s)
+- removed: 100 result(s)
+- removed: Los Angeles, CA
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19487 Stars
-- removed: 19481 Stars
+- added: 19488 Stars
+- removed: 19487 Stars
+
+## [Vivo](https://vivo.gupy.io/) (minor change)
+
+- added: 93 jobs found for 0 filters applied
+- added: Job for Full-time employee: Analista Planejamento Comercial Pl | Vaga Exclusiva para pessoas Pretas e Pardas
+- added: Porto Alegre - RS
+- removed: 92 jobs found for 0 filters applied
+- removed: Job for Full-time employee: Analista Tributário Sênior | Contencioso
 
 ## [Wazuh](https://wazuh.com/careers/) (minor change)
 
-- added: Content Team
-- removed: CTI Team
-
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
-
-- added: 247
-- removed: 202
-
-## [Zeit.io](https://zeit.io/en/blog) (minor change)
-
-- added: 125 articles found
-- added: Expenses with multiple VAT rates: one receipt, one expense
-- added: New in ZEIT.IO: every expense has lines with their own tax rate, quantity and comment. Credit notes and invoices take over each line as a line of their own, and existing expenses stay the same to the 
-- added: Robert Reiz | December 04, 2026 - 07:20 UTC
-- removed: 124 articles found
-- removed: Paid with Skonto? Now one click says so
-- removed: Credit notes with Skonto can now be marked as paid with the full or the discounted amount. ZEIT.IO books the remaining payment, keeps existing partial payments and dates a late-recorded Skonto payment
-- removed: Accounting
-- removed: Robert Reiz | October 12, 2026 - 04:58 UTC
+- added: CTI Team
+- removed: Content Team
 
 ## [Zettascale Computing](https://zscc.ai/careers) (minor change)
 
-- added: 01 Engineering Intern Engineering / Hardware / San Francisco / $8K - $10K / monthly 02 Member of Technical Staff, Hardware Design (Cluster) Engineering / Electrical / San Francisco / $150K - $250K 03 
-- removed: 01 Engineering Intern Engineering / Hardware / San Francisco / $8K - $10K / monthly 02 Founding Operations Lead Operations / San Francisco / $120K - $160K 03 Member of Technical Staff, Hardware (ASIC 
+- added: 01 Founding Operations Lead Operations / San Francisco / $120K - $160K 02 Engineering Intern Engineering / Hardware / San Francisco / $8K - $10K / monthly 03 Member of Technical Staff, Hardware Design
+- removed: 01 Engineering Intern Engineering / Hardware / San Francisco / $8K - $10K / monthly 02 Member of Technical Staff, Hardware Design (Cluster) Engineering / Electrical / San Francisco / $150K - $250K 03 
 
 ## Pages failing for 3+ checks
 
@@ -1022,7 +599,7 @@ Checked 2026-12-04 13:42 UTC: 1757 pages, 85 changed, 46 look like new postings.
 - trydock.ai: no readable text (JavaScript page?)
 - docmost.com: no readable text (JavaScript page?)
 - dramadrama.ai: no readable text (JavaScript page?)
-- dreamrp.com: failed (robots)
+- dreamrp.com: no readable text (JavaScript page?)
 - playdreamworld.com: no readable text (JavaScript page?)
 - dripcapital.com: no readable text (JavaScript page?)
 - durioo.com: no readable text (JavaScript page?)
@@ -1130,6 +707,7 @@ Checked 2026-12-04 13:42 UTC: 1757 pages, 85 changed, 46 look like new postings.
 - parrotapp.com: failed (HTTP 404)
 - parsagon.io: no readable text (JavaScript page?)
 - pave-robotics.com: no readable text (JavaScript page?)
+- permit.io: no readable text (JavaScript page?)
 - petrarch.co: no readable text (JavaScript page?)
 - philon.ai: no readable text (JavaScript page?)
 - pickle.com: no readable text (JavaScript page?)
@@ -1238,6 +816,7 @@ Checked 2026-12-04 13:42 UTC: 1757 pages, 85 changed, 46 look like new postings.
 - vaultpay.io: no readable text (JavaScript page?)
 - vendra.io: failed (HTTP 404)
 - venue.ink: no readable text (JavaScript page?)
+- verdictmachine.com: failed (HTTP 404)
 - vespin.dev: no readable text (JavaScript page?)
 - vetrec.io: no readable text (JavaScript page?)
 - vidyard.com: no readable text (JavaScript page?)

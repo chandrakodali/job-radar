@@ -23,9 +23,10 @@ At Computacenter, we focus on where you want to go in your career, not where you
 With a diverse and inclusive, motivated and committed workforce we believe we are able to offer our customers a better level of service.
 Your career path at Computacenter
 Join us if you want to help shape the digital future and we'll help you shape yours! If you are looking to start a fantastic career in the tech industry, you've come to the right place.
-Read More
+Read More : Early Careers
 Experienced Professionals
 Our people are our competitive advantage. At Computacenter we value your experience and will give you the platform to build and reach your long-term aspirations.
+Read More : Experienced Professionals
 Benefits
 Reward & Recognition
 Our employee recognition scheme gives you the chance to formally say thanks for a job well done. And we reward and celebrate our people’s continuous service after 10 years and every 5 years thereafter.
@@ -49,27 +50,121 @@ Armed Forces Covenant
 We are proud to have signed the Armed Forces Covenant – our promise to ensure current and ex-services personnel in the armed forces, and their families, are treated fairly. We are an armed-forces friendly organisation as we support the recruitment of veterans our employees who are members of the reserve forces. As well as offering our time to cadet forces in the community, we undertake to support Armed Forces Day and other forces charities.
 The Social Mobility Pledge
 Computacenter is a proud Social Mobility Pledge accredited employer. This accreditation demonstrates our commitment to accessing and progressing talent from all backgrounds and highlights our work towards improving social mobility.
-Learn More
+Learn More : The Social Mobility Pledge
 Top 50 Inspiring Workplaces EMEA 2022
 Computacenter UK is delighted to achieve fifth place in the top 50 Inspiring Workplaces Awards with special recognition for our wellbeing programmes. This is testament to our understanding of how important personal wellbeing is and our commitment to ensure that our people feel supported to reach their full potential.
 Great Place To Work
 Computacenter UK has been officially recognised as a 'Great Place To Work.' Our main objective has always been to create a better culture and do things differently, thus our achievement reflects our dedication to building a great team and a fantastic culture.
 Disability Confident Committed
 Disability Confident Committed status is recognition that Computacenter is committed to ensuring that disabled people have the opportunities to fulfil their potential and realise their aspirations in the workplace.
+Learn More : Disability Confident Committed
 The Good Recruitment Charter
 We are a proud signatory to The Good Recruitment Charter, devised and developed by The Recruitment & Employment Confederation's employers' advisory panel as the centrepiece of The Good Recruitment Campaign. This charter defines good recruitment practices through nine principles to which all signatories aspire to achieve.
 Work at Computacenter
 Our Values
 Winning Together
 These are the values on which we built this company and they are the values on which we will continue to grow Computacenter.
+Read More : Our Values
 Diversity Matters
 We want each person to bring their unique skills and perspectives to the job.
+Read More : Diversity Matters
 Sustainability
 We have been committed for many years to a responsible Environmental, Social and Governance (ESG) approach, ‘Winning Together for our People and our Planet’, which underpins Our Purpose.
+Read More : Sustainability
 Our Purpose
 Helping our customers change the world
 Our customers are some of the world’s greatest organisations. We work hard to get to know them, understand their needs and put them at the heart of everything we do.
+Read More : Our Purpose
 A note on recruitment fraud
 Computacenter does not use messaging platforms such as WhatsApp, Telegram, or Snapchat to advertise roles or approach candidates. We do not ask candidates to pay any fees or complete paid tasks at any point in the recruitment process, and we do not make offers of employment without conducting a proper selection process.
 All genuine Computacenter vacancies are listed on this website. If you are unsure whether a communication is legitimate, please contact our recruitment team directly before responding.
-Read more
+Read more : A note on recruitment fraud
+Chrome
+Firefox
+Safari
+Opera
+Edge
+Internet Explorer
+Your settings
+Vos préférences
+Ihre Einstellungen
+Uw instellingen
+Name
+Type
+Duration
+Purpose
+consent_seen
+1st party
+1 year
+Memorize if the visitor has seen the consent message, to avoid poping this message on every page viewed.
+code_lang
+Memorize the visitor location preference to redirect him to the right location.
+ASP.NET_SessionId
+Session
+sf_...
+Authorize Google Analytics Autoriser Google Analytics Autorisieren Sie Google Analytics Google Analytics autoriseren
+No personal data is gathered.
+IP adress are anonymized before being sent.
+No data is shared to other Google products.
+Data retention is set to 14 months.
+Aucune donnée personnelle n'est collectée.
+Les adresses IP sont anonymisées avant d'être envoyées.
+Aucune donnée n'est partagée avec d'autres produits Google.
+La conservation des données est fixée à 14 mois.
+Es werden keine personenbezogenen Daten erhoben.
+IP-Adressen werden vor der Übermittlung anonymisiert.
+Es werden keine Daten an andere Google-Produkte weitergegeben.
+Die Datenspeicherung ist auf 14 Monate festgelegt.
+Er worden geen persoonlijke gegevens verzameld.
+IP-adressen worden geanonimiseerd voordat ze worden verzonden.
+Er worden geen gegevens gedeeld met andere Google-producten.
+De bewaartermijn voor gegevens is ingesteld op 14 maanden.
+consent_ga
+Memorize if the visitor has consent to give more details about its visit but still without any personal data.
+_ga
+14 months
+used to distinguish users, visitor ID is a random ID which doesn't allow to identify a specific user.
+_ga_<container-id>
+used to store the session information, to know how many sessions have been made and session duration
+Authorize the heatmap and the visit analysis Autoriser la carte de chaleur et l'analyse des visites Heatmap und Besuchsanalyse autorisieren Heatmap en bezoekanalyse autoriseren
+Clicks, scroll depth and mouse movements on our pages, to see what is useful and what is not.
+No personal data is gathered: no name, no IP address, nothing you type in forms.
+The data stays on our servers and is not shared with anyone.
+Clicks are kept 90 days, recorded visits 30 days.
+Clics, profondeur de défilement et mouvements de souris sur nos pages, pour voir ce qui est utile et ce qui ne l'est pas.
+Aucune donnée personnelle n'est collectée : ni nom, ni adresse IP, ni ce que vous saisissez dans les formulaires.
+Les données restent sur nos serveurs et ne sont partagées avec personne.
+Les clics sont conservés 90 jours, les visites enregistrées 30 jours.
+Klicks, Scrolltiefe und Mausbewegungen auf unseren Seiten, um zu sehen, was nützlich ist und was nicht.
+Es werden keine personenbezogenen Daten erhoben: kein Name, keine IP-Adresse, keine Formulareingaben.
+Die Daten bleiben auf unseren Servern und werden an niemanden weitergegeben.
+Klicks werden 90 Tage gespeichert, aufgezeichnete Besuche 30 Tage.
+Klikken, scrolldiepte en muisbewegingen op onze pagina's, om te zien wat nuttig is en wat niet.
+Er worden geen persoonlijke gegevens verzameld: geen naam, geen IP-adres, niets wat u in formulieren typt.
+De gegevens blijven op onze servers en worden met niemand gedeeld.
+Klikken worden 90 dagen bewaard, opgenomen bezoeken 30 dagen.
+consent_hm
+Memorize if the visitor has consent to the heatmap and visit analysis.
+ccHmS, ccHmL
+1st party (session storage)
+Browser tab
+Random visit id and the visit being analysed in this tab; deleted when the tab is closed.
+consent_reciteme
+Recite.Persist
+Recite.Preferences
+elementor_split_test_client_id
+3rd party
+Deleted when ReciteMe is turned off
+_ga_
+Deleted when Recite Me is turned off
+consent_sfmcae
+visitor_id{accountid}
+pi_opt_in{accountid}
+visitor_id{accountid}-hash
+lpv{accountid}
+pardot
+Data Protection policy (GDPR) Politique de données personnelles (RGPD) Datenschutzrichtlinie (nach DSGVO) Gegevensbeschermingsbeleid (AVG)
+These being considered as personal data, you can change your preferences by clicking on the icon at the bottom left of the website and deactivate these analysis tools.
+Ceux-ci étant considérés comme des données personnelles, vous pouvez changer vos préférences en cliquant sur l'icône en bas à gauche du site web et désactiver ces outils d'analyse.
+Da diese Daten als personenbezogene Daten betrachtet werden, können Sie Ihre Einstellungen ändern, indem Sie auf das Symbol unten links auf der Website klicken und diese Analysetools deaktivieren.
+Aangezien deze worden beschouwd als persoonsgegevens, kunt u uw voorkeuren wijzigen door op het pictogram linksonder op de website te klikken en deze analysetools te deactiveren.

@@ -15,8 +15,8 @@ Germany 9
 France 4
 Brazil 7
 United States 22
-Indonesia 15
 Luxembourg 3
+Indonesia 15
 Mexico 8
 Offices
 All Offices 22
@@ -53,8 +53,8 @@ Germany
 France
 Brazil
 United States
-Indonesia
 Luxembourg
+Indonesia
 Mexico
 All Offices
 Odoo Inc.
@@ -100,15 +100,15 @@ Senior Accountant
 Administration / Finance
 Account Executive (Spanish)
 Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across Latin America. Apply now!
-Customer Success Manager, Direct
+Customer Care Associate (Indirect)
 Sales / Direct Customer Success
 Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
+Customer Success Manager, Direct
 Customer Success Manager, Indirect
 Sales / Indirect Customer Success
-Partner Account Executive, Dutch
+Partner Account Executive, French
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
-Customer Care Associate (Indirect)
 Job Events
 Discover and discuss the open positions at Odoo.
 Next events

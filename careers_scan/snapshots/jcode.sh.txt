@@ -226,7 +226,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-03 · 1d ago
+2026-12-04 · today
 Changes since v1.4.0
 Automatically listed from commit messages.
 docs update downloads badge
@@ -241,6 +241,19 @@ commit Compress eligible Anthropic HTTP/1 fallback retries in auto mode
 commit Do not mistake buffered request bodies for a fast uplink
 fix stop requesting urxvt 1015 mouse mode on Windows
 gemini retry transient 429/5xx on API-key interactions and stream paths
+fix start the macOS menu bar helper from the daemon so Desktop-only users get it
+style cargo fmt
+fix retry ACP spawn on transient ETXTBSY
+commit Default interactive sessions to serverless runtime; add --no-serverless / JCODE_SERVERLESS=0 opt-out
+ci allow 4 hosted compiler jobs instead of 1 (CI build ran serially for 22 min)
+commit Show serverless badge pinned left in overscroll line; label default serverless sessions
+serverless named execution environments with env list/switch/wait tool
+serverless TLS worker attach, auto grant, --env-name and --persist for exec-worker
+chore restore code-size, test-size and swallowed-error ratchets
+commit Make serverless opt-in until onboarding is ready (JCODE_SERVERLESS=1 / --serverless)
+chore split remote_exec and cli args under code-size ratchet
+onboarding serverless runtime toggle (on by default, Space flips), saved to features.serverless
+fix refresh Cargo.lock, clippy fixes, update jobs default test
 v1.4.0
 2026-12-02 · 2d ago
 ACP images, faster startup, and reliable recovery

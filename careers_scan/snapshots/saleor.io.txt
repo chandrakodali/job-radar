@@ -1,8 +1,8 @@
 Saleor Commerce Cloud
 API Calls Hourly
-838,210
+893,790
 24h peak
-1,131,949
+1,012,520
 Handling 1B+ requests a month
 Transacting 400k orders a month
 Open Source
@@ -16,14 +16,14 @@ Decomposable
 NEW
 Paper Storefront
 Latest Releases
-2 days ago 3.23.51
+3 days ago 3.23.51
 1 month ago 3.22.77
 2 months ago 3.21.71
 Your store's vitals → Your store's vitals, now in Saleor →
 Cloud Activity Hourly
 API Calls
 Latest releases
-3.23.51 2 days ago
+3.23.51 3 days ago
 3.22.77 1 month ago
 3.21.71 2 months ago
 Vision Three ways to build commerce →
@@ -63,6 +63,7 @@ Observability. Trace every request with precision. Detect every checkout slowdow
 From greenfield to global. Start small, scale to cross-channel operations without switching platforms. Saleor is the last ecommerce platform that you will ever need.
 Omnichannel. Process orders from every channel—web, mobile, retail, agentic, and beyond.
 Headless commerce platform . Build different storefronts on the same commerce backend.
+B2B ecommerce platform . Build a wholesale storefront around your purchasing workflows.
 Open source. Full control and freedom to scale. No black boxes, no lock-in.
 04 Say goodbye to vendor lock-in
 Own your stack. Your code. Your data. Your choice of what runs where. Replace any part or move to self-hosting without vendor lock-in.

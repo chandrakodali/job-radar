@@ -4,6 +4,6 @@ Careers
 Open roles
 We're hiring founding engineers across the stack to bring silicon back to Silicon Valley. In person in San Francisco, with a direct hand in the research and the products.
 Open roles 04
-01 Engineering Intern Engineering / Hardware / San Francisco / $8K - $10K / monthly 02 Member of Technical Staff, Hardware Design (Cluster) Engineering / Electrical / San Francisco / $150K - $250K 03 Founding Operations Lead Operations / San Francisco / $120K - $160K 04 Member of Technical Staff, Silicon (FPGA to ASIC) Engineering / Hardware / San Francisco / $150K - $250K
+01 Founding Operations Lead Operations / San Francisco / $120K - $160K 02 Engineering Intern Engineering / Hardware / San Francisco / $8K - $10K / monthly 03 Member of Technical Staff, Hardware Design (Cluster) Engineering / Electrical / San Francisco / $150K - $250K 04 Member of Technical Staff, Silicon (FPGA to ASIC) Engineering / Hardware / San Francisco / $150K - $250K
 Don't see your role?
 We're always looking for exceptional people. Send a demo of something you've built that you're proud of to careers@zscc.ai and we'll talk if it's relevant.

@@ -15,7 +15,7 @@ Dec 3
 # learning
 # career
 # necoz
-52 reactions
+53 reactions
 8 comments
 4 min read
 What Becoming a Developer Taught Me
@@ -25,68 +25,63 @@ Dec 4
 # discuss
 # beginners
 # motivation
-18 reactions
-Add Comment
+28 reactions
+2 comments
 5 min read
 The More I Learn About Programming, the Less I Feel I Know
 Khoa Nguyen
 # programming
 # psychology
 8 reactions
-I am not an expert. Should I still write?
-Yonka Ivanova
-# writing
-7 reactions
-3 comments
-1 min read
+What's new on Interviews: a real job-search agent on the homepage
+Alexandr K
+# ai
+# webdev
+Add Comment
+Which UK companies sponsor Skilled Worker visas for software engineers in 2026?
+Abhishek (landed)
+# immigration
+# python
+# uk
+13 min read
+Where to find startup jobs in 2026: the job boards and sources compared
+# startup
+# jobs
+15 min read
+Netherlands highly skilled migrant visa 2026: which tech companies sponsor, and what they pay
+# netherlands
+Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
+# news
+16 min read
+Before you spend a weekend on a bug bounty or gig: the fine-print checklist I run first
+Prajwal Saggurthi
+# security
 The Third Cup: A Place to Land
 A midnight espresso and tech talk
 xulingfeng
 for The Third Cup
 # testing
-104 reactions
-45 comments
+106 reactions
+47 comments
 8 min read
-How to Write a GS-2210 IT Specialist Resume for USAJOBS (2026 Rules)
-iamknk
-# resume
-# cybersecurity
+Is Your HPC Engineer Really an HPC Engineer?
+Zack McCombs
+# hpc
+# machinelearning
 # devops
-My app's muscle layer was guesswork. Now every muscle comes from real anatomy, with credits
-Abdul Wasay Lodhi
-# showdev
-# webdev
-# buildinpublic
-Why Don't You Write More About Email?
-Ed Stuurman
-# email
-# reflection
-# opinion
-How Much Does a Website Cost in 2026? Build Ranges by Scope, Builder Prices and What Quotes Leave Out
-Nilesh Sharma
-# freelance
-1 comment
-17 min read
-Home Assistant can't see devices that are online: associated but no IP
-Christian Anderson
-# ai
-Never Put Legacy Tech on Your LinkedIn (Unless You Want Solaris Crypt-Keeper Duty)
-Totolis IT
-# watercooler
-# linux
 2 min read
-What a Forward Deployed Engineer Actually Ships in 45 Days (With a Python Eval Harness)
-Neeraj Sharma
-# python
-From a chat listing to a $1,900 deal: all eight steps
-AI SKILLS
-for AI SKILLS
-The $2,400 Unpaid Invoice Math: Small Claims vs. 30% Collection Agencies (US, UK & EU 2026 Rules)
-林子强
-AI Consultant Jobs: Where to Find Work and Client Projects
-Szymon Paluch
-# consulting
-7 min read
+Sinking funds are cron jobs: a budget system for developers who hate budgeting
+Debt Free Toolkit
+# personalfinance
+The same word means three things in one company
+Thomas Eide
+1 comment
+The On-Call Handoff Was a 22-Minute Voice Memo
+Haipeng W
+# documentation
+Chasing a $1,200 Invoice: A Day-by-Day Timeline With the Exact Emails
+KitVane
+# freelance
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Remembering Steven Schrembeck
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -98,21 +93,21 @@ People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 Salesforce SMTS Interview Experience (Offer Accepted)
 Want to make DEV your full-time job? We're hiring a Community Manager!
 A Simple Guide to Passing the Claude Certified Developer Exam
+Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
-AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 Don't Be a Proxy Between Me and Your AI
-The 2026 Software Engineer Job Market in 6 Numbers
+AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
 My AI-assisted coding interview was a lesson in reading unfamiliar code
+The 2026 Software Engineer Job Market in 6 Numbers
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+The Software Engineering Job Market, 2027 to 2031: What the Data Says
+The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
+Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-DevOps / SRE Interview Master Guide
-No Human Will Ever Write Code Better Than LLMs? Better at What?
 How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
-Company career page scraper: every open job from any company, by name or domain
-Are Frontend Developers Cooked? Is Frontend design safe?
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

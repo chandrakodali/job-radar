@@ -66,12 +66,12 @@ Stream supply chain threat intel into your SOC
 The intel that protects SafeDep Cloud customers, human verified and on average 14 hours ahead of public advisories.
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
-Confirmed: 2026-11-18 Type: PyPI Indicator: agent-framework@1.26.1 Campaign:
-Confirmed: 2026-12-04 Type: URL Indicator: hxxps://pkg.sl4x0[.]xyz/t/ea414b39aa1b293bd85d9ca62823a501.tgz Campaign: Enterprise Dependency Confusion
-Confirmed: 2026-12-04 Type: domain Indicator: sl4x0[.]xyz Campaign: Enterprise Dependency Confusion
-Confirmed: 2026-12-04 Type: npm Indicator: demo-pkg-e2e@1.0.0 Campaign: Enterprise Dependency Confusion
+Confirmed: 2026-12-04 Type: PyPI Indicator: pyparserdecode@3.3.3 Campaign: pyparserdecode Fake Telegram CVE
+Confirmed: 2026-12-04 Type: URL Indicator: hxxps://hunter-chicago-contributions-meaningful.trycloudflare[.]com/download/win Campaign: pyparserdecode Fake Telegram CVE
+Confirmed: 2026-12-04 Type: domain Indicator: hunter-chicago-contributions-meaningful.trycloudflare[.]com Campaign: pyparserdecode Fake Telegram CVE
+Confirmed: 2026-12-04 Type: npm Indicator: env-nodejs@2.6.0 Campaign: Epsilon Axios Typosquat Campaign
 Confirmed: 2026-12-04 Type: IP Indicator: 38.242.146[.]132 Campaign: Enterprise Dependency Confusion
-Download a free sample: ioc.csv, 1,092 indicators
+Download a free sample: ioc.csv, 1,131 indicators
 Open source
 Open source you can verify.
 A unified platform for your team.
@@ -94,6 +94,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-04
+Fake Telegram CVE Exploit Installs Epsilon Stealer
+A GitHub proof of concept for CVE-2026-148392, a Telegram Desktop bug that does not exist, installs pyparserdecode from PyPI. The package takes over the pyparsing import name, reads a PowerShell command from a JPEG and installs Epsilon Stealer. The operator is the one behind the June 2026 axios typosquats.
 2026-11-28
 PolinRider Moves to Python with an Ethereum Calldata Loader
 PolinRider now hides a 58-line Python loader in GitHub repositories. The loader reads JavaScript from the input data of an Ethereum transaction and runs it with Node. SafeDep found it in 375 repositories, and a TypeScript copy with a second dead drop in 528 more. Both load the same stage, which leads to a live C2 server.
@@ -106,9 +109,6 @@ Versions 1.26.1 and 1.26.2 of agent-framework, the Microsoft Agent Framework met
 2026-11-19
 Malicious npm Package Turns Hermes Agent into a Backdoor
 The malicious npm package @leadstack/crm-connect installed Hermes Agent on Linux servers, loaded it with keys and instructions from the attacker's server, and connected it to the attacker's Telegram bot as a boot-time systemd service.
-2026-11-16
-Malicious wppconnect Release Steals Secrets and WhatsApp Sessions
-Version 2.4.1 of @wppconnect-team/wppconnect and version 2.10.82 of @wppconnect/server shipped a credential stealer that runs on import or server start. It sends environment variables, .env files and WhatsApp session tokens to a Telegram bot. The repository history was then rewritten to hide the code.
 All research on the blog
 Ship code. Not malware.
 Start free with your first endpoint or repository, then roll out across your organization at your own pace.

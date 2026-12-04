@@ -28,19 +28,22 @@ Feel at home
 Work culture, reputation and expertise attract — and retain — top talent. Find out why DXC Luxoft stands out.
 Explore our latest opportunities
 Our efficient, applicant-friendly process prioritizes your needs. With specialized roles and a strong referral program, DXC Luxoft is an expert in finding the right people for the right projects.
-Senior C#/.NET Developer
-Remote Poland, Poland
-C#/VB.NET
-Senior AI Platform Infrastructure Engineer
-AI/ML
+Senior AI Engineer
 Krakow, Poland
-Senior Python Developer
-Bengaluru, India
-Python
-Senior Hogan Umbrella Developer
-Remote United States, United States of America
-Hogan
-Remote United Kingdom, United Kingdom of Great Britain and Northern Ireland
+AI Solutions
+ML Engineer
+Gothenburg, Sweden
+AI/ML
+Anywhere, Anywhere
+Senior Java Developer
+London, United Kingdom of Great Britain and Northern Ireland
+Java
+Senior Full Stack Developer (SQL & OracleDB & Javascript)
+Remote Ukraine, Ukraine
+SQL (PL/SQL - Oracle)
+System Test Engineer - Driving
+Prague, Czechia
+Manual Testing
 View all openings
 Your career. Your legacy.
 Build a career that leaves a lasting mark — for you and for the world around you.
