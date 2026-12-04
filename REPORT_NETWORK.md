@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**52 jobs**, newest first. Updated Fri Dec 4, 4:14 PM CST from 15,481 company job boards and other sources.
+**52 jobs**, newest first. Updated Fri Dec 4, 5:01 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 636 matching jobs that job sites and feeds listed this week, 159 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (6)](#friday-dec-4-6) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (3)](#friday-nov-27-3)
 
@@ -95,7 +97,7 @@ Jump to: [Fri 4 (6)](#friday-dec-4-6) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | 10:29 PM | [Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120809-copy-of-network-engineer) | Jobs for Humanity | Las Vegas, NV, United States (hybrid) | 70 |  |
 | 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (112)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (113)
 
 <details><summary>Show</summary>
 
@@ -105,6 +107,7 @@ Jump to: [Fri 4 (6)](#friday-dec-4-6) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:26 PM | [Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4402865) | Accora | Pearl Harbor, HI, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
 | 4:21 PM | [Copy of Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711113) | Accora | Fort Belvoir, VA, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
+| 4:01 PM | [Senior Network Engineer](https://jobs.ashbyhq.com/Crusoe/5d36a560-f2b1-4588-93d9-fa365794ab07) | Crusoe | Dallas, TX - US (onsite) | 60 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 1:27 PM | [Senior Unified Communications Engineer](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017256136-senior-unified-communications-engineer) | StanfordMedicineChildrensHeal… | PALO ALTO, CA, United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 1:10 PM | [Senior IT Systems Engineer](https://jobs.ashbyhq.com/david-ai/54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623) | David Ai | San Francisco (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 11:07 AM | [Cloud Infrastructure Engineer II (Azure)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165297526-cloud-infrastructure-engineer-ii-azure-) | The Wonderful Company | Los Angeles, CA, United States | 25 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
