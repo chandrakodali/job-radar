@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1909 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **1912 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,13 +8,13 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1006 jobs (53%) | 724 (38%) |
+| Embedded software | 1008 jobs (53%) | 724 (38%) |
 | C++ | 865 jobs (45%) | 568 (30%) |
 | Python | 754 jobs (39%) | 465 (24%) |
 | C | 631 jobs (33%) | 421 (22%) |
-| Controls/algorithms | 616 jobs (32%) | 297 (16%) |
+| Controls/algorithms | 617 jobs (32%) | 297 (16%) |
 | CAN/CAN FD | 531 jobs (28%) | 286 (15%) |
-| Functional safety | 495 jobs (26%) | 210 (11%) |
+| Functional safety | 496 jobs (26%) | 210 (11%) |
 | Requirements engineering | 431 jobs (23%) | 139 (7%) |
 | MATLAB | 402 jobs (21%) | 226 (12%) |
 | Requirements-based testing | 344 jobs (18%) | 50 (3%) |
@@ -30,7 +30,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | ECU software | 256 jobs (13%) | 79 (4%) |
 | SIL testing | 210 jobs (11%) | 61 (3%) |
 | Model-based design | 145 jobs (8%) | 77 (4%) |
-| Vehicle dynamics/chassis | 138 jobs (7%) | 58 (3%) |
+| Vehicle dynamics/chassis | 139 jobs (7%) | 58 (3%) |
 | SWC/RTE design | 133 jobs (7%) | 14 (1%) |
 | Unit testing | 133 jobs (7%) | 30 (2%) |
 
@@ -47,8 +47,8 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Test automation scripting | 322 jobs (17%) | 136 (7%) |
 | Microcontrollers | 317 jobs (17%) | 173 (9%) |
 | Device drivers/BSP | 305 jobs (16%) | 191 (10%) |
-| Vehicle/bench testing | 296 jobs (16%) | 87 (5%) |
-| Perception/computer vision | 227 jobs (12%) | 94 (5%) |
+| Vehicle/bench testing | 296 jobs (15%) | 87 (5%) |
+| Perception/computer vision | 228 jobs (12%) | 94 (5%) |
 | Powertrain/engine/transmission | 219 jobs (11%) | 109 (6%) |
 | Vector CANoe/CANalyzer | 218 jobs (11%) | 118 (6%) |
 | Embedded Linux/kernel | 217 jobs (11%) | 142 (7%) |
