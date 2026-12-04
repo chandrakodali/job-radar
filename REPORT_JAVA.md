@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Fri Dec 4, 9:43 AM CST from 15,481 company job boards.
+**74 jobs**, newest first. Updated Fri Dec 4, 10:27 AM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-42 repeat listings (same company and title in another place or on another source) are merged into one row.
+46 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (4)](#friday-dec-4-4) · [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (2)](#friday-nov-27-2)
+Coverage check: of 4,734 matching jobs that job sites and feeds listed this week, 2,354 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 4 (4)
+Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (2)](#friday-nov-27-2)
+
+## Friday, Dec 4 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:21 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/352859) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 8:48 AM | [Platform Engineer - Access Management](https://ford.eightfold.ai/careers/job/563568454261643) | Ford | US (onsite) | 50 | 3+ yrs exp; requires Java |
 | 8:48 AM | [Platform Engineer - Access Management](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74889) | Ford Motor Company | United States (remote) | 42 | 3+ yrs exp; requires Java |
 | 8:26 AM (seen) | [(Contractor) Senior Pin Pad Developer (Java/EMV)](https://ats.rippling.com/sparq/jobs/b590bb4c-aa69-45c8-929d-349bb4184407) | Sparq | Atlanta, GA (hybrid) | 45 | senior title, years not stated |
