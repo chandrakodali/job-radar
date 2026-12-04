@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**46 jobs**, newest first. Updated Fri Dec 4, 8:52 AM CST from 15,481 company job boards and other sources.
+**46 jobs**, newest first. Updated Fri Dec 4, 9:55 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 597 matching jobs that job sites and feeds listed this week, 149 (24%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4)
 
@@ -84,18 +86,21 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · 
 | 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 70 |  |
 | date only | [IT Support & Network Technician](https://ckcs.bamboohr.com/careers/55) | Ckcs | Parker, Colorado | 58 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (99)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859039172564) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; network work in the text; asks for 6+ years of exp… |
+| 9:55 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 9:55 AM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16879030-Network-Engineer-2/) | Unisityllc |  | 25 | rules: 5+ yrs exp; needs: security clearance |
+| 9:01 AM | [Senior Advanced IT Network Site Reliability Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5291413007) | M9Solutions | Remote - No clearance required (remote) | 27 | rules: 6+ yrs exp; senior title; network work in the text; needs: U.S… |
+| 11:00 PM | [Network Specialist](https://careers-gotyto.icims.com/jobs/2494/network-specialist/job) | TALON | WY, United States +7 more | 45 | rules: 8+ yrs exp; needs: Secret Clearance |
 | 5:56 PM | [Network Engineer](https://jobs.ashbyhq.com/Elveo/3a3d773e-b5d5-46ee-8fc6-712666806c1f) | Elveo | Hybrid; Chantilly, VA; Lynk US Headquar… (hybrid) | 50 | rules: 5+ yrs exp; needs: ITAR |
 | 4:59 PM (seen) | [System Administrator - JobID-0358](https://idtus.pinpointhq.com/en/postings/1bd9cf79-891c-4ca5-9475-93a5dddf512d) | Innovative Defense Technologi… | Arlington, VA (onsite) | 35 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
 | 3:36 PM | [Network Engineer](https://jobs.workable.com/view/bjnc4PSJtgBiyf73er6pkd/hybrid-network-engineer-in-district-of-columbia-at-qode) | Qode | District of Columbia, District of Colum… (hybrid) | 70 | rules: needs: Security Clearance |
 | 3:03 PM | [Global Network Engineer III](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261233) | GM financial | Arlington, TX, United States (hybrid) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 2:59 PM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16875468-Network-Engineer-2/) | Unisityllc |  | 25 | rules: 5+ yrs exp; needs: security clearance |
 | 2:15 PM | [Network Engineer 3](https://news.ycombinator.com/item?id=50751766) | UW Medicine IT Services | Seattle, WA | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 1:24 PM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6278286004) | Two Six Technologies | Arlington, Virginia (onsite) | 40 | rules: 5+ yrs exp; senior title; E-Verify; network work in the text; … |
 | 12:20 PM | [Networking Engineer](https://job-boards.greenhouse.io/alarmcom/jobs/8916836002) | Alarm.com | Tysons, Virginia | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -109,7 +114,6 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · 
 | 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 25 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; network… |
 | 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 60 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
-| 11:00 PM | [Network Specialist](https://careers-gotyto.icims.com/jobs/2490/network-specialist/job) | TALON | San Antonio, TX, United States +4 more | 45 | rules: 8+ yrs exp; needs: Secret Clearance |
 | 11:00 PM | [Network Engineer](https://careers-markon.icims.com/jobs/9020/network-engineer/job) | Markon | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 45 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
 | 5:28 PM | [Senior Engineer, Backbone Network](https://coreweave.com/careers/job?4733490006&board=coreweave&gh_jid=4733490006) | CoreWeave | Sunnyvale, CA | 40 | rules: 7+ yrs exp; senior title; priority company; network work in th… |
@@ -171,7 +175,6 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · 
 | 4:06 PM (seen) | [Network Engineer Federal Customer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16874371-Network-Engineer--Federal-Customer/) | Newgentechnologies |  | 45 | rules: location unclear; needs: TS/SCI Clearance |
 | 4:06 PM (seen) | [Sr Network WAN Engineer Federal Customer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16874346-Sr-Network-WAN-Engineer--Federal-Customer/) | Newgentechnologies |  | 25 | rules: 15+ yrs exp; senior title; location unclear; needs: TS/SCI Cle… |
 | 4:06 PM (seen) | [Network Automation Engineer Federal Customer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16874345-Network-Automation-Engineer--Federal-Customer/) | Newgentechnologies |  | 45 | rules: location unclear; needs: TS/SCI Clearance |
-| 4:06 PM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16784395-Sr-Network-Engineer/) | Newgentechnologies |  | 30 | rules: 7+ yrs exp; senior title; needs: TS/SCI Clearance |
 | 4:06 PM (seen) | [Systems Engineer II](https://begroup.catsone.com/careers/39721-General/jobs/16876303-Systems-Engineer-II/) | Begroup |  | 10 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 5:00 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695558) | Soliel LLC | Laurel, MD, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Cisco Wireless Engineer](https://morristechnology.bamboohr.com/careers/449) | Morristechnology | Taylorville, Illinois | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
