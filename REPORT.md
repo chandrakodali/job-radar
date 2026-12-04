@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**217 jobs**, newest first. Updated Fri Dec 4, 12:21 PM CST from 15,481 company job boards and other sources.
+**217 jobs**, newest first. Updated Fri Dec 4, 12:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 98 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (18)](#friday-dec-4-18) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (5)](#friday-nov-27-5)
+Coverage check: of 3,245 matching jobs that job sites and feeds listed this week, 1,240 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 4 (18)
+Jump to: [Fri 4 (19)](#friday-dec-4-19) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (4)](#friday-nov-27-4)
+
+## Friday, Dec 4 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:10 PM | [Application Security Engineer](https://jobs.lever.co/rainfocus/97539106-2573-4778-9eaf-0e0951f182b5) | RainFocus | Any State (remote) | 57 | 3+ yrs exp |
 | 11:50 AM | [Research Platform Engineer, Phoenix](https://job-boards.greenhouse.io/turing/jobs/6276383004) | Turing | United States | 65 |  |
 | 11:37 AM (seen) | [Senior Engineer II - HashiCorp Terraform Stacks](https://careers.ibm.com/careers/JobDetail?jobId=148055) | IBM | Multiple Cities (hybrid) | 35 | senior title, years not stated |
 | 11:29 AM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346312) | Oracle | Nashville, TN, United States +1 more | 50 | senior title, years not stated; repost |
@@ -255,7 +258,7 @@ Jump to: [Fri 4 (18)](#friday-dec-4-18) · [Thu 3 (46)](#thursday-dec-3-46) · [
 |---|---|---|---|---:|---|
 | 2:07 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 50 |  |
 
-## Friday, Nov 27 (5)
+## Friday, Nov 27 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -263,18 +266,21 @@ Jump to: [Fri 4 (18)](#friday-dec-4-18) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 6:07 PM (seen) | [AuthMind - Senior DevOps Engineer](https://careers.ibm.com/careers/JobDetail?jobId=146933) | IBM | Austin, United States (hybrid) | 40 | senior title, years not stated |
 | 2:47 PM | [Senior Software Engineer, AI Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345398) | Oracle | Nashville, TN, United States | 55 | 4+ yrs exp; senior title |
 | 12:40 PM | [Senior Platform Engineer](https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer) | Coder Technologies Inc. | USA Only (remote) | 52 | senior title, years not stated |
-| 12:32 PM | [Google Cloud & Gemini Enterprise Administrator](https://weworkremotely.com/remote-jobs/keeper-security-google-cloud-gemini-enterprise-administrator) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 67 | E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (473)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (477)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; needs: Security Clearance |
+| 5:47 PM | [Financial Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5000f4f9-fb48-47ea-9cf8-5ff66e8c8f11&ccId=19000101_000001&jobId=9201280496637_72&lang=en_US) | 5000F4F9 Fb48 47Ea 9Cf8 5Ff66… | Pittsburgh, PA | 50 | rules: 3+ yrs exp; E-Verify; adjacent title, little DevOps/cloud work… |
 | 5:37 PM | [Core Banking System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711616) | Savers Bank | Southbridge, MA, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 4:26 PM | [Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4402865) | Accora | Pearl Harbor, HI, United States | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
 | 4:21 PM | [Copy of Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711113) | Accora | Fort Belvoir, VA, United States | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
+| 12:27 PM | [Senior Software Engineer, AI Data Systems & Database Infrastructure](https://jobs.ashbyhq.com/ambient.ai/72198761-177c-41d9-9190-fe883f605a68) | Ambient Ai | Redwood City (hybrid) | 55 | rules: 7+ yrs exp; senior title; E-Verify; asks for 7+ years of exper… |
+| 12:24 PM | [Senior Infrastructure Engineer, AI & ML, Penguin Random House (Open t…](https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165306934--senior-infrastructure-engineer-ai-ml-penguin-random-house-open-to-remote-) | Bertelsmann | New York, New York (NY), United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 12:19 PM | [Laboratory IT System Engineer– Sr. Engineer I](https://generatebiomedicines.com/open-positions?gh_jid=4733822006) | Generatebiomedicines | Somerville, MA | 40 | rules: entry-level title; 5+ yrs exp; senior title; asks for 5+ years… |
 | 12:03 PM | [Senior Build Reliability Engineer, Space Hardware](https://job-boards.greenhouse.io/vardaspace/jobs/8225666003) | Varda Space | El Segundo, California, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: ITAR |
 | 11:59 AM | [PeopleSoft Systems Administrator](https://jobs.smartrecruiters.com/SOSi1/3743990017253606-peoplesoft-systems-administrator) | SOSi | Charleston, SC, United States | 30 | rules: 8+ yrs exp; needs: Secret clearance |
 | 11:44 AM | [Senior Platform FinOps Analyst](https://jobs.ashbyhq.com/HUMAN/c47a3230-2dc5-4089-bad5-e10e18e57db3) | Human | United States; London, UK (hybrid) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -283,6 +289,7 @@ Jump to: [Fri 4 (18)](#friday-dec-4-18) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 11:29 AM | [Infrastructure Engineer - Delivery](https://jobs.ashbyhq.com/Distyl/276721f0-332e-4017-8298-9cd07b1de4d1) | Distyl | San Francisco; New York (hybrid) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:07 AM | [Cloud Infrastructure Engineer II (Azure)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165297526-cloud-infrastructure-engineer-ii-azure-) | The Wonderful Company | Los Angeles, CA, United States | 40 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:02 AM | [IT Systems Administrator](https://job-boards.greenhouse.io/loftfederal/jobs/5502086008) | Loftfederal | Arvada, Colorado | 30 | rules: 5+ yrs exp; needs: TS/SCI clearance |
+| date only | [Sr. Software Development Engineer, Leo Production Engineering Platfor…](https://www.amazon.jobs/en/jobs/10617884/sr-software-development-engineer-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; senior title; needs: ITAR |
 | date only | [Software Development Engineer, Region Reliability](https://www.amazon.jobs/en/jobs/10620608/software-development-engineer-region-reliability) | Amazon Development Center U.S… | Denver, Colorado, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859038830541) | Citi | Irving, TX, US (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
@@ -312,6 +319,7 @@ Jump to: [Fri 4 (18)](#friday-dec-4-18) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 11:00 PM | [Systems Administrator III](https://careers-americansystems.icims.com/jobs/6247/systems-administrator-iii/job) | AMERICAN SYSTEMS | Air Force Academy, CO, United States | 45 | rules: 4+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
 | 11:00 PM | [Linux Systems Administrator - Senior](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32424) | Asrcfh | Aberdeen Proving Ground, MD, US | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret clearance |
 | 11:00 PM | [Cloud Engineer](https://careers-apogeeusa.icims.com/jobs/2509/cloud-engineer/job) | Apogee Engineering | Tampa, FL, United States | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
+| 11:00 PM | [Network Engineer II](https://careers-scires.icims.com/jobs/12594/network-engineer-ii/job) | Scientific Research Corporati… | Huntsville, AL, United States | 25 | rules: 8+ yrs exp; needs: security clearance |
 | 9:21 PM | [Senior Applied Reliability Engineer](https://jobs.ashbyhq.com/brinc/cbee2d54-123c-40b4-84a5-2e0d60b4831d) | BRINC Drones | Seattle, WA (onsite) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 6:58 PM | [Senior DevSecOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=750c862e-b802-49e4-952d-5049b07cf887&ccId=19000101_000001&jobId=9204627206187_7&lang=en_US) | 750C862E B802 49E4 952D 5049B… | US | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:53 PM | [Senior DevOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=750c862e-b802-49e4-952d-5049b07cf887&ccId=19000101_000001&jobId=9204627204945_103&lang=en_US) | 750C862E B802 49E4 952D 5049B… | US | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -449,7 +457,6 @@ Jump to: [Fri 4 (18)](#friday-dec-4-18) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | date only | [Nuclear Engineering Analyst Associate - Configuration Management](https://jobs.nexteraenergy.com/job/Palo-Nuclear-Engineering-Analyst-Associate-Configuration-Management-IA-52324/1455283100/) | NextEra Energy | Palo, IA, United States | 70 | rules: entry-level title; 0-2 yrs exp; adjacent title, little DevOps/… |
 | date only | [Software Integration & Cloud Infrastructure Engineer](https://ngc.eightfold.ai/careers/job/1340075669945) | Ngc | San Diego, CA, US; El Segundo, CA, US (onsite) | 65 | rules: 3+ yrs exp; needs: secret clearance |
 | date only | [Reliability Engineer, Amazon Leo](https://www.amazon.jobs/en/jobs/10619514/reliability-engineer-amazon-leo) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
-| date only | [Sr. Software Development Engineer, Leo Production Engineering Platfor…](https://www.amazon.jobs/en/jobs/10619586/sr-software-development-engineer-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; senior title; needs: ITAR |
 | date only | [Software Engineer – Software Integration & Cloud Infrastructure](https://ngc.eightfold.ai/careers/job/1340075674177) | Ngc | El Segundo, CA, US (onsite) | 73 | rules: 0-2 yrs exp; needs: CLEARANCE REQUIRED |
 | 10:49 AM | [Cloud Support Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4733358006?gh_jid=4733358006) | Accenture | Suitland, MD | 65 | rules: 1+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
 | 10:46 AM | [Network Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917237394) | Mtsi Va | Colorado Springs, CO, US (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
@@ -666,11 +673,6 @@ Jump to: [Fri 4 (18)](#friday-dec-4-18) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 4:07 PM (seen) | [Deployment Engineer Federal Customer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16874334-Deployment-Engineer--Federal-Customer/) | Newgentechnologies |  | 15 | rules: 12+ yrs exp; needs: TS/SCI Clearance |
 | 4:07 PM (seen) | [Systems Administrator](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16873393-Systems-Administrator/) | Newgentechnologies |  | 15 | rules: 7+ yrs exp; needs: Secret Clearance |
 | 4:07 PM (seen) | [System Administrator](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16865747-System-Administrator/) | Newgentechnologies |  | 15 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:07 PM (seen) | [E4E3 DevOps Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16863527-E4E3-DevOps-Engineer/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:07 PM (seen) | [Cloud Security Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16860186-Cloud-Security-Engineer/) | Newgentechnologies |  | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 4:07 PM (seen) | [Sr Storage AdministratorEngineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16855478-Sr-Storage-AdministratorEngineer/) | Newgentechnologies |  | 10 | rules: 10+ yrs exp; senior title; location unclear; asks for 10+ year… |
-| 4:07 PM (seen) | [Cloud Java Developer Sr Consultant](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16846535-Cloud-Java-Developer-Sr-Consultant/) | Newgentechnologies |  | 40 | rules: senior title, years not stated; needs: Secret Clearance |
-| 4:07 PM (seen) | [Sr System AdministratorDevOps Linux Kubernetes](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16845842-Sr-System-AdministratorDevOps--Linux-Kubernetes/) | Newgentechnologies |  | 25 | rules: 10+ yrs exp; senior title; location unclear; asks for 10+ year… |
 
 </details>
 
