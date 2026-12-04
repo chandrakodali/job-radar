@@ -57,8 +57,11 @@ Learn more
 Senior Fullstack Engineer
 150K – 180K a year + profit share
 We are looking for a Senior Fullstack Engineer. As a Senior Fullstack Engineer, you will design, maintain, fix, deploy, and monitor SerpApi's APIs, features, and documentation. Our current stack is Ruby, Rails, MongoDB, and JavaScript. We deploy on Linux servers on AWS.
-Austin Events & Sponsorships Manager
+Facilities Manager
 Onsite in Austin, TX
+70K – 85K a year + profit share
+We are looking for a hands-on Facilities Technician to keep our Austin sites safe, working, and ready for people. This is a full-time, onsite position based in Austin, TX. You'll move between our current office, our new office, our guest lodging, and venues where we host and participate in events...
+Austin Events & Sponsorships Manager
 75K – 95K a year + profit share
 We are looking for an Events & Sponsorships Manager to own how SerpApi shows up in person across Austin and Central Texas. This is a full-time, onsite position based in Austin, TX.
 As an Events & Sponsorships Manager, you will host visitors at our Austin office, run our presence at local conve...

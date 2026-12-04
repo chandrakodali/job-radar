@@ -8,11 +8,13 @@ we encourage you to apply regardless as we've always got things cooking!
 Loading jobs…
 Enter the skill(s) that fit your interests and background
 AI helps our recruiting team assess and prioritize applications. Our team makes the final hiring decisions. How we use AI in recruiting
-Senior Software Engineer (Go/AWS/AWS Connect)
+Senior Software Engineer (Go/AWS)
 Timezone: GMT-8
 Go Amazon Connect AWS REST API AWS Lambda Terraform Kubernetes
-Senior Fullstack Engineer (Node/Python + React)
+Senior Web & Video Player Engineer
 Timezone: GMT-5
+JavaScript HLS Video Player live streaming Senior Web Player Engineer
+Senior Fullstack Engineer (Node/Python + React)
 React TypeScript CI/CD AWS Python Node.js Docker Terraform LLM Claude Code
 Senior Fullstack (Ruby On Rails/TypeScript/React) Engineer
 TypeScript React Frontend Ruby on Rails
@@ -20,8 +22,6 @@ Senior Backend Engineer
 Node.js TypeScript NestJS GCP REST API Kubernetes GitHub
 Senior Data Analyst
 Power BI Snowflake SQL Python DAX Microsoft Fabric ETL Azure Synapse DBT
-Senior Web & Video Player Engineer
-JavaScript HLS Video Player live streaming Senior Web Player Engineer
 Senior Forward Deployed Engineer (Backend-leaning)
 FDE TypeScript Python Fast API Node.js Express.js LLM AI AI Native Product PostgreSQL GCP Functions Jobs React
 Senior Rust Engineer

@@ -1,6 +1,6 @@
 Careers
-Slashy is an email client that drafts your replies, schedules your meetings and keeps follow-ups moving. People spend hours a day in it, so the work is making something that just works.
-We are a small team. Everyone here talks to customers, ships to production, and owns what they build. If that is how you like to work, write to us.
+We build Slashy. Slashy is an email client that drafts your replies, books your meetings and keeps track of your follow-ups. People spend a lot of time using it, so we take our work seriously.
+We're a small team, where everyone talks to customers, deploys to production, and takes ownership of what they do. If that's how you like to work, get in touch.
 Open roles
 Founding Engineer San Francisco Bay Area · Hybrid · $210K – $285K and equity
 Founding Design Engineer San Francisco Bay Area · Hybrid · $200K – $271K and equity

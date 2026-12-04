@@ -1,62 +1,92 @@
 New customer story: how Capchase is serving the Fortune 500 securely Read it
 Backed by Y Combinator
-The autonomous security factory
-Superagent defends your software around the clock.
-customers
-ubicloud evry health dotenvx firecrawl capchase nango mastra paperclip
+Defend your software
+from attacks
+Build your own security factory with Superagent. Add specialized security capabilities to your existing agents and workflows via MCP.
+Start for free
+Pull requests PR Scanning
+Scope background tasks #184
+Open A contributor opened this pull request
+main ← fix/task-scope
+Superagent Security left a review Background tasks could deliver results outside their resource. Require a scope before adopting them.
+Guard task adoption by scope 09bb776
+stream-until-idle-helpers.ts
++ 592 if (!threadId && !resourceId) return ; 593 const { tasks } = await bgManager. listTasks ({
+Superagent verified the fix Task results stay within their resource at startup and during live updates.
+Learn more about PR Scanning
+Paperclip
+Capchase
+Ably
+Nango
+Mastra
+dotenvx
 …and over 3,000 open source projects, for free.
-why superagent
-all your software
-Applications, agents, repos, images, DNS, and infrastructure.
-keep your integrations
-Your integrations, agents, and workflows stay. Nothing to replace.
-improves over time
-A self-learning loop. Each run beats the last.
-use cases
-Superagent runs the security work and sends results into your existing workflows.
-build an always-on pentester with cursor
-Superagent tests your repository on a schedule and sends findings to Cursor. Cursor investigates and prepares fixes for CI and human review.
-always-on pentester →
-validate dependency updates end to end with devin
-Superagent tests dependency vulnerabilities and proposed fixes. Your Devin automation runs application checks before your team decides what to merge.
-dependency updates →
-build always-on security triage for your supabase app
-security-one-27b classifies incoming Supabase logs. Your workflow routes suspicious activity for review.
-supabase security triage →
-more use cases →
-products
-Superagent scans code, tests for weaknesses, and protects your agents. Each product handles a different part of the work.
-pr scanning
-Check code changes, dependencies, and contributors before merging a PR.
-learn more → read the docs →
-red teaming
-Investigate applications, code, agents, and packages for exploitable weaknesses.
-dependency validation
+Our products
+PR Scanning
+Review GitHub pull requests for security risks in code changes and dependencies, and assess contributor trust.
+Red Teaming
+Red-team agents attack your code, applications, packages, and AI agents to uncover weaknesses and collect evidence.
+Dependency Validation
 Find out which dependency vulnerabilities affect your app and which updates fix them.
-image validation
-Test container vulnerabilities on AWS and GCP and verify replacement images.
-script guard
-Monitor website scripts for changes and suspicious code.
-context guardrails
-Screen external content before your agents read, follow, or install it.
-runtime guardrails
-Monitor agents and block supported risky actions using rules evaluated on each host.
+Script Guard
+Track changes to third-party scripts on your website and investigate suspicious code.
 Security-One-27B
-security-one-27b scores security events and returns probabilities your application can use to route decisions.
-Superagent connects with your integrations — the tools, coding agents, and delivery workflows you already run.
-changelog
-2026-11-24 (HEAD -> main) superagent for slack
+Score prompts, code changes, logs, and alerts with an open model for security triage.
+More products:
+Image Validation
+Context Guardrails
+Runtime Guardrails
+“Superagent lets us focus on what Capchase does well. Even as threats increase, we can sleep at night knowing Superagent is there to help keep us safe.”
+Edited for clarity
+Daniel Füvesi
+Lead Engineer, Capchase
+Read the customer story
+Why Superagent
+Increase coverage
+Check repositories, live apps, website scripts, infrastructure, and deployed agents from one place.
+See supported software
+Increase frequency
+Scan pull requests as they change and schedule recurring assessments for live apps and agents.
+See scheduling options
+Reduce time to fix
+Send verified findings and their evidence to the coding agents you already use.
+See the findings workflow
+Security Graph
+The Superagent Security Graph gives your agents a shared record of findings, evidence, and review decisions. Through MCP, they can see what your team already investigated and bring that context into the next review.
+Read the Security Graph docs
+Superagent vs. DIY
+Superagent
+DIY with coding agents
+Vulnerabilities fixed
+Superagent finds vulnerabilities and sends verified findings and evidence to your coding agents.
+Coding agents report real issues and false positives. Your team verifies and triages findings and supplies context for fixes.
+False positives
+Superagent has a lower false-positive rate. Triage verifies findings, and the Security Graph helps spot repeat false positives.
+False positives cost review time and can lead coding agents to change code unnecessarily.
+Ongoing maintenance
+You get ongoing product and model updates backed by security research. Security Graph connects findings across your stack.
+You do the work of a security company. Track research, update prompts and tests, and give agents past findings and decisions.
+Changelog
+View changelog
+Nov 24, 2026
+Superagent for Slack
 Ask Superagent about security risk in Slack, start red-team assessments, and get verified findings in your channels.
-2026-11-24 script guard
 Track website scripts through Cloudflare, compare captured versions, and get alerts when Superagent finds suspicious code.
-2026-11-21 wildcard tags for image validation
+Nov 21, 2026
+Wildcard tags for image validation
 Track deployment tags with wildcards and follow the newest matching image versions in Amazon ECR and Google Artifact Registry.
-full changelog →
-customer quotes
-“ When it comes to PRs or agents running in production, we are confident that Superagent is there to protect us all the way. ”
-read customer story →
-“ Superagent … found exploit paths. It patched them. A week later, a threat intelligence scanner flagged the same vulnerability. By then it was already fixed. ”
-“ you guys are the best. ”
-all customer stories →
-build your autonomous security factory
-Connect your software. Superagent runs security checks and sends findings to the agents and workflows you already use.
+Frequently asked questions
+How do I get started?
+Create an account, connect the software you want to protect, and choose your first security check. For repositories, install the Superagent Security GitHub App and select which repositories to connect. Read the setup guide .
+What can Superagent check?
+Superagent can review pull requests, validate dependency updates, and assess repositories, web applications, and AI agents. Choose the checks that fit the software you ship. Explore the products .
+How do my agents use Superagent?
+Superagent products are designed to work with your own agents through Superagent MCP. Connect tools like Cursor, Claude Code, or Codex so your agents can start security checks and review findings in their existing workflows. Connect to Superagent MCP .
+What does Security Graph remember?
+Security Graph connects findings, evidence, and review decisions to the software they came from. Later checks can use that context to recognize issues your team has already investigated. Explore Security Graph .
+How does usage-based pricing work?
+Billable usage is charged in credits. Your plan includes a shared pool of credits for usage through the dashboard, API, and MCP. Credit costs vary by product. See plans and credit rates .
+Is Superagent free for open source?
+Yes. Public repositories get free, unlimited usage across the Superagent suite. Private repositories can start on the free plan. See pricing .
+Build your security factory
+Connect your software and bring verified findings into the tools your team already uses.

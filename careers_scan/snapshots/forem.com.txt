@@ -6,115 +6,113 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
-Real-world career advice from a serial tech lead
-Sylwia Laskowska
-Nov 30
-# discuss
+Your 400 Bookmarked Articles Are Not a Knowledge Base
+The psychological trap of the read-later button
+𝗝𝗼𝗵𝗻
+for Necoz
+Dec 3
+# productivity
+# learning
 # career
-# leadership
+# necoz
+52 reactions
+8 comments
+4 min read
+What Becoming a Developer Taught Me
+Domenico Tenace
+for The Startup Café
+Dec 4
+# discuss
 # beginners
-202 reactions
-122 comments
-7 min read
+# motivation
+18 reactions
+Add Comment
+5 min read
+The More I Learn About Programming, the Less I Feel I Know
+Khoa Nguyen
+# programming
+# psychology
+8 reactions
+I am not an expert. Should I still write?
+Yonka Ivanova
+# writing
+7 reactions
+3 comments
+1 min read
 The Third Cup: A Place to Land
 A midnight espresso and tech talk
 xulingfeng
 for The Third Cup
-Dec 3
-# programming
 # testing
-81 reactions
-34 comments
+104 reactions
+45 comments
 8 min read
-I Studied Every Solo Founder Who Publishes Revenue. They All Run One of 4 Patterns.
-Debashish Ghosal
-# ai
-# showdev
-14 reactions
-4 comments
-4 min read
-Director vs Head of Engineering: I Counted 99 Leaders and Got 63 Titles
-Marian Kamenistak
-# management
-# engineering
-1 comment
-15 min read
-A civil engineer, an AI and 75,000 lines of code: how I built HidroLivros
-Eunice Porto Camara
-# webdev
-# typescript
-Add Comment
-6 min read
-Fifty code reviews of junior React projects taught me one thing
-Shireff Nady
-# javascript
-# react
-3 min read
-Digital Employee Onboarding: How to Get New Developers to Their First Meaningful Pull Request
-Gurukiran Mg
-# productivity
-# softwaredevelopment
-# softwareengineering
-5 min read
-Your skills section isn’t a static list of tools
-Sarah Mitchell
+How to Write a GS-2210 IT Specialist Resume for USAJOBS (2026 Rules)
+iamknk
 # resume
-# jobs
-Snowflake Up 45%, New Relic Cut 35%: Data Engineer Cost Skills
-DataDriven
-# dataengineering
-# snowflake
-# interview
-1 reaction
-9 min read
-CySA+ CS0-004 cheat sheet: the 4 domains, what they weigh, and what to actually memorize
-Half-Open Notes
-# security
 # cybersecurity
-年末調整 (nenmatsu chousei): why your December pay in Japan looks weird
-The Paste-Ready Engineer
-# japan
-CVSS vs EPSS vs KEV: how to prioritize vulnerabilities (and answer the CS0-004 question)
 # devops
-Free in 45 minutes, or $135 a year: what it costs to keep a certification
-Exametics
-# certification
-# aws
-12 min read
-2026 estimated tax for freelancers: the safe harbor is the number that decides January 15
-Vale
-# taxes
+My app's muscle layer was guesswork. Now every muscle comes from real anatomy, with credits
+Abdul Wasay Lodhi
+# showdev
+# webdev
+# buildinpublic
+Why Don't You Write More About Email?
+Ed Stuurman
+# email
+# reflection
+# opinion
+How Much Does a Website Cost in 2026? Build Ranges by Scope, Builder Prices and What Quotes Leave Out
+Nilesh Sharma
 # freelance
-# finance
-The $50 version of a $399 exam, and who is locked out of it
-# cloud
-11 min read
+1 comment
+17 min read
+Home Assistant can't see devices that are online: associated but no IP
+Christian Anderson
+# ai
+Never Put Legacy Tech on Your LinkedIn (Unless You Want Solaris Crypt-Keeper Duty)
+Totolis IT
+# watercooler
+# linux
+2 min read
+What a Forward Deployed Engineer Actually Ships in 45 Days (With a Python Eval Harness)
+Neeraj Sharma
+# python
+From a chat listing to a $1,900 deal: all eight steps
+AI SKILLS
+for AI SKILLS
+The $2,400 Unpaid Invoice Math: Small Claims vs. 30% Collection Agencies (US, UK & EU 2026 Rules)
+林子强
+AI Consultant Jobs: Where to Find Work and Client Projects
+Szymon Paluch
+# consulting
+7 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Remembering Steven Schrembeck
 How I Feel about the Grace Hopper Celebration Getting Cancelled
-How to Become a Tech Conference Speaker (And Why You Might Regret It)
 The Software Entropy in the AI Era
+How to Become a Tech Conference Speaker (And Why You Might Regret It)
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
-Want to make DEV your full-time job? We're hiring a Community Manager!
 Salesforce SMTS Interview Experience (Offer Accepted)
+Want to make DEV your full-time job? We're hiring a Community Manager!
 A Simple Guide to Passing the Claude Certified Developer Exam
-Don't Be a Proxy Between Me and Your AI
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-My AI-assisted coding interview was a lesson in reading unfamiliar code
-What an Anthropic hiring manager stopped asking candidates to do
+Don't Be a Proxy Between Me and Your AI
 The 2026 Software Engineer Job Market in 6 Numbers
+What an Anthropic hiring manager stopped asking candidates to do
+My AI-assisted coding interview was a lesson in reading unfamiliar code
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-Company career page scraper: every open job from any company, by name or domain
 DevOps / SRE Interview Master Guide
-Are Frontend Developers Cooked? Is Frontend design safe?
 No Human Will Ever Write Code Better Than LLMs? Better at What?
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
+Company career page scraper: every open job from any company, by name or domain
+Are Frontend Developers Cooked? Is Frontend design safe?
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

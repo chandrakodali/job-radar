@@ -1,12 +1,24 @@
-AI-Powered
-Patient Identification
-for Clinical Trial Teams
-Integrate with your EHR and get emailed eligible patients for your clinical trials every day ✓ Boost Enrollment
-✓ Slash Screen Failures
-✓ Maximize Revenue
+Time's up
+0 reviewed 0 passing
+At Oregon Urology Institute, HealthKey reviewed 5,360 patients for PSMA-DC and found 48 who qualified (0.9%) in one week.
+Read the case study
+AI-Powered Patient Identification for Clinical Trial Teams
+Integrate with your EHR and get emailed eligible patients for your clinical trials every day
+✓ Boost Enrollment ✓ Slash Screen Failures ✓ Maximize Revenue
 Find out how
 Finding Eligible Patients is the
 worst Where's Waldo? game ever...
+✓ Male, 18 or older
+✓ Histologically confirmed prostate adenocarcinoma
+✓ Prior radical prostatectomy or radiation therapy
+✓ No chemotherapy for prostate cancer
+✓ ECOG 0–1
+✓ No visceral metastases
+✓ Rising PSA after definitive therapy
+✓ No prior PSMA radioligand therapy
+✓ PSMA PET: 1–5 metastatic lesions
+✓ No hormone therapy in the last 6 months
+✓ Testosterone > 100 ng/dL
 There's a new cheat code:
 Let HealthKey Prescreen Patients
 1. Connect
@@ -15,33 +27,63 @@ We connect to your EHR to analyze patients’ data in a HIPAA compliant way.
 We encode your trials' eligibility criteria and scan your EHR for candidates with AI.
 3. Review
 We present you matches with evidence from patients' records so your research team can qualify them.
+Pick your EHR
+0 reviewed | 0 passing
+0 of 80,000 charts reviewed 0:00
+Sample data
+Cedar Research Cedar Research - Raleigh Trials PSMA-DC MRN 86372
+Johnson, Michael 1 / 8
+MRN 86372 68 years old Male
+Inclusion 7/7 Exclusion 4/4
+Histologically confirmed adenocarcinoma of the prostate
+Pass: Prostate needle core biopsy pathology confirms adenocarcinoma of the prostate, Gleason 4+4=8 (Grade Group 4), in a core dated 2026-01-12.
+Malignant tumor of prostate Jan 27, 2026
+1 ICD-10: C61 · active
+Serum testosterone > 100 ng/dL (not castrate)
+Pass: Most recent total testosterone is 412 ng/dL (2026-01-20), above the 100 ng/dL threshold; no androgen deprivation therapy on the medication list.
+Lab result: Testosterone, total Jan 20, 2026
+2 Testosterone, Total, LC/MS/MS: 412 ng/dL (reference 250–1100)
+11 /11 criteria met
+PDF DOCUMENT · Cited evidence 3
+Pathology Report
+Jan 27, 2026 · Dr. Hannah Pike · 2 pages
+Sample data ·
 See for yourself
 Qualify More Patients, Faster
 Double Your Patient Matches
-Half the Time
+in Half the Time
 HealthKey’s AI replaces manual chart reviews—processing thousands of records in minutes. Simply upload your inclusion & exclusion criteria, and our platform delivers a ready-to-enroll list straight to your team.
 Schedule a Demo
-Get Started in 1-week
-Works with your system:
-Security-first. HIPAA Compliant.
+Get Started in 1 Week
+Works With Your EHRs
+20 EHRs Supported
+Pick all you use, or type to search.
+Type your EHR
+No match yet.
+Every Clinic in Your Site Network, SMO, GPO, Alliance, Health System
+A different EHR at every site? Connect them all to one HealthKey account to scale your patient identification, navigation, and recruitment operations.
+Cedar Research
+ROCKVILLE
+RALEIGH
+ATLANTA
+ORLANDO
+Illustrative site
 Get started
+Security-first. HIPAA Compliant.
+View trust page ↗ (opens in a new tab)
 Offer Valid Thru Dec 31, 2026
-$0 upfront costs (risk free)
-We charge Success Fees per patient. It's simple, and scales with your sites, studies, and subjects. It's a no-brainer: we only get paid if you're successful!
-+ FREE Implementation ($15,000 value)
-+ FREE Protocol Setup for 5 Trials ($5,000 value)
-+ FREE Premium Support ($2,500 value)
+Try HealthKey risk-free.
+If we cannot identify patients for your most complex trials, we'll refund all pilot fees.
+We charge flat licenses per trial. It's simple, scales with your sites (volume discounts), and is optimized as a pass-through expense onto sponsors.
+Included free with every trial
+Unlimited EHR implementations
+Unlimited protocol amendments
+Premium support
+Get started from $500
 (Limited to 20 New Sites This Quarter)
-See Qualified Patients in Your Dashboard Within Days
 Let HealthKey Work for You
-Privacy · Accessibility ·
-Cancel
-How It Works
-Case Studies
-Pricing
-Schedule Demo
-Login
-Subscribed
+See Qualified Patients in Your Dashboard Within Days
 Thank you
-We'll be in touch soon.
+We'll be in touch soon at to set up your demo.
+Your demo is booked. The calendar invite is on its way to .
 Continue

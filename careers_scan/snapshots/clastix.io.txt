@@ -1,6 +1,6 @@
 We just received 2.9M in seed funding 🎉 Read about it here.
 Watch our kMetal webinar on Replay here.
-Open positions
+OPEN POSITIONS
 Open Roles. All full-time. All remote across Europe.
 Filter roles by department
 SALES
@@ -14,7 +14,7 @@ MARKETING
 Technical Marketing Engineer
 Own the technical narrative behind our Kubernetes platforms — translating deep capability into compelling content, demos, and customer-facing pre-sales activity that drives enterprise adoption.
 Don't see the right role? We hire for character and capability as much as title. Send us your CV and a note about what you care about — jobs@clastix.io
-Why Clastix
+WHY CLASTIX
 Why you will love working with us.
 Remote-First
 Work from anywhere in Europe. We are headquartered in Naples but the team is distributed. Async-first culture with regular video calls and in-person meetups.

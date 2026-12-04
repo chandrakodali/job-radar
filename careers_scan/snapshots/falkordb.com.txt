@@ -1,3 +1,81 @@
+Frequently Asked Questions
+Job Opportunities & Application Process
+What job positions are currently open at FalkorDB?
+FalkorDB is hiring for several roles, including Core Developer, Technical Writer, Cloud Architect, Developer Relations Advocate, and Account Executive. Each position is designed to contribute to the growth and innovation of FalkorDB's graph database platform. For the latest openings, visit the FalkorDB Jobs page .
+Where are FalkorDB's job positions located?
+Most roles are based in Tel Aviv, Israel (Hybrid), with some positions available in the San Francisco Bay Area and Bay Area (Hybrid/Remote PT). Check each job listing for specific location and remote work options.
+How do I apply for a job at FalkorDB?
+You can apply for open positions directly through the FalkorDB job board. Each job listing includes an application form powered by Formspree. After submitting your application, you will receive a confirmation message and the team will review your submission.
+What is the application process like at FalkorDB?
+After submitting your application via the online form, FalkorDB's team will review your credentials. If your profile matches the requirements, you may be contacted for further interviews or assessments. You will receive a confirmation message upon successful application submission.
+What skills are required for technical roles at FalkorDB?
+Technical roles such as Core Developer and Cloud Architect require skills in enterprise solutions, AI/ML frameworks, cloud platforms, containerization, infrastructure as code, CI/CD, and Linux system administration. Each job listing details the specific skills required for the role.
+What makes working at FalkorDB attractive for candidates?
+FalkorDB offers the opportunity to work on cutting-edge graph database technology, direct access to founders and product leadership, a strong product-market fit, and a competitive compensation plan. Employees can shape the company's go-to-market strategy and work in a collaborative, innovative environment.
+What is the work environment like at FalkorDB?
+FalkorDB provides a hybrid work environment for most roles, with opportunities for both in-person collaboration and remote work. The company values innovation, technical excellence, and open communication across teams.
+What experience is required for sales roles at FalkorDB?
+Sales roles such as Account Executive require 5+ years of quota-carrying experience in enterprise software sales, a proven track record of overachievement, and experience with infrastructure software, databases, and developer tools. Familiarity with open-source business models and hybrid SaaS/on-prem sales is also valuable.
+What are the main responsibilities of a Developer Relations Advocate at FalkorDB?
+The Developer Relations Advocate is responsible for advocating FalkorDB in GenAI architectures, building and publishing technical examples, creating content such as blogs and demos, engaging with developers via GitHub, Discord, and conferences, and translating developer feedback into product insights.
+What kind of documentation and support does FalkorDB provide for new hires?
+FalkorDB provides comprehensive technical documentation, user guides, and tutorials to help new hires get up to speed quickly. The company also offers access to internal teams and collaborative onboarding processes.
+Product Features & Capabilities
+What is FalkorDB and what does it do?
+FalkorDB is a high-performance graph database designed for managing complex relationships and enabling advanced AI applications. It supports real-time and interactive environments, making data actionable and seamlessly integrated into AI workflows. Learn more at FalkorDB's website .
+What are the key features of FalkorDB?
+Key features include ultra-low latency (up to 496x faster than competitors), 6x better memory efficiency, support for 10,000+ multi-graphs, open-source licensing, linear scalability, advanced AI integration (GraphRAG, agent memory), and flexible deployment (cloud and on-premises). Source: FalkorDB .
+Does FalkorDB support multi-tenancy?
+Yes, FalkorDB supports robust multi-tenancy in all plans, enabling over 10,000 multi-graphs. This is especially valuable for SaaS providers and enterprises with diverse user bases. Source: FalkorDB .
+What integrations does FalkorDB offer?
+FalkorDB integrates with frameworks such as Graphiti (by ZEP), g.v() for visualization, Cognee for AI agent memory, LangChain and LlamaIndex for LLM integration, and more. For details, see the integrations page .
+Is FalkorDB open source?
+Yes, FalkorDB is open source, encouraging community collaboration and transparency. This differentiates it from proprietary solutions like AWS Neptune. Source: FalkorDB .
+Does FalkorDB provide an API?
+Yes, FalkorDB provides a comprehensive API with official documentation and guides available at docs.falkordb.com . These resources help developers integrate FalkorDB into their workflows efficiently.
+What technical documentation is available for FalkorDB?
+FalkorDB offers extensive technical documentation, including setup guides, API references, and release notes. Access these resources at docs.falkordb.com and the GitHub Releases Page .
+How does FalkorDB perform compared to other graph databases?
+FalkorDB delivers up to 496x faster latency and 6x better memory efficiency compared to competitors like Neo4j. It supports over 10,000 multi-graphs and is optimized for AI applications. For benchmarks, visit the benchmarks page .
+What security and compliance certifications does FalkorDB have?
+FalkorDB is SOC 2 Type II compliant, meeting rigorous standards for security, availability, processing integrity, confidentiality, and privacy. This demonstrates FalkorDB's commitment to protecting customer data. Source: FalkorDB .
+Pricing & Plans
+What pricing plans does FalkorDB offer?
+FalkorDB offers four main pricing plans: FREE (for MVPs with community support), STARTUP (from /1GB/month, includes TLS and automated backups), PRO (from 0/8GB/month, includes cluster deployment and high availability), and ENTERPRISE (custom pricing with VPC, custom backups, and 24/7 support). Source: FalkorDB .
+What features are included in the FREE plan?
+The FREE plan is designed for building a powerful MVP and includes community support. It is ideal for early-stage projects and experimentation. Source: FalkorDB .
+What features are included in the STARTUP plan?
+The STARTUP plan starts at /1GB/month and includes TLS encryption and automated backups, making it suitable for growing teams that need enhanced security and reliability. Source: FalkorDB .
+What features are included in the PRO plan?
+The PRO plan starts at 0/8GB/month and includes advanced features such as cluster deployment and high availability, ideal for production workloads. Source: FalkorDB .
+What features are included in the ENTERPRISE plan?
+The ENTERPRISE plan offers tailored pricing and includes enterprise-grade features such as VPC deployment, custom backups, and 24/7 support. It is designed for organizations with advanced security and scalability needs. Source: FalkorDB .
+Competition & Comparison
+How does FalkorDB compare to Neo4j?
+FalkorDB offers up to 496x faster latency, 6x better memory efficiency, and includes multi-tenancy in all plans, unlike Neo4j where it's a premium feature. FalkorDB also supports flexible horizontal scaling and is open source. For a detailed comparison, visit the Neo4j comparison page .
+How does FalkorDB compare to AWS Neptune?
+FalkorDB is open source, supports multi-tenancy, and delivers better latency performance compared to AWS Neptune. It also offers highly efficient vector search and supports the Cypher query language. For more, see the AWS Neptune comparison page .
+How does FalkorDB compare to TigerGraph?
+FalkorDB provides faster latency, better memory efficiency, and flexible horizontal scaling compared to TigerGraph. It is rated as fast, with highly efficient memory usage. Source: FalkorDB .
+How does FalkorDB compare to ArangoDB?
+FalkorDB demonstrates superior latency and memory efficiency compared to ArangoDB, making it a better choice for performance-critical applications. It also supports flexible horizontal scaling. Source: FalkorDB .
+Use Cases & Benefits
+Who can benefit from using FalkorDB?
+FalkorDB is designed for developers, data scientists, engineers, and security analysts at enterprises, SaaS providers, and organizations managing complex, interconnected data in real-time or interactive environments. Source: FalkorDB .
+What industries use FalkorDB?
+Industries represented in FalkorDB case studies include healthcare (AdaptX), media and entertainment (XR.Voyage), and artificial intelligence/ethical AI development (Virtuous AI). See case studies for details.
+What are some common use cases for FalkorDB?
+Common use cases include Text2SQL (natural language to SQL queries), security graphs for CNAPP/CSPM/CIEM, GraphRAG for advanced retrieval, agentic AI and chatbots, and real-time fraud detection. Source: FalkorDB .
+What business impact can customers expect from using FalkorDB?
+Customers can expect improved scalability, enhanced trust and reliability, reduced alert fatigue in cybersecurity, faster time-to-market, and support for advanced AI applications. These outcomes are demonstrated in customer case studies. Source: FalkorDB .
+Can you share specific customer success stories with FalkorDB?
+Yes. AdaptX used FalkorDB to analyze clinical data, XR.Voyage overcame scalability challenges, and Virtuous AI built a high-performance, multi-modal data store for ethical AI. Read their stories on the case studies page .
+What pain points does FalkorDB address for its users?
+FalkorDB addresses trust and reliability in LLM-based applications, scalability and data management, alert fatigue in cybersecurity, performance limitations of competitors, interactive data analysis, regulatory compliance, and agentic AI/chatbot development. Source: FalkorDB .
+How easy is it to get started with FalkorDB?
+FalkorDB is built for rapid deployment, allowing teams to go from concept to enterprise-grade solutions in weeks. Users can sign up for FalkorDB Cloud, try a free instance, run locally with Docker, or schedule a demo. Comprehensive documentation and community support are available. Source: FalkorDB .
+What feedback have customers given about FalkorDB's ease of use?
+Customers like AdaptX and 2Arrows have praised FalkorDB for its user-friendly design, rapid access to insights, and superior performance compared to competitors. See case studies for details.
 R&D
 Core Developer
 Tel Aviv, Israel (Hybrid)

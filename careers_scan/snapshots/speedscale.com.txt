@@ -1,4 +1,3 @@
-AWS re:Invent happy hour: Dec 1, 6 PM PST at MGM Grand RSVP
 Careers at Speedscale
 We build tools that help engineers test cloud-native software with real API traffic. We're not hiring for specific roles right now. We'll post openings here when that changes.
 How we work

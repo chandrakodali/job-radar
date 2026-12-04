@@ -11,7 +11,7 @@ Searching 3 interview transcripts
 Adding markers
 Found 9 moments across 3 interviews
 Marked in the interview sequence.
-Start for $20
+Sign up
 How Wideframe helps editors
 Prep Premiere projects from raw footage
 Drop in a shoot. Get back a Premiere project with synced cameras and organized bins, linked to your original media.
@@ -45,13 +45,12 @@ Line up every camera with the separate audio, even when a camera rolled without 
 Saturday shoot Project
 Files andy_multicam_01 andy_multicam_02
 andy_multicam_01 18:42 · 3840×2160 · 23.976 Comments 0 Share
-0:07:31:20 / 0:18:42:00
+0:07:30:00 / 0:18:42:00
 Comment
 Synced to ZOOM0004.WAV C-cam matched by transcript
-0:00 3:00 6:00 9:00 12:00 15:00
-C001_C002.MP4 · C-cam
-B001_C003.MOV · B-cam
-A001_C003.MOV · A-cam
+7:30 7:32 7:34 7:36 7:38
+Lower third · Andy Calloway
+A001_C003.MOV · A-cam C001_C002.MP4 · C-cam B001_C003.MOV · B-cam
 ZOOM0004.WAV
 Sync Saturday’s three cameras with the Zoom audio and build a multicam per interview.
 Worked for 1m 52s · 3 steps
@@ -66,9 +65,10 @@ Describe the piece and get the selects laid out as a string-out you can watch in
 Andy profile Project
 Files andy_profile_interviews andy_profile_selects
 andy_profile_selects 11:40 · 3840×2160 · 23.976 Comments 0 Share
-0:05:08:03 / 0:11:40:00
+0:02:48:00 / 0:11:40:00
 Setup The leap The hard year Where he is now
 0:00 2:00 4:00 6:00 8:00 10:00
+Captions · caption_style.md Captions Captions Captions
 ANDY_LAV.WAV
 Pull the emotional soundbites from Andy’s interview and string them out in story order.
 Worked for 1m 06s · 3 steps
@@ -82,11 +82,13 @@ Turn each episode into clips
 Find the moments worth clipping, reframe them for vertical and caption them in your style. Save the format and run it on next week’s episode.
 Podcast Project
 Files ep42_clip03 ep42_clip04
-ep42_clip03 0:51 · 1080×1920 · 29.97 Comments 2 Share
-0:00:18:04 / 0:00:51:00
-Hook lands here Same captions as episode 41
-0:00 0:10 0:20 0:30 0:40 0:50
-ep42_full ep42_full ep42_full end_card
+ep42_clip03 0:10 · 1080×1920 · 29.97 Comments 2 Share
+0:00:00:00 / 0:00:10:00
+Same captions as episode 41
+0:00 0:02 0:04 0:06 0:08
+They said say yes to every meeting. So I did. For a year.
+Hook · Worst advice I ever took End card
+ep42_full
 ep42_full end_card_sting
 /social-clips episode 42, six clips in our podcast format
 Worked for 3m 40s · 3 steps
@@ -101,16 +103,16 @@ Not every job needs Premiere. Wideframe cuts, captions and reframes the video, t
 New chat
 Projects
 Chats
-Cut a 20-second reel
+Cut a 12-second reel
 Podcast
 Clips for episode 42 Yesterday
 Holiday shoot 3
 Best export preset for Premiere? Oct 30
 Summarize this client brief Sep 28
 Settings
-Cut a 20-second reel from the bake-off footage. Captions in our style, 9:16, end on the logo card.
+Cut a 12-second reel from the bake-off footage. Captions in our style, 9:16, end on the logo card.
 Worked for 3m 10s · 4 steps
-Picked 11 shots from 42 min of b-roll
+Picked 4 shots from 42 min of b-roll
 Added captions from caption_style.md
 Reframed to 9:16 and added the end card
 Make a 1:1 version for the feed
@@ -126,9 +128,11 @@ b-roll 0:36 Today
 music 0:30 Oct 30
 caption_style.md
 docs Oct 2
-0:00:06:12 / 0:00:20:00
-Hook lands here Price on screen End card
-0:00 0:04 0:08 0:12 0:16
+0:00:00:00 / 0:00:12:00
+Hook lands here Price on screen
+0:00 0:02 0:04 0:06 0:08 0:10
+Hook Captions Winner card Price End card
+B015 B012 B021 B027
 Render video… MP4 · 1080×1920 · 29.97 · to renders
 Export to Premiere Pro… Project with linked media
 Upload render to
@@ -151,11 +155,6 @@ With the Wideframe app open, go to Account > Billing in the Mac menu bar, or ema
 Do you have team pricing?
 Yes, priced per team. Email [email protected] with your team size and how you work, and our support team will reply.
 Get started
-Mac app
-Download Wideframe for Mac
-Get the app and start your first month for $20. Needs a Mac with Apple Silicon (M1 or later).
-First month
 Start your first month for $20
-Full access for a month, then $100 a month. Cancel anytime.
-Start for $20 $20 today
+Full access for a month, then $100 a month. Cancel anytime. Wideframe runs on a Mac with Apple Silicon (M1 or later).
 $20 for your first month, then $100 a month

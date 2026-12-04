@@ -46,9 +46,17 @@ Search roles
 Filter by location
 Filter by team
 Nothing open in that combination right now.
+Recruiter
+People
+Full-time
+Own full-cycle recruiting at a YC-backed AI startup, scaling the team from 30 to 60 globally. Use our AI-native platform and work closely with founders.
+London, United Kingdom
+Customer Success
+Operations
+Own the success of our smaller accounts: get them live fast and help them get more out of Spott every month.
+Leuven, Belgium
 Senior Account Executive (US)
 Sales
-Full-time
 Own the full US sales cycle, from pipeline generation to signed contract, and shape our sales strategy alongside a founder.
 New York, NY
 BDR Manager (US)
@@ -58,12 +66,10 @@ Own the full sales cycle for recruitment agencies in Australia, building our mar
 Sydney, Australia
 Head of Sales (UK)
 Own UK revenue, build and lead a sales team from scratch, and turn London into a growth engine for Spott.
-London, United Kingdom
 Enterprise Account Executive (UK)
 Own complex deals with the UK's largest recruitment agencies, managing long sales cycles and multiple stakeholders to close high-value contracts.
 Enterprise Account Executive
 Own Spott's biggest agency deals in Benelux, managing complex, multi-stakeholder sales cycles to close contracts with 50+ user agencies.
-Leuven, Belgium
 Business Development Representative (UK)
 Own outbound sales for UK recruitment agencies. Generate qualified meetings through creative outreach and help shape our UK playbook.
 Business Development Representative (APAC)

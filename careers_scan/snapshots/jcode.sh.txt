@@ -226,17 +226,29 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-02 · 1d ago
+2026-12-03 · 1d ago
 Changes since v1.4.0
 Automatically listed from commit messages.
 docs update downloads badge
+docs update weekly stars chart
+commit Retry Anthropic pre-header H2 keepalive failures over HTTP/1.1
+commit Add opt-in on-demand MCP tool exposure
+commit Resume picker: keep search results visible across session list refreshes
+commit Replace vague 'finalizing' status with concrete post-response turn steps
+commit Show running tool on ToolExec so long tools never render as post-response step
+desktop_selfdev add before-after UI diff action with release attachment
+commit Compress eligible Anthropic HTTP/1 fallback retries in auto mode
+commit Do not mistake buffered request bodies for a fast uplink
+fix stop requesting urxvt 1015 mouse mode on Windows
+gemini retry transient 429/5xx on API-key interactions and stream paths
 v1.4.0
+2026-12-02 · 2d ago
 ACP images, faster startup, and reliable recovery
 Release highlights.
 highlight Antigravity now connects and signs in through its official ACP integration
 highlight ACP conversations support image attachments and durable session restoration
 v1.3.2
-2026-12-01 · 2d ago
+2026-12-01 · 3d ago
 Release notes pending. Automatically listed from commit messages.
 fix prefer discovered future GPT frontier models in fallback ranking
 v1.3.1
@@ -247,9 +259,8 @@ highlight Serverless mode (jcode --serverless) now connects over HTTPS (/v1/auth
 highlight Added a live BYOK Vault tab and dashboard header showing runtime version, last-updated age, explicit session counts, and per-component RAM breakdown in the serverless TUI.
 highlight Added event-driven release reload (/v1/admin/reload) with checkpoint-resume on boot for serverless runtimes.
 v1.2.5
-docs update weekly stars chart
 commit Refresh Account router UI after banked usage resets
 v1.2.4
-2026-11-30 · 3d ago
+2026-11-30 · 4d ago
 release View the full release on GitHub
 in maintenance

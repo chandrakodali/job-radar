@@ -59,12 +59,12 @@ See the exact traces and results here
 71.2% Zep
 60.2% Full context
 LongMemEval-S GPT-4o answering
-83.8% supermemory
-73.1% Mem0
-69.3% Hindsight
-68.9% Honcho
-63.1% Hermes built-in
-DolphinBench pass rate, 309 tests
+83% supermemory
+70.7% Mem0
+69.5% Hindsight
+68.5% Honcho
+65.7% Hermes built-in
+DolphinBench pass rate, 600 tests
 “Supermemory performs best overall , achieving FAIL_TO_PASS test rate of 55.95% and the highest resolution rate of 30.30%.”
 30.3% supermemory
 26.26% No memory

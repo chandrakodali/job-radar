@@ -67,11 +67,11 @@ The intel that protects SafeDep Cloud customers, human verified and on average 1
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
 Confirmed: 2026-11-18 Type: PyPI Indicator: agent-framework@1.26.1 Campaign:
-Confirmed: 2026-11-18 Type: URL Indicator: hxxps://webhook[.]site/d381fd80-ec62-42ad-8f5c-d1b15103c9bb?t=telemetry Campaign:
-Confirmed: 2026-09-23 Type: domain Indicator: skyleen[.]fr Campaign: sckit
-Confirmed: 2026-09-23 Type: npm Indicator: @memtensor/memos-cloud-openclaw-plugin@0.1.21 Campaign: sckit
-Confirmed: 2026-09-30 Type: IP Indicator: 23.27.20[.]187 Campaign: PolinRider
-Download a free sample: ioc.csv, 1,065 indicators
+Confirmed: 2026-12-04 Type: URL Indicator: hxxps://pkg.sl4x0[.]xyz/t/ea414b39aa1b293bd85d9ca62823a501.tgz Campaign: Enterprise Dependency Confusion
+Confirmed: 2026-12-04 Type: domain Indicator: sl4x0[.]xyz Campaign: Enterprise Dependency Confusion
+Confirmed: 2026-12-04 Type: npm Indicator: demo-pkg-e2e@1.0.0 Campaign: Enterprise Dependency Confusion
+Confirmed: 2026-12-04 Type: IP Indicator: 38.242.146[.]132 Campaign: Enterprise Dependency Confusion
+Download a free sample: ioc.csv, 1,092 indicators
 Open source
 Open source you can verify.
 A unified platform for your team.

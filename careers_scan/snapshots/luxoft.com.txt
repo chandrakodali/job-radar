@@ -28,22 +28,19 @@ Feel at home
 Work culture, reputation and expertise attract — and retain — top talent. Find out why DXC Luxoft stands out.
 Explore our latest opportunities
 Our efficient, applicant-friendly process prioritizes your needs. With specialized roles and a strong referral program, DXC Luxoft is an expert in finding the right people for the right projects.
-Lead Software Engineer – Java / React / Agentic AI
+Senior C#/.NET Developer
+Remote Poland, Poland
+C#/VB.NET
+Senior AI Platform Infrastructure Engineer
+AI/ML
+Krakow, Poland
+Senior Python Developer
+Bengaluru, India
+Python
+Senior Hogan Umbrella Developer
 Remote United States, United States of America
-Java Full Stack
-Program Release Manager
-Integration Engineering
-Data Engineer
-Toronto, Canada
-Data Modeling
-Senior Data Engineer
-BigData Development
-Backend & Data Engineering Technical Lead
-Bucharest, Romania
-Java
-Senior Business Analyst BO & Accounting
-Paris, France
-Murex BO
+Hogan
+Remote United Kingdom, United Kingdom of Great Britain and Northern Ireland
 View all openings
 Your career. Your legacy.
 Build a career that leaves a lasting mark — for you and for the world around you.

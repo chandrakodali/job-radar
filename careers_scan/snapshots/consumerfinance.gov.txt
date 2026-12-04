@@ -5,10 +5,12 @@ GRADE
 POSTING CLOSES
 LOCATION
 Attorney-Advisor (General)
-51, 52, 53
-Dec. 4, 2026
-Washington, DC
 60, 71
+Dec. 11, 2026
+Washington, DC
+51, 52, 53
+Attorney-Adviser (General)
+Dec. 18, 2026
 Deputy General Counsel
 May 14, 2027
 Litigation Attorney

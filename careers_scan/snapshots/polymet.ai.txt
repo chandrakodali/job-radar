@@ -1,33 +1,176 @@
-Features Enterprise Careers FAQ
-BACKED BY
-AI product designer,
-at your service.
-Discover the
-future of design
-Book a Demo
-Bring your design system
-Bring your own design system, create pages and new components and iterate existing ones.
-Enterprise-ready for your business
-Keep your design secure and compliant.
-Figma import and export
-Import and Export Figma files, level up your design experience.
-Integrates with dev workflow
-Works with Github, public & private npm packages, and storybook.
-Visual Editor, more control.
-Full control over design. Tweak layouts, spacing, colors, and more - visually.
-Code Editor
-Edit code with full control.
-Collaborate with your team
-Design with your team, review fast, and refine in real time. Share live demos with your stakeholder
-Open in new tab
+AI product designer
+Design is how it works.
+Polymet turns a product idea into a working app, designed in your team's own design system.
+This idea uses polymet-samples/kiln-booking import the repo, keep it in sync
+Explore
+Made on Polymet
+Real projects, built on Polymet. Open one to use it.
+Abara & Dunn · photographers
+via MCP server Notion Backend
+from MCP · Codex
+Two photographers' site, set like a magazine with the prints laid through the type.
+Open app
+Galley
+Design system v0.1.1 · 1 Dec Prompt via MCP server
+from Prompt + MCP · Claude Code
+A design system for long reading, with an editor's proof marks in the margin.
+Workstand · repair desk
+ZIP via MCP server Notion Backend
+from ZIP + MCP · Claude Code
+Every bike in the shop is a ticket, moved from booked in to ready to collect.
+BT-16 · drum machine
+via MCP server GitHub Backend Faceplate v0.1.1
+from MCP · Claude Code
+A sixteen-step drum machine that plays in the browser and shares its patterns by link.
+The Orrery · solar system
+via MCP server
+The planets on their real orbits. Run time forward, or watch the sky from Earth.
+Kites on the Head · festival
+via MCP server GitHub Backend
+A kite festival's page with real wind on it. Click a kite and its line snaps.
+Long Way Round · walks
+Figma Backend Galley v0.1.1
+from Figma
+A year of Saturday walks, each one drawn as the hills it climbed.
+Faceplate
+Design system v0.1.1 · 1 Dec via MCP server Figma
+from Figma + MCP · Claude Code
+A design system of knobs, pads and faders for instruments played in a browser.
+Pixel Prints · poster edition
+via MCP server Notion
+from MCP
+An edition of 52 posters drawn on a pixel grid: some still, some live, some that answer back.
+Bollard
+Design system v0.1.2 · 1 Dec via MCP server GitHub
+from GitHub + MCP · Codex
+A harbour office's design system, made for tables and tides read at 3 a.m.
+Skerry Point · berth board
+via MCP server GitHub Linear Backend Bollard v0.1.2
+One screen per shift for a small harbour, with clashes flagged before the boats arrive.
+Lowfield · joinery
+A furniture maker's catalogue drawn to scale. Point at a piece and it comes apart.
+Who it's for
+Built for what you need
+One person or every team. One way of working.
+Enterprise
+Features
+Start from what you have.
+Bring in your repo, your Figma files, or the app your agent started, and keep going from there.
+Polymet MCP server Polymet, from Claude Code, Codex, Cursor or any coding agent.
+Read more about Polymet MCP server
+1.1 · polymet mcp server
+GitHub sync Start from your repo. Keep your code there.
+Read more about GitHub sync
+1.2 · github sync
+Figma import Bring your designs in, however you have them.
+Read more about Figma import
+1.3 · figma import
+Design the next version.
+Prompt it, point at it or edit it by hand. Polymet builds in your design system, every screen side by side on one canvas.
+Canvas & editor Every screen of your project on one canvas, built as a working app.
+Read more about Canvas & editor
+2.1 · canvas & editor
+Design systems Build your components and theme once. Every project follows.
+Read more about Design systems
+2.2 · design systems
+Backend A database and sign-in when the prototype needs one, set up for you.
+Read more about Backend
+2.3 · backend
+Build it together.
+Your team and the agent on the same canvas, at the same time.
+Comments Pin a note to the exact spot, mention who should look.
+Read more about Comments
+3.1 · comments
+Branches Try an idea without touching what works.
+Read more about Branches
+3.2 · branches
+Compare Options side by side, then keep the one you want.
+Read more about Compare
+3.3 · compare
+Collaboration See who is here and what they are changing, as it happens.
+Read more about Collaboration
+3.4 · collaboration
+Ship the real thing.
+Not a mockup. A working product, live on a link or on your own domain.
+Publish Put it live in seconds, on a link to share or on your own domain.
+Read more about Publish
+4.1 · publish
+Pricing
+Start free. Pay for the credits you use, monthly or yearly.
+05.1–3 · free · pro · team
+Free
+Essential tools to start creating.
+500 monthly credits Fixed
+Unlimited Collaborators
+Unlimited Projects
+Unlimited polymet.app Domains
+Design Systems
+Canvas
+Visual Editing
+In-App Code Edits
+Figma Import & Export
+GitHub & ZIP Import
+Polymet MCP
+Chrome Extension Soon
+Pro
+$25
+/month
+For fast-moving builders shipping every day.
+Everything in Free
+Credit Rollovers
+Custom Domains
+Code Download (ZIP)
+GitHub Export & Sync
+Remove Polymet Badge
+Extra Credit Purchases
+Claude Fable 5.2
+Templates Soon
+Email/Live Chat Support
+Team
+$50
+For teams that need shared controls and logs.
+Everything in Pro
+User Roles & Permissions
+Adjustable User Limits
+Internal Publish
+Personal Projects
+Project Folders
+Enterprise Design Systems
+Usage Logs
+Priority Support
+05.4 · enterprise
+Custom
+For teams over 10 people.
+Everything in Team
+Volume-Based Pricing
+SSO & SAML
+Advanced Security & Privacy
+Audit Logs
+SOC 2
+Dedicated Support
+Book a demo
 FAQs
-What is Polymet?
-Polymet is an AI Product Designer. You can design your pages, components and prototypes with Polymet and get production-ready frontend code.
-How does Polymet work?
-How is Polymet pricing?
-How can I start using Polymet?
-What are the most common use-cases of Polymet?
-Can I use Polymet with my team?
+Polymet is an AI product designer. You design pages, components and prototypes with it, in your own design system, and get a working app.
+Prompt it, point at what to change, or edit it by hand. Polymet designs it in your design system and builds it as a working app, with every screen side by side on one canvas.
+There's a Free plan to start. Pro and Team are monthly or yearly, priced by the credits you pick; Enterprise has volume-based pricing. The pricing section has the details.
+Sign up and start free. Begin from a sentence, or bring in what you have: a GitHub repo or ZIP, your Figma files, or a project your coding agent started through the Polymet MCP server.
+Designing the next version of a product, prototyping a flow to test, building a design system once for every project, and putting a working product live on a link or your own domain.
+Yes. Collaborators are unlimited on every plan. You work on the same canvas at the same time, with live cursors, comments, branches and options compared side by side.
+Yes. Build your components and theme once as a design system, link a project to it, and Polymet builds with it.
+Release a new version of the design system. Each linked project shows that a new version is available, and moves to it when you update.
+Yes. Design systems are on every plan, Free included.
+Yes, two ways: connect your Figma account and paste a file link, or send frames from the Polymet plugin in Figma. Figma export works too.
+Import a repository or a ZIP on any plan, and an imported repository stays in sync both ways. Pro and Team add downloading the code and exporting it to a new GitHub repository.
+Yes: from Claude Code, Codex, Cursor or any other coding agent, through the Polymet MCP server. Your agent creates projects, sends prompts and reads the changes back; when a step needs you, you answer it on the canvas.
+When a prototype needs one: a database, sign-in, file storage and functions, set up for you. You approve the changes the agent makes to it.
+Publish in seconds to a live link anyone can open, or to your own domain on Pro and Team.
+Polymet has completed a SOC 2 Type II audit, and shares the report with Enterprise customers under NDA. Book a demo to ask for it.
+SSO and SAML are part of Enterprise, with audit logs and dedicated support.
+Security, privacy and terms are in the docs, at docs.polymet.ai.
+500 credits every 30 days, unlimited collaborators, projects and live links, design systems, the canvas, visual editing, Figma import and export, GitHub and ZIP import, and the Polymet MCP server.
+Credits pay for generations. Pro and Team are priced by the credits you choose; unused plan credits stay spendable for 30 days after each renewal, and on a yearly plan they build up all year. Credit packs add more when you need them.
+Everything in Pro, plus controls for a team: roles, user limits, folders and usage logs. The Team card has the full list.
+Volume-based. Book a demo and we'll size it with you.
 Start building
-better, faster.
-Create, iterate, and ship faster by automating your product development workflow from idea to design to code. Its Polymet.
+in your system.
+Start free. Describe your first screen and watch it get designed and built, in your design system.

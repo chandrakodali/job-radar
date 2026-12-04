@@ -1,20 +1,69 @@
 Introducing Pulumi Delivery and Pulumi Agents : Agentic code to production, and back again.
 Read the blog
-Navigation
-26K
-Contact us
-Sign in
-Dashboard
-Get started
-Download mark
-Get other variants
-Read brand guide
-Pulumi is reinventing how people build modern cloud applications, with a unique platform that combines deep systems and infrastructure innovation with elegant
-programming models and developer tools.
-Our team is a diverse and talented group of individuals, with backgrounds in distributed cloud systems, programming languages, developer tools, and operating
-systems, from companies from all corners of the industry. Our culture is one of technical excellence, passion for teamwork, and customer obsession.
-While we have a fabulous office in downtown Seattle, Pulumi cares about the health, safety and happiness of our employees, and we've been a fully remote company
-since March, 2020. We've learned and grown as a company this year, and — unless otherwise specified — all of our open positions are remote. We will
-continue to collaborate and grow from different locations, and are committed to making sure our team is successful from their home offices.
-Open Positions
+Careers
+Pulumi is hiring
+Join us to build the platform that's redefining the way humans and agents work together to deliver cloud applications and infrastructure.
+See open positions About Pulumi
+Where we work
+Fully remote since 2020
+Headquartered in downtown Seattle, we work from our homes all over the world, and we're committed to making sure everyone on our team is successful wherever they are.
+What we believe
+Our values
+Our team is a diverse and talented group of individuals with backgrounds in distributed systems, programming languages, developer tools, and operating systems, from companies all over the industry. Our culture is one of technical excellence, passion for teamwork, and customer obsession.
+Customers first
+When our customers are successful, so are we. Their success is our highest priority. We work hard to see and understand the world from their perspective and to build experiences that delight them.
+Dream big
+We can’t possibly succeed at our audacious purpose by taking small steps. Instead, we dream big, and we take big swings. We hire the best and brightest, imagine a better future together, and empower each other to invent that future.
+Bias for action
+We make fast decisions, learn, and own the outcomes; good today is better than perfect tomorrow. When in doubt, we empower action, experimentation, learning, and iteration. We build consensus so we're all bought in — but when we disagree, we commit and get going.
+Play to win, as a team
+As a global and inclusive team, every one of us has a seat at the table, regardless of background, experience, or title. We celebrate wins together, learn from our failures together, and are on this journey as a team together.
+Be an owner
+As early employees, we're all owners, and we behave accordingly. We're frugal, spend Pulumi’s resources as if they’re our own, and do our best to accomplish more with less.
+Offsites
+We see each other in person, too
+The whole company meets once a year, and teams meet up in between.
+Seattle, 2026
+Hawaii, 2024
+Austin, 2026
+Chicago, 2025
+Benefits
+Great benefits, wherever you live
+Unlimited PTO
+Time off when you need it, with a three-week minimum.
+Parental leave
+Paid leave of 20 weeks for the primary caregiver and 16 for the secondary.
+Equity
+Stock options when you join, plus refresh and performance grants.
+Health coverage
+Medical, dental, and vision, with your premiums and half of your dependents' paid.
+401(k) match
+A company match on your 401(k), plus company-paid life insurance.
+Remote work fund
+Funds for your home office, coworking, internet, and phone.
+Wellness
+Funds for whatever keeps you healthy.
+Learning
+Funds for courses, certifications, books, and conferences.
+Team activities
+A budget every quarter for your team to get together.
+Volunteering and giving
+Two paid volunteer days a year, and a match on your donations.
+New laptop
+A new laptop when you join, refreshed from your third year.
+Seattle office
+A downtown office that's open around the clock.
+Hackathons
+Hack on anything, every quarter
+Last time, we met up in Lisbon, Seattle, and Chicago to hack in person.
+Chicago, 2026
+Lisbon, 2026
+Join our team
+Open positions
+Solutions Architect Customer Engineering San Francisco, CA
+Senior Software Engineer, Agentic AI Engineering PST
+Enterprise Account Executive (EMEA) Sales London
+There are no open positions right now. New ones show up here as soon as they open.
+Unless otherwise specified, all of our open positions are remote.
 The infrastructure platform for humans and agents.
+Contact us Get started

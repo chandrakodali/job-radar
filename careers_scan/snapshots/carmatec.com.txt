@@ -65,7 +65,6 @@ Logistics
 Hospitality
 BIZ SOLUTIONS
 Digital Transformation
-Artificial Intelligence
 Machine Learning
 CRM Solution
 Application Integration

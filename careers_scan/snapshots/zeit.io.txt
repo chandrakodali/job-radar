@@ -3,10 +3,13 @@ Index
 Blog - Latest articles on time tracking & e-invoices
 Discover exciting articles and current updates on time tracking, e-invoicing, controlling, and HR. Dive into our blog!
 Subscribe to new articles in your feed reader: RSS feed , Atom feed or JSON Feed .
-124 articles found
+125 articles found
+Expenses with multiple VAT rates: one receipt, one expense
+New in ZEIT.IO: every expense has lines with their own tax rate, quantity and comment. Credit notes and invoices take over each line as a line of their own, and existing expenses stay the same to the cent.
+Accounting CreditNotes
+Robert Reiz | December 04, 2026 - 07:20 UTC
 Merge expense reports: one credit note, not 15
 New in ZEIT.IO: freelancers merge their expense drafts before submitting, agencies merge pending submissions before approving. Expenses, comments and totals all end up in the oldest submission.
-Accounting CreditNotes
 Robert Reiz | December 02, 2026 - 09:04 UTC
 Resilient file storage: up to three locations
 If a data centre goes down, ZEIT.IO switches over automatically – invoices, receipts and timesheets stay available. With the audit-proof archive, invoices sit in three locations with two providers, all in Germany.
@@ -95,7 +98,3 @@ Cancellation invoices from suppliers: clearly linked, never paid twice
 Mark incoming invoices in ZEIT.IO as cancellations and link them to the original from the same supplier. Both are clearly highlighted in the list, negative amounts are accepted and every change is in the history.
 Accounting Controlling E-Invoice EN16931 XRechnung ZUGFeRD
 Robert Reiz | October 13, 2026 - 06:29 UTC
-Paid with Skonto? Now one click says so
-Credit notes with Skonto can now be marked as paid with the full or the discounted amount. ZEIT.IO books the remaining payment, keeps existing partial payments and dates a late-recorded Skonto payment within the discount window.
-Accounting
-Robert Reiz | October 12, 2026 - 04:58 UTC

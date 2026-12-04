@@ -7,10 +7,6 @@ Find your role at Guesty
 Onboarding
 Accounting Technical Program Manager
 Canada
-RevOps
-Business Data Analyst
-USA
-Mexico
 Sales
 Business Development Representative
 USA - East Coast
@@ -19,6 +15,10 @@ Spain
 Customer Success
 Business Program Manager
 Australia
+RevOps
+Commercial Analyst
+USA
+Mexico
 Customer Success Manager
 Customer Success Team Lead
 Colombia
