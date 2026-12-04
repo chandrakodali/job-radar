@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**70 jobs**, newest first. Updated Fri Dec 4, 7:44 AM CST from 15,481 company job boards.
+**71 jobs**, newest first. Updated Fri Dec 4, 8:26 AM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 42 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (2)](#friday-nov-27-2)
+Coverage check: of 4,657 matching jobs that job sites and feeds listed this week, 2,322 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 4 (1)
+Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (2)](#friday-nov-27-2)
+
+## Friday, Dec 4 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:26 AM (seen) | [(Contractor) Senior Pin Pad Developer (Java/EMV)](https://ats.rippling.com/sparq/jobs/b590bb4c-aa69-45c8-929d-349bb4184407) | Sparq | Atlanta, GA (hybrid) | 45 | senior title, years not stated |
 | 12:44 AM | [Software Engineer II - Backend](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302438) | Uber | San Francisco, CA, United States; New Y… | 35 | 3+ yrs exp; requires Java |
 
 ## Thursday, Dec 3 (18)
@@ -118,13 +121,14 @@ Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (18)](#thursday-dec-3-18) · [We
 | 1:57 PM | [Software Engineer, Backend](https://stripe.com/jobs/search?gh_jid=8421387) | Stripe | South San Francisco, CA | 45 | 3+ yrs exp; requires Java |
 | 1:44 PM | [Software Engineer, Reporting Platform](https://stripe.com/jobs/search?gh_jid=8421367) | Stripe | New York, NY | 60 | 2+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (106)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (107)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:26 AM | [API Engineer / Developer](https://job-boards.greenhouse.io/etelligentgroup/jobs/6280642004) | Etelligentgroup | Lanham, Maryland, United States (remote) | 42 | rules: 3+ yrs exp; requires Java; needs: Security Clearance |
+| 11:00 PM | [Software Developer I](https://careers-simventions.icims.com/jobs/1769/software-developer-i/job) | SimVentions | King George, VA, United States (remote) | 57 | rules: entry-level title; requires Java; needs: Secret Clearance |
 | 9:47 PM | [Senior Software Engineer, Partner Integrations](https://job-boards.greenhouse.io/boxinc/jobs/8306361) | Box | Redwood City, CA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 6:57 PM | [Senior Software Engineer](https://githubinc.jibeapply.com/jobs/8889?lang=en-us) | GitHub | United States | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 6:11 PM | [Senior Software Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017252) | American Express | New York, NY, United States (hybrid) | 45 | rules: entry-level title; 5+ yrs exp; senior title; requires Java; as… |
