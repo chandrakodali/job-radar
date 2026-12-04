@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Fri Dec 4, 2:08 PM CST from 15,481 company job boards and other sources.
+**51 jobs**, newest first. Updated Fri Dec 4, 3:00 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (3)](#friday-nov-27-3)
+Coverage check: of 620 matching jobs that job sites and feeds listed this week, 154 (24%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (3)](#friday-nov-27-3)
 
 ## Friday, Dec 4 (5)
 
@@ -46,7 +48,7 @@ Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | date only | [Senior Network Engineer — Enterprise, Retail & Store Connectivity](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000IQ&lang=en) | Bealls | US-FL-Bradenton | 55 | senior title, years not stated |
 | 10:46 AM | [Network Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917237394) | Mtsi Va | Colorado Springs, CO, US (onsite) | 55 | network work in the text |
 
-## Tuesday, Dec 1 (9)
+## Tuesday, Dec 1 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -59,6 +61,7 @@ Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | date only | [Network Security Administrator](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5012) | UCSF | San Francisco, CA, United States | 45 | 3+ yrs exp; network work in the text |
 | 10:31 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 45 | 3+ yrs exp |
 | 9:38 AM | [Associate Systems Engineer](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009) | Custom Computer Specialists | Willmington, Delaware | 60 | entry-level title; network work in the text |
+| 8:11 AM | [Level 1 NOC Engineer- Rotating Shift](https://jobs.lever.co/wachter/7d6fb787-dcff-48ac-92c9-f6fee216432d) | Wachter | MT Laurel, NJ (onsite) | 90 | entry-level title; 1+ yrs exp |
 
 ## Monday, Nov 30 (12)
 
@@ -93,12 +96,13 @@ Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | 10:29 PM | [Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120809-copy-of-network-engineer) | Jobs for Humanity | Las Vegas, NV, United States (hybrid) | 70 |  |
 | 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (108)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (110)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 45 | rules: 4+ yrs exp; network work in the text; needs: Security Clearance |
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:26 PM | [Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4402865) | Accora | Pearl Harbor, HI, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
 | 4:21 PM | [Copy of Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711113) | Accora | Fort Belvoir, VA, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
@@ -108,6 +112,7 @@ Jump to: [Fri 4 (5)](#friday-dec-4-5) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | 11:02 AM | [IT Systems Administrator](https://job-boards.greenhouse.io/loftfederal/jobs/5502086008) | Loftfederal | Arvada, Colorado | 30 | rules: 5+ yrs exp; network work in the text; needs: TS/SCI clearance |
 | date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859039172564) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; network work in the text; asks for 6+ years of exp… |
 | date only | [Network Engineer, Level 3](https://independentsoftware.applytojob.com/apply/UIJutbj5Po/Network-Engineer-Level-3) | Independent Software | Annapolis Junction, MD | 45 | rules: 12+ yrs exp; senior title; needs: active TS |
+| date only | [Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10621416/network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Culpeper, Virginia, USA | 70 | rules: entry-level title; 3+ yrs exp; needs: Security Clearance |
 | 10:58 AM (seen) | [Network Engineer 1](https://unisityllc.catsone.com/careers/118468-General/jobs/16879062-Network-Engineer-1/) | Unisityllc |  | 55 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | 10:29 AM | [Telecommunications Network Engineer – Basic](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563649) | B0291521 07E0 416D A243 75569… | USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; needs: security clearance |
 | 9:55 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
