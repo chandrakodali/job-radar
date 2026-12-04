@@ -1,10 +1,18 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Fri Dec 4, 2:21 PM CST from 15,481 company job boards and other sources.
+**15 jobs**, newest first. Updated Fri Dec 4, 4:01 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (2)](#sunday-nov-29-2)
+Coverage check: of 1,226 matching jobs that job sites and feeds listed this week, 319 (26%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (2)](#sunday-nov-29-2)
+
+## Friday, Dec 4 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 2:55 PM | [Senior Security Engineer, OT Security Operations](https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006) | CoreWeave | Sunnyvale, CA | 70 | 3+ yrs exp; senior title; priority company |
 
 ## Thursday, Dec 3 (4)
 
@@ -40,13 +48,14 @@ Jump to: [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon
 | 7:47 PM | [Senior Consultant - ICS/OT Cybersecurity](https://job-boards.greenhouse.io/dragos/jobs/5490136008) | Dragos | United States | 60 | 4+ yrs exp; senior title |
 | 4:56 PM (seen) | [Operational Technology Implementation Specialist](https://jerseypost.pinpointhq.com/en/postings/429f6dab-e9e0-40ab-b20d-6a75cc9f4bb9) | Jerseypost | St Saviour, Jersey (onsite) | 50 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (18)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; needs: Security Clear… |
+| 2:55 PM | [Senior Security Engineer, OT Incident Response](https://coreweave.com/careers/job?4734100006&board=coreweave&gh_jid=4734100006) | CoreWeave | Livingston, NJ / New York, NY / Sunnyva… | 55 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 1:18 PM | [Industrial Security Specialist](https://boards.greenhouse.io/morsecorp/jobs/8225759003?gh_jid=8225759003) | MORSE Corp | Cambridge, MA | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | 12:57 PM | [Manufacturing Security Specialist](https://ford.eightfold.ai/careers/job/563568454226897) | Ford | Dearborn, MI, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:57 PM | [Manufacturing Security Specialist](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74464) | Ford Motor Company | Dearborn, MI, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
