@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Fri Dec 4, 4:10 PM CST from 15,481 company job boards.
+**76 jobs**, newest first. Updated Fri Dec 4, 4:56 PM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-50 repeat listings (same company and title in another place or on another source) are merged into one row.
+51 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,949 matching jobs that job sites and feeds listed this week, 2,456 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2)
 
@@ -12,8 +14,8 @@ Jump to: [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:07 PM | [Software Engineer III - Java / AI / Spark / SRE](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798563) | JP Morgan Chase | Chicago, IL, United States; Plano, TX, … | 60 | 3+ yrs exp; senior title |
 | 3:37 PM | [Hiring: Java Full Stack Developer (Fixed Income / Capital Markets) / …](https://jobs.smartrecruiters.com/TMSLLC/744000165335219-hiring-java-full-stack-developer-fixed-income-capital-markets-nyc-ny-5-days-onsite-12-months-w2-c2c) | Tmsllc | New York, NY, United States | 65 |  |
-| 2:32 PM | [Software Engineer III (Java/AWS)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787522) | JP Morgan Chase | New York, NY, United States +4 more | 60 | 3+ yrs exp; senior title |
 | 2:17 PM | [Software Engineer, Toast Delivery Services](https://careers.toasttab.com/jobs?gh_jid=8167216) | Toast | Remote, US (remote) | 47 | requires Java |
 | 2:02 PM | [Senior Software Engineer - Compute](https://careers.roblox.com/jobs/8447898?gh_jid=8447898) | Roblox | San Mateo, CA, United States | 45 | 4+ yrs exp; senior title; requires Java |
 | 12:11 PM | [Java Engineer II](https://jobs.ashbyhq.com/leantechniques/8289b496-1779-4599-b100-df0e447e08a8) | Lean TECHniques | Remote (remote) | 57 |  |
