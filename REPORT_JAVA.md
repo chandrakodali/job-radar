@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Thu Dec 3, 9:45 PM CST from 15,481 company job boards and other sources.
+**71 jobs**, newest first. Updated Thu Dec 3, 10:29 PM CST from 15,436 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 46 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,348 matching jobs that job sites and feeds listed this week, 2,158 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2) · [Fri 27 (3)](#friday-nov-27-3)
 
@@ -114,12 +116,13 @@ Jump to: [Thu 3 (18)](#thursday-dec-3-18) · [Wed 2 (13)](#wednesday-dec-2-13) �
 | 1:44 PM | [Software Engineer, Reporting Platform](https://stripe.com/jobs/search?gh_jid=8421367) | Stripe | New York, NY | 60 | 2+ yrs exp; requires Java |
 | 7:28 AM | [Desarrollador/a Java (Medios de Pago)](https://softtek.eightfold.ai/careers/job/893398928638) | Softtek | Madrid, MD, ES (hybrid) | 63 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (104)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (105)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:47 PM | [Senior Software Engineer, Partner Integrations](https://job-boards.greenhouse.io/boxinc/jobs/8306361) | Box | Redwood City, CA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 6:57 PM | [Senior Software Engineer](https://githubinc.jibeapply.com/jobs/8889?lang=en-us) | GitHub | United States | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 6:11 PM | [Senior Software Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017252) | American Express | New York, NY, United States (hybrid) | 45 | rules: entry-level title; 5+ yrs exp; senior title; requires Java; as… |
 | 5:56 PM | [Sr Software Engineer - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305444) | Uber | San Francisco, CA, United States; Sunny… | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
