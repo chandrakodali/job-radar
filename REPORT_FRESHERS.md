@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Fri Dec 4, 4:13 AM CST from 15,481 company job boards and other sources.
+**341 jobs**, newest first. Updated Fri Dec 4, 4:59 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 161 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,617 matching jobs that job sites and feeds listed this week, 1,034 (18%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (14)](#friday-nov-27-14)
 
@@ -389,7 +391,7 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1708)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1711)
 
 <details><summary>Show</summary>
 
@@ -404,6 +406,9 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | date only | [Scientific Software Developer, AI Expert](https://apply.workable.com/weekday-1/j/622631700C/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Technical Support Engineer (Pacific Time)](https://apply.workable.com/laravel/j/068B7DB9E9/) | Laravel | Oregon, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [QA Engineer](https://capcade.bamboohr.com/careers/64) | Capcade | Novi Sad, Vojvodina | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 4:47 AM | [Supplier Quality Systems Specialist](https://jobs.lever.co/jobgether/f021d154-a14b-4131-900d-7f7ff9e57e4d) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; needs: must be a U.S. citizen |
+| 4:27 AM | [Instructional Designer/eLearning Developer](https://jobs.lever.co/jobgether/dfe3907e-f105-47fd-97df-3fa6c2d67083) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
+| 4:09 AM | [Data Engineer - Business Intelligence](https://hardrockdigital.recruitee.com/o/data-engineer-business-intelligence) | Hard Rock Digital | United States, Florida, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:54 AM | [Infrastructure Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=9201639834805_825&lang=en_US) | Beb9960C Acce 44Eb Beb5 775Ef… | Faribault, MN | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:37 AM | [SAP BTP AI & Joule Studio Developer](https://jobs.lever.co/jobgether/496ed80e-61d6-4411-a7ba-ecec82560989) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 2:56 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -415,6 +420,7 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | 12:30 AM | [R&D Beverage Developer](https://careers.molsoncoors.com/global/en/job/MQXMOLUS40773EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 12:25 AM | [.Net Developer](https://jobs.lever.co/jobgether/39e23a39-a06c-4685-a4d3-ea9996a78be1) | Jobgether | US (remote) | 37 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 11:54 PM | [Helpdesk Analyst (Multiple Positions & Locations)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710185) | Enchanted Rock Management LLC | Cypress, TX, United States +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:00 PM | [Intermediate Azure Software Developer](https://careers-quest.icims.com/jobs/13731/intermediate-azure-software-developer/job) | Quest Software | Remote, NS, Canada; Nationwide, Canada | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:06 PM | [Super SWE - AI Factory](https://jobs.lever.co/jobgether/4e23c244-db0f-4f3a-b818-a7c10aa52570) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:34 PM | [Tier 2 Help Desk Specialist](https://jobs.workable.com/view/jTNj2286ceFCJ3GUV9g9gs/tier-2-help-desk-specialist-in-alexandria-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Alexandria, Virginia (onsite) | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 9:27 PM | [Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=562ad1b1-8950-4d30-831c-5e0d165d3d28&ccId=19000101_000001&jobId=9201163314383_85&lang=en_US) | 562Ad1B1 8950 4D30 831C 5E0D1… | Waukesha, WI | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -791,9 +797,5 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | 3:57 PM | [Technical Analyst, ServiceNow CMDB / ITSM](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164902669-technical-analyst-servicenow-cmdb-itsm) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:57 PM | [Professional Coder-Remote](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396932) | Mayo Clinic | Rochester, MN, United States | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
 | 3:57 PM | [Sec Systs Software Programmer](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164902649-sec-systs-software-programmer) | Northwestern Medicine | Chicago, IL, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 3:43 PM | [Systems Engineer - Visiting Vehicle](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205266734293_76&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… | Houston, TX | 50 | rules: 15+ yrs exp; E-Verify; asks for 15+ years of experience |
-| 3:41 PM | [Software Engineer (202612N)](https://jobs.lever.co/purvis/edddfc49-895d-4ff0-9dcd-2c02c80ee425) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 10+ yrs exp; needs: security clearance |
-| 3:36 PM | [SAP NS2 Business Data Cloud (BDC) – HANA Cloud Quality Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164897393-sap-ns2-business-data-cloud-bdc-hana-cloud-quality-engineer-) | SAPITBusinessSysteme | Herndon, VIRGINIA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:34 PM | [Software Engineer, Money Team](https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6) | Rescale | Remote (North America) (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
