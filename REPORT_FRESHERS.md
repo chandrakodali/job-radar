@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**389 jobs**, newest first. Updated Fri Dec 4, 5:21 PM CST from 15,436 company job boards and other sources.
+**381 jobs**, newest first. Updated Fri Dec 4, 5:43 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-182 repeat listings (same company and title in another place or on another source) are merged into one row.
+181 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,915 matching jobs that job sites and feeds listed this week, 1,176 (19%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 4 (56)](#friday-dec-4-56) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (10)](#friday-nov-27-10)
+Jump to: [Fri 4 (56)](#friday-dec-4-56) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (2)](#friday-nov-27-2)
 
 ## Friday, Dec 4 (56)
 
@@ -424,20 +422,12 @@ Jump to: [Fri 4 (56)](#friday-dec-4-56) · [Thu 3 (78)](#thursday-dec-3-78) · [
 | date only | [IT Field Service Technician](https://accuratenetworks.bamboohr.com/careers/56) | Accuratenetworks | Edmonton, Alberta | 73 | 1+ yrs exp; entry level (from the text); location unclear |
 | date only | [Job Title: Jr. Business Analyst](https://jobs.bmwgroup.com/job/Rijswijk-Jr_-Business-Analyst/1463436033/) | Rolls-Royce Motorcars |  | 58 | entry-level title; location unclear |
 
-## Friday, Nov 27 (10)
+## Friday, Nov 27 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:20 PM | [Medical Coder I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=41a18e73-7af2-4971-8f1d-13606a865e3c&ccId=19000101_000001&jobId=9201317267698_49&lang=en_US) | 41A18E73 7Af2 4971 8F1D 13606… | Waianae, HI | 68 | entry-level title |
 | 5:54 PM (seen) | [Reporting Analyst Entry Level 2027](https://careers.ibm.com/careers/JobDetail?jobId=131912) | IBM | Multiple Cities (hybrid) | 65 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Millcreek Mall …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828251) | Macy's | Erie, PA, United States | 75 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Cross County](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828237) | Macy's | Yonkers, NY, United States | 75 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Montclair Plaza](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828236) | Macy's | Montclair, CA, United States | 75 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Las Vegas Meado…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828235) | Macy's | Las Vegas, NV, United States | 75 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment Support Associate, Part Time - Bloomies Old Orch…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828220) | Ebwh Fa Us2 Oraclecloud Com | Skokie, IL, United States | 68 | entry-level title |
-| 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, La Cumbre Plaza](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828176) | Macy's | Santa Barbara, CA, United States | 75 | entry-level title |
-| 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828167) | Macy's | Escondido, CA, United States | 75 | entry-level title |
-| 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, South Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828157) | Macy's | Miami Beach, FL, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1896)
 
