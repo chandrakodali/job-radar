@@ -1,143 +1,143 @@
 company,ats,board,jobs_listed,read_completely,open_matches,note
-Adient,workday,adient|wd3|External,,,0,not reached this run
-Allegro MicroSystems,workday,allegromicro|wd5|AllegroCareers,,,0,not reached this run
-Apex.AI,lever,apex-ai,0,,0,
-Autoliv,teamtailor,careerunitedstates.autoliv.com,50,,0,
-BRP,phenom,careers.brp.com|global/en,285,,0,
-Continental,smartrecruiters,continental,95,,0,
-Elektrobit,smartrecruiters,Elektrobit,0,,0,
-Faraday Future,greenhouse,faradayfuture,68,,0,
-GILLIG,greenhouse,gillig,0,,0,
-Hyundai AutoEver America,jazzhr,hyundaiautoeveramerica,84,,0,
-Joby Aviation,icims,careers-jobyaviation.icims.com,142,,0,
-Komatsu,sfrmk,komatsu.jobs,316,,0,
-KOSTAL,smartrecruiters,kostalgroup,6,,0,
-Lear,sfrmk,jobs.lear.com,302,,0,
-LG Electronics,greenhouse,lgelectronics,112,,0,
-Mazda,workday,@mazdausa|wd5|Mazda,,,0,not reached this run
-Michelin,workday,michelinhr|wd3|Michelin,,,0,not reached this run
-Mitsubishi Motors North America,greenhouse,mitsubishimotorsna,9,,0,
-New Eagle,adp,e7b68190-d64b-4649-81ca-3ffb914ba1fe|19000101_000001,3,,0,
-PHINIA,workday,phinia|wd5|PHINIA_Careers,,,0,not reached this run
-Polestar,workday,polestar|wd3|Careers,,,0,not reached this run
-Pony.ai,workable,pony-dot-ai,8,,0,
-Sensata,workday,sensata|wd1|Sensata-Careers,,,0,not reached this run
-Sumitomo Electric Wiring Systems,jobvite,sews,46,,0,
-Tenneco,sfrmk,jobs.tenneco.com,274,,0,
-Terex,workday,terex|wd1|terexcareers,,,0,not reached this run
-Textron,taleo,textron|textron,75,,0,
-thyssenkrupp,sfrmk,jobs.thyssenkrupp.com,865,,0,
-Toyota Research Institute,lever,tri,54,,0,
+Adient,workday,adient|wd3|External,0,,0,error: skipped (rate limited); lists nothing now (listed 40 before)
+Allegro MicroSystems,workday,allegromicro|wd5|AllegroCareers,0,,0,error: skipped (rate limited); lists nothing now (listed 10 before)
+Apex.AI,lever,apex-ai,,,0,not reached this run
+Autoliv,teamtailor,careerunitedstates.autoliv.com,,,0,not reached this run
+BRP,phenom,careers.brp.com|global/en,,,0,not reached this run
+Continental,smartrecruiters,continental,,,0,not reached this run
+Elektrobit,smartrecruiters,Elektrobit,,,0,not reached this run
+Faraday Future,greenhouse,faradayfuture,,,0,not reached this run
+GILLIG,greenhouse,gillig,,,0,not reached this run
+Hyundai AutoEver America,jazzhr,hyundaiautoeveramerica,,,0,not reached this run
+Joby Aviation,icims,careers-jobyaviation.icims.com,,,0,not reached this run
+Komatsu,sfrmk,komatsu.jobs,,,0,not reached this run
+KOSTAL,smartrecruiters,kostalgroup,,,0,not reached this run
+Lear,sfrmk,jobs.lear.com,,,0,not reached this run
+LG Electronics,greenhouse,lgelectronics,,,0,not reached this run
+Mazda,workday,@mazdausa|wd5|Mazda,0,,0,error: skipped (rate limited); lists nothing now (listed 16 before)
+Michelin,workday,michelinhr|wd3|Michelin,0,,0,error: skipped (rate limited); lists nothing now (listed 20 before)
+Mitsubishi Motors North America,greenhouse,mitsubishimotorsna,,,0,not reached this run
+New Eagle,adp,e7b68190-d64b-4649-81ca-3ffb914ba1fe|19000101_000001,,,0,not reached this run
+PHINIA,workday,phinia|wd5|PHINIA_Careers,0,,0,error: skipped (rate limited); lists nothing now (listed 17 before)
+Polestar,workday,polestar|wd3|Careers,0,,0,error: skipped (rate limited)
+Pony.ai,workable,pony-dot-ai,,,0,not reached this run
+Sensata,workday,sensata|wd1|Sensata-Careers,0,,0,error: skipped (rate limited); lists nothing now (listed 36 before)
+Sumitomo Electric Wiring Systems,jobvite,sews,,,0,not reached this run
+Tenneco,sfrmk,jobs.tenneco.com,,,0,not reached this run
+Terex,workday,terex|wd1|terexcareers,0,,0,error: skipped (rate limited); lists nothing now (listed 200 before)
+Textron,taleo,textron|textron,,,0,not reached this run
+thyssenkrupp,sfrmk,jobs.thyssenkrupp.com,,,0,not reached this run
+Toyota Research Institute,lever,tri,,,0,not reached this run
 Visteon,ukg,recruiting.ultipro.com|VIS1004VIST|6ea71e1c-667f-4ddc-9024-5966baaa3256,,,0,not reached this run
-Volkswagen Group of America,smartrecruiters,VolkswagenGroupOfAmerica,0,,0,
-Volvo Cars,sfrmk,jobs.volvocars.com,46,,0,
-WeRide,lever,weride,4,,0,
-Wisk,workday,wisk|wd108|Wisk_Careers,,,0,not reached this run
-Aeva,lever,aeva,51,,3,
-AGCO,sfrmk,careers.agcocorp.com,322,,1,
-Allison Transmission,workday,allisontransmission|wd1|ATI-External,,,2,not reached this run
-ALTEN Technology USA,greenhouse,altentechnologyusa,234,,34,
-Ambarella,workday,ambarella|wd108|ambarella,,,1,not reached this run
-Analog Devices,workday,analogdevices|wd1|External,,,17,not reached this run
-Applied Intuition,ashby,applied,325,,26,
-Aptiv,workday,aptiv|wd5|aptiv_careers,,,18,not reached this run
-Archer Aviation,greenhouse,archer56,75,,3,
-Astemo,workday,astemo|wd102|Global_Career_Site,,,8,not reached this run
-Aumovio,smartrecruiters,Aumovio,13,,1,
-Aurora Innovation,ashby,aurora-operations-inc,78,,6,
-AVL,sfrmk,jobs.avl.com,209,,4,
-Bendix (Knorr-Bremse),sfrmk,careers.knorr-bremse.com,381,,3,
-BMW Group,sfrmk,jobs.bmwgroup.com,846,,4,
-BorgWarner,workday,borgwarner|wd5|BorgWarner_Careers,,,10,not reached this run
-Bosch,smartrecruiters,BoschGroup,315,,26,
-Bose,phenom,careers.bose.com|us/en,98,,8,
-Bot Auto,greenhouse,botauto,21,,1,
-Brunswick (Mercury Marine),workday,brunswick|wd1|search,,,1,not reached this run
-Capgemini,sfrmk,careers.capgemini.com,5077,,21,
-Carrier,workday,carrier|wd5|jobs,,,6,not reached this run
-Caterpillar,workday,cat|wd5|caterpillarcareers,,,43,not reached this run
-CNH,sfrmk,join.cnh.com,1987,,25,
-Crown Equipment,sfrmk,us-careers.crown.com,533,,7,
-Cummins,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|CX_1,410,,15,
-Daimler Truck North America,workday,dtna|wd5|dtna_external,,,2,not reached this run
-Dana,sfrmk,jobs.dana.com,330,,6,
-Dauch (American Axle),ldsite,careers.dauch.com/sitemap.xml|/job/.+/(\d+)/?$,363,,1,
-Denso,oracle,hcwt.fa.us2.oraclecloud.com|CX,85,,1,
-Doosan Bobcat,sfrmk,jobs.doosan.com,193,,1,
-dSPACE,dspace,www.dspace.com|en/inc/home/career/jobfinder/stellen.cfm,56,,4,
-Eaton,eightfold,eaton|eaton.com,341,,21,
+Volkswagen Group of America,smartrecruiters,VolkswagenGroupOfAmerica,,,0,not reached this run
+Volvo Cars,sfrmk,jobs.volvocars.com,,,0,not reached this run
+WeRide,lever,weride,,,0,not reached this run
+Wisk,workday,wisk|wd108|Wisk_Careers,0,,0,error: skipped (rate limited)
+Aeva,lever,aeva,,,3,not reached this run
+AGCO,sfrmk,careers.agcocorp.com,,,1,not reached this run
+Allison Transmission,workday,allisontransmission|wd1|ATI-External,0,,2,error: skipped (rate limited); lists nothing now (listed 86 before)
+ALTEN Technology USA,greenhouse,altentechnologyusa,,,34,not reached this run
+Ambarella,workday,ambarella|wd108|ambarella,0,,1,error: skipped (rate limited); lists nothing now (listed 20 before)
+Analog Devices,workday,analogdevices|wd1|External,0,,17,error: skipped (rate limited); lists nothing now (listed 225 before)
+Applied Intuition,ashby,applied,,,26,not reached this run
+Aptiv,workday,aptiv|wd5|aptiv_careers,0,,18,error: skipped (rate limited); lists nothing now (listed 40 before)
+Archer Aviation,greenhouse,archer56,,,3,not reached this run
+Astemo,workday,astemo|wd102|Global_Career_Site,0,,8,error: skipped (rate limited); lists nothing now (listed 368 before)
+Aumovio,smartrecruiters,Aumovio,,,1,not reached this run
+Aurora Innovation,ashby,aurora-operations-inc,,,6,not reached this run
+AVL,sfrmk,jobs.avl.com,,,4,not reached this run
+Bendix (Knorr-Bremse),sfrmk,careers.knorr-bremse.com,,,3,not reached this run
+BMW Group,sfrmk,jobs.bmwgroup.com,,,4,not reached this run
+BorgWarner,workday,borgwarner|wd5|BorgWarner_Careers,0,,10,error: skipped (rate limited); lists nothing now (listed 155 before)
+Bosch,smartrecruiters,BoschGroup,,,26,not reached this run
+Bose,phenom,careers.bose.com|us/en,,,8,not reached this run
+Bot Auto,greenhouse,botauto,,,1,not reached this run
+Brunswick (Mercury Marine),workday,brunswick|wd1|search,0,,1,error: skipped (rate limited); lists nothing now (listed 80 before)
+Capgemini,sfrmk,careers.capgemini.com,,,21,not reached this run
+Carrier,workday,carrier|wd5|jobs,0,,6,error: skipped (rate limited); lists nothing now (listed 80 before)
+Caterpillar,workday,cat|wd5|caterpillarcareers,0,,43,error: skipped (rate limited); lists nothing now (listed 220 before)
+CNH,sfrmk,join.cnh.com,,,25,not reached this run
+Crown Equipment,sfrmk,us-careers.crown.com,,,7,not reached this run
+Cummins,oracle,fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|CX_1,,,15,not reached this run
+Daimler Truck North America,workday,dtna|wd5|dtna_external,0,,2,error: skipped (rate limited); lists nothing now (listed 56 before)
+Dana,sfrmk,jobs.dana.com,,,6,not reached this run
+Dauch (American Axle),ldsite,careers.dauch.com/sitemap.xml|/job/.+/(\d+)/?$,,,1,not reached this run
+Denso,oracle,hcwt.fa.us2.oraclecloud.com|CX,,,1,not reached this run
+Doosan Bobcat,sfrmk,jobs.doosan.com,,,1,not reached this run
+dSPACE,dspace,www.dspace.com|en/inc/home/career/jobfinder/stellen.cfm,,,4,not reached this run
+Eaton,eightfold,eaton|eaton.com,,,21,not reached this run
 Expleo (US),icims,expleo-jobs-us-en.icims.com,,,2,not reached this run
-Ford Motor Company,oracle,efds.fa.em5.oraclecloud.com|CX_1,453,,124,
-Garmin,jibe,careers.garmin.com,428,,8,
-Garrett Motion,oracle,ehth.fa.em2.oraclecloud.com|CX_2001,63,,1,
-Gatik,greenhouse,gatikaiinc,66,,10,
-GE Aerospace,workday,geaerospace|wd5|GE_ExternalSite,,,3,not reached this run
-General Motors,workday,generalmotors|wd5|Careers_GM,,,66,not reached this run
-Gentex,workday,gentex|wd5|Gentex,,,3,not reached this run
-Harbinger Motors,greenhouse,harbingermotors,79,,9,
-Hitachi,workday,hitachi|wd1|hitachi,,,3,not reached this run
-Honda,phenom,careers.honda.com|us/en,310,,11,
-Hyundai Motor Group (HATCI / Hyundai / Genesis),sfrmk,careers-americas.hyundai.com,266,,33,
-Infineon,eightfold,infineon|infineon.com,310,,18,
-International Motors,jibe,careers.international.com,155,,2,
-John Deere,eightfold,johndeere|johndeere.com,184,,24,
-JTEKT,dayforce,jtekt|candidateportal,55,,1,
-Kodiak Robotics,greenhouse,kodiak,46,,2,
-Kubota,dayforce,kubota|candidateportal,54,,2,
-Littelfuse,workday,littelfuse|wd1|Littelfuse-Careers,,,1,not reached this run
-Lucid Motors,greenhouse,lucidmotors,520,,45,
-Magna,workday,@magna|wd3|Magna,,,13,not reached this run
-Marvell,workday,marvell|wd1|MarvellCareers,,,8,not reached this run
-May Mobility,greenhouse,maymobility,32,,6,
-Methode Electronics,workday,methode|wd5|methode,,,1,not reached this run
-Microchip Technology,workday,@microchiphr|wd5|External,,,3,not reached this run
-Moog,workday,moog|wd5|moog_external_career_site,,,5,not reached this run
-Motional,greenhouse,motional,76,,12,
-New Flyer,workable,new-flyer,67,,1,
-Nidec,workday,nidec|wd1|nidec,,,2,not reached this run
-Nissan,workday,alliance|wd3|nissanjobs,,,1,not reached this run
-Nuro,greenhouse,nuro,99,,8,
-NVIDIA,workday,nvidia|wd5|NVIDIAExternalCareerSite,,,55,not reached this run
-NXP Semiconductors,workday,nxp||careers,,,8,not reached this run
-onsemi,oracle,hctz.fa.us2.oraclecloud.com|CX_1001,339,,1,
-Oshkosh,workday,oshkoshcorporation|wd5|Oshkosh,,,16,not reached this run
-Ouster,jazzhr,ouster,35,,5,
-Outrider,greenhouse,outrider,9,,3,
-PACCAR,sfrmk,jobs.paccar.com,284,,33,
-Panasonic North America,jibe,careers.na.panasonic.com,395,,2,
-Plus,lever,plus-2,43,,3,
-Polaris,workday,polaris|wd5|PolarisJobs,,,2,not reached this run
-Qualcomm,eightfold,qualcomm|qualcomm.com,415,,53,
-Quest Global,phenom,careers.quest-global.com|global/en,658,,14,
-Renesas Electronics,smartrecruiters,renesaselectronics,160,,13,
-Rivian,jibe,careers.rivian.com,939,,45,
-Rivian and Volkswagen Group Technologies,ashby,rivianvw.tech,169,,53,
-Rockwell Automation,workday,rockwellautomation|wd1|External_Rockwell_Automation,,,6,not reached this run
-ROUSH,jazzhr,roush,66,,2,
-Schaeffler,sfrmk,jobs.schaeffler.com,701,,5,
-Scout Motors,greenhouse,scoutmotors,199,,9,
-Serve Robotics,ashby,serverobotics,13,,1,
-Slate Auto,workday,recar|wd108|SLATEcareers,,,4,not reached this run
-Sonatus,greenhouse,sonatus,16,,1,
-Stack AV,greenhouse,stackav,15,,4,
-Stellantis,mcloud,2016|careers.stellantis.com,372,,105,
-Stoneridge,workday,stoneridge|wd5|Careers,,,2,not reached this run
-Subaru,oracle,hcal.fa.us2.oraclecloud.com|CX_1001,32,,1,
-TE Connectivity,sfrmk,careers.te.com,2501,,1,
-TEKsystems,phenom,careers.teksystems.com|us/en,511,,2,
-Texas Instruments,oracle,edbz.fa.us2.oraclecloud.com|CX,388,,4,
-Torc Robotics,greenhouse,torcrobotics,49,,13,
-Toyota,workday,toyota|wd503|tmna,,,1,not reached this run
-Valeo,workday,valeo|wd3|valeo_jobs,,,4,not reached this run
-Vector North America,workable,vectornorthamerica,6,,1,
-Volkswagen Group,sfrmk,jobs.volkswagen-group.com,1052,,3,
-Volvo Group (Volvo Trucks / Mack),sfrmk,jobs.volvogroup.com,652,,2,
-Waabi,lever,waabi,75,,8,
-Wabtec,smartrecruiters,Wabtec,324,,20,
-Waymo,greenhouse,waymo,338,,5,
-Wayve,ashby,wayve,146,,12,
-Woodward,workday,woodward|wd5|woodward,,,1,not reached this run
-Woven by Toyota,lever,woven-by-toyota,150,,16,
-Xos Trucks,greenhouse,xosinc,16,,1,
-ZF,sfrmk,jobs.zf.com,805,,5,
-Zoox,lever,zoox,249,,25,
+Ford Motor Company,oracle,efds.fa.em5.oraclecloud.com|CX_1,,,124,not reached this run
+Garmin,jibe,careers.garmin.com,,,8,not reached this run
+Garrett Motion,oracle,ehth.fa.em2.oraclecloud.com|CX_2001,,,1,not reached this run
+Gatik,greenhouse,gatikaiinc,,,10,not reached this run
+GE Aerospace,workday,geaerospace|wd5|GE_ExternalSite,0,,3,error: skipped (rate limited); lists nothing now (listed 40 before)
+General Motors,workday,generalmotors|wd5|Careers_GM,0,,66,error: skipped (rate limited); lists nothing now (listed 40 before)
+Gentex,workday,gentex|wd5|Gentex,0,,3,error: skipped (rate limited); lists nothing now (listed 67 before)
+Harbinger Motors,greenhouse,harbingermotors,,,9,not reached this run
+Hitachi,workday,hitachi|wd1|hitachi,0,,3,error: skipped (rate limited); lists nothing now (listed 40 before)
+Honda,phenom,careers.honda.com|us/en,,,11,not reached this run
+Hyundai Motor Group (HATCI / Hyundai / Genesis),sfrmk,careers-americas.hyundai.com,,,33,not reached this run
+Infineon,eightfold,infineon|infineon.com,,,18,not reached this run
+International Motors,jibe,careers.international.com,,,2,not reached this run
+John Deere,eightfold,johndeere|johndeere.com,,,24,not reached this run
+JTEKT,dayforce,jtekt|candidateportal,,,1,not reached this run
+Kodiak Robotics,greenhouse,kodiak,,,2,not reached this run
+Kubota,dayforce,kubota|candidateportal,,,2,not reached this run
+Littelfuse,workday,littelfuse|wd1|Littelfuse-Careers,0,,1,error: skipped (rate limited); lists nothing now (listed 20 before)
+Lucid Motors,greenhouse,lucidmotors,,,45,not reached this run
+Magna,workday,@magna|wd3|Magna,0,,13,error: skipped (rate limited); lists nothing now (listed 578 before)
+Marvell,workday,marvell|wd1|MarvellCareers,0,,8,error: skipped (rate limited); lists nothing now (listed 204 before)
+May Mobility,greenhouse,maymobility,,,6,not reached this run
+Methode Electronics,workday,methode|wd5|methode,0,,1,error: skipped (rate limited); lists nothing now (listed 30 before)
+Microchip Technology,workday,@microchiphr|wd5|External,0,,3,error: skipped (rate limited); lists nothing now (listed 252 before)
+Moog,workday,moog|wd5|moog_external_career_site,0,,5,error: skipped (rate limited); lists nothing now (listed 40 before)
+Motional,greenhouse,motional,,,12,not reached this run
+New Flyer,workable,new-flyer,,,1,not reached this run
+Nidec,workday,nidec|wd1|nidec,0,,2,error: skipped (rate limited); lists nothing now (listed 20 before)
+Nissan,workday,alliance|wd3|nissanjobs,0,,1,error: skipped (rate limited); lists nothing now (listed 80 before)
+Nuro,greenhouse,nuro,,,8,not reached this run
+NVIDIA,workday,nvidia|wd5|NVIDIAExternalCareerSite,0,,55,error: skipped (rate limited); lists nothing now (listed 255 before)
+NXP Semiconductors,workday,nxp||careers,0,,8,error: skipped (rate limited); lists nothing now (listed 118 before)
+onsemi,oracle,hctz.fa.us2.oraclecloud.com|CX_1001,,,1,not reached this run
+Oshkosh,workday,oshkoshcorporation|wd5|Oshkosh,0,,16,error: skipped (rate limited); lists nothing now (listed 140 before)
+Ouster,jazzhr,ouster,,,5,not reached this run
+Outrider,greenhouse,outrider,,,3,not reached this run
+PACCAR,sfrmk,jobs.paccar.com,,,33,not reached this run
+Panasonic North America,jibe,careers.na.panasonic.com,,,2,not reached this run
+Plus,lever,plus-2,,,3,not reached this run
+Polaris,workday,polaris|wd5|PolarisJobs,0,,2,error: skipped (rate limited); lists nothing now (listed 101 before)
+Qualcomm,eightfold,qualcomm|qualcomm.com,,,53,not reached this run
+Quest Global,phenom,careers.quest-global.com|global/en,,,14,not reached this run
+Renesas Electronics,smartrecruiters,renesaselectronics,,,13,not reached this run
+Rivian,jibe,careers.rivian.com,,,45,not reached this run
+Rivian and Volkswagen Group Technologies,ashby,rivianvw.tech,,,53,not reached this run
+Rockwell Automation,workday,rockwellautomation|wd1|External_Rockwell_Automation,0,,6,error: skipped (rate limited); lists nothing now (listed 174 before)
+ROUSH,jazzhr,roush,,,2,not reached this run
+Schaeffler,sfrmk,jobs.schaeffler.com,,,5,not reached this run
+Scout Motors,greenhouse,scoutmotors,,,9,not reached this run
+Serve Robotics,ashby,serverobotics,,,1,not reached this run
+Slate Auto,workday,recar|wd108|SLATEcareers,0,,4,error: skipped (rate limited); lists nothing now (listed 120 before)
+Sonatus,greenhouse,sonatus,,,1,not reached this run
+Stack AV,greenhouse,stackav,,,4,not reached this run
+Stellantis,mcloud,2016|careers.stellantis.com,,,105,not reached this run
+Stoneridge,workday,stoneridge|wd5|Careers,0,,2,error: skipped (rate limited)
+Subaru,oracle,hcal.fa.us2.oraclecloud.com|CX_1001,,,1,not reached this run
+TE Connectivity,sfrmk,careers.te.com,,,1,not reached this run
+TEKsystems,phenom,careers.teksystems.com|us/en,,,2,not reached this run
+Texas Instruments,oracle,edbz.fa.us2.oraclecloud.com|CX,,,4,not reached this run
+Torc Robotics,greenhouse,torcrobotics,,,13,not reached this run
+Toyota,workday,toyota|wd503|tmna,0,,1,error: skipped (rate limited); lists nothing now (listed 117 before)
+Valeo,workday,valeo|wd3|valeo_jobs,0,,4,error: skipped (rate limited); lists nothing now (listed 40 before)
+Vector North America,workable,vectornorthamerica,,,1,not reached this run
+Volkswagen Group,sfrmk,jobs.volkswagen-group.com,,,3,not reached this run
+Volvo Group (Volvo Trucks / Mack),sfrmk,jobs.volvogroup.com,,,2,not reached this run
+Waabi,lever,waabi,,,8,not reached this run
+Wabtec,smartrecruiters,Wabtec,,,20,not reached this run
+Waymo,greenhouse,waymo,,,5,not reached this run
+Wayve,ashby,wayve,,,12,not reached this run
+Woodward,workday,woodward|wd5|woodward,0,,1,error: skipped (rate limited); lists nothing now (listed 80 before)
+Woven by Toyota,lever,woven-by-toyota,,,16,not reached this run
+Xos Trucks,greenhouse,xosinc,,,1,not reached this run
+ZF,sfrmk,jobs.zf.com,,,5,not reached this run
+Zoox,lever,zoox,,,25,not reached this run
