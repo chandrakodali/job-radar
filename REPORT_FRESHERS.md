@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Fri Dec 4, 5:14 AM CST from 15,481 company job boards and other sources.
+**341 jobs**, newest first. Updated Fri Dec 4, 5:51 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 161 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,680 matching jobs that job sites and feeds listed this week, 1,066 (18%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (14)](#friday-nov-27-14)
 
@@ -389,12 +391,13 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1711)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1715)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Apps Dev Intmd Programmer Analyst - Officer](https://citi.eightfold.ai/careers/job/859039281956) | Citi | Tampa, FL, US (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Development Engineer, Amazon Leo Network Services](https://www.amazon.jobs/en/jobs/10620655/software-development-engineer-amazon-leo-network-services) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Software Development Engineer, Region Reliability](https://www.amazon.jobs/en/jobs/10620608/software-development-engineer-region-reliability) | Amazon Development Center U.S… | Denver, Colorado, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Software Development Engineer, Measurement, Ad Tech, and Data Science…](https://www.amazon.jobs/en/jobs/10620651/software-development-engineer-measurement-ad-tech-and-data-science-mads) | Amazon.com Services LLC | Austin, Texas, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -404,6 +407,11 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | date only | [Scientific Software Developer, AI Expert](https://apply.workable.com/weekday-1/j/622631700C/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Technical Support Engineer (Pacific Time)](https://apply.workable.com/laravel/j/068B7DB9E9/) | Laravel | Oregon, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [QA Engineer](https://capcade.bamboohr.com/careers/64) | Capcade | Novi Sad, Vojvodina | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| date only | [Apps Dev Intmd Programmer Analyst -Officer](https://citi.eightfold.ai/careers/job/859039281954) | Citi | Tampa, FL, US (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:36 AM | [ServiceNow Configuration Admin](https://jobs.lever.co/jobgether/9afbb409-f623-41bf-aa02-dd31900c0a49) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: security clearance |
+| 5:33 AM | [Oracle Platform Developer / Administrator](https://jobs.lever.co/jobgether/5fd24bbb-f27e-4187-a8d4-754f9cdebc03) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:14 AM | [DevOps/Ansible Engineer](https://jobs.lever.co/jobgether/af3bd4ed-6228-480d-9402-4ea60953bc53) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Secret clearance |
+| 5:12 AM | [Software Developer in Test (SDET)](https://jobs.lever.co/jobgether/a0ec1e8e-b44f-429d-93ac-310d989e62b8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
 | 4:47 AM | [Supplier Quality Systems Specialist](https://jobs.lever.co/jobgether/f021d154-a14b-4131-900d-7f7ff9e57e4d) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; needs: must be a U.S. citizen |
 | 4:27 AM | [Instructional Designer/eLearning Developer](https://jobs.lever.co/jobgether/dfe3907e-f105-47fd-97df-3fa6c2d67083) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
 | 4:09 AM | [Data Engineer - Business Intelligence](https://hardrockdigital.recruitee.com/o/data-engineer-business-intelligence) | Hard Rock Digital | United States, Florida, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -561,7 +569,6 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | date only | [Applied AI Engineer](https://jobs.jobvite.com/visionist/job/ozWbBfw1) | Visionist | Columbia, MD, United States | 60 | rules: 4+ yrs exp; needs: security clearance |
 | date only | [System Administrator](https://jobs.jobvite.com/visionist/job/oKWbBfwc) | Visionist | Annapolis Junction, MD, United States | 45 | rules: 9+ yrs exp; needs: security clearance |
 | date only | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10620496/software-development-engineer) | Amazon.com Services LLC | Seattle, Washington, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Apps Dev Intmd Programmer Analyst - C11 - TAMPA](https://citi.eightfold.ai/careers/job/859038686900) | Citi | Tampa, FL, US (hybrid) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [IT Support Engineer I, Ops Tech Solutions (OTS)](https://www.amazon.jobs/en/jobs/10620613/it-support-engineer-i-ops-tech-solutions-ots) | Amazon.com Services LLC | North Andover, Massachusetts, USA +1 mo… | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Analytical Strategist/Business Analyst](https://autodesk.eightfold.ai/careers/job/1443154908441) | Autodesk | Boston, MA, US; Boston, MA, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [ML Kernel Performance Engineer, AWS Neuron, Annapurna Labs](https://www.amazon.jobs/en/jobs/10619627/ml-kernel-performance-engineer-aws-neuron-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Cupertino, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -790,10 +797,5 @@ Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [
 | 4:03 PM | [Front-End Developer](https://jobs.lever.co/redhorsecorp/3d17b742-5f9e-4dd7-8816-1935c765a64d) | Redhorse | Alexandria, VA (onsite) | 65 | rules: 3+ yrs exp; needs: security clearance |
 | 4:02 PM | [Support Analyst 1 - Plant Operations](https://ekgz.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1909) | Ekgz Fa Us6 Oraclecloud Com | Cold Spring, KY, United States (onsite) | 75 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | 4:02 PM | [Java Developer](https://jobs.lever.co/purvis/07e86c64-97a7-4140-928c-21936d90224a) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:01 PM | [Network Security Engineer, Operational Technology](https://coreweave.com/careers/job?4733366006&board=coreweave&gh_jid=4733366006) | CoreWeave | New York, NY | 55 | rules: 5+ yrs exp; priority company; asks for 5+ years of experience |
-| 3:57 PM | [Web & Digital Experience Specialist](https://jobs.smartrecruiters.com/somfygroup/744000164902749-web-digital-experience-specialist) | SOMFY Group | Dayton, NJ, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:57 PM | [Technical Analyst, ServiceNow CMDB / ITSM](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164902669-technical-analyst-servicenow-cmdb-itsm) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:57 PM | [Professional Coder-Remote](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396932) | Mayo Clinic | Rochester, MN, United States | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
-| 3:57 PM | [Sec Systs Software Programmer](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164902649-sec-systs-software-programmer) | Northwestern Medicine | Chicago, IL, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 
 </details>
