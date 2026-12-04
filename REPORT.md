@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**203 jobs**, newest first. Updated Thu Dec 3, 11:59 PM CST from 15,481 company job boards and other sources.
+**204 jobs**, newest first. Updated Fri Dec 4, 12:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8)
+Coverage check: of 2,998 matching jobs that job sites and feeds listed this week, 1,139 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 4 (1)
+Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8)
+
+## Friday, Dec 4 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030757EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 55 | 3+ yrs exp; repost |
 | 3:54 AM | [Infrastructure Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=9201639834805_825&lang=en_US) | Beb9960C Acce 44Eb Beb5 775Ef… | Faribault, MN | 60 | 3+ yrs exp |
 
 ## Thursday, Dec 3 (46)
@@ -251,7 +254,7 @@ Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (46)](#thursday-dec-3-46) · [We
 | 10:54 AM | [Security Engineer II - Endpoint Security Platforms (Employee Compute …](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809992) | JP Morgan Chase | OH, United States | 55 | 3+ yrs exp |
 | 7:12 AM | [DevOps Engineer](https://sportec-solutions.jobs.personio.de/job/2909928) | Sportec Solutions Jobs Person… | Unterföhring | 70 | 2+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (444)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (443)
 
 <details><summary>Show</summary>
 
@@ -647,7 +650,6 @@ Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (46)](#thursday-dec-3-46) · [We
 | date only | [AI Platform Engineer](https://apply.workable.com/raydar/j/68519B6BEA/) | Raydar | Chicago, Illinois, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Cleared Linux Systems Administrator](https://bestgateengineering.applytojob.com/apply/rZYsi4LpHj/Cleared-Linux-Systems-Administrator) | Bestgate Engineering | Annapolis Junction, MD | 30 | rules: 10+ yrs exp; needs: Security Clearance |
 | 7:07 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/oXCVAfwO) | Nutanix |  | 20 | rules: 7+ yrs exp; location unclear; asks for 7+ years of experience |
-| 12:09 AM | [Senior Technical Consultant - Enterprise Platform Engineering - Remot…](https://jobs.lever.co/jobgether/3776f828-caf0-41ae-8346-95521603d1ab) | Jobgether | San Francisco Bay Area +1 more (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [Configuration Management Support](https://careers-microtechnologies.icims.com/jobs/2102/configuration-management-support/job) | MicroTech | Sumter, SC, United States | 38 | rules: 4+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [TTC System Administrator I](https://careers-microtechnologies.icims.com/jobs/2113/ttc-system-administrator-i/job) | MicroTech | Sumter, SC, United States | 33 | rules: entry-level title; 6+ yrs exp; needs: Secret clearance |
 | 11:00 PM | [TTC Systems Administrator II](https://careers-microtechnologies.icims.com/jobs/2125/ttc-systems-administrator-ii/job) | MicroTech | Sumter, SC, United States | 18 | rules: 8+ yrs exp; needs: Secret clearance |
@@ -657,6 +659,7 @@ Jump to: [Fri 4 (1)](#friday-dec-4-1) · [Thu 3 (46)](#thursday-dec-3-46) · [We
 | 2:38 PM | [DevOps / Automation Engineer](https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/7154) | Ekkt Fa Us2 Oraclecloud Com | Pasadena, CA, United States | 28 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 PM | [IT - Senior FinOps & Tokenomics Technical Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2629431) | Ejhp Fa Us6 Oraclecloud Com | Cleveland, OH, United States | 13 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Senior FPGA Prototyping Platform Engineer](https://nvidia.eightfold.ai/careers/job/893395108743) | Nvidia | Santa Clara, CA, US (onsite) | 33 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| date only | [Senior DGX Cloud AI Infrastructure Software Engineer](https://nvidia.eightfold.ai/careers/job/893393115205) | Nvidia | Santa Clara, CA, US; Austin, TX, US; WA… (remote) | 25 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
