@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**333 jobs**, newest first. Updated Thu Dec 3, 11:57 PM CST from 15,481 company job boards and other sources.
+**333 jobs**, newest first. Updated Fri Dec 4, 12:30 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 158 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,540 matching jobs that job sites and feeds listed this week, 999 (18%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15)
 
@@ -376,7 +378,7 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1703)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1700)
 
 <details><summary>Show</summary>
 
@@ -386,8 +388,11 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | date only | [Software Development Engineer, Region Reliability](https://www.amazon.jobs/en/jobs/10620608/software-development-engineer-region-reliability) | Amazon Development Center U.S… | Denver, Colorado, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Software Development Engineer, Measurement, Ad Tech, and Data Science…](https://www.amazon.jobs/en/jobs/10620651/software-development-engineer-measurement-ad-tech-and-data-science-mads) | Amazon.com Services LLC | Austin, Texas, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Cybersecurity Advisor - Penetration Assessment OT/ICS](https://apply.edisoncareers.com/job/Rosemead-Cybersecurity-Advisor-Penetration-Assessment-OTICS-CA-91770-3714/1455844700/) | Edison International | Rosemead, CA, United States | 45 | rules: 7+ yrs exp; needs: US Citizenship Required |
+| date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030757EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Software Development Engineer, Trust CX AI Innovation and Policies](https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies) | Amazon.com Services LLC | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:54 AM | [Infrastructure Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=9201639834805_825&lang=en_US) | Beb9960C Acce 44Eb Beb5 775Ef… | Faribault, MN | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:50 AM | [Veteran Peer Support Specialist - SSG Fox Suicide Prevention Grant Pr…](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710270) | Catholic Charities of Kansas … | Saint Joseph, MO, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 12:25 AM | [.Net Developer](https://jobs.lever.co/jobgether/39e23a39-a06c-4685-a4d3-ea9996a78be1) | Jobgether | US (remote) | 37 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 11:54 PM | [Helpdesk Analyst (Multiple Positions & Locations)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710185) | Enchanted Rock Management LLC | Cypress, TX, United States +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:06 PM | [Super SWE - AI Factory](https://jobs.lever.co/jobgether/4e23c244-db0f-4f3a-b818-a7c10aa52570) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:34 PM | [Tier 2 Help Desk Specialist](https://jobs.workable.com/view/jTNj2286ceFCJ3GUV9g9gs/tier-2-help-desk-specialist-in-alexandria-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Alexandria, Virginia (onsite) | 60 | rules: 3+ yrs exp; needs: security clearance |
@@ -779,8 +784,5 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | 3:20 PM | [Aegis Based Defense Test Analyst](https://mobius-llc.com/careers?gh_jid=5314449007) | Mobius | Dahlgren, VA | 45 | rules: 10+ yrs exp; needs: Active Secret |
 | 3:20 PM | [Information Security Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b34725d2-d01c-4c1f-9509-138ac0d698d4&ccId=19000101_000001&jobId=9205245192473_1&lang=en_US) | B34725D2 D01C 4C1F 9509 138Ac… | West Des Moines, IA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:19 PM | [Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=98bc5085-da7f-4583-8e58-cfea65332c30&ccId=19000101_000001&jobId=9201611311497_51&lang=en_US) | 98Bc5085 Da7F 4583 8E58 Cfea6… | Gilbert, AZ | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:11 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/agentio/f94d9651-dfc3-4dae-b7a7-d380fc4c3177) | Agentio | New York, NY (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:11 PM | [ADAS Vehicle Test & Data Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5314953007) | ALTEN Technology | Raymond, Ohio, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 3:08 PM | [Automation and Reliability Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120786) | Howmet Aerospace | Whitehall, MI, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
