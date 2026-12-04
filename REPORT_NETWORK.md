@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**48 jobs**, newest first. Updated Fri Dec 4, 10:58 AM CST from 15,436 company job boards and other sources.
+**47 jobs**, newest first. Updated Fri Dec 4, 11:14 AM CST from 15,481 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 597 matching jobs that job sites and feeds listed this week, 149 (24%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4)
+Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (3)](#friday-nov-27-3)
 
 ## Friday, Dec 4 (2)
 
@@ -84,14 +82,13 @@ Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | 4:06 PM (seen) | [Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16729057-Network-Engineer/) | Newgentechnologies |  | 55 | 2+ yrs exp; location unclear |
 | 4:06 PM (seen) | [Network Design Engineer WAN](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16875199-Network-Design-Engineer--WAN/) | Newgentechnologies |  | 35 | network work in the text |
 
-## Friday, Nov 27 (4)
+## Friday, Nov 27 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 10:30 PM | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120849-copy-of-copy-of-network-engineer) | Jobs for Humanity | Omaha, NE, United States (hybrid) | 70 |  |
 | 10:29 PM | [Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120809-copy-of-network-engineer) | Jobs for Humanity | Las Vegas, NV, United States (hybrid) | 70 |  |
 | 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 70 |  |
-| date only | [IT Support & Network Technician](https://ckcs.bamboohr.com/careers/55) | Ckcs | Parker, Colorado | 58 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (104)
 
