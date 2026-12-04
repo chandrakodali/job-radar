@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**228 jobs**, newest first. Updated Fri Dec 4, 5:21 PM CST from 15,481 company job boards and other sources.
+**228 jobs**, newest first. Updated Fri Dec 4, 5:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,359 matching jobs that job sites and feeds listed this week, 1,288 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (33)](#friday-dec-4-33) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (2)](#friday-nov-27-2)
 
@@ -276,7 +278,7 @@ Jump to: [Fri 4 (33)](#friday-dec-4-33) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 6:07 PM (seen) | [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=147075) | IBM | CORAL GABLES, United States (hybrid) | 50 |  |
 | 6:07 PM (seen) | [AuthMind - Senior DevOps Engineer](https://careers.ibm.com/careers/JobDetail?jobId=146933) | IBM | Austin, United States (hybrid) | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (494)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (496)
 
 <details><summary>Show</summary>
 
@@ -285,6 +287,8 @@ Jump to: [Fri 4 (33)](#friday-dec-4-33) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; needs: Security Clearance |
 | 5:47 PM | [Financial Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5000f4f9-fb48-47ea-9cf8-5ff66e8c8f11&ccId=19000101_000001&jobId=9201280496637_72&lang=en_US) | 5000F4F9 Fb48 47Ea 9Cf8 5Ff66… | Pittsburgh, PA | 50 | rules: 3+ yrs exp; E-Verify; adjacent title, little DevOps/cloud work… |
 | 5:37 PM | [Core Banking System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711616) | Savers Bank | Southbridge, MA, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 5:36 PM | [Program System Administrator](https://job-boards.greenhouse.io/castelioncorporation/jobs/4535532009) | Castelion | Torrance, CA | 50 | rules: needs: security clearance |
+| 5:22 PM | [Developer Infrastructure Engineer](https://jobs.ashbyhq.com/sunday/cec429ef-0567-433a-9c48-d892e32f3700) | Sunday Robotics | Redwood City, CA (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:26 PM | [Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4402865) | Accora | Pearl Harbor, HI, United States | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
 | 4:22 PM | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/serverobotics/20fffc61-3b67-4c43-8999-4544110fdd23) | Serve Robotics | USA (remote); British Columbia (remote)… (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:21 PM | [Copy of Corporate Enterprise Network (WAN): Network Engineer - Sr](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711113) | Accora | Fort Belvoir, VA, United States | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
@@ -680,8 +684,6 @@ Jump to: [Fri 4 (33)](#friday-dec-4-33) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | 10:00 AM | [CI/CD Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917195734) | Mtsi Va | Huntsville, AL, US (onsite) | 55 | rules: needs: security clearance |
 | 9:59 AM | [Network Engineering SME](https://job-boards.greenhouse.io/agecareers/jobs/5493639008) | Agecareers | Remote, US (remote) | 20 | rules: 12+ yrs exp; needs: security clearance |
 | 9:52 AM | [Azure DevOps Platform Engineer](https://careers.akima.com/jobs/30435?lang=en-us) | Akima | North Charleston, South Carolina | 60 | rules: 4+ yrs exp; needs: Secret clearance |
-| 9:38 AM | [Senior IT Systems Engineer](https://jobs.lever.co/jobgether/482547c6-9a49-4143-bcd6-18542867ce04) | Jobgether | US (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 9:27 AM | [M365 & AI Infrastructure Engineer](https://job-boards.greenhouse.io/meriton/jobs/5483134008) | Meriton | Tampa, FL | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 
 </details>
 
