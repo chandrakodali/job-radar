@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**46 jobs**, newest first. Updated Fri Dec 4, 7:48 AM CST from 15,481 company job boards and other sources.
+**46 jobs**, newest first. Updated Fri Dec 4, 8:31 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 582 matching jobs that job sites and feeds listed this week, 144 (24%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (9)](#tuesday-dec-1-9) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3) · [Fri 27 (4)](#friday-nov-27-4)
 
@@ -84,12 +86,13 @@ Jump to: [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · 
 | 10:28 PM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000164120769-network-engineer) | Jobs for Humanity | Indianapolis, IN, United States (hybrid) | 70 |  |
 | date only | [IT Support & Network Technician](https://ckcs.bamboohr.com/careers/55) | Ckcs | Parker, Colorado | 58 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859039172564) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; network work in the text; asks for 6+ years of exp… |
 | 5:56 PM | [Network Engineer](https://jobs.ashbyhq.com/Elveo/3a3d773e-b5d5-46ee-8fc6-712666806c1f) | Elveo | Hybrid; Chantilly, VA; Lynk US Headquar… (hybrid) | 50 | rules: 5+ yrs exp; needs: ITAR |
 | 4:59 PM (seen) | [System Administrator - JobID-0358](https://idtus.pinpointhq.com/en/postings/1bd9cf79-891c-4ca5-9475-93a5dddf512d) | Innovative Defense Technologi… | Arlington, VA (onsite) | 35 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
 | 3:36 PM | [Network Engineer](https://jobs.workable.com/view/bjnc4PSJtgBiyf73er6pkd/hybrid-network-engineer-in-district-of-columbia-at-qode) | Qode | District of Columbia, District of Colum… (hybrid) | 70 | rules: needs: Security Clearance |
