@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**204 jobs**, newest first. Updated Thu Dec 3, 8:23 PM CST from 15,481 company job boards and other sources.
+**204 jobs**, newest first. Updated Thu Dec 3, 8:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,921 matching jobs that job sites and feeds listed this week, 1,113 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (8)](#friday-nov-27-8) · [Thu 26 (2)](#thursday-nov-26-2)
 
@@ -252,7 +254,7 @@ Jump to: [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) �
 | 11:37 PM (seen) | [SRE II – (Enterprise Technical Support Linux Virtualizations / Networ…](https://jobs.jobvite.com/nutanix/job/oAFMzfwk) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57780) | Corpay | Beaverton, OR, US | 60 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (445)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (446)
 
 <details><summary>Show</summary>
 
@@ -314,6 +316,7 @@ Jump to: [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) �
 | date only | [Azure DevOps Engineer](https://careers.capgemini.com/job/Irving%2C-TX-Azure-DevOps-Engineer-TX-75014/1463153733/) | Capgemini | Irving, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/DB3FC9EE5B/) | qode.world | District of Columbia, District of Colum… | 30 | rules: 8+ yrs exp; needs: Security Clearance |
 | date only | [Senior Infrastructure Engineer - Infrastructure Security and Core Ser…](https://nvidia.eightfold.ai/careers/job/893398933602) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [Senior Cloud Software Engineer, DGXC Data Services](https://nvidia.eightfold.ai/careers/job/893391032332) | Nvidia | Santa Clara, CA, US; US (remote) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:55 AM | [Network Administrator - Senior (SMDC)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5500402008) | Data Systems Analysts | Colorado Springs, CO | 45 | rules: senior title, years not stated; E-Verify; needs: security clea… |
 | 10:49 AM | [Senior Robotics Infrastructure Engineer](https://jobs.lever.co/multiplylabs/9f84f79a-a49a-421e-8844-01f698497b4b) | Multiply Labs | San Francisco (onsite) | 55 | rules: 5+ yrs exp; senior title; sponsors visas; asks for 5+ years of… |
 | 10:27 AM | [Cloud Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917257316) | Mtsi Va | Dayton, OH, US (onsite) | 50 | rules: 6+ yrs exp; needs: security clearance |
@@ -657,7 +660,6 @@ Jump to: [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) �
 | 2:38 PM | [DevOps / Automation Engineer](https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/7154) | Ekkt Fa Us2 Oraclecloud Com | Pasadena, CA, United States | 28 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 PM | [IT - Senior FinOps & Tokenomics Technical Analyst](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2629431) | Ejhp Fa Us6 Oraclecloud Com | Cleveland, OH, United States | 13 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Systems Software Engineer - Infrastructure](https://nvidia.eightfold.ai/careers/job/893396868931) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Senior Storage Production Engineer - DGX Cloud](https://nvidia.eightfold.ai/careers/job/893395627141) | Nvidia | Santa Clara, CA, US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
