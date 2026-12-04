@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**333 jobs**, newest first. Updated Fri Dec 4, 2:17 AM CST from 15,481 company job boards and other sources.
+**333 jobs**, newest first. Updated Fri Dec 4, 2:56 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 158 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,606 matching jobs that job sites and feeds listed this week, 1,032 (18%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15)
 
@@ -376,7 +378,7 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1704)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1705)
 
 <details><summary>Show</summary>
 
@@ -390,6 +392,7 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | date only | [Software Development Engineer, Trust CX AI Innovation and Policies](https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies) | Amazon.com Services LLC | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Scientific Software Developer, AI Expert](https://apply.workable.com/weekday-1/j/622631700C/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:54 AM | [Infrastructure Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=9201639834805_825&lang=en_US) | Beb9960C Acce 44Eb Beb5 775Ef… | Faribault, MN | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 2:56 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:44 AM | [Data Curation Specialist](https://jobs.lever.co/jobgether/99bd088e-515f-44a7-a8f0-de3dd2500aed) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:08 AM | [Medical Device Cybersecurity Engineer](https://jobs.lever.co/jobgether/825964a2-f0da-4c06-ad50-019d5ce0ece1) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:08 AM | [ServiceNow Developer](https://jobs.lever.co/jobgether/7e406a5f-4523-4be1-8f41-67171870f4cd) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; needs: security clearance |
@@ -781,6 +784,5 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | 3:31 PM | [Operations Support Specialist](https://jobs.workable.com/view/o8U6ctGytzSMyhf26rHR8P/operations-support-specialist-in-redmond-at-transwest-mobility) | TransWest Mobility | Redmond, Washington (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:31 PM | [IT Support Engineer](https://jobs.ashbyhq.com/assured/b1e0c5e5-dd62-4ece-afd7-f827d18d7be4) | Assured | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:28 PM | [Associate Software Engineer / Software Engineer - Trading Application…](https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006) | Gelber Group | Chicago, IL | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
-| 3:27 PM | [Solution Engineer, Partners & Alliances](https://jobs.ashbyhq.com/confido/81ea38b0-6d3e-4213-bcec-d248323e2dff) | Confido | NYC Office Optional (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 
 </details>
