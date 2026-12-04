@@ -1,10 +1,10 @@
 # Auto Radar: latest matches
 
-Watching **15,518 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,573 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Thu Dec 03, 09:23 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (29)
+## Posted in the last 24 hours (28)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -36,11 +36,10 @@ Last new match: **Thu Dec 03, 09:23 PM EST**. Score is 0–100 and uses no AI: t
 | 53 | [Embedded Firmware Senior Engineer - Connectivity](https://uscareeropenings-alliancelaundry.icims.com/jobs/14465/embedded-firmware-senior-engineer---connectivity/job) | Alliance Laundry Systems | Ripon, WI, United States | Dec 03 | C, Embedded software, Python | Microcontrollers, RTOS, Bootloaders, Test automation script… | 8+ yrs |
 | 48 | [Early Career Leadership Development Program: Engineering Technology -…](https://eaton.eightfold.ai/careers/job/687238043517) | Eaton | PA,US; Menomonee Falls, WI, US; Raleigh… (onsite) | Dec 03 | Model-based design, MATLAB, Controls/algorithms | Inverter/power electronics | entry-level title |
 | 46 | [HID Firmware Engineer](https://jobs.apple.com/en-us/details/200697328/hid-firmware-engineer) | Apple | United States of America | Dec 03 |  | Microcontrollers |  |
-| 43 | [Senior Software Engineer, Automotive Partnerships](https://ats.rippling.com/joinroot/jobs/08ae6d8a-f80d-49ad-8af8-c13931a319f6) | Root Insurance | Remote (United States) (remote) | Dec 02 |  | – | description not read |
 
-## Found in the last 60 days, posted earlier (1977)
+## Found in the last 60 days, posted earlier (1978)
 
-Showing the 400 best of 1977; the rest are in the full history file.
+Showing the 400 best of 1978; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -307,7 +306,7 @@ Showing the 400 best of 1977; the rest are in the full history file.
 | 76 | [Product Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69238) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Aug 27 | Simulink, Model-based design, MIL testing, SIL testing, ADAS, MATLAB, CAN/CAN FD, ECU sof… | HIL testing, dSPACE, Vector CANoe/CANalyzer, Powertrain/eng… | 2+ yrs; open 98 days |
 | 76 | [Junior Spacecraft Guidance, Navigation and Control Engineer](https://metecs.applytojob.com/apply/yOTYR0HXc1/Junior-Spacecraft-Guidance-Navigation-And-Control-Engineer) | METECS | Houston, TX | Sep 01 | Simulink, MATLAB, SIL testing, C, C++, Controls/algorithms, Simulation and modeling, Vehi… | State estimation (Kalman) | entry-level title; open 93 days |
 | 76 | [HIL Test Engineer - System Test](https://job-boards.greenhouse.io/glydways/jobs/5236046007) | Glydways | Remote (remote) | Sep 11 | Embedded software, ISO 26262, C++, Functional safety, Requirements-based testing, ADAS, I… | HIL testing | 4+ yrs; open 83 days; location unclear |
-| 76 | [Embedded Systems Software Engineer](https://jobs.ashbyhq.com/REGENT/5cad0e4a-c190-4021-8c86-efd7e31d3740) | REGENT | North Kingstown, Rhode Island, USA | Sep 15 | MATLAB, SIL testing, CAN/CAN FD, Embedded software, C++, Simulink, ISO 26262, Functional … | Device drivers/BSP, Hardware design (FPGA/PCB/analog), Moto… | open 78 days |
+| 76 | [Embedded Systems Software Engineer](https://jobs.ashbyhq.com/REGENT/5cad0e4a-c190-4021-8c86-efd7e31d3740) | REGENT | North Kingstown, Rhode Island, USA | Sep 15 | MATLAB, SIL testing, CAN/CAN FD, Embedded software, C++, Simulink, ISO 26262, Functional … | Device drivers/BSP, Hardware design (FPGA/PCB/analog), Moto… | open 79 days |
 | 76 | [ADAS Test Engineer](https://careers.honda.com/us/en/job/AHMAHMUS12684EXTERNALENUS) | Honda | 21001 State Route 739, Raymond, Ohio, U… | Sep 16 | ISO 26262, ADAS, Functional safety, MATLAB, Requirements engineering, CAN/CAN FD, C++, Co… | – | open 78 days |
 | 76 | [Electric Drives Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP122882EXTERNALENGLOBAL) | Quest Global | Erie, Pennsylvania, United States | Sep 18 | Simulink, Model-based design, MATLAB, Requirements engineering, Stateflow, Embedded Coder… | HIL testing, Motor control, Inverter/power electronics | 3+ yrs; open 76 days |
 | 76 | [Senior Embedded Firmware Engineer - Battery Software](https://lucidmotors.com/careers/search/5215459007?gh_jid=5215459007) | Lucid Motors | Newark, CA | Sep 19 | Functional safety, Embedded software, Simulink, AUTOSAR Classic, Controls/algorithms, MAT… | Hardware design (FPGA/PCB/analog), Multicore/concurrency | 5+ yrs; open 75 days |
