@@ -1,10 +1,10 @@
 # Auto Radar: latest matches
 
-Watching **15,518 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,573 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Thu Dec 03, 11:25 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (31)
+## Posted in the last 24 hours (29)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -29,20 +29,18 @@ Last new match: **Thu Dec 03, 11:25 PM EST**. Score is 0–100 and uses no AI: t
 | 64 | [ADAS Programs Integration Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74672) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Dec 03 | ADAS, Controls/algorithms, Vehicle dynamics/chassis | HIL testing, Vector CANoe/CANalyzer, Calibration (XCP/INCA/… |  |
 | 62 | [Software Test Engineer- Embedded Firmware](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014384) | Emerson Electric | Shakopee, MN, United States (hybrid) | Dec 03 | Embedded software, Functional safety | Microcontrollers, RTOS, Test automation scripting | 2+ yrs; contract; no visa sponsorship |
 | 61 | [Staff Firmware Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8970878002) | Atoms | San Francisco, CA | Dec 03 | Functional safety, Steer-by-wire, CAN/CAN FD, Embedded software, ISO 26262, Jenkins/CI | Device drivers/BSP, Hardware design (FPGA/PCB/analog), UDS/… | 8+ yrs; stretch: senior-level title |
-| 60 | [Camera Embedded Software Engineer](https://jobs.apple.com/en-us/details/200697542/camera-embedded-software-engineer) | Apple | United States of America | Dec 02 | Embedded software | Machine learning |  |
 | 59 | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200697615/embedded-software-infrastructure-engineer) | Apple | United States of America | Dec 03 | Embedded software | Bootloaders |  |
 | 59 | [Power Systems Engineer, Hardware in the Loop](https://boards.greenhouse.io/redwoodmaterials/jobs/6270637004?gh_jid=6270637004) | Redwood Materials | San Francisco, California, United States | Dec 03 | Simulink, MATLAB, C++, Controls/algorithms, Python | HIL testing | 3+ yrs |
 | 59 | [Staff Hardware Engineer, Low-Voltage ECUs](https://lucidmotors.com/careers/search/5213756007?gh_jid=5213756007) | Lucid Motors | Newark, CA | Dec 03 | ECU software, ADAS, Functional safety, CAN/CAN FD, Automotive software | Hardware design (FPGA/PCB/analog), Debugging hardware (Laut… | 6+ yrs; stretch: senior-level title |
 | 55 | [Principal Firmware Engineer - FTL & NAND Specialization](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531583009) | SK hynix | San Jose | Dec 03 | C, Embedded software, C++, Code reviews | – | 7+ yrs; stretch: senior-level title |
-| 54 | [Principal Model Development Engineer - Autonomous Driving](https://jobs.smartrecruiters.com/BoschGroup/744000164950239-principal-model-development-engineer-autonomous-driving) | Bosch | Sunnyvale, CA, United States (hybrid) | Dec 02 | ADAS, ISO 26262, ASPICE, Automotive software, C++, Python, Controls/algorithms | Machine learning | 8+ yrs; stretch: senior-level title |
 | 53 | [Embedded Firmware Senior Engineer - Connectivity](https://uscareeropenings-alliancelaundry.icims.com/jobs/14465/embedded-firmware-senior-engineer---connectivity/job) | Alliance Laundry Systems | Ripon, WI, United States | Dec 03 | C, Embedded software, Python | Microcontrollers, RTOS, Bootloaders, Test automation script… | 8+ yrs |
 | 48 | [Early Career Leadership Development Program: Engineering Technology -…](https://eaton.eightfold.ai/careers/job/687238043517) | Eaton | PA,US; Menomonee Falls, WI, US; Raleigh… (onsite) | Dec 03 | Model-based design, MATLAB, Controls/algorithms | Inverter/power electronics | entry-level title |
 | 46 | [HID Firmware Engineer](https://jobs.apple.com/en-us/details/200697328/hid-firmware-engineer) | Apple | United States of America | Dec 03 |  | Microcontrollers |  |
 | 40 | [Firmware Engineer](https://ats.rippling.com/bonsairoboticsmain/jobs/f5d0f018-db71-4ea9-8b86-483115e8141a) | Bonsai Robotics | Watsonville, CA (onsite) | Dec 03 |  | – | description not read |
 
-## Found in the last 60 days, posted earlier (1978)
+## Found in the last 60 days, posted earlier (1980)
 
-Showing the 400 best of 1978; the rest are in the full history file.
+Showing the 400 best of 1980; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
