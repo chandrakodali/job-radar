@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**217 jobs**, newest first. Updated Fri Dec 4, 12:37 PM CST from 15,436 company job boards and other sources.
+**216 jobs**, newest first. Updated Fri Dec 4, 12:50 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 98 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,245 matching jobs that job sites and feeds listed this week, 1,240 (38%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 4 (19)](#friday-dec-4-19) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (4)](#friday-nov-27-4)
+Jump to: [Fri 4 (19)](#friday-dec-4-19) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (37)](#monday-nov-30-37) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1) · [Fri 27 (3)](#friday-nov-27-3)
 
 ## Friday, Dec 4 (19)
 
@@ -258,14 +256,13 @@ Jump to: [Fri 4 (19)](#friday-dec-4-19) · [Thu 3 (46)](#thursday-dec-3-46) · [
 |---|---|---|---|---:|---|
 | 2:07 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 50 |  |
 
-## Friday, Nov 27 (4)
+## Friday, Nov 27 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:07 PM (seen) | [Infrastructure Specialist-Platform Engineering Services](https://careers.ibm.com/careers/JobDetail?jobId=147075) | IBM | CORAL GABLES, United States (hybrid) | 50 |  |
 | 6:07 PM (seen) | [AuthMind - Senior DevOps Engineer](https://careers.ibm.com/careers/JobDetail?jobId=146933) | IBM | Austin, United States (hybrid) | 40 | senior title, years not stated |
 | 2:47 PM | [Senior Software Engineer, AI Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345398) | Oracle | Nashville, TN, United States | 55 | 4+ yrs exp; senior title |
-| 12:40 PM | [Senior Platform Engineer](https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer) | Coder Technologies Inc. | USA Only (remote) | 52 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (477)
 
