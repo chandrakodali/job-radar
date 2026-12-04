@@ -1,14 +1,31 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**333 jobs**, newest first. Updated Fri Dec 4, 3:13 AM CST from 15,481 company job boards and other sources.
+**341 jobs**, newest first. Updated Fri Dec 4, 3:57 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-158 repeat listings (same company and title in another place or on another source) are merged into one row.
+161 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (15)](#friday-nov-27-15)
+Coverage check: of 5,617 matching jobs that job sites and feeds listed this week, 1,034 (18%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 3 (74)
+Jump to: [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (73)](#thursday-dec-3-73) · [Wed 2 (76)](#wednesday-dec-2-76) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (54)](#monday-nov-30-54) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (14)](#friday-nov-27-14)
+
+## Friday, Dec 4 (10)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Orchard Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829570) | Macy's | Westminster, CO, United States | 75 | entry-level title; repost |
+| 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Mayfair](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829548) | Macy's | Wauwatosa, WI, United States | 75 | entry-level title |
+| 3:29 AM | [Administrative Support Team Associate, South Coast Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829550) | Macy's | Costa Mesa, CA, United States | 85 | entry-level title; 1+ yrs exp |
+| 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Oglethorpe](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829536) | Macy's | Savannah, GA, United States | 75 | entry-level title |
+| 3:29 AM | [Seasonal Receiving Support Associate, Part Time - North Michigan](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829527) | Ebwh Fa Us2 Oraclecloud Com | Chicago, IL, United States +6 more | 75 | entry-level title; repost |
+| 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Tyrone](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829521) | Macy's | St Petersburg, FL, United States | 75 | entry-level title |
+| 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Friendly Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829524) | Macy's | Greensboro, NC, United States | 75 | entry-level title |
+| 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Solomon Pond](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829510) | Macy's | Marlborough, MA, United States | 75 | entry-level title |
+| 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Orlando](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829501) | Macy's | Orlando, FL, United States | 75 | entry-level title |
+| 3:25 AM | [Rotational Analyst, 2027 Leadership Development Program](https://jobs.lever.co/ion/0c3afe1b-2d76-40d3-bb66-3269dee1cecd) | ION Group | New York or Chicago (onsite) | 80 | entry-level title |
+
+## Thursday, Dec 3 (73)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -21,7 +38,6 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | 7:05 PM | [Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708836) | HEARTLAND BUSINESS SYSTEMS LLC | Little Chute, WI, United States (remote) | 67 | 1+ yrs exp; staffing/consulting firm: verify it's real; repost |
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 75 | entry level (from the text) |
 | 5:27 PM | [Receiving Support Associate, Part Time - Boca Raton](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829439) | Ebwh Fa Us2 Oraclecloud Com | Boca Raton, FL, United States +4 more | 75 | entry-level title |
-| 5:27 PM | [Seasonal Receiving Support Associate, Part Time - King Of Prussia](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829421) | Ebwh Fa Us2 Oraclecloud Com | King of Prussia, PA, United States +5 m… | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Holyoke Mall at…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829464) | Macy's | Holyoke, MA, United States | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Green Acres](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829416) | Macy's | Valley Stream, NY, United States | 75 | entry-level title |
 | 5:08 PM | [System Technician I (Water/Wastewater)](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165139070-system-technician-i-water-wastewater-) | Veolia | Middletown, PA, United States | 75 | entry-level title |
@@ -356,14 +372,13 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | date only | [Data Engineer I, SPIV Data Engineering](https://www.amazon.jobs/en/jobs/10616076/data-engineer-i-spiv-data-engineering) | Amazon.com Services LLC | Seattle, Washington, USA | 85 | entry-level title; 1+ yrs exp |
 | date only | [IT Field Service Technician](https://accuratenetworks.bamboohr.com/careers/56) | Accuratenetworks | Edmonton, Alberta | 73 | 1+ yrs exp; entry level (from the text); location unclear |
 
-## Friday, Nov 27 (15)
+## Friday, Nov 27 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:20 PM | [Medical Coder I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=41a18e73-7af2-4971-8f1d-13606a865e3c&ccId=19000101_000001&jobId=9201317267698_49&lang=en_US) | 41A18E73 7Af2 4971 8F1D 13606… | Waianae, HI | 68 | entry-level title |
 | 5:54 PM (seen) | [Reporting Analyst Entry Level 2027](https://careers.ibm.com/careers/JobDetail?jobId=131912) | IBM | Multiple Cities (hybrid) | 65 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Millcreek Mall …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828251) | Macy's | Erie, PA, United States | 75 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Orchard Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828250) | Macy's | Westminster, CO, United States | 75 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Cross County](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828237) | Macy's | Yonkers, NY, United States | 75 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Montclair Plaza](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828236) | Macy's | Montclair, CA, United States | 75 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Las Vegas Meado…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828235) | Macy's | Las Vegas, NV, United States | 75 | entry-level title |
@@ -376,7 +391,7 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | date only | [Data Engineer](https://apply.workable.com/neurohire-dot-a-i/j/C81E83EEFA/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 8:26 AM | [Document Services Data Entry Specialist](https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13178) | Computershare | Frisco, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1705)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1708)
 
 <details><summary>Show</summary>
 
@@ -389,7 +404,10 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030757EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, Trust CX AI Innovation and Policies](https://www.amazon.jobs/en/jobs/10620733/software-development-engineer-trust-cx-ai-innovation-and-policies) | Amazon.com Services LLC | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Scientific Software Developer, AI Expert](https://apply.workable.com/weekday-1/j/622631700C/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Technical Support Engineer (Pacific Time)](https://apply.workable.com/laravel/j/068B7DB9E9/) | Laravel | Oregon, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [QA Engineer](https://capcade.bamboohr.com/careers/64) | Capcade | Novi Sad, Vojvodina | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 3:54 AM | [Infrastructure Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=9201639834805_825&lang=en_US) | Beb9960C Acce 44Eb Beb5 775Ef… | Faribault, MN | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 3:37 AM | [SAP BTP AI & Joule Studio Developer](https://jobs.lever.co/jobgether/496ed80e-61d6-4411-a7ba-ecec82560989) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 2:56 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:44 AM | [Data Curation Specialist](https://jobs.lever.co/jobgether/99bd088e-515f-44a7-a8f0-de3dd2500aed) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:08 AM | [Medical Device Cybersecurity Engineer](https://jobs.lever.co/jobgether/825964a2-f0da-4c06-ad50-019d5ce0ece1) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -779,8 +797,5 @@ Jump to: [Thu 3 (74)](#thursday-dec-3-74) · [Wed 2 (76)](#wednesday-dec-2-76) �
 | 3:41 PM | [Software Engineer (202612N)](https://jobs.lever.co/purvis/edddfc49-895d-4ff0-9dcd-2c02c80ee425) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 10+ yrs exp; needs: security clearance |
 | 3:36 PM | [SAP NS2 Business Data Cloud (BDC) – HANA Cloud Quality Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164897393-sap-ns2-business-data-cloud-bdc-hana-cloud-quality-engineer-) | SAPITBusinessSysteme | Herndon, VIRGINIA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:34 PM | [Software Engineer, Money Team](https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6) | Rescale | Remote (North America) (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 3:31 PM | [Operations Support Specialist](https://jobs.workable.com/view/o8U6ctGytzSMyhf26rHR8P/operations-support-specialist-in-redmond-at-transwest-mobility) | TransWest Mobility | Redmond, Washington (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:31 PM | [IT Support Engineer](https://jobs.ashbyhq.com/assured/b1e0c5e5-dd62-4ece-afd7-f827d18d7be4) | Assured | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:28 PM | [Associate Software Engineer / Software Engineer - Trading Application…](https://job-boards.greenhouse.io/gelbergroup/jobs/4733502006) | Gelber Group | Chicago, IL | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
