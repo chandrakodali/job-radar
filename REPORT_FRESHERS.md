@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**391 jobs**, newest first. Updated Fri Dec 4, 9:39 PM CST from 15,481 company job boards and other sources.
+**391 jobs**, newest first. Updated Fri Dec 4, 10:21 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 184 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,270 matching jobs that job sites and feeds listed this week, 1,137 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (1)](#friday-nov-27-1)
 
@@ -640,6 +642,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | date only | [Application Analyst](https://plexus.eightfold.ai/careers/job/1099557385251) | Plexus | Neenah, WI, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Consulting Systems Engineer](https://mhicareers.com/PrimetalsTechnologies/job/Alpharetta-Consulting-Systems-Engineer-GA-30005/1463629733/) | Primetals Technologies | Alpharetta, GA, United States | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | date only | [AER Systems Integration Engineer, ARS IT](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12454) | UCSF | San Francisco, CA, United States | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Data Scientist](https://niyamit.bamboohr.com/careers/464) | Niyamit | Ashburn, Virginia | 53 | rules: 3+ yrs exp; needs: security clearance |
 | 10:52 AM | [Data Protection & Privacy Specialist](https://spektrum-group.com/jobs?gh_jid=5057793101) | Spektrum | Norfolk, Virginia | 45 | rules: 6+ yrs exp; needs: Security Clearance |
 | 10:52 AM | [Cybersecurity & Security Accreditation Specialist](https://spektrum-group.com/jobs?gh_jid=5057788101) | Spektrum | Norfolk, Virginia | 45 | rules: 10+ yrs exp; needs: Security Clearance |
 | 10:51 AM (seen) | [Network Engineer 1](https://unisityllc.catsone.com/careers/118468-General/jobs/16879062-Network-Engineer-1/) | Unisityllc |  | 55 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
@@ -723,6 +726,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 11:00 PM | [Systems Engineer](https://everwatch-everwatchsolutions.icims.com/jobs/3999/systems-engineer/job) | Everwatch | Annapolis Junction, MD, United States | 45 | rules: 12+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Security Operations Center Officer - Television Network](https://securitycareers-aus.icims.com/jobs/1769332/security-operations-center-officer---television-network/job) | Allied Universal | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Systems Engineer](https://careers-markon.icims.com/jobs/9023/systems-engineer/job) | Markon | McLean, VA, United States | 45 | rules: 15+ yrs exp; needs: TS/SCI clearance |
+| 11:00 PM | [Regional Integration Applications Specialist](https://careers-hamiltoncompany.icims.com/jobs/4405/regional-integration-applications-specialist/job) | Hamilton Company | San Francisco, CA, United States +3 more | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:00 PM | [Network Specialist](https://careers-gotyto.icims.com/jobs/2494/network-specialist/job) | TALON | WY, United States +7 more | 45 | rules: 8+ yrs exp; needs: Secret Clearance |
 | 11:00 PM | [Software Engineer](https://careers-emcorgroup.icims.com/jobs/57953/software-engineer/job) | EMCOR Group | Cranston, RI, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Software Developer I](https://careers-simventions.icims.com/jobs/1769/software-developer-i/job) | SimVentions | King George, VA, United States (remote) | 72 | rules: entry-level title; needs: Secret Clearance |
@@ -848,7 +852,5 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 1:22 PM | [Security Technician](https://job-boards.greenhouse.io/unlimitedtechnology/jobs/5500932008) | Unlimited Technology | Boston, MA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:17 PM | [AI & Technology Enablement Specialist](https://jobs.smartrecruiters.com/M3USA/744000165113084-ai-technology-enablement-specialist-) | M3USA | Dallas, TX, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:16 PM | [IT Support Analyst](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017228426-it-support-analyst) | Harvard University | Boston, MA, United States | 60 | rules: 3+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
-| 1:09 PM | [Software Engineer, Core Infrastructure (AI Infrastructure)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352666) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 1:04 PM | [Security Engineer](https://jobs.ashbyhq.com/nexus-cognitive/8191b847-98d0-43d3-aa25-f6c5d580d921) | Nexus Cognitive | Atlanta HQ (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 
 </details>
