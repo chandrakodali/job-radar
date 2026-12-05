@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**392 jobs**, newest first. Updated Sat Dec 5, 5:30 AM CST from 15,481 company job boards and other sources.
+**393 jobs**, newest first. Updated Sat Dec 5, 6:21 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 5 (5)](#saturday-dec-5-5) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15)
+Coverage check: of 5,441 matching jobs that job sites and feeds listed this week, 1,182 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 5 (5)
+Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15)
+
+## Saturday, Dec 5 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Security Field Service & Installation Technician](https://tggaccounting.bamboohr.com/careers/1148) | TGG Accounting | Clifton, New Jersey | 75 | entry level (from the text) |
+| 5:31 AM | [Quality Assurance Officer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266816-quality-assurance-officer) | Cityofnewyork | Kingston, NY, United States | 75 | entry level (from the text) |
 | 3:26 AM | [Seasonal Receiving Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829775) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States +… | 75 | entry-level title |
 | 3:26 AM | [Receiving Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829777) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States +… | 75 | entry-level title |
 | 3:26 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829787) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
@@ -440,7 +443,7 @@ Jump to: [Sat 5 (5)](#saturday-dec-5-5) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | date only | [IT Field Service Technician](https://accuratenetworks.bamboohr.com/careers/56) | Accuratenetworks | Edmonton, Alberta | 73 | 1+ yrs exp; entry level (from the text); location unclear |
 | date only | [Job Title: Jr. Business Analyst](https://jobs.bmwgroup.com/job/Rijswijk-Jr_-Business-Analyst/1463436033/) | Rolls-Royce Motorcars |  | 58 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1914)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1915)
 
 <details><summary>Show</summary>
 
@@ -450,6 +453,7 @@ Jump to: [Sat 5 (5)](#saturday-dec-5-5) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | date only | [Technical Training, Specialist](https://apply.edisoncareers.com/job/Irwindale-Technical-Training%2C-Specialist-CA-91702/1456200800/) | Edison International | Irwindale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Platform Engineer](https://careers.capgemini.com/job/Cincinnati-Platform-Engineer-OH-45201/1463641733/) | Capgemini | Cincinnati, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Information Security Engineer – Atlassian Cloud](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032662EXTERNALENGLOBAL) | Cisco | Richfield, Ohio, United States of Ameri… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:33 AM | [FIRE DEPARTMENT BHS EMBEDDED SUPPORT ENGINEER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266861-fire-department-bhs-embedded-support-engineer) | Cityofnewyork | New York City, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:39 AM | [Software Engineer, Compute](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) | DoorDash | San Francisco, CA; Seattle, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:28 PM | [Technical Quality Engineer - BESS](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&ccId=19000101_000001&jobId=9201322512854_6&lang=en_US) | C2E0Ba67 E6F9 439E B8A3 0D734… | Houston, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:23 PM | [IT Support Administrator](https://job-boards.greenhouse.io/rocketems/jobs/4535683009) | Rocket EMS | San Jose,CA | 45 | rules: 5+ yrs exp; needs: ITAR |
@@ -845,6 +849,5 @@ Jump to: [Sat 5 (5)](#saturday-dec-5-5) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | 1:56 PM | [QA Specialist - Data Center](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7172) | Black Box | ABILENE, TX, United States +1 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:52 PM | [Integration Engineer](https://job-boards.greenhouse.io/kodiaksolutions/jobs/4504051009) | Kodiaksolutions | Remote (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 1:36 PM | [Backend Engineer](https://job-boards.greenhouse.io/sphinxdefense/jobs/5500974008) | Sphinxdefense | Seal Beach, CA | 60 | rules: 3+ yrs exp; needs: security clearance |
-| 1:32 PM | [DCGS-MC Cyber Security Analyst (Job 1546)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5309267007) | Dlhcorporation | North Charleston, South Carolina | 45 | rules: 6+ yrs exp; needs: Secret Clearance |
 
 </details>
