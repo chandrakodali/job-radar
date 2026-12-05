@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**52 jobs**, newest first. Updated Sat Dec 5, 2:42 AM CST from 15,481 company job boards and other sources.
+**52 jobs**, newest first. Updated Sat Dec 5, 3:28 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 635 matching jobs that job sites and feeds listed this week, 136 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (3)](#sunday-nov-29-3)
 
@@ -90,7 +92,7 @@ Jump to: [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | 4:06 PM (seen) | [Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16729057-Network-Engineer/) | Newgentechnologies |  | 55 | 2+ yrs exp; location unclear |
 | 4:06 PM (seen) | [Network Design Engineer WAN](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16875199-Network-Design-Engineer--WAN/) | Newgentechnologies |  | 35 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (113)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (111)
 
 <details><summary>Show</summary>
 
@@ -202,8 +204,6 @@ Jump to: [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (6)](#thursday-dec-3-6) · [Wed 
 | 9:42 AM | [Senior Nutanix Systems Administrator/Platform Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917117955) | Mtsi Va | Alexandria, VA, US (onsite) | 23 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 11:00 PM | [Senior Network Engineer](https://futurecareers-peopletec.icims.com/jobs/5596/senior-network-engineer/job) | UNAVAILABLE | Colorado Springs, CO, United States | 38 | rules: 8+ yrs exp; senior title; E-Verify; needs: Top Secret clearance |
 | 5:04 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/anteristech/jobs/5494069008) | Anteristech | Brooklyn Park, MN | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 8:43 AM | [1785 - Network Security Engineer II](https://jobs.workable.com/view/hJyoipYnSmErXwnzNgikmg/1785---network-security-engineer-ii-in-san-diego-at-sigma-defense) | Sigma Defense | San Diego, California (onsite) | 53 | rules: needs: security clearance |
-| 8:41 AM | [1755 - Azure Network Engineer](https://jobs.workable.com/view/14nyYYwKSdGDX5ty3vwdTC/1755---azure-network-engineer-in-rome-at-sigma-defense) | Sigma Defense | Rome, New York (onsite) | 58 | rules: needs: security clearance |
 | 8:34 AM | [Sr. Network Engineer](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017057526-sr-network-engineer) | MunsonHealthcare1 | Traverse City, Michigan, United States | 33 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 2:16 PM | [Senior Network Planner](https://accelecom.recruitee.com/o/senior-network-planner-1) | Accelecom | Sandy Springs, Georgia, United States (hybrid) | 23 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 11:00 PM | [Network Administrator II (WAN)](https://careers-abacustech.icims.com/jobs/9190/network-administrator-ii-%28wan%29/job) | Abacus Technology | San Antonio, TX, United States +1 more | 25 | rules: 5+ yrs exp; needs: Top Secret clearance |
