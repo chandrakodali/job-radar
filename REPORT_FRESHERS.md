@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**390 jobs**, newest first. Updated Sat Dec 5, 11:32 AM CST from 15,436 company job boards and other sources.
+**390 jobs**, newest first. Updated Sat Dec 5, 12:01 PM CST from 15,481 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,497 matching jobs that job sites and feeds listed this week, 1,197 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (11)](#saturday-nov-28-11)
 
@@ -440,7 +438,7 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 5:26 PM | [Administrative Support Team Associate, Bay Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828317) | Macy's | Bronx, NY, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 1:56 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 60 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1917)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1914)
 
 <details><summary>Show</summary>
 
