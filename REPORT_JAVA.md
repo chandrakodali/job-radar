@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**75 jobs**, newest first. Updated Sat Dec 5, 4:58 PM CST from 15,481 company job boards.
+**75 jobs**, newest first. Updated Sat Dec 5, 5:21 PM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 49 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,199 matching jobs that job sites and feeds listed this week, 2,477 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6)
 
@@ -118,7 +120,7 @@ Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (11)](#friday-dec-4-11) · [Th
 | 4:58 PM (seen) | [Full Stack Developer](https://app.dover.com/apply/suncoredigital/9176bb9a-4bc2-4552-a0b1-782527a4042a) | Suncoredigital | Bellevue, WA; Scottsdale, AZ; London, U… (hybrid) | 50 | 2+ yrs exp; requires Java |
 | 11:02 AM | [Asset & Wealth Management-Software Engineering-Associate-Richardson](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189477) | Goldman Sachs | Richardson, TX, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (121)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (120)
 
 <details><summary>Show</summary>
 
@@ -238,7 +240,6 @@ Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (11)](#friday-dec-4-11) · [Th
 | 4:55 AM | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000163850349-senior-full-stack-java-engineer-cx-domain-) | Miratech1 | Atlanta, GA, United States +6 more (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 3:13 PM | [Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4692198) | 54Cc4802 9D48 4217 9C87 243D1… | USA | 18 | rules: 14+ yrs exp; requires Java; needs: TS/SCI clearance |
 | date only | [Java Developer](https://jobs.jobvite.com/metaphaseconsulting/job/o1W9Bfwr) | MetaPhase Consulting | United States | 28 | rules: 8+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
-| 10:43 AM | [Senior Full Stack Software Engineer](https://jobs.workable.com/view/fhgMS3aon9YVz5V7P7mwkx/remote-senior-full-stack-software-engineer-in-united-states-at-pavago) | Pavago | Remote, US (remote) | 15 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 8:37 AM | [Java AI Developer](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/202604503) | Eedu Fa Em3 Oraclecloud Com | United States | 28 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:55 AM | [Automation Software Engineer](https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a) | Array Behavioral Care | Nationwide Remote (remote) | 15 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 10:21 AM | [Senior Java Developer — Enterprise API Integrations](https://www.abclegal.com/job-openings/job?id=8214142003&gh_jid=8214142003) | Abclegalservices | US (Remote) (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
