@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**391 jobs**, newest first. Updated Fri Dec 4, 8:43 PM CST from 15,481 company job boards and other sources.
+**391 jobs**, newest first. Updated Fri Dec 4, 9:21 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 184 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,270 matching jobs that job sites and feeds listed this week, 1,137 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (1)](#friday-nov-27-1)
 
@@ -444,7 +446,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 |---|---|---|---|---:|---|
 | 11:20 PM | [Medical Coder I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=41a18e73-7af2-4971-8f1d-13606a865e3c&ccId=19000101_000001&jobId=9201317267698_49&lang=en_US) | 41A18E73 7Af2 4971 8F1D 13606… | Waianae, HI | 68 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1910)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1912)
 
 <details><summary>Show</summary>
 
@@ -456,6 +458,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 9:57 PM | [IT Help Desk Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8765d173-d093-4acc-b89b-cd86baa956b2&ccId=19000101_000001&jobId=9207723743902_49&lang=en_US) | 8765D173 D093 4Acc B89B Cd86B… | Hoffman Estates, IL | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:44 PM | [Oracle ADF Java Developer (REMOTE)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2c3905b-08fe-48ef-9aed-dbdd66765e73&ccId=19000101_000001&jobId=9202087616122_4&lang=en_US) | C2C3905B 08Fe 48Ef 9Aed Dbdd6… |  | 50 | rules: 6+ yrs exp; E-Verify; needs: Must be a US Citizen |
 | 8:38 PM | [Qualification Test Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712627) | SHINE Technologies LLC | Beloit, WI, United States | 45 | rules: 5+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
+| 8:35 PM | [IT Business Systems Analyst](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_7001/job/32407) | Ejvp Fa Us2 Oraclecloud Com | Catoosa, OK, United States (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 60 | rules: 4+ yrs exp; needs: Security Clearance |
 | 7:52 PM | [Global Security Operations Center Operator](https://boards.greenhouse.io/vast/jobs/4734192006?gh_jid=4734192006) | VAST | Long Beach, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:11 PM | [Logistics MCS (Material Control System) Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265167-logistics-mcs-material-control-system-engineer-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -664,6 +667,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 9:41 AM | [Cloud Platform Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4733537006?gh_jid=4733537006) | Accenture | Fort Meade, MD | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: active TS/SCI |
 | 9:40 AM | [Fullstack Software Engineer - Data Analytics](https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f) | Woven | Ann Arbor, MI (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:30 AM | [AWS Cloud Systems Engineer - Mid](https://jobs.workable.com/view/9YB6tEkSbrkNZE1d5sYxEp/hybrid-aws-cloud-systems-engineer---mid-in-boston-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Boston, Massachusetts (hybrid) | 50 | rules: 8+ yrs exp; needs: Secret clearance |
+| 9:27 AM | [Product Support / Design Engineer](https://jobs.workable.com/view/wji4iYhqcXYMPQGTu9yNL1/product-support-%2F-design-engineer-in-greensboro-at-tat-technologies-ltd) | TAT Technologies Ltd | Greensboro, North Carolina (onsite) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 9:25 AM | [Microsoft Power Platform Developer](https://jobs.ashbyhq.com/allwyn-corp/0ba78e92-32a4-4976-9468-e8be1498e89f) | Allwyn Corp | Allwyn US- Remote (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 9:24 AM | [Mechatronic Subsystems Engineer - Modeling](https://ford.eightfold.ai/careers/job/563568453845987) | Ford | Dearborn, MI, US; US (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:24 AM | [Mechatronic Subsystems Engineer - Modeling](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71013) | Ford Motor Company | Dearborn, MI, United States; United Sta… (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -848,7 +852,5 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 1:16 PM | [IT Support Analyst](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017228426-it-support-analyst) | Harvard University | Boston, MA, United States | 60 | rules: 3+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
 | 1:09 PM | [Software Engineer, Core Infrastructure (AI Infrastructure)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352666) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 1:04 PM | [Security Engineer](https://jobs.ashbyhq.com/nexus-cognitive/8191b847-98d0-43d3-aa25-f6c5d580d921) | Nexus Cognitive | Atlanta HQ (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 12:58 PM | [Implementation Consultant](https://job-boards.greenhouse.io/boxinc/jobs/8443368) | Box | Redwood City, CA, United States, San Fr… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 12:57 PM | [Service Desk Technician - Le Mars, IA](https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209646) | Hcsb Fa Us2 Oraclecloud Com | Le Mars, IA, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
