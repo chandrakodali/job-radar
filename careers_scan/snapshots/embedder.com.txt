@@ -81,8 +81,12 @@ C, C++, and Rust across bare-metal and RTOS projects. Embedder works with the st
 Does Embedder support embedded Linux?
 Yes. Embedder works on embedded Linux as well as microcontroller firmware. Linux targets such as Raspberry Pi computers and Compute Modules use the same repository, documentation, toolchain, and hardware context as MCU projects, and teams can build, deploy, and test on the board from the same loop. Enterprise teams can add other application processors from their own documentation and target details.
 02 Workflow
+What is Embedder?
+Embedder is an autonomous firmware engineer: an AI agent that writes firmware from your datasheets and schematics, then builds, flashes, tests, and fixes it on your board. It runs as a VS Code extension and a CLI.
 How does Embedder work?
 Embedder brings your codebase, hardware documentation, schematics, toolchain, and live board into one engineering loop. It carries a task from understanding the requirement through implementation and physical verification, using each build, serial log, debugger state, or instrument capture to guide the next step. The result is a reviewable change backed by evidence from the target hardware.
+How do I get started?
+Install the Embedder extension from the VS Code Marketplace or Open VSX and open your firmware project. It also runs in Cursor and Windsurf, and a CLI is available for the terminal. The Free plan costs $0 for individual developers.
 How does testing work?
 Embedder writes and runs checks at the layer that proves the change: host tests, target builds, flash-and-observe checks over serial, GDB checks, or instrument captures. When a check fails, it diagnoses the cause, proposes a fix, and reruns the check on the board. Reusable hardware scripts live in your repository and run from chat, VS Code, or the CLI, and each hardware case keeps its commands, captures, and pass/fail evidence with the project.
 Do I have to change my toolchain?
@@ -101,4 +105,4 @@ You keep ownership of the source code, schematics, documents, and data you submi
 Meet Embedder, your team's
 autonomous firmware engineer
 Latest updates View all →
-Embedder Launches the Arduino UNO Q Build Challenge with Arduino and Qualcomm → Embedder Joins RISC-V International as a Strategic Member → Embedder Launches Embedder Free, Bringing Hardware-Aware AI to Every Embedded Developer →
+Embedded Computing Design names Embedder a Best in Show winner in the Dev Tools, Software & OS category at electronica 2026 → Embedder Launches the Arduino UNO Q Build Challenge with Arduino and Qualcomm → Embedder Joins RISC-V International as a Strategic Member →

@@ -6,82 +6,68 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Your 400 Bookmarked Articles Are Not a Knowledge Base
-The psychological trap of the read-later button
-𝗝𝗼𝗵𝗻
-for Necoz
-Dec 3
-# productivity
-# learning
-# career
-# necoz
-53 reactions
-8 comments
-4 min read
 What Becoming a Developer Taught Me
 Domenico Tenace
 for The Startup Café
 Dec 4
 # discuss
+# career
 # beginners
 # motivation
 28 reactions
 2 comments
 5 min read
-The More I Learn About Programming, the Less I Feel I Know
-Khoa Nguyen
-# programming
-# psychology
-8 reactions
-What's new on Interviews: a real job-search agent on the homepage
-Alexandr K
+Pessimism or optimism
+Alex Tkachev
+Dec 5
+# mentalhealth
+# productivity
 # ai
-# webdev
 Add Comment
-Which UK companies sponsor Skilled Worker visas for software engineers in 2026?
-Abhishek (landed)
-# immigration
-# python
-# uk
-13 min read
-Where to find startup jobs in 2026: the job boards and sources compared
-# startup
-# jobs
-15 min read
-Netherlands highly skilled migrant visa 2026: which tech companies sponsor, and what they pay
-# netherlands
-Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
-# news
-16 min read
-Before you spend a weekend on a bug bounty or gig: the fine-print checklist I run first
-Prajwal Saggurthi
+3 min read
+CompTIA Security+ SY0-801 (V8): Exam Format, Domains and 8 Free Practice Questions
+Youss El
 # security
-The Third Cup: A Place to Land
-A midnight espresso and tech talk
-xulingfeng
-for The Third Cup
-# testing
-106 reactions
-47 comments
+# cybersecurity
+# certification
 8 min read
-Is Your HPC Engineer Really an HPC Engineer?
-Zack McCombs
-# hpc
-# machinelearning
+Calculating Cloud & Data Certification Costs in India (Handling USD Pricing + 18% GST Cleanly)
+TECHNICAL WORLD OF ADITYA
 # devops
+# india
 2 min read
-Sinking funds are cron jobs: a budget system for developers who hate budgeting
-Debt Free Toolkit
-# personalfinance
-The same word means three things in one company
-Thomas Eide
-1 comment
-The On-Call Handoff Was a 22-Minute Voice Memo
-Haipeng W
-# documentation
-Chasing a $1,200 Invoice: A Day-by-Day Timeline With the Exact Emails
-KitVane
+I Gave 62 Tasks to Machines. Here Is What Compute Actually Eats.
+weiwuji
+# automation
+4 min read
+AIP-C01 Practice Questions (2026): 8 AWS Generative AI Developer Pro Questions with Explanations
+# aws
+9 min read
+PDF vs DOCX Resume: Which File Format ATS Parses Best
+Muhammad Ali Mughal
+# resume
+# jobsearch
+7 min read
+ISACA CCS Exam (Certified Cybersecurity Specialist): Format, Domains and 8 Free Practice Questions
+MLA-C02 Practice Questions (2026): 8 Exam-Style Questions with Full Explanations
+# machinelearning
+The Boring Middle of an Online Project Is Where Almost Everyone Lives
+Easy Profit Guide
+Why Dividing Salary by 2,080 Breaks Freelance Pricing (With Open Calculator Formula)
+이덕수
 # freelance
+# webdev
+I Built a Hotel Finance System in Makkah — What Real Businesses Taught Me About Software
+Muhammad Faizan
+# softwaredevelopment
+Blame the Ai, "it's not my fault"
+Tre G. III
+1 comment
+What Your Team Should Still Own When AI Drafts Everything
+T.M. Gunderson
+SAA-C03: S3 storage classes and lifecycle rules, and the cost traps the exam hides in them
+# cloud
+6 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Remembering Steven Schrembeck
 How I Feel about the Grace Hopper Celebration Getting Cancelled

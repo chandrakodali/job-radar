@@ -11,6 +11,5 @@ General Application [US/UK]
 Apply →
 Flight Test Lead [US/UK]
 StratoSat Technician [US]
-Flight Meteorologist [UK]
 Software Development Engineer [UK]
-Embedded Flight Software Engineer [UK]
+Flight Autonomy Engineer [UK]

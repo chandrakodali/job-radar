@@ -3,7 +3,7 @@ High performance coding agents, written in Rust.
 Built for demanding development workflows with many agents working in parallel.
 curl -fsSL https://jcode.sh/install | bash
 macOS Linux Windows Desktop app beta
-iPhone beta · Pricing · Enterprise · justrust · GitHub · Discord
+iPhone beta · Enterprise · justrust · form-lang · GitHub · Discord
 Inline image rendering
 Resume menu
 LaTeX rendering
@@ -110,7 +110,8 @@ How long until anything renders, same 10 interactive PTY launches.
 Intelligence
 The harness can make the same model perform better or worse at your coding tasks. We do extensive research to produce a state of the art harness that is maximally capable at coding tasks.
 optimization task
-float-print score over time, jcode vs Claude Code, Opus 4.8 high thinking
+float-print score over time
+jcode vs Claude Code · Opus 4.8 high thinking
 Running the standard evals against these harnesses showed us how poorly they represent what agents can actually do. Existing benchmarks face a forced choice. Public benchmarks leak their solutions into training corpora, so scores measure memorization and misrepresent capability. Private benchmarks resist that, but they demand trust in a hidden test set, offer less transparency, and are hard to get access to. Beyond that choice, they share two structural flaws. They impose timeouts, so an agent is penalized for allocating more time to a problem, exactly the long-horizon behavior we want agents to develop. And they score on a coarse, discrete boundary: the gap between two very different models can show up as a single task completion. A model that solves 70% of a bench may sit next to a remaining 30% that demands a far higher capability level, and that entire delta is invisible between the discrete tasks. So we designed a new class of benchmarks with a spec:
 uncontaminatable by construction: there is no answer to memorize, so everything can be public
 hard to saturate by construction: scored on optimization depth, so the ceiling stays open past the frontier
@@ -124,9 +125,19 @@ read more read less
 The uncontaminatable benchmark design · jcode bench
 harness-agnostic frontier model results · full results and agent transcripts
 Confidence stepping
-Confidence at assignment vs completion, Terminal-Bench 2.1, Opus 4.8
-Jcode's todo tool asks the agent to rate its confidence in each task item, both when the item is assigned and when it's marked done. Tracing those scores across our Terminal-Bench runs showed a clear pattern: confidence is always high after, but sometimes low before, and failures rarely come from tasks the agent was confident about at assignment. The low scores at assignment are real signal, and the jump to 100 at the end is not. So when we see a large spike in confidence, we force the agent to go back and check its work instead of accepting the claim. Ideally, confidence rises incrementally as validation happens during implementation, with each passing test earning a step up. Above, both harnesses on Terminal-Bench 2.1: each line is one trial, from confidence at assignment to confidence at completion. The extra checking pays: trials that finish in time pass more often (92% vs 88%), and even trials cut off by the benchmark's 15 minute limit are more likely to already contain correct work (47% vs 42%).
-the full confidence study · every trial transcript
+Confidence when marked done share of todos
+speculative 0.0%
+plausible 2.8%
+validated 22.1%
+verified 75.1%
+Cancelled, by confidence at assignment 30× fewer
+speculative 9.5%
+plausible 2.3%
+validated 0.9%
+verified 0.3%
+16,434 finished todos from 5,512 jcode sessions
+Jcode's todo tool asks the agent to rate its confidence in each item, both when it is assigned and when it is marked done. Across thousands of real sessions the pattern is clear: confidence is almost always high at the end, but often low at the start, and the low scores at assignment are the real signal. Items started at speculative are cancelled 30 times as often as items started at verified. The jump to verified at the end is not evidence on its own, so when confidence spikes, jcode makes the agent go back and check its work. Ideally, confidence climbs one step at a time as validation happens, with each passing test earning the next level.
+Download the aggregate data · the Terminal-Bench confidence study
 Hill-climbable goals
 How hill-climbable did the model think the work was?
 n = 2,012 goal-score submissions
@@ -155,10 +166,6 @@ hill_climbability score →
 2,012 scores from 815 sessions, through July 12, 2026
 Agents are at their most capable when they have a metric to hill-climb. This is likely because reinforcement learning trains models to optimize against reward signals, so measurable feedback helps agents keep improving over longer time horizons, and those additional productive iterations lead to better results. Most users never take full advantage of this. Jcode does this for the user when applicable. Every agent goal receives a hill-climbability rating from 0 to 100, based on how quantifiable and iterable its progress really is. A high score is not credible without a stated objective to climb toward. When a goal scores low, the harness pushes back: reframe the goal into a verifiable objective and build the harness that measures it. Without this, an open-ended task leaves the agent with nothing to iterate against, no signal it can use to make its next attempt better than its last.
 See the hill-climbability implementation · Download the aggregate data
-Auto-poke
-Longest Jcode Bench v1 run: float-print, 637.5 active minutes, Opus 4.8 high
-Agents sometimes stop before the work is done. Jcode checks for unfinished todos and prompts the agent to continue, including in headless `jcode run` sessions. Transient errors are retried, while unrecoverable failures stop the loop.
-See the persistence implementation · Read the full run transcript
 Open source and customizability
 Jcode is MIT licensed, open source, and open research. Everything we build and everything we measure is published, benchmark transcripts and failures included. A tool this close to your work should be one you can read, audit, and reshape.
 Self dev mode
@@ -226,7 +233,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-04 · today
+2026-12-05 · today
 Changes since v1.4.0
 Automatically listed from commit messages.
 docs update downloads badge
@@ -254,14 +261,58 @@ commit Make serverless opt-in until onboarding is ready (JCODE_SERVERLESS=1 / --
 chore split remote_exec and cli args under code-size ratchet
 onboarding serverless runtime toggle (on by default, Space flips), saved to features.serverless
 fix refresh Cargo.lock, clippy fixes, update jobs default test
+commit Withdraw restored failed prompt when server resumes the turn
+onboarding align serverless account options in one column, truncate long captions
+commit Collapse reconnect/reload notices into a single line
+commit Auto-enable mobile sync for signed-in entitled accounts
+commit Revert accidental inclusion of uncommitted serverless onboarding page in 856f4d113 (keeps master building)
+commit account login: sign in with a local Codex/ChatGPT/Gemini/Antigravity id token instead of an email code
+onboarding serverless account page with detected emails, aligned options, and code-free sign-in via local identity tokens
+docs run execution environments on our AWS microVM pool, not Cloudflare
+docs Framekernel is the long-term sandbox, microVM pool is interim
+commit serverless gateway: return redacted upstream cause on failed turns
+commit Onboarding rehearsal: sign in without a code when a local login proves the email
+commit Keep selected model on transient model-access check failures
+guardrails split mobile sync auto-enable, trim oversized files, refresh swallowed-error budget
+ci fix onboarding graph/tests for serverless offer, reload-notice tests, size budgets
+changelog v1.4.1 model fallback and menu bar fixes
+commit Remove sponsored integration discovery entirely
+ci free runner disk for Linux Build & Test; drop stale v1.4.1 discord draft
+commit Test that --no-serverless overrides the serverless default
+commit Deny unsafe_code in crates that contain no unsafe
+commit Cache serverless grants to skip the ~850ms auth exchange on launch
+ci fix rustfmt drift and remove dead discovery leftovers in ui_messages
+commit Add jcode-sys platform crate with safe kill/uid/ppid wrappers and use them
+commit Drop pure-Rust unsafe: zeroize SecretString, checked UTF-8 in search text
+jcode-sys move Win32 FFI for ACLs, console, process, power, overlapped pipe I/O behind safe wrappers
+jcode-sys safe wrappers for Windows hotkey listener and power-plan lid action
+jcode-sys move macOS IOPM power assertion and Carbon process calls behind safe wrappers
+commit Render the TUI before the serverless grant exchange
+commit Env overlay: never mutate the process environment
+style rustfmt drift in tool tests, jcode-sys, transport windows
+clippy allow std::env reads in build scripts under the env overlay lint
+setup-hints drop unused Command import
+jcode-sys add unix_fs, unix_io, linux, macos modules
+jcode-sys move remaining Unix libc calls behind safe wrappers
+commit Add ratchet: unsafe may only shrink outside jcode-sys
+commit Add Miri run for jcode-sys pointer logic; ignore FFI-only tests under Miri
+commit Enforce workspace unsafe lints and document unsafe blocks
+commit Fix env-overlay and unused-import clippy violations blocking CI
+compaction treat max_context_tokens as soft cap; hard compact only near model window
+commit Fix clippy unsafe-doc, multiple-unsafe-ops and while_let lints under --all-features
+commit Consolidate counting allocators into jcode-alloc-counter
+commit Opt remaining crates into workspace unsafe lints; budget accepts split jemalloc block
+compaction calibrate char-based token estimate from provider usage
+style rustfmt compaction and message hash tests
+clipboard don't fall back to slow XWayland arboard reads when wl-paste answered; log paste read time
 v1.4.0
-2026-12-02 · 2d ago
+2026-12-02 · 3d ago
 ACP images, faster startup, and reliable recovery
 Release highlights.
 highlight Antigravity now connects and signs in through its official ACP integration
 highlight ACP conversations support image attachments and durable session restoration
 v1.3.2
-2026-12-01 · 3d ago
+2026-12-01 · 4d ago
 Release notes pending. Automatically listed from commit messages.
 fix prefer discovered future GPT frontier models in fallback ranking
 v1.3.1
@@ -274,6 +325,6 @@ highlight Added event-driven release reload (/v1/admin/reload) with checkpoint-r
 v1.2.5
 commit Refresh Account router UI after banked usage resets
 v1.2.4
-2026-11-30 · 4d ago
+2026-11-30 · 5d ago
 release View the full release on GitHub
 in maintenance

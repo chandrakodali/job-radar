@@ -1,6 +1,6 @@
 New
-Synadia Agent Fabric is in public preview
-Request access
+Keeping NATS secure with post-quantum cryptography
+Read the post
 Build the future of
 connectivity
 At Synadia we are pioneering a new way for digital systems to connect

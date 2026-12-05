@@ -3,6 +3,7 @@ Use cases
 Solutions
 Company
 Research
+For Developers
 Book a meeting
 The short answer
 Quoting automation turns an RFQ into a structured, costed draft for approval. Faraday gathers the requested items or drawings, uses your costs and job history, identifies missing requirements and prepares the response. Estimators retain control of assumptions, margins and customer commitments.
