@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**393 jobs**, newest first. Updated Sat Dec 5, 8:57 AM CST from 15,481 company job boards and other sources.
+**393 jobs**, newest first. Updated Sat Dec 5, 9:32 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,487 matching jobs that job sites and feeds listed this week, 1,195 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15)
 
@@ -441,12 +443,13 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | date only | [IT Field Service Technician](https://accuratenetworks.bamboohr.com/careers/56) | Accuratenetworks | Edmonton, Alberta | 73 | 1+ yrs exp; entry level (from the text); location unclear |
 | date only | [Job Title: Jr. Business Analyst](https://jobs.bmwgroup.com/job/Rijswijk-Jr_-Business-Analyst/1463436033/) | Rolls-Royce Motorcars |  | 58 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1915)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1917)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:03 PM | [TECHNICAL WRITER/EDITOR - ASSOCIATE](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d3c3ae7-d68f-42ba-8b80-a61728680310&ccId=19000101_000001&jobId=9202063460577_77&lang=en_US) | 6D3C3Ae7 D68F 42Ba 8B80 A6172… | Warner Robins, GA | 75 | rules: entry-level title; needs: security clearance |
 | 12:46 PM | [TECHNICAL ILLUSTRATOR - ASSOCIATE](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d3c3ae7-d68f-42ba-8b80-a61728680310&ccId=19000101_000001&jobId=9202063467186_75&lang=en_US) | 6D3C3Ae7 D68F 42Ba 8B80 A6172… | Warner Robins, GA | 75 | rules: entry-level title; needs: security clearance |
 | date only | [Gallery Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42304) | RH | San Diego, CA, United States +3 more | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Technical Training, Specialist](https://apply.edisoncareers.com/job/Irwindale-Technical-Training%2C-Specialist-CA-91702/1456200800/) | Edison International | Irwindale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -456,6 +459,7 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | 12:39 AM | [Software Engineer, Compute](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) | DoorDash | San Francisco, CA; Seattle, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:28 PM | [Technical Quality Engineer - BESS](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&ccId=19000101_000001&jobId=9201322512854_6&lang=en_US) | C2E0Ba67 E6F9 439E B8A3 0D734… | Houston, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:23 PM | [IT Support Administrator](https://job-boards.greenhouse.io/rocketems/jobs/4535683009) | Rocket EMS | San Jose,CA | 45 | rules: 5+ yrs exp; needs: ITAR |
+| 11:00 PM | [Microsoft Dynamics Tier 3 System Administrator](https://careers-gotyto.icims.com/jobs/2462/microsoft-dynamics-tier-3-system-administrator/job) | TALON | Arlington, VA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:57 PM | [IT Help Desk Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8765d173-d093-4acc-b89b-cd86baa956b2&ccId=19000101_000001&jobId=9207723743902_49&lang=en_US) | 8765D173 D093 4Acc B89B Cd86B… | Hoffman Estates, IL | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:44 PM | [Oracle ADF Java Developer (REMOTE)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2c3905b-08fe-48ef-9aed-dbdd66765e73&ccId=19000101_000001&jobId=9202087616122_4&lang=en_US) | C2C3905B 08Fe 48Ef 9Aed Dbdd6… |  | 50 | rules: 6+ yrs exp; E-Verify; needs: Must be a US Citizen |
 | 8:38 PM | [Qualification Test Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712627) | SHINE Technologies LLC | Beloit, WI, United States | 45 | rules: 5+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
@@ -845,7 +849,5 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | 1:57 PM | [Information Security Analyst 1236](https://jobs.lever.co/datalabusa/4e05ab46-4868-4612-83d3-bc4a8f3708a0) | Datalab USA | Germantown, MD (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:56 PM | [High Voltage HIL Test Engineer](https://ford.eightfold.ai/careers/job/563568454312704) | Ford | Long Beach, CA, US (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 1:56 PM | [High Voltage HIL Test Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75241) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
-| 1:56 PM | [QA Specialist - Data Center](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7172) | Black Box | ABILENE, TX, United States +1 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 1:52 PM | [Integration Engineer](https://job-boards.greenhouse.io/kodiaksolutions/jobs/4504051009) | Kodiaksolutions | Remote (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 
 </details>
