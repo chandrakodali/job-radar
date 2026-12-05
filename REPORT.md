@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**228 jobs**, newest first. Updated Fri Dec 4, 6:50 PM CST from 15,481 company job boards and other sources.
+**229 jobs**, newest first. Updated Fri Dec 4, 7:07 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 93 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (35)](#friday-dec-4-35) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1)
+Coverage check: of 2,902 matching jobs that job sites and feeds listed this week, 975 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 4 (35)
+Jump to: [Fri 4 (36)](#friday-dec-4-36) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1)
+
+## Friday, Dec 4 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:06 PM | [Cloud Administrator (Bilingual – Korean)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265396-cloud-administrator-bilingual-korean-) | SBTGlobalInc | Irvine, CA, United States | 65 |  |
 | 5:59 PM | [Offensive Hardware Security Engineer, Platform Security](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) | Anthropic | New York City, NY; San Francisco, CA; S… | 65 |  |
 | 5:47 PM | [Network & IT Infrastructure Administrator - Must Bilingual in Korean](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017263647-network-it-infrastructure-administrator-must-bilingual-in-korean) | SBTGlobalInc | Los Angeles, CA, United States | 60 | 3+ yrs exp |
 | 4:40 PM | [Systems Administrator II - Hybrid in Okemos, MI (SSA-2026-12)](https://jobs.lever.co/agatesoftware/c9a0be03-1b05-476b-86f8-9ee67fe553d6) | Agate Software | Okemos, MI (hybrid) | 45 | 3+ yrs exp |
