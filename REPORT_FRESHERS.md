@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**393 jobs**, newest first. Updated Sat Dec 5, 10:02 AM CST from 15,481 company job boards and other sources.
+**394 jobs**, newest first. Updated Sat Dec 5, 10:32 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15)
+Coverage check: of 5,497 matching jobs that job sites and feeds listed this week, 1,197 (21%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15)
 
 ## Saturday, Dec 5 (6)
 
@@ -19,7 +21,7 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | 3:26 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829787) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:58 AM | [Help Desk Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79925424-92fe-42ae-ac9d-6c055f0a8336&ccId=19000101_000001&jobId=9201317967062_9&lang=en_US) | 79925424 92Fe 42Ae Ac9D 6C055… | Charlotte, NC | 70 | entry level (from the text); no future H-1B sponsorship |
 
-## Friday, Dec 4 (64)
+## Friday, Dec 4 (65)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -47,6 +49,7 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | 1:48 PM | [Security Operations Center Operator I, Full-time, Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318979-security-operations-center-operator-i-full-time-nights) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
 | 1:48 PM | [Security Operations Center Operator I, Full-time, Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318779-security-operations-center-operator-i-full-time-evenings) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
 | 1:22 PM | [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Affirm | Remote US (remote) | 72 | entry-level title |
+| 1:15 PM | [Medical Coder](https://jobs.ascension.org/us/en/job/AHEAHUUS38172EXTERNALENUS) | Ascension | Nashville, TN, 37205 | 80 | 1+ yrs exp; E-Verify |
 | 1:15 PM | [Systems Software Engineer](https://ekkt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7165) | Ekkt Fa Us2 Oraclecloud Com | Boise, ID, United States | 75 | entry level (from the text); repost |
 | 1:12 PM | [Administrative Support Associate](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/181401) | Northwell Health | Lake Success, Nassau, United States +5 … | 85 | entry-level title; 0-2 yrs exp; repost |
 | 12:42 PM | [Data Developer](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0) | Global Lending Services | Greenville, South Carolina (hybrid) | 85 | entry level (from the text); E-Verify |
