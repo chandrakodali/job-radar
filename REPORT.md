@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**232 jobs**, newest first. Updated Sat Dec 5, 2:07 PM CST from 15,436 company job boards and other sources.
+**231 jobs**, newest first. Updated Sat Dec 5, 2:29 PM CST from 15,481 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,311 matching jobs that job sites and feeds listed this week, 1,160 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (36)](#friday-dec-4-36) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1)
+Jump to: [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (36)](#friday-dec-4-36) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23)
 
 ## Saturday, Dec 5 (3)
 
@@ -275,12 +273,6 @@ Jump to: [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (36)](#friday-dec-4-36) · [Th
 | 4:07 PM (seen) | [Site Reliability Engineer](https://ats.rippling.com/enzo-health/jobs/e5701f61-a01b-49c5-9e5e-7c577c365610) | Enzo Health | Lehi, UT (onsite) | 55 |  |
 | 4:07 PM (seen) | [AI Platform Engineer](https://app.dover.com/apply/harperinsure/f338a393-83d8-45c3-902b-7ede1b44df51) | Harperinsure | San Francisco, CA (onsite) | 60 | sponsors visas |
 | 4:07 PM (seen) | [Senior DevOps Engineer (Security)](https://app.dover.com/apply/suncoredigital/f61e0a80-dfd6-4157-89c2-893981642bf9) | Suncoredigital | Scottsdale, AZ; London, United Kingdom;… (hybrid) | 50 | 3+ yrs exp; senior title |
-
-## Saturday, Nov 28 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 2:07 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 50 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (493)
 
