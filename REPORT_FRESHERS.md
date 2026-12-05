@@ -1,14 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**387 jobs**, newest first. Updated Fri Dec 4, 6:43 PM CST from 15,481 company job boards and other sources.
+**390 jobs**, newest first. Updated Fri Dec 4, 7:21 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-181 repeat listings (same company and title in another place or on another source) are merged into one row.
+184 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 4 (63)](#friday-dec-4-63) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (1)](#friday-nov-27-1)
+Coverage check: of 5,212 matching jobs that job sites and feeds listed this week, 1,122 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 4 (63)
+Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15) · [Fri 27 (1)](#friday-nov-27-1)
+
+## Saturday, Dec 5 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Security Field Service & Installation Technician](https://tggaccounting.bamboohr.com/careers/1148) | TGG Accounting | Clifton, New Jersey | 75 | entry level (from the text) |
+| 12:58 AM | [Help Desk Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79925424-92fe-42ae-ac9d-6c055f0a8336&ccId=19000101_000001&jobId=9201317967062_9&lang=en_US) | 79925424 92Fe 42Ae Ac9D 6C055… | Charlotte, NC | 70 | entry level (from the text); no future H-1B sponsorship |
+
+## Friday, Dec 4 (64)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -52,6 +61,7 @@ Jump to: [Fri 4 (63)](#friday-dec-4-63) · [Thu 3 (78)](#thursday-dec-3-78) · [
 | date only | [Ongoing Reliability Test Engineer](https://foxconnqedge.applytojob.com/apply/VLLIu7TRkP/Ongoing-Reliability-Test-Engineer) | Foxconn | Houston, TX | 75 | entry level (from the text) |
 | date only | [Decision Support Analyst](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11671) | UCSF | San Francisco, CA, United States | 75 | 1+ yrs exp; repost |
 | date only | [Test Engineer I](https://jobs.advanced-energy.com/job/Milpitas-Test-Engineer-I-CA-95035-7439/1456184200/) | Advanced Energy | Milpitas, CA, US | 78 | entry-level title; 0-2 yrs exp |
+| date only | [Software Engineer, Backend Python](https://paypal.eightfold.ai/careers/job/274923559018) | PayPal | Austin, TX, US; New York, NY, US +1 more (onsite) | 83 | 1+ yrs exp; entry level (from the text) |
 | 10:19 AM | [Customer Support Specialist I](https://www.equipmentshare.com/careers/openings/?gh_jid=8447045) | Equipmentsharecom | Columbia, MO (Headquarters) | 85 | entry-level title; 1+ yrs exp; repost |
 | 10:16 AM | [Technical Analyst](https://job-boards.greenhouse.io/gokenamericallc/jobs/4534435009) | Gokenamericallc | Raymond, Ohio | 85 | 1+ yrs exp; entry level (from the text) |
 | 10:08 AM | [Exam Application Specialist I](https://hcps.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/603) | Hcps Fa Us2 Oraclecloud Com | Omaha, NE, United States | 75 | entry-level title |
@@ -435,7 +445,7 @@ Jump to: [Fri 4 (63)](#friday-dec-4-63) · [Thu 3 (78)](#thursday-dec-3-78) · [
 |---|---|---|---|---:|---|
 | 11:20 PM | [Medical Coder I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=41a18e73-7af2-4971-8f1d-13606a865e3c&ccId=19000101_000001&jobId=9201317267698_49&lang=en_US) | 41A18E73 7Af2 4971 8F1D 13606… | Waianae, HI | 68 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1907)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1909)
 
 <details><summary>Show</summary>
 
@@ -447,10 +457,13 @@ Jump to: [Fri 4 (63)](#friday-dec-4-63) · [Thu 3 (78)](#thursday-dec-3-78) · [
 | 8:44 PM | [Oracle ADF Java Developer (REMOTE)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2c3905b-08fe-48ef-9aed-dbdd66765e73&ccId=19000101_000001&jobId=9202087616122_4&lang=en_US) | C2C3905B 08Fe 48Ef 9Aed Dbdd6… |  | 50 | rules: 6+ yrs exp; E-Verify; needs: Must be a US Citizen |
 | 8:38 PM | [Qualification Test Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712627) | SHINE Technologies LLC | Beloit, WI, United States | 45 | rules: 5+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 | 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 60 | rules: 4+ yrs exp; needs: Security Clearance |
+| 7:11 PM | [Logistics MCS (Material Control System) Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265167-logistics-mcs-material-control-system-engineer-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 7:08 PM | [SAP SD Consultant / PM (Korean Bilingual Required)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265496-sap-sd-consultant-pm-korean-bilingual-required-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 7:05 PM | [Information Security Specialist / IT Security Administrator(Korean Bi…](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265316-information-security-specialist-it-security-administrator-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 7:00 PM | [Application Engineer - Bilingual in Korean (TN)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265116-application-engineer-bilingual-in-korean-tn-) | SBTGlobalInc | Spring Hill, TN, United States +2 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:37 PM | [Mobile Building Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711919) | Bevara Building Services | Milwaukee, WI, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:24 PM (seen) | [Security Engineer](https://app.dover.com/apply/attention/8453afc3-e296-467a-b5a1-f46f411335ea) | Attention | New York City, NY (onsite) | 65 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 6:13 PM | [Application Engineer - Bilingual in Korean (MI)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264676-application-engineer-bilingual-in-korean-mi-) | SBTGlobalInc | Holland, MI, United States +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:13 PM | [Mission Integration Analyst (C-sUAS)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711791) | Sherpa 6 | Alexandria, VA, United States | 45 | rules: 8+ yrs exp; needs: Security Clearance |
 | 6:11 PM | [Java Application Support Engineer – VPC Operations(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264586-java-application-support-engineer-vpc-operations-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 45 | rules: 5+ yrs exp; needs: Must be a U.S. citizen |
 | 6:09 PM | [Full Stack Software Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711779) | Sherpa 6 | SPRINGFIELD, VA, United States | 45 | rules: 6+ yrs exp; needs: Security Clearance |
@@ -838,8 +851,5 @@ Jump to: [Fri 4 (63)](#friday-dec-4-63) · [Thu 3 (78)](#thursday-dec-3-78) · [
 | 12:57 PM | [Service Desk Technician - Le Mars, IA](https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209646) | Hcsb Fa Us2 Oraclecloud Com | Le Mars, IA, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:50 PM | [Customer Support Engineer](https://jobs.smartrecruiters.com/AntonPaar1/744000165110852-customer-support-engineer) | Anton Paar | Ashland, VA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:50 PM | [Security Engineer](https://job-boards.greenhouse.io/vannevarlabs/jobs/5316229007) | Vannevarlabs | Remote; Washington, District of Columbi… (remote) | 57 | rules: 4+ yrs exp; needs: security clearance |
-| 12:48 PM | [Software Engineer - C/C++/Rust](https://job-boards.greenhouse.io/verisign/jobs/8207576003) | Verisign | Reston,Virginia,United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:45 PM | [Embedded Software Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017227195-embedded-software-engineer) | Wabtec | Germantown, MD, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 12:39 PM | [AI Developer](https://job-boards.greenhouse.io/whitewatermidstream/jobs/5316134007) | WhiteWater Midstream | Austin, TX | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
