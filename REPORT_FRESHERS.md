@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**389 jobs**, newest first. Updated Sat Dec 5, 3:17 PM CST from 15,481 company job boards and other sources.
+**389 jobs**, newest first. Updated Sat Dec 5, 3:59 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 186 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,598 matching jobs that job sites and feeds listed this week, 1,225 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (10)](#saturday-nov-28-10)
 
@@ -443,6 +445,7 @@ Jump to: [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:57 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/fd535fd3-735c-4339-ad65-864c15229d67) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 1:03 PM | [TECHNICAL WRITER/EDITOR - ASSOCIATE](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d3c3ae7-d68f-42ba-8b80-a61728680310&ccId=19000101_000001&jobId=9202063460577_77&lang=en_US) | 6D3C3Ae7 D68F 42Ba 8B80 A6172… | Warner Robins, GA | 75 | rules: entry-level title; needs: security clearance |
 | 12:46 PM | [TECHNICAL ILLUSTRATOR - ASSOCIATE](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d3c3ae7-d68f-42ba-8b80-a61728680310&ccId=19000101_000001&jobId=9202063467186_75&lang=en_US) | 6D3C3Ae7 D68F 42Ba 8B80 A6172… | Warner Robins, GA | 75 | rules: entry-level title; needs: security clearance |
 | date only | [Gallery Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42304) | RH | San Diego, CA, United States +3 more | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
@@ -842,6 +845,5 @@ Jump to: [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 2:05 PM | [Software Test Automation Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74782) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 2:04 PM | [Field Quality Assurance Specialist](https://fa-exew-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12547) | Ritchie Bros. | Portland, OR, United States (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 2:01 PM | [Cloud Security Engineer](https://jobs.ashbyhq.com/horizon3ai/2ee80b22-b450-48fb-b401-cd9cd7f28422) | Horizon3.ai | US, Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 1:57 PM | [Information Security Analyst 1236](https://jobs.lever.co/datalabusa/4e05ab46-4868-4612-83d3-bc4a8f3708a0) | Datalab USA | Germantown, MD (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
