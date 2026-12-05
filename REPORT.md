@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**230 jobs**, newest first. Updated Sat Dec 5, 12:51 AM CST from 15,481 company job boards and other sources.
+**230 jobs**, newest first. Updated Sat Dec 5, 1:07 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 93 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,025 matching jobs that job sites and feeds listed this week, 1,029 (34%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (36)](#friday-dec-4-36) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1)
 
@@ -278,13 +280,14 @@ Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (36)](#friday-dec-4-36) · [Th
 |---|---|---|---|---:|---|
 | 2:07 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (495)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (496)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Executive Assistant , Security Services &Observability](https://www.amazon.jobs/en/jobs/10618490/executive-assistant-security-services-observability) | Amazon Development Center U.S… | Seattle, Washington, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Information Security Engineer – Atlassian Cloud](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032662EXTERNALENGLOBAL) | Cisco | Richfield, Ohio, United States of Ameri… | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:10 PM | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/akasa/2d6f4574-3960-476c-86ff-56386ca2bbf6) | Akasa | San Francisco, CA, USA; New York, NY, U… (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States +1 more | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:11 PM | [Java Application Support Engineer – VPC Operations(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264586-java-application-support-engineer-vpc-operations-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 30 | rules: 5+ yrs exp; needs: Must be a U.S. citizen |
@@ -683,7 +686,6 @@ Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (36)](#friday-dec-4-36) · [Th
 | date only | [Sr. Optical Network Engineer, Inter-satellite Link Avionics](https://www.amazon.jobs/en/jobs/10617239/sr-optical-network-engineer-inter-satellite-link-avionics) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 30 | rules: 8+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [Sr. Infrastructure Reliability Engineer, Infrastructure Reliability &…](https://www.amazon.jobs/en/jobs/10617229/sr-infrastructure-reliability-engineer-infrastructure-reliability-quality) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | date only | [Senior MLOps Engineer](https://apply.workable.com/ignite-33/j/E02B9E99C3/) | Ignite 33 | Suitland, Maryland, United States | 45 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
-| date only | [Senior Platform Engineer, Network Infrastructure - DGX Cloud](https://nvidia.eightfold.ai/careers/job/893396382110) | Nvidia | Santa Clara, CA, US; IL,US; US; WA,US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
