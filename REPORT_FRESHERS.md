@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**390 jobs**, newest first. Updated Sat Dec 5, 1:03 PM CST from 15,481 company job boards and other sources.
+**390 jobs**, newest first. Updated Sat Dec 5, 1:31 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-185 repeat listings (same company and title in another place or on another source) are merged into one row.
+186 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (11)](#saturday-nov-28-11)
+Coverage check: of 5,554 matching jobs that job sites and feeds listed this week, 1,212 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 5 (6)
+Jump to: [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (11)](#saturday-nov-28-11)
+
+## Saturday, Dec 5 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/B9B5DCD4FC/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Security Field Service & Installation Technician](https://tggaccounting.bamboohr.com/careers/1148) | TGG Accounting | Clifton, New Jersey | 75 | entry level (from the text) |
 | 5:31 AM | [Quality Assurance Officer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266816-quality-assurance-officer) | Cityofnewyork | Kingston, NY, United States | 75 | entry level (from the text) |
 | 3:26 AM | [Seasonal Receiving Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829775) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States +… | 75 | entry-level title |
@@ -252,7 +255,7 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
-## Tuesday, Dec 1 (72)
+## Tuesday, Dec 1 (71)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -297,7 +300,6 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | date only | [Data Center Logistics Associate - Weekend Night](https://jobs.gxo.com/job/Moncks-Corner-Data-Center-Logistics-Associate-Weekend-Night-SC-29461-6601/1454894500/) | GXO Logistics | Moncks Corner, SC, US | 85 | entry-level title; 1+ yrs exp |
 | date only | [Cone Health HeartCare Data Analyst](https://careers.conehealth.com/us/en/job/CHPCHVUSJR157595EXTERNALENUS) | Cone Health | 4810 West Wendover Avenue,Jamestown, NC… (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
 | date only | [Optical Test Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319836337) | Appliedmaterials | Santa Clara, CA, US (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
-| date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/992B062AFD/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Security Team Specialist I- Per Diem](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600077N&lang=en) | Commonwealth of Massachusetts | Massachusetts-Holyoke | 85 | entry-level title; 1+ yrs exp |
 | date only | [#Software Engineer](https://qualcomm.eightfold.ai/careers/job/446722449905) | Qualcomm | Santa Clara, CA, US (onsite) | 83 | 0-2 yrs exp; entry level (from the text) |
 | date only | [New Jersey United States Associate engineer](https://wilsonhcg.avature.net/ctscareers/JobDetail/New-Jersey-United-States-Associate-engineer/183207) | Wilsonhcg Avature Net |  | 63 | entry-level title; location unclear |
@@ -438,7 +440,7 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 5:26 PM | [Administrative Support Team Associate, Bay Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828317) | Macy's | Bronx, NY, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 1:56 PM (seen) | [Security Specialist, Infrastructure - Global Security Organization](https://lifeattiktok.com/search/7711366131996657925) | TikTok | New York, New York, United States of Am… | 60 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1913)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1914)
 
 <details><summary>Show</summary>
 
@@ -451,6 +453,7 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | date only | [Platform Engineer](https://careers.capgemini.com/job/Cincinnati-Platform-Engineer-OH-45201/1463641733/) | Capgemini | Cincinnati, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Information Security Engineer – Atlassian Cloud](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032662EXTERNALENGLOBAL) | Cisco | Richfield, Ohio, United States of Ameri… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [AI Implementation Consultant](https://apply.workable.com/raydar/j/27D431AD4F/) | Raydar | San Francisco, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Cloud Platform Engineer](https://globalfoundries.eightfold.ai/careers/job/563980771157398) | Globalfoundries | Malta, NY, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:33 AM | [FIRE DEPARTMENT BHS EMBEDDED SUPPORT ENGINEER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266861-fire-department-bhs-embedded-support-engineer) | Cityofnewyork | New York City, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:39 AM | [Software Engineer, Compute](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) | DoorDash | San Francisco, CA; Seattle, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:28 PM | [Technical Quality Engineer - BESS](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&ccId=19000101_000001&jobId=9201322512854_6&lang=en_US) | C2E0Ba67 E6F9 439E B8A3 0D734… | Houston, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -843,6 +846,5 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 2:04 PM | [Field Quality Assurance Specialist](https://fa-exew-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12547) | Ritchie Bros. | Portland, OR, United States (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 2:01 PM | [Cloud Security Engineer](https://jobs.ashbyhq.com/horizon3ai/2ee80b22-b450-48fb-b401-cd9cd7f28422) | Horizon3.ai | US, Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:57 PM | [Information Security Analyst 1236](https://jobs.lever.co/datalabusa/4e05ab46-4868-4612-83d3-bc4a8f3708a0) | Datalab USA | Germantown, MD (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 1:56 PM | [High Voltage HIL Test Engineer](https://ford.eightfold.ai/careers/job/563568454312704) | Ford | Long Beach, CA, US (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 
 </details>
