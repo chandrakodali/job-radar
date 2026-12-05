@@ -14565,6 +14565,11 @@
    "n": 3,
    "since": "2026-11-11"
   },
+  "workday:valeo|wd3|valeo_jobs": {
+   "err": "invalid JSON",
+   "n": 1,
+   "since": "2026-12-05"
+  },
   "workday:vca|wd1|antechcareers": {
    "disabled_until": "2026-11-21",
    "err": "HTTP 422",
@@ -14608,7 +14613,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3071,
+ "found_cursor": 101,
  "last_digest": "2026-12-04",
  "missed_companies": {},
  "missing_once": {
@@ -96937,7 +96942,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 25,
+ "term_cursor": 35,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
