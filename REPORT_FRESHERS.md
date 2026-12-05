@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**391 jobs**, newest first. Updated Sat Dec 5, 12:39 AM CST from 15,481 company job boards and other sources.
+**391 jobs**, newest first. Updated Sat Dec 5, 1:21 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,327 matching jobs that job sites and feeds listed this week, 1,152 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (79)](#thursday-dec-3-79) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15)
 
@@ -439,7 +441,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | date only | [IT Field Service Technician](https://accuratenetworks.bamboohr.com/careers/56) | Accuratenetworks | Edmonton, Alberta | 73 | 1+ yrs exp; entry level (from the text); location unclear |
 | date only | [Job Title: Jr. Business Analyst](https://jobs.bmwgroup.com/job/Rijswijk-Jr_-Business-Analyst/1463436033/) | Rolls-Royce Motorcars |  | 58 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1915)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1917)
 
 <details><summary>Show</summary>
 
@@ -449,6 +451,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | date only | [Technical Training, Specialist](https://apply.edisoncareers.com/job/Irwindale-Technical-Training%2C-Specialist-CA-91702/1456200800/) | Edison International | Irwindale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Platform Engineer](https://careers.capgemini.com/job/Cincinnati-Platform-Engineer-OH-45201/1463641733/) | Capgemini | Cincinnati, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Information Security Engineer – Atlassian Cloud](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032662EXTERNALENGLOBAL) | Cisco | Richfield, Ohio, United States of Ameri… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 12:39 AM | [Software Engineer, Compute](https://job-boards.greenhouse.io/doordashusa/jobs/8448683) | DoorDash | San Francisco, CA; Seattle, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:28 PM | [Technical Quality Engineer - BESS](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2e0ba67-e6f9-439e-b8a3-0d734568eac2&ccId=19000101_000001&jobId=9201322512854_6&lang=en_US) | C2E0Ba67 E6F9 439E B8A3 0D734… | Houston, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:23 PM | [IT Support Administrator](https://job-boards.greenhouse.io/rocketems/jobs/4535683009) | Rocket EMS | San Jose,CA | 45 | rules: 5+ yrs exp; needs: ITAR |
 | 9:57 PM | [IT Help Desk Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8765d173-d093-4acc-b89b-cd86baa956b2&ccId=19000101_000001&jobId=9207723743902_49&lang=en_US) | 8765D173 D093 4Acc B89B Cd86B… | Hoffman Estates, IL | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -639,6 +642,7 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | date only | [Consulting Systems Engineer](https://mhicareers.com/PrimetalsTechnologies/job/Alpharetta-Consulting-Systems-Engineer-GA-30005/1463629733/) | Primetals Technologies | Alpharetta, GA, United States | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | date only | [AER Systems Integration Engineer, ARS IT](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12454) | UCSF | San Francisco, CA, United States | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Data Scientist](https://niyamit.bamboohr.com/careers/464) | Niyamit | Ashburn, Virginia | 53 | rules: 3+ yrs exp; needs: security clearance |
+| date only | [BTP Applications Developer](https://careers.cintas.com/job/Mason-BTP-Applications-Developer-OH-45040/1455950200/) | Cintas | Mason, OH, United States | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:52 AM | [Data Protection & Privacy Specialist](https://spektrum-group.com/jobs?gh_jid=5057793101) | Spektrum | Norfolk, Virginia | 45 | rules: 6+ yrs exp; needs: Security Clearance |
 | 10:52 AM | [Cybersecurity & Security Accreditation Specialist](https://spektrum-group.com/jobs?gh_jid=5057788101) | Spektrum | Norfolk, Virginia | 45 | rules: 10+ yrs exp; needs: Security Clearance |
 | 10:51 AM (seen) | [Network Engineer 1](https://unisityllc.catsone.com/careers/118468-General/jobs/16879062-Network-Engineer-1/) | Unisityllc |  | 55 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
@@ -843,7 +847,5 @@ Jump to: [Sat 5 (2)](#saturday-dec-5-2) · [Fri 4 (65)](#friday-dec-4-65) · [Th
 | 1:52 PM | [Integration Engineer](https://job-boards.greenhouse.io/kodiaksolutions/jobs/4504051009) | Kodiaksolutions | Remote (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 1:36 PM | [Backend Engineer](https://job-boards.greenhouse.io/sphinxdefense/jobs/5500974008) | Sphinxdefense | Seal Beach, CA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 1:32 PM | [DCGS-MC Cyber Security Analyst (Job 1546)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5309267007) | Dlhcorporation | North Charleston, South Carolina | 45 | rules: 6+ yrs exp; needs: Secret Clearance |
-| 1:25 PM | [Technical Services Specialist](https://jobs.ashbyhq.com/absorblms/e024c198-5889-4705-812b-711e691e9cd3) | Absorblms | Remote US (remote) | 67 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
-| 1:23 PM (seen) | [Oracle BenefitsCore HR Consultant](https://cloudt.catsone.com/careers/910-Careers-Page/jobs/16878731-Oracle-BenefitsCore-HR-Consultant/) | Cloudt |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
