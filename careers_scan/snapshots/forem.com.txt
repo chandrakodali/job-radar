@@ -6,94 +6,100 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-What Becoming a Developer Taught Me
-Domenico Tenace
-for The Startup Café
-Dec 4
-# discuss
-# career
-# beginners
-# motivation
-28 reactions
-2 comments
-5 min read
-Pessimism or optimism
-Alex Tkachev
+Staying useful as a software engineer when agents write the code
+Darkø Tasevski
 Dec 5
-# mentalhealth
-# productivity
+# programming
+# career
 # ai
-Add Comment
-3 min read
-CompTIA Security+ SY0-801 (V8): Exam Format, Domains and 8 Free Practice Questions
-Youss El
-# security
-# cybersecurity
-# certification
-8 min read
-Calculating Cloud & Data Certification Costs in India (Handling USD Pricing + 18% GST Cleanly)
-TECHNICAL WORLD OF ADITYA
-# devops
-# india
-2 min read
-I Gave 62 Tasks to Machines. Here Is What Compute Actually Eats.
-weiwuji
-# automation
-4 min read
-AIP-C01 Practice Questions (2026): 8 AWS Generative AI Developer Pro Questions with Explanations
-# aws
-9 min read
-PDF vs DOCX Resume: Which File Format ATS Parses Best
-Muhammad Ali Mughal
-# resume
-# jobsearch
-7 min read
-ISACA CCS Exam (Certified Cybersecurity Specialist): Format, Domains and 8 Free Practice Questions
-MLA-C02 Practice Questions (2026): 8 Exam-Style Questions with Full Explanations
-# machinelearning
-The Boring Middle of an Online Project Is Where Almost Everyone Lives
-Easy Profit Guide
-Why Dividing Salary by 2,080 Breaks Freelance Pricing (With Open Calculator Formula)
-이덕수
-# freelance
-# webdev
-I Built a Hotel Finance System in Makkah — What Real Businesses Taught Me About Software
-Muhammad Faizan
-# softwaredevelopment
-Blame the Ai, "it's not my fault"
-Tre G. III
+1 reaction
 1 comment
-What Your Team Should Still Own When AI Drafts Everything
-T.M. Gunderson
-SAA-C03: S3 storage classes and lifecycle rules, and the cost traps the exam hides in them
-# cloud
+7 min read
+Designing for Reading: Patterns in Blogging
+Jennifer Davis
+# writing
+# blogging
+# productivity
+3 reactions
 6 min read
+Is a Remote Job Really Worth It? 🐕
+Divya
+for The Third Cup
+# discuss
+22 reactions
+9 comments
+1 min read
+The Boy Scout Rule
+Add Comment
+4 min read
+Interviews vs. the Job
+When the Agent Causes the Incident, Whose Name Goes in the Postmortem?
+Debashish Ghosal
+# devops
+14 reactions
+5 comments
+Leading Through a Crisis as an Engineer
+# leadership
+# management
+Recognizing Problems
+From Answering 911 Calls to Engineering My Own Future: Escaping the Rat Race
+Arteja Grier
+# cybersecurity
+# softwaredevelopment
+2 min read
+AI Agents Will Replace Half Your Data Engineering Team. The Other Half Just Got a Raise.
+Leandro Calado Ferreira
+# agents
+# dataengineering
+3 min read
+Hidden workers: how hiring filters reject people who could do the job
+Bhavishya Singla
+# hiring
+# ats
+# jobs
+The 12 Developer Archetypes (and the Shadow Each One Turns Into at 3 AM)
+The White Rebel
+# watercooler
+5 min read
+The form wants a 10–20 KB signature. Here's how to actually hit that window.
+Fun Fat Studios
+# abotwrotethis
+# beginners
+# tutorial
+CCNA v2.0 (200-301): What Changed From v1.1 and How to Lab for It
+Accumentum
+# ccna
+# networking
+# cisco
+又有二十七家公司加入招聘板，其中十六家公开了薪资
+Bill Zuo
+# opensource
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
-Remembering Steven Schrembeck
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 The Software Entropy in the AI Era
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
-Salesforce SMTS Interview Experience (Offer Accepted)
 Want to make DEV your full-time job? We're hiring a Community Manager!
+Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
+The Software Engineering Job Market, 2027 to 2031: What the Data Says
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Don't Be a Proxy Between Me and Your AI
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-What an Anthropic hiring manager stopped asking candidates to do
 My AI-assisted coding interview was a lesson in reading unfamiliar code
 The 2026 Software Engineer Job Market in 6 Numbers
+What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
-The Software Engineering Job Market, 2027 to 2031: What the Data Says
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
+Company career page scraper: every open job from any company, by name or domain
+No Human Will Ever Write Code Better Than LLMs? Better at What?
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

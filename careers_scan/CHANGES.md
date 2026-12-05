@@ -1,294 +1,193 @@
 # Careers page changes
 
-Checked 2026-12-05 09:51 UTC: 1757 pages, 32 changed, 13 look like new postings.
-
-## [Aspora](https://aspora.com/)
-
-- added: £1 = ₹120.83
-- added: INR 1,20,830 .00
-- added: Remitly gives ₹ 350.00 less
-- added: ₹1,20,830
-- added: + ₹1,20,830.00
-- added: ₹ 1,20,830.00
-- added: ₹ 1,20,480.00
-- added: ₹ 1,20,148.03
-- added: ₹ 1,19,990.00
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 5 Dec 2026, 9:48 AM UK time.
-- removed: £1 = ₹120.77
-- removed: INR 1,20,770 .00
-- removed: Remitly gives ₹ 260.00 less
-- removed: ₹1,20,770
-- removed: + ₹1,20,770.00
-
-## [Embedder](https://embedder.com/company)
-
-- added: What is Embedder?
-- added: Embedder is an autonomous firmware engineer: an AI agent that writes firmware from your datasheets and schematics, then builds, flashes, tests, and fixes it on your board. It runs as a VS Code extensi
-- added: How do I get started?
-- added: Install the Embedder extension from the VS Code Marketplace or Open VSX and open your firmware project. It also runs in Cursor and Windsurf, and a CLI is available for the terminal. The Free plan cost
-- added: Embedded Computing Design names Embedder a Best in Show winner in the Dev Tools, Software & OS category at electronica 2026 → Embedder Launches the Arduino UNO Q Build Challenge with Arduino and Qualc
-- removed: Embedder Launches the Arduino UNO Q Build Challenge with Arduino and Qualcomm → Embedder Joins RISC-V International as a Strategic Member → Embedder Launches Embedder Free, Bringing Hardware-Aware AI 
-
-## [Employment Hero](https://employmenthero.com/jobs/)
-
-- added: Guest Service Agent
-- added: Fitzroy Island Investments Pty Ltd
-- added: Canberra, Australian Capital Territory 2600
-- added: • A$32 – A$45
-- added: Experienced
-- added: Posted 7 hours ago
-- added: Systems & AI Automation Coordinator
-- added: Bayside Plasterboard
-- added: Morningside, Queensland 4170
-- added: • A$72k – A$80k
-- added: Entry Level
-- added: Posted 8 hours ago
-- added: General Labourer – Piling
-- added: Solar Farm Constructions Pty Ltd
-- added: People & HR Coordinator
-- removed: General Practitioner – Casual FIFO Pool
-- removed: Red Lily Health Board (Aboriginal Corporation)
-- removed: West Arnhem Region, Northern Territory 0822
-- removed: Posted 2 hours ago
-- removed: Lifestyle Support Worker
+Checked 2026-12-05 21:34 UTC: 1757 pages, 19 changed, 6 look like new postings.
 
 ## [Forem](https://dev.to/t/career)
 
-- added: Pessimism or optimism
-- added: Alex Tkachev
-- added: Dec 5
-- added: # mentalhealth
-- added: 3 min read
-- added: CompTIA Security+ SY0-801 (V8): Exam Format, Domains and 8 Free Practice Questions
-- added: Youss El
-- added: # cybersecurity
-- added: # certification
-- added: Calculating Cloud & Data Certification Costs in India (Handling USD Pricing + 18% GST Cleanly)
-- added: TECHNICAL WORLD OF ADITYA
-- added: # india
-- added: I Gave 62 Tasks to Machines. Here Is What Compute Actually Eats.
-- added: weiwuji
-- added: # automation
-- removed: Your 400 Bookmarked Articles Are Not a Knowledge Base
-- removed: The psychological trap of the read-later button
-- removed: 𝗝𝗼𝗵𝗻
-- removed: for Necoz
-- removed: Dec 3
-
-## [HENRY](https://www.soyhenry.com/work-with-us)
-
-- added: Instructor Forward Deployed Engineer - M1 (FDE)
+- added: Staying useful as a software engineer when agents write the code
+- added: Darkø Tasevski
+- added: # programming
+- added: 1 reaction
+- added: Designing for Reading: Patterns in Blogging
+- added: Jennifer Davis
+- added: # writing
+- added: # blogging
+- added: 3 reactions
+- added: Is a Remote Job Really Worth It? 🐕
+- added: Divya
+- added: for The Third Cup
+- added: 22 reactions
+- added: 9 comments
+- added: 1 min read
+- removed: What Becoming a Developer Taught Me
+- removed: Domenico Tenace
+- removed: for The Startup Café
+- removed: Dec 4
+- removed: # motivation
 
 ## [Jcode](https://jcode.sh/careers)
 
-- added: iPhone beta · Enterprise · justrust · form-lang · GitHub · Discord
-- added: float-print score over time
-- added: jcode vs Claude Code · Opus 4.8 high thinking
-- added: Confidence when marked done share of todos
-- added: speculative 0.0%
-- added: plausible 2.8%
-- added: validated 22.1%
-- added: verified 75.1%
-- added: Cancelled, by confidence at assignment 30× fewer
-- added: speculative 9.5%
-- added: plausible 2.3%
-- added: validated 0.9%
-- added: verified 0.3%
-- added: 16,434 finished todos from 5,512 jcode sessions
-- added: Jcode's todo tool asks the agent to rate its confidence in each item, both when it is assigned and when it is marked done. Across thousands of real sessions the pattern is clear: confidence is almost 
-- removed: iPhone beta · Pricing · Enterprise · justrust · GitHub · Discord
-- removed: float-print score over time, jcode vs Claude Code, Opus 4.8 high thinking
-- removed: Confidence at assignment vs completion, Terminal-Bench 2.1, Opus 4.8
-- removed: Jcode's todo tool asks the agent to rate its confidence in each task item, both when the item is assigned and when it's marked done. Tracing those scores across our Terminal-Bench runs showed a clear 
-- removed: the full confidence study · every trial transcript
+- added: serverless send proper Claude OAuth billing block in BYOK turns (fixes 429/502 on every turn)
+- added: fork spawned sessions keep the parent's serverless/local runtime
+- added: serverless don't block BYOK turns on unrestorable local saved-account pin
+- added: reload exec'd replacement process inherits env overlay (JCODE_RESUMING was dropped, causing 'No session found' after reload)
+- added: auth hidden_providers setting; expired Cursor login no longer counts as available
+- added: failover auto-switch away from a broken-credential source instead of offering Ctrl+Y
+- added: serverless 429 for upstream rate limits, rotate BYOK vault accounts, skip exhausted/hidden, JCODE_SERVERLESS_VAULT_KEYS
+- added: header show where each credential lives (synced/local only/serverless only)
+- added: test cover Anthropic BYOK HTTP rate limits
+- added: serverless recover upstream client errors wrapped by legacy gateways
+- added: fix pause gateway BYOK limits without retry timing
+- added: fix preserve execution mode across hot reexec paths
+- added: fix pin runtime mode during rebuild and hibernation
+- added: test accept local runtime pin across real PTY reload
+- added: verify model reload recovery and saved-account safety with TLC
 
-## [LightSprint](https://lightsprint.ai/careers)
+## [ownCloud](https://owncloud.com/career/)
 
-- added: Founding Product Marketer
-- removed: Product Marketing
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796475523 uolcn 1796475523 wo@kr 1796475523 
+- added: Please send us your application via e-mail to moc.d 1796475523 uolcn 1796475523 wo@kr 1796475523 ow 1796475523 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796387561 uolcn 1796387561 wo@kr 1796387561 
+- removed: Please send us your application via e-mail to moc.d 1796387561 uolcn 1796387561 wo@kr 1796387561 ow 1796387561 – We will get back to you as soon as possible.
 
-## [Odoo](https://www.odoo.com/jobs)
+## [pyannoteAI](https://www.pyannote.ai/)
 
-- added: Partner Account Executive, Dutch
-- removed: Customer Success Manager, Indirect
-- removed: Sales / Indirect Customer Success
+- added: Precision-3
+- added: Try it now!
+- added: M a k e s e v e r y c o n v e r s a t i o n
+- added: No credit card required
+- added: Choose a sample audio
+- added: Or upload your audio
+- added: Choose file
+- added: MP3, WAV, M4A, MP4, or OGG · Up to 250 MB and 1 hour.
+- added: See when each speaker talks
+- added: Choose a sample or file, then press Run to see speaker turns.
+- removed: Apply now
+- removed: M a k e e v e r y c o n v e r s a t i o n
+- removed: Up to 52% lower transcription error
+- removed: 1B+ open-source downloads
+- removed: 375k+ developers
 
-## [Radical](https://www.radicalaero.com/careers)
+## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: Flight Autonomy Engineer [UK]
-- removed: Flight Meteorologist [UK]
-- removed: Embedded Flight Software Engineer [UK]
+- added: Organic Desi Amla
+- added: Organic Desi Amla quantity
+- added: Organic Potato
+- added: ₹ 75.00
+- added: Organic Potato quantity
+- added: Desi Lauki (Bottle Gourd)
+- added: 600 g
+- added: Desi Lauki (Bottle Gourd) quantity
+- added: Organic Karela/Bitter Gourd
+- added: ₹ 65.00
+- added: Organic Karela/Bitter Gourd quantity
+- added: Organic Big Round Brinjal
+- added: Organic Big Round Brinjal quantity
+- added: Organic Brinjal – Small
+- added: Organic Brinjal - Small quantity
+- removed: Organic Golden Custard Apple (Semi Ripe)
+- removed: Price range: ₹180.00 through ₹340.00
+- removed: Organic Golden Custard Apple (Semi Ripe) quantity
+- removed: Desi Radish / Mooli
+- removed: Price range: ₹45.00 through ₹80.00
 
-## [SafeDep](https://safedep.io/)
+## [Zidisha](https://www.zidisha.org/careers.html)
 
-- added: Download a free sample: ioc.csv, 1,145 indicators
-- added: 2026-12-05
-- added: How a GitHub Account Farm Fakes Developer History
-- added: An automated service builds GitHub repositories in about one minute each, with template code, an auto-merged pull request and a fake co-author. As of 5 December 2026, SafeDep found 688 such repositori
-- removed: Download a free sample: ioc.csv, 1,131 indicators
-- removed: 2026-11-19
-- removed: Malicious npm Package Turns Hermes Agent into a Backdoor
-- removed: The malicious npm package @leadstack/crm-connect installed Hermes Agent on Linux servers, loaded it with keys and instructions from the attacker's server, and connected it to the attacker's Telegram b
-
-## [Standout](https://standout.work/companies/standout)
-
-- added: Open positions ( 6 )
-- added: Content Creator (Paid per Video)
-- added: Contract
-- added: Member of Technical Staff (General Application)
-- added: Sales / Talent Scout (General Application)
-- removed: Open positions ( 4 )
-- removed: $100k – $400k
-- removed: 0.1% - 1% equity
-- removed: San Francisco, exceptional candidates)
-
-## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
-
-- added: Skills
-- added: Woman quits 6-figure job to live on cruise ships and discovers complicated reality 2 months in
-- added: Neil deGrasse Tyson explains why a Queen song by Brian May is one that scientists love
-- added: Struggling to make time for self-care? These 15 micro-habits take 2 minutes or less.
-- added: In 1985, after a pianist canceled, Johnny Carson asked an audience member to play. He was magical.
-- added: Modern Families
-- added: A little girl’s classmate asked who the man picking her up was. Her two-word answer made him emotional for the rest of the day.
-- added: Wholesome
-- added: An abandoned truck in the woods near Portland is covered in the most wholesome graffiti
-- added: Annie Reneau
-- added: You can check out a framed work of art in Iowa City. It goes home with you like a library book.
-- added: Evan Porter
-- added: Mental Health
-- added: Performance expert’s ‘small table’ exercise can save you from fearing other people’s opinions
-- added: Tod Perry
-- removed: Europeans are admitting these 15 everyday American conveniences would be ‘luxuries’ back home
-- removed: Older people agree that no one is ‘prepared’ for these 17 harsh truths about aging
-- removed: Generations
-- removed: Gen Z asked people about the best things Boomers have done and the replies were refreshing
-- removed: An Eastern European asked Americans why they’re so ‘nice and cordial.’ The replies were totally wholesome.
-
-## [Vivo](https://vivo.gupy.io/)
-
-- added: 81 jobs found for 0 filters applied
-- added: Job for Full-time employee: Analista Tributário Sênior | Contencioso
-- added: Job for Full-time employee: Assistente Administrativo - Belém/PA
-- added: Belém - PA
-- added: Job for Full-time employee: Assistente Técnico
-- added: Brasília - DF
-- removed: 93 jobs found for 0 filters applied
-- removed: Job for Full-time employee: ANALISTA GESTAO VENDAS PL
-- removed: Belo Horizonte - MG
-- removed: Job for Full-time employee: ANALISTA GESTAO VENDAS SR
-- removed: Job for Full-time employee: Analista Telecom Júnior - Formato de Trabalho: Híbrido - São Paulo
+- added: 309,723
+- added: $21,495,670
+- added: 464,387
+- added: 30 % raised · $349 to go
+- added: 4 % raised · $23 to go
+- added: Mwinga's maize farm
+- added: Zambia, Zambia
+- added: By Gift Farming
+- added: 2 % raised · $37 to go
+- removed: 309,721
+- removed: $21,495,595
+- removed: 464,377
+- removed: 29 % raised · $353 to go
+- removed: 0 % raised · $38 to go
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-05T09:50:10.508Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-04T21:42:02.178Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-05T21:33:28.986Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-05T09:50:10.508Z"}
+
+## [Aspora](https://aspora.com/) (minor change)
+
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 5 Dec 2026, 9:31 PM UK time.
+- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 5 Dec 2026, 9:48 AM UK time.
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: mssql backup
-- added: rubrik competitors
-- added: azure backup on premise
-- removed: backup and recovery
-- removed: virtual machine backup tools
-- removed: tape backup solution
-
-## [Bramante](https://bramantebio.com/careers/) (minor change)
-
-- added: In-stock orders confirmed before 1 p.m. ET on a business day ship that day.
-- removed: Busy beaver alert: Order by 1 pm for same day shipping on in stock items!
+- added: active directory backup and recovery
+- added: hyper v backup
+- added: veeam vs zerto
+- removed: mssql backup
+- removed: rubrik competitors
+- removed: azure backup on premise
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Advent of Hack Day 5: Take the Challenge →
-- added: Advent of Hack Day 5: Take the Challenge → Latest CVE alert: CVE-2026-144348
-- removed: Advent of Hack Day 4: Take the Challenge →
-- removed: Advent of Hack Day 4: Take the Challenge → Latest CVE alert: CVE-2026-81037
-
-## [comma.ai](https://comma.ai/jobs) (minor change)
-
-- removed: BLACK FRIDAY SALE! $200 OFF COMMA FOUR
+- added: Advent of Hack Day 5: Take the Challenge → Latest CVE alert: CVE-2026-143465
+- removed: Advent of Hack Day 5: Take the Challenge → Latest CVE alert: CVE-2026-144348
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% AKE $0.0₃445 -40.18% LAB $0.0179 -38.69% BEAT $0.0377 -32.22% BTW $3.15 +28.90% M $0.4726 -24.75% WLFI $0.0₂773 -24.44% XMR $265.10 -22.92% SKYAI $0.0221 -22.19% INJ $4.83 -22.00%
-- removed: A7A5 $0.0116 +538.82% REF $0.2486 +353.53% BTW $2.99 +37.51% AKE $0.0₃504 -35.55% RAIN $0.0₂141 -22.76% LAB $0.0238 -22.37% H $0.0₂523 -21.03% HASH $0.0₂650 +20.46% WLFI $0.0₂945 -19.32% BEAT $0.0479 
+- added: REF $0.2486 +353.53% ALGO $0.1324 +39.60% LAB $0.0166 -29.35% STABLE $0.0165 -24.75% BEAT $0.0362 -23.78% WLFI $0.0₂724 -23.48% AKE $0.0₃438 -22.51% MNT $0.2618 -21.50% M $0.4594 -21.29% SIREN $0.0182
+- removed: REF $0.2486 +353.53% AKE $0.0₃445 -40.18% LAB $0.0179 -38.69% BEAT $0.0377 -32.22% BTW $3.15 +28.90% M $0.4726 -24.75% WLFI $0.0₂773 -24.44% XMR $265.10 -22.92% SKYAI $0.0221 -22.19% INJ $4.83 -22.00%
 
-## [dbt Labs](https://www.getdbt.com/about-us/careers) (minor change)
+## [e2e](https://e2e.com/careers) (minor change)
 
-- removed: Deal Desk Analyst
-- removed: CRI - Remote
+- removed: launch week · 30 nov - 4 dec
 
-## [Faraday](https://faradaycompute.com/use-cases/quoting) (minor change)
+## [herdr](https://herdr.dev/careers) (minor change)
 
-- added: For Developers
+- added: Not just looks: 1507 mods add features too →
+- removed: Not just looks: 576 mods add features too →
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,227 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,217 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-
-## [Leadbay](https://leadbay.ai/) (minor change)
-
-- added: The world’s information
-- removed: Find any information
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,240 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,227 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
 ## [loopfour](https://loopfour.ai/careers) (minor change)
 
-- added: Your finance workflows.
-- added: Automated exactly your way.
-- added: Loopfour turns the processes your team runs every month into governed, auditable automation.
-- removed: Deterministic AI agents
-- removed: for finance workflows
-- removed: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and 
+- added: Deterministic AI agents
+- added: for finance workflows
+- added: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and 
+- removed: Your finance workflows.
+- removed: Automated exactly your way.
+- removed: Loopfour turns the processes your team runs every month into governed, auditable automation.
 
-## [Ollie Order](https://ollieorder.com/) (minor change)
+## [SafeDep](https://safedep.io/) (minor change)
 
-- added: Most reviewed craft beverage management software and ERP as of December 5, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 4, 2026
-
-## [Plivo](https://www.plivo.com/jobs/) (minor change)
-
-- added: ~/plivo 23:33:55
-- removed: ~/plivo 11:50:26
+- added: Stop malicious packages before they run
+- added: On developer machines, AI coding agents, code repositories, CI/CD. Everywhere 3rd party code is pulled in.
+- added: Real SafeDep Cloud screen, demo company, real npm malware.
+- added: Real SafeDep Cloud screens, demo company. sjs-biginteger is real npm malware, now removed from npm. Read the analysis
+- removed: Software supply chain security at machine speed
+- removed: Block malicious packages before they run, on developer machines, AI coding agents, code repositories and CI/CD.
 
 ## [Saleor](https://saleor.io/) (minor change)
 
-- added: 497,326
-- removed: 893,790
-
-## [SEO Inc.](https://www.seoinc.com/seo-company/careers/) (minor change)
-
-- added: SEO/PPC Services
-- removed: SEO / PPC
-
-## [Swadesi Way](https://swadesiway.com/explore) (minor change)
-
-- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots)
-- added: Price range: ₹150.00 through ₹420.00
-- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots) quantity
-- removed: Organic Potato
-- removed: ₹ 75.00
-- removed: Organic Potato quantity
-- removed: Organic Mirch/Green Chilli
-- removed: ₹ 20.00
-
-## [Synadia](https://www.synadia.com/careers) (minor change)
-
-- added: Keeping NATS secure with post-quantum cryptography
-- added: Read the post
-- removed: Synadia Agent Fabric is in public preview
-- removed: Request access
+- added: 897,816
+- added: 4 days ago 3.23.51
+- added: 3.23.51 4 days ago
+- removed: 497,326
+- removed: 1,012,520
+- removed: 3 days ago 3.23.51
+- removed: 3.23.51 3 days ago
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 42 subscribed today
-- removed: 37 subscribed today
+- added: 36 subscribed today
+- removed: 42 subscribed today
 
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
+## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 260
-- removed: 247
+- added: 19490 Stars
+- removed: 19488 Stars
 
 ## Pages failing for 3+ checks
 
@@ -322,6 +221,7 @@ Checked 2026-12-05 09:51 UTC: 1757 pages, 32 changed, 13 look like new postings.
 - capgemini.com: no readable text (JavaScript page?)
 - chess.com: failed (HTTP 403)
 - cobbery.com: failed (HTTP 404)
+- datanodelabs.com: failed (HTTP 404)
 - dreamcraft.com: no readable text (JavaScript page?)
 - ekholabs.com: failed (HTTP 404)
 - epam.com: no readable text (JavaScript page?)
@@ -528,7 +428,7 @@ Checked 2026-12-05 09:51 UTC: 1757 pages, 32 changed, 13 look like new postings.
 - pirsch.io: no readable text (JavaScript page?)
 - joinplanbase.com: no readable text (JavaScript page?)
 - plena.health: no readable text (JavaScript page?)
-- plutis.io: failed (HTTP 404)
+- plutis.io: failed (timeout)
 - powerrouter.io: no readable text (JavaScript page?)
 - pragmaticleaders.io: no readable text (JavaScript page?)
 - predictmobile.com: no readable text (JavaScript page?)

@@ -1,11 +1,13 @@
 New Blog: Microsoft agent-framework Compromised Twice on PyPI 18 Nov 2026
 For hands-on security engineering teams
-Software supply chain security at machine speed
-Block malicious packages before they run, on developer machines, AI coding agents, code repositories and CI/CD.
+Stop malicious packages before they run
+On developer machines, AI coding agents, code repositories, CI/CD. Everywhere 3rd party code is pulled in.
 Start Now Talk to a human
 Free to start, no credit card. SOC 2 Type II · ISO 27001 (SafeDep trust center)
+Real SafeDep Cloud screen, demo company, real npm malware.
 Prefer your agent?
 Help me roll out SafeDep. Install the SafeDep skill (npx skills add safedep/skills) and learn what SafeDep can do. Then interview me about our setup: developer machines, code repositories, CI/CD, AI coding agents and the tools we already use to manage them. Propose a rollout plan that fits, then carry it out with me. Ask before each change, and tell me which steps need me.
+Real SafeDep Cloud screens, demo company. sjs-biginteger is real npm malware, now removed from npm. Read the analysis
 Our research, as covered by
 TechCrunch
 The Register

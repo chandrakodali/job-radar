@@ -25,15 +25,16 @@ Organic Malta quantity
 Organic Sweet Lime (Mausambi)
 Price range: ₹70.00 through ₹240.00
 Organic Sweet Lime (Mausambi) quantity
-Organic Golden Custard Apple (Semi Ripe)
-Price range: ₹180.00 through ₹340.00
-Organic Golden Custard Apple (Semi Ripe) quantity
 Organic Kiwi
 Price range: ₹135.00 through ₹300.00
 12 pcs (600-720 gm)
 4 pcs (200-240 gm)
 8 pcs (400-480 gm)
 Organic Kiwi quantity
+Organic Desi Amla
+₹ 45.00
+250 g
+Organic Desi Amla quantity
 Organic Big Apples from Upper Kinnaur (5 pcs/ kg)
 Price range: ₹450.00 through ₹1,230.00
 Organic Big Apples from Upper Kinnaur (5 pcs/ kg) quantity
@@ -45,42 +46,41 @@ Price range: ₹350.00 through ₹800.00
 500 g x 2
 500 g x 5
 Frozen Mango Pulp (100% Pure & Natural) quantity
+Organic Potato
+₹ 75.00
+Organic Potato quantity
 Organic Ginger
-₹ 45.00
 100 g
 Organic Ginger quantity
 Organic Lehsun/Garlic
 ₹ 40.00
 Organic Lehsun/Garlic quantity
-Desi Radish / Mooli
-Price range: ₹45.00 through ₹80.00
-Desi Radish / Mooli quantity
-Organic Cabbage – Green
-₹ 105.00
-Organic Cabbage - Green quantity
-Organic Kumbhkat Lemon
+Desi Lauki (Bottle Gourd)
 ₹ 50.00
-200 g
-Organic Kumbhkat Lemon quantity
-Organic Red Bell Pepper
-₹ 120.00
-250 g
-Organic Red Bell Pepper quantity
-Organic Bok Choy (with little holes & spots)
-Price range: ₹50.00 through ₹90.00
-Organic Bok Choy (with little holes & spots) quantity
+600 g
+Desi Lauki (Bottle Gourd) quantity
+Organic Karela/Bitter Gourd
+₹ 65.00
+Organic Karela/Bitter Gourd quantity
+Organic Big Round Brinjal
+Organic Big Round Brinjal quantity
+Organic Brinjal – Small
+₹ 55.00
+Organic Brinjal - Small quantity
 Organic Celery
 Price range: ₹90.00 through ₹250.00
 750 g
 Organic Celery quantity
-Organic Green Peas – Matar
-Price range: ₹150.00 through ₹280.00
-Organic Green Peas - Matar quantity
 Organic Green Lettuce
 Price range: ₹80.00 through ₹150.00
 Organic Green Lettuce quantity
+Organic Sem Phali
+Price range: ₹40.00 through ₹75.00
+Organic Sem Phali quantity
+Organic Chappan Tinda
+Price range: ₹50.00 through ₹90.00
+Organic Chappan Tinda quantity
 Organic Raw Banana
-₹ 55.00
 Organic Raw Banana quantity
 Newly Added
 Chingrihuli Red Rice
@@ -91,6 +91,7 @@ Price range: ₹145.00 through ₹275.00
 Kalabhat Black Rice quantity
 Kalonji
 Price range: ₹60.00 through ₹115.00
+200 g
 Kalonji quantity
 Cold-Pressed Coconut Oil
 Price range: ₹385.00 through ₹3,650.00

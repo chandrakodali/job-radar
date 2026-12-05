@@ -305,6 +305,31 @@ commit Opt remaining crates into workspace unsafe lints; budget accepts split je
 compaction calibrate char-based token estimate from provider usage
 style rustfmt compaction and message hash tests
 clipboard don't fall back to slow XWayland arboard reads when wl-paste answered; log paste read time
+serverless send proper Claude OAuth billing block in BYOK turns (fixes 429/502 on every turn)
+fork spawned sessions keep the parent's serverless/local runtime
+serverless don't block BYOK turns on unrestorable local saved-account pin
+reload exec'd replacement process inherits env overlay (JCODE_RESUMING was dropped, causing 'No session found' after reload)
+auth hidden_providers setting; expired Cursor login no longer counts as available
+failover auto-switch away from a broken-credential source instead of offering Ctrl+Y
+serverless 429 for upstream rate limits, rotate BYOK vault accounts, skip exhausted/hidden, JCODE_SERVERLESS_VAULT_KEYS
+header show where each credential lives (synced/local only/serverless only)
+test cover Anthropic BYOK HTTP rate limits
+serverless recover upstream client errors wrapped by legacy gateways
+fix pause gateway BYOK limits without retry timing
+fix preserve execution mode across hot reexec paths
+fix pin runtime mode during rebuild and hibernation
+test accept local runtime pin across real PTY reload
+verify model reload recovery and saved-account safety with TLC
+verify check production session policy with Kani and negative controls
+ci enforce session safety proofs and checked counterexamples
+verify model actual local-to-serverless reload and account-pin guard
+test cover BYOK account failover over HTTP
+fix refresh saved Claude accounts before bootstrap
+fix await serverless daemon before serving API bridges
+fix attach session-bound execution workers before turns
+fix route queued cloud turns through serverless
+test exhaust production model ranking and verify version ordering
+fix preserve native turn context through checkpoints
 v1.4.0
 2026-12-02 · 3d ago
 ACP images, faster startup, and reliable recovery
