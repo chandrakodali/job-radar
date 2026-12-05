@@ -12719,7 +12719,7 @@
   "workday:analogdevices|wd1|external": 225,
   "workday:aptiv|wd5|aptiv_careers": 40,
   "workday:astemo|wd102|global_career_site": 368,
-  "workday:borgwarner|wd5|borgwarner_careers": 155,
+  "workday:borgwarner|wd5|borgwarner_careers": 40,
   "workday:brunswick|wd1|search": 80,
   "workday:carrier|wd5|jobs": 80,
   "workday:cat|wd5|caterpillarcareers": 220,
@@ -14603,7 +14603,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3011,
+ "found_cursor": 41,
  "last_digest": "2026-12-04",
  "missed_companies": {},
  "missing_once": {
@@ -21988,7 +21988,7 @@
   "workday:bcidaho|wd5|BCI": "2026-11-20T18:01+00:00",
   "workday:bci|wd10|BCI_Careers": "2026-11-20T18:01+00:00",
   "workday:blueorigin|wd5|blueorigin": "2026-11-20T18:01+00:00",
-  "workday:borgwarner|wd5|BorgWarner_Careers": "2026-11-28T23:55+00:00",
+  "workday:borgwarner|wd5|BorgWarner_Careers": "2026-12-05T05:13+00:00",
   "workday:brambles|wd5|Brambles_Careers": "2026-11-20T18:01+00:00",
   "workday:brunswick|wd1|search": "2026-12-01T12:10+00:00",
   "workday:btisolutions|wd12|External": "2026-11-20T18:01+00:00",
@@ -93456,6 +93456,8 @@
   "workday:borgwarner|wd5|BorgWarner_Careers:R2026-4475": "2026-11-11",
   "workday:borgwarner|wd5|BorgWarner_Careers:R2026-4562": "2026-11-22",
   "workday:borgwarner|wd5|BorgWarner_Careers:R2026-4626": "2026-11-28",
+  "workday:borgwarner|wd5|BorgWarner_Careers:R2026-4724": "2026-12-05",
+  "workday:borgwarner|wd5|BorgWarner_Careers:R2026-4817": "2026-12-05",
   "workday:boseallaboutme|wd503|Bose_Careers:R29179": "2026-11-11",
   "workday:bostondynamics|wd1|Boston_Dynamics:R2655": "2026-11-12",
   "workday:bostondynamics|wd1|Boston_Dynamics:R3013": "2026-11-12",
@@ -96908,7 +96910,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 33,
+ "term_cursor": 43,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,

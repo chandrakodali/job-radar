@@ -1,15 +1,14 @@
 # Auto Radar: latest matches
 
-Watching **15,518 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,573 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Fri Dec 04, 11:57 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Sat Dec 05, 12:13 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (18)
+## Posted in the last 24 hours (17)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
 | 85 | [Staff Model-Based Flight Software Engineer](https://jobs.ashbyhq.com/REGENT/70ae04ff-8c51-4979-a362-0707af34c67c) | REGENT | North Kingstown, Rhode Island, USA (onsite) | Dec 04 | Simulink, Embedded Coder, Polyspace, Stateflow, Model-based design, Auto code generation,… | Aerospace/industrial safety (DO-178C/IEC 61508) | stretch: senior-level title |
-| 80 | [Power Electronics Firmware Engineer](https://uscareers-lennox.icims.com/jobs/58949/power-electronics-firmware-engineer/job) | Lennox International | Carrollton, TX, United States | Dec 04 | Simulink, Model-based design, MATLAB, C, CAN/CAN FD, Embedded software, SWC/RTE design, C… | Motor control, Inverter/power electronics, Microcontrollers… | 2+ yrs |
 | 80 | [Senior Embedded Systems Software Engineer](https://jobs.ashbyhq.com/REGENT/f1e85db0-f0d2-462d-a509-329282a201dd) | REGENT | North Kingstown, Rhode Island, USA (onsite) | Dec 04 | ISO 26262, Functional safety, MATLAB, SIL testing, CAN/CAN FD, Embedded software, C++, Py… | Device drivers/BSP, Motor control, Microcontrollers, RTOS |  |
 | 75 | [Senior Modeling and Control Engineer](https://jobs.ashbyhq.com/REGENT/0810aa0e-5c7e-42da-9196-ebc58ec9d1e6) | REGENT | North Kingstown, Rhode Island, USA (onsite) | Dec 04 | Simulink, MATLAB, Controls/algorithms, Auto code generation, SIL testing, Vehicle dynamic… | Multicore/concurrency |  |
 | 74 | [Systems Engineer, Body Controls](https://jobs.ashbyhq.com/rivianvw.tech/84de7e36-ab15-4931-8524-1b01b36c4188) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Dec 04 | Requirements engineering, ISO 26262, SIL testing, Controls/algorithms, C, C++, Code revie… | – | 2+ yrs |
@@ -27,9 +26,9 @@ Last new match: **Fri Dec 04, 11:57 PM EST**. Score is 0–100 and uses no AI: t
 | 45 | [Solution Architect - Software & Controls](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20287102) | Vertiv | Westerville, OH, United States | Dec 04 | Automotive software | Cybersecurity (ISO 21434), Battery/BMS | 7+ yrs; stretch: senior-level title |
 | 39 | [Staff Software Engineer, Remote Assistance, Autonomy](https://careers.rivian.com/jobs/39253?lang=en-us) | Rivian | Palo Alto, California | Dec 04 | C++ | Planning/localization | 8+ yrs; stretch: senior-level title |
 
-## Found in the last 60 days, posted earlier (2009)
+## Found in the last 60 days, posted earlier (2011)
 
-Showing the 400 best of 2009; the rest are in the full history file.
+Showing the 400 best of 2011; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -174,6 +173,7 @@ Showing the 400 best of 2009; the rest are in the full history file.
 | 80 | [Controls Engineer](https://johndeere.eightfold.ai/careers/job/137484408802) | Johndeere | Urbandale, IA, US (onsite) | Nov 16 | Simulink, MATLAB, C, CAN/CAN FD, Embedded software, C++, Controls/algorithms, Simulation … | – |  |
 | 80 | [ADAS Systems Engineer for Perception](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73611) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Nov 20 | ADAS, Functional safety, ASPICE, Requirements engineering, IBM DOORS/DNG, Embedded softwa… | SOTIF (ISO 21448), Perception/computer vision | 5+ yrs |
 | 80 | [Engineer Embedded Software & Firmware (f/m/div)](https://infineon.eightfold.ai/careers/job/563808972433640) | Infineon | Langen, HE, DE (hybrid) | Nov 27 | ISO 26262, Embedded software, Functional safety, ASPICE, Requirements engineering, C, Sof… | Cybersecurity (ISO 21434), Test automation scripting, Debug… |  |
+| 80 | [Power Electronics Firmware Engineer](https://uscareers-lennox.icims.com/jobs/58949/power-electronics-firmware-engineer/job) | Lennox International | Carrollton, TX, United States | Dec 04 | Simulink, Model-based design, MATLAB, C, CAN/CAN FD, Embedded software, SWC/RTE design, C… | Motor control, Inverter/power electronics, Microcontrollers… | 2+ yrs |
 | 79 | [Software Test Engineer, ADAS](https://job-boards.greenhouse.io/harbingermotors/jobs/5173448007) | Harbinger Motors | Garden Grove, CA | Jun 24 | ADAS, Requirements engineering, CAN/CAN FD, ECU software, Simulink, ISO 26262, Functional… | HIL testing, dSPACE, Automotive Ethernet/SOME-IP, Brakes | 2+ yrs; open 149 days |
 | 79 | [Engineer II, Embedded, Sensors, and Safety Software](https://job-boards.greenhouse.io/outrider/jobs/5288090008) | Outrider | Henderson, CO | Jun 30 | ISO 26262, Functional safety, IBM DOORS/DNG, C, CAN/CAN FD, Embedded software, Requiremen… | Aerospace/industrial safety (DO-178C/IEC 61508), ROS, Perce… | open 149 days |
 | 79 | [Senior Firmware Engineer - Actuation](https://boards.greenhouse.io/apptronik/jobs/6107174004?gh_jid=6107174004) | Apptronik | Austin, TX | Jul 02 | Simulink, Model-based design, ISO 26262, Auto code generation, SIL testing, MISRA C, Func… | – | 5+ yrs; open 149 days |
@@ -432,7 +432,6 @@ Showing the 400 best of 2009; the rest are in the full history file.
 | 74 | [Embedded Software Engineer - Medical Devices](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=12c50d6c-1baa-481b-a7ac-bc6c1aeda42a&ccId=19000101_000001&jobId=9201318773014_57&lang=en_US) | 12C50D6C 1Baa 481B A7Ac Bc6C1… | Carlsbad, CA | Nov 20 | C, Embedded software, C++, Unit testing, Code reviews, Git, Polarion/Jama/codebeamer, Sof… | Aerospace/industrial safety (DO-178C/IEC 61508), Microcontr… | 3+ yrs; E-Verify; no visa sponsorship |
 | 74 | [Senior Software Engineer - Virtualization and SIL Integration Engineer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Software-Engineer---Virtualization-and-SIL-Integration-Engineer_JR-202624421) | General Motors | Milford, Michigan, United States of Ame… (hybrid) | Nov 22 | SIL testing, Simulink, AUTOSAR Classic, MATLAB, C, CAN/CAN FD, ECU software, Embedded sof… | Hardware design (FPGA/PCB/analog), Automotive Ethernet/SOME… | 8+ yrs |
 | 74 | [Software Engineer-Mechatronic SW Platform](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Software-Engineer-Mechatronic-SW-Platform_JR-202624594) | General Motors | Milford, Michigan, United States of Ame… (hybrid) | Nov 23 | AUTOSAR Classic, CAN/CAN FD, Embedded software, Jenkins/CI, Automotive software, Agile/Sc… | BSW/MCAL configuration, Vehicle/bench testing, Java, LIN | 4+ yrs |
-| 74 | [Engineer I (100133)](https://careers.honda.com/us/en/job/AHMAHMUS13517EXTERNALENUS) | Honda | 25145 Anza Dr, Santa Clarita, Californi… | Nov 24 | Simulink, MIL testing, SIL testing, MATLAB, C, CAN/CAN FD, ECU software, Embedded softwar… | – | 1+ yrs; entry-level title |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1158 in the last 60 days)
 
