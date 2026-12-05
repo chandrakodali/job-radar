@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Sat Dec 5, 2:32 PM CST from 15,436 company job boards.
+**75 jobs**, newest first. Updated Sat Dec 5, 3:01 PM CST from 15,481 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 49 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,090 matching jobs that job sites and feeds listed this week, 2,435 (47%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2)
+Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6)
 
 ## Saturday, Dec 5 (1)
 
@@ -119,13 +117,6 @@ Jump to: [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (11)](#friday-dec-4-11) · [Th
 | 4:58 PM (seen) | [Full Stack Engineer](https://app.dover.com/apply/justicedevelopment/546f75ab-582e-42c3-8fe9-c681c5d781e2) | Justicedevelopment | Bellevue, WA (onsite) | 35 | 4+ yrs exp; requires Java |
 | 4:58 PM (seen) | [Full Stack Developer](https://app.dover.com/apply/suncoredigital/9176bb9a-4bc2-4552-a0b1-782527a4042a) | Suncoredigital | Bellevue, WA; Scottsdale, AZ; London, U… (hybrid) | 50 | 2+ yrs exp; requires Java |
 | 11:02 AM | [Asset & Wealth Management-Software Engineering-Associate-Richardson](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189477) | Goldman Sachs | Richardson, TX, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
-
-## Saturday, Nov 28 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://ford.eightfold.ai/careers/job/563568453688435) | Ford | Dearborn, MI, US (onsite) | 50 | 3+ yrs exp; requires Java |
-| 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69059) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 50 | 3+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (121)
 
