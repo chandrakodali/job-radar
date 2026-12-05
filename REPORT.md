@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**228 jobs**, newest first. Updated Fri Dec 4, 6:24 PM CST from 15,481 company job boards and other sources.
+**228 jobs**, newest first. Updated Fri Dec 4, 6:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 93 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,895 matching jobs that job sites and feeds listed this week, 970 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (35)](#friday-dec-4-35) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (23)](#sunday-nov-29-23) · [Sat 28 (1)](#saturday-nov-28-1)
 
@@ -278,6 +280,7 @@ Jump to: [Fri 4 (35)](#friday-dec-4-35) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Executive Assistant , Security Services &Observability](https://www.amazon.jobs/en/jobs/10618490/executive-assistant-security-services-observability) | Amazon Development Center U.S… | Seattle, Washington, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States +1 more | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:11 PM | [Java Application Support Engineer – VPC Operations(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264586-java-application-support-engineer-vpc-operations-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 30 | rules: 5+ yrs exp; needs: Must be a U.S. citizen |
 | 5:59 PM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264076-window-system-administrator-emm-knox-admin-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; needs: Security Clearance |
@@ -676,7 +679,6 @@ Jump to: [Fri 4 (35)](#friday-dec-4-35) · [Thu 3 (46)](#thursday-dec-3-46) · [
 | date only | [Senior Platform Engineer, Network Infrastructure - DGX Cloud](https://nvidia.eightfold.ai/careers/job/893396382110) | Nvidia | Santa Clara, CA, US; IL,US; US; WA,US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 10:19 AM | [Senior Site Reliability Engineer](https://jobs.smartrecruiters.com/AbbVie/3743990017129676-senior-site-reliability-engineer) | AbbVie | Houston, TX, United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:08 AM | [Cloud Platform Engineer – Kubernetes / EKS & DevOps](https://jobs.lever.co/jobgether/ce8b1f9f-3c2e-443f-b0d3-ace933ca3f34) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 10:00 AM | [CI/CD Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917195734) | Mtsi Va | Huntsville, AL, US (onsite) | 55 | rules: needs: security clearance |
 
 </details>
 
