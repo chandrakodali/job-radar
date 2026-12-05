@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-04.
+Updated 2026-12-05.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
 
@@ -8,41 +8,41 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 
 ## By tier
 
-- 1: 21567
-- 2: 108777
-- 3: 305508
-- 4: 94730
-- 5: 32463
-- 9: 92249
+- 1: 21512
+- 2: 108815
+- 3: 305604
+- 4: 94737
+- 5: 32474
+- 9: 92152
 
 ## By category
 
-- unknown: 92249
-- ats: 44294
-- blocked: 2804
-- careers_page_unclear: 284150
-- doc: 1289
-- email: 53833
-- external_board: 7315
-- form: 75222
+- unknown: 92152
+- ats: 44297
+- blocked: 2805
+- careers_page_unclear: 284240
+- doc: 1291
+- email: 53826
+- external_board: 7316
+- form: 75210
 - js_only: 463
-- no_careers_page: 43121
-- no_openings: 21358
-- robots_disallowed: 8370
-- unreachable: 20826
+- no_careers_page: 43124
+- no_openings: 21364
+- robots_disallowed: 8373
+- unreachable: 20833
 
 ## By us
 
-- unknown: 92249
-- non_us: 37250
-- unknown: 292104
-- us: 233691
+- unknown: 92152
+- non_us: 37257
+- unknown: 292148
+- us: 233737
 
 ## By via
 
-- unknown: 92249
-- archive: 44078
-- live: 518967
+- unknown: 92152
+- archive: 44065
+- live: 519077
 
 ## Tier 1 sites
 
@@ -80,7 +80,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
-- & Opportunities in Germany (holzerscientific.com)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
 - & Technical Education (stmaryk12.net)
@@ -109,6 +108,7 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 10-8 Systems (10-8systems.com)
 - 100 NUMBERY.COM (100numbery.com)
 - 100% Free GST Billing Software For Every Businesses (gogstbill.com)
+- 100% Remote Developer (bluecoding.com)
 - 101 Technologies (101tech.us)
 - 1040 Abroad (1040abroad.com)
 - 10bits / Software Development Company Texas (10bits.com)
@@ -121,7 +121,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 123AceTheTest (123acethetest.com)
 - 12nets Inc (12nets.com)
 - 14K Business Solutions (14kbsol.com)
-- 151 Kitchen / Bar (151elmhurst.com)
 - 16th Street Baptist Church (16thstreetbaptist.org)
 - 1800Esupply (1800esupply.com)
 - 1903 Design Studio (1903designstudio.com)
@@ -246,3 +245,4 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 5Group (5groupbd.com)
 - 5xUP Venture Builder (5xup.com)
 - 6/4 Studios (64studiosllc.com)
+- 62px (62px.com)
