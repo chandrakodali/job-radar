@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**393 jobs**, newest first. Updated Sat Dec 5, 6:38 AM CST from 15,481 company job boards and other sources.
+**393 jobs**, newest first. Updated Sat Dec 5, 7:21 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,441 matching jobs that job sites and feeds listed this week, 1,182 (21%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (75)](#wednesday-dec-2-75) · [Tue 1 (72)](#tuesday-dec-1-72) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (28)](#sunday-nov-29-28) · [Sat 28 (15)](#saturday-nov-28-15)
 
@@ -441,12 +443,13 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | date only | [IT Field Service Technician](https://accuratenetworks.bamboohr.com/careers/56) | Accuratenetworks | Edmonton, Alberta | 73 | 1+ yrs exp; entry level (from the text); location unclear |
 | date only | [Job Title: Jr. Business Analyst](https://jobs.bmwgroup.com/job/Rijswijk-Jr_-Business-Analyst/1463436033/) | Rolls-Royce Motorcars |  | 58 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1915)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1916)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:46 PM | [TECHNICAL ILLUSTRATOR - ASSOCIATE](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d3c3ae7-d68f-42ba-8b80-a61728680310&ccId=19000101_000001&jobId=9202063467186_75&lang=en_US) | 6D3C3Ae7 D68F 42Ba 8B80 A6172… | Warner Robins, GA | 75 | rules: entry-level title; needs: security clearance |
 | date only | [Gallery Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42304) | RH | San Diego, CA, United States +3 more | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Technical Training, Specialist](https://apply.edisoncareers.com/job/Irwindale-Technical-Training%2C-Specialist-CA-91702/1456200800/) | Edison International | Irwindale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Platform Engineer](https://careers.capgemini.com/job/Cincinnati-Platform-Engineer-OH-45201/1463641733/) | Capgemini | Cincinnati, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -846,6 +849,5 @@ Jump to: [Sat 5 (6)](#saturday-dec-5-6) · [Fri 4 (64)](#friday-dec-4-64) · [Th
 | 1:56 PM | [High Voltage HIL Test Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75241) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 1:56 PM | [QA Specialist - Data Center](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7172) | Black Box | ABILENE, TX, United States +1 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:52 PM | [Integration Engineer](https://job-boards.greenhouse.io/kodiaksolutions/jobs/4504051009) | Kodiaksolutions | Remote (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
-| 1:36 PM | [Backend Engineer](https://job-boards.greenhouse.io/sphinxdefense/jobs/5500974008) | Sphinxdefense | Seal Beach, CA | 60 | rules: 3+ yrs exp; needs: security clearance |
 
 </details>
