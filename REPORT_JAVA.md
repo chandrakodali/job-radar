@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Fri Dec 4, 5:12 PM CST from 15,481 company job boards.
+**76 jobs**, newest first. Updated Fri Dec 4, 5:58 PM CST from 15,436 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 51 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,974 matching jobs that job sites and feeds listed this week, 2,472 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11) · [Sun 29 (6)](#sunday-nov-29-6) · [Sat 28 (2)](#saturday-nov-28-2)
 
@@ -119,7 +121,7 @@ Jump to: [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [
 | 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://ford.eightfold.ai/careers/job/563568453688435) | Ford | Dearborn, MI, US (onsite) | 50 | 3+ yrs exp; requires Java |
 | 2:38 PM | [Full Stack Software Engineer - Ford Pro](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69059) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 50 | 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (117)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (119)
 
 <details><summary>Show</summary>
 
@@ -127,6 +129,8 @@ Jump to: [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [
 |---|---|---|---|---:|---|
 | 9:19 PM | [Sr Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b279ef4-70b5-43b5-9b1c-ebf799fd2e4c&ccId=19000101_000001&jobId=9201597951108_15&lang=en_US) | 0B279Ef4 70B5 43B5 9B1C Ebf79… | Evans, GA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 8:44 PM | [Oracle ADF Java Developer (REMOTE)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2c3905b-08fe-48ef-9aed-dbdd66765e73&ccId=19000101_000001&jobId=9202087616122_4&lang=en_US) | C2C3905B 08Fe 48Ef 9Aed Dbdd6… |  | 65 | rules: 4+ yrs exp; E-Verify; needs: Must be a US Citizen |
+| 6:04 PM | [Sr. Backend Java Developer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264376-sr-backend-java-developer) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 5:55 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017263941-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:55 PM (seen) | [Software Engineer](https://careers.bitwise.tech/careers/101033-General/jobs/16879169-Software-Engineer/) | Bitwise |  | 10 | rules: 7+ yrs exp; location unclear; requires Java; needs: SCI cleara… |
 | 2:50 PM | [Sr Software Engineer - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302684) | Uber | San Francisco, CA, United States; Sunny… | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 2:45 PM | [ITD Full Stack Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7a280027-c82b-44a3-bec4-29a4d361f2ea&ccId=19000101_000001&jobId=9201266306215_1&lang=en_US) | 7A280027 C82B 44A3 Bec4 29A4D… | Durham, NC | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
