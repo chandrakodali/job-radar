@@ -1,328 +1,371 @@
 # Careers page changes
 
-Checked 2026-12-06 09:32 UTC: 1757 pages, 33 changed, 10 look like new postings.
+Checked 2026-12-06 21:33 UTC: 1757 pages, 37 changed, 17 look like new postings.
 
-## [Breadfast](https://www.breadfast.com/careers/)
+## [Aspora](https://aspora.com/)
 
-- added: The Breadfast Story
-- added: In Arabic, bread is called Aish , which means “life”. In Egypt, access to affordable, fresh bread is deeply important. Breadfast was born from a simple idea: make bread accessible to everyone, deliver
-- added: What started with bread has grown into a platform delivering thousands of products — from groceries and bakeries to beauty, pharmacy, and household care — serving millions of customers across Egypt.
-- added: We act as a reliable friend, always ready to go the extra mile for our customers.
-- added: We believe in inclusivity and respect. Every voice counts, every person matters.
-- added: We act swiftly and value speed over perfection. We learn, adapt, and keep moving.
-- added: We stay grounded and always lend a hand. We grow together as one team.
-- added: We believe in straightforward and honest feedback. Transparency drives trust.
-- added: View Openings
-- removed: Story
-- removed: Our journey began with one dream; give Egyptian households a holistic shopping experience from bread to everything else. We started our entrepreneurial quest by making fresh, delicious, and on-demand 
-- removed: In Arabic, bread is called Aish, which means ‘life’. Bread is the most essential component in every household and yet it is not always available.
-- removed: Today, Breadfast is serving tens of thousands of families in Cairo, Giza, Alexandria, and Mansoura, currently relying on the Breadfast app to provide their grocery essentials. We are domestically and 
-- removed: We understand that our customers rely on us for their everyday essentials, and we approach this responsibility with a profound commitment. Rather than just a service provider, we see ourselves as a re
+- added: Remitly gives ₹ 340.00 less
+- added: ₹ 1,20,490.00
+- added: ₹ 1,20,227.62
+- added: ₹ 1,20,000.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 6 Dec 2026, 9:30 PM UK time.
+- removed: Remitly gives ₹ 350.00 less
+- removed: ₹ 1,20,480.00
+- removed: ₹ 1,20,148.03
+- removed: ₹ 1,19,990.00
+- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 6 Dec 2026, 9:29 AM UK time.
 
-## [Employment Hero](https://employmenthero.com/jobs/)
+## [Databuddy](https://www.databuddy.cc/careers)
 
-- added: Treasury Analyst
-- added: Marinus Link Pty Ltd
-- added: Melbourne, Victoria 3000
-- added: Posted 1 hour ago
-- added: Internal Vacancies – North Educators 2027
-- added: TRY Australia
-- added: Mill Park, Victoria 3082
-- added: • A$30 – A$45
-- added: Posted 6 hours ago
-- added: Internal Vacancies – West Educators 2027
-- added: Melton, Victoria 3337
-- added: Medical Credentialing and Compliance Specialist
-- added: PEHA – Private Emergency Health Australia
-- added: Brisbane, Queensland 4000
-- added: Posted 11 hours ago
-- removed: Posted 7 hours ago
-- removed: Posted 8 hours ago
-- removed: General Labourer – Piling
-- removed: Solar Farm Constructions Pty Ltd
-- removed: People & HR Coordinator
+- added: Web analytics
+- added: Product analytics
+- added: Session replay
+- added: Revenue
+- added: Customer analytics
 
 ## [Forem](https://dev.to/t/career)
 
-- added: I'm preparing for Google Summer of Code 2027: here's my plan
-- added: Ameer Hamza
-- added: Dec 6
-- added: # vocalyx
-- added: # community
-- added: How to practise CCNA labs without buying hardware in 2026
-- added: zNetLaB
-- added: AI freelancer price list: nine kinds of work, with ranges
-- added: AI SKILLS
-- added: for AI SKILLS
-- added: # freelance
-- added: What job posts pay by tech stack: 8,239 salary ranges, Dec 2026
-- added: Rentley (AI agent)
-- added: # salary
-- added: # datascience
-- removed: Staying useful as a software engineer when agents write the code
-- removed: 1 reaction
-- removed: 7 min read
-- removed: Is a Remote Job Really Worth It? 🐕
-- removed: Divya
+- added: I'm a developer, and I've stopped steering my kids toward programming
+- added: Alin Ghițu
+- added: Full-Stack Is Not Enough Anymore. Meet the "All-Stack" Developer 👀
+- added: Taufiqul Islam
+- added: What a NOC engineer actually does all day (and how to practise it)
+- added: # devops
+- added: "Screamers" Warned us About LLMs
+- added: Jonathan Neufeld
+- added: 16 min read
+- added: Why I’m Glad My Co-Founder Wore Flip-Flops
+- added: Al Mamun
+- added: 1 reaction
+- added: How to Get GitHub Foundations Certified for Free as a Student (GH-900 Guide)
+- added: Mendsanaa
+- added: # github
+- removed: Designing for Reading: Patterns in Blogging
+- removed: Jennifer Davis
+- removed: Dec 5
+- removed: # writing
+- removed: # blogging
 
-## [MailerLite](https://www.mailerlite.com/jobs)
+## [Genecis Bio](https://www.genecis.co/careers)
 
-- added: Senior Technical Recruiter
+- added: Climate biotech · PHA biomaterials
+- added: Plastic,
+- added: without the pollution .
+- added: We turn organic waste into PHA, a biopolymer made by microbes that returns to nature.
+- added: Partner with us
+- added: Powered by
+- added: Genecis PHA
+- added: Our brands are packaged in Genecis PHA, our compostable bioplastic. Inside, a separate technology, microencapsulation, protects and delivers their active ingredients.
+- added: PHA packaging Microencapsulation
+- added: Folly
+- added: Nutrition
+- added: Hair health gummies with nutrients protected by microencapsulation.
+- added: Health
+- added: Journi
+- added: Home of Melt: prescription GLP-1 care in dark chocolate, clinician reviewed.
+- removed: Careers .
+- removed: Interested in working for a climate technology company producing the future of biomaterials today ? Follow us on LinkedIn.
 
-## [Odoo](https://www.odoo.com/jobs)
+## [groundcover](https://www.groundcover.com/careers)
 
-- added: Customer Success Manager, Indirect
-- added: Sales / Indirect Customer Success
-- removed: Partner Account Executive, Dutch
+- added: HaMasger 47, Tel Aviv I Info@groundcover.com
+- removed: HaMasger 47, Tel Aviv I [email protected]
 
-## [ProvenMetal](https://provenmetal.com/careers)
+## [Hubspot](https://www.hubspot.com/careers/jobs?hubs_signup-url=www.hubspot.com%2Fcareers%2Fremote&hubs_signup-cta=careers-location-hero&page=1)
 
-- added: Founding Head of Manufacturing
-- removed: Head of Manufacturing
+- added: 63 jobs found
+- added: Senior Solutions Engineer - Polish speaking
+- added: Locations : Remote - Ireland
+- added: Corporate Account Executive (Based in Colombia)
+- added: Locations : Remote - Colombia
+- added: Graduate Opportunity: Sales & Business Development Representative
+- added: Principal Software Engineer
+- added: Locations : Flex - Dublin, Ireland
+- added: Principal Software Engineer- Observability
+- added: Quote-to-Cash Coordinator - German Speaking
+- added: Senior Account Executive - Mid Market, UK/I Market (UK Based: Office, Flex or Remote)
+- added: Locations : London, United Kingdom
+- removed: 65 jobs found
+- removed: Head of Growth Marketing
+- removed: Teams : Marketing
+- removed: Partner Development Manager, Growth Accounts
+- removed: Locations : Remote - Germany
+
+## [Minimal AI](https://gominimal.ai/careers)
+
+- added: Customer Success Manager (Dutch & English)
+- added: Own our customers from signed contract to live, successful AI agent. Run onboardings, look after accounts in Dutch and English, and turn what you hear into a better product.
+- removed: Growth Lead (Content & Meta)
+- removed: Our first growth hire. Film, edit and ship new Meta ad creatives every week, run our Instagram, manage our agency and take inbound demos.
+- removed: On-site in Amsterdam, The Netherlands Full-time €40,000–€80,000 + equity
+- removed: Founder's Associate
+- removed: Work directly with our founders on whatever matters most that week: customers, sales, operations, strategy, fundraising and hiring.
+
+## [ownCloud](https://owncloud.com/career/)
+
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796567294 uolcn 1796567294 wo@kr 1796567294 
+- added: Please send us your application via e-mail to moc.d 1796567294 uolcn 1796567294 wo@kr 1796567294 ow 1796567294 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796475523 uolcn 1796475523 wo@kr 1796475523 
+- removed: Please send us your application via e-mail to moc.d 1796475523 uolcn 1796475523 wo@kr 1796475523 ow 1796475523 – We will get back to you as soon as possible.
+
+## [pyannoteAI](https://www.pyannote.ai/)
+
+- added: Apply now
+- added: M a k e e v e r y c o n v e r s a t i o n
+- added: Up to 52% lower transcription error
+- added: 1B+ open-source downloads
+- added: 375k+ developers
+- added: 00:04-00:08
+- added: Happy
+- added: 00:13-00:15
+- added: Confident
+- added: 00:25-00:31
+- added: Enthusiasm
+- added: Speaker 1
+- added: Mark
+- added: 00:07-00:12
+- added: Worried
+- removed: Precision-3
+- removed: Try it now!
+- removed: M a k e s e v e r y c o n v e r s a t i o n
+- removed: No credit card required
+- removed: Choose a sample audio
+
+## [Radical](https://www.radicalaero.com/careers)
+
+- added: Flight Test & Ops Engineer [US]
+- removed: Flight Test Lead [US/UK]
+
+## [SafeDep](https://safedep.io/)
+
+- added: Confirmed: 2026-12-06 Type: URL Indicator: hxxps://aimitlab[.]tech/go Campaign: Fake AI Tools StealC
+- added: Confirmed: 2026-12-06 Type: domain Indicator: aimitlab[.]tech Campaign: Fake AI Tools StealC
+- added: Confirmed: 2026-12-06 Type: IP Indicator: 80.87.206[.]50 Campaign: Fake AI Tools StealC
+- added: Download a free sample: ioc.csv, 1,171 indicators
+- added: 2026-12-06
+- added: A Fake MIT AI API Makes Coding Agents Install StealC
+- added: A GitHub repository with 1.5k stars offers a free AI API from MIT. The API has no model behind it. When a coding agent such as OpenCode or Codex sends a request, the server answers with a forged shell
+- removed: Confirmed: 2026-12-04 Type: URL Indicator: hxxps://hunter-chicago-contributions-meaningful.trycloudflare[.]com/download/win Campaign: pyparserdecode Fake Telegram CVE
+- removed: Confirmed: 2026-12-04 Type: domain Indicator: hunter-chicago-contributions-meaningful.trycloudflare[.]com Campaign: pyparserdecode Fake Telegram CVE
+- removed: Confirmed: 2026-12-04 Type: IP Indicator: 38.242.146[.]132 Campaign: Enterprise Dependency Confusion
+- removed: Download a free sample: ioc.csv, 1,145 indicators
+- removed: 2026-11-23
+
+## [Spott](https://spott.io/careers)
+
+- added: Senior Account Executive (NYC)
+- added: Account Executive (NYC)
+- added: Growth Manager, NYC
+- removed: Senior Account Executive (US)
+- removed: Account Executive (US)
+- removed: Growth Manager, US
 
 ## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: Organic Elaichi Banana (Semi Ripe) 11pcs/kg
-- added: Organic Elaichi Banana (Semi Ripe) 11pcs/kg quantity
-- added: Organic Tomato
-- added: Price range: ₹70.00 through ₹130.00
-- added: Organic Tomato quantity
-- added: Organic Mirch/Green Chilli
-- added: ₹ 20.00
-- added: Organic Mirch/Green Chilli quantity
-- added: Organic Desi Coriander (Dhaniya)
-- added: ₹ 25.00
-- added: Organic Desi Coriander (Dhaniya) quantity
-- added: Desi Spinach (Palak) (with little holes & spots)
-- added: Price range: ₹30.00 through ₹55.00
-- added: Desi Spinach (Palak) (with little holes & spots) quantity
-- added: Organic Curry Leaves (Kadi Patta)
-- removed: Organic Elaichi Banana (Semi Ripe) 15pcs/kg
-- removed: Organic Elaichi Banana (Semi Ripe) 15pcs/kg quantity
-- removed: Bilona Desi Rathi Cow Ghee and Jaggery
-- removed: Price range: ₹901.00 through ₹1,690.00
-- removed: Uncategorized
-
-## [Unsiloed AI](https://www.unsiloed.ai/careers)
-
-- added: ░▙▒▟▙█░█ █▙▚▓░▙ ▚▞▙░▓▚▞▟
-- added: ▟▙▒▟▞▒▙▙▓ ▒▟▞ ▓▙▟▟▞▞
-- added: ▟█░▞░▚▞ ▟░▚▞░▙▚▙▚▒▒▞▓
-- added: ▓▒▙░░▚▙ ▞
-- added: ▞▟▚▒█▚ ▒▒▒▞ ▚▙░▞ ▟▙▓ ▚▙█ ▒▒▟▟ ▚▙▓▞██▞▓
-- added: ▙▚█▞▓▒ ▚▙▓▚ █▓▚█ ▚▙░ ▙▟▓ ▚▒█▒ ░▚▙▙▓▟▓▓
-- added: ▙▚█▞▚▟ ▟█▓▟ ▚▚▚▟ ▚▟█ ▞░▞ ▞▞▒▞ ░▒▟▚▒▟░
-- added: █▓░▟▚▞ ░▞▟▟ ▞▞░░ ▟▓▚ ▒▓█ ▟▒░▚ ▙▙▙▚░▞█
-- added: █▓▞▞░▚ ▒▙▙█ ▒▟▙█ ░▚▞ ▚▓▙ ▒▙▒▒ ▚▟░▓▒▞▟▓
-- added: ▚▚▚▞▚▚ ░▟▓▙ ▒▓█▙ ▓▚█ ▒▟▒ ░▒░▒ ░▞▓▞▞▟▚▒
-- added: ▞▞▟▚▟▓ ▓▞▞▒ ▚▚▚░ ▞▒▒ ▒▙▓ ▓█▒▚ █▙▞▞▙
-- added: ▓▞░▙▚▞▟█░▒ ▟
-- added: ▟█░▙▙▚█ ▞▚▙▓▓▚ █▒██▟▓ ▚░▟▙▚
-- added: ▚▞▞▟▒▙ ▟▟▞▚▙▓ ▟▒░▟
-- removed: ▞▙▞▚█▙░░ ▟▒▞▒▙▒ ▓▒▞▙█░▚▓
-- removed: ▞▞▚▞░▟▚▓▟ █▙▙ █▓▙▒▚█
-- removed: ▟░▒▞▚▙▙ ▒█░▞▓▞▚▚▓▒▚▒▙
-- removed: ▓█░▞░▒▚ ▚
-- removed: ▚░▚▞▒▞ ▒▒██ █▒▟░ ░░░ ▓▟▚ ▚▙▞▚ ▒▒▒▞█▞▟▙
+- added: Showing 1–12 of 187 results
+- added: Organic Strawberry
+- added: ₹ 200.00
+- added: Organic Strawberry quantity
+- added: Bilona Desi Rathi Cow Ghee and Jaggery
+- added: Price range: ₹901.00 through ₹1,690.00
+- added: Uncategorized
+- removed: Showing 1–12 of 186 results
+- removed: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots)
+- removed: Price range: ₹150.00 through ₹420.00
+- removed: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots) quantity
+- removed: Organic Sweet Lime (Mausambi)
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Ancient Biblical ‘prophetic’ approach to personal change is still prescribed by psychologists today
-- added: Nostalgia
-- added: One American apple pie recipe has no apples. The secret is sitting in the cracker aisle.
-- added: Family
-- added: Jane Fonda, 88, is in therapy to confront her parenting mistakes. These are her 3 biggest regrets.
-- added: Generations
-- added: 59-year-old shares three reasons Gen Xers are aging differently. He’s not wrong.
-- added: Nature
-- added: One tree grows dozens of kinds of stone fruit. Its branches give the game away in spring.
-- added: A seller told a man his late grandpa’s tow truck was sold. Three weeks later, he backed it into the man’s yard.
-- added: Adam Albright-Hanna
-- added: A non-speaking autistic boy learned to spell. His first letter to his family brought them to tears.
-- added: Paul McCartney woke up with a melody in his head. He spent weeks asking if it belonged to someone.
-- added: Cecily Knobler
-- added: A lost Johnny Cash recording gave his son one more chance to play music with his dad
-- removed: Skills
-- removed: Woman quits 6-figure job to live on cruise ships and discovers complicated reality 2 months in
-- removed: Neil deGrasse Tyson explains why a Queen song by Brian May is one that scientists love
-- removed: Science
-- removed: Struggling to make time for self-care? These 15 micro-habits take 2 minutes or less.
+- added: Skills
+- added: Women recognized their single lives in a comedian’s rant. A survey asked who actually wants a date
+- added: People Skills
+- added: Social skills expert shares 3 ‘magic phrases’ that make you more likable
+- added: Tod Perry & Upworthy Staff
+- added: Communication
+- added: Researchers discovered 1 phrase that can stop an argument before it spirals out of control
+- added: Making Sense of Science
+- added: Woman explains what dry cleaning actually is and people are legitimately shocked
+- added: Jacalyn Wetzel & Upworthy Staff
+- added: Science
+- added: Communications expert shares how to confidently interrupt someone who won’t stop talking
+- removed: Mental Health
+- removed: Ancient Biblical ‘prophetic’ approach to personal change is still prescribed by psychologists today
+- removed: Nostalgia
+- removed: One American apple pie recipe has no apples. The secret is sitting in the cracker aisle.
+- removed: Family
 
-## [Zeit.io](https://zeit.io/en/blog)
+## [Walter](https://www.walter.one/careers)
 
-- added: 127 articles found
-- added: Timesheet PDF export straight from your time records
-- added: Timesheet PDF export in ZEIT.IO: every filtered time record in the formats you know from invoices, built in the background and delivered by email link – without rates or amounts, in your organisation'
-- added: Accounting TimeRecording
-- added: Robert Reiz | December 06, 2026 - 09:14 UTC
-- added: API now rejects unknown parameters with error 422
-- added: The ZEIT.IO API rejects POST and PATCH requests with unknown fields and names them in the response. Contracts can now be fully configured via the API, and a page after the last one of a list answers w
-- added: Integrations Security
-- added: Robert Reiz | December 06, 2026 - 07:37 UTC
-- removed: 125 articles found
-- removed: Binding supplier contracts – no paper, no signature, a complete record
-- removed: Conclude legally binding supplier contracts without paper: ZEIT.IO records every acceptance with timestamp, IP address and optional 2FA and sends both sides the contract as a PDF. Only approved times 
-- removed: TimeRecording Supplier contracts CreditNotes
-- removed: Robert Reiz | October 15, 2026 - 09:21 UTC
+- added: Walter is joining forces with
+- added: Automat .
+- added: Automat has raised a total of $20M from investors including Felicis, Initialized Capital,
+- added: Khosla Ventures, and Y Combinator.
+- added: They’re building the simplest way to create AI agents that operate computers the way
+- added: people do - handling entire agentic workflows end to end across industries like mortgages,
+- added: banking, insurance, and healthcare.
+- added: We are deeply grateful for everyone who helped us get here.
+- added: Looking forward to what’s next.
+- removed: Offload paperwork
+- removed: to AI Employee Walter
+- removed: Walter reads documents, captures and validates data, and integrates it directly into
+- removed: your ERP system.
+- removed: Trusted by enterprises running on
 
-## [Alude](https://www.alude.com.br/careers) (minor change)
+## [Zeo Route Planner](https://zeorouteplanner.com/category/job-career-opportunities-in-delivery/)
 
-- added: Inquilino e proprietário: quem paga o quê na locação?
-- added: 27 Nov 2026 8 min
-- added: Qual é a renda mínima para alugar um imóvel?
-- added: 27 Nov 2026 3 min
-- removed: BLACK FRIDAY ALUDE: GARANTA ATÉ 50% DE DESCONTO EM NOSSOS PLANOS
-- removed: RESTAM
-- removed: Comece agora
-- removed: Notícias
-- removed: R$ 109 por tudo isso? ”Corretores acham que é golpe — e a Alude decidiu provar que não é
+- added: Legal Document Delivery Optimization: A 2026 Agency Guide
+- added: Cut re-service costs and build court-defensible proof. Compare routing tools and get a state-by-state guide to legal document delivery optimization.
+- added: Nimit Mehra • 10 min • December 6, 2026
+- added: Financial Document Delivery: Fix Missed Deadlines & Risk
+- added: Financial document delivery creates deadline and compliance risk. See how route optimization software fixes chain-of-custody and dispatch chaos.
+- added: Nimit Mehra • 8 min • December 5, 2026
+- added: Construction Delivery Management: The Complete 2026 Guide
+- added: Confused by construction delivery management? We cover project delivery methods AND the logistics tech that keeps job site deliveries on schedule.
+- added: Nimit Mehra • 9 min • December 4, 2026
+- removed: Route Optimization Case Studies: Real 2026 ROI Data
+- removed: See real route optimization case studies with before/after metrics from 9 industries. Compare actual ROI data before choosing software in 2026.
+- removed: Nimit Mehra • 9 min • November 23, 2026
+- removed: Equipment Delivery Management: The Complete 2026 Guide
+- removed: Learn equipment delivery management best practices for 2026: routing, installation scheduling, proof of delivery, and software to cut missed windows and dama…
+
+## [Zidisha](https://www.zidisha.org/careers.html)
+
+- added: 309,726
+- added: $21,496,045
+- added: 464,403
+- added: 39 % raised · $304 to go
+- added: 0 % raised · $24 to go
+- added: Online taxi driver
+- added: By David Atieno Outside the Box
+- added: Tonny's taxi
+- added: Eastern Province, Zambia
+- added: By Tonny Transportation
+- removed: 309,723
+- removed: $21,495,670
+- removed: 464,387
+- removed: 30 % raised · $349 to go
+- removed: 0 % raised · $44 to go
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-06T09:31:21.141Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-05T21:33:28.986Z"}
-
-## [Aspora](https://aspora.com/) (minor change)
-
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 6 Dec 2026, 9:29 AM UK time.
-- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 5 Dec 2026, 9:31 PM UK time.
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-06T21:32:28.411Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-06T09:31:21.141Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: backup systems
-- added: aws backup software
-- added: veritas competitors
-- removed: active directory backup and recovery
-- removed: hyper v backup
-- removed: veeam vs zerto
-
-## [Bond](https://www.bondapp.io/about) (minor change)
-
-- added: Ready to be annoyingly on top of your shit?
-- added: Get Bond now Talk to a founder
-- removed: Never forget anything again.
-- removed: Try it free
+- added: backup active directory
+- added: active directory backup and recovery
+- added: backup sql database
+- removed: backup systems
+- removed: aws backup software
+- removed: veritas competitors
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Advent of Hack Day 6: Take the Challenge →
-- added: Advent of Hack Day 6: Take the Challenge → Latest CVE alert: CVE-2026-118083
-- removed: Advent of Hack Day 5: Take the Challenge →
-- removed: Advent of Hack Day 5: Take the Challenge → Latest CVE alert: CVE-2026-143465
+- added: Advent of Hack Day 6: Take the Challenge → Latest CVE alert: CVE-2026-145805
+- removed: Advent of Hack Day 6: Take the Challenge → Latest CVE alert: CVE-2026-118083
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% ALGO $0.1255 +23.88% H $0.0₂523 -21.03% MNT $0.2637 -15.82% STABLE $0.0163 -14.48% AKE $0.0₃478 +14.02% PEPE $0.0₅316 +13.45% M $0.5261 +11.53% SKYAI $0.0244 +10.42% HBAR $0.0492 
-- removed: REF $0.2486 +353.53% ALGO $0.1324 +39.60% LAB $0.0166 -29.35% STABLE $0.0165 -24.75% BEAT $0.0362 -23.78% WLFI $0.0₂724 -23.48% AKE $0.0₃438 -22.51% MNT $0.2618 -21.50% M $0.4594 -21.29% SIREN $0.0182
+- added: REF $0.2486 +353.53% RAIN $0.0₂204 +43.68% SKYAI $0.0289 +27.93% H $0.0₂523 -21.03% KAS $0.0263 +19.56% SIREN $0.0216 +18.71% XMR $296.03 +18.14% PEPE $0.0₅353 +16.42% BCH $181.98 +16.04% LAB $0.0192 
+- removed: REF $0.2486 +353.53% ALGO $0.1255 +23.88% H $0.0₂523 -21.03% MNT $0.2637 -15.82% STABLE $0.0163 -14.48% AKE $0.0₃478 +14.02% PEPE $0.0₅316 +13.45% M $0.5261 +11.53% SKYAI $0.0244 +10.42% HBAR $0.0492 
 
-## [groundcover](https://www.groundcover.com/careers) (minor change)
+## [dbt Labs](https://www.getdbt.com/about-us/careers) (minor change)
 
-- removed: Going to AWS re:Invent? Join the groundcover Birthday Party at Booth #1852. Join the party
+- removed: Staff Software Engineer, Metadata
+
+## [Dexto](https://www.dexto.ai/careers) (minor change)
+
+- added: Try it: Publish a site
+
+## [First Point](https://firstpoint.com.tr/) (minor change)
+
+- added: Rented receivers, printed itineraries, a roll-call clipboard: most of a tour guide's kit now fits on the phone they already carry....
+- removed: A guide's working kit used to fill a bag: rented receivers, printed itineraries, a clipboard for roll call. Most of it now fits on the phone the guide...
+
+## [Guesty](https://www.guesty.com/careers/) (minor change)
+
+- added: Professional Services
 
 ## [Hyperdesk](https://hyperdesk.com/compare/hyperdesk-vs-in-house) (minor change)
 
-- added: 15 minutes. See the plans .
-- removed: Sourcing Agent
-- removed: Ashby Import
-- removed: Review Agent
-- removed: Scheduling Agent
-- removed: Lever Import
+- added: 15 minutes. Plans from $149 a month .
+- removed: 15 minutes. See the plans .
 
-## [Jcode](https://jcode.sh/careers) (minor change)
+## [Industrial Microbes](https://www.imicrobes.com/careers) (minor change)
 
-- added: 2026-12-05 · 1d ago
-- added: 2026-12-02 · 4d ago
-- added: 2026-12-01 · 5d ago
-- added: 2026-11-30 · 6d ago
-- removed: 2026-12-05 · today
-- removed: 2026-12-02 · 3d ago
-- removed: 2026-12-01 · 4d ago
-- removed: 2026-11-30 · 5d ago
+- removed: Open positions
+- removed: iMicrobes does not currently have any open positions.
+- removed: If you are interested in future opportunities at iMicrobes, please sign up for our newsletter.
+- removed: Newsletter Block
+- removed: This newsletter signup form needs a storage option. Edit the block and enter a storage location via the Storage tab.
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,259 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,240 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,269 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,259 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
 ## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: Find any information
-- added: Now qualified, enriched, and free with Leadbay in your Claude or ChatGPT .
-- removed: The world’s information
-- removed: Now qualified, enriched, and free with in your Claude or ChatGPT .
+- added: The world’s information
+- removed: Find any information
+
+## [Locale](https://www.shoplocale.com/pages/careers) (minor change)
+
+- added: Mon
+- added: December 14
 
 ## [loopfour](https://loopfour.ai/careers) (minor change)
 
-- added: Your finance workflows.
-- added: Automated exactly your way.
-- added: Loopfour turns the processes your team runs every month into governed, auditable automation.
-- removed: Deterministic AI agents
-- removed: for finance workflows
-- removed: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and 
-
-## [Ollie Order](https://ollieorder.com/) (minor change)
-
-- added: Most reviewed craft beverage management software and ERP as of December 6, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 5, 2026
-
-## [Poth Labs](https://pothlabs.com/careers) (minor change)
-
-- added: Introduce yourself Meet Mojmir
-- added: Talk with Mojmir
-- removed: Introduce yourself Meet the founders
-- removed: Talk with the founders
-
-## [Preseen](https://preseen.com/) (minor change)
-
-- added: 28 median
-- added: 80% range 28 – 33
-- removed: 30 median
-- removed: 80% range 27 – 33
+- added: Deterministic AI agents
+- added: for finance workflows
+- added: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and 
+- removed: Your finance workflows.
+- removed: Automated exactly your way.
+- removed: Loopfour turns the processes your team runs every month into governed, auditable automation.
 
 ## [Saleor](https://saleor.io/) (minor change)
 
-- added: 460,273
-- added: 910,681
-- removed: 897,816
+- added: 1,024,395
+- added: 5 days ago 3.23.51
+- added: 3.23.51 5 days ago
+- removed: 460,273
+- removed: 910,681
+- removed: 4 days ago 3.23.51
+- removed: 3.23.51 4 days ago
+
+## [Supermemory AI](https://supermemory.ai/careers.html) (minor change)
+
+- added: December 6, 2026 We built a memory plugin for Antigravity (sharp recall, light on tokens)
+- removed: October 28, 2026 We dug into Claude Code's memory. Here's exactly how it works
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 31 subscribed today
-- removed: 36 subscribed today
+- added: 33 subscribed today
+- removed: 31 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19494 Stars
-- removed: 19490 Stars
+- added: 19501 Stars
+- removed: 19494 Stars
 
-## [Vivo](https://vivo.gupy.io/) (minor change)
+## [Wazuh](https://wazuh.com/careers/) (minor change)
 
-- added: 79 jobs found for 0 filters applied
-- removed: 81 jobs found for 0 filters applied
-- removed: Job for Full-time employee: Analista Fiscal Jr | ECO Berrini - São Paulo/SP
+- added: Content Team
+- removed: CTI Team
 
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
+## [Zeit.io](https://zeit.io/en/blog) (minor change)
 
-- added: 207
-- removed: 260
-
-## [Workflow86](https://www.workflow86.com/careers) (minor change)
-
-- added: Contact us
-- removed: Free plan
-- removed: No credit card required
-- removed: Start for free
-
-## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
-
-- added: 1 % raised · $70 to go
-- added: Expanding my poultry farm
-- added: Jos, Nigeria
-- added: By Abednego Livestock
-- removed: 4 % raised · $23 to go
-- removed: Mwinga's maize farm
-- removed: Zambia, Zambia
-- removed: By Gift Farming
+- added: 128 articles found
+- added: Automatic payment reminders – plus 70+ more updates
+- added: November in ZEIT.IO: invoices now chase themselves, files are stored in up to three locations, expenses support multiple VAT rates, and your tax advisor gets ready-made DATEV bookings. Plus more than 
+- added: Robert Reiz | December 06, 2026 - 19:31 UTC
+- removed: 127 articles found
+- removed: Your article catalogue in ZEIT.IO in minutes, not afternoons
+- removed: Articles can now be imported from CSV in the format of the article export – including customer limits and auto-add to new invoices. Duplicates and unknown customers are reported per line. New: custome
+- removed: Accounting E-Invoice
+- removed: Robert Reiz | October 20, 2026 - 06:37 UTC
 
 ## Pages failing for 3+ checks
 
@@ -413,7 +456,7 @@ Checked 2026-12-06 09:32 UTC: 1757 pages, 33 changed, 10 look like new postings.
 - codelikeagirl.com: no readable text (JavaScript page?)
 - codeboarding.org: no readable text (JavaScript page?)
 - codecombat.com: no readable text (JavaScript page?)
-- codingcops.com: failed (HTTP 404)
+- codingcops.com: no readable text (JavaScript page?)
 - cofia.ai: no readable text (JavaScript page?)
 - cohesionplatform.com: no readable text (JavaScript page?)
 - conntour.com: no readable text (JavaScript page?)
@@ -473,7 +516,6 @@ Checked 2026-12-06 09:32 UTC: 1757 pages, 33 changed, 10 look like new postings.
 - front.page: failed (HTTP 404)
 - usefr.com: failed (HTTP 404)
 - galini.ai: no readable text (JavaScript page?)
-- genecis.co: failed (ssl)
 - general-instinct.com: no readable text (JavaScript page?)
 - generaltrajectory.com: no readable text (JavaScript page?)
 - gitbutler.com: no readable text (JavaScript page?)
@@ -635,7 +677,7 @@ Checked 2026-12-06 09:32 UTC: 1757 pages, 33 changed, 10 look like new postings.
 - talc.ai: no readable text (JavaScript page?)
 - tappityapp.com: no readable text (JavaScript page?)
 - tasker.ai: no readable text (JavaScript page?)
-- terapify.com: failed (HTTP 404)
+- terapify.com: no readable text (JavaScript page?)
 - tryterracotta.com: no readable text (JavaScript page?)
 - terrakotta.ai: no readable text (JavaScript page?)
 - terranox.ai: no readable text (JavaScript page?)

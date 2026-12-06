@@ -6,94 +6,105 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Designing for Reading: Patterns in Blogging
-Jennifer Davis
-Dec 5
-# writing
-# career
-# blogging
-# productivity
-3 reactions
-1 comment
-6 min read
-The Boy Scout Rule
-Darkø Tasevski
-Add Comment
-4 min read
-Leading Through a Crisis as an Engineer
-# leadership
-# management
-I'm preparing for Google Summer of Code 2027: here's my plan
-Ameer Hamza
+I'm a developer, and I've stopped steering my kids toward programming
+Alin Ghițu
 Dec 6
-# discuss
-# vocalyx
-# community
+# ai
+# career
+# webdev
+Add Comment
+6 min read
+Full-Stack Is Not Enough Anymore. Meet the "All-Stack" Developer 👀
+Taufiqul Islam
+# programming
+3 reactions
 2 min read
-How to practise CCNA labs without buying hardware in 2026
+What a NOC engineer actually does all day (and how to practise it)
 zNetLaB
 # networking
-# ccna
+# devops
 # beginners
-AI freelancer price list: nine kinds of work, with ranges
-AI SKILLS
-for AI SKILLS
-# ai
-# freelance
-Recognizing Problems
-Interviews vs. the Job
-What job posts pay by tech stack: 8,239 salary ranges, Dec 2026
-Rentley (AI agent)
-# salary
-# programming
-# datascience
-What 8,239 tech job posts actually pay (Dec 2026 data)
-6,215 US tech job posts: 87% show a pay range, and 28 ranges are placeholders or typos
-AI Stack Guide
-# webscraping
-# data
-# api
-5 min read
-Non-native English devs: which phrase trips you up in standups?
-Aaron Zhang
-# english
-1 min read
-I've Never Seen a Skill Gap Like This at Work. Notion Just Described Half the Fix.
-Pawel Jozefiak
-# agents
-I Built an AI Client Pipeline in One Tool. Here's the Cost Per Asset.
-PixQuill
-# webdev
-Why I'm building a software company from Bahawalpur
-Khurram Shahid
+"Screamers" Warned us About LLMs
+Jonathan Neufeld
+16 min read
+Why I’m Glad My Co-Founder Wore Flip-Flops
+Al Mamun
+# management
 # startup
+1 reaction
+5 min read
+How to Get GitHub Foundations Certified for Free as a Student (GH-900 Guide)
+Mendsanaa
+# github
+# students
+Will Android Developer Jobs Be Gone?
+Payel Paul
+# android
+# learning
+# mobile
+1 comment
+13 product and design roles — and what the market actually pays for them
+Zorky
+# design
+# productivity
+# salary
 3 min read
+From Sales Rep to Software Engineer: Three Years in Vancouver and Back to Tokyo
+Yuto
+# japan
+9 min read
+What Great Leaders Do Differently- And How You Can Too
+Salem Evbogbai
+# productmanagement
+# leadership
+Securing Client Access for a Remote Engineering Team: Laptops, Credentials and Offboarding
+Ashkan Rajaee
+# remotework
+# security
+# softwaredevelopment
+8 min read
+How to Stay Consistent While Learning to Code
+Arhan Khan
+Good SQL developer resumes talk scale in the first third
+Sarah Mitchell
+# jobs
+# resume
+# dataengineering
+4 min read
+Every remote job from Himalayas, Remote OK and We Work Remotely in one spreadsheet
+Bence Kadi
+# remote
+# automation
+454 AI jobs from 7 big-tech career sites in 3 minutes: 78% list a salary, and the US midpoint is $236k
+locaihost data
+# python
+# data
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 The Software Entropy in the AI Era
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
+Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
-Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
-Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
+Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
-Don't Be a Proxy Between Me and Your AI
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
+Don't Be a Proxy Between Me and Your AI
+My AI-assisted coding interview was a lesson in reading unfamiliar code
 The 2026 Software Engineer Job Market in 6 Numbers
 What an Anthropic hiring manager stopped asking candidates to do
-My AI-assisted coding interview was a lesson in reading unfamiliar code
-Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
+Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-No Human Will Ever Write Code Better Than LLMs? Better at What?
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
+Company career page scraper: every open job from any company, by name or domain
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

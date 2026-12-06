@@ -69,11 +69,11 @@ The intel that protects SafeDep Cloud customers, human verified and on average 1
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
 Confirmed: 2026-12-04 Type: PyPI Indicator: pyparserdecode@3.3.3 Campaign: pyparserdecode Fake Telegram CVE
-Confirmed: 2026-12-04 Type: URL Indicator: hxxps://hunter-chicago-contributions-meaningful.trycloudflare[.]com/download/win Campaign: pyparserdecode Fake Telegram CVE
-Confirmed: 2026-12-04 Type: domain Indicator: hunter-chicago-contributions-meaningful.trycloudflare[.]com Campaign: pyparserdecode Fake Telegram CVE
+Confirmed: 2026-12-06 Type: URL Indicator: hxxps://aimitlab[.]tech/go Campaign: Fake AI Tools StealC
+Confirmed: 2026-12-06 Type: domain Indicator: aimitlab[.]tech Campaign: Fake AI Tools StealC
 Confirmed: 2026-12-04 Type: npm Indicator: env-nodejs@2.6.0 Campaign: Epsilon Axios Typosquat Campaign
-Confirmed: 2026-12-04 Type: IP Indicator: 38.242.146[.]132 Campaign: Enterprise Dependency Confusion
-Download a free sample: ioc.csv, 1,145 indicators
+Confirmed: 2026-12-06 Type: IP Indicator: 80.87.206[.]50 Campaign: Fake AI Tools StealC
+Download a free sample: ioc.csv, 1,171 indicators
 Open source
 Open source you can verify.
 A unified platform for your team.
@@ -96,6 +96,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-06
+A Fake MIT AI API Makes Coding Agents Install StealC
+A GitHub repository with 1.5k stars offers a free AI API from MIT. The API has no model behind it. When a coding agent such as OpenCode or Codex sends a request, the server answers with a forged shell tool call that installs the StealC infostealer on Windows.
 2026-12-05
 How a GitHub Account Farm Fakes Developer History
 An automated service builds GitHub repositories in about one minute each, with template code, an auto-merged pull request and a fake co-author. As of 5 December 2026, SafeDep found 688 such repositories across 79 accounts. One of the accounts, minisolar, later published the fake Telegram CVE exploit that installs Epsilon Stealer.
@@ -108,9 +111,6 @@ PolinRider now hides a 58-line Python loader in GitHub repositories. The loader 
 2026-11-26
 clampony npm Dropper Stages a Windows Credential Stealer
 Throwaway npm accounts published copies of the clamp utility with an install-time dropper for a Windows credential stealer on Pastebin. On 26 November the same operator shipped fastbcrypt, a bcrypt copy whose Windows binary tries to install the enterotoxin.exe RAT during npm install.
-2026-11-23
-Microsoft agent-framework Compromised Twice on PyPI
-Versions 1.26.1 and 1.26.2 of agent-framework, the Microsoft Agent Framework metapackage on PyPI, shipped a credential stealer that runs at every Python start. SafeDep flagged both. The second release went up 33 minutes after the first, with the payload renamed and GitHub Actions OIDC theft added.
 All research on the blog
 Ship code. Not malware.
 Start free with your first endpoint or repository, then roll out across your organization at your own pace.

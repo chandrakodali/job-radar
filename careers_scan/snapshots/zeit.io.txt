@@ -3,7 +3,11 @@ Index
 Blog - Latest articles on time tracking & e-invoices
 Discover exciting articles and current updates on time tracking, e-invoicing, controlling, and HR. Dive into our blog!
 Subscribe to new articles in your feed reader: RSS feed , Atom feed or JSON Feed .
-127 articles found
+128 articles found
+Automatic payment reminders – plus 70+ more updates
+November in ZEIT.IO: invoices now chase themselves, files are stored in up to three locations, expenses support multiple VAT rates, and your tax advisor gets ready-made DATEV bookings. Plus more than 70 other updates.
+Newsletter
+Robert Reiz | December 06, 2026 - 19:31 UTC
 Timesheet PDF export straight from your time records
 Timesheet PDF export in ZEIT.IO: every filtered time record in the formats you know from invoices, built in the background and delivered by email link – without rates or amounts, in your organisation's language.
 Accounting TimeRecording
@@ -73,7 +77,6 @@ Accounting EN16931 XRechnung ZUGFeRD
 Robert Reiz | November 08, 2026 - 11:09 UTC
 One credit note a month instead of ten – plus 70+ more updates
 October in ZEIT.IO: suppliers can get just one credit note per project and month, motor vehicle experts invoice CombiPlus damage cases, and articles, API keys and supplier contracts have gained a lot.
-Newsletter
 Robert Reiz | November 03, 2026 - 08:31 UTC
 One credit note a month instead of ten
 New in ZEIT.IO: one credit note per supplier, project and month instead of one per timesheet. A closing day closes the month, open time and expenses are submitted automatically, with an email reminder beforehand.
@@ -94,7 +97,3 @@ Export a whole year of time records – without the error page
 Exports of more than 300 time records are now built in the background, and ZEIT.IO emails you a download link. No attachment for privacy reasons: the link works only for you, only signed in to ZEIT.IO.
 DataPrivacy TimeRecording
 Robert Reiz | October 20, 2026 - 06:53 UTC
-Your article catalogue in ZEIT.IO in minutes, not afternoons
-Articles can now be imported from CSV in the format of the article export – including customer limits and auto-add to new invoices. Duplicates and unknown customers are reported per line. New: customer filter and API POST /api/v1/org/product_items.
-Accounting E-Invoice
-Robert Reiz | October 20, 2026 - 06:37 UTC

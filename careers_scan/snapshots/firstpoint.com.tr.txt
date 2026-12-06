@@ -1,3 +1,11 @@
+First Point - The company behind Your Next Tours
+We build mobile apps that people love to use
+Explore Our Work Say Hello
+Apps shipped
+Focus areas
+Platforms
+iOS + Android
+Scroll
 Mobile Apps
 AI Utilization
 Your Next Tours
@@ -65,7 +73,7 @@ Bitcoin is the hardest case of the quantum problem: old exposed keys, big signat
 Read Article
 Oct 11
 The Tour Guide's Next Toolkit Is the Phone They Already Carry
-A guide's working kit used to fill a bag: rented receivers, printed itineraries, a clipboard for roll call. Most of it now fits on the phone the guide...
+Rented receivers, printed itineraries, a roll-call clipboard: most of a tour guide's kit now fits on the phone they already carry....
 Why Your Messages Went Post-Quantum Before Your Certificates Did
 Your messages got quantum-safe encryption years ago, your certificates did not. Why key exchange came first, and how signatures are catching up....
 Oct 4
@@ -78,14 +86,6 @@ Careers
 Join Our Team
 No open roles right now, but if you're excited about what we're building, drop us a line.
 careers@firstpoint.com.tr
-First Point - The company behind Your Next Tours
-We build mobile apps that people love to use
-Explore Our Work Say Hello
-Apps shipped
-Focus areas
-Platforms
-iOS + Android
-Scroll
 Contact
 Let's Talk
 Want to collaborate or just say hi? We'd love to hear from you.

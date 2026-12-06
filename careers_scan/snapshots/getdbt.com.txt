@@ -73,7 +73,6 @@ Ontario, Canada
 Senior Engineering Manager, dbt Engine
 Senior Staff Software Engineer
 Oakland, California, United States
-Staff Software Engineer, Metadata
 Senior Software Development Engineer in Test, Database Automation
 Technical Program Manager, Security
 Senior Software Engineer, Orchestration

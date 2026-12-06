@@ -1,4 +1,9 @@
 Features
+Web analytics
+Product analytics
+Session replay
+Revenue
+Customer analytics
 Uptime monitoring
 Error tracking
 Web Vitals
