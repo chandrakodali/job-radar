@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**381 jobs**, newest first. Updated Sun Dec 6, 12:07 AM CST from 15,481 company job boards and other sources.
+**381 jobs**, newest first. Updated Sun Dec 6, 12:51 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,722 matching jobs that job sites and feeds listed this week, 1,209 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (27)](#sunday-nov-29-27)
 
@@ -424,12 +426,13 @@ Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Topanga](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828401) | Macy's | Canoga Park, CA, United States | 75 | entry-level title |
 | 3:12 AM | [Online Chat Support Specialist](https://jobs.workable.com/view/sdhNHUKu8HVeKyNBnZWFEj/hybrid-online-chat-support-specialist-in-washington-at-dln-consulting-group) | DLN Consulting Group | Washington, District of Columbia (hybrid) | 75 | entry level (from the text); staffing/consulting firm: verify it's re… |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1914)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1915)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:00 AM | [Business Systems Specialist](https://jobs.dayforcehcm.com/en-US/mustang/CANDIDATEPORTAL/jobs/7767) | Mustang | Houston, TX, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:25 PM | [Website Developer](https://viderity.recruitee.com/o/website-developer) | Viderity | Remote, District of Columbia, United St… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:23 PM | [Quality Assurance Specialist (BXG)](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28099) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States; Orlando, … (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:59 PM | [Docker Support Engineer](https://jobs.lever.co/servicerocket/8e7af1b8-2e0c-412a-b08e-02049a88faf6) | Servicerocket | Remote (US), United States (remote) | 57 | rules: 3+ yrs exp; needs: security clearance |
@@ -829,6 +832,5 @@ Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [
 | 2:17 PM | [Software Development Engineer (L3)](https://twilio.eightfold.ai/careers/job/1099557524005) | Twilio | CO (remote) | 42 | rules: 5+ yrs exp; location unclear; E-Verify; asks for 5+ years of e… |
 | 2:14 PM | [Building Technology Systems - Intermediate Consultant](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100612) | WSP | New York, NY, United States | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | 2:08 PM | [Advanced Robotics Systems Service Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=270cde4b-cc14-4dc5-9a7c-227061a80e8c&ccId=19000101_000001&jobId=9201254591231_146&lang=en_US) | 270Cde4B Cc14 4Dc5 9A7C 22706… | Mission, KS; Kansas City, MO | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
-| 2:07 PM | [Cyber Security Analyst (Mid Level)](https://mtsi-va.eightfold.ai/careers/job/1133917261538) | Mtsi Va | San Diego, CA, US (onsite) | 65 | rules: 3+ yrs exp; needs: Security Clearance |
 
 </details>
