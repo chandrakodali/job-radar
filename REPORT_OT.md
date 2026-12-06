@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**16 jobs**, newest first. Updated Sun Dec 6, 4:44 PM CST from 15,868 company job boards and other sources.
+**15 jobs**, newest first. Updated Sun Dec 6, 4:59 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (2)](#sunday-nov-29-2)
+Coverage check: of 1,520 matching jobs that job sites and feeds listed this week, 439 (28%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (4)](#monday-nov-30-4) · [Sun 29 (1)](#sunday-nov-29-1)
 
 ## Friday, Dec 4 (2)
 
@@ -40,12 +42,11 @@ Jump to: [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4) · [Tue 
 | 11:00 PM | [Shelf - SCADA Technician](https://field-english-danos.icims.com/jobs/7449/shelf---scada-technician/job) | Danos, LLC | Houma, LA, United States; Lafayette, LA… | 60 | 3+ yrs exp |
 | 12:00 AM | [Automation Engineer](https://jobs.dayforcehcm.com/en-US/amphenol/AMPHENOLCITCAREERS/jobs/11455) | Amphenol | St. Augustine, FL, US | 50 | OT network work in the text |
 
-## Sunday, Nov 29 (2)
+## Sunday, Nov 29 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:47 PM | [Senior Consultant - ICS/OT Cybersecurity](https://job-boards.greenhouse.io/dragos/jobs/5490136008) | Dragos | United States | 60 | 4+ yrs exp; senior title |
-| 4:56 PM (seen) | [Operational Technology Implementation Specialist](https://jerseypost.pinpointhq.com/en/postings/429f6dab-e9e0-40ab-b20d-6a75cc9f4bb9) | Jerseypost | St Saviour, Jersey (onsite) | 50 | location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
 
