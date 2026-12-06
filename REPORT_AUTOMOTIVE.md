@@ -1,19 +1,18 @@
 # Auto Radar: latest matches
 
-Watching **15,518 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,573 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Sat Dec 05, 10:21 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (2)
+## Posted in the last 24 hours (1)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
 | 71 | [Senior Avionics Engineer](https://jobs.ashbyhq.com/REGENT/304978bb-65d9-4081-ac24-9bfb475ed1f7) | REGENT | North Kingstown, Rhode Island, USA | Dec 05 | Functional safety, Requirements engineering, CAN/CAN FD, Simulink, Requirements-based tes… | Aerospace/industrial safety (DO-178C/IEC 61508) |  |
-| 68 | [Flight Control Test Engineer](https://jobs.ashbyhq.com/REGENT/34a988f5-022b-4d24-8417-64d32e781676) | REGENT | North Kingstown, Rhode Island, USA (onsite) | Dec 05 | Controls/algorithms, Requirements-based testing, Jenkins/CI, Code reviews, Git, Python, A… | Test automation scripting |  |
 
-## Found in the last 60 days, posted earlier (2031)
+## Found in the last 60 days, posted earlier (2032)
 
-Showing the 400 best of 2031; the rest are in the full history file.
+Showing the 400 best of 2032; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -138,7 +137,7 @@ Showing the 400 best of 2031; the rest are in the full history file.
 | 81 | [Senior Flight Control Engineer](https://jobs.ashbyhq.com/REGENT/3bd3668c-94df-46c3-9b85-20203cde3f4b) | REGENT | North Kingstown, Rhode Island, USA (onsite) | Dec 05 | Simulink, EPS/steering, MATLAB, Steer-by-wire, Controls/algorithms, Simulation and modeli… | – |  |
 | 80 | [GEO Semiconductor Embedded Systems Software Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/15297660-GEO-Semiconductor--Embedded-Systems-Software-Engineer/) | Beyondsof |  | Nov 14 | AUTOSAR Classic, Functional safety, C, Embedded software, Python | RTOS | 5+ yrs; location unclear |
 | 80 | [Sr. Systems Engineer - Powertrain Control Systems Engineering](https://allisontransmission.wd1.myworkdayjobs.com/ATI-External/job/Indianapolis-IN/Sr-Systems-Engineer---Powertrain-Control-Systems-Engineering_R007908) | Allison Transmission | Indianapolis, IN | Aug 25 | Simulink, MIL testing, SIL testing, Model-based design, MATLAB, C, CAN/CAN FD, Embedded s… | HIL testing, Powertrain/engine/transmission, Inverter/power… | 5+ yrs; open 102 days |
-| 80 | [Sr. Vehicle Systems Engineer, Network Interface](https://jobs.ashbyhq.com/rivianvw.tech/5078f8e9-fac3-4bfe-8e64-43d2e72e0a36) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Aug 28 | Functional safety, Requirements engineering, C, Embedded software, C++, ECU software, Jen… | Vector CANoe/CANalyzer, Vehicle/bench testing | 3+ yrs; open 99 days |
+| 80 | [Sr. Vehicle Systems Engineer, Network Interface](https://jobs.ashbyhq.com/rivianvw.tech/5078f8e9-fac3-4bfe-8e64-43d2e72e0a36) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Aug 28 | Functional safety, Requirements engineering, C, Embedded software, C++, ECU software, Jen… | Vector CANoe/CANalyzer, Vehicle/bench testing | 3+ yrs; open 100 days |
 | 80 | [Senior Systems Engineer – GNC & Flight Controls](https://jobs.lever.co/pivotal/1dbecb4c-a952-498b-a629-43596ecf7b8f) | Pivotal Software | Palo Alto, CA (onsite) | Sep 18 | Simulink, Model-based design, ISO 26262, SIL testing, Functional safety, ASPICE, MATLAB, … | HIL testing, SOTIF (ISO 21448), Aerospace/industrial safety… | 5+ yrs; open 78 days |
 | 80 | [Staff Modeling & Controls Engineer](https://jobs.ashbyhq.com/formenergy/b8770d15-747a-4e88-ac24-85cd438e7ef5) | Formenergy | Berkeley, CA (onsite) | Sep 26 | Simulink, Stateflow, Embedded Coder, Model-based design, MATLAB, Controls/algorithms, Git… | – | 5+ yrs; stretch: senior-level title; open 70 days |
 | 80 | [Sr. Body Controls Engineer - Mechanism](https://jobs.ashbyhq.com/rivianvw.tech/165f6650-8303-4bb4-b671-978782b3374a) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Oct 01 | Functional safety, ISO 26262, SIL testing, Requirements engineering, C, CAN/CAN FD, C++, … | Vector CANoe/CANalyzer, Calibration (XCP/INCA/CANape), LIN | 5+ yrs; open 65 days |
@@ -200,7 +199,7 @@ Showing the 400 best of 2031; the rest are in the full history file.
 | 78 | [Test Automation Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5168796007) | ALTEN Technology USA | North Reading, Massachusetts | Jun 18 | Embedded software, SIL testing, C++, Requirements engineering, Functional safety, SWC/RTE… | Test automation scripting | 5+ yrs; open 149 days |
 | 78 | [Sr. Test Automation Engineer - Functional Safety](https://jobs.ashbyhq.com/rivianvw.tech/1272951d-765d-4d41-b974-ab29968b3545) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Jun 24 | ISO 26262, Functional safety, Steer-by-wire, ADAS, Requirements engineering, IBM DOORS/DN… | HIL testing, Vector CANoe/CANalyzer, CAPL, Test automation … | 5+ yrs; open 149 days |
 | 78 | [Embedded Software Engineer - Body Systems](https://jobs.lever.co/zoox/46c23963-2be1-4037-8f1a-ce87bdccde6d) | Zoox | Foster City, CA (hybrid) | Aug 06 | Embedded software, Requirements engineering, C, CAN/CAN FD, C++, Requirements-based testi… | Vector CANoe/CANalyzer, Calibration (XCP/INCA/CANape), Micr… | 1+ yrs; open 121 days |
-| 78 | [Senior Embedded Software Engineer (Evergreen)](https://jobs.lever.co/acronaviation/36943aef-6293-48b1-b1eb-c26d1ef4ab3c) | Acron Aviation | Phoenix, AZ (onsite) | Aug 09 | Functional safety, Embedded software, Requirements engineering, IBM DOORS/DNG, C++, Jenki… | RTOS | open 118 days; E-Verify |
+| 78 | [Senior Embedded Software Engineer (Evergreen)](https://jobs.lever.co/acronaviation/36943aef-6293-48b1-b1eb-c26d1ef4ab3c) | Acron Aviation | Phoenix, AZ (onsite) | Aug 09 | Functional safety, Embedded software, Requirements engineering, IBM DOORS/DNG, C++, Jenki… | RTOS | open 119 days; E-Verify |
 | 78 | [xIL Framework, Tools & Simulation Lead Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211894007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | MIL testing, SIL testing, ADAS, CAN/CAN FD, ECU software, Simulink, Model-based design, A… | HIL testing, Test automation scripting | 4+ yrs; stretch: senior-level title; open 114 days |
 | 78 | [Soft and Virtual ECU Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211904007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | Simulink, Model-based design, AUTOSAR Classic, Auto code generation, MIL testing, SIL tes… | HIL testing, dSPACE, Test automation scripting, Debugging h… | 2+ yrs; open 114 days |
 | 78 | [Resident Engineer - Application](https://jobs.smartrecruiters.com/BoschGroup/744000151110052-resident-engineer-application-) | Bosch | Warren, MI, United States (hybrid) | Sep 22 | Simulink, ISO 26262, ADAS, MATLAB, CAN/CAN FD, Automotive software, C++, Python | – | 3+ yrs; open 74 days; repost |

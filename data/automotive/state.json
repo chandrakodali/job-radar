@@ -14579,11 +14579,6 @@
    "n": 3,
    "since": "2026-11-11"
   },
-  "workday:valeo|wd3|valeo_jobs": {
-   "err": "invalid JSON",
-   "n": 1,
-   "since": "2026-12-05"
-  },
   "workday:vca|wd1|antechcareers": {
    "disabled_until": "2026-11-21",
    "err": "HTTP 422",
@@ -14627,7 +14622,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3056,
+ "found_cursor": 86,
  "last_digest": "2026-12-06",
  "missed_companies": {},
  "missing_once": {
@@ -22121,7 +22116,7 @@
   "workday:terex|wd1|terexcareers": "2026-12-03T17:39+00:00",
   "workday:toyota|wd503|tmna": "2026-11-30T17:15+00:00",
   "workday:upbound|wd501|Acima": "2026-11-20T20:40+00:00",
-  "workday:valeo|wd3|valeo_jobs": "2026-11-29T11:08+00:00",
+  "workday:valeo|wd3|valeo_jobs": "2026-12-06T17:12+00:00",
   "workday:wisk|wd108|Wisk_Careers": "2026-12-03T02:46+00:00",
   "workday:woodward|wd5|woodward": "2026-12-02T06:15+00:00",
   "zoho:agileengine": "2026-11-20T20:27+00:00",
@@ -97028,7 +97023,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 45,
+ "term_cursor": 7,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -97160,8 +97155,9 @@
   "workday:rockwellautomation|wd1|External_Rockwell_Automation:R26-3702": 1,
   "workday:toyota|wd503|tmna:10325070": 1,
   "workday:toyota|wd503|tmna:10341168": 1,
-  "workday:valeo|wd3|valeo_jobs:REQ2026076831": 1,
-  "workday:valeo|wd3|valeo_jobs:REQ2026080485": 1,
+  "workday:valeo|wd3|valeo_jobs:REQ2026076831": 2,
+  "workday:valeo|wd3|valeo_jobs:REQ2026077336": 1,
+  "workday:valeo|wd3|valeo_jobs:REQ2026080485": 2,
   "workday:woodward|wd5|woodward:JR114280": 2
  },
  "title_rules": "732b30d1a5a9",
