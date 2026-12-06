@@ -1,18 +1,22 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**383 jobs**, newest first. Updated Sun Dec 6, 11:16 AM CST from 15,481 company job boards and other sources.
+**385 jobs**, newest first. Updated Sun Dec 6, 11:58 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 211 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (22)](#sunday-nov-29-22)
+Coverage check: of 4,947 matching jobs that job sites and feeds listed this week, 1,269 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Sunday, Dec 6 (11)
+Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (22)](#sunday-nov-29-22)
+
+## Sunday, Dec 6 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:06 AM | [Automation Engineer, Dealership Integrations](https://jobs.ashbyhq.com/Clera/874dc142-8ec9-48f5-a60c-91c55e2ab171) | Clera | San Francisco (onsite) | 80 | entry level (from the text) |
 | date only | [SONiC Software Engineer - Python](https://nvidia.eightfold.ai/careers/job/893399123288) | Nvidia | Ra'anana, Center District, IL (onsite) | 80 | 0-2 yrs exp |
+| date only | [Design Application Engineer (2027 New College Grad)](https://globalfoundries.eightfold.ai/careers/job/563980770506009) | Globalfoundries | Santa Clara, CA, US (onsite) | 80 | entry-level title |
 | 10:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693988) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:29 AM | [Merchandising Support Associate - SKIMS, Part Time - Century City](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830065) | Ebwh Fa Us2 Oraclecloud Com | Los Angeles, CA, United States +21 more | 75 | entry-level title |
 | 3:29 AM | [Vendor Stock Support Associate, Roosevelt Field - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830031) | Macy's | Garden City, NY, United States | 85 | entry-level title; 1+ yrs exp |
@@ -431,14 +435,17 @@ Jump to: [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | 4:56 PM (seen) | [CPython Developer in Residence](https://pythonsoftwarefoundation.applytojob.com/apply/or9un7DlwI/CPython-Developer-In-Residence) | Pythonsoftwarefoundation | Beaverton, OR | 60 | 1+ yrs exp |
 | 4:56 PM (seen) | [Software Engineer](https://app.dover.com/apply/getcrate/b2a2069c-98d3-44f6-b961-babb76601f19) | Getcrate | United States; San Francisco, CA (hybrid) | 65 | entry level (from the text); repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1917)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1920)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:04 AM | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/e6e2e446-e064-48ac-b3f7-90c3fba75af4) | Clera | New York (remote) | 47 | rules: 10+ yrs exp; sponsors visas; asks for 10+ years of experience |
+| 11:03 AM | [Product Engineer (Software Engineer)](https://jobs.ashbyhq.com/Clera/a6fd914a-1924-4c36-9f3c-8ec855027674) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | date only | [Software Developer](https://hp.eightfold.ai/careers/job/45845759) | Hp | Ness Ziona, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Machine Learning Research Scientist](https://apply.workable.com/raydar/j/E684125812/) | Raydar | San Mateo, California, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Technical Software Engineering Leader – System QA](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032769EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:23 AM | [Security Analyst](https://healthverity.com/careers/jobs/?gh_jid=5503474008) | Healthverity | Philadelphia, PA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:00 AM | [Business Systems Specialist](https://jobs.dayforcehcm.com/en-US/mustang/CANDIDATEPORTAL/jobs/7767) | Mustang | Houston, TX, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:25 PM | [Website Developer](https://viderity.recruitee.com/o/website-developer) | Viderity | Remote, District of Columbia, United St… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -834,8 +841,5 @@ Jump to: [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | 2:39 PM | [Service Desk Technician](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98694) | WSP | United States | 60 | rules: 3+ yrs exp; needs: US citizenship is required |
 | 2:38 PM | [Test Engineer](https://job-boards.greenhouse.io/efficientcomputer/jobs/4517131009) | Efficient Computer | San Francisco, Bay Area | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:38 PM | [Linux Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=199260cf-4b15-410c-9970-1d94a408c2d5&ccId=19000101_000001&jobId=9201502828146_69&lang=en_US) | 199260Cf 4B15 410C 9970 1D94A… | Laurel, MD | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:26 PM (seen) | [Quality Assurance Coordinator, Simmons Cancer Center](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=991970&lang=en) | UT Southwestern Medical Center | Texas-Dallas-6202 Harry Hines Blvd | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:21 PM | [Quality Assurance Specialist, Compliance](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5492817008) | Iovance Biotherapeutics | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:18 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557008604) | Microsoft | Redmond, WA, US (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 
 </details>
