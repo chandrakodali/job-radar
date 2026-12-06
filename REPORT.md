@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**245 jobs**, newest first. Updated Sun Dec 6, 3:51 PM CST from 15,868 company job boards and other sources.
+**226 jobs**, newest first. Updated Sun Dec 6, 4:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (24)](#sunday-nov-29-24)
+Coverage check: of 3,481 matching jobs that job sites and feeds listed this week, 1,245 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (5)](#sunday-nov-29-5)
 
 ## Sunday, Dec 6 (6)
 
@@ -264,7 +266,7 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 3:33 AM | [7655 - Cloud DevOps Engineer](https://softtek.eightfold.ai/careers/job/893398972899) | Softtek | ES (onsite) | 65 | location unclear |
 | 1:37 AM (seen) | [DevOps Engineer](https://app.dover.com/apply/evolute/af77c28a-7ca6-4abd-89f9-9fb431892c6a) | Evolute | San Francisco, CA (onsite) | 55 |  |
 
-## Sunday, Nov 29 (24)
+## Sunday, Nov 29 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -273,27 +275,8 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 11:00 PM | [Project Engineer - Water/Wastewater Infrastructure](https://careers-dewberry.icims.com/jobs/17164/project-engineer---water-wastewater-infrastructure/job) | Dewberry | Raleigh, NC, United States | 48 | 4+ yrs exp; no future H-1B sponsorship |
 | 10:37 PM (seen) | [SRE II Enterprise Tech Support (Virtualization & Networking)](https://jobs.jobvite.com/nutanix/job/oYJVAfwW) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 9:38 PM | [Senior Software Engineer - Builder Experience - Platform Engineering …](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060) | Elastic | United States | 55 | senior title, years not stated |
-| 4:07 PM (seen) | [AWS Data Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16862064-AWS-Data-Engineer/) | Newgentechnologies |  | 45 | 4+ yrs exp |
-| 4:07 PM (seen) | [SystemsDevDevOps Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16859866-SystemsDevDevOps-Engineer/) | Newgentechnologies |  | 50 |  |
-| 4:07 PM (seen) | [Palantir Platform Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16851358-Palantir-Platform-Engineer/) | Newgentechnologies |  | 50 |  |
-| 4:07 PM (seen) | [Infrastructure Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16851354-Infrastructure-Engineer/) | Newgentechnologies |  | 50 |  |
-| 4:07 PM (seen) | [Solaris Linux System Administrator](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16848216-Solaris--Linux-System-Administrator/) | Newgentechnologies |  | 25 | 3+ yrs exp; location unclear |
-| 4:07 PM (seen) | [Platform Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16828203-Platform-Engineer/) | Newgentechnologies |  | 50 |  |
-| 4:07 PM (seen) | [Workload Scheduler Administrator Infrastructure Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16823197-Workload-Scheduler-Administrator--Infrastructure-Engineer/) | Newgentechnologies |  | 45 | 3+ yrs exp |
-| 4:07 PM (seen) | [it infrastructure engineer cairns](https://careers-mafint.icims.com/jobs/1905/it-infrastructure-engineer----cairns/job) | Careers Mafint Icims Com |  | 45 | location unclear |
-| 4:07 PM (seen) | [DevOps Engineer](https://app.dover.com/apply/dili/2b03f645-7fd8-4a3c-8a70-8954bc2f6e4b) | Dili | New York City, NY (onsite) | 55 |  |
-| 4:07 PM (seen) | [Cloud Engineer](https://ats.rippling.com/accelerant/jobs/06825821-d50d-4503-bbe5-53093c0a1d66) | Accelerant | Remote (United States) (remote) | 47 |  |
-| 4:07 PM (seen) | [Senior SRE](https://ats.rippling.com/accelerant/jobs/ab6a4286-37a7-473e-8588-dfe4c49ef4af) | Accelerant | Remote (United States) (remote) | 37 | senior title, years not stated |
-| 4:07 PM (seen) | [Senior Infrastructure & Cyber Analyst](https://jerseypost.pinpointhq.com/en/postings/e0f5a96a-b3ea-467e-89b2-dc691dd87a0c) | Jerseypost | St Saviour, Jersey (onsite) | 40 | senior title, years not stated; location unclear |
-| 4:07 PM (seen) | [Platform Engineer](https://ats.rippling.com/flourish-and-thrive-labs/jobs/80ffb63f-d10b-4c7b-bb51-86f4904b1203) | Flourish And Thrive Labs | Remote (United States) (remote) | 47 |  |
-| 4:07 PM (seen) | [AI Platform Engineer](https://ats.rippling.com/fullthrottle1/jobs/8ff782c8-5c8e-4bbc-8ea2-eb6ee9f5505e) | Fullthrottle1 | Remote (United States) (remote) | 47 |  |
-| 4:07 PM (seen) | [DevOps Engineer](https://ats.rippling.com/fullthrottle1/jobs/ee4c37c1-f032-469a-a53b-beb949275419) | Fullthrottle1 | Remote (United States) (remote) | 47 |  |
-| 4:07 PM (seen) | [Site Reliability Engineer](https://ats.rippling.com/pythian/jobs/0befaaff-e8c5-40fc-afae-3665030d0cc0) | Pythian | Remote (United States) (remote) | 47 |  |
-| 4:07 PM (seen) | [Site Reliability Engineer](https://ats.rippling.com/enzo-health/jobs/e5701f61-a01b-49c5-9e5e-7c577c365610) | Enzo Health | Lehi, UT (onsite) | 55 |  |
-| 4:07 PM (seen) | [AI Platform Engineer](https://app.dover.com/apply/harperinsure/f338a393-83d8-45c3-902b-7ede1b44df51) | Harperinsure | San Francisco, CA (onsite) | 60 | sponsors visas |
-| 4:07 PM (seen) | [Senior DevOps Engineer (Security)](https://app.dover.com/apply/suncoredigital/f61e0a80-dfd6-4157-89c2-893981642bf9) | Suncoredigital | Scottsdale, AZ; London, United Kingdom;… (hybrid) | 50 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (513)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (442)
 
 <details><summary>Show</summary>
 
@@ -318,7 +301,7 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 9:10 PM | [Network Engineer - Cisco 'SD-Access' - Contract (6 Months) - Onsite: …](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4512192) | Entisys Solutions Inc | Irvine, CA, United States | 48 | rules: sponsors visas; adjacent title, little DevOps/cloud work in th… |
 | 8:15 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711967) | DWYER INSTRUMENTS, LLC | Westerville, OH, United States | 28 | rules: 10+ yrs exp; E-Verify; needs: ITAR |
 | 8:10 PM | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/akasa/2d6f4574-3960-476c-86ff-56386ca2bbf6) | Akasa | San Francisco, CA, USA; New York, NY, U… (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States +1 more | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:11 PM | [Java Application Support Engineer – VPC Operations(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264586-java-application-support-engineer-vpc-operations-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 30 | rules: 5+ yrs exp; needs: Must be a U.S. citizen |
 | 5:59 PM | [Window System Administrator (EMM/Knox Admin)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264076-window-system-administrator-emm-knox-admin-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; needs: Security Clearance |
@@ -373,8 +356,8 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 9:37 AM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710947) | 579F3Dbe 7362 4C54 9324 E9095… | USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
 | 9:30 AM | [AWS Cloud Systems Engineer - Mid](https://jobs.workable.com/view/9YB6tEkSbrkNZE1d5sYxEp/hybrid-aws-cloud-systems-engineer---mid-in-boston-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Boston, Massachusetts (hybrid) | 50 | rules: 6+ yrs exp; needs: Secret clearance |
 | 9:17 AM | [Senior DevOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5262571007) | Scout Motors | Charlotte, North Carolina, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 9:07 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 15 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:07 AM (seen) | [Sr DevOps Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878829-Sr-DevOps-Engineer/) | Newgentechnologies |  | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| 9:07 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 15 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:06 AM | [Senior DevSecOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710760) | 579F3Dbe 7362 4C54 9324 E9095… | USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
 | 9:01 AM | [Senior Advanced IT Network Site Reliability Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5291413007) | M9Solutions | Remote - No clearance required (remote) | 42 | rules: 6+ yrs exp; senior title; needs: U.S. citizenship is required |
 | 8:16 AM | [Observability / Performance Engineer](https://job-boards.greenhouse.io/etelligentgroup/jobs/6280668004) | Etelligentgroup | Lanham, Maryland, United States (remote) | 57 | rules: 3+ yrs exp; needs: Security Clearance |
