@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**381 jobs**, newest first. Updated Sun Dec 6, 7:07 AM CST from 15,481 company job boards and other sources.
+**381 jobs**, newest first. Updated Sun Dec 6, 7:56 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 211 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,883 matching jobs that job sites and feeds listed this week, 1,252 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (22)](#sunday-nov-29-22)
 
@@ -429,12 +431,13 @@ Jump to: [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 
 | 4:56 PM (seen) | [CPython Developer in Residence](https://pythonsoftwarefoundation.applytojob.com/apply/or9un7DlwI/CPython-Developer-In-Residence) | Pythonsoftwarefoundation | Beaverton, OR | 60 | 1+ yrs exp |
 | 4:56 PM (seen) | [Software Engineer](https://app.dover.com/apply/getcrate/b2a2069c-98d3-44f6-b961-babb76601f19) | Getcrate | United States; San Francisco, CA (hybrid) | 65 | entry level (from the text); repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1915)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1916)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Developer](https://hp.eightfold.ai/careers/job/45845759) | Hp | Ness Ziona, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:00 AM | [Business Systems Specialist](https://jobs.dayforcehcm.com/en-US/mustang/CANDIDATEPORTAL/jobs/7767) | Mustang | Houston, TX, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:25 PM | [Website Developer](https://viderity.recruitee.com/o/website-developer) | Viderity | Remote, District of Columbia, United St… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:23 PM | [Quality Assurance Specialist (BXG)](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28099) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States; Orlando, … (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -834,6 +837,5 @@ Jump to: [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 
 | 2:18 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557008604) | Microsoft | Redmond, WA, US (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:17 PM | [Software Development Engineer (L3)](https://twilio.eightfold.ai/careers/job/1099557524005) | Twilio | CO (remote) | 42 | rules: 5+ yrs exp; location unclear; E-Verify; asks for 5+ years of e… |
 | 2:14 PM | [Building Technology Systems - Intermediate Consultant](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100612) | WSP | New York, NY, United States | 75 | rules: 1+ yrs exp; needs: Security Clearance |
-| 2:08 PM | [Advanced Robotics Systems Service Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=270cde4b-cc14-4dc5-9a7c-227061a80e8c&ccId=19000101_000001&jobId=9201254591231_146&lang=en_US) | 270Cde4B Cc14 4Dc5 9A7C 22706… | Mission, KS; Kansas City, MO | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
 
 </details>
