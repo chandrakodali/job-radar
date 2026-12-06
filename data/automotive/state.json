@@ -14625,7 +14625,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3101,
+ "found_cursor": 131,
  "last_digest": "2026-12-05",
  "missed_companies": {},
  "missing_once": {
@@ -22107,7 +22107,7 @@
   "workday:ourhrconnect|wd501|SCBlues": "2026-11-20T18:01+00:00",
   "workday:phinia|wd5|PHINIA_Careers": "2026-12-03T00:11+00:00",
   "workday:polaris|wd5|PolarisJobs": "2026-12-03T05:39+00:00",
-  "workday:polestar|wd3|Careers": "2026-11-30T03:45+00:00",
+  "workday:polestar|wd3|Careers": "2026-12-06T07:57+00:00",
   "workday:recar|wd108|SLATEcareers": "2026-12-01T12:10+00:00",
   "workday:rhsc|wd5|delta_dental_of_michigan": "2026-11-20T18:01+00:00",
   "workday:rockwellautomation|wd1|External_Rockwell_Automation": "2026-11-30T03:45+00:00",
@@ -97023,7 +97023,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 33,
+ "term_cursor": 43,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
