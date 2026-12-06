@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-05.
+Updated 2026-12-06.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
 
@@ -8,41 +8,41 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 
 ## By tier
 
-- 1: 21512
-- 2: 108815
-- 3: 305604
-- 4: 94737
-- 5: 32474
-- 9: 92152
+- 1: 21432
+- 2: 108834
+- 3: 305681
+- 4: 94744
+- 5: 32532
+- 9: 92071
 
 ## By category
 
-- unknown: 92152
-- ats: 44297
-- blocked: 2805
-- careers_page_unclear: 284240
-- doc: 1291
-- email: 53826
-- external_board: 7316
-- form: 75210
+- unknown: 92071
+- ats: 44299
+- blocked: 2855
+- careers_page_unclear: 284310
+- doc: 1276
+- email: 53823
+- external_board: 7318
+- form: 75167
 - js_only: 463
-- no_careers_page: 43124
-- no_openings: 21364
-- robots_disallowed: 8373
-- unreachable: 20833
+- no_careers_page: 43127
+- no_openings: 21371
+- robots_disallowed: 8376
+- unreachable: 20838
 
 ## By us
 
-- unknown: 92152
-- non_us: 37257
-- unknown: 292148
-- us: 233737
+- unknown: 92071
+- non_us: 37264
+- unknown: 292230
+- us: 233729
 
 ## By via
 
-- unknown: 92152
-- archive: 44065
-- live: 519077
+- unknown: 92071
+- archive: 44098
+- live: 519125
 
 ## Tier 1 sites
 
@@ -76,7 +76,6 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - & Grow With Us (cureayurvedic.com)
 - & Growth Opportunities (greycrust.com)
 - & In Facilities (revivecaring.com)
-- & Listings (pfisd.net)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
@@ -88,6 +87,7 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - '58 Foundations & Waterproofing (58foundations.com)
 - (1SS&C) (1sourcesecurity.com)
 - (973) 763-6611 (uniontool-mold.com)
+- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
 - . (mcmastermse.com)
