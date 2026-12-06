@@ -6,40 +6,15 @@ Book a demo
 Everyone who applied
 Agents found who fits
 Your team let them through
-Sourcing Agent
-Ashby Import
-Review Agent
-Scheduling Agent
-Lever Import
-Greenhouse
-Grok
-Notes Agent
 Humans and agents
 Agents do the recruiting. They bring every move, with its evidence, and your team makes the calls.
 to evidence
-Who fits the founding engineer role?
-Priya has all 3 must-haves. Each one shows the line it came from.
-Priya 3 of 3 must-haves Advanced
-Is Ana missing anything?
-Ana has 2 of 3. Time with customers isn’t in the résumé, so ask first.
-Ana 2 of 3, one to ask Question sent
-Why not Sam?
-Sam has 1 of 3. The other two aren’t in the résumé.
-Sam 1 of 3 must-haves Declined
-Ask your agents about any role
-Found Runs services On call for a payments service
-Found Shipped end to end Led a ledger rewrite to launch
-Found Time with customers Joined weekly customer calls
-Found Runs services On call for three services
-Found Shipped end to end Shipped a database move
-To ask Time with customers Not in the résumé
-To ask Runs services Not in the résumé
-Found Shipped end to end Rebuilt a checkout page
-Each must-have, with its line
-Sample data
 First email to Maya Drafted from the profile Sent
+Sample data
 Found Runs services in production On call for a payments service
 Found Shipped a project end to end Led a ledger rewrite to launch
+Found Time with customers Joined weekly customer calls
+Priya 3 of 3 must-haves Advanced
 Applied
 Screen
 Onsite
@@ -47,7 +22,6 @@ Find
 Find people, and review
 every application
 Agents find people for the role, draft the first email and check every application against the must-haves.
-Book a demo See the evidence
 Screen with Priya Thu 14:00 , free for both Booked
 Priya asked to move Thu 14:00 to Wed 11:30 Moved
 Interview
@@ -89,4 +63,4 @@ No. The agents propose moves and show their sources. Nothing reaches a candidate
 We use Ashby, Greenhouse or Lever. Can we switch?
 Yes. We import your jobs, candidates and history, and walk you through the move on a call.
 Meet your agents
-15 minutes, pricing included.
+15 minutes. See the plans .

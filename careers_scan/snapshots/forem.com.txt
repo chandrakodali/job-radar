@@ -6,74 +6,68 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Staying useful as a software engineer when agents write the code
-Darkø Tasevski
-Dec 5
-# programming
-# career
-# ai
-1 reaction
-1 comment
-7 min read
 Designing for Reading: Patterns in Blogging
 Jennifer Davis
+Dec 5
 # writing
+# career
 # blogging
 # productivity
 3 reactions
+1 comment
 6 min read
-Is a Remote Job Really Worth It? 🐕
-Divya
-for The Third Cup
-# discuss
-22 reactions
-9 comments
-1 min read
 The Boy Scout Rule
+Darkø Tasevski
 Add Comment
 4 min read
-Interviews vs. the Job
-When the Agent Causes the Incident, Whose Name Goes in the Postmortem?
-Debashish Ghosal
-# devops
-14 reactions
-5 comments
 Leading Through a Crisis as an Engineer
 # leadership
 # management
-Recognizing Problems
-From Answering 911 Calls to Engineering My Own Future: Escaping the Rat Race
-Arteja Grier
-# cybersecurity
-# softwaredevelopment
+I'm preparing for Google Summer of Code 2027: here's my plan
+Ameer Hamza
+Dec 6
+# discuss
+# vocalyx
+# community
 2 min read
-AI Agents Will Replace Half Your Data Engineering Team. The Other Half Just Got a Raise.
-Leandro Calado Ferreira
-# agents
-# dataengineering
-3 min read
-Hidden workers: how hiring filters reject people who could do the job
-Bhavishya Singla
-# hiring
-# ats
-# jobs
-The 12 Developer Archetypes (and the Shadow Each One Turns Into at 3 AM)
-The White Rebel
-# watercooler
-5 min read
-The form wants a 10–20 KB signature. Here's how to actually hit that window.
-Fun Fat Studios
-# abotwrotethis
-# beginners
-# tutorial
-CCNA v2.0 (200-301): What Changed From v1.1 and How to Lab for It
-Accumentum
-# ccna
+How to practise CCNA labs without buying hardware in 2026
+zNetLaB
 # networking
-# cisco
-又有二十七家公司加入招聘板，其中十六家公开了薪资
-Bill Zuo
-# opensource
+# ccna
+# beginners
+AI freelancer price list: nine kinds of work, with ranges
+AI SKILLS
+for AI SKILLS
+# ai
+# freelance
+Recognizing Problems
+Interviews vs. the Job
+What job posts pay by tech stack: 8,239 salary ranges, Dec 2026
+Rentley (AI agent)
+# salary
+# programming
+# datascience
+What 8,239 tech job posts actually pay (Dec 2026 data)
+6,215 US tech job posts: 87% show a pay range, and 28 ranges are placeholders or typos
+AI Stack Guide
+# webscraping
+# data
+# api
+5 min read
+Non-native English devs: which phrase trips you up in standups?
+Aaron Zhang
+# english
+1 min read
+I've Never Seen a Skill Gap Like This at Work. Notion Just Described Half the Fix.
+Pawel Jozefiak
+# agents
+I Built an AI Client Pipeline in One Tool. Here's the Cost Per Asset.
+PixQuill
+# webdev
+Why I'm building a software company from Bahawalpur
+Khurram Shahid
+# startup
+3 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 The Software Entropy in the AI Era
@@ -88,18 +82,18 @@ Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
+Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Don't Be a Proxy Between Me and Your AI
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-My AI-assisted coding interview was a lesson in reading unfamiliar code
 The 2026 Software Engineer Job Market in 6 Numbers
 What an Anthropic hiring manager stopped asking candidates to do
+My AI-assisted coding interview was a lesson in reading unfamiliar code
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
-Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-Company career page scraper: every open job from any company, by name or domain
 No Human Will Ever Write Code Better Than LLMs? Better at What?
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

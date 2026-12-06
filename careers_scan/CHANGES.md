@@ -1,193 +1,328 @@
 # Careers page changes
 
-Checked 2026-12-05 21:34 UTC: 1757 pages, 19 changed, 6 look like new postings.
+Checked 2026-12-06 09:32 UTC: 1757 pages, 33 changed, 10 look like new postings.
+
+## [Breadfast](https://www.breadfast.com/careers/)
+
+- added: The Breadfast Story
+- added: In Arabic, bread is called Aish , which means “life”. In Egypt, access to affordable, fresh bread is deeply important. Breadfast was born from a simple idea: make bread accessible to everyone, deliver
+- added: What started with bread has grown into a platform delivering thousands of products — from groceries and bakeries to beauty, pharmacy, and household care — serving millions of customers across Egypt.
+- added: We act as a reliable friend, always ready to go the extra mile for our customers.
+- added: We believe in inclusivity and respect. Every voice counts, every person matters.
+- added: We act swiftly and value speed over perfection. We learn, adapt, and keep moving.
+- added: We stay grounded and always lend a hand. We grow together as one team.
+- added: We believe in straightforward and honest feedback. Transparency drives trust.
+- added: View Openings
+- removed: Story
+- removed: Our journey began with one dream; give Egyptian households a holistic shopping experience from bread to everything else. We started our entrepreneurial quest by making fresh, delicious, and on-demand 
+- removed: In Arabic, bread is called Aish, which means ‘life’. Bread is the most essential component in every household and yet it is not always available.
+- removed: Today, Breadfast is serving tens of thousands of families in Cairo, Giza, Alexandria, and Mansoura, currently relying on the Breadfast app to provide their grocery essentials. We are domestically and 
+- removed: We understand that our customers rely on us for their everyday essentials, and we approach this responsibility with a profound commitment. Rather than just a service provider, we see ourselves as a re
+
+## [Employment Hero](https://employmenthero.com/jobs/)
+
+- added: Treasury Analyst
+- added: Marinus Link Pty Ltd
+- added: Melbourne, Victoria 3000
+- added: Posted 1 hour ago
+- added: Internal Vacancies – North Educators 2027
+- added: TRY Australia
+- added: Mill Park, Victoria 3082
+- added: • A$30 – A$45
+- added: Posted 6 hours ago
+- added: Internal Vacancies – West Educators 2027
+- added: Melton, Victoria 3337
+- added: Medical Credentialing and Compliance Specialist
+- added: PEHA – Private Emergency Health Australia
+- added: Brisbane, Queensland 4000
+- added: Posted 11 hours ago
+- removed: Posted 7 hours ago
+- removed: Posted 8 hours ago
+- removed: General Labourer – Piling
+- removed: Solar Farm Constructions Pty Ltd
+- removed: People & HR Coordinator
 
 ## [Forem](https://dev.to/t/career)
 
-- added: Staying useful as a software engineer when agents write the code
-- added: Darkø Tasevski
-- added: # programming
-- added: 1 reaction
-- added: Designing for Reading: Patterns in Blogging
-- added: Jennifer Davis
-- added: # writing
-- added: # blogging
-- added: 3 reactions
-- added: Is a Remote Job Really Worth It? 🐕
-- added: Divya
-- added: for The Third Cup
-- added: 22 reactions
-- added: 9 comments
-- added: 1 min read
-- removed: What Becoming a Developer Taught Me
-- removed: Domenico Tenace
-- removed: for The Startup Café
-- removed: Dec 4
-- removed: # motivation
+- added: I'm preparing for Google Summer of Code 2027: here's my plan
+- added: Ameer Hamza
+- added: Dec 6
+- added: # vocalyx
+- added: # community
+- added: How to practise CCNA labs without buying hardware in 2026
+- added: zNetLaB
+- added: AI freelancer price list: nine kinds of work, with ranges
+- added: AI SKILLS
+- added: for AI SKILLS
+- added: # freelance
+- added: What job posts pay by tech stack: 8,239 salary ranges, Dec 2026
+- added: Rentley (AI agent)
+- added: # salary
+- added: # datascience
+- removed: Staying useful as a software engineer when agents write the code
+- removed: 1 reaction
+- removed: 7 min read
+- removed: Is a Remote Job Really Worth It? 🐕
+- removed: Divya
 
-## [Jcode](https://jcode.sh/careers)
+## [MailerLite](https://www.mailerlite.com/jobs)
 
-- added: serverless send proper Claude OAuth billing block in BYOK turns (fixes 429/502 on every turn)
-- added: fork spawned sessions keep the parent's serverless/local runtime
-- added: serverless don't block BYOK turns on unrestorable local saved-account pin
-- added: reload exec'd replacement process inherits env overlay (JCODE_RESUMING was dropped, causing 'No session found' after reload)
-- added: auth hidden_providers setting; expired Cursor login no longer counts as available
-- added: failover auto-switch away from a broken-credential source instead of offering Ctrl+Y
-- added: serverless 429 for upstream rate limits, rotate BYOK vault accounts, skip exhausted/hidden, JCODE_SERVERLESS_VAULT_KEYS
-- added: header show where each credential lives (synced/local only/serverless only)
-- added: test cover Anthropic BYOK HTTP rate limits
-- added: serverless recover upstream client errors wrapped by legacy gateways
-- added: fix pause gateway BYOK limits without retry timing
-- added: fix preserve execution mode across hot reexec paths
-- added: fix pin runtime mode during rebuild and hibernation
-- added: test accept local runtime pin across real PTY reload
-- added: verify model reload recovery and saved-account safety with TLC
+- added: Senior Technical Recruiter
 
-## [ownCloud](https://owncloud.com/career/)
+## [Odoo](https://www.odoo.com/jobs)
 
-- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796475523 uolcn 1796475523 wo@kr 1796475523 
-- added: Please send us your application via e-mail to moc.d 1796475523 uolcn 1796475523 wo@kr 1796475523 ow 1796475523 – We will get back to you as soon as possible.
-- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1796387561 uolcn 1796387561 wo@kr 1796387561 
-- removed: Please send us your application via e-mail to moc.d 1796387561 uolcn 1796387561 wo@kr 1796387561 ow 1796387561 – We will get back to you as soon as possible.
+- added: Customer Success Manager, Indirect
+- added: Sales / Indirect Customer Success
+- removed: Partner Account Executive, Dutch
 
-## [pyannoteAI](https://www.pyannote.ai/)
+## [ProvenMetal](https://provenmetal.com/careers)
 
-- added: Precision-3
-- added: Try it now!
-- added: M a k e s e v e r y c o n v e r s a t i o n
-- added: No credit card required
-- added: Choose a sample audio
-- added: Or upload your audio
-- added: Choose file
-- added: MP3, WAV, M4A, MP4, or OGG · Up to 250 MB and 1 hour.
-- added: See when each speaker talks
-- added: Choose a sample or file, then press Run to see speaker turns.
-- removed: Apply now
-- removed: M a k e e v e r y c o n v e r s a t i o n
-- removed: Up to 52% lower transcription error
-- removed: 1B+ open-source downloads
-- removed: 375k+ developers
+- added: Founding Head of Manufacturing
+- removed: Head of Manufacturing
 
 ## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: Organic Desi Amla
-- added: Organic Desi Amla quantity
-- added: Organic Potato
-- added: ₹ 75.00
-- added: Organic Potato quantity
-- added: Desi Lauki (Bottle Gourd)
-- added: 600 g
-- added: Desi Lauki (Bottle Gourd) quantity
-- added: Organic Karela/Bitter Gourd
-- added: ₹ 65.00
-- added: Organic Karela/Bitter Gourd quantity
-- added: Organic Big Round Brinjal
-- added: Organic Big Round Brinjal quantity
-- added: Organic Brinjal – Small
-- added: Organic Brinjal - Small quantity
-- removed: Organic Golden Custard Apple (Semi Ripe)
-- removed: Price range: ₹180.00 through ₹340.00
-- removed: Organic Golden Custard Apple (Semi Ripe) quantity
-- removed: Desi Radish / Mooli
-- removed: Price range: ₹45.00 through ₹80.00
+- added: Organic Elaichi Banana (Semi Ripe) 11pcs/kg
+- added: Organic Elaichi Banana (Semi Ripe) 11pcs/kg quantity
+- added: Organic Tomato
+- added: Price range: ₹70.00 through ₹130.00
+- added: Organic Tomato quantity
+- added: Organic Mirch/Green Chilli
+- added: ₹ 20.00
+- added: Organic Mirch/Green Chilli quantity
+- added: Organic Desi Coriander (Dhaniya)
+- added: ₹ 25.00
+- added: Organic Desi Coriander (Dhaniya) quantity
+- added: Desi Spinach (Palak) (with little holes & spots)
+- added: Price range: ₹30.00 through ₹55.00
+- added: Desi Spinach (Palak) (with little holes & spots) quantity
+- added: Organic Curry Leaves (Kadi Patta)
+- removed: Organic Elaichi Banana (Semi Ripe) 15pcs/kg
+- removed: Organic Elaichi Banana (Semi Ripe) 15pcs/kg quantity
+- removed: Bilona Desi Rathi Cow Ghee and Jaggery
+- removed: Price range: ₹901.00 through ₹1,690.00
+- removed: Uncategorized
 
-## [Zidisha](https://www.zidisha.org/careers.html)
+## [Unsiloed AI](https://www.unsiloed.ai/careers)
 
-- added: 309,723
-- added: $21,495,670
-- added: 464,387
-- added: 30 % raised · $349 to go
-- added: 4 % raised · $23 to go
-- added: Mwinga's maize farm
-- added: Zambia, Zambia
-- added: By Gift Farming
-- added: 2 % raised · $37 to go
-- removed: 309,721
-- removed: $21,495,595
-- removed: 464,377
-- removed: 29 % raised · $353 to go
-- removed: 0 % raised · $38 to go
+- added: ░▙▒▟▙█░█ █▙▚▓░▙ ▚▞▙░▓▚▞▟
+- added: ▟▙▒▟▞▒▙▙▓ ▒▟▞ ▓▙▟▟▞▞
+- added: ▟█░▞░▚▞ ▟░▚▞░▙▚▙▚▒▒▞▓
+- added: ▓▒▙░░▚▙ ▞
+- added: ▞▟▚▒█▚ ▒▒▒▞ ▚▙░▞ ▟▙▓ ▚▙█ ▒▒▟▟ ▚▙▓▞██▞▓
+- added: ▙▚█▞▓▒ ▚▙▓▚ █▓▚█ ▚▙░ ▙▟▓ ▚▒█▒ ░▚▙▙▓▟▓▓
+- added: ▙▚█▞▚▟ ▟█▓▟ ▚▚▚▟ ▚▟█ ▞░▞ ▞▞▒▞ ░▒▟▚▒▟░
+- added: █▓░▟▚▞ ░▞▟▟ ▞▞░░ ▟▓▚ ▒▓█ ▟▒░▚ ▙▙▙▚░▞█
+- added: █▓▞▞░▚ ▒▙▙█ ▒▟▙█ ░▚▞ ▚▓▙ ▒▙▒▒ ▚▟░▓▒▞▟▓
+- added: ▚▚▚▞▚▚ ░▟▓▙ ▒▓█▙ ▓▚█ ▒▟▒ ░▒░▒ ░▞▓▞▞▟▚▒
+- added: ▞▞▟▚▟▓ ▓▞▞▒ ▚▚▚░ ▞▒▒ ▒▙▓ ▓█▒▚ █▙▞▞▙
+- added: ▓▞░▙▚▞▟█░▒ ▟
+- added: ▟█░▙▙▚█ ▞▚▙▓▓▚ █▒██▟▓ ▚░▟▙▚
+- added: ▚▞▞▟▒▙ ▟▟▞▚▙▓ ▟▒░▟
+- removed: ▞▙▞▚█▙░░ ▟▒▞▒▙▒ ▓▒▞▙█░▚▓
+- removed: ▞▞▚▞░▟▚▓▟ █▙▙ █▓▙▒▚█
+- removed: ▟░▒▞▚▙▙ ▒█░▞▓▞▚▚▓▒▚▒▙
+- removed: ▓█░▞░▒▚ ▚
+- removed: ▚░▚▞▒▞ ▒▒██ █▒▟░ ░░░ ▓▟▚ ▚▙▞▚ ▒▒▒▞█▞▟▙
+
+## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
+
+- added: Ancient Biblical ‘prophetic’ approach to personal change is still prescribed by psychologists today
+- added: Nostalgia
+- added: One American apple pie recipe has no apples. The secret is sitting in the cracker aisle.
+- added: Family
+- added: Jane Fonda, 88, is in therapy to confront her parenting mistakes. These are her 3 biggest regrets.
+- added: Generations
+- added: 59-year-old shares three reasons Gen Xers are aging differently. He’s not wrong.
+- added: Nature
+- added: One tree grows dozens of kinds of stone fruit. Its branches give the game away in spring.
+- added: A seller told a man his late grandpa’s tow truck was sold. Three weeks later, he backed it into the man’s yard.
+- added: Adam Albright-Hanna
+- added: A non-speaking autistic boy learned to spell. His first letter to his family brought them to tears.
+- added: Paul McCartney woke up with a melody in his head. He spent weeks asking if it belonged to someone.
+- added: Cecily Knobler
+- added: A lost Johnny Cash recording gave his son one more chance to play music with his dad
+- removed: Skills
+- removed: Woman quits 6-figure job to live on cruise ships and discovers complicated reality 2 months in
+- removed: Neil deGrasse Tyson explains why a Queen song by Brian May is one that scientists love
+- removed: Science
+- removed: Struggling to make time for self-care? These 15 micro-habits take 2 minutes or less.
+
+## [Zeit.io](https://zeit.io/en/blog)
+
+- added: 127 articles found
+- added: Timesheet PDF export straight from your time records
+- added: Timesheet PDF export in ZEIT.IO: every filtered time record in the formats you know from invoices, built in the background and delivered by email link – without rates or amounts, in your organisation'
+- added: Accounting TimeRecording
+- added: Robert Reiz | December 06, 2026 - 09:14 UTC
+- added: API now rejects unknown parameters with error 422
+- added: The ZEIT.IO API rejects POST and PATCH requests with unknown fields and names them in the response. Contracts can now be fully configured via the API, and a page after the last one of a list answers w
+- added: Integrations Security
+- added: Robert Reiz | December 06, 2026 - 07:37 UTC
+- removed: 125 articles found
+- removed: Binding supplier contracts – no paper, no signature, a complete record
+- removed: Conclude legally binding supplier contracts without paper: ZEIT.IO records every acceptance with timestamp, IP address and optional 2FA and sends both sides the contract as a PDF. Only approved times 
+- removed: TimeRecording Supplier contracts CreditNotes
+- removed: Robert Reiz | October 15, 2026 - 09:21 UTC
+
+## [Alude](https://www.alude.com.br/careers) (minor change)
+
+- added: Inquilino e proprietário: quem paga o quê na locação?
+- added: 27 Nov 2026 8 min
+- added: Qual é a renda mínima para alugar um imóvel?
+- added: 27 Nov 2026 3 min
+- removed: BLACK FRIDAY ALUDE: GARANTA ATÉ 50% DE DESCONTO EM NOSSOS PLANOS
+- removed: RESTAM
+- removed: Comece agora
+- removed: Notícias
+- removed: R$ 109 por tudo isso? ”Corretores acham que é golpe — e a Alude decidiu provar que não é
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-05T21:33:28.986Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-05T09:50:10.508Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-06T09:31:21.141Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-05T21:33:28.986Z"}
 
 ## [Aspora](https://aspora.com/) (minor change)
 
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 5 Dec 2026, 9:31 PM UK time.
-- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 5 Dec 2026, 9:48 AM UK time.
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 6 Dec 2026, 9:29 AM UK time.
+- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 5 Dec 2026, 9:31 PM UK time.
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: active directory backup and recovery
-- added: hyper v backup
-- added: veeam vs zerto
-- removed: mssql backup
-- removed: rubrik competitors
-- removed: azure backup on premise
+- added: backup systems
+- added: aws backup software
+- added: veritas competitors
+- removed: active directory backup and recovery
+- removed: hyper v backup
+- removed: veeam vs zerto
+
+## [Bond](https://www.bondapp.io/about) (minor change)
+
+- added: Ready to be annoyingly on top of your shit?
+- added: Get Bond now Talk to a founder
+- removed: Never forget anything again.
+- removed: Try it free
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Advent of Hack Day 5: Take the Challenge → Latest CVE alert: CVE-2026-143465
-- removed: Advent of Hack Day 5: Take the Challenge → Latest CVE alert: CVE-2026-144348
+- added: Advent of Hack Day 6: Take the Challenge →
+- added: Advent of Hack Day 6: Take the Challenge → Latest CVE alert: CVE-2026-118083
+- removed: Advent of Hack Day 5: Take the Challenge →
+- removed: Advent of Hack Day 5: Take the Challenge → Latest CVE alert: CVE-2026-143465
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% ALGO $0.1324 +39.60% LAB $0.0166 -29.35% STABLE $0.0165 -24.75% BEAT $0.0362 -23.78% WLFI $0.0₂724 -23.48% AKE $0.0₃438 -22.51% MNT $0.2618 -21.50% M $0.4594 -21.29% SIREN $0.0182
-- removed: REF $0.2486 +353.53% AKE $0.0₃445 -40.18% LAB $0.0179 -38.69% BEAT $0.0377 -32.22% BTW $3.15 +28.90% M $0.4726 -24.75% WLFI $0.0₂773 -24.44% XMR $265.10 -22.92% SKYAI $0.0221 -22.19% INJ $4.83 -22.00%
+- added: REF $0.2486 +353.53% ALGO $0.1255 +23.88% H $0.0₂523 -21.03% MNT $0.2637 -15.82% STABLE $0.0163 -14.48% AKE $0.0₃478 +14.02% PEPE $0.0₅316 +13.45% M $0.5261 +11.53% SKYAI $0.0244 +10.42% HBAR $0.0492 
+- removed: REF $0.2486 +353.53% ALGO $0.1324 +39.60% LAB $0.0166 -29.35% STABLE $0.0165 -24.75% BEAT $0.0362 -23.78% WLFI $0.0₂724 -23.48% AKE $0.0₃438 -22.51% MNT $0.2618 -21.50% M $0.4594 -21.29% SIREN $0.0182
 
-## [e2e](https://e2e.com/careers) (minor change)
+## [groundcover](https://www.groundcover.com/careers) (minor change)
 
-- removed: launch week · 30 nov - 4 dec
+- removed: Going to AWS re:Invent? Join the groundcover Birthday Party at Booth #1852. Join the party
 
-## [herdr](https://herdr.dev/careers) (minor change)
+## [Hyperdesk](https://hyperdesk.com/compare/hyperdesk-vs-in-house) (minor change)
 
-- added: Not just looks: 1507 mods add features too →
-- removed: Not just looks: 576 mods add features too →
+- added: 15 minutes. See the plans .
+- removed: Sourcing Agent
+- removed: Ashby Import
+- removed: Review Agent
+- removed: Scheduling Agent
+- removed: Lever Import
+
+## [Jcode](https://jcode.sh/careers) (minor change)
+
+- added: 2026-12-05 · 1d ago
+- added: 2026-12-02 · 4d ago
+- added: 2026-12-01 · 5d ago
+- added: 2026-11-30 · 6d ago
+- removed: 2026-12-05 · today
+- removed: 2026-12-02 · 3d ago
+- removed: 2026-12-01 · 4d ago
+- removed: 2026-11-30 · 5d ago
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,240 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,227 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,259 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,240 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+
+## [Leadbay](https://leadbay.ai/) (minor change)
+
+- added: Find any information
+- added: Now qualified, enriched, and free with Leadbay in your Claude or ChatGPT .
+- removed: The world’s information
+- removed: Now qualified, enriched, and free with in your Claude or ChatGPT .
 
 ## [loopfour](https://loopfour.ai/careers) (minor change)
 
-- added: Deterministic AI agents
-- added: for finance workflows
-- added: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and 
-- removed: Your finance workflows.
-- removed: Automated exactly your way.
-- removed: Loopfour turns the processes your team runs every month into governed, auditable automation.
+- added: Your finance workflows.
+- added: Automated exactly your way.
+- added: Loopfour turns the processes your team runs every month into governed, auditable automation.
+- removed: Deterministic AI agents
+- removed: for finance workflows
+- removed: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and 
 
-## [SafeDep](https://safedep.io/) (minor change)
+## [Ollie Order](https://ollieorder.com/) (minor change)
 
-- added: Stop malicious packages before they run
-- added: On developer machines, AI coding agents, code repositories, CI/CD. Everywhere 3rd party code is pulled in.
-- added: Real SafeDep Cloud screen, demo company, real npm malware.
-- added: Real SafeDep Cloud screens, demo company. sjs-biginteger is real npm malware, now removed from npm. Read the analysis
-- removed: Software supply chain security at machine speed
-- removed: Block malicious packages before they run, on developer machines, AI coding agents, code repositories and CI/CD.
+- added: Most reviewed craft beverage management software and ERP as of December 6, 2026
+- removed: Most reviewed craft beverage management software and ERP as of December 5, 2026
+
+## [Poth Labs](https://pothlabs.com/careers) (minor change)
+
+- added: Introduce yourself Meet Mojmir
+- added: Talk with Mojmir
+- removed: Introduce yourself Meet the founders
+- removed: Talk with the founders
+
+## [Preseen](https://preseen.com/) (minor change)
+
+- added: 28 median
+- added: 80% range 28 – 33
+- removed: 30 median
+- removed: 80% range 27 – 33
 
 ## [Saleor](https://saleor.io/) (minor change)
 
-- added: 897,816
-- added: 4 days ago 3.23.51
-- added: 3.23.51 4 days ago
-- removed: 497,326
-- removed: 1,012,520
-- removed: 3 days ago 3.23.51
-- removed: 3.23.51 3 days ago
+- added: 460,273
+- added: 910,681
+- removed: 897,816
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 36 subscribed today
-- removed: 42 subscribed today
+- added: 31 subscribed today
+- removed: 36 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19490 Stars
-- removed: 19488 Stars
+- added: 19494 Stars
+- removed: 19490 Stars
+
+## [Vivo](https://vivo.gupy.io/) (minor change)
+
+- added: 79 jobs found for 0 filters applied
+- removed: 81 jobs found for 0 filters applied
+- removed: Job for Full-time employee: Analista Fiscal Jr | ECO Berrini - São Paulo/SP
+
+## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
+
+- added: 207
+- removed: 260
+
+## [Workflow86](https://www.workflow86.com/careers) (minor change)
+
+- added: Contact us
+- removed: Free plan
+- removed: No credit card required
+- removed: Start for free
+
+## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
+
+- added: 1 % raised · $70 to go
+- added: Expanding my poultry farm
+- added: Jos, Nigeria
+- added: By Abednego Livestock
+- removed: 4 % raised · $23 to go
+- removed: Mwinga's maize farm
+- removed: Zambia, Zambia
+- removed: By Gift Farming
 
 ## Pages failing for 3+ checks
 
@@ -219,7 +354,6 @@ Checked 2026-12-05 21:34 UTC: 1757 pages, 19 changed, 6 look like new postings.
 - aren.com: no readable text (JavaScript page?)
 - candoriq.com: no readable text (JavaScript page?)
 - capgemini.com: no readable text (JavaScript page?)
-- chess.com: failed (HTTP 403)
 - cobbery.com: failed (HTTP 404)
 - datanodelabs.com: failed (HTTP 404)
 - dreamcraft.com: no readable text (JavaScript page?)
@@ -242,7 +376,6 @@ Checked 2026-12-05 21:34 UTC: 1757 pages, 19 changed, 6 look like new postings.
 - algouniversity.com: no readable text (JavaScript page?)
 - alt-x.co: no readable text (JavaScript page?)
 - altair-health.com: no readable text (JavaScript page?)
-- alude.com.br: no readable text (JavaScript page?)
 - antgroup.com: no readable text (JavaScript page?)
 - aptdeco.com: no readable text (JavaScript page?)
 - archangelhealth.ai: no readable text (JavaScript page?)
@@ -280,12 +413,12 @@ Checked 2026-12-05 21:34 UTC: 1757 pages, 19 changed, 6 look like new postings.
 - codelikeagirl.com: no readable text (JavaScript page?)
 - codeboarding.org: no readable text (JavaScript page?)
 - codecombat.com: no readable text (JavaScript page?)
-- codingcops.com: no readable text (JavaScript page?)
+- codingcops.com: failed (HTTP 404)
 - cofia.ai: no readable text (JavaScript page?)
 - cohesionplatform.com: no readable text (JavaScript page?)
 - conntour.com: no readable text (JavaScript page?)
 - coodesh.com: no readable text (JavaScript page?)
-- corgilabs.ai: no readable text (JavaScript page?)
+- corgilabs.ai: failed (HTTP 404)
 - cosmic-chimps.com: no readable text (JavaScript page?)
 - coze.com: no readable text (JavaScript page?)
 - craniometrix.com: no readable text (JavaScript page?)
@@ -340,6 +473,7 @@ Checked 2026-12-05 21:34 UTC: 1757 pages, 19 changed, 6 look like new postings.
 - front.page: failed (HTTP 404)
 - usefr.com: failed (HTTP 404)
 - galini.ai: no readable text (JavaScript page?)
+- genecis.co: failed (ssl)
 - general-instinct.com: no readable text (JavaScript page?)
 - generaltrajectory.com: no readable text (JavaScript page?)
 - gitbutler.com: no readable text (JavaScript page?)
@@ -501,7 +635,7 @@ Checked 2026-12-05 21:34 UTC: 1757 pages, 19 changed, 6 look like new postings.
 - talc.ai: no readable text (JavaScript page?)
 - tappityapp.com: no readable text (JavaScript page?)
 - tasker.ai: no readable text (JavaScript page?)
-- terapify.com: no readable text (JavaScript page?)
+- terapify.com: failed (HTTP 404)
 - tryterracotta.com: no readable text (JavaScript page?)
 - terrakotta.ai: no readable text (JavaScript page?)
 - terranox.ai: no readable text (JavaScript page?)

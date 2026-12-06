@@ -3,7 +3,15 @@ Index
 Blog - Latest articles on time tracking & e-invoices
 Discover exciting articles and current updates on time tracking, e-invoicing, controlling, and HR. Dive into our blog!
 Subscribe to new articles in your feed reader: RSS feed , Atom feed or JSON Feed .
-125 articles found
+127 articles found
+Timesheet PDF export straight from your time records
+Timesheet PDF export in ZEIT.IO: every filtered time record in the formats you know from invoices, built in the background and delivered by email link – without rates or amounts, in your organisation's language.
+Accounting TimeRecording
+Robert Reiz | December 06, 2026 - 09:14 UTC
+API now rejects unknown parameters with error 422
+The ZEIT.IO API rejects POST and PATCH requests with unknown fields and names them in the response. Contracts can now be fully configured via the API, and a page after the last one of a list answers with 404.
+Integrations Security
+Robert Reiz | December 06, 2026 - 07:37 UTC
 Expenses with multiple VAT rates: one receipt, one expense
 New in ZEIT.IO: every expense has lines with their own tax rate, quantity and comment. Credit notes and invoices take over each line as a line of their own, and existing expenses stay the same to the cent.
 Accounting CreditNotes
@@ -90,11 +98,3 @@ Your article catalogue in ZEIT.IO in minutes, not afternoons
 Articles can now be imported from CSV in the format of the article export – including customer limits and auto-add to new invoices. Duplicates and unknown customers are reported per line. New: customer filter and API POST /api/v1/org/product_items.
 Accounting E-Invoice
 Robert Reiz | October 20, 2026 - 06:37 UTC
-Binding supplier contracts – no paper, no signature, a complete record
-Conclude legally binding supplier contracts without paper: ZEIT.IO records every acceptance with timestamp, IP address and optional 2FA and sends both sides the contract as a PDF. Only approved times and expenses are paid.
-TimeRecording Supplier contracts CreditNotes
-Robert Reiz | October 15, 2026 - 09:21 UTC
-Cancellation invoices from suppliers: clearly linked, never paid twice
-Mark incoming invoices in ZEIT.IO as cancellations and link them to the original from the same supplier. Both are clearly highlighted in the list, negative amounts are accepted and every change is in the history.
-Accounting Controlling E-Invoice EN16931 XRechnung ZUGFeRD
-Robert Reiz | October 13, 2026 - 06:29 UTC
