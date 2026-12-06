@@ -1,30 +1,43 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**381 jobs**, newest first. Updated Sun Dec 6, 3:06 AM CST from 15,481 company job boards and other sources.
+**381 jobs**, newest first. Updated Sun Dec 6, 3:51 AM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-185 repeat listings (same company and title in another place or on another source) are merged into one row.
+211 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (27)](#sunday-nov-29-27)
+Coverage check: of 4,779 matching jobs that job sites and feeds listed this week, 1,224 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 5 (11)
+Jump to: [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (22)](#sunday-nov-29-22)
+
+## Sunday, Dec 6 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 5:28 PM | [Seasonal Receiving Support Associate, Part Time - Tysons Corner](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829849) | Ebwh Fa Us2 Oraclecloud Com | McLean, VA, United States +8 more | 75 | entry-level title |
+| 3:29 AM | [Merchandising Support Associate - SKIMS, Part Time - Century City](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830065) | Ebwh Fa Us2 Oraclecloud Com | Los Angeles, CA, United States +21 more | 75 | entry-level title |
+| 3:29 AM | [Vendor Stock Support Associate, Roosevelt Field - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830031) | Macy's | Garden City, NY, United States | 85 | entry-level title; 1+ yrs exp |
+| 3:29 AM | [Vendor Stock Support Associate, Short Hills - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830004) | Macy's | Short Hills, NJ, United States | 85 | entry-level title; 1+ yrs exp |
+| 3:29 AM | [Seasonal Administrative Support Associate, Part Time - Orlando](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829961) | Ebwh Fa Us2 Oraclecloud Com | Orlando, FL, United States +3 more | 85 | entry-level title; 1+ yrs exp |
+| 3:29 AM | [Seasonal Receiving Support Associate, Part Time - Roosevelt Field](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829935) | Ebwh Fa Us2 Oraclecloud Com | Garden City, NY, United States +9 more | 75 | entry-level title |
+| 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Menlo Park](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829938) | Macy's | Edison, NJ, United States | 75 | entry-level title |
+| 3:29 AM | [Receiving Support Associate, Part Time - Bergen County](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829928) | Ebwh Fa Us2 Oraclecloud Com | Hackensack, NJ, United States +5 more | 75 | entry-level title |
+| 3:28 AM | [Administrative Support Team Associate, Northlake Mall - NC - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829909) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
+| 3:28 AM | [Administrative Support Team Associate, Palisades Center - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829878) | Macy's | West Nyack, NY, United States | 85 | entry-level title; 1+ yrs exp |
+
+## Saturday, Dec 5 (8)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Manhasset](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829847) | Macy's | Manhasset, NY, United States | 75 | entry-level title; repost |
-| 5:28 PM | [Seasonal Administrative Support Associate, Part Time - Valley Fair](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829834) | Ebwh Fa Us2 Oraclecloud Com | Santa Clara, CA, United States +2 more | 85 | entry-level title; 1+ yrs exp |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Loveland Shops …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829824) | Macy's | Loveland, CO, United States | 75 | entry-level title |
 | 4:09 PM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/450adff0-f3d1-49dd-9c12-dfa993eece76) | Clera | San Francisco (onsite) | 85 | entry level (from the text); sponsors visas; repost |
 | date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/B9B5DCD4FC/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Security Field Service & Installation Technician](https://tggaccounting.bamboohr.com/careers/1148) | TGG Accounting | Clifton, New Jersey | 75 | entry level (from the text) |
 | 5:31 AM | [Quality Assurance Officer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266816-quality-assurance-officer) | Cityofnewyork | Kingston, NY, United States | 75 | entry level (from the text) |
-| 3:26 AM | [Receiving Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829777) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States +… | 75 | entry-level title |
 | 3:26 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829787) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:58 AM | [Help Desk Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79925424-92fe-42ae-ac9d-6c055f0a8336&ccId=19000101_000001&jobId=9201317967062_9&lang=en_US) | 79925424 92Fe 42Ae Ac9D 6C055… | Charlotte, NC | 70 | entry level (from the text); no future H-1B sponsorship |
 
-## Friday, Dec 4 (65)
+## Friday, Dec 4 (64)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -83,7 +96,6 @@ Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [
 | 8:07 AM | [Junior CNC Programmer](https://jobs.smartrecruiters.com/SmithsGroup2/744000165247721-junior-cnc-programmer) | Smiths Detection Group | Elmwood Park, NJ, United States | 85 | entry-level title; 1+ yrs exp |
 | 6:58 AM | [Rehab Tech/Admin Specialist - Lakeview Part time 32 hrs week](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165234514-rehab-tech-admin-specialist-lakeview-part-time-32-hrs-week) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
 | 6:44 AM | [Rotational Analyst, 2027 Leadership Development Program, Chicago](https://jobs.lever.co/ion/ab52a1a4-0523-43fc-8b56-d4bad6a83ea8) | ION Group | Chicago (onsite) | 80 | entry-level title |
-| 6:23 AM | [Merchandising Support Associate - Mens, Polo, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829440) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Orchard Town Ce…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829570) | Macy's | Westminster, CO, United States | 75 | entry-level title; repost |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Mayfair](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829548) | Macy's | Wauwatosa, WI, United States | 75 | entry-level title |
 | 3:29 AM | [Administrative Support Team Associate, South Coast Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829550) | Macy's | Costa Mesa, CA, United States | 85 | entry-level title; 1+ yrs exp |
@@ -392,7 +404,7 @@ Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [
 | 1:00 AM | [Trauma Data Associate](https://careers-commonspirit.icims.com/jobs/498343/trauma-data-associate/job) | St Mary Medical Center |  | 75 | entry-level title |
 | 1:00 AM | [Valve Tester - Contract to Direct](https://jobs.dayforcehcm.com/en-US/lpwgroup/Ladish-Jobs/jobs/539) | Lpwgroup | Houston, TX, US | 75 | 1+ yrs exp |
 
-## Sunday, Nov 29 (27)
+## Sunday, Nov 29 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -418,11 +430,6 @@ Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [
 | 4:56 PM (seen) | [software Engineer](https://app.dover.com/apply/aark/c470ccbf-7631-412a-a383-cfc216cb845e) | Aark | Raleigh, NC (onsite) | 60 | 1+ yrs exp; no future H-1B sponsorship |
 | 4:56 PM (seen) | [CPython Developer in Residence](https://pythonsoftwarefoundation.applytojob.com/apply/or9un7DlwI/CPython-Developer-In-Residence) | Pythonsoftwarefoundation | Beaverton, OR | 60 | 1+ yrs exp |
 | 4:56 PM (seen) | [Software Engineer](https://app.dover.com/apply/getcrate/b2a2069c-98d3-44f6-b961-babb76601f19) | Getcrate | United States; San Francisco, CA (hybrid) | 65 | entry level (from the text); repost |
-| 3:27 AM | [Administrative Support Team Associate, King of Prussia - The Court - …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828434) | Macy's | King of Prussia, PA, United States | 85 | entry-level title; 1+ yrs exp |
-| 3:27 AM | [Seasonal Administrative Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828414) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 85 | entry-level title; 1+ yrs exp |
-| 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Citrus Park](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828406) | Macy's | Tampa, FL, United States | 75 | entry-level title |
-| 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Topanga](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828401) | Macy's | Canoga Park, CA, United States | 75 | entry-level title |
-| 3:12 AM | [Online Chat Support Specialist](https://jobs.workable.com/view/sdhNHUKu8HVeKyNBnZWFEj/hybrid-online-chat-support-specialist-in-washington-at-dln-consulting-group) | DLN Consulting Group | Washington, District of Columbia (hybrid) | 75 | entry level (from the text); staffing/consulting firm: verify it's re… |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1915)
 
