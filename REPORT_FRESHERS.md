@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**381 jobs**, newest first. Updated Sat Dec 5, 7:56 PM CST from 15,481 company job boards and other sources.
+**381 jobs**, newest first. Updated Sat Dec 5, 8:26 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 185 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,667 matching jobs that job sites and feeds listed this week, 1,194 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (27)](#sunday-nov-29-27)
 
@@ -430,6 +432,7 @@ Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:23 PM | [Quality Assurance Specialist (BXG)](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28099) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States; Orlando, … (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:59 PM | [Docker Support Engineer](https://jobs.lever.co/servicerocket/8e7af1b8-2e0c-412a-b08e-02049a88faf6) | Servicerocket | Remote (US), United States (remote) | 57 | rules: 3+ yrs exp; needs: security clearance |
 | 5:03 PM | [Developer Relations](https://jobs.ashbyhq.com/Clera/5ac2e230-6a94-4106-b172-baa7ab9c5b06) | Clera | Palo Alto (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:47 PM | [Application Engineer (FAE/AE)](https://jobs.ashbyhq.com/Clera/67e003c1-d210-4e86-84b3-e5fbe08cfc81) | Clera | United States (onsite) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
@@ -829,6 +832,5 @@ Jump to: [Sat 5 (11)](#saturday-dec-5-11) · [Fri 4 (65)](#friday-dec-4-65) · [
 | 2:08 PM | [Advanced Robotics Systems Service Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=270cde4b-cc14-4dc5-9a7c-227061a80e8c&ccId=19000101_000001&jobId=9201254591231_146&lang=en_US) | 270Cde4B Cc14 4Dc5 9A7C 22706… | Mission, KS; Kansas City, MO | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
 | 2:07 PM | [Cyber Security Analyst (Mid Level)](https://mtsi-va.eightfold.ai/careers/job/1133917261538) | Mtsi Va | San Diego, CA, US (onsite) | 65 | rules: 3+ yrs exp; needs: Security Clearance |
 | 2:06 PM | [Propulsion System SIL/HIL Core Models Engineer](https://ford.eightfold.ai/careers/job/563568454246876) | Ford | Dearborn, MI, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:06 PM | [Propulsion System SIL/HIL Core Models Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74757) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
