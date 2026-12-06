@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**385 jobs**, newest first. Updated Sun Dec 6, 1:14 PM CST from 15,481 company job boards and other sources.
+**385 jobs**, newest first. Updated Sun Dec 6, 1:58 PM CST from 15,436 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 211 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,992 matching jobs that job sites and feeds listed this week, 1,282 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (64)](#friday-dec-4-64) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (55)](#monday-nov-30-55) · [Sun 29 (22)](#sunday-nov-29-22)
 
@@ -439,6 +441,7 @@ Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:55 PM | [Software Engineer - Network Systems](https://jobs.smartrecruiters.com/AristaNetworks/744000165544369-software-engineer-network-systems) | Arista Networks | Santa Clara, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:04 AM | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/e6e2e446-e064-48ac-b3f7-90c3fba75af4) | Clera | New York (remote) | 47 | rules: 10+ yrs exp; sponsors visas; asks for 10+ years of experience |
 | 11:03 AM | [Product Engineer (Software Engineer)](https://jobs.ashbyhq.com/Clera/a6fd914a-1924-4c36-9f3c-8ec855027674) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | date only | [Software Developer](https://hp.eightfold.ai/careers/job/45845759) | Hp | Ness Ziona, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -838,6 +841,5 @@ Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | 2:39 PM | [Vehicle Integration: EDS Routing Design Engineer](https://jobs.ashbyhq.com/aurora-operations-inc/ef5251cf-6268-4d1c-9e7d-a914bbf316a6) | Aurora Innovation | Pittsburgh, PA (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:39 PM | [Service Desk Technician](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98694) | WSP | United States | 60 | rules: 3+ yrs exp; needs: US citizenship is required |
 | 2:38 PM | [Test Engineer](https://job-boards.greenhouse.io/efficientcomputer/jobs/4517131009) | Efficient Computer | San Francisco, Bay Area | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:38 PM | [Linux Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=199260cf-4b15-410c-9970-1d94a408c2d5&ccId=19000101_000001&jobId=9201502828146_69&lang=en_US) | 199260Cf 4B15 410C 9970 1D94A… | Laurel, MD | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
