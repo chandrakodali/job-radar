@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**234 jobs**, newest first. Updated Sun Dec 6, 2:21 PM CST from 15,481 company job boards and other sources.
+**234 jobs**, newest first. Updated Sun Dec 6, 2:37 PM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,453 matching jobs that job sites and feeds listed this week, 1,227 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (36)](#friday-dec-4-36) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (24)](#sunday-nov-29-24)
 
@@ -282,12 +284,13 @@ Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 4:07 PM (seen) | [AI Platform Engineer](https://app.dover.com/apply/harperinsure/f338a393-83d8-45c3-902b-7ede1b44df51) | Harperinsure | San Francisco, CA (onsite) | 60 | sponsors visas |
 | 4:07 PM (seen) | [Senior DevOps Engineer (Security)](https://app.dover.com/apply/suncoredigital/f61e0a80-dfd6-4157-89c2-893981642bf9) | Suncoredigital | Scottsdale, AZ; London, United Kingdom;… (hybrid) | 50 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (496)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (497)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:37 PM (seen) | [Security Infrastructure Senior Engineer](https://talentleaderscanada.catsone.com/careers/60492-General/jobs/16879293-Security-Infrastructure-Senior-Engineer/) | Talentleaderscanada |  | 20 | rules: 7+ yrs exp; senior title; location unclear; staffing/consultin… |
 | 2:03 PM | [Senior Deployment Engineer - Supply Chain](https://job-boards.greenhouse.io/celonis/jobs/8209130003?gh_jid=8209130003) | Celonis | Raleigh, US, North Carolina | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 12:32 PM | [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 57 | rules: senior title, years not stated; E-Verify; needs: Top Secret cl… |
 | 11:17 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8448466?gh_jid=8448466) | Roblox | Ashburn, Virginia, United States +1 more | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
@@ -687,7 +690,6 @@ Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o8I9Bfwk) | Visionist | Columbia, MD, United States; Laurel, MD… | 45 | rules: 6+ yrs exp; needs: security clearance |
 | date only | [Amazon Dedicated Cloud Engineer, AI/ML](https://www.amazon.jobs/en/jobs/10617048/amazon-dedicated-cloud-engineer-ai-ml) | Amazon Development Center U.S… | Arlington, Virginia, USA | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | date only | [Cloud Hardware Engineer - Interconnects, Annapurna Labs](https://www.amazon.jobs/en/jobs/10611154/cloud-hardware-engineer-interconnects-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Cupertino, California, USA | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [Senior Platform Engineer, AI Platform Security](https://nvidia.eightfold.ai/careers/job/893399032489) | Nvidia | Santa Clara, CA, US; Austin, TX, US; We… (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
