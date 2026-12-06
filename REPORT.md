@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**234 jobs**, newest first. Updated Sun Dec 6, 11:21 AM CST from 15,481 company job boards and other sources.
+**234 jobs**, newest first. Updated Sun Dec 6, 11:37 AM CST from 15,436 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,388 matching jobs that job sites and feeds listed this week, 1,190 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (36)](#friday-dec-4-36) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (46)](#tuesday-dec-1-46) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (24)](#sunday-nov-29-24)
 
@@ -282,12 +284,13 @@ Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 4:07 PM (seen) | [AI Platform Engineer](https://app.dover.com/apply/harperinsure/f338a393-83d8-45c3-902b-7ede1b44df51) | Harperinsure | San Francisco, CA (onsite) | 60 | sponsors visas |
 | 4:07 PM (seen) | [Senior DevOps Engineer (Security)](https://app.dover.com/apply/suncoredigital/f61e0a80-dfd6-4157-89c2-893981642bf9) | Suncoredigital | Scottsdale, AZ; London, United Kingdom;… (hybrid) | 50 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (494)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (495)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:17 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8448466?gh_jid=8448466) | Roblox | Ashburn, Virginia, United States +1 more | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 12:04 AM | [Senior DevOps Engineer (IL5 / FedRAMP High)](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 57 | rules: senior title, years not stated; E-Verify; needs: must be a U.S… |
 | 4:15 PM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/7a924016-8a7a-40d1-80b4-5c37c76142ad) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | date only | [Sr. Software Development Engineer, Leo Production Engineering Platfor…](https://www.amazon.jobs/en/jobs/10617881/sr-software-development-engineer-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; senior title; needs: ITAR |
@@ -687,7 +690,6 @@ Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | date only | [Senior Platform Engineer, AI Platform Security](https://nvidia.eightfold.ai/careers/job/893399032489) | Nvidia | Santa Clara, CA, US; Austin, TX, US; We… (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Software Engineering Technical Leader - SRE](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023565EXTERNALENGLOBAL) | Cisco | Chicago, Illinois, United States of Ame… | 40 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Site Reliability Engineer Platforms  Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031788EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [Platform & Cloud - Site Reliability Engineer (SRE)](https://morganstanley.eightfold.ai/careers/job/549801076340) | Morganstanley | Alpharetta, GA, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
 
