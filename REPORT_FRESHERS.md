@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**392 jobs**, newest first. Updated Sun Dec 6, 3:17 PM CST from 15,868 company job boards and other sources.
+**392 jobs**, newest first. Updated Sun Dec 6, 3:58 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 211 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,002 matching jobs that job sites and feeds listed this week, 1,284 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (56)](#monday-nov-30-56) · [Sun 29 (22)](#sunday-nov-29-22)
 
@@ -440,12 +442,16 @@ Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | 4:56 PM (seen) | [CPython Developer in Residence](https://pythonsoftwarefoundation.applytojob.com/apply/or9un7DlwI/CPython-Developer-In-Residence) | Pythonsoftwarefoundation | Beaverton, OR | 60 | 1+ yrs exp |
 | 4:56 PM (seen) | [Software Engineer](https://app.dover.com/apply/getcrate/b2a2069c-98d3-44f6-b961-babb76601f19) | Getcrate | United States; San Francisco, CA (hybrid) | 65 | entry level (from the text); repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1967)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1971)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:58 PM (seen) | [Penetration Tester](https://beyondsof.catsone.com/careers/95259-General/jobs/16876327-Penetration-Tester/) | Beyondsof |  | 45 | rules: 4+ yrs exp; needs: Top Secret clearance |
+| 3:58 PM (seen) | [DevSecOps Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875158-DevSecOps-Engineer/) | Beyondsof |  | 30 | rules: 7+ yrs exp; needs: Top Secret clearance |
+| 3:58 PM (seen) | [Solutions Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875148-Solutions-Engineer/) | Beyondsof |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 3:11 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5502977008) | Loftfederal | Arvada, Colorado | 45 | rules: 7+ yrs exp; needs: TS clearance |
 | 3:00 PM (seen) | [Incident Response Security Analyst MDDR United States](https://jobs.jobvite.com/varonis/job/oiw4Afwc?nl=1) | Varonis | MDDR United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:00 PM (seen) | [MDR Security Engineer MDDR United States](https://jobs.jobvite.com/varonis/job/ob7mAfwY?nl=1) | Varonis | MDDR United States | 45 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 3:00 PM (seen) | [Security Engineer MDDR United States](https://jobs.jobvite.com/varonis/job/obw3Afw4?nl=1) | Varonis | MDDR United States | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -842,9 +848,5 @@ Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | 4:12 PM | [SQL Database Administrator (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647819) | Citizant Inc | Washington, DC, United States | 38 | rules: 7+ yrs exp; needs: Security Clearance |
 | 4:10 PM | [DevOps Engineer (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647858) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:09 PM | [.Net Developer (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648020) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; needs: Security Clearance |
-| 4:05 PM | [IT Service Desk Analyst](https://job-boards.greenhouse.io/realchemistry/jobs/5501540008) | Real Chemistry | Water Street - New York | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:54 PM | [Avionics Integration Technician](https://jobs.lever.co/hermeus/4e581621-4daa-4ab9-80ad-b17a2a285811) | Hermeus | Los Angeles, CA (onsite) | 65 | rules: 3+ yrs exp; needs: export controls, and therefore, must eit |
-| 3:54 PM | [Software Engineer, Data Platform](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) | Sofi | Seattle, Washington | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 3:53 PM | [Security Program Analyst](https://mobius-llc.com/careers?gh_jid=5316441007) | Mobius | Suitland, MD | 45 | rules: 5+ yrs exp; needs: security clearance |
 
 </details>
