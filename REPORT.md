@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**245 jobs**, newest first. Updated Sun Dec 6, 3:21 PM CST from 15,868 company job boards and other sources.
+**245 jobs**, newest first. Updated Sun Dec 6, 3:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,467 matching jobs that job sites and feeds listed this week, 1,236 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (24)](#sunday-nov-29-24)
 
@@ -293,17 +295,19 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 4:07 PM (seen) | [AI Platform Engineer](https://app.dover.com/apply/harperinsure/f338a393-83d8-45c3-902b-7ede1b44df51) | Harperinsure | San Francisco, CA (onsite) | 60 | sponsors visas |
 | 4:07 PM (seen) | [Senior DevOps Engineer (Security)](https://app.dover.com/apply/suncoredigital/f61e0a80-dfd6-4157-89c2-893981642bf9) | Suncoredigital | Scottsdale, AZ; London, United Kingdom;… (hybrid) | 50 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (511)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (513)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:37 PM (seen) | [DevSecOps Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875158-DevSecOps-Engineer/) | Beyondsof |  | 30 | rules: 7+ yrs exp; needs: Top Secret clearance |
 | 3:11 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5502977008) | Loftfederal | Arvada, Colorado | 45 | rules: 7+ yrs exp; needs: TS clearance |
 | 2:37 PM (seen) | [Security Infrastructure Senior Engineer](https://talentleaderscanada.catsone.com/careers/60492-General/jobs/16879293-Security-Infrastructure-Senior-Engineer/) | Talentleaderscanada |  | 20 | rules: 7+ yrs exp; senior title; location unclear; staffing/consultin… |
 | 2:03 PM | [Senior Deployment Engineer - Supply Chain](https://job-boards.greenhouse.io/celonis/jobs/8209130003?gh_jid=8209130003) | Celonis | Raleigh, US, North Carolina | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 12:32 PM | [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 57 | rules: senior title, years not stated; E-Verify; needs: Top Secret cl… |
 | 11:17 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8448466?gh_jid=8448466) | Roblox | Ashburn, Virginia, United States +1 more | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
+| date only | [Senior Cloud Hardware Development Engineer, Network Product Developme…](https://www.amazon.jobs/en/jobs/10621677/senior-cloud-hardware-development-engineer-network-product-development) | Amazon Data Services, Inc. | Cupertino, California, USA | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:04 AM | [Senior DevOps Engineer (IL5 / FedRAMP High)](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 57 | rules: senior title, years not stated; E-Verify; needs: must be a U.S… |
 | 4:15 PM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/7a924016-8a7a-40d1-80b4-5c37c76142ad) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | date only | [Sr. Software Development Engineer, Leo Production Engineering Platfor…](https://www.amazon.jobs/en/jobs/10617881/sr-software-development-engineer-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; senior title; needs: ITAR |
@@ -697,8 +701,6 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 1:04 PM | [Senior Site Reliability Engineer- CTJ- Secret (Cleared Environments)](https://microsoft.eightfold.ai/careers/job/1970393556940406) | Microsoft | Redmond, WA, US (onsite) | 65 | rules: 4+ yrs exp; senior title; needs: Security Clearance |
 | 12:58 PM | [Application Support Engineer](https://job-boards.greenhouse.io/devtechnology/jobs/8953296002) | Dev Technology Group | Reston, VA | 30 | rules: 5+ yrs exp; needs: Public Trust clearance |
 | 12:02 PM | [Site IT Systems Engineer, Ford Energy](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72190) | Ford Motor Company | Glendale, KY, United States (onsite) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 12:02 PM | [Site IT Systems Engineer, Ford Energy](https://ford.eightfold.ai/careers/job/563568453962316) | Ford | Glendale, KY, US (onsite) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 11:39 AM | [Senior Software Test Infrastructure Engineer](https://job-boards.greenhouse.io/echo/jobs/4522935009) | Echo | San Francisco, CA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
 
