@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**211 jobs**, newest first. Updated Mon Dec 7, 11:51 AM CST from 15,868 company job boards and other sources.
+**213 jobs**, newest first. Updated Mon Dec 7, 12:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-94 repeat listings (same company and title in another place or on another source) are merged into one row.
+97 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (16)](#monday-nov-30-16)
+Coverage check: of 3,638 matching jobs that job sites and feeds listed this week, 1,389 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (9)
+Jump to: [Mon 7 (10)](#monday-dec-7-10) · [Sun 6 (10)](#sunday-dec-6-10) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (16)](#monday-nov-30-16)
+
+## Monday, Dec 7 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:02 PM | [Site Design Engineer - Water Infrastructure](https://jobs.smartrecruiters.com/Ramboll3/744000165813719-site-design-engineer-water-infrastructure) | Ramboll | New York, New York, , United States +3 … | 60 | 4+ yrs exp |
 | 11:00 AM | [Senior Software Engineer - AI Infrastructure, System Software](https://microsoft.eightfold.ai/careers/job/1970393556971513) | Microsoft | US; Redmond, WA, US; Mountain View, CA,… (onsite) | 65 | 4+ yrs exp; senior title |
 | date only | [Systems Development Engineer, Managed Edge Compute (Amazon Robotics)](https://www.amazon.jobs/en/jobs/10621963/systems-development-engineer-managed-edge-compute-amazon-robotics) | Amazon.com Services LLC | Austin, Texas, USA | 75 | 1+ yrs exp |
 | 10:45 AM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000165801298-site-reliability-engineer) | NBCUniversal | New York, NEW YORK, United States (hybrid) | 65 | 3+ yrs exp |
@@ -22,11 +25,12 @@ Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
 | 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
 
-## Sunday, Dec 6 (9)
+## Sunday, Dec 6 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:57 PM | [Engineer - Infrastructure](https://jobs.ashbyhq.com/xero/f9bc0b3e-a51a-402c-8b7b-cb8ee8abb0f7) | Xero | CAN: Toronto (111 Richmond Street West) (hybrid) | 70 |  |
+| 11:00 PM | [DevOps Application Developer](https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8692) | Njr | Wall, NJ, US | 60 | 3+ yrs exp |
 | 9:42 PM | [Site Reliability Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805277) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 | 5:00 PM | [Stage de fin d'études - DevOps (6 mois)](https://careers-fr-soitec.icims.com/jobs/4421/stage-de-fin-d%27%c3%a9tudes---devops-%286-mois%29/job) | SOITEC-fr | Bernin (près de Grenoble), France | 65 |  |
 | 3:07 PM (seen) | [Technical Support Specialist - Linux POS Systems](https://ats.rippling.com/combase-usa/jobs/0375e7f1-1176-49d2-b3db-b70f7b90741f) | Combase Usa | North Las Vegas, NV (onsite) | 40 |  |
@@ -259,13 +263,16 @@ Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 1:26 PM | [Network Engineer](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20012) | ACI Worldwide | Omaha, NE, United States (hybrid) | 60 | 2+ yrs exp; no future H-1B sponsorship |
 | 1:07 PM (seen) | [Senior DevOps Engineer](https://ats.rippling.com/nerdio-careers/jobs/fc59ddf5-e179-4e37-91a1-6d2b49244d31) | Nerdio | Remote (United States) (remote) | 37 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (443)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (446)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 2:48 PM | [IT System Administrator II (FT) - Savannah, GA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ce221109-aaa3-47b2-aead-38a00b716f6f&ccId=19000101_000001&jobId=9201280468912_54&lang=en_US) | Ce221109 Aaa3 47B2 Aead 38A00… | Savannah, GA | 45 | rules: adjacent title, little DevOps/cloud work in the text |
+| 12:03 PM | [DevOps Engineer](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5503936008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 45 | rules: 6+ yrs exp; needs: must be a U.S. citizen |
+| 12:02 PM | [Cloud Engineer](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5503885008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 45 | rules: 7+ yrs exp; needs: must be a U.S. citizen |
+| 11:46 AM | [Senior Network Engineer, AI Infra](https://careers.roblox.com/jobs/8440674?gh_jid=8440674) | Roblox | San Mateo, CA, United States | 45 | rules: 3+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
 | 11:18 AM | [Senior Data Platform Engineer, Batch](https://jobs.ashbyhq.com/CloudZero/6cb7c495-afd3-4dbd-ad92-e520f724f6cf) | CloudZero | Boston, MA; San Francisco, CA (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Security Data Platform Engineer](https://citi.eightfold.ai/careers/job/859039172651) | Citi | Mississauga, ON, CA +1 more (hybrid) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | date only | [Data Systems Administrator - Network Services](https://ilsos.applytojob.com/apply/P2gkyGy5mE/Data-Systems-Administrator-Network-Services) | Illinois Secretary of State | Springfield, IL | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
@@ -662,9 +669,6 @@ Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 8:46 PM | [IT Cloud and Security Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fdec5e01-7972-4ed7-916b-39eacf46093c&ccId=19000101_000001&jobId=9200921322742_1&lang=en_US) | Fdec5E01 7972 4Ed7 916B 39Eac… | Maple Grove, MN; San Jose, California | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
 | 7:57 PM | [Senior Embedded Engineer - Build, CI/CD and Release](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305676) | Uber | Sunnyvale, CA, United States | 25 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 7:18 PM | [IT Systems Engineer](https://jobs.lever.co/arraylabs.io/895b787d-7609-4195-b210-07fd666ae93e) | Array Labs | Redwood City, CA (onsite) | 50 | rules: 3+ yrs exp; needs: security clearance |
-| 7:07 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000164428889-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:59 PM | [Sr IT Systems Engineer, Identity & Automation](https://job-boards.greenhouse.io/thetradedesk/jobs/5312395007) | The Trade Desk | Ventura | 25 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
-| 6:53 PM | [Production Engineer, 1st shift, Tonganoxie, KS](https://dsm.eightfold.ai/careers/job/562949979000114) | Dsm | Tonganoxie, KS, US (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 
 </details>
 
