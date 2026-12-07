@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**70 jobs**, newest first. Updated Mon Dec 7, 8:21 AM CST from 15,823 company job boards.
+**70 jobs**, newest first. Updated Mon Dec 7, 8:37 AM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 51 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,442 matching jobs that job sites and feeds listed this week, 2,427 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11)
 
@@ -115,7 +113,7 @@ Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 
 | date only | [Full Stack Developer](https://careers.varsitybrands.com/global/en/job/VABRUSJR114516EXTERNALENUS) | Varsity Brands |  | 60 | 0-2 yrs exp; requires Java |
 | 8:46 AM | [Senior Software Engineer Backend Java - Fraud Prevention](https://mercadolibre.eightfold.ai/careers/job/45823493) | Mercadolibre | CABA, CABA, AR (onsite) | 60 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (108)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (105)
 
 <details><summary>Show</summary>
 
@@ -215,8 +213,6 @@ Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 
 | 2:25 PM | [Senior Full Stack Software Engineer - Java/AWS](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214461) | DTCC | Tampa, FL, United States; Jersey City, … | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:42 PM | [Senior Software Engineer  (Data Pipeline Team)](https://jobs.ashbyhq.com/amplitude/c488d5fb-bb1e-4783-ad9a-3412324d4807) | Amplitude | San Francisco | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:35 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351916) | Oracle | Nashville, TN, United States | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| date only | [Cleared Full Stack Software Engineer – Java and Vue](https://bestgateengineering.applytojob.com/apply/R5WARzS7gI/Cleared-Full-Stack-Software-Engineer-Java-And-Vue) | Bestgate Engineering | Annapolis Junction, MD | 45 | rules: 14+ yrs exp; needs: Active TS/SCI |
-| date only | [Cleared Cloud Software Engineer](https://bestgateengineering.applytojob.com/apply/uCDmlDcNYL/Cleared-Cloud-Software-Engineer) | Bestgate Engineering | Columbia, MD | 30 | rules: 11+ yrs exp; requires Java; needs: Active TS/SCI |
 | date only | [Cleared Java Software Engineer – Enterprise Systems](https://bestgateengineering.applytojob.com/apply/U0YEKqTqAH/Cleared-Java-Software-Engineer-Enterprise-Systems) | Bestgate Engineering | Annapolis Junction, MD | 45 | rules: 7+ yrs exp; needs: Security Clearance |
 | date only | [Senior Full Stack .NET Software Engineer](https://citi.eightfold.ai/careers/job/859038268030) | Citi | Irving, TX, US; Jacksonville, FL, US (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o8I9Bfwk) | Visionist | Columbia, MD, United States; Laurel, MD… | 30 | rules: 6+ yrs exp; requires Java; needs: security clearance |
@@ -226,7 +222,6 @@ Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 
 | 9:32 AM | [Senior Software Engineer (Full Stack)](https://hdbt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17335) | Hdbt Fa Us2 Oraclecloud Com | Orlando, FL, United States (hybrid) | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:27 AM | [Software Engineer, Core Software Engineering](https://jobs.lever.co/jobgether/2ce80369-2ddf-4bf6-90c4-971c89a665a9) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 9:20 AM | [Senior Software Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26801) | Pearson | Bloomington, MN, United States (remote) | 27 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
-| 7:38 AM | [Senior JAVA Voice Engineer (CX Platform)](https://jobs.smartrecruiters.com/Miratech1/744000164304099-senior-java-voice-engineer-cx-platform-) | Miratech1 | New York, NY, United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:00 PM | [Jr Software Engineer](https://careers-riversideresearch.icims.com/jobs/4454/jr-software-engineer/job) | Riverside Research | Beavercreek, OH, United States | 70 | rules: entry-level title; 0-2 yrs exp; requires Java; needs: security… |
 | 11:00 PM | [Senior Software Engineer](https://careers-mercuryinsurance.icims.com/jobs/8343/senior-software-engineer/job) | Mercury Insurance | Remote, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 
