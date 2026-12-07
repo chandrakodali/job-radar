@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**362 jobs**, newest first. Updated Mon Dec 7, 11:26 AM CST from 15,823 company job boards and other sources.
+**362 jobs**, newest first. Updated Mon Dec 7, 11:42 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 203 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,602 matching jobs that job sites and feeds listed this week, 1,346 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (21)](#monday-dec-7-21) · [Sun 6 (15)](#sunday-dec-6-15) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (73)](#wednesday-dec-2-73) · [Tue 1 (67)](#tuesday-dec-1-67) · [Mon 30 (30)](#monday-nov-30-30)
 
@@ -412,7 +410,7 @@ Jump to: [Mon 7 (21)](#monday-dec-7-21) · [Sun 6 (15)](#sunday-dec-6-15) · [Sa
 | 12:22 PM | [Technical Support Engineer - UEX](https://microsoft.eightfold.ai/careers/job/1970393557070176) | Microsoft | Irving, TX, US; Charlotte, NC, US (onsite) | 80 | 1+ yrs exp |
 | 12:08 PM | [Technical Software Support Engineer I](https://job-boards.greenhouse.io/axon/jobs/7822062003) | Axon | Scottsdale, Arizona, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1715)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1690)
 
 <details><summary>Show</summary>
 
