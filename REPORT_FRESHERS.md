@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**377 jobs**, newest first. Updated Mon Dec 7, 2:27 PM CST from 15,823 company job boards and other sources.
+**377 jobs**, newest first. Updated Mon Dec 7, 2:43 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 223 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,664 matching jobs that job sites and feeds listed this week, 1,362 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (46)](#monday-dec-7-46) · [Sun 6 (17)](#sunday-dec-6-17) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (72)](#wednesday-dec-2-72) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (24)](#monday-nov-30-24)
 
@@ -427,7 +425,7 @@ Jump to: [Mon 7 (46)](#monday-dec-7-46) · [Sun 6 (17)](#sunday-dec-6-17) · [Sa
 | 3:18 PM | [Autonomy Software Engineer](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854) | Skydio | San Mateo, California, United States (hybrid) | 95 | 1+ yrs exp; entry level (from the text); E-Verify |
 | 2:44 PM | [Implementation Specialist](https://jobs.ashbyhq.com/permitflow/7a22e2a1-c2af-4933-80b7-07d4af3627aa) | Permitflow | California (remote) | 72 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1726)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1688)
 
 <details><summary>Show</summary>
 
