@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**70 jobs**, newest first. Updated Sun Dec 6, 9:48 PM CST from 15,868 company job boards.
+**70 jobs**, newest first. Updated Sun Dec 6, 10:57 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-48 repeat listings (same company and title in another place or on another source) are merged into one row.
+51 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 6 (1)](#sunday-dec-6-1) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11)
+Coverage check: of 5,115 matching jobs that job sites and feeds listed this week, 2,284 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Sunday, Dec 6 (1)
+Jump to: [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (16)](#thursday-dec-3-16) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (11)](#monday-nov-30-11)
+
+## Sunday, Dec 6 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:43 PM | [Software Engineer III - Fullstack(Java/AWS/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812266) | JP Morgan Chase | Palo Alto, CA, United States +6 more | 60 | 3+ yrs exp; senior title |
 | date only | [Software Developer](https://hp.eightfold.ai/careers/job/45845759) | Hp | Ness Ziona, Center District, IL (onsite) | 45 | 3+ yrs exp; requires Java |
 
 ## Saturday, Dec 5 (1)
@@ -20,11 +23,10 @@ Jump to: [Sun 6 (1)](#sunday-dec-6-1) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 
 |---|---|---|---|---:|---|
 | 8:07 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/ChartHop/bd27addb-5e0f-48a5-b93e-d903b4a8e76c) | ChartHop | Remote US (remote) | 37 | senior title, years not stated; requires Java |
 
-## Friday, Dec 4 (11)
+## Friday, Dec 4 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 4:07 PM | [Software Engineer III - Java / AI / Spark / SRE](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798563) | JP Morgan Chase | Chicago, IL, United States; Plano, TX, … | 60 | 3+ yrs exp; senior title |
 | 3:37 PM | [Hiring: Java Full Stack Developer (Fixed Income / Capital Markets) / …](https://jobs.smartrecruiters.com/TMSLLC/744000165335219-hiring-java-full-stack-developer-fixed-income-capital-markets-nyc-ny-5-days-onsite-12-months-w2-c2c) | Tmsllc | New York, NY, United States | 65 |  |
 | 2:17 PM | [Software Engineer, Toast Delivery Services](https://careers.toasttab.com/jobs?gh_jid=8167216) | Toast | Remote, US (remote) | 47 | requires Java |
 | 2:02 PM | [Senior Software Engineer - Compute](https://careers.roblox.com/jobs/8447898?gh_jid=8447898) | Roblox | San Mateo, CA, United States | 45 | 4+ yrs exp; senior title; requires Java |
