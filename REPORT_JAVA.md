@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Mon Dec 7, 9:36 AM CST from 15,868 company job boards.
+**69 jobs**, newest first. Updated Mon Dec 7, 9:36 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 52 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,490 matching jobs that job sites and feeds listed this week, 2,450 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (10)](#monday-nov-30-10)
 
@@ -123,7 +125,7 @@ Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| date only | [Senior Security Data Platform Engineer](https://citi.eightfold.ai/careers/job/859039172651) | Citi | Mississauga, ON, CA (hybrid) | 35 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
+| date only | [Senior Security Data Platform Engineer](https://citi.eightfold.ai/careers/job/859039172651) | Citi | Mississauga, ON, CA +1 more (hybrid) | 35 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 8:49 AM | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full…](https://jobs.smartrecruiters.com/SyncreonConsulting/744000165771526-java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 8:27 AM | [Java Full Stack Developer with AI](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/687460) | HEXAWARE | United States | 40 | rules: 8+ yrs exp; no future H-1B sponsorship; asks for 8+ years of e… |
 | 8:22 AM | [Software Engineer III](https://jobs.lever.co/agile-defense/0c06216a-c9f8-49c4-928d-6931cbbfd04e) | Agile Defense | Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
