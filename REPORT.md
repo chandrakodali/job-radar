@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**227 jobs**, newest first. Updated Sun Dec 6, 10:21 PM CST from 15,868 company job boards and other sources.
+**226 jobs**, newest first. Updated Sun Dec 6, 10:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-94 repeat listings (same company and title in another place or on another source) are merged into one row.
+93 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (4)](#sunday-nov-29-4)
+Coverage check: of 3,241 matching jobs that job sites and feeds listed this week, 1,186 (36%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (3)](#sunday-nov-29-3)
 
 ## Sunday, Dec 6 (7)
 
@@ -266,21 +268,21 @@ Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 3:33 AM | [7655 - Cloud DevOps Engineer](https://softtek.eightfold.ai/careers/job/893398972899) | Softtek | ES (onsite) | 65 | location unclear |
 | 1:37 AM (seen) | [DevOps Engineer](https://app.dover.com/apply/evolute/af77c28a-7ca6-4abd-89f9-9fb431892c6a) | Evolute | San Francisco, CA (onsite) | 55 |  |
 
-## Sunday, Nov 29 (4)
+## Sunday, Nov 29 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [SME Infrastructure Engineer](https://careers-bcore.icims.com/jobs/3496/sme-infrastructure-engineer/job) | Bcore | Chantilly, VA, United States | 65 |  |
 | 11:00 PM | [Platform Engineer II](https://careers-blackhawknetwork.icims.com/jobs/28173/platform-engineer-ii/job) | Blackhawk Network Holdings | Pleasanton, CA, United States | 60 |  |
 | 11:00 PM | [Project Engineer - Water/Wastewater Infrastructure](https://careers-dewberry.icims.com/jobs/17164/project-engineer---water-wastewater-infrastructure/job) | Dewberry | Raleigh, NC, United States | 48 | 4+ yrs exp; no future H-1B sponsorship |
-| 10:37 PM (seen) | [SRE II Enterprise Tech Support (Virtualization & Networking)](https://jobs.jobvite.com/nutanix/job/oYJVAfwW) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (444)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (445)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:13 AM | [Production Engineering Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713878) | Yusa Corporation | Washington Court House, OH, United Stat… | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:37 PM (seen) | [DevSecOps Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875158-DevSecOps-Engineer/) | Beyondsof |  | 30 | rules: 7+ yrs exp; needs: Top Secret clearance |
 | 3:11 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5502977008) | Loftfederal | Arvada, Colorado | 45 | rules: 7+ yrs exp; needs: TS clearance |
 | 2:37 PM (seen) | [Security Infrastructure Senior Engineer](https://talentleaderscanada.catsone.com/careers/60492-General/jobs/16879293-Security-Infrastructure-Senior-Engineer/) | Talentleaderscanada |  | 20 | rules: 7+ yrs exp; senior title; location unclear; staffing/consultin… |
@@ -680,7 +682,6 @@ Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 2:27 PM | [DevOps Engineer - Onsite - Baltimore, MD](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&ccId=19000101_000001&jobId=9201705353602_3&lang=en_US) | 4C9A1F1D Ff7A 41E9 9B4A Aecb5… | Falls Church, VA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:34 PM | [Senior Software Security Engineer - Linux Infrastructure Team](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4556) | Akamai Technologies | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:27 PM | [Early Career - Network Engineer (RAN Optimization)](https://ericsson.eightfold.ai/careers/job/563121777544820) | Ericsson | Plano, TX, US (hybrid) | 70 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; adj… |
-| 1:20 PM | [Senior Site Reliability Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4538) | Akamai Technologies | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
 
