@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**53 jobs**, newest first. Updated Mon Dec 7, 7:42 AM CST from 15,868 company job boards and other sources.
+**53 jobs**, newest first. Updated Mon Dec 7, 8:28 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 843 matching jobs that job sites and feeds listed this week, 200 (23%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (11)](#monday-nov-30-11)
 
@@ -96,12 +98,13 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 
 | 11:16 AM | [IT Lab Systems Administrator](https://jobs.gem.com/helix/am9icG9zdDo8OdNRIc1rMKdkAvH_--gK) | Helix | San Diego, CA (onsite) | 55 | network work in the text |
 | 10:46 AM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349804) | Oracle | Reston, VA, United States; Seattle, WA,… | 50 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (103)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (104)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:24 AM | [Senior Engineer, Network Security](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359021) | Lifepoint Health | TN, United States (remote) | 22 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | 3:11 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5502977008) | Loftfederal | Arvada, Colorado | 30 | rules: 7+ yrs exp; network work in the text; needs: TS clearance |
 | 11:17 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8448466?gh_jid=8448466) | Roblox | Ashburn, Virginia, United States +1 more | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:08 PM | [IP Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4163822) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 38 | rules: 5+ yrs exp; needs: Secret Clearance |
