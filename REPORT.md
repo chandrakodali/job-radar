@@ -1,17 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**216 jobs**, newest first. Updated Mon Dec 7, 3:21 PM CST from 15,868 company job boards and other sources.
+**217 jobs**, newest first. Updated Mon Dec 7, 3:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-93 repeat listings (same company and title in another place or on another source) are merged into one row.
+88 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (17)](#monday-dec-7-17) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (42)](#wednesday-dec-2-42) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (12)](#monday-nov-30-12)
+Coverage check: of 3,721 matching jobs that job sites and feeds listed this week, 1,441 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (17)
+Jump to: [Mon 7 (19)](#monday-dec-7-19) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (12)](#monday-nov-30-12)
+
+## Monday, Dec 7 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:37 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/76757682-8079-4d22-8743-d5b26654345d) | Bluemantis | Onsite (onsite) | 40 |  |
+| 3:37 PM (seen) | [Senior Platform Engineer](https://ats.rippling.com/agentsync-careers/jobs/1d9dd514-f79e-4c95-b6e1-707e2451b06d) | Agentsync Careers | Denver, CO (onsite) | 45 | senior title, years not stated |
 | 3:07 PM (seen) | [IT Operations Engineer - Onsite Mt Laurel NJ 2nd Shift.](https://bluemantis.pinpointhq.com/en/postings/a2a5c674-4cff-4b40-8ff7-ce0d1d96436d) | Bluemantis | Onsite (onsite) | 40 |  |
 | 2:56 PM | [Platform Security Engineering — Robotics Security Researcher](https://job-boards.greenhouse.io/anthropic/jobs/5502405008) | Anthropic | San Francisco, CA; Seattle, WA | 65 |  |
 | 2:55 PM | [DevOps Engineer](https://jobs.ashbyhq.com/Pelico/1216eed7-3f95-4dba-afe5-b1e60f8269a2) | Pelico | US: Miami, Austin, or Boston (hybrid) | 70 |  |
@@ -150,7 +154,7 @@ Jump to: [Mon 7 (17)](#monday-dec-7-17) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 1:00 AM | [Senior System Administrator](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8498) | Bwp | Owensboro, KY, US; Houston, TX, US | 40 | senior title, years not stated |
 | 12:03 AM | [Enterprise Platform Engineer, EMEA](https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea) | Abnormal | Remote, US (Anywhere in the World) (remote) | 62 |  |
 
-## Wednesday, Dec 2 (42)
+## Wednesday, Dec 2 (41)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -167,7 +171,6 @@ Jump to: [Mon 7 (17)](#monday-dec-7-17) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | date only | [Cloud Engineer - Remote - US](https://apply.workable.com/valsoft-corp/j/F3FC8F736A/) | Valsoft Corporation | United States +1 more (remote) | 57 | 3+ yrs exp |
 | date only | [Senior Software Engineer (Infrastructure)](https://apply.workable.com/jeffreym-consulting/j/7BF76EB797/) | JeffreyM Consulting | New York, New York, United States +1 mo… | 55 | 3+ yrs exp; senior title; staffing/consulting firm: verify it's real |
 | 4:13 PM | [Business Planner, Azure Container Services and Developer Innovation](https://microsoft.eightfold.ai/careers/job/1970393557051130) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 70 |  |
-| 4:07 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift](https://bluemantis.pinpointhq.com/en/postings/24e9ef17-5a83-493a-bec3-9e69d7cb3e40) | Bluemantis | Onsite (onsite) | 40 |  |
 | 3:56 PM | [Senior Specialist, Infrastructure Engineering](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83418) | BNY | Lake Mary, FL, United States; Pittsburg… | 60 | 3+ yrs exp; senior title |
 | 3:35 PM | [Cloud DevOps Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022850) | ADT | Irving, TX, United States; Boca Raton, … | 65 |  |
 | 2:50 PM | [DevOps Engineer](https://job-boards.greenhouse.io/alarmcom/jobs/8936184002) | Alarm.com | Tysons, Virginia | 60 | 3+ yrs exp |
@@ -264,7 +267,7 @@ Jump to: [Mon 7 (17)](#monday-dec-7-17) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 5:20 PM | [Cloud Software Engineer, XFRA](https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371) | Span | San Francisco | 60 | 4+ yrs exp |
 | 5:12 PM | [Sr Software Engineer – Graph AI Platform Engineering / Onsite](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27603) | Photon | United States | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (443)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (444)
 
 <details><summary>Show</summary>
 
@@ -272,6 +275,7 @@ Jump to: [Mon 7 (17)](#monday-dec-7-17) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 |---|---|---|---|---:|---|
 | 7:34 PM | [Senior IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706532) | Trak Tecom Corporation | Tampa, FL, United States | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 3:02 PM | [Cloud Systems Developer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71293) | Ford Motor Company | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 3:02 PM | [Cloud Systems Developer](https://ford.eightfold.ai/careers/job/563568453886163) | Ford | US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:48 PM | [IT System Administrator II (FT) - Savannah, GA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ce221109-aaa3-47b2-aead-38a00b716f6f&ccId=19000101_000001&jobId=9201280468912_54&lang=en_US) | Ce221109 Aaa3 47B2 Aead 38A00… | Savannah, GA | 45 | rules: adjacent title, little DevOps/cloud work in the text |
 | 2:07 PM (seen) | [DevSecOps Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16879523-DevSecOps-Engineer/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; needs: Top Secret Clearance |
 | 2:07 PM (seen) | [Cloud Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16879518-Cloud-Engineer/) | Newgentechnologies |  | 30 | rules: 8+ yrs exp; needs: Top Secret Clearance |
@@ -669,7 +673,6 @@ Jump to: [Mon 7 (17)](#monday-dec-7-17) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 8:46 AM | [Cloud Engineer III](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004212) | Edyo Fa Us2 Oraclecloud Com | Fort Mill, SC, United States | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 8:18 AM | [Sr. DevSecOps Engineer](https://jobs.lever.co/jobgether/f478a476-105d-4876-8f04-3f0c9f6302b4) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; senior title; needs: security clearance |
 | 8:14 AM | [Reliability Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2628658) | Ejhp Fa Us6 Oraclecloud Com | Birmingham, AL, United States | 25 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 8:11 AM | [Level 1 NOC Engineer- Rotating Shift](https://jobs.lever.co/wachter/7d6fb787-dcff-48ac-92c9-f6fee216432d) | Wachter | MT Laurel, NJ (onsite) | 75 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 
 </details>
 
