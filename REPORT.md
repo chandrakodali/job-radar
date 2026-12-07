@@ -1,19 +1,19 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**216 jobs**, newest first. Updated Mon Dec 7, 2:20 PM CST from 15,868 company job boards and other sources.
+**214 jobs**, newest first. Updated Mon Dec 7, 2:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 92 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (13)](#monday-nov-30-13)
+Coverage check: of 3,702 matching jobs that job sites and feeds listed this week, 1,428 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (15)
+Jump to: [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (13)](#monday-nov-30-13)
+
+## Monday, Dec 7 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 2:06 PM | [SRE / Infrastructure Engineer](https://jobs.ashbyhq.com/whop/00192f10-e4df-4bf8-bcd3-2b661f384512) | Whop | Palo Alto, CA | 65 |  |
-| 2:05 PM | [Platform Engineer (API / External DevEx)](https://jobs.ashbyhq.com/whop/cd2b7a68-5f1c-48eb-a0e8-3b395b8edefd) | Whop | Palo Alto, CA | 65 |  |
 | 1:39 PM | [Sr. iOS Software Engineer - Infrastructure Team](https://jobs.smartrecruiters.com/LinkedIn3/744000165829650-sr-ios-software-engineer-infrastructure-team) | LinkedIn | Mountain View, CA, United States (hybrid) | 85 | 2+ yrs exp; senior title; E-Verify |
 | 1:03 PM | [Software Development Engineer II, Infrastructure](https://job-boards.greenhouse.io/clear/jobs/8381598) | CLEAR | New York, New York, United States | 60 |  |
 | 12:45 PM | [Senior Infrastructure & AI Platform Site Reliability Engineer - Servi…](https://jobs.apple.com/en-us/details/200698213/senior-infrastructure-ai-platform-site-reliability-engineer-services-special-projects) | Apple | United States of America | 55 | senior title, years not stated |
@@ -264,7 +264,7 @@ Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 5:12 PM | [Sr Software Engineer – Graph AI Platform Engineering / Onsite](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27603) | Photon | United States | 55 | senior title, years not stated |
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (450)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (451)
 
 <details><summary>Show</summary>
 
@@ -317,6 +317,7 @@ Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Engineer / Back End Java Developer](https://careers-cayuseholdings.icims.com/jobs/5345/cloud-engineer---back-end-java-developer/job) | Cayuse Holdings | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Senior Systems Administrator](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32547) | Asrcfh | Huntsville, AL, US | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret clearance |
+| 11:00 PM | [Systems Administrator III](https://careers-uwmcareers.icims.com/jobs/16651/systems-administrator-iii/job) | United Wholesale Mortgage | Pontiac, MI, United States | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ad… |
 | 3:37 PM (seen) | [DevSecOps Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875158-DevSecOps-Engineer/) | Beyondsof |  | 30 | rules: 7+ yrs exp; needs: Top Secret clearance |
 | 3:11 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5502977008) | Loftfederal | Arvada, Colorado | 45 | rules: 7+ yrs exp; needs: TS clearance |
 | 2:37 PM (seen) | [Security Infrastructure Senior Engineer](https://talentleaderscanada.catsone.com/careers/60492-General/jobs/16879293-Security-Infrastructure-Senior-Engineer/) | Talentleaderscanada |  | 20 | rules: 7+ yrs exp; senior title; location unclear; staffing/consultin… |
@@ -669,7 +670,6 @@ Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 8:14 AM | [Reliability Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2628658) | Ejhp Fa Us6 Oraclecloud Com | Birmingham, AL, United States | 25 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:11 AM | [Level 1 NOC Engineer- Rotating Shift](https://jobs.lever.co/wachter/7d6fb787-dcff-48ac-92c9-f6fee216432d) | Wachter | MT Laurel, NJ (onsite) | 75 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 8:03 AM | [Production Engineer-PDS](https://eaton.eightfold.ai/careers/job/687240508265) | Eaton | Cleveland, OH, US (onsite) | 55 | rules: needs: must be a U.S. person |
-| 7:57 AM | [DevSecOps Engineer](https://job-boards.greenhouse.io/ketryx/jobs/5497503008) | Ketryx | Boston, Massachusetts, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 
 </details>
 
