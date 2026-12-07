@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Mon Dec 7, 9:59 AM CST from 15,868 company job boards.
+**69 jobs**, newest first. Updated Mon Dec 7, 10:30 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-52 repeat listings (same company and title in another place or on another source) are merged into one row.
+53 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (18)](#tuesday-dec-1-18) · [Mon 30 (10)](#monday-nov-30-10)
+Coverage check: of 5,509 matching jobs that job sites and feeds listed this week, 2,462 (44%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (10)](#monday-nov-30-10)
 
 ## Monday, Dec 7 (2)
 
@@ -15,10 +17,11 @@ Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2019448EXTERNALENGLOBAL) | Cisco | Glendale, California, United States of … | 40 | 3+ yrs exp; requires Java |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 45 | 3+ yrs exp; senior title; requires Java |
 
-## Sunday, Dec 6 (2)
+## Sunday, Dec 6 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Associate Software Engineer](https://careers-cotiviti.icims.com/jobs/22412/associate-software-engineer/job) | Cotiviti | Remote, United States | 70 | entry-level title; 1+ yrs exp; requires Java; repost |
 | 9:43 PM | [Software Engineer III - Fullstack(Java/AWS/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812266) | JP Morgan Chase | Palo Alto, CA, United States +6 more | 60 | 3+ yrs exp; senior title |
 | date only | [Software Developer](https://hp.eightfold.ai/careers/job/45845759) | Hp | Ness Ziona, Center District, IL (onsite) | 45 | 3+ yrs exp; requires Java |
 
@@ -79,12 +82,11 @@ Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 
 | date only | [Digital Software Engineer Intermediate Analyst Officer](https://citi.eightfold.ai/careers/job/859039178228) | Citi | Irving, TX, US (hybrid) | 58 | 2+ yrs exp; requires Java |
 | 9:18 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/kayak/fd8e3038-dde9-40ed-9dba-6b3b49ecb7d3) | KAYAK | Concord Office (hybrid) | 45 | senior title, years not stated; requires Java |
 
-## Tuesday, Dec 1 (18)
+## Tuesday, Dec 1 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:22 PM | [Sr. Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=64b85cdf-e793-428c-847d-3c083156603d&ccId=1593362092_8566&jobId=9201496631650_55&lang=en_US) | 64B85Cdf E793 428C 847D 3C083… |  | 50 | 3+ yrs exp; senior title; E-Verify; requires Java |
-| 11:00 PM | [Associate Software Engineer](https://careers-cotiviti.icims.com/jobs/20757/associate-software-engineer/job) | Cotiviti | Remote, United States | 70 | entry-level title; 0-2 yrs exp; requires Java |
 | 11:00 PM | [Software Engineer-Compliance Engineering](https://careers-cotiviti.icims.com/jobs/23820/software-engineer-compliance-engineering/job) | Cotiviti | Remote, United States | 60 | 2+ yrs exp; requires Java |
 | 11:00 PM | [Software Engineer II](https://careers-mercuryinsurance.icims.com/jobs/8211/software-engineer-ii/job) | Mercury Insurance | Remote, United States | 55 | 2+ yrs exp; requires Java |
 | 3:58 PM | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | IMC Trading | Chicago, United States | 50 | requires Java |
