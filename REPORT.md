@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**223 jobs**, newest first. Updated Mon Dec 7, 7:21 AM CST from 15,868 company job boards and other sources.
+**223 jobs**, newest first. Updated Mon Dec 7, 7:37 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,507 matching jobs that job sites and feeds listed this week, 1,322 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (33)](#monday-nov-30-33)
 
@@ -271,12 +273,13 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 9:27 AM | [Application Security Engineer](https://jobs.ashbyhq.com/uniswap/1862042f-2773-4b07-a38a-5228e942ace8) | Uniswap | New York (hybrid) | 75 | E-Verify |
 | 8:13 AM | [Senior Software Engineer - Cloud Infrastructure](https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da) | ClickHouse | United States; Canada (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (443)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (441)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:28 AM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346287) | Oracle | Nashville, TN, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:13 AM | [Production Engineering Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713878) | Yusa Corporation | Washington Court House, OH, United Stat… | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:37 PM (seen) | [DevSecOps Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875158-DevSecOps-Engineer/) | Beyondsof |  | 30 | rules: 7+ yrs exp; needs: Top Secret clearance |
 | 3:11 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5502977008) | Loftfederal | Arvada, Colorado | 45 | rules: 7+ yrs exp; needs: TS clearance |
@@ -676,7 +679,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 2:30 PM | [Senior Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/beaconai/b3ff338b-f264-4624-a414-27730e0dc04b) | Beacon AI | San Carlos  - Hybrid | 50 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
 | 2:27 PM | [DevOps Engineer - Onsite - Baltimore, MD](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&ccId=19000101_000001&jobId=9201705353602_3&lang=en_US) | 4C9A1F1D Ff7A 41E9 9B4A Aecb5… | Falls Church, VA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:34 PM | [Senior Software Security Engineer - Linux Infrastructure Team](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4556) | Akamai Technologies | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 1:27 PM | [Early Career - Network Engineer (RAN Optimization)](https://ericsson.eightfold.ai/careers/job/563121777544820) | Ericsson | Plano, TX, US (hybrid) | 70 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; adj… |
 
 </details>
 
