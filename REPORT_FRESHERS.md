@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**368 jobs**, newest first. Updated Mon Dec 7, 4:12 AM CST from 15,868 company job boards and other sources.
+**368 jobs**, newest first. Updated Mon Dec 7, 4:57 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 210 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,487 matching jobs that job sites and feeds listed this week, 1,315 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (53)](#monday-nov-30-53)
 
@@ -416,7 +418,7 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 8:45 AM | [QA & Automation Engineer](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21871) | Citco | Jersey City, NJ, United States | 75 | entry level (from the text) |
 | 8:43 AM | [Lab Support Technician](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74801) | Hdox Fa Us6 Oraclecloud Com | Indianapolis, IN, United States | 75 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1697)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1700)
 
 <details><summary>Show</summary>
 
@@ -426,6 +428,10 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | date only | [Automation Engineer, Laboratory Automation – Analytical Sciences](https://astrazeneca.eightfold.ai/careers/job/563877691776077) | Astrazeneca | Santa Monica, CA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Development Engineer, AWS Analytics Engineering](https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering) | Amazon Development Center U.S… | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Bixby LLM NLG/Chat Developer](https://careers.quality-ai.com/job/Bangalore-Bixby-LLM-NLGChat-Developer-560045/62138944/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| date only | [Jr. Engineer - Goods Receipt](https://careers.mann-hummel.com/job/Haryana-Jr_-Engineer-Goods-Receipt-123501/1463785333/) | MANN+HUMMEL |  | 50 | rules: entry-level title; 5+ yrs exp; location unclear; asks for 5+ y… |
+| date only | [Bixby Multimodal Data Localization Developer](https://careers.quality-ai.com/job/Bangalore-Bixby-Multimodal-Data-Localization-Developer-560045/62148844/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 4:47 AM | [GIS Software Developer](https://jobs.lever.co/jobgether/7b75fcf8-5916-4de6-9b86-8fcc3f202e0f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 4:44 AM | [Commercial Data & BI Engineer](https://jobs.lever.co/jobgether/ed45e0d7-7502-43a4-83d2-5384259349c7) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:18 AM | [Oncology Data Specialist Certified](https://jobs.lever.co/jobgether/a45e541e-dfdc-4c1b-894a-2f36f85e8cd9) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:50 AM | [Solutions Consultant](https://jobs.ashbyhq.com/freehand/f10ec8eb-b769-4fe3-8454-c29c9efc39c0) | Freehand | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:39 AM | [Technical Consultant, Sage Intacct / Mid-Market](https://jobs.lever.co/jobgether/05d57efc-ce78-4378-9ced-76b0787d3f43) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -818,9 +824,5 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 4:46 PM | [Expert Platform Engineer](https://ejep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3669) | Ejep Fa Us2 Oraclecloud Com | Alpharetta, GA, United States; United S… | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
 | 4:45 PM | [Technical Consultant, S/4HANA / Enterprise](https://jobs.ashbyhq.com/ramp/443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6) | Ramp | Remote (US); Remote (Canada) (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 4:41 PM | [Technical Consultant, Business Central / Mid-Market](https://jobs.ashbyhq.com/ramp/e7db32ca-8c42-4919-9217-8795e13d7ffc) | Ramp | Remote (US); Remote (Canada) (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:40 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/Slide/d0dd3236-0ebb-43ec-b383-c6ffecfbfc6e) | Slide | Remote - US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 4:40 PM | [Professional Fee Coder - Radiology (Onsite, Hybrid, Remote)](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5775) | Erou Fa Us2 Oraclecloud Com | Fairfield, CA, United States (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 4:39 PM | [Technical Consultant, Sage Intacct / Mid-Market](https://jobs.ashbyhq.com/ramp/8e8ec12a-33b4-4d31-875f-cfee3c5a55d8) | Ramp | Remote (US); Remote (Canada) (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:37 PM | [SAR Quality assurance specialist](https://jobs.smartrecruiters.com/Wise/744000165135419-sar-quality-assurance-specialist) | Wise | Austin, , United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
