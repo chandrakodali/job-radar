@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**368 jobs**, newest first. Updated Mon Dec 7, 6:16 AM CST from 15,868 company job boards and other sources.
+**369 jobs**, newest first. Updated Mon Dec 7, 6:57 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-208 repeat listings (same company and title in another place or on another source) are merged into one row.
+209 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (53)](#monday-nov-30-53)
+Coverage check: of 4,543 matching jobs that job sites and feeds listed this week, 1,330 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (1)
+Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (53)](#monday-nov-30-53)
+
+## Monday, Dec 7 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Trainee Associate Engineer (Equipment)](https://globalfoundries.eightfold.ai/careers/job/563980770478282) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear; repost |
+| date only | [Associate Engineer, Factory Automation (300mm Fab)](https://globalfoundries.eightfold.ai/careers/job/563980771048413) | Globalfoundries | SG (onsite) | 85 | entry-level title; 1+ yrs exp; location unclear |
 
 ## Sunday, Dec 6 (14)
 
@@ -428,6 +431,9 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | date only | [Bixby LLM NLG/Chat Developer](https://careers.quality-ai.com/job/Bangalore-Bixby-LLM-NLGChat-Developer-560045/62138944/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [Jr. Engineer - Goods Receipt](https://careers.mann-hummel.com/job/Haryana-Jr_-Engineer-Goods-Receipt-123501/1463785333/) | MANN+HUMMEL |  | 50 | rules: entry-level title; 5+ yrs exp; location unclear; asks for 5+ y… |
 | date only | [Bixby Multimodal Data Localization Developer](https://careers.quality-ai.com/job/Bangalore-Bixby-Multimodal-Data-Localization-Developer-560045/62148844/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| date only | [Client Support Technician](https://apply.workable.com/valsoft-corp/j/92B9049471/) | Valsoft Corporation | Duluth, Georgia, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:11 AM | [AI Mobile Developer](https://jobs.ashbyhq.com/salmon-group/53ba3f80-024d-455e-8e21-f5b07d223d00) | Salmon Group | Remote (remote) | 52 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| 6:10 AM | [Database Administrator](https://job-boards.greenhouse.io/assystinc/jobs/4537299009) | ASSYST | Washington D.C | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 5:58 AM (seen) | [Software Development Engineer in Test (2-4 years of experience)](https://jobs.jobvite.com/nutanix/job/oxOWAfwB) | Nutanix |  | 50 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 5:01 AM | [Implementation Engineer, Digital Diagnostics](https://jobs.lever.co/jobgether/0262a090-bd10-4f60-a3f2-695607354dd4) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:47 AM | [GIS Software Developer](https://jobs.lever.co/jobgether/7b75fcf8-5916-4de6-9b86-8fcc3f202e0f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -437,6 +443,7 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 12:39 AM | [Technical Consultant, Sage Intacct / Mid-Market](https://jobs.lever.co/jobgether/05d57efc-ce78-4378-9ced-76b0787d3f43) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:23 AM | [Quality Assurance Tester (Temporary Assignment)](https://jobs.lever.co/jobgether/3d770789-ae1e-4bd6-bc6a-3d5743a43592) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: security clearance |
 | 12:00 AM | [Operational Support - Enrollment Review Specialist](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6687) | Ccok | Tulsa, OK, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 11:00 PM | [Consultant Data Analyst (GCP)](https://careers-dminc.icims.com/jobs/29362/consultant-data-analyst-%28gcp%29/job) | DMI | McLean, VA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:29 PM | [Dyno Engineer, Technical Specialist](https://ford.eightfold.ai/careers/job/563568454257610) | Ford | Long Beach, CA, US (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 10:29 PM | [Dyno Engineer, Technical Specialist](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74849) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 10:14 PM | [Treatment Support Technician - Co - Occurring - PRN](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4521450) | Gateway Rehabilitation Center… | Aliquippa, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -818,9 +825,5 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 4:59 PM | [Data Analyst - eGaming](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4534578) | Arrow International, Inc. | Cleveland, OH, United States | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:57 PM | [Cloud Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201322979622_37&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA | 45 | rules: 8+ yrs exp; needs: Secret clearance |
 | 4:52 PM | [Scientific AI Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017237646-scientific-ai-engineer) | Harvard University | Boston, MA, United States | 45 | rules: 5+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
-| 4:51 PM | [Administrative Assistant - Quality Assurance](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/468923) | Evac Fa Us2 Oraclecloud Com | Medford, OR, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:48 PM | [Technical Consultant, NetSuite / Strategic](https://jobs.ashbyhq.com/ramp/741dde51-4691-4a65-9dd5-44d01a887779) | Ramp | Remote (US); Remote (Canada) +1 more (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 4:46 PM | [Software Engineer, Missions Software](https://job-boards.greenhouse.io/planetlabs/jobs/8414742) | Planet | United States, Remote (remote) | 72 | rules: 2+ yrs exp; needs: ITAR |
-| 4:46 PM | [Expert Platform Engineer](https://ejep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3669) | Ejep Fa Us2 Oraclecloud Com | Alpharetta, GA, United States; United S… | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
 
 </details>
