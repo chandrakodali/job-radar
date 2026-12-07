@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Mon Dec 7, 3:58 PM CST from 15,823 company job boards and other sources.
+**50 jobs**, newest first. Updated Mon Dec 7, 4:14 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 882 matching jobs that job sites and feeds listed this week, 210 (23%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (4)](#monday-nov-30-4)
 
@@ -95,7 +93,7 @@ Jump to: [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 6:17 PM | [Network Infrastructure Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/911) | Akamai Technologies | United States (remote) | 72 | 2+ yrs exp |
 | 6:16 PM | [Network Engineer](https://job-boards.greenhouse.io/botauto/jobs/5497230008) | Bot Auto | Houston, TX | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (101)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (99)
 
 <details><summary>Show</summary>
 
@@ -196,9 +194,7 @@ Jump to: [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 10:27 AM | [Network Technician II](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7146) | Black Box | DENVER, CO, United States | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:49 AM | [Cloud & Systems Administrator](https://jobs.lever.co/redhorsecorp/7e29c1af-9bf0-4290-9b3e-f27c9c5b8b23) | Redhorse | Arlington, VA (hybrid) | 35 | rules: 5+ yrs exp; network work in the text; needs: security clearance |
 | 11:00 PM | [Junior Network Engineer](https://hotjobs-teksynap.icims.com/jobs/10590/junior-network-engineer/job) | UNAVAILABLE | Huntsville, AL, United States | 85 | rules: entry-level title; 1+ yrs exp; needs: security clearance |
-| 8:58 PM | [Network Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dbdd623-584f-49ff-9c37-77cd8670f636&ccId=19000101_000001&jobId=9200607793300_133&lang=en_US) | 1Dbdd623 584F 49Ff 9C37 77Cd8… | US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:18 PM | [IT Systems Engineer](https://jobs.lever.co/arraylabs.io/895b787d-7609-4195-b210-07fd666ae93e) | Array Labs | Redwood City, CA (onsite) | 50 | rules: 3+ yrs exp; network work in the text; needs: security clearance |
-| 3:00 PM | [Senior Technical Consultant - Cloud Network](https://jobs.lever.co/thinkahead/d48fefbd-2b1b-4618-b950-776bc12f8b03) | AHEAD | United States (remote) | 27 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
 | date only | [Sr. Optical Network Engineer, Inter-satellite Link Avionics](https://www.amazon.jobs/en/jobs/10617239/sr-optical-network-engineer-inter-satellite-link-avionics) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 8+ yrs exp; senior title; needs: must be a U.S. citizen |
 | 9:59 AM | [Network Engineering SME](https://job-boards.greenhouse.io/agecareers/jobs/5493639008) | Agecareers | Remote, US (remote) | 35 | rules: 12+ yrs exp; needs: security clearance |
 | 11:00 PM | [NOC Technician Tier 1](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16732) | Kgs | Washington, DC, US | 75 | rules: 1+ yrs exp; needs: security clearance |
