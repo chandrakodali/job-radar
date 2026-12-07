@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Sun Dec 6, 10:08 PM CST from 15,868 company job boards and other sources.
+**54 jobs**, newest first. Updated Sun Dec 6, 11:00 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (12)](#monday-nov-30-12) · [Sun 29 (1)](#sunday-nov-29-1)
+Coverage check: of 784 matching jobs that job sites and feeds listed this week, 185 (23%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (12)](#monday-nov-30-12)
 
 ## Monday, Dec 7 (1)
 
@@ -96,12 +98,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 
 | 11:16 AM | [IT Lab Systems Administrator](https://jobs.gem.com/helix/am9icG9zdDo8OdNRIc1rMKdkAvH_--gK) | Helix | San Diego, CA (onsite) | 55 | network work in the text |
 | 10:46 AM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349804) | Oracle | Reston, VA, United States; Seattle, WA,… | 50 | senior title, years not stated |
 | 1:00 AM | [Network Support Tier 2 Level 1](https://jobs.dayforcehcm.com/en-US/sonifi/CANDIDATEPORTAL/jobs/5928) | Sonifi | Sioux Falls, SD, US | 65 | entry-level title; E-Verify; network work in the text |
-
-## Sunday, Nov 29 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [SME Infrastructure Engineer](https://careers-bcore.icims.com/jobs/3496/sme-infrastructure-engineer/job) | Bcore | Chantilly, VA, United States | 50 | network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (103)
 
