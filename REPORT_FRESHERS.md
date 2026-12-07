@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**382 jobs**, newest first. Updated Sun Dec 6, 10:05 PM CST from 15,868 company job boards and other sources.
+**382 jobs**, newest first. Updated Sun Dec 6, 10:55 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 212 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,373 matching jobs that job sites and feeds listed this week, 1,285 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (56)](#monday-nov-30-56) · [Sun 29 (11)](#sunday-nov-29-11)
 
@@ -435,13 +437,16 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 11:00 PM | [Customer Support Specialist](https://careers-mercuryinsurance.icims.com/jobs/8013/customer-support-specialist/job) | Mercury Insurance | Remote, United States | 75 | 1+ yrs exp |
 | 11:00 PM | [Branch Support Analyst](https://careers-wafd.icims.com/jobs/5372/branch-support-analyst/job) | WaFd Bank | Boise, ID, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1699)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1702)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Automation Engineer, Laboratory Automation – Analytical Sciences](https://astrazeneca.eightfold.ai/careers/job/563877691776077) | Astrazeneca | Santa Monica, CA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Software Development Engineer, AWS Analytics Engineering](https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering) | Amazon Development Center U.S… | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 10:29 PM | [Dyno Engineer, Technical Specialist](https://ford.eightfold.ai/careers/job/563568454257610) | Ford | Long Beach, CA, US (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
+| 10:29 PM | [Dyno Engineer, Technical Specialist](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74849) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 10:14 PM | [Treatment Support Technician - Co - Occurring - PRN](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4521450) | Gateway Rehabilitation Center… | Aliquippa, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:58 PM (seen) | [Penetration Tester](https://beyondsof.catsone.com/careers/95259-General/jobs/16876327-Penetration-Tester/) | Beyondsof |  | 45 | rules: 4+ yrs exp; needs: Top Secret clearance |
 | 3:58 PM (seen) | [DevSecOps Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875158-DevSecOps-Engineer/) | Beyondsof |  | 30 | rules: 7+ yrs exp; needs: Top Secret clearance |
@@ -838,8 +843,5 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 4:23 PM (seen) | [Test Specialist (Avionics)](https://impulsespace.pinpointhq.com/en/postings/53d95326-bdf6-43b4-8100-71f33f0febe0) | Impulse Space | Redondo Beach (onsite) | 35 | rules: 7+ yrs exp; needs: must be a U.S. citizen |
 | 4:21 PM | [FMxC2 Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624456) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
 | 4:19 PM | [FMxC2 Database Administrator (DBA)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624397) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
-| 4:18 PM | [FMxC2 Database Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623601) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
-| 4:18 PM | [Tier 1 Engineer, End User Support](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707697) | Magna5 MS LLC | Gilbert, AZ, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:15 PM | [Application Engineer (Core Banking Platform)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32239) | Navy Federal | Vienna, VA, United States; Winchester, … (hybrid) | 45 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
 
 </details>
