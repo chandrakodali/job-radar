@@ -14693,7 +14693,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3107,
+ "found_cursor": 5,
  "last_digest": "2026-12-07",
  "missed_companies": {},
  "missing_once": {
@@ -97188,7 +97188,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 33,
+ "term_cursor": 43,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
