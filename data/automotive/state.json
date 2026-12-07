@@ -12787,7 +12787,7 @@
   "workday:generalmotors|wd5|careers_gm": 40,
   "workday:gentex|wd5|gentex": 67,
   "workday:hitachi|wd1|hitachi": 40,
-  "workday:littelfuse|wd1|littelfuse-careers": 20,
+  "workday:littelfuse|wd1|littelfuse-careers": 23,
   "workday:marvell|wd1|marvellcareers": 204,
   "workday:methode|wd5|methode": 30,
   "workday:michelinhr|wd3|michelin": 20,
@@ -14686,7 +14686,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3092,
+ "found_cursor": 131,
  "last_digest": "2026-12-06",
  "missed_companies": {},
  "missing_once": {
@@ -22214,7 +22214,7 @@
   "workday:kainos|wd3|kainos": "2026-11-20T18:01+00:00",
   "workday:kantar|wd3|kantar": "2026-11-20T18:01+00:00",
   "workday:kauai|wd1|Kauai_External_Career_Site": "2026-11-20T20:40+00:00",
-  "workday:littelfuse|wd1|Littelfuse-Careers": "2026-11-30T03:45+00:00",
+  "workday:littelfuse|wd1|Littelfuse-Careers": "2026-12-07T03:36+00:00",
   "workday:marvell|wd1|MarvellCareers": "2026-12-01T09:07+00:00",
   "workday:methode|wd5|methode": "2026-11-30T03:45+00:00",
   "workday:michelinhr|wd3|Michelin": "2026-12-01T09:07+00:00",
@@ -97157,7 +97157,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 1,
+ "term_cursor": 11,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
