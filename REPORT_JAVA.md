@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Mon Dec 7, 12:51 PM CST from 15,823 company job boards.
+**70 jobs**, newest first. Updated Mon Dec 7, 1:07 PM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 52 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,577 matching jobs that job sites and feeds listed this week, 2,499 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (9)](#monday-nov-30-9)
+Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (8)](#monday-nov-30-8)
 
 ## Monday, Dec 7 (4)
 
@@ -107,7 +105,7 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 
 | 12:31 AM (seen) | [Software Engineer, Ads Data Application](https://lifeattiktok.com/search/7551209523924388103) | TikTok | San Jose, California, United States of … | 30 | 3+ yrs exp; requires Java |
 | 12:31 AM (seen) | [Backend Software Engineer - Data Lifecycle Management](https://lifeattiktok.com/search/7710030288165996805) | TikTok | San Jose, California, United States of … | 35 | requires Java |
 
-## Monday, Nov 30 (9)
+## Monday, Nov 30 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -119,7 +117,6 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 
 | 3:01 PM | [Software Engineer II-Hybrid Role](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4400927) | Payarc LLC | Greenwich, CT, United States | 55 | 2+ yrs exp; requires Java |
 | 2:59 PM | [Backend Software Developer (Mid-Level)](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000164398589-backend-software-developer-mid-level-) | CheckPointSoftwareTechnologie… | Redwood City, CA, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship; requires Java |
 | 1:14 PM | [Senior Software Developer](https://jobs.smartrecruiters.com/Winsupply1/3743990017136436-senior-software-developer) | Winsupply | Moraine, OH, United States | 40 | senior title, years not stated; requires Java |
-| 1:05 PM | [Software Engineer II](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26608) | Hccz Fa Em3 Oraclecloud Com | Boston, MA, United States (hybrid) | 40 | 3+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (104)
 
