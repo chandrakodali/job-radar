@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**376 jobs**, newest first. Updated Mon Dec 7, 10:25 AM CST from 15,823 company job boards and other sources.
+**376 jobs**, newest first. Updated Mon Dec 7, 10:41 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-206 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,602 matching jobs that job sites and feeds listed this week, 1,346 (29%) were already found on the employers' own boards; the rest are listed from those sources.
+205 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Mon 7 (18)](#monday-dec-7-18) · [Sun 6 (15)](#sunday-dec-6-15) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (73)](#wednesday-dec-2-73) · [Tue 1 (68)](#tuesday-dec-1-68) · [Mon 30 (46)](#monday-nov-30-46)
 
@@ -178,7 +176,7 @@ Jump to: [Mon 7 (18)](#monday-dec-7-18) · [Sun 6 (15)](#sunday-dec-6-15) · [Sa
 | 1:51 PM | [Data Center Engineer](https://iex.io/careers/apply?gh_jid=8439434) | Iex | Secaucus, NJ | 75 | 1+ yrs exp |
 | 1:44 PM | [AI Data Engineer Associate](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4/job/116136) | Ehzq Fa Us2 Oraclecloud Com | Edison, NJ, United States; Boston, MA, … | 85 | entry-level title; 1+ yrs exp |
 | 1:35 PM | [Software Engineer - Data Platform Team at AI-Native Startup](https://volkscience.eightfold.ai/careers/job/68761329438) | Volkscience | Santa Clara, CA, US (hybrid) | 80 | 1+ yrs exp |
-| 12:44 PM | [Operational Support Associate](https://jobs.smartrecruiters.com/SIXT/744000165109969--operational-support-associate) | Sixt | Kansas City, MO, United States +4 more | 75 | entry-level title |
+| 12:44 PM | [Operational Support Associate](https://jobs.smartrecruiters.com/SIXT/744000165109969--operational-support-associate) | Sixt | Kansas City, MO, United States +3 more | 75 | entry-level title |
 | 12:38 PM | [Hardware Test Engineer](https://jobs.smartrecruiters.com/AntonPaar1/744000165109159-hardware-test-engineer) | Anton Paar | Ashland, VA, United States | 75 | 0-2 yrs exp; repost |
 | 12:26 PM | [Operations Support Associate (TEMP)](https://jobs.smartrecruiters.com/KIPP/744000165107209-operations-support-associate-temp-) | Kipp | Baltimore, MD, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:25 PM | [Enrollment Support Specialist](https://jobs.smartrecruiters.com/SOSi1/3743990017226394-enrollment-support-specialist) | SOSi | Multiple Locations, Nationwide, United … | 75 | 1+ yrs exp; repost |
