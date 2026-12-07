@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**219 jobs**, newest first. Updated Mon Dec 7, 4:20 PM CST from 15,868 company job boards and other sources.
+**221 jobs**, newest first. Updated Mon Dec 7, 4:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (21)](#monday-dec-7-21) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (12)](#monday-nov-30-12)
+Coverage check: of 3,763 matching jobs that job sites and feeds listed this week, 1,467 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (21)
+Jump to: [Mon 7 (22)](#monday-dec-7-22) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (12)](#monday-nov-30-12)
+
+## Monday, Dec 7 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:20 PM | [Junior System Administrator](https://jobs.gem.com/hopaero-com/am9icG9zdDoVa9MQF-gIvwuRtWEdxlmh) | Hopaero Com | HQ (onsite) | 75 | entry-level title; 1+ yrs exp |
 | 3:45 PM | [Specialist, Infrastructure Support Services](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76111) | Hdox Fa Us6 Oraclecloud Com | Southfield, MI, United States | 70 | 2+ yrs exp |
 | 3:40 PM | [Senior Site Reliability Engineer, Apple Data Platform](https://jobs.apple.com/en-us/details/200690540/senior-site-reliability-engineer-apple-data-platform) | Apple | United States of America | 55 | senior title, years not stated |
 | 3:37 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/76757682-8079-4d22-8743-d5b26654345d) | Bluemantis | Onsite (onsite) | 40 |  |
@@ -34,13 +37,14 @@ Jump to: [Mon 7 (21)](#monday-dec-7-21) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
 | 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
 
-## Sunday, Dec 6 (11)
+## Sunday, Dec 6 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:57 PM | [Engineer - Infrastructure](https://jobs.ashbyhq.com/xero/f9bc0b3e-a51a-402c-8b7b-cb8ee8abb0f7) | Xero | CAN: Toronto (111 Richmond Street West) (hybrid) | 70 |  |
 | 11:00 PM | [DevOps Application Developer](https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8692) | Njr | Wall, NJ, US | 60 | 3+ yrs exp |
 | 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 40 | senior title, years not stated |
+| 11:00 PM | [Application Security Engineer I](https://careers-uwmcareers.icims.com/jobs/16009/application-security-engineer-i/job) | United Wholesale Mortgage | Pontiac, MI, United States | 80 | entry-level title; 2+ yrs exp; no future H-1B sponsorship |
 | 9:42 PM | [Site Reliability Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805277) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 | 5:00 PM | [Stage de fin d'études - DevOps (6 mois)](https://careers-fr-soitec.icims.com/jobs/4421/stage-de-fin-d%27%c3%a9tudes---devops-%286-mois%29/job) | SOITEC-fr | Bernin (près de Grenoble), France | 65 |  |
 | 3:07 PM (seen) | [Technical Support Specialist - Linux POS Systems](https://ats.rippling.com/combase-usa/jobs/0375e7f1-1176-49d2-b3db-b70f7b90741f) | Combase Usa | North Las Vegas, NV (onsite) | 40 |  |
@@ -267,13 +271,15 @@ Jump to: [Mon 7 (21)](#monday-dec-7-21) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 5:20 PM | [Cloud Software Engineer, XFRA](https://jobs.ashbyhq.com/span/6e69eb2a-5697-43d2-8ddc-ba21d37e5371) | Span | San Francisco | 60 | 4+ yrs exp |
 | 5:12 PM | [Sr Software Engineer – Graph AI Platform Engineering / Onsite](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27603) | Photon | United States | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (438)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (437)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:34 PM | [Senior IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706532) | Trak Tecom Corporation | Tampa, FL, United States | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
+| 4:25 PM | [DevOps Engineer - Senior](https://boards.greenhouse.io/accenturefederalservices/jobs/4734573006?gh_jid=4734573006) | Accenture | Herndon, VA | 35 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: S… |
+| 4:16 PM | [Cloud Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4531625009) | Voyager Technologies | Pittsburgh, PA; San Diego, CA; Remote (remote) | 42 | rules: 5+ yrs exp; needs: ITAR |
 | 3:44 PM | [DevOps Engineer](https://sambanova.ai/sambanova-available-positions/?gh_jid=6268735004) | Sambanovasystems | Austin, Texas, United States; San Jose,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:41 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/frec/a57eba57-dd9d-40e3-81e5-ba383b4b90d7) | Frec Markets, Inc. | New York City +1 more (onsite) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 3:02 PM | [Cloud Systems Developer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71293) | Ford Motor Company | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -671,8 +677,6 @@ Jump to: [Mon 7 (21)](#monday-dec-7-21) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 9:47 AM | [Sr. Software Engineer, Cloud Platform](https://jobs.lever.co/jobgether/aabda7ec-62a2-4893-964d-459d6fa2143c) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:35 AM | [Systems Engineer - Cloud Messaging & Enterprise Integration](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497648008) | Blue Sky Innovators | Chantilly, VA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:21 AM | [Sr Infrastructure Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26016566) | Egug Fa Us2 Oraclecloud Com | Phoenix, AZ, United States (hybrid) | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 8:49 AM | [Cloud & Systems Administrator](https://jobs.lever.co/redhorsecorp/7e29c1af-9bf0-4290-9b3e-f27c9c5b8b23) | Redhorse | Arlington, VA (hybrid) | 50 | rules: 5+ yrs exp; needs: security clearance |
-| 8:46 AM | [Cloud Engineer III](https://edyo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26004212) | Edyo Fa Us2 Oraclecloud Com | Fort Mill, SC, United States | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
