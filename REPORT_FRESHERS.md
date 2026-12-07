@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**368 jobs**, newest first. Updated Mon Dec 7, 5:13 AM CST from 15,868 company job boards and other sources.
+**368 jobs**, newest first. Updated Mon Dec 7, 5:58 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 208 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,533 matching jobs that job sites and feeds listed this week, 1,328 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (53)](#monday-nov-30-53)
 
@@ -416,7 +418,7 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 8:45 AM | [QA & Automation Engineer](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21871) | Citco | Jersey City, NJ, United States | 75 | entry level (from the text) |
 | 8:43 AM | [Lab Support Technician](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74801) | Hdox Fa Us6 Oraclecloud Com | Indianapolis, IN, United States | 75 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1700)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1698)
 
 <details><summary>Show</summary>
 
@@ -428,6 +430,8 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | date only | [Bixby LLM NLG/Chat Developer](https://careers.quality-ai.com/job/Bangalore-Bixby-LLM-NLGChat-Developer-560045/62138944/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [Jr. Engineer - Goods Receipt](https://careers.mann-hummel.com/job/Haryana-Jr_-Engineer-Goods-Receipt-123501/1463785333/) | MANN+HUMMEL |  | 50 | rules: entry-level title; 5+ yrs exp; location unclear; asks for 5+ y… |
 | date only | [Bixby Multimodal Data Localization Developer](https://careers.quality-ai.com/job/Bangalore-Bixby-Multimodal-Data-Localization-Developer-560045/62148844/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 5:58 AM (seen) | [Software Development Engineer in Test (2-4 years of experience)](https://jobs.jobvite.com/nutanix/job/oxOWAfwB) | Nutanix |  | 50 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 5:01 AM | [Implementation Engineer, Digital Diagnostics](https://jobs.lever.co/jobgether/0262a090-bd10-4f60-a3f2-695607354dd4) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:47 AM | [GIS Software Developer](https://jobs.lever.co/jobgether/7b75fcf8-5916-4de6-9b86-8fcc3f202e0f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:44 AM | [Commercial Data & BI Engineer](https://jobs.lever.co/jobgether/ed45e0d7-7502-43a4-83d2-5384259349c7) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:18 AM | [Oncology Data Specialist Certified](https://jobs.lever.co/jobgether/a45e541e-dfdc-4c1b-894a-2f36f85e8cd9) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -820,7 +824,5 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 4:48 PM | [Technical Consultant, NetSuite / Strategic](https://jobs.ashbyhq.com/ramp/741dde51-4691-4a65-9dd5-44d01a887779) | Ramp | Remote (US); Remote (Canada) +1 more (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 4:46 PM | [Software Engineer, Missions Software](https://job-boards.greenhouse.io/planetlabs/jobs/8414742) | Planet | United States, Remote (remote) | 72 | rules: 2+ yrs exp; needs: ITAR |
 | 4:46 PM | [Expert Platform Engineer](https://ejep.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3669) | Ejep Fa Us2 Oraclecloud Com | Alpharetta, GA, United States; United S… | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
-| 4:45 PM | [Technical Consultant, S/4HANA / Enterprise](https://jobs.ashbyhq.com/ramp/443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6) | Ramp | Remote (US); Remote (Canada) (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 4:41 PM | [Technical Consultant, Business Central / Mid-Market](https://jobs.ashbyhq.com/ramp/e7db32ca-8c42-4919-9217-8795e13d7ffc) | Ramp | Remote (US); Remote (Canada) (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
