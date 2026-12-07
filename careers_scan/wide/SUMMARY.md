@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28063
-- 2: 137183
-- 3: 388965
-- 4: 117321
-- 5: 37560
-- 9: 154620
+- 1: 28602
+- 2: 140100
+- 3: 395965
+- 4: 118582
+- 5: 38252
+- 9: 142211
 
 ## By category
 
-- unknown: 154620
-- ats: 52375
-- blocked: 3639
-- careers_page_unclear: 361509
-- doc: 1547
-- email: 67663
-- external_board: 9176
-- form: 96036
-- js_only: 614
-- no_careers_page: 55770
-- no_openings: 27456
-- robots_disallowed: 9519
-- unreachable: 23788
+- unknown: 142211
+- ats: 53249
+- blocked: 3706
+- careers_page_unclear: 368027
+- doc: 1565
+- email: 69001
+- external_board: 9375
+- form: 98136
+- js_only: 620
+- no_careers_page: 55958
+- no_openings: 27938
+- robots_disallowed: 9632
+- unreachable: 24294
 
 ## By us
 
-- unknown: 154620
-- non_us: 47432
-- unknown: 368823
-- us: 292837
+- unknown: 142211
+- non_us: 48472
+- unknown: 374715
+- us: 298314
 
 ## By via
 
-- unknown: 154620
-- archive: 56235
-- live: 652857
+- unknown: 142211
+- archive: 57233
+- live: 664268
 
 ## Tier 1 sites
 
@@ -110,7 +110,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - (1SS&C) (1sourcesecurity.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
 - (973) 763-6611 (uniontool-mold.com)
-- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
 - - Katikies Hotels Greece (katikies.com)
@@ -138,7 +137,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 100 Homes Reality (100homesreality.com)
 - 100 NUMBERY.COM (100numbery.com)
 - 100% Free GST Billing Software For Every Businesses (gogstbill.com)
-- 100% Remote Developer (bluecoding.com)
 - 101 Technologies (101tech.us)
 - 1040 Abroad (1040abroad.com)
 - 10bits / Software Development Company Texas (10bits.com)
@@ -155,6 +153,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 11woods (11woods.com)
 - 123AceTheTest (123acethetest.com)
 - 12nets Inc (12nets.com)
+- 14Creators (14creators.com)
 - 14K Business Solutions (14kbsol.com)
 - 14Space Engineering (14spaceengineering.org)
 - 15 Years Experience (stafona.com)
@@ -180,6 +179,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 20/20 Engineering Inc. (2020engineer.com)
 - 20/20 Property Inspections (twenty20inspections.com)
 - 2002 - Bonta/Burnam - Lakeland Hearing Care (lakelandhearingcare.com)
+- 2020 Engineering (2020engineering.com)
 - 2021 Eight Legged Media (eightleggedmedia.com)
 - 2022cc (cambodiacurtain.com)
 - 2026 (tennantcanal.wales)
@@ -200,6 +200,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 29 King & Hazari Royal Card Games (evonixventures.com)
 - 2am.tech (2am.tech)
 - 2B Cloud Solutions (2b-cs.com)
+- 2Crs (2crs.com)
 - 2D Artist (zinggames.net)
 - 2D Soft (2dsoft.com)
 - 2i Global Network (2iltd.com)
@@ -233,6 +234,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 360-365.com (360-365.com)
 - 360digitmg.com (360digitmg.com)
 - 360DSGN / Digital Media Agency - Web Design (360dsgn.com)
+- 360Facilities (360-facilities.com)
 - 360insights (360insights.com)
 - 360PropertySourcing (360propertysourcing.com)
 - 360Solved.com (360solved.com)
@@ -243,6 +245,4 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3C Software (3csoftware.com)
 - 3CX Phone System (3cxhost.com)
 - 3D Architectural Visualization (yantramstudio.com)
-- 3D Productions (3d-productions.net)
-- 3dEYE (3deye.ai)
-- 3Di Systems - 3Di Systems (3disystems.com)
+- 3D International (3di-bahrain.com)
