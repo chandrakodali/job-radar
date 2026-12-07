@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**226 jobs**, newest first. Updated Sun Dec 6, 10:52 PM CST from 15,868 company job boards and other sources.
+**223 jobs**, newest first. Updated Sun Dec 6, 11:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 93 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (3)](#sunday-nov-29-3)
+Coverage check: of 3,280 matching jobs that job sites and feeds listed this week, 1,195 (36%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36)
 
 ## Sunday, Dec 6 (7)
 
@@ -265,14 +267,6 @@ Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 5:07 AM (seen) | [Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/onEAAfwV) | Nutanix |  | 40 | 3+ yrs exp; location unclear |
 | 3:33 AM | [7655 - Cloud DevOps Engineer](https://softtek.eightfold.ai/careers/job/893398972899) | Softtek | ES (onsite) | 65 | location unclear |
 | 1:37 AM (seen) | [DevOps Engineer](https://app.dover.com/apply/evolute/af77c28a-7ca6-4abd-89f9-9fb431892c6a) | Evolute | San Francisco, CA (onsite) | 55 |  |
-
-## Sunday, Nov 29 (3)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [SME Infrastructure Engineer](https://careers-bcore.icims.com/jobs/3496/sme-infrastructure-engineer/job) | Bcore | Chantilly, VA, United States | 65 |  |
-| 11:00 PM | [Platform Engineer II](https://careers-blackhawknetwork.icims.com/jobs/28173/platform-engineer-ii/job) | Blackhawk Network Holdings | Pleasanton, CA, United States | 60 |  |
-| 11:00 PM | [Project Engineer - Water/Wastewater Infrastructure](https://careers-dewberry.icims.com/jobs/17164/project-engineer---water-wastewater-infrastructure/job) | Dewberry | Raleigh, NC, United States | 48 | 4+ yrs exp; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (445)
 
