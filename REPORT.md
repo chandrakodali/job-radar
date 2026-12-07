@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**222 jobs**, newest first. Updated Mon Dec 7, 8:21 AM CST from 15,868 company job boards and other sources.
+**222 jobs**, newest first. Updated Mon Dec 7, 8:37 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,525 matching jobs that job sites and feeds listed this week, 1,333 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (32)](#monday-nov-30-32)
 
@@ -270,12 +272,13 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 10:05 AM | [Cloud Systems Administrator](https://boards.greenhouse.io/accenturefederalservices/jobs/4732339006?gh_jid=4732339006) | Accenture | Suitland, MD | 50 | 3+ yrs exp; no future H-1B sponsorship |
 | 9:27 AM | [Application Security Engineer](https://jobs.ashbyhq.com/uniswap/1862042f-2773-4b07-a38a-5228e942ace8) | Uniswap | New York (hybrid) | 75 | E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (441)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (442)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:20 AM | [Satellite Systems Operations Engineer](https://jobs.ashbyhq.com/Elveo/1ed69594-4478-46bf-a4b6-6e7de56bbae9) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 8:04 AM | [Jira/Confluence System Administrator](https://jobs.lever.co/agile-defense/2754e493-b283-4bb7-af97-8badc21a15dd) | Agile Defense | Huntsville, AL (onsite) | 50 | rules: 3+ yrs exp; needs: Security Clearance |
 | 7:28 AM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346287) | Oracle | Nashville, TN, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:13 AM | [Production Engineering Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713878) | Yusa Corporation | Washington Court House, OH, United Stat… | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -675,7 +678,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 3:07 PM | [Cloud Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4732870006?gh_jid=4732870006) | Accenture | Edwards AFB, CA | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
 | 3:03 PM | [Senior System Administrator I](https://job-boards.greenhouse.io/rocketlab/jobs/8219946003) | Rocket Lab USA | Chantilly, VA | 40 | rules: entry-level title; 9+ yrs exp; senior title; needs: TS/SCI CLE… |
 | 2:59 PM | [Network Engineer (DTP)-59024-005](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044595) | Ejis Fa Us6 Oraclecloud Com | United States | 40 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 2:30 PM | [Senior Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/beaconai/b3ff338b-f264-4624-a414-27730e0dc04b) | Beacon AI | San Carlos  - Hybrid | 50 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
 
 </details>
 
