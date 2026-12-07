@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**226 jobs**, newest first. Updated Sun Dec 6, 9:21 PM CST from 15,868 company job boards and other sources.
+**227 jobs**, newest first. Updated Sun Dec 6, 9:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (5)](#sunday-nov-29-5)
+Coverage check: of 3,203 matching jobs that job sites and feeds listed this week, 1,164 (36%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36) · [Sun 29 (5)](#sunday-nov-29-5)
 
 ## Sunday, Dec 6 (6)
 
@@ -171,7 +173,7 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (47)
+## Tuesday, Dec 1 (48)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -206,6 +208,7 @@ Jump to: [Sun 6 (6)](#sunday-dec-6-6) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 11:14 AM | [SRE](https://news.ycombinator.com/item?id=50717722) | Synteq | Austin, TX & Chicago, IL | 65 |  |
 | 11:09 AM | [FinOps Engineer (AWS](https://news.ycombinator.com/item?id=50717662) | Looking for Work |  | 45 | location unclear |
 | date only | [Senior Infrastructure Software Engineer](https://apply.workable.com/raydar/j/3365182A5D/) | Raydar | United States (remote) | 45 | senior title, years not stated |
+| date only | [Azure Integration Services Developer](https://careers.capgemini.com/job/Bridgewater%2C-NJ-Azure-Integration-Services-Developer-NJ/1462315233/) | Capgemini | Bridgewater, NJ, United States | 48 | 4+ yrs exp |
 | 10:37 AM | [Software Engineer, Core Infrastructure and Operations Platform](https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4) | Genesis AI | Global | 60 | location unclear |
 | 10:35 AM | [Machine Learning Engineer - Data & Evaluation Infrastructure](https://jobs.apple.com/en-us/details/200697177/machine-learning-engineer-data-evaluation-infrastructure) | Apple | United States of America | 65 |  |
 | 10:31 AM | [Senior SRE](https://news.ycombinator.com/item?id=50717072) | Fairstone Bank, N.A. | Remote (US) or Wilmington, DE (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
