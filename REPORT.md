@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**224 jobs**, newest first. Updated Mon Dec 7, 10:07 AM CST from 15,823 company job boards and other sources.
+**222 jobs**, newest first. Updated Mon Dec 7, 10:24 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,557 matching jobs that job sites and feeds listed this week, 1,354 (38%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (39)](#friday-dec-4-39) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (30)](#monday-nov-30-30)
+Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (39)](#friday-dec-4-39) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (28)](#monday-nov-30-28)
 
 ## Monday, Dec 7 (4)
 
@@ -239,7 +237,7 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
 | 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
-## Monday, Nov 30 (30)
+## Monday, Nov 30 (28)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -271,10 +269,8 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | date only | [Software Engineer- SRE/DevOps](https://careers.cisco.com/global/en/job/CISCISGLOBAL2025504EXTERNALENGLOBAL) | Cisco | Milpitas, California, United States of … | 55 | 3+ yrs exp |
 | 10:54 AM | [DevOps Engineer (Maynard, MA)](https://transperfect.com/o/devops-engineer-maynard-ma) | Tgs | Boston, Massachusetts, United States | 75 | 1+ yrs exp |
 | 10:50 AM | [Site Reliability Engineer - Platform Infrastructure](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096) | Elastic | United States | 60 | 3+ yrs exp |
-| 10:24 AM | [Product Engineer II – Observability, ArcGIS Enterprise](https://www.esri.com/careers/5304463007?gh_jid=5304463007) | Esri | Redlands, CA | 70 | 2+ yrs exp |
-| 10:07 AM (seen) | [Mid-Level DevOps Engineer](https://ats.rippling.com/conceptplus/jobs/db20b827-721f-40a1-9f61-f28da957b5ad) | Concept Plus | Remote (Dayton, OH) (remote) | 47 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (447)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (442)
 
 <details><summary>Show</summary>
 
