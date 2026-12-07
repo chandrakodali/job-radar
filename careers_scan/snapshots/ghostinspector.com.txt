@@ -1,19 +1,47 @@
-Ghost Inspector
-← Back to home
-Ghost Inspector | Careers
-Careers
-Grow your career with a position at Ghost Inspector
-About Our Company
-Ghost Inspector is a small (but growing) company that’s empowering quality assurance teams with our automated browser testing product. We’re completely remote and have been since way before it was cool. We’re people-first. We prioritize the happiness of our team members and customers over our profits. We’re bootstrapped and sustainable without any outside investment. We take pride in our craft, support each other, and work at a reasonable pace. You can learn more about us or read an engineer’s perspective of what it’s like working at Ghost Inspector.
-100% remote
-People-first
-Bootstrapped & sustainable
-Reasonable pace
-Current Openings
-We do not have any job openings at the moment.
-Check back later — or get to know the team in the meantime.
-Pricing
-Blog
-About Us
-Support
-EU & GDPR Compliance · SOC 2 verified security
+About us
+We've been the quiet layer of protection under thousands of web products since 2014
+Ghost Inspector is one testing platform for your team and your AI agents, built for teams who need reliable QA without the complexity.
+Our story
+In 2013, our founder Justin Klemm was doing contract engineering for startups and kept running into the same problem: teams with sharp engineers shipping broken user experiences because automated browser testing was too complex to adopt. You needed Selenium, weeks of setup, and someone whose job was making it all work. Most teams just skipped it entirely.
+So Justin built something different. A browser extension that let anyone record a web test in seconds and run it in the cloud — no code, no infrastructure, no barrier to entry. Ghost Inspector launched in 2014 as one of the first no-code test automation tools available, and has grown steadily on product merit ever since.
+We've been in your shoes. The sinking feeling of a production issue that slipped past every review. The frustration of flaky tests that create more work than they prevent. Those problems are solvable — and solving them shouldn't require a specialist.
+Today, Ghost Inspector is part of SureSwift Capital 's portfolio of founder-built, profitable software companies. The mission is the same as it was on day one.
+Milestones
+2013 The idea
+Justin Klemm keeps seeing teams skip browser testing because it’s too hard to set up.
+2014 Ghost Inspector launches
+One of the first no-code test automation tools: record in the browser, run in the cloud.
+2014 Video of every test run
+Every run is recorded, so a failure shows exactly what happened.
+2016 Selenium import
+Bring existing Selenium tests in, as well as exporting them.
+2019 WordPress plugin
+Test results right in the WordPress dashboard.
+2022 Jira integration
+Failed tests become Jira issues automatically.
+2026 Single sign-on
+SAML 2.0 SSO with Okta, Entra ID and Google Workspace.
+Today SOC 2 compliant, part of SureSwift Capital
+Still focused on the same mission, with a small team close to its customers.
+Every release
+Our mission
+To give every team a reliable way to test their software and trust that it works.
+What we believe
+Anyone should be able to protect what they build
+No-code test automation shouldn’t be a niche capability. If you can navigate your own website, you should be able to run automated tests on it. We built Ghost Inspector so your entire team can participate in quality, not just the engineers.
+Reliability is non-negotiable
+A test that fails for no reason is worse than no test at all. We care about stable runs, clear failure reports and dependable uptime, so when Ghost Inspector tells you something broke, you can trust it and act on it.
+The best testing infrastructure is invisible
+It runs quietly in the background, fits into your existing workflow, and doesn’t demand maintenance every time your UI changes. When it’s working right, you mostly forget it’s there. Until it saves you.
+We’d rather be honest than impressive.
+Small team. Transparent pricing. Straightforward support. We’re not trying to dazzle anyone — we’re here to be genuinely useful for as long as teams need us.
+Who we are
+Ghost Inspector is a small, focused team. That's a deliberate choice. It keeps us close to the customers we serve, honest about what we build, and invested in every interaction.
+James DeGreef Business Strategy
+Shardul Shah Product Expert
+Austin Blackley Customer Success
+Paige Scholes Marketing Manager
+Nik Gauvreau Technology Leader
+Printed from https://ghostinspector.com/about/ on
+The chat couldn’t load here. Email us at help@ghostinspector.com or see other ways to get help .
+Start your free trial · no credit card

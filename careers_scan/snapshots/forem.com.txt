@@ -6,79 +6,78 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-I'm a developer, and I've stopped steering my kids toward programming
-Alin Ghițu
-Dec 6
+Technical Certifications or Management Ones. Which Way Would You Bet?
+TAGBA G-Josaphat E.
+Dec 7
+# discuss
 # ai
 # career
-# webdev
-Add Comment
-6 min read
-Full-Stack Is Not Enough Anymore. Meet the "All-Stack" Developer 👀
-Taufiqul Islam
-# programming
-3 reactions
-2 min read
-What a NOC engineer actually does all day (and how to practise it)
-zNetLaB
-# networking
-# devops
-# beginners
-"Screamers" Warned us About LLMs
-Jonathan Neufeld
-16 min read
-Why I’m Glad My Co-Founder Wore Flip-Flops
-Al Mamun
-# management
-# startup
-1 reaction
-5 min read
-How to Get GitHub Foundations Certified for Free as a Student (GH-900 Guide)
-Mendsanaa
-# github
-# students
-Will Android Developer Jobs Be Gone?
-Payel Paul
-# android
-# learning
-# mobile
+2 reactions
 1 comment
-13 product and design roles — and what the market actually pays for them
-Zorky
-# design
-# productivity
-# salary
-3 min read
-From Sales Rep to Software Engineer: Three Years in Vancouver and Back to Tokyo
-Yuto
-# japan
-9 min read
-What Great Leaders Do Differently- And How You Can Too
-Salem Evbogbai
-# productmanagement
-# leadership
-Securing Client Access for a Remote Engineering Team: Laptops, Credentials and Offboarding
-Ashkan Rajaee
-# remotework
-# security
-# softwaredevelopment
-8 min read
-How to Stay Consistent While Learning to Code
-Arhan Khan
-Good SQL developer resumes talk scale in the first third
-Sarah Mitchell
-# jobs
-# resume
-# dataengineering
+1 min read
+An AI agent created 20 issues in our workspace. Then I had to decide what it should never touch.
+CodeNewbie Story
+James Ngandu
+# codenewbiestory
+# codenewbie
+1 reaction
+Add Comment
 4 min read
-Every remote job from Himalayas, Remote OK and We Work Remotely in one spreadsheet
-Bence Kadi
-# remote
-# automation
-454 AI jobs from 7 big-tech career sites in 3 minutes: 78% list a salary, and the US midpoint is $236k
-locaihost data
-# python
-# data
+Read the use-of-funds line first: what a funding announcement does and doesn't tell you
+Thomas Eide
+# startup
+# business
+I built a 922-page job board with zero framework — Lighthouse 100, no login, no tracking
+Dang Pham
+# showdev
+# webdev
+# javascript
+2 min read
+We ran one resume through 8 free ATS checkers. Scores went from 40 to 95.
+venn
+# resume
+# jobsearch
+# beginners
+3 min read
+How to Ask for a Raise as a Software Engineer
+Michael Stromberg
+8 min read
+Career Paths for Emissaries: Structuring the Forward Deployed Engineering Career Matrix
+Debashish Ghosal
+# leadership
+14 reactions
+5 min read
+# From Physics to AWS Cloud: My Journey into Cloud Computing and DevOps
+FATHIMA YOSRA
+# aws
+# cloud
+# learning
+How to Scrape Greenhouse, Lever & Ashby Job Boards via Public JSON APIs (Zero Headless Chrome)
+Pulse Extract
+# api
+# webscraping
+When an Interviewer Asks What You Built, Start With the Part You Owned
+Vineet Sharma
+# interview
+# programming
+Four Retainer Models and How to Price Each One (for Solo Developers)
+Plainwork Studio
+# freelance
+# productivity
+Developer Burnout Has 12 Faces: Which One Is Yours?
+The White Rebel
+# mentalhealth
+The AI stack for enterprise sales: eight layers around one process
+KZSalesHub
+# tooling
+The Better Paid Job Comes With an Hour Each Way on the Train
+Asael Shinder
+# asaelshinder
+# worklifebalance
+A turn-taking protocol for English video calls: interrupting politely and summarizing
+cherryengkr
+# english
+# communication
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 The Software Entropy in the AI Era

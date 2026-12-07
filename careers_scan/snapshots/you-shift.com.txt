@@ -1,6 +1,15 @@
-Stop managing your healthcare teams in spreadsheets
-Healthcare staff scheduling software, with AI agents coordinating the day-to-day. One record from the rule to gross pay. YouShift is healthcare staff scheduling software. One record carries the assignment from the scheduling rule through worked time to gross pay, with AI agents coordinating the day-to-day.
-Explore the platform Talk to our team
+Physician scheduling, credentialing and pay for provider groups
+Physician scheduling, open shifts, license checks and payroll in one record. 16,000+ physicians. YouShift builds physician schedules from your rules, fills open shifts, checks licenses and runs payroll. More than 16,000 physicians schedule on YouShift.
+Explore the platform Run your next schedule free
+Built for provider groups
+Everything a multi‑site group runs on
+YouShift is physician scheduling software for provider groups that staff one or several hospitals and emergency departments. It builds physician schedules from your rules, handles open shifts and swaps, checks licenses and credentials before anyone is assigned, manages W-2 and 1099 contracts, records time and attendance, and runs physician payroll from every shift worked. Groups run every site from one record, with AI that explains its trade-offs.
+Physician scheduling Your rules in, a fair schedule out for every site, with AI that explains each trade-off. Learn more
+Open shift management Nights, holidays and last-minute gaps offered to eligible, rested physicians, with incentives on the schedule you set. Learn more
+Physician payroll Rates, differentials, shift bonuses and hourly guarantees, calculated from every shift worked and paid through YouShift payroll. Learn more
+Physician contracts W-2 and 1099 contracts, from offer to e-signature to first shift. Learn more
+Credentialing and license checks Nobody works a shift they aren’t licensed and privileged for. Learn more
+Multi-site scheduling Every hospital and ED you cover in one place, each with its own rules. Learn more
 See YouShift from your perspective.
 Choose the role that best matches how you work to explore the features that matter most to you.
 Make your priorities part of every schedule.
@@ -54,34 +63,41 @@ NPI Registry
 State medical boards
 What we learn from the teams we build schedules with.
 Notes on scheduling, staffing, credentialing, and labor cost.
-August 10, 2026
-Anesthesia Coverage in 2026: The Part of the Cost You Actually Schedule
-Separate structural anesthesia costs from coverage, call distribution and staffed-location decisions that hospital and group leaders can change in 2026.
-August 3, 2026
-The Real Cost of Clinical Coverage: A CFO's Framework
-Separate booked coverage expense from vacancy impact, connect labor costs to service lines and shifts, and identify what scheduling can change in US hospitals.
-July 27, 2026
-Building an Emergency Department Schedule That Actually Holds
-Build an ED schedule around your arrival curve, honor circadian limits, distribute nights fairly, and stop post-publication swaps from breaking all three.
-July 20, 2026
-ACGME Duty Hour Rules in 2026: A Scheduling Guide for Program Directors
-The 2026 ACGME work hour rules, how the four-week average really works, the February 2026 suspension, and why compliant schedules break after publishing.
+October 2, 2026
+How to Build a 7-on/7-off Hospital Medicine Schedule That Survives PTO
+How to build a 7-on/7-off hospital medicine schedule: the 14-day cycle, PTO, partial FTEs, nocturnists, swing and admitter shifts, and holiday fairness.
+Anesthesia Call Scheduling: Call Tiers, Post-Call Relief and the 1:4 Rule
+How to build an anesthesia call schedule: first, second and third call, post-call relief, the CMS 1:4 medical direction limit, late rooms and fair call weights.
+Fair Night Shift Distribution: How EM and Hospital Medicine Groups Measure It
+How emergency and hospital medicine groups distribute night shifts fairly: counts, weighted points, rolling windows, holiday weights, and an audit trail.
+Scheduling Hospital Medicine Nights: Nocturnists, Night Blocks and Recovery
+How to schedule hospital medicine nights: dedicated nocturnists or rotating blocks, transition days in and out of nights, recovery time, and staffing to census.
 All articles
 Let us build your next schedule.
 Send us your team roster, coverage needs, rules, and requests. We’ll set it up for you and show you how YouShift turns it into a complete schedule.
 Talk to our team
 What healthcare teams need to know.
+What is YouShift?
+YouShift is physician scheduling software for provider groups that staff several hospitals and emergency departments. It builds schedules from each group’s rules, then runs open shifts, swaps, license checks, contracts, time and attendance, and payroll from the same record. More than 16,000 physicians schedule on YouShift.
+Who uses YouShift?
+Physician groups, especially emergency medicine and hospital medicine groups that cover several hospitals, each with its own rules. Freestanding emergency departments, academic departments and health systems also use it, in the United States and Europe.
+How is YouShift different from QGenda and Amion?
+QGenda is a broad workforce suite sold to health systems by module. Amion is a low-cost standard for publishing who is on call. YouShift is built for provider groups whose schedule drives everything after it: swaps checked against rest and eligibility, worked time, credential checks and payroll, all on one record. It costs more than Amion and has no residency management. Our comparison guides cover each in detail.
+What does YouShift integrate with?
+YouShift runs payroll itself; groups that keep their current payroll export natively to Paycom, or to any other payroll system through a standard spreadsheet export. Webhooks and an API send schedule changes to your own systems. Schedules import from Amion and ShiftAdmin, sign-in works with Google, Salesforce or your organization’s SSO, and shifts sync to personal calendars. Timesheets export as XML on a schedule you set, and open shifts can reach clinicians by SMS.
+How much does YouShift cost?
+YouShift is priced per clinician actually scheduled and quoted per organization; there’s no public list price. Before any contract, YouShift runs one full scheduling period free, set up with our team on your own rules and clinicians.
 Can YouShift support different rules across departments and locations?
 Yes. Each department and location gets its own rule set: availability, coverage targets, rest periods, workload limits, team composition, and fixed assignments. License and privilege checks run in one of three modes: off, warn, or block.
 What can staff manage themselves?
 Staff can view the schedule, submit time off, pick up open shifts, arrange shift swaps, and review recorded time from web or mobile. YouShift checks rest, hours, and eligibility before either schedule changes. The organization chooses which of those actions need approval.
 How does YouShift connect scheduling, time, and payroll?
-The published schedule is the source for time tracking and pay. YouShift calculates reviewable gross compensation from approved hours, differentials, and incentives. An external payroll processor withholds tax and disburses pay. YouShift does not move money.
+The published schedule is the source for time tracking and payroll. YouShift calculates pay from approved hours, differentials, and incentives and runs payroll from the same record. Groups that keep their current payroll can export natively to Paycom or as a standard file for any other system.
 What does implementation involve?
-The team structures departments, imports the roster, configures scheduling rules, and prepares the first published schedule with you. How long that takes depends on the size of the organization and the systems involved.
+The team structures departments, imports the roster, configures scheduling rules, and prepares the first published schedule with you. How long that takes depends on the size of the organization and the systems involved. Providers learn it in a 15-minute session.
 What does YouShift AI do?
 YouShift AI answers questions over the schedules, credentials, and worked time already in YouShift, and prepares actions for a person to confirm. It does not change a schedule, a credential, or a pay line without that confirmation.
 How is staff data protected?
-YouShift uses regional hosting, encryption in transit and at rest, role-based access, and audit history. The site carries an AICPA SOC for Service Organizations badge. Hosting regions and the SOC 2 report type are reviewed with each organization during evaluation. The product records staff schedules, credentials, and worked time; HIPAA scope for a given EHR integration is set in the customer agreement.
+YouShift uses regional hosting, encryption in transit and at rest, role-based access, and audit history. YouShift holds a SOC 2 Type II report, shared under NDA during evaluation, where hosting regions are also reviewed with each organization. The product records staff schedules, credentials, and worked time; HIPAA scope for a given EHR integration is set in the customer agreement.
 Click anywhere to close
 Loading page…

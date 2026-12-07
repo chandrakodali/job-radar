@@ -28,22 +28,22 @@ Feel at home
 Work culture, reputation and expertise attract — and retain — top talent. Find out why DXC Luxoft stands out.
 Explore our latest opportunities
 Our efficient, applicant-friendly process prioritizes your needs. With specialized roles and a strong referral program, DXC Luxoft is an expert in finding the right people for the right projects.
-Senior AI Engineer
-Krakow, Poland
-AI Solutions
-ML Engineer
-Gothenburg, Sweden
-AI/ML
-Anywhere, Anywhere
-Senior Java Developer
-London, United Kingdom of Great Britain and Northern Ireland
-Java
-Senior Full Stack Developer (SQL & OracleDB & Javascript)
-Remote Ukraine, Ukraine
-SQL (PL/SQL - Oracle)
-System Test Engineer - Driving
-Prague, Czechia
-Manual Testing
+Senior Java Full Stack Developer (with React skills)
+Pune, India
+Java Full Stack
+Bengaluru, India
+External Attack Surface Management Specialist
+Singapore, Singapore
+Information Security
+Lead Pyspark Tester
+Chennai, India
+Automated Testing Others
+Healthcare Claims Tester
+Remote United States, United States of America
+Quality Management
+Senior Production Support Engineer (.NET & SQL)
+Gurugram, India
+Technical Support (SL3)
 View all openings
 Your career. Your legacy.
 Build a career that leaves a lasting mark — for you and for the world around you.

@@ -1,7 +1,3 @@
-gloglo
-287 agents running
-Founding Machine Learning Engineer
-Engineering · San Francisco
 About GloGlo
 GloGlo designs drugs with AI that act inside the diseased tissue of autoimmune disease.
 Our platform targets a driver shared by type 1 diabetes, lupus, rheumatoid arthritis, multiple sclerosis and many other autoimmune diseases.
@@ -21,6 +17,8 @@ Practical experience with modern ML frameworks, language models, retrieval, or a
 A rigorous approach to evaluation, data quality, and debugging, including knowing when a result does not support a conclusion.
 Comfort owning open-ended problems and working closely with people from different scientific and engineering disciplines.
 Curiosity about biology and a commitment to our mission. Experience in scientific computing or biological data is especially useful.
-Apply
+Apply for Founding Machine Learning Engineer
 Send your résumé or profile, links to work you’re proud of, and a short note about why you want to work on this problem.
 Apply by email
+For partnering and research inquiries, get in touch with our team.
+Built in San Francisco · MBC BioLabs · 953 Indiana Street, San Francisco, CA 94107
