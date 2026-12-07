@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**218 jobs**, newest first. Updated Mon Dec 7, 11:07 AM CST from 15,823 company job boards and other sources.
+**216 jobs**, newest first. Updated Mon Dec 7, 11:21 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 100 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,622 matching jobs that job sites and feeds listed this week, 1,378 (38%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (21)](#monday-nov-30-21)
+Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (47)](#tuesday-dec-1-47) · [Mon 30 (19)](#monday-nov-30-19)
 
 ## Monday, Dec 7 (9)
 
@@ -242,7 +240,7 @@ Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
 | 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
-## Monday, Nov 30 (21)
+## Monday, Nov 30 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -265,8 +263,6 @@ Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 11:38 AM | [Associate SRE, Virtualization](https://jobs.lever.co/jobgether/473421f4-9b69-4ce4-ab7e-c6241b40a37f) | Jobgether | US (remote) | 67 | entry-level title; 3+ yrs exp |
 | 11:37 AM (seen) | [Senior Site Reliability Engineer](https://ats.rippling.com/opiniion/jobs/f5ec767a-b778-481a-b8f5-a37c079a5550) | Opiniion | Lehi, UT (onsite) | 45 | senior title, years not stated |
 | 11:27 AM | [Professional Services Technical Operations Engineer- Agentic AI](https://jobs.lever.co/jobgether/007ab0ad-7cfb-47b0-abf0-d9527dc3813c) | Jobgether | US (remote) | 47 |  |
-| 11:16 AM | [IT Lab Systems Administrator](https://jobs.gem.com/helix/am9icG9zdDo8OdNRIc1rMKdkAvH_--gK) | Helix | San Diego, CA (onsite) | 55 |  |
-| 11:09 AM | [Engineering Infrastructure Administrator](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11222) | Ralliant | Beaverton, OR, United States (hybrid) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (445)
 
