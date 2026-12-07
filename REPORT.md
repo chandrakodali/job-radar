@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**224 jobs**, newest first. Updated Mon Dec 7, 1:37 AM CST from 15,823 company job boards and other sources.
+**223 jobs**, newest first. Updated Mon Dec 7, 1:52 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 93 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,336 matching jobs that job sites and feeds listed this week, 1,230 (36%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sun 6 (8)](#sunday-dec-6-8) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36)
+Jump to: [Sun 6 (8)](#sunday-dec-6-8) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (35)](#monday-nov-30-35)
 
 ## Sunday, Dec 6 (8)
 
@@ -228,7 +226,7 @@ Jump to: [Sun 6 (8)](#sunday-dec-6-8) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
 | 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
-## Monday, Nov 30 (36)
+## Monday, Nov 30 (35)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -267,7 +265,6 @@ Jump to: [Sun 6 (8)](#sunday-dec-6-8) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 
 | 8:13 AM | [Senior Software Engineer - Cloud Infrastructure](https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da) | ClickHouse | United States; Canada (remote) | 52 | senior title, years not stated |
 | 5:07 AM (seen) | [Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/onEAAfwV) | Nutanix |  | 40 | 3+ yrs exp; location unclear |
 | 3:33 AM | [7655 - Cloud DevOps Engineer](https://softtek.eightfold.ai/careers/job/893398972899) | Softtek | ES (onsite) | 65 | location unclear |
-| 1:37 AM (seen) | [DevOps Engineer](https://app.dover.com/apply/evolute/af77c28a-7ca6-4abd-89f9-9fb431892c6a) | Evolute | San Francisco, CA (onsite) | 55 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (445)
 
