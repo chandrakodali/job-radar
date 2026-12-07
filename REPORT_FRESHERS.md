@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**371 jobs**, newest first. Updated Sun Dec 6, 11:11 PM CST from 15,868 company job boards and other sources.
+**371 jobs**, newest first. Updated Sun Dec 6, 11:54 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 210 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,417 matching jobs that job sites and feeds listed this week, 1,298 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (56)](#monday-nov-30-56)
 
@@ -419,12 +421,13 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 1:00 AM | [Trauma Data Associate](https://careers-commonspirit.icims.com/jobs/498343/trauma-data-associate/job) | St Mary Medical Center |  | 75 | entry-level title |
 | 1:00 AM | [Valve Tester - Contract to Direct](https://jobs.dayforcehcm.com/en-US/lpwgroup/Ladish-Jobs/jobs/539) | Lpwgroup | Houston, TX, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1702)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1698)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [CAM Programmer (Autodesk Fusion)](https://apply.workable.com/weekday-1/j/E824B0C3B9/) | Weekday AI | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Automation Engineer, Laboratory Automation – Analytical Sciences](https://astrazeneca.eightfold.ai/careers/job/563877691776077) | Astrazeneca | Santa Monica, CA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Development Engineer, AWS Analytics Engineering](https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering) | Amazon Development Center U.S… | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:29 PM | [Dyno Engineer, Technical Specialist](https://ford.eightfold.ai/careers/job/563568454257610) | Ford | Long Beach, CA, US (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
@@ -824,6 +827,5 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 4:23 PM (seen) | [System Administrator - JobID-0358](https://idtus.pinpointhq.com/en/postings/1bd9cf79-891c-4ca5-9475-93a5dddf512d) | Innovative Defense Technologi… | Arlington, VA (onsite) | 50 | rules: 3+ yrs exp; needs: Security Clearance |
 | 4:23 PM (seen) | [Test Specialist (Avionics)](https://impulsespace.pinpointhq.com/en/postings/53d95326-bdf6-43b4-8100-71f33f0febe0) | Impulse Space | Redondo Beach (onsite) | 35 | rules: 7+ yrs exp; needs: must be a U.S. citizen |
 | 4:21 PM | [FMxC2 Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624456) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
-| 4:19 PM | [FMxC2 Database Administrator (DBA)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624397) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
 
 </details>
