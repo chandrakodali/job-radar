@@ -1,18 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Mon Dec 7, 3:13 PM CST from 15,868 company job boards and other sources.
+**50 jobs**, newest first. Updated Mon Dec 7, 3:58 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-7 repeat listings (same company and title in another place or on another source) are merged into one row.
+8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (4)](#monday-nov-30-4)
+Coverage check: of 882 matching jobs that job sites and feeds listed this week, 210 (23%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (5)
+Jump to: [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (4)](#monday-nov-30-4)
+
+## Monday, Dec 7 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:57 PM | [COMPUTER AND NETWORK TECHNICIAN (IT II)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4364753) | Hocking Valley Community Hosp… | Logan, OH, United States | 70 | 2+ yrs exp |
+| 3:58 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/76757682-8079-4d22-8743-d5b26654345d) | Bluemantis | Onsite (onsite) | 55 |  |
 | 2:27 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7179) | Black Box | RICHARDSON, TX, United States +3 more | 85 | entry-level title; 2+ yrs exp |
 | 11:46 AM | [Senior Network Engineer, AI Infra](https://careers.roblox.com/jobs/8440674?gh_jid=8440674) | Roblox | San Mateo, CA, United States | 60 | 3+ yrs exp; senior title |
 | date only | [Senior Load Balancer Engineer - ETS](https://morganstanley.eightfold.ai/careers/job/549798615561) | Morganstanley | HK (onsite) | 55 | senior title, years not stated; location unclear |
@@ -52,13 +55,12 @@ Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 8:37 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017215396-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
 | 2:00 AM | [CHG - I.T. - Network Security Engineer](https://jobs.dayforcehcm.com/en-US/dtlvgroup/Circa/jobs/22307) | Dtlvgroup | Las Vegas, NV, US | 60 | 3+ yrs exp |
 
-## Wednesday, Dec 2 (12)
+## Wednesday, Dec 2 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Systems Engineer](https://careers-kyocera.icims.com/jobs/3731/systems-engineer/job) | Kyocera Document Solutions Am… | Santa Rosa, CA, United States | 45 | 4+ yrs exp; network work in the text |
 | 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp; network work in the text |
-| 4:00 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift](https://bluemantis.pinpointhq.com/en/postings/24e9ef17-5a83-493a-bec3-9e69d7cb3e40) | Bluemantis | Onsite (onsite) | 55 | repost |
 | 2:05 PM | [Network Engineer](https://stripe.com/jobs/search?gh_jid=8407673) | Stripe | San Francisco | 65 |  |
 | 12:08 PM | [Infrastructure Engineer - IT Operations](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118410) | INTEGRIS Health | OK, United States (onsite) | 50 | 4+ yrs exp; network work in the text |
 | 12:02 PM (seen) | [Network Administrator](https://jobs.jobvite.com/jbs/job/oMpUAfwp) | JBS Foods | Carrollton, Georgia | 45 | 3+ yrs exp |
@@ -93,13 +95,14 @@ Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 6:17 PM | [Network Infrastructure Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/911) | Akamai Technologies | United States (remote) | 72 | 2+ yrs exp |
 | 6:16 PM | [Network Engineer](https://job-boards.greenhouse.io/botauto/jobs/5497230008) | Bot Auto | Houston, TX | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (100)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (101)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:34 PM | [Senior IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706532) | Trak Tecom Corporation | Tampa, FL, United States | 30 | rules: 7+ yrs exp; senior title; network work in the text; needs: sec… |
+| 3:20 PM | [Network Security Engineer](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12100) | Ebfr Fa Us2 Oraclecloud Com | Houston, TX, United States | 40 | rules: 5+ yrs exp; needs: Must be a U.S Citizen |
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 8:24 AM | [Senior Engineer, Network Security](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359021) | Lifepoint Health | TN, United States (remote) | 22 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
