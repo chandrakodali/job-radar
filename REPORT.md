@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**224 jobs**, newest first. Updated Mon Dec 7, 9:50 AM CST from 15,868 company job boards and other sources.
+**224 jobs**, newest first. Updated Mon Dec 7, 10:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (31)](#monday-nov-30-31)
+Coverage check: of 3,557 matching jobs that job sites and feeds listed this week, 1,354 (38%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (39)](#friday-dec-4-39) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (30)](#monday-nov-30-30)
 
 ## Monday, Dec 7 (4)
 
@@ -39,13 +41,14 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | date only | [Platform Engineer](https://careers.capgemini.com/job/Cincinnati-Platform-Engineer-OH-45201/1463641733/) | Capgemini | Cincinnati, United States | 60 | 4+ yrs exp |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (38)
+## Friday, Dec 4 (39)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:39 PM | [JR Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699620) | Knight Federal Solutions Inc | Newport, RI, United States | 68 | entry-level title |
 | 9:27 PM | [DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699738) | Knight Federal Solutions Inc | Washington, DC, United States | 58 |  |
 | 7:06 PM | [Cloud Administrator (Bilingual – Korean)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265396-cloud-administrator-bilingual-korean-) | SBTGlobalInc | Irvine, CA, United States | 65 |  |
+| 6:22 PM | [Project Engineer – Public Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702930) | WESTWOOD PROFESSIONAL SERVICE… | Dallas, TX, United States | 53 | 3+ yrs exp |
 | 5:59 PM | [Offensive Hardware Security Engineer, Platform Security](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) | Anthropic | New York City, NY; San Francisco, CA; S… | 65 |  |
 | 5:47 PM | [Network & IT Infrastructure Administrator - Must Bilingual in Korean](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017263647-network-it-infrastructure-administrator-must-bilingual-in-korean) | SBTGlobalInc | Los Angeles, CA, United States | 60 | 3+ yrs exp |
 | 4:40 PM | [Systems Administrator II - Hybrid in Okemos, MI (SSA-2026-12)](https://jobs.lever.co/agatesoftware/c9a0be03-1b05-476b-86f8-9ee67fe553d6) | Agate Software | Okemos, MI (hybrid) | 45 | 3+ yrs exp |
@@ -236,7 +239,7 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
 | 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
-## Monday, Nov 30 (31)
+## Monday, Nov 30 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -270,9 +273,8 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 10:50 AM | [Site Reliability Engineer - Platform Infrastructure](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096) | Elastic | United States | 60 | 3+ yrs exp |
 | 10:24 AM | [Product Engineer II – Observability, ArcGIS Enterprise](https://www.esri.com/careers/5304463007?gh_jid=5304463007) | Esri | Redlands, CA | 70 | 2+ yrs exp |
 | 10:07 AM (seen) | [Mid-Level DevOps Engineer](https://ats.rippling.com/conceptplus/jobs/db20b827-721f-40a1-9f61-f28da957b5ad) | Concept Plus | Remote (Dayton, OH) (remote) | 47 |  |
-| 10:05 AM | [Cloud Systems Administrator](https://boards.greenhouse.io/accenturefederalservices/jobs/4732339006?gh_jid=4732339006) | Accenture | Suitland, MD | 50 | 3+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (442)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (447)
 
 <details><summary>Show</summary>
 
@@ -280,6 +282,11 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 |---|---|---|---|---:|---|
 | 2:48 PM | [IT System Administrator II (FT) - Savannah, GA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ce221109-aaa3-47b2-aead-38a00b716f6f&ccId=19000101_000001&jobId=9201280468912_54&lang=en_US) | Ce221109 Aaa3 47B2 Aead 38A00… | Savannah, GA | 45 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Senior Security Data Platform Engineer](https://citi.eightfold.ai/careers/job/859039172651) | Citi | Mississauga, ON, CA +1 more (hybrid) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
+| date only | [Data Systems Administrator - Network Services](https://ilsos.applytojob.com/apply/P2gkyGy5mE/Data-Systems-Administrator-Network-Services) | Illinois Secretary of State | Springfield, IL | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| date only | [Cleared Linux Systems Administrator – Kubernetes Support](https://bestgateengineering.applytojob.com/apply/x1cnMFKsog/Cleared-Linux-Systems-Administrator-Kubernetes-Support) | Bestgate Engineering | Fort Meade, MD | 45 | rules: 10+ yrs exp; needs: Security Clearance |
+| 9:49 AM | [Sr Systems Administrator](https://job-boards.greenhouse.io/eleviassociates/jobs/8226846003) | Eleviassociates | Annapolis Junction, MD | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
+| 9:44 AM | [Network Administrator - (Full-time, On-site)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172593) | Community Health Systems | Jackson, MS, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 9:40 AM | [Integration Build Engineer](https://boards.greenhouse.io/vast/jobs/4731819006?gh_jid=4731819006) | VAST | Long Beach, California, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 9:33 AM | [Hardware Infrastructure Engineer III](https://job-boards.greenhouse.io/clear/jobs/8337153) | CLEAR | New York, NY, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:25 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342845) | Oracle | Nashville, TN, United States; United St… | 40 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 8:20 AM | [Satellite Systems Operations Engineer](https://jobs.ashbyhq.com/Elveo/1ed69594-4478-46bf-a4b6-6e7de56bbae9) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
@@ -673,11 +680,6 @@ Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 4:57 PM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/glimpse/6ce4b597-f929-47ba-9706-bbd96a6b91bc) | Glimpse | NYC HQ (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:55 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201322979620_10&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA | 30 | rules: 8+ yrs exp; needs: Secret clearance |
 | 4:38 PM | [Cloud Database Administrator](https://jobs.lever.co/questanalytics/8dcd89f7-4408-42ef-94d2-f31f66003b16) | Quest Analytics | United States (remote) | 35 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 4:37 PM | [Cloud Engineer (GCP)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201324007567_5&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA | 45 | rules: 8+ yrs exp; needs: Secret clearance |
-| 4:08 PM | [DevSecOps Engineer](https://jobs.lever.co/sprymethods/4eec01e9-d3b6-4515-ad1e-ca943b6f966b) | Spry Methods | Quantico, VA (onsite) | 80 | rules: 2+ yrs exp; needs: Top Secret clearance |
-| 4:08 PM | [Messaging and Streaming Platform Engineer](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297384) | Dell Technologies | Round Rock, TX, United States (onsite) | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 3:55 PM | [Linux System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3717884) | E&M Technologies, Inc. | Chantilly, VA, United States | 60 | rules: 2+ yrs exp; needs: security clearance |
-| 3:48 PM | [Senior MLOps Engineer](https://jobs.workable.com/view/v1enzFokYp4CxnKdLbZJbD/hybrid-senior-mlops-engineer-in-suitland-at-ignite-it) | Ignite IT | Suitland, Maryland (hybrid) | 60 | rules: senior title, years not stated; needs: Public Trust clearance |
 
 </details>
 
