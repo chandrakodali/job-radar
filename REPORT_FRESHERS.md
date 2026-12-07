@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**391 jobs**, newest first. Updated Mon Dec 7, 5:27 PM CST from 15,823 company job boards and other sources.
+**388 jobs**, newest first. Updated Mon Dec 7, 5:43 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-242 repeat listings (same company and title in another place or on another source) are merged into one row.
+231 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,719 matching jobs that job sites and feeds listed this week, 1,378 (29%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (69)](#monday-dec-7-69) · [Sun 6 (18)](#sunday-dec-6-18) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (17)](#monday-nov-30-17)
+Jump to: [Mon 7 (69)](#monday-dec-7-69) · [Sun 6 (18)](#sunday-dec-6-18) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (14)](#monday-nov-30-14)
 
 ## Monday, Dec 7 (69)
 
@@ -363,7 +361,7 @@ Jump to: [Mon 7 (69)](#monday-dec-7-69) · [Sun 6 (18)](#sunday-dec-6-18) · [Sa
 | 7:53 PM | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Affirm | Remote US (remote) | 72 | entry-level title |
 | 6:37 PM | [Laboratory Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205532) | Northwell Health | Lake Success, Nassau, United States | 75 | entry-level title |
 | 5:28 PM | [Merchandising Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828998) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States | 75 | entry-level title |
-| 5:12 PM | [Graduate - Applications Engineer](https://infineon.eightfold.ai/careers/job/563808972465689) | Infineon | Livonia, MI, US +1 more (onsite) | 80 | entry-level title |
+| 5:12 PM | [Graduate - Applications Engineer](https://infineon.eightfold.ai/careers/job/563808972465689) | Infineon | Livonia, MI, US (onsite) | 80 | entry-level title |
 | 4:13 PM | [Associate  Application Solutions Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=9201320076097_51&lang=en_US) | 94F16522 9F0F 4A13 B72C B0Eaf… | Alpharetta, GA; Remote | 75 | entry-level title |
 | 4:10 PM | [Technology Service Desk Analyst (Contract-to-Hire)](https://job-boards.greenhouse.io/accordion/jobs/8435380) | Accordion | Charlotte; Chicago; Dallas; New York | 75 | entry level (from the text) |
 | 4:06 PM | [Support Stock Associate - Fendi, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828694) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
@@ -419,7 +417,7 @@ Jump to: [Mon 7 (69)](#monday-dec-7-69) · [Sun 6 (18)](#sunday-dec-6-18) · [Sa
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (17)
+## Monday, Nov 30 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -437,9 +435,6 @@ Jump to: [Mon 7 (69)](#monday-dec-7-69) · [Sun 6 (18)](#sunday-dec-6-18) · [Sa
 | 6:29 PM | [Junior Systems Administrator](https://job-boards.greenhouse.io/sprchrgr/jobs/4732937006) | Sprchrgr | Remote - US (remote) | 82 | entry-level title; 0-2 yrs exp |
 | 5:52 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/649affe5-cec0-40f3-88cd-50d51ba48971) | Bland AI | San Francisco (onsite) | 80 | 1+ yrs exp |
 | 5:49 PM | [Student Support Associate - Dallas](https://job-boards.greenhouse.io/acilearning/jobs/4527155009) | Acilearning | Dallas, TX | 85 | entry-level title; 1+ yrs exp |
-| 5:43 PM | [Data Engineer I IS - Remote](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/475869) | Evac Fa Us2 Oraclecloud Com | Napa, CA, United States; Seattle, WA, U… (remote) | 82 | entry-level title; 1+ yrs exp |
-| 5:33 PM | [RN - Quality Assurance](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/470688) | Evac Fa Us2 Oraclecloud Com | Spokane, WA, United States (onsite) | 80 | entry level (from the text) |
-| 5:31 PM | [Data Entry and Annotation Specialist](https://jobs.ashbyhq.com/pangramlabs/893cddf5-fab2-471a-accc-255d84341070) | Pangram Labs | Brooklyn (onsite) | 80 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1689)
 
