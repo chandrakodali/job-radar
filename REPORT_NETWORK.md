@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**52 jobs**, newest first. Updated Mon Dec 7, 1:58 PM CST from 15,823 company job boards and other sources.
+**52 jobs**, newest first. Updated Mon Dec 7, 2:25 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 866 matching jobs that job sites and feeds listed this week, 205 (23%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (6)](#monday-nov-30-6)
 
@@ -97,7 +95,7 @@ Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 2:59 PM | [Network Engineer (DTP)-59024-005](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044595) | Ejis Fa Us6 Oraclecloud Com | United States | 55 | 3+ yrs exp |
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (106)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (103)
 
 <details><summary>Show</summary>
 
@@ -204,9 +202,6 @@ Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 2:36 PM | [Security and Firewall Engineer](https://jobs.lever.co/agile-defense/8892d322-a954-4dca-95f7-3f542760cccd) | Agile Defense | Remote (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Sr. Optical Network Engineer, Inter-satellite Link Avionics](https://www.amazon.jobs/en/jobs/10617239/sr-optical-network-engineer-inter-satellite-link-avionics) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 8+ yrs exp; senior title; needs: must be a U.S. citizen |
 | 9:59 AM | [Network Engineering SME](https://job-boards.greenhouse.io/agecareers/jobs/5493639008) | Agecareers | Remote, US (remote) | 35 | rules: 12+ yrs exp; needs: security clearance |
-| 11:00 PM | [Senior Network Engineer](https://jobs-nffinc.icims.com/jobs/3536/senior-network-engineer/job) | NFF Inc | Washington DC, United States (remote) | 42 | rules: 15+ yrs exp; senior title; asks for 15+ years of experience |
-| 11:00 PM | [Senior Wireless Network Engineer](https://jobs-nffinc.icims.com/jobs/3537/senior-wireless-network-engineer/job) | NFF Inc | Washington DC, United States (remote) | 42 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 11:00 PM | [Systems Administrator](https://careers-i2xisys.icims.com/jobs/16117/systems-administrator/job) | ISYS Technologies | Boulder, CO, United States | 65 | rules: 2+ yrs exp; E-Verify; network work in the text; needs: Top Sec… |
 | 11:00 PM | [Infrastructure Engineer (SME)](https://careers-markon.icims.com/jobs/8988/infrastructure-engineer-%28sme%29/job) | Markon | Herndon, VA, United States | 50 | rules: network work in the text; needs: TS/SCI clearance |
 | 11:00 PM | [NOC Technician Tier 1](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16732) | Kgs | Washington, DC, US | 75 | rules: 1+ yrs exp; needs: security clearance |
 
