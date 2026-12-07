@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**223 jobs**, newest first. Updated Sun Dec 6, 11:51 PM CST from 15,868 company job boards and other sources.
+**224 jobs**, newest first. Updated Mon Dec 7, 12:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 93 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 6 (7)](#sunday-dec-6-7) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36)
+Coverage check: of 3,296 matching jobs that job sites and feeds listed this week, 1,206 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Sunday, Dec 6 (7)
+Jump to: [Sun 6 (8)](#sunday-dec-6-8) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (36)](#monday-nov-30-36)
+
+## Sunday, Dec 6 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:57 PM | [Engineer - Infrastructure](https://jobs.ashbyhq.com/xero/f9bc0b3e-a51a-402c-8b7b-cb8ee8abb0f7) | Xero | CAN: Toronto (111 Richmond Street West) (hybrid) | 70 |  |
 | 9:42 PM | [Site Reliability Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805277) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 | 3:07 PM (seen) | [Technical Support Specialist - Linux POS Systems](https://ats.rippling.com/combase-usa/jobs/0375e7f1-1176-49d2-b3db-b70f7b90741f) | Combase Usa | North Las Vegas, NV (onsite) | 40 |  |
 | 3:07 PM (seen) | [Sr. Network Engineer](https://ats.rippling.com/gloo-llc/jobs/b6913d39-7586-48c4-8528-42fa3e46909d) | Gloo Llc | Remote (United States) (remote) | 22 | senior title, years not stated |
