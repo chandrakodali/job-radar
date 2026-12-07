@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**371 jobs**, newest first. Updated Mon Dec 7, 8:58 AM CST from 15,823 company job boards and other sources.
+**368 jobs**, newest first. Updated Mon Dec 7, 9:15 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-207 repeat listings (same company and title in another place or on another source) are merged into one row.
+202 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,592 matching jobs that job sites and feeds listed this week, 1,344 (29%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (73)](#wednesday-dec-2-73) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (50)](#monday-nov-30-50)
+Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (73)](#wednesday-dec-2-73) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (47)](#monday-nov-30-47)
 
 ## Monday, Dec 7 (9)
 
@@ -366,7 +364,7 @@ Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (13)](#sunday-dec-6-13) · [Sat 
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (50)
+## Monday, Nov 30 (47)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -417,9 +415,6 @@ Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (13)](#sunday-dec-6-13) · [Sat 
 | date only | [Optical Package Test Engineer - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399035531) | Nvidia | Santa Clara, CA, US (onsite) | 73 | entry-level title |
 | 10:54 AM | [DevOps Engineer (Maynard, MA)](https://transperfect.com/o/devops-engineer-maynard-ma) | Tgs | Boston, Massachusetts, United States | 75 | 1+ yrs exp |
 | 10:00 AM | [Full Time - Administrative Support Associate - Orthopedics](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/195085) | Northwell Health | Staten Island, Richmond, United States | 85 | entry-level title; 0-2 yrs exp |
-| 9:11 AM | [Audio Visual Analyst-MSH-DTP End User Computing-Mount Sinai Hospital-…](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044620) | Ejis Fa Us6 Oraclecloud Com | United States | 75 | 1+ yrs exp |
-| 9:08 AM | [Business Intelligence Analyst 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350402) | Oracle | Columbia, MO, United States | 75 | entry-level title |
-| 9:06 AM | [Pathology Support Specialist, Full-time Days](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164328359-pathology-support-specialist-full-time-days) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1689)
 
