@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Mon Dec 7, 4:08 PM CST from 15,868 company job boards.
+**72 jobs**, newest first. Updated Mon Dec 7, 4:56 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-51 repeat listings (same company and title in another place or on another source) are merged into one row.
+53 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (8)](#monday-dec-7-8) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (5)](#monday-nov-30-5)
+Coverage check: of 5,728 matching jobs that job sites and feeds listed this week, 2,570 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (8)
+Jump to: [Mon 7 (9)](#monday-dec-7-9) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (13)](#wednesday-dec-2-13) · [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (5)](#monday-nov-30-5)
+
+## Monday, Dec 7 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:07 PM | [Identity Software Engineer](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233929) | Hilton Worldwide | Memphis, TN, United States; Dallas, TX,… (remote) | 47 | requires Java |
 | 2:26 PM | [Full Stack Software Engineer](https://ford.eightfold.ai/careers/job/563568454013148) | Ford | Dearborn, MI, US (onsite) | 65 | 1+ yrs exp; requires Java |
 | 2:26 PM | [Full Stack Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72609) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 65 | 1+ yrs exp; requires Java |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2019448EXTERNALENGLOBAL) | Cisco | Glendale, California, United States of … | 40 | 3+ yrs exp; requires Java |
@@ -119,7 +122,7 @@ Jump to: [Mon 7 (8)](#monday-dec-7-8) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 
 | 7:21 PM | [Delivery Driver(08902) - 1348 suite 103 Java Lane](https://jobs.smartrecruiters.com/Dominos/744000164428666-delivery-driver-08902-1348-suite-103-java-lane) | Domino's | Burlington, NC, United States | 65 |  |
 | 6:43 PM | [Senior Software Engineer](https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949) | Okta | San Francisco, CA, United States | 45 | 4+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (105)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (107)
 
 <details><summary>Show</summary>
 
@@ -127,6 +130,8 @@ Jump to: [Mon 7 (8)](#monday-dec-7-8) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 
 |---|---|---|---|---:|---|
 | 6:46 PM | [Senior Full Stack Developer - IRS](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc97b1f5-9462-4451-8243-1b9f1aca2466&ccId=19000101_000001&jobId=9202040138274_1&lang=en_US) | Dc97B1F5 9462 4451 8243 1B9F1… | RMTUS, US | 30 | rules: 8+ yrs exp; senior title; requires Java; needs: Clearance Requ… |
 | 5:23 PM | [Senior Software Developer / Technical Subject Matter Expert (SME)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714798) | Initiate Government Solutions | Falls Church, VA, United States (remote) | 22 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; requires… |
+| 4:13 PM | [Full Stack Data Engineer](https://ford.eightfold.ai/careers/job/563568453825765) | Ford | US; Dearborn, MI, US (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
+| 4:13 PM | [Full Stack Data Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/70886) | Ford Motor Company | United States; Dearborn, MI, United Sta… (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 2:01 PM | [Junior Software Engineer – Special Operations Mission Systems](https://www.ds2.com/jobs/?gh_jid=4535099009) | Ds2Llc | Niceville, Florida, United States | 60 | rules: entry-level title; requires Java; needs: must be a U.S. Citizen |
 | 12:38 PM | [Full Stack Application Developer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2628221) | Sherwin-Williams | Cleveland, OH, United States | 40 | rules: 3+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
 | 12:10 PM | [Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000165815629-full-stack-java-engineer) | Miratech1 | US, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
