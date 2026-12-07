@@ -1,17 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**222 jobs**, newest first. Updated Mon Dec 7, 8:50 AM CST from 15,868 company job boards and other sources.
+**225 jobs**, newest first. Updated Mon Dec 7, 9:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (32)](#monday-nov-30-32)
+Coverage check: of 3,541 matching jobs that job sites and feeds listed this week, 1,343 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (1)
+Jump to: [Mon 7 (4)](#monday-dec-7-4) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (48)](#tuesday-dec-1-48) · [Mon 30 (32)](#monday-nov-30-32)
+
+## Monday, Dec 7 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Systems Development Engineer, Managed Edge Compute (Amazon Robotics)](https://www.amazon.jobs/en/jobs/10621963/systems-development-engineer-managed-edge-compute-amazon-robotics) | Amazon.com Services LLC | Austin, Texas, USA | 75 | 1+ yrs exp |
+| 8:54 AM | [IT Support & Cloud Operations Specialist (all genders)](https://bitmovin.com/careers/8974155002?gh_jid=8974155002) | Bitmovin | Klagenfurt am Wörthersee | 65 |  |
+| 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
 | 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
 
 ## Sunday, Dec 6 (9)
@@ -276,6 +281,7 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior Security Data Platform Engineer](https://citi.eightfold.ai/careers/job/859039172651) | Citi | Mississauga, ON, CA (hybrid) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 8:20 AM | [Satellite Systems Operations Engineer](https://jobs.ashbyhq.com/Elveo/1ed69594-4478-46bf-a4b6-6e7de56bbae9) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 8:04 AM | [Jira/Confluence System Administrator](https://jobs.lever.co/agile-defense/2754e493-b283-4bb7-af97-8badc21a15dd) | Agile Defense | Huntsville, AL (onsite) | 50 | rules: 3+ yrs exp; needs: Security Clearance |
 | 7:28 AM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346287) | Oracle | Nashville, TN, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -675,7 +681,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (9)](#sunday-dec-6-9) · [Sat 5 
 | 3:21 PM | [System Administrator](https://boards.greenhouse.io/accenturefederalservices/jobs/4730857006?gh_jid=4730857006) | Accenture | Annapolis Junction, MD | 20 | rules: 10+ yrs exp; no future H-1B sponsorship; needs: clearance requ… |
 | 3:07 PM | [Cloud Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4732870006?gh_jid=4732870006) | Accenture | Edwards AFB, CA | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
 | 3:03 PM | [Senior System Administrator I](https://job-boards.greenhouse.io/rocketlab/jobs/8219946003) | Rocket Lab USA | Chantilly, VA | 40 | rules: entry-level title; 9+ yrs exp; senior title; needs: TS/SCI CLE… |
-| 2:59 PM | [Network Engineer (DTP)-59024-005](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044595) | Ejis Fa Us6 Oraclecloud Com | United States | 40 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 
 </details>
 
