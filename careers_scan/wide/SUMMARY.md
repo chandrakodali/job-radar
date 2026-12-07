@@ -1,57 +1,63 @@
 # Wide sweep summary
 
-Updated 2026-12-06.
+Updated 2026-12-07.
 
-Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43.
+Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
-sweep found 188 of 481 known apply-by-email sites (39.1%)
+sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 21432
-- 2: 108834
-- 3: 305681
-- 4: 94744
-- 5: 32532
-- 9: 92071
+- 1: 28063
+- 2: 137183
+- 3: 388965
+- 4: 117321
+- 5: 37560
+- 9: 154620
 
 ## By category
 
-- unknown: 92071
-- ats: 44299
-- blocked: 2855
-- careers_page_unclear: 284310
-- doc: 1276
-- email: 53823
-- external_board: 7318
-- form: 75167
-- js_only: 463
-- no_careers_page: 43127
-- no_openings: 21371
-- robots_disallowed: 8376
-- unreachable: 20838
+- unknown: 154620
+- ats: 52375
+- blocked: 3639
+- careers_page_unclear: 361509
+- doc: 1547
+- email: 67663
+- external_board: 9176
+- form: 96036
+- js_only: 614
+- no_careers_page: 55770
+- no_openings: 27456
+- robots_disallowed: 9519
+- unreachable: 23788
 
 ## By us
 
-- unknown: 92071
-- non_us: 37264
-- unknown: 292230
-- us: 233729
+- unknown: 154620
+- non_us: 47432
+- unknown: 368823
+- us: 292837
 
 ## By via
 
-- unknown: 92071
-- archive: 44098
-- live: 519125
+- unknown: 154620
+- archive: 56235
+- live: 652857
 
 ## Tier 1 sites
 
+- !nfolook (infolook.net)
 - #1 Rated Cincinnati IT Services Company (lktech.tech)
+- #1 Rated IT Company in San Jose (veltecnetworks.com)
+- #1st Public Limited Travel in Nepal (gurutravelsltd.com)
 - #archpodnet (archaeologypodcastnetwork.com)
 - #ToTheJupiter (legit-blockchain-ai.company)
 - $04 Error Page (hravailable.com)
+- %sitename% (animalpottycare.com)
+- %sitename% (betsmarthunt.com)
 - %sitename% (betwisedaily.com)
 - %sitename% (castleshelfhouse.com)
+- %sitename% (cryptocanvasfrontiers.com)
 - %sitename% (dicegamblersdeal.com)
 - %sitename% (fmboffroad.com)
 - %sitename% (foodmealtrail.com)
@@ -67,29 +73,49 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - %sitename% (otvpmobile.com)
 - %sitename% (petpalplaybook.com)
 - %sitename% (plangaminghacks.com)
+- %sitename% (playdailywinbig.com)
 - %sitename% (pmwgamestation.com)
 - %sitename% (powergamerstrategyhub.com)
+- %sitename% (probettingluck.com)
 - %sitename% (progamblegenius.com)
+- %sitename% (shmgnourishment.com)
+- %sitename% (toplightningfortune.com)
 - %sitename% (toppercryptopath.com)
 - %sitename% (virtualecholab.com)
+- %sitename% (vrstgamer.com)
+- %sitename% (yourlocalinsightjournal.com)
 - & College Promise (stanly.edu)
+- & Grow With Us (alotsolutions.com)
 - & Grow With Us (cureayurvedic.com)
+- & Grow Your Future (logix-solutions.net)
 - & Growth Opportunities (greycrust.com)
+- & Growth Opportunities (levenus.org)
 - & In Facilities (revivecaring.com)
+- & Internships (fremontabbey.org)
+- & Open AI Roles (arklabai.com)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
+- & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
+- & Septic Service in Kansas City (honey-wagonkc.com)
+- & Technical Education (smithcoedu.com)
+- & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
 - & Trades Resources (acementorla.org)
 - & volunteer opportunities (reusemn.org)
+- & with Ingonyama (ingonyama.com)
 - '58 Foundations & Waterproofing (58foundations.com)
 - (1SS&C) (1sourcesecurity.com)
+- (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
 - (973) 763-6611 (uniontool-mold.com)
 - (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
+- - Katikies Hotels Greece (katikies.com)
+- - Top Shelf Electric - (topshelfelectric.com)
+- -CUSTOMER VALUE- (rtizen.com)
 - . (mcmastermse.com)
 - . in Tech, Consulting & Digital. (datamatics.com)
 - . KB-12 (kb-12.com)
@@ -98,14 +124,18 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - .:: RnD4U ::. Ideas become reality (rnd4u.com)
 - .::. PowerWeb IT (powerwebit.com)
 - .::WELCOME TO TANA SYSTEMS::. (tanasystems.com)
+- .:Concept Team (theconceptteam.com)
 - .Guide (job.guide)
 - .JUWI.com (juwi.com)
+- / ТОО "AtyrauEnergoTechService" (aets-llp.com)
 - /careers/IrisCX./ (iriscx.com)
 - 01 Synergy (01synergy.com)
 - 032 Ventures (032-ventures.com)
+- 1 Point 3 Creative Ltd (1point3creative.com)
 - 10 Pillars Solutions (10pillarssolutions.com)
 - 10 stars property management (10starshomes.com)
 - 10-8 Systems (10-8systems.com)
+- 100 Homes Reality (100homesreality.com)
 - 100 NUMBERY.COM (100numbery.com)
 - 100% Free GST Billing Software For Every Businesses (gogstbill.com)
 - 100% Remote Developer (bluecoding.com)
@@ -113,136 +143,106 @@ sweep found 188 of 481 known apply-by-email sites (39.1%)
 - 1040 Abroad (1040abroad.com)
 - 10bits / Software Development Company Texas (10bits.com)
 - 10Fold (10fold.com)
+- 10gminds Digital marketing in vizag (10gminds.com)
+- 10Lines (10linesrobots.com)
+- 10multiply (10multiply.com)
 - 10Pie (10pie.com)
 - 10th Judicial Circuit Court (flcourts.org)
+- 10X Interactive (10xinteractive.com)
 - 10xDS (10xds.com)
 - 10zyme (10zyme.com)
+- 1120 Media Group (1120mediagroup.com)
 - 11woods (11woods.com)
 - 123AceTheTest (123acethetest.com)
 - 12nets Inc (12nets.com)
 - 14K Business Solutions (14kbsol.com)
+- 14Space Engineering (14spaceengineering.org)
+- 15 Years Experience (stafona.com)
 - 16th Street Baptist Church (16thstreetbaptist.org)
 - 1800Esupply (1800esupply.com)
 - 1903 Design Studio (1903designstudio.com)
 - 1A First Alternative (1afa.com)
+- 1Checkin (1checkin.app)
 - 1Datagroup (1datagroup.com)
 - 1Kings (1st-kings.com)
+- 1Legion (1legion.com)
 - 1Money (1money.com)
 - 1Plan (1plan.com)
 - 1st Choice Beauty Supply - Beauty One Stop (1stchoicebeauty.com)
+- 1st4connect (1st4connect.com)
 - 1stopVAT (1stopvat.com)
 - 1Trooper (1trooper.com)
+- 1Win APK (1winapk.com)
 - 1xBet (1xbetcasinoca.com)
+- 1xBet UG (1xbetug.com)
 - 2 EFFE ENGINEERING (2effe.com)
 - 2 Sodas (2sodas.com)
+- 20/20 Engineering Inc. (2020engineer.com)
 - 20/20 Property Inspections (twenty20inspections.com)
 - 2002 - Bonta/Burnam - Lakeland Hearing Care (lakelandhearingcare.com)
 - 2021 Eight Legged Media (eightleggedmedia.com)
 - 2022cc (cambodiacurtain.com)
 - 2026 (tennantcanal.wales)
 - 2026 Womens Wellness Mastermind in Italy (tonibearedd.com)
+- 20byte (20byte.com)
 - 20med (20medtx.com)
 - 21Twelve Interactive (21twelveinteractive.com)
 - 24 DATA, Inc. (24data.com)
 - 247 MEP Estimating (247mepestimating.com)
+- 247-host (247-host.com)
 - 24Bitgames (24bitgames.com)
+- 24HourBusiness.org (24hourbusiness.org)
 - 24HourBusiness.org (24houreconomy.org)
+- 24SevenOffice ERP, MRP Solution (24sevenofficeus.com)
 - 24TechDesign (24techdesign.com)
 - 26 Lines of Code (26loc.com)
 - 27 Virtual (27virtual.com)
+- 29 King & Hazari Royal Card Games (evonixventures.com)
 - 2am.tech (2am.tech)
 - 2B Cloud Solutions (2b-cs.com)
+- 2D Artist (zinggames.net)
 - 2D Soft (2dsoft.com)
+- 2i Global Network (2iltd.com)
+- 2JData (2jdata.com)
 - 2muchcoffee (2muchcoffee.com)
+- 2P Consulting (2pconsultants.com)
+- 2pointers (2pointers.io)
 - 2Ring (2ring.com)
 - 2RW / Mechanical, Electrical, Plumbing and Fire Protection … (2rw.com)
 - 2Wtrade (2wtrade.com)
+- 2X TOOL (2xtool.com)
+- 2x1app.com (2x1app.com)
 - 3 Bigs - (3bigs.com)
 - 3 Day Weekends 4 L 1 (mastercourseportal.wixsite.com)
 - 3 Percent Media (3percentmedia.com)
 - 3000 Miles to a Cure (3000milestoacure.com)
 - 300Feetout (300feetout.com)
 - 301 Moved Permanently (stars-edu.com)
+- 305Coders (305coders.com)
 - 30K (30k.com)
 - 314e (314e.com)
 - 31C (31c.io)
 - 350NH Action (350nhaction.org)
 - 360 Adept - Identify Clarify Achieve (360adept.com)
+- 360 Degree (360degreekop.com)
 - 360 Med Care (360med.care)
 - 360 Medical (360medical.net)
 - 360 Medical Billing Solutions (360medicalbillingservices.com)
 - 360 Translations (360translations.com)
 - 360 Wealth Management (360wealthmanagement.com)
+- 360-365.com (360-365.com)
 - 360digitmg.com (360digitmg.com)
+- 360DSGN / Digital Media Agency - Web Design (360dsgn.com)
+- 360insights (360insights.com)
 - 360PropertySourcing (360propertysourcing.com)
 - 360Solved.com (360solved.com)
 - 361˚ Marketing (361degreesmarketing.com)
 - 39 AI (39-ai.com)
 - 3AT Dev (3atdev.com)
+- 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
+- 3C Software (3csoftware.com)
+- 3CX Phone System (3cxhost.com)
 - 3D Architectural Visualization (yantramstudio.com)
-- 3D PLUS (3d-plus.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
-- 3DII Industrial Imaging (3dii.net)
-- 3E Tech Corporation . . . Everybody Educates Everybody (3eweb.com)
-- 3F Labs (3f.xyz)
-- 3G Associates (3gassociates.org)
-- 3hicm (3hicm.com)
-- 3in1-entertainment.com (3in1-entertainment.com)
-- 3Is (3is.co)
-- 3IS, Inc. (3iscorp.com)
-- 3LittleBirdsInteractive (3littlebirdsinteractive.com)
-- 3P Services: Join Our Global Team (3p-services.com)
-- 3P Technology (3ptechnology.com)
-- 3PL Systems (3plsystems.com)
-- 3rd Element Consulting (3rdelementconsulting.com)
-- 3SCube Engineering Consultants (3scube.com)
-- 3T Worldwide-260826 (3tworldwide.com)
-- 3XCODE (3xcode.com)
-- 4 Bilingual STEM & AI Roles in Utah (clubability.org)
-- 4 Peaks Business Solution / (4peaksbs.com)
-- 4 Pump Court (4pumpcourt.com)
-- 4 S.T.E.L Engineering (4steleng.com)
-- 406 Pride (406pride.org)
-- 42 milligrams (42mg.com)
-- 42 milligrams (42milligrams.com)
-- 42dot (42dot.ai)
-- 4411 Inn & Suites (4411innandsuites.com)
-- 48Taxi & Limo - (48taxi.co)
-- 4:59 Barber Lounge - Indianapolis & Westfield (459online.com)
-- 4A (4adist.com)
-- 4Axis (4axis.com)
-- 4baseCare (4basecare.com)
-- 4bytesolutions.com - Empowering Business Byte - by- Byte (4bytesolutions.com)
-- 4castplus (4castplus.com)
-- 4cgroup.com (4cgroup.com)
-- 4Dsc (4dsc.us)
-- 4dviz Studio (4dviz.com)
-- 4Excelsior (4excelsior.com)
-- 4Geeks (4geeks.io)
-- 4GL Solutions (4glsol.com)
-- 4K Visuals (4kvfx.com)
-- 4Leet (4leet.xyz)
-- 4Leet - Managed IT Services (4leet.com)
-- 4Les Subsea (4lessubsea.com)
-- 4M Career (4mcareer.com)
-- 4M INDUSTRIES INC. (4mindustries.com)
-- 4Matic Valve – (4maticvalves.com)
-- 4plusgroup.com (4plusgroup.com)
-- 4Property (4property.com)
-- 4Science (4science.com)
-- 4Serv INC (4serv.net)
-- 4Sight Group (4sight.group)
-- 4Team Corporation (4team.biz)
-- 4Trz (4trz.net)
-- 5 Points Realty (5pointsrealty.com)
-- 5 Stones (weare5stones.com)
-- 5 Values (weare5values.com)
-- 504ENSICS Labs (504ensics.com)
-- 5Brand - Dijitalde Markalaşmanın Gücü (5brand.co)
-- 5Exceptions (5exceptions.com)
-- 5Group (5groupbd.com)
-- 5xUP Venture Builder (5xup.com)
-- 6/4 Studios (64studiosllc.com)
-- 62px (62px.com)
