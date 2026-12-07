@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**384 jobs**, newest first. Updated Sun Dec 6, 5:39 PM CST from 15,868 company job boards and other sources.
+**384 jobs**, newest first. Updated Sun Dec 6, 6:21 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 211 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,317 matching jobs that job sites and feeds listed this week, 1,270 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (71)](#tuesday-dec-1-71) · [Mon 30 (56)](#monday-nov-30-56) · [Sun 29 (14)](#sunday-nov-29-14)
 
@@ -432,12 +434,13 @@ Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | 7:59 PM | [Housing Support Services Specialist (Grant Funded)](https://fa-exkk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1941) | Arlington County VA | Arlington, VA, United States | 75 | entry level (from the text) |
 | 6:49 PM | [GTM Data Analytics Engineer](https://job-boards.greenhouse.io/togetherai/jobs/5309022007) | Together AI | San Francisco | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1704)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1701)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Automation Engineer, Laboratory Automation – Analytical Sciences](https://astrazeneca.eightfold.ai/careers/job/563877691776077) | Astrazeneca | Santa Monica, CA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:14 PM | [Treatment Support Technician - Co - Occurring - PRN](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4521450) | Gateway Rehabilitation Center… | Aliquippa, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:58 PM (seen) | [Penetration Tester](https://beyondsof.catsone.com/careers/95259-General/jobs/16876327-Penetration-Tester/) | Beyondsof |  | 45 | rules: 4+ yrs exp; needs: Top Secret clearance |
 | 3:58 PM (seen) | [DevSecOps Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/16875158-DevSecOps-Engineer/) | Beyondsof |  | 30 | rules: 7+ yrs exp; needs: Top Secret clearance |
@@ -457,6 +460,7 @@ Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | date only | [Machine Learning Research Scientist](https://apply.workable.com/raydar/j/E684125812/) | Raydar | San Mateo, California, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Technical Software Engineering Leader – System QA](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032769EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [SQL Engineer/DBA](https://alllinestechnology.applytojob.com/apply/H5rljrUgse/SQL-EngineerDBA) | All Lines Technology | West Mifflin, PA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Software Development Engineer, Leo Production Engineering Platfroms](https://www.amazon.jobs/en/jobs/10620682/software-development-engineer-leo-production-engineering-platfroms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 53 | rules: 3+ yrs exp; needs: Export Control : This position requires |
 | 10:23 AM | [Security Analyst](https://healthverity.com/careers/jobs/?gh_jid=5503474008) | Healthverity | Philadelphia, PA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:00 AM | [Business Systems Specialist](https://jobs.dayforcehcm.com/en-US/mustang/CANDIDATEPORTAL/jobs/7767) | Mustang | Houston, TX, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:25 PM | [Website Developer](https://viderity.recruitee.com/o/website-developer) | Viderity | Remote, District of Columbia, United St… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -836,7 +840,5 @@ Jump to: [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (8)](#saturday-dec-5-8) · [Fr
 | 4:18 PM | [FMxC2 Database Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623601) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
 | 4:18 PM | [Tier 1 Engineer, End User Support](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707697) | Magna5 MS LLC | Gilbert, AZ, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:15 PM | [Application Engineer (Core Banking Platform)](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32239) | Navy Federal | Vienna, VA, United States; Winchester, … (hybrid) | 45 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
-| 4:15 PM | [FMxC2 Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623417) | Citizant Inc | Montgomery, AL, United States | 53 | rules: 3+ yrs exp; needs: security clearance |
-| 4:12 PM | [SQL Database Administrator (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647819) | Citizant Inc | Washington, DC, United States | 38 | rules: 7+ yrs exp; needs: Security Clearance |
 
 </details>
