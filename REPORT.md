@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**214 jobs**, newest first. Updated Mon Dec 7, 1:37 PM CST from 15,823 company job boards and other sources.
+**214 jobs**, newest first. Updated Mon Dec 7, 1:52 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 93 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,681 matching jobs that job sites and feeds listed this week, 1,415 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (12)](#monday-dec-7-12) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (43)](#wednesday-dec-2-43) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (14)](#monday-nov-30-14)
 
@@ -264,7 +262,7 @@ Jump to: [Mon 7 (12)](#monday-dec-7-12) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 2:57 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/authenticinsurance/jobs/4526667009) | Authentic | Dayton, Ohio, United States | 45 | 3+ yrs exp |
 | 2:03 PM | [Cloud Security Engineer (Remote) - Northeast region](https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004) | GuidePoint Security | Remote (remote) | 57 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (450)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (447)
 
 <details><summary>Show</summary>
 
@@ -445,7 +443,6 @@ Jump to: [Mon 7 (12)](#monday-dec-7-12) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | 11:44 AM | [DevSecOps Engineer](https://job-boards.greenhouse.io/zone5technologies/jobs/5499900008) | Zone 5 Technologies | United States (remote) | 47 | rules: 5+ yrs exp; E-Verify; needs: security clearance |
 | 11:37 AM (seen) | [Enterprise DevOps Engineer Kubernetes Terraform AWS](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16878702-Enterprise--DevOps-Engineer--Kubernetes-Terraform-AWS/) | Erias |  | 30 | rules: 14+ yrs exp; needs: security clearance |
 | 11:33 AM | [IAM DevOps Engineer - Ping Identity Engineer / PingFederate](https://jobs.smartrecruiters.com/Endava/744000165098339-iam-devops-engineer-ping-identity-engineer-pingfederate) | Endava | Remote, , United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [System Administrator](https://jobs.jobvite.com/visionist/job/oKWbBfwc) | Visionist | Annapolis Junction, MD, United States | 30 | rules: 9+ yrs exp; needs: security clearance |
 | date only | [Electronic Engineer - SW Infrastructure](https://ngc.eightfold.ai/careers/job/1340075527444) | Ngc | San Diego, CA, US (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret Clearance |
 | date only | [Software Development Engineer, Network Observability, Leo Networking …](https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Amazon Leo - Network Observability](https://www.amazon.jobs/en/jobs/10619593/senior-software-engineer-amazon-leo-network-observability) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
@@ -455,6 +452,7 @@ Jump to: [Mon 7 (12)](#monday-dec-7-12) · [Sun 6 (11)](#sunday-dec-6-11) · [Sa
 | date only | [Supv Infrastructure Operations](https://careers.dominionenergy.com/job/RICHMOND-Supv-Infrastructure-Operations-VA-23219/1455623800/) | Dominion Energy | RICHMOND, VA, US | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Application System Administrator](https://mhvfcu.bamboohr.com/careers/676) | Mhvfcu | Kingston, New York | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Systems Administrator 3rd Shift](https://apply.workable.com/ignite-33/j/86620659F8/) | Ignite 33 | Memphis, Tennessee, United States | 45 | rules: 3+ yrs exp; needs: U.S. Citizenship Required |
+| date only | [System Administrator](https://jobs.jobvite.com/visionist/job/oKWbBfwc) | Visionist | Annapolis Junction, MD, United States | 30 | rules: 9+ yrs exp; needs: security clearance |
 | date only | [Senior DevSecOps and Security Engineer](https://apply.workable.com/c-serv/j/D8071F47BC/) | C Serv | New Mexico, United States +4 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Azure DevOps Engineer](https://careers.capgemini.com/job/Irving%2C-TX-Azure-DevOps-Engineer-TX-75014/1463153733/) | Capgemini | Irving, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/DB3FC9EE5B/) | qode.world | District of Columbia, District of Colum… | 30 | rules: 8+ yrs exp; needs: Security Clearance |
