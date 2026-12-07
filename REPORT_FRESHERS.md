@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**382 jobs**, newest first. Updated Sun Dec 6, 10:55 PM CST from 15,823 company job boards and other sources.
+**371 jobs**, newest first. Updated Sun Dec 6, 11:11 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-212 repeat listings (same company and title in another place or on another source) are merged into one row.
+210 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,373 matching jobs that job sites and feeds listed this week, 1,285 (29%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (56)](#monday-nov-30-56) · [Sun 29 (11)](#sunday-nov-29-11)
+Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (56)](#monday-nov-30-56)
 
 ## Monday, Dec 7 (1)
 
@@ -420,22 +418,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 1:00 AM | [Data Integrity Specialist](https://careers-commonspirit.icims.com/jobs/505936/data-integrity-specialist/job) | Mountain Region Support | Remote (remote) | 72 | 1+ yrs exp |
 | 1:00 AM | [Trauma Data Associate](https://careers-commonspirit.icims.com/jobs/498343/trauma-data-associate/job) | St Mary Medical Center |  | 75 | entry-level title |
 | 1:00 AM | [Valve Tester - Contract to Direct](https://jobs.dayforcehcm.com/en-US/lpwgroup/Ladish-Jobs/jobs/539) | Lpwgroup | Houston, TX, US | 75 | 1+ yrs exp |
-
-## Sunday, Nov 29 (11)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Anesthesia Support Technician](https://careers-tmh.icims.com/jobs/23188/anesthesia-support-technician/job) | Tallahassee Memorial Healthca… | Tallahassee, FL, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 11:00 PM | [Data Entry Specialist](https://datawatchsystemscareers-redcoats.icims.com/jobs/18146/data-entry-specialist/job) | Datawatch Systems, Inc | Bethesda, MD, United States | 75 | entry-level title |
-| 11:00 PM | [Customer Support Associate](https://jobs.dayforcehcm.com/en-US/bozzutos/CANDIDATEPORTAL/jobs/10840) | Bozzutos | Cheshire, CT, US | 75 | entry-level title |
-| 11:00 PM | [Security GSOC Jr. Analyst](https://securitycareers-aus.icims.com/jobs/1764073/security-gsoc--jr.-analyst/job) | Allied Universal | Cambridge, MA, United States | 85 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [IT Support Specialist](https://jobs.dayforcehcm.com/en-US/ppab1884/CANDIDATEPORTAL/jobs/3872) | Ppab1884 | Charlotte, NC, US | 75 | 1+ yrs exp |
-| 11:00 PM | [Integration Engineer](https://jobs.dayforcehcm.com/en-US/tisg/CANDIDATEPORTAL/jobs/4340) | Tisg | Pataskala, OH, US | 85 | 0-2 yrs exp; entry level (from the text) |
-| 11:00 PM | [Software Engineer I - (Full Stack)](https://careers-constructconnect.icims.com/jobs/2373/software-engineer-i---%28full-stack%29/job) | ConstructConnect | Atlanta, GA, United States | 90 | entry-level title; 1+ yrs exp; E-Verify |
-| 11:00 PM | [Security Engineer I](https://careers-tierpoint.icims.com/jobs/3181/security-engineer-i/job) | Tierpoint | United States (remote) | 82 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [Laser & Turret Punch Programmer](https://jobs.dayforcehcm.com/en-US/avalign/CANDIDATEPORTAL/jobs/9330) | Avalign | Greenwood, IN, US | 75 | 1+ yrs exp |
-| 11:00 PM | [Customer Support Specialist](https://careers-mercuryinsurance.icims.com/jobs/8013/customer-support-specialist/job) | Mercury Insurance | Remote, United States | 75 | 1+ yrs exp |
-| 11:00 PM | [Branch Support Analyst](https://careers-wafd.icims.com/jobs/5372/branch-support-analyst/job) | WaFd Bank | Boise, ID, United States | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1702)
 
