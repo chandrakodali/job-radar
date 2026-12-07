@@ -1,18 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**53 jobs**, newest first. Updated Mon Dec 7, 9:43 AM CST from 15,868 company job boards and other sources.
+**54 jobs**, newest first. Updated Mon Dec 7, 9:56 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (11)](#monday-nov-30-11)
+Coverage check: of 843 matching jobs that job sites and feeds listed this week, 200 (23%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (1)
+Jump to: [Mon 7 (2)](#monday-dec-7-2) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 (11)](#friday-dec-4-11) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (11)](#monday-nov-30-11)
+
+## Monday, Dec 7 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Load Balancer Engineer - ETS](https://morganstanley.eightfold.ai/careers/job/549798615561) | Morganstanley | HK (onsite) | 55 | senior title, years not stated; location unclear |
+| 9:44 AM | [Network Administrator - (Full-time, On-site)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172593) | Community Health Systems | Jackson, MS, United States | 75 | 2+ yrs exp |
 
 ## Sunday, Dec 6 (1)
 
