@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**385 jobs**, newest first. Updated Mon Dec 7, 3:28 PM CST from 15,823 company job boards and other sources.
+**384 jobs**, newest first. Updated Mon Dec 7, 3:45 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-234 repeat listings (same company and title in another place or on another source) are merged into one row.
+230 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,709 matching jobs that job sites and feeds listed this week, 1,376 (29%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (55)](#monday-dec-7-55) · [Sun 6 (17)](#sunday-dec-6-17) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (72)](#wednesday-dec-2-72) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (22)](#monday-nov-30-22)
+Jump to: [Mon 7 (55)](#monday-dec-7-55) · [Sun 6 (17)](#sunday-dec-6-17) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (78)](#thursday-dec-3-78) · [Wed 2 (72)](#wednesday-dec-2-72) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (21)](#monday-nov-30-21)
 
 ## Monday, Dec 7 (55)
 
@@ -39,7 +37,7 @@ Jump to: [Mon 7 (55)](#monday-dec-7-55) · [Sun 6 (17)](#sunday-dec-6-17) · [Sa
 | 12:39 PM | [Operational Support Associate (San Antonio Airport)](https://jobs.smartrecruiters.com/SIXT/744000165819854-operational-support-associate-san-antonio-airport-) | Sixt | San Antonio, TX, United States +3 more | 75 | entry-level title; repost |
 | 12:33 PM | [Entry Level Business Application Specialist](https://jobs.smartrecruiters.com/Eurofins/744000165819082-entry-level-business-application-specialist) | Eurofins | Lancaster, PA, United States | 75 | entry-level title |
 | 12:16 PM | [Fleet Support Administrator (Dulles Airport)](https://jobs.smartrecruiters.com/SIXT/744000165816699-fleet-support-administrator-dulles-airport-) | Sixt | Dulles, VA, United States +3 more | 75 | 1+ yrs exp |
-| 12:00 PM | [Security Associate - Full Time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28056) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States +3 more (onsite) | 80 | entry-level title; repost |
+| 12:00 PM | [Security Associate - Full Time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28056) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States +2 more (onsite) | 80 | entry-level title; repost |
 | 11:45 AM | [Data Entry Specialist I-AIDS Center-Greenwich Village-Mount Sinai Hos…](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044135) | Ejis Fa Us6 Oraclecloud Com | United States | 85 | entry-level title; 1+ yrs exp |
 | 11:45 AM | [Solutions Engineer](https://jobs.ashbyhq.com/Unwrap/67fd2590-b999-44bf-856e-0d548450d6a4) | Unwrap | Santa Barbara (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 | date only | [Trainee Associate Engineer (Equipment)](https://globalfoundries.eightfold.ai/careers/job/563980770478282) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear; repost |
@@ -408,7 +406,7 @@ Jump to: [Mon 7 (55)](#monday-dec-7-55) · [Sun 6 (17)](#sunday-dec-6-17) · [Sa
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (22)
+## Monday, Nov 30 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -433,7 +431,6 @@ Jump to: [Mon 7 (55)](#monday-dec-7-55) · [Sun 6 (17)](#sunday-dec-6-17) · [Sa
 | 4:59 PM | [Temporary Program Support Associate](https://jobs.workable.com/view/jxBM29g81MWKDm3sLp7FST/temporary-program-support-associate-in-los-angeles-at-sola-impact) | SoLa Impact | Los Angeles, California (onsite) | 73 | entry-level title |
 | 4:51 PM | [International Graduate Program – System Application Engineer for AI P…](https://infineon.eightfold.ai/careers/job/563808971774409) | Infineon | San Jose, CA, US (onsite) | 90 | entry-level title; 0-2 yrs exp |
 | 4:42 PM | [Technical Support Associate](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3fd9ccdd-18fd-4994-b2d1-404785913405&ccId=19000101_000001&jobId=9202129638566_41&lang=en_US) | 3Fd9Ccdd 18Fd 4994 B2D1 40478… | Sulphur Springs, TX | 75 | entry-level title |
-| 3:35 PM | [People Data Analyst](https://job-boards.greenhouse.io/braze/jobs/8400152) | Braze | New York City +1 more | 75 | entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1692)
 
