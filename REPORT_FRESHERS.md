@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**371 jobs**, newest first. Updated Mon Dec 7, 12:55 AM CST from 15,823 company job boards and other sources.
+**368 jobs**, newest first. Updated Mon Dec 7, 1:12 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 210 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,427 matching jobs that job sites and feeds listed this week, 1,300 (29%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (56)](#monday-nov-30-56)
+Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (68)](#friday-dec-4-68) · [Thu 3 (80)](#thursday-dec-3-80) · [Wed 2 (74)](#wednesday-dec-2-74) · [Tue 1 (70)](#tuesday-dec-1-70) · [Mon 30 (53)](#monday-nov-30-53)
 
 ## Monday, Dec 7 (1)
 
@@ -360,7 +358,7 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (56)
+## Monday, Nov 30 (53)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -417,9 +415,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 
 | 8:57 AM | [Payroll Support Specialist I](https://job-boards.greenhouse.io/boxinc/jobs/8394413) | Box | Redwood City, CA | 73 | entry-level title; 0-2 yrs exp |
 | 8:45 AM | [QA & Automation Engineer](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21871) | Citco | Jersey City, NJ, United States | 75 | entry level (from the text) |
 | 8:43 AM | [Lab Support Technician](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74801) | Hdox Fa Us6 Oraclecloud Com | Indianapolis, IN, United States | 75 | entry level (from the text) |
-| 1:00 AM | [Data Integrity Specialist](https://careers-commonspirit.icims.com/jobs/505936/data-integrity-specialist/job) | Mountain Region Support | Remote (remote) | 72 | 1+ yrs exp |
-| 1:00 AM | [Trauma Data Associate](https://careers-commonspirit.icims.com/jobs/498343/trauma-data-associate/job) | St Mary Medical Center |  | 75 | entry-level title |
-| 1:00 AM | [Valve Tester - Contract to Direct](https://jobs.dayforcehcm.com/en-US/lpwgroup/Ladish-Jobs/jobs/539) | Lpwgroup | Houston, TX, US | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1699)
 
