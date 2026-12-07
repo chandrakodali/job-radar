@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Mon Dec 7, 12:07 PM CST from 15,868 company job boards and other sources.
+**55 jobs**, newest first. Updated Mon Dec 7, 12:58 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 7 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (9)](#monday-nov-30-9)
+Coverage check: of 866 matching jobs that job sites and feeds listed this week, 205 (23%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (9)](#monday-nov-30-9)
 
 ## Monday, Dec 7 (5)
 
@@ -18,10 +20,11 @@ Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 
 | 10:49 AM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7180) | Black Box | PHOENIX, AZ, United States +2 more | 85 | entry-level title; 2+ yrs exp |
 | 9:44 AM | [Network Administrator - (Full-time, On-site)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172593) | Community Health Systems | Jackson, MS, United States | 75 | 2+ yrs exp |
 
-## Sunday, Dec 6 (1)
+## Sunday, Dec 6 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 55 | senior title, years not stated |
 | 3:28 PM (seen) | [Sr. Network Engineer](https://ats.rippling.com/gloo-llc/jobs/b6913d39-7586-48c4-8528-42fa3e46909d) | Gloo Llc | Remote (United States) (remote) | 37 | senior title, years not stated |
 
 ## Friday, Dec 4 (10)
@@ -97,7 +100,7 @@ Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 
 | 1:27 PM | [Early Career - Network Engineer (RAN Optimization)](https://ericsson.eightfold.ai/careers/job/563121777544820) | Ericsson | Plano, TX, US (hybrid) | 85 | entry-level title; 2+ yrs exp; no future H-1B sponsorship |
 | 1:26 PM | [Network Engineer](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20012) | ACI Worldwide | Omaha, NE, United States (hybrid) | 75 | 2+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (103)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (105)
 
 <details><summary>Show</summary>
 
@@ -105,6 +108,8 @@ Jump to: [Mon 7 (5)](#monday-dec-7-5) · [Sun 6 (1)](#sunday-dec-6-1) · [Fri 4 
 |---|---|---|---|---:|---|
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 8:24 AM | [Senior Engineer, Network Security](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359021) | Lifepoint Health | TN, United States (remote) | 22 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; network … |
+| 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:11 PM | [Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5502977008) | Loftfederal | Arvada, Colorado | 30 | rules: 7+ yrs exp; network work in the text; needs: TS clearance |
 | 11:17 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8448466?gh_jid=8448466) | Roblox | Ashburn, Virginia, United States +1 more | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:08 PM | [IP Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4163822) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 38 | rules: 5+ yrs exp; needs: Secret Clearance |
