@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**387 jobs**, newest first. Updated Tue Dec 8, 12:50 PM CST from 15,823 company job boards and other sources.
+**386 jobs**, newest first. Updated Tue Dec 8, 1:08 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-240 repeat listings (same company and title in another place or on another source) are merged into one row.
+238 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,450 matching jobs that job sites and feeds listed this week, 1,451 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (25)](#tuesday-dec-1-25)
+Jump to: [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (24)](#tuesday-dec-1-24)
 
 ## Tuesday, Dec 8 (46)
 
@@ -407,7 +405,7 @@ Jump to: [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
-## Tuesday, Dec 1 (25)
+## Tuesday, Dec 1 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -435,7 +433,6 @@ Jump to: [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 2:08 PM | [Associate Engineer, High Throughput Operations](https://job-boards.greenhouse.io/profluent/jobs/5497188008) | Profluent | Emeryville, California, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:53 PM | [Integration Solutions Engineer](https://epyz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19682) | Epyz Fa Us2 Oraclecloud Com | Jacksonville, FL, United States; Wilmin… (hybrid) | 80 | 1+ yrs exp |
 | 1:22 PM | [Controllers, Regulatory Reporting, Analyst / Associate, Jersey City](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189849) | Goldman Sachs | Jersey City, NJ, United States | 75 | entry-level title |
-| 12:54 PM | [Test Technician](https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/175290) | Eiqg Fa Us2 Oraclecloud Com | Cumming, GA, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1656)
 
