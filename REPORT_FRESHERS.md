@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**389 jobs**, newest first. Updated Mon Dec 7, 8:25 PM CST from 15,823 company job boards and other sources.
+**388 jobs**, newest first. Updated Mon Dec 7, 8:42 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-243 repeat listings (same company and title in another place or on another source) are merged into one row.
+242 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,100 matching jobs that job sites and feeds listed this week, 1,311 (31%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (8)](#monday-nov-30-8)
+Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (7)](#monday-nov-30-7)
 
 ## Tuesday, Dec 8 (2)
 
@@ -431,7 +429,7 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (77)](#monday-dec-7-77) · [Sun
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (8)
+## Monday, Nov 30 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -442,7 +440,6 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (77)](#monday-dec-7-77) · [Sun
 | 11:00 PM | [Data Entry Specialist](https://jobs.dayforcehcm.com/en-US/sasholdings/CANDIDATEPORTAL/jobs/13803) | Sasholdings | Arlington, TX, US | 75 | entry-level title |
 | 11:00 PM | [Support Analyst](https://careers-cotiviti.icims.com/jobs/24975/support-analyst/job) | Cotiviti | Remote, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 | 9:08 PM | [AI-Native Founder’s Associate](https://jobs.gem.com/aoniclife/am9icG9zdDrkZFK2O80LpZGRMWHGhIpi) | Aoniclife | San Francisco (onsite) | 80 | entry-level title |
-| 8:36 PM | [Analytics Engineer I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02307472-7039-4ed3-bacb-7c30eec440ed&ccId=19000101_000001&jobId=9206112280405_63&lang=en_US) | 02307472 7039 4Ed3 Bacb 7C30E… | DENVER, CO +1 more | 85 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1695)
 
