@@ -1,20 +1,18 @@
 # Auto Radar: latest matches
 
-Watching **15,960 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,904 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Tue Dec 08, 05:40 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (19)
+## Posted in the last 24 hours (17)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
 | 86 | [Functional Safety Hardware Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74995) | Ford Motor Company | Long Beach, CA, United States; Palo Alt… (hybrid) | Dec 07 | ISO 26262, Functional safety, Embedded software, Requirements engineering, ECU software, … | – | 5+ yrs; sponsors visas |
 | 80 | [BMS HIL Test Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75385) | Ford Motor Company | Long Beach, CA, United States (hybrid) | Dec 07 | Simulink, Model-based design, ISO 26262, Functional safety, MATLAB, Requirements engineer… | HIL testing, dSPACE, NI tools (LabVIEW/TestStand/VeriStand)… | 5+ yrs; sponsors visas |
 | 79 | [Firmware Engineer](https://job-boards.greenhouse.io/doordashusa/jobs/8457382) | DoorDash | Oakland, CA; San Francisco, CA | Dec 07 | Simulink, Stateflow, MATLAB, CAN/CAN FD, Embedded software, C++, Jenkins/CI, Controls/alg… | Device drivers/BSP, Embedded Linux/kernel, Hardware design … | 5+ yrs |
-| 77 | [Software Engineer 3 - Radar Perception](https://hcwt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26244) | Denso | Southfield, MI, United States | Dec 07 | SIL testing, C, Embedded software, ADAS, MATLAB, C++, ECU software, Automotive software, … | QNX, Perception/computer vision, Assembly | 5+ yrs |
 | 77 | [Development Engineer II](https://job-boards.greenhouse.io/lgelectronics/jobs/5503801008) | LG Electronics | Troy, MI | Dec 07 | AUTOSAR Classic, C, Embedded software, Requirements engineering, C++, Automotive software… | Embedded Linux/kernel, RTOS | 3+ yrs |
 | 76 | [Modeling & Simulation Engineer, Software & Integration](https://jobs.ashbyhq.com/REGENT/fc1eb0e4-3206-4bf7-b850-ca25efcefc11) | REGENT | North Kingstown, Rhode Island, USA | Dec 07 | Simulink, Auto code generation, MATLAB, C++, Code reviews, Git, Jenkins/CI, Python, Agile… | – |  |
-| 74 | [Software Engineer 3](https://hcwt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26245) | Denso | Southfield, MI, United States (onsite) | Dec 07 | C, Embedded software, ADAS, C++, Automotive software, Code reviews, Python | QNX, Assembly | 5+ yrs |
 | 74 | [GNC Engineer III/IV](https://job-boards.greenhouse.io/zone5technologies/jobs/5504039008) | Zone 5 Technologies | Fort Walton Beach, Florida, United Stat… (remote) | Dec 07 | Simulink, MATLAB, Auto code generation, Embedded software, Controls/algorithms, SWC/RTE d… | – | 5+ yrs; stretch: senior-level title; E-Verify |
 | 72 | [Firmware Engineer](https://coreweave.com/careers/job?4734524006&board=coreweave&gh_jid=4734524006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | Dec 07 | C, Embedded software, C++, Controls/algorithms, Jenkins/CI, Git | Embedded Linux/kernel, Debugging hardware (Lauterbach/JTAG/… | 3+ yrs |
 | 70 | [Firmware Engineer](https://jobs.smartrecruiters.com/Solidigm/744000165804860-firmware-engineer) | Solidigm | Rancho Cordova, CA, United States | Dec 07 | C, Embedded software, C++, Requirements engineering, Unit testing, Jenkins/CI, Code cover… | RTOS, Debugging hardware (Lauterbach/JTAG/scope) | 5+ yrs |
@@ -28,9 +26,9 @@ Last new match: **Tue Dec 08, 05:40 AM EST**. Score is 0–100 and uses no AI: t
 | 52 | [Senior Engineer, Zonal ECU Design Responsible](https://job-boards.greenhouse.io/scoutmotors/jobs/5317378007) | Scout Motors | Novi, Michigan, United States | Dec 07 | ISO 26262, ECU software, CAN/CAN FD | Hardware design (FPGA/PCB/analog), Cybersecurity (ISO 21434… | 8+ yrs |
 | 49 | [Member of Technical Staff, Embedded Systems](https://jobs.ashbyhq.com/XDOF/c4a4b6e0-d657-4a59-9203-fe2a1cb0832f) | Xdof | San Mateo Hybrid (hybrid) | Dec 07 | C, Embedded software, C++, Python | Embedded Linux/kernel, RTOS, Perception/computer vision, De… | 5+ yrs; stretch: senior-level title; contract |
 
-## Found in the last 60 days, posted earlier (2042)
+## Found in the last 60 days, posted earlier (2044)
 
-Showing the 400 best of 2042; the rest are in the full history file.
+Showing the 400 best of 2044; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -289,6 +287,7 @@ Showing the 400 best of 2042; the rest are in the full history file.
 | 77 | [Controls Algorithm Engineer](https://careers.tranetechnologies.com/global/en/job/TRTEGLOBALJR19577EXTERNALENGLOBAL) | Trane Technologies | La Crosse, Wisconsin, United States of … | Nov 24 | Simulink, Stateflow, MATLAB, C, C++, Controls/algorithms, Simulation and modeling, Python | Machine learning, Planning/localization | 1+ yrs |
 | 77 | [Model Based Systems Engineer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619610) | SAIC | El Segundo, CA, United States (onsite) | Dec 02 | Model-based design, Simulink, MATLAB, C++, Git, Python, Code reviews, Agile/Scrum/Jira | – | 3+ yrs (MS path) |
 | 77 | [Senior Sub System Lead Engineer - Engine Controls & Development](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Sub-System-Lead-Engineer---Engine-Controls---Development_JR-202624630) | General Motors | Milford, Michigan, United States of Ame… (hybrid) | Dec 02 | Simulink, Functional safety, MATLAB, Requirements engineering, Embedded software, Simulat… | UDS/diagnostics | 5+ yrs; stretch: senior-level title; no visa sponsorship |
+| 77 | [Software Engineer 3 - Radar Perception](https://hcwt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26244) | Denso | Southfield, MI, United States | Dec 07 | SIL testing, C, Embedded software, ADAS, MATLAB, C++, ECU software, Automotive software, … | QNX, Perception/computer vision, Assembly | 5+ yrs |
 | 76 | [Senior Model Based Systems Engineer](https://baesystems.taleo.net/careersection/2/jobdetail.ftl?job=00139427&lang=en) | BAE Systems |  | Nov 26 | Model-based design, Requirements engineering, Simulation and modeling | – | 5+ yrs; location unclear |
 | 76 | [Senior Model Based Systems Engineer](https://baesystems.taleo.net/careersection/2/jobdetail.ftl?job=00139401&lang=en) | BAE Systems |  | Nov 26 | Model-based design, Requirements engineering, Simulation and modeling | – | 5+ yrs; location unclear |
 | 76 | [Senior Model Based Systems Engineer](https://baesystems.taleo.net/careersection/2/jobdetail.ftl?job=00139451&lang=en) | BAE Systems |  | Nov 30 | Model-based design, Requirements engineering, Simulation and modeling | – | 5+ yrs; location unclear |
@@ -433,7 +432,6 @@ Showing the 400 best of 2042; the rest are in the full history file.
 | 74 | [Embedded Platform Diagnostics Engineer](https://ford.eightfold.ai/careers/job/563568454174453) | Ford | Allen Park, MI, US (onsite) | Nov 13 | Requirements engineering, C, CAN/CAN FD, ECU software, Embedded software, C++, Automotive… | BSW/MCAL configuration, UDS/diagnostics, Motor control, Veh… | 3+ yrs |
 | 74 | [Firmware Engineer, Amazon Robotics](https://www.amazon.jobs/en/jobs/10605748/firmware-engineer-amazon-robotics) | Amazon.com Services LLC | North Reading, Massachusetts, USA | Nov 15 | C, CAN/CAN FD, Embedded software, C++, Functional safety, Jenkins/CI, Controls/algorithms… | Hardware design (FPGA/PCB/analog), Motor control, Microcont… | 5+ yrs |
 | 74 | [Senior Embedded Software Engineer](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Senior-Embedded-Software-Engineer_R26-8120) | Rockwell Automation | Mayfield Heights, Ohio, United States (hybrid) | Nov 15 | Embedded software, Requirements engineering, C++, Unit testing, Jenkins/CI, Git, Python, … | Aerospace/industrial safety (DO-178C/IEC 61508), RTOS, Unit… | 5+ yrs; no visa sponsorship |
-| 74 | [Systems Verification & Development Assurance Engineer](https://jobs.ashbyhq.com/odys-aviation/bde4984d-daa9-40a3-a5ff-4a35fbec29ca) | Odys Aviation | Long Beach CA (onsite) | Nov 16 | Model-based design, Functional safety, SIL testing, Requirements engineering, Simulink, R… | – | 2+ yrs; location unclear |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1174 in the last 60 days)
 
