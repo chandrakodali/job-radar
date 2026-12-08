@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**392 jobs**, newest first. Updated Mon Dec 7, 6:24 PM CST from 15,823 company job boards and other sources.
+**391 jobs**, newest first. Updated Mon Dec 7, 6:43 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 241 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,090 matching jobs that job sites and feeds listed this week, 1,309 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (12)](#monday-nov-30-12)
+Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (8)](#saturday-dec-5-8) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65) · [Mon 30 (11)](#monday-nov-30-11)
 
 ## Tuesday, Dec 8 (1)
 
@@ -430,7 +428,7 @@ Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (76)](#monday-dec-7-76) · [Sun
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (12)
+## Monday, Nov 30 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -445,7 +443,6 @@ Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (76)](#monday-dec-7-76) · [Sun
 | 7:59 PM | [Vet Clinic Implementation Associate](https://jobs.ashbyhq.com/Vetcove/7b0eb2c5-e6f1-4f5b-b366-ad5c8ed6b8c6) | Vetcove | Remote (remote) | 67 | entry-level title; no future H-1B sponsorship |
 | 7:44 PM | [ICT Systems Technician Level I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5c0e206-fe6c-4bd3-bf04-2bc56cfc5ded&ccId=19000101_000001&jobId=9201257717167_14&lang=en_US) | C5C0E206 Fe6C 4Bd3 Bf04 2Bc56… | Waterbury, CT | 85 | entry-level title; 1+ yrs exp |
 | 7:00 PM | [Solution Business Analyst- Bilingual (Korean/ English)](https://jobs.smartrecruiters.com/WJCompany/744000164424829-solution-business-analyst-bilingual-korean-english-) | Woongjin | Austin, TX, United States | 75 | 1+ yrs exp |
-| 6:29 PM | [Junior Systems Administrator](https://job-boards.greenhouse.io/sprchrgr/jobs/4732937006) | Sprchrgr | Remote - US (remote) | 82 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1686)
 
