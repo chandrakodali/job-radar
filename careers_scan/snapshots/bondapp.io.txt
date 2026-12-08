@@ -19,4 +19,6 @@ Teagan Yuen Founding Growth
 Jonathan Vanden Eynden Founding Backend Engineer
 Careers Want in? Pitch yourself. See careers
 Ready to be annoyingly on top of your shit?
-Get Bond now Talk to a founder
+Download for Mac Get Bond now
+For Macs with Apple silicon (M1 or later). On an Intel Mac? Try Bond in your browser .
+Talk to a founder

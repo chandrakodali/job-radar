@@ -51,12 +51,12 @@ Senior Escalations Manager
 Engineering Department
 Staff Site Reliability Engineer
 Bengaluru, Karnataka, India, APAC
-Senior Software Engineer
 Principal Software Engineer, Data Lakes
 Remote, Germany, EMEA
 Staff Software Engineer
 Toronto, Ontario, Canada
 Software Engineer
+Senior Software Engineer
 Software Development Engineer in Test II
 Principal Software Engineer, AI Tooling & Adoption
 Staff Software Engineer, Full Stack
@@ -97,7 +97,7 @@ Global Payroll Analyst
 GTM Finance Manager
 Director, SOX Compliance & Internal Controls
 Sales Compensation Manager Systems and Analytics
-Revenue Technical Accounting Manager
+Revenue Technical Accounting Senior Manager
 IT & Sec Department
 Manager Security Engineer, Operations
 GRC Staff Engineer

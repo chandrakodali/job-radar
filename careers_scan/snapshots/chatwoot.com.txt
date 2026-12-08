@@ -22,7 +22,7 @@ Set a process, Captain follows it
 Write how your team handles a case. Captain runs the steps and tools.
 Omnichannel
 Keep every conversation in one place
-Website, email, social and messaging, all threaded into one queue.
+Website, email, social and messaging, all threaded into one shared inbox .
 WhatsApp templates and calls, Instagram story replies and mentions, Messenger replies without page access. Explore WhatsApp for Business
 Connect Outlook, Gmail or any IMAP/SMTP inbox. Replies stay threaded, with the full history in view. See the email channel
 Set the colour, logo and copy so the widget feels like part of your product. See the live chat software

@@ -47,6 +47,8 @@ In this module, we'll take you on a journey through Python, even if you have no 
 Optional modules
 Tailor your learning journey to your goals and interests. Enhance the core curriculum with two optional modules: Other Analysis Types Part I (machine learning) and Part II (cohorts, funnels, CLV/RFM). Boost your job search prospects by completing an optional capstone project. Here, you’ll create a distinctive portfolio piece that showcases your acquired knowledge.
 Get full syllabus
+How is the programme kept up to date?
+AI tools and industry practice change fast, so the curriculum changes with them. Turing College’s Content Leads update it whenever new tools, methods or research appear, rather than waiting for a scheduled review.
 Our mentors bring first-hand experience from companies and universities such as:
 The companies and institutions mentioned have no institutional affiliation or official partnership with Turing College.
 Graduate in 10 months or less: you set the pace

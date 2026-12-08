@@ -1,7 +1,6 @@
 New customer story: how Capchase is serving the Fortune 500 securely Read it
 Backed by Y Combinator
-Defend your software
-from attacks
+Defend your software from attacks
 Build your own security factory with Superagent. Add specialized security capabilities to your existing agents and workflows via MCP.
 Start for free
 Pull requests PR Scanning
@@ -28,14 +27,10 @@ Red Teaming
 Red-team agents attack your code, applications, packages, and AI agents to uncover weaknesses and collect evidence.
 Dependency Validation
 Find out which dependency vulnerabilities affect your app and which updates fix them.
+Image Validation
+Check which advisories affect your container images and verify that replacements fix them and start successfully.
 Script Guard
 Track changes to third-party scripts on your website and investigate suspicious code.
-Security-One-27B
-Score prompts, code changes, logs, and alerts with an open model for security triage.
-More products:
-Image Validation
-Context Guardrails
-Runtime Guardrails
 “Superagent lets us focus on what Capchase does well. Even as threats increase, we can sleep at night knowing Superagent is there to help keep us safe.”
 Edited for clarity
 Daniel Füvesi

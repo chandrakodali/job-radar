@@ -30,3 +30,6 @@ Company!
 ShapeBlue is a 100% employee-owned business: owned by all of its employees, for the benefit of all of those employees.
 100% of the shareholding of the company is held by an Employee-Owned Trust (EOT) for the benefit of its staff, with the leadership team remaining in place with no planned changes to the company’s strategy.
 Learn More
+Live Webinar: CloudStack Operations Simplified - Meet Your New Operations Toolkit
+Simplify CloudStack management, from keeping your cloud healthy and resolving incidents to designing networks and migrating workloads. Explore ShapeBlue Software Tools!
+Register now

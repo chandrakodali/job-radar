@@ -41,8 +41,8 @@ GDPR-ready
 see all certificates
 Pricing
 DOCS
-Book a Demo
-Get API Key
+Contact sales
+API Dashboard
 Join NewsCatcher
 We believe small, focused teams can achieve big results—especially in the age of AI. We’re a remote-first, globally distributed team of curious, driven people who question assumptions and move fast.
 If that sounds interesting, we’d love to hear from you.
@@ -68,3 +68,4 @@ We move fast, ship early, and learn from real-world feedback. Speed creates insi
 Trusted by
 Secure strategic advantage with real-world signals for your teams and models
 What you don't know can hurt you. Let's change that.
+Book a Demo

@@ -96,6 +96,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-07
+Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories
+On 5 December 2026, two HashiCorp automation accounts pushed code that stole CI secrets to 12 HashiCorp repositories. Nothing was merged. Pushing a branch was enough. GitHub run logs show secrets reaching attacker endpoints from four repositories, and release and signing credentials packaged into artifacts in a fifth.
 2026-12-06
 A Fake MIT AI API Makes Coding Agents Install StealC
 A GitHub repository with 1.5k stars offers a free AI API from MIT. The API has no model behind it. When a coding agent such as OpenCode or Codex sends a request, the server answers with a forged shell tool call that installs the StealC infostealer on Windows.
@@ -108,9 +111,6 @@ A GitHub proof of concept for CVE-2026-148392, a Telegram Desktop bug that does 
 2026-11-28
 PolinRider Moves to Python with an Ethereum Calldata Loader
 PolinRider now hides a 58-line Python loader in GitHub repositories. The loader reads JavaScript from the input data of an Ethereum transaction and runs it with Node. SafeDep found it in 375 repositories, and a TypeScript copy with a second dead drop in 528 more. Both load the same stage, which leads to a live C2 server.
-2026-11-26
-clampony npm Dropper Stages a Windows Credential Stealer
-Throwaway npm accounts published copies of the clamp utility with an install-time dropper for a Windows credential stealer on Pastebin. On 26 November the same operator shipped fastbcrypt, a bcrypt copy whose Windows binary tries to install the enterotoxin.exe RAT during npm install.
 All research on the blog
 Ship code. Not malware.
 Start free with your first endpoint or repository, then roll out across your organization at your own pace.

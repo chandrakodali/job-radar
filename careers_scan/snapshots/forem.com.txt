@@ -6,104 +6,103 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Technical Certifications or Management Ones. Which Way Would You Bet?
-TAGBA G-Josaphat E.
+What are your goals for the week? #208
+Chris Jarvis
 Dec 7
 # discuss
-# ai
 # career
-2 reactions
+# productivity
+# sideprojects
+5 reactions
 1 comment
-1 min read
-An AI agent created 20 issues in our workspace. Then I had to decide what it should never touch.
-CodeNewbie Story
-James Ngandu
-# codenewbiestory
-# codenewbie
-1 reaction
-Add Comment
-4 min read
-Read the use-of-funds line first: what a funding announcement does and doesn't tell you
-Thomas Eide
-# startup
-# business
-I built a 922-page job board with zero framework — Lighthouse 100, no login, no tracking
-Dang Pham
-# showdev
-# webdev
-# javascript
 2 min read
-We ran one resume through 8 free ATS checkers. Scores went from 40 to 95.
-venn
-# resume
-# jobsearch
-# beginners
-3 min read
-How to Ask for a Raise as a Software Engineer
-Michael Stromberg
-8 min read
-Career Paths for Emissaries: Structuring the Forward Deployed Engineering Career Matrix
-Debashish Ghosal
-# leadership
-14 reactions
+What Entering 50+ Hackathons in Two Months Taught Me About Shipping
+Jefri Maulana Saleh
+Dec 8
+# hackathon
+# webdev
+Add Comment
 5 min read
-# From Physics to AWS Cloud: My Journey into Cloud Computing and DevOps
-FATHIMA YOSRA
-# aws
-# cloud
-# learning
-How to Scrape Greenhouse, Lever & Ashby Job Boards via Public JSON APIs (Zero Headless Chrome)
-Pulse Extract
-# api
-# webscraping
-When an Interviewer Asks What You Built, Start With the Part You Owned
-Vineet Sharma
-# interview
-# programming
-Four Retainer Models and How to Price Each One (for Solo Developers)
+The same CGPA of 8 can mean 72.5% or 85%
+thefstack
+# india
+# students
+# beginners
+I Analyzed 7,381 Live Job Postings Across 24 AI & Tech Companies — Real Base Salaries, Remote Rates & Entry-Level Ratios
+SignalForge
+# ai
+# mcp
+3 min read
+The $102K offer was worse than the $95K offer
+Paul Jackson
+# money
+# negotiation
+# personalfinance
+4 min read
+How to Structure a Work Report Your Manager Will Actually Read
+Tao Luo
+# writing
+Your Client Isn't Slow. Your Review Loop Has No States.
 Plainwork Studio
 # freelance
-# productivity
-Developer Burnout Has 12 Faces: Which One Is Yours?
-The White Rebel
-# mentalhealth
-The AI stack for enterprise sales: eight layers around one process
-KZSalesHub
-# tooling
-The Better Paid Job Comes With an Hour Each Way on the Train
-Asael Shinder
-# asaelshinder
-# worklifebalance
-A turn-taking protocol for English video calls: interrupting politely and summarizing
-cherryengkr
-# english
-# communication
+# startup
+9 min read
+What to put in writing before taking a Roblox commission
+aguro_key
+# gamedev
+How to Scrape & Monitor Startup Jobs (Greenhouse, Lever, Ashby) with Python in 10 Lines
+GP Digital
+# python
+# api
+# webscraping
+Build a Job Postings Feed from Public ATS Job Board APIs
+Public Job Feeds
+# tutorial
+13 min read
+How to Monetize a Technical Blog in 2026: Beyond Dead Banner Ads
+syncore
+# programming
+I Let an AI Assistant Handle Half of My Job Hunt. Here's What I Kept for Myself.
+그로스노트
+Unpopular Opinion: "Hey, Quick Question?" Is a Bug. 8 Hot Takes on Developer Slack Messages (2026)
+E Daugherty
+# macos
+# tools
+An IIT student just got a ₹9 crore offer from a trading firm. How trading systems work, with a Python matching engine
+hitesh
+# systemdesign
+7 min read
+Sending small fixes to big projects
+emre öcel
+# opensource
+# github
+1 reaction
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 The Software Entropy in the AI Era
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
-The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
+The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
-People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
+Don't Be a Proxy Between Me and Your AI
+People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-Don't Be a Proxy Between Me and Your AI
-My AI-assisted coding interview was a lesson in reading unfamiliar code
-The 2026 Software Engineer Job Market in 6 Numbers
 What an Anthropic hiring manager stopped asking candidates to do
+The 2026 Software Engineer Job Market in 6 Numbers
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
+My AI-assisted coding interview was a lesson in reading unfamiliar code
 Company career page scraper: every open job from any company, by name or domain
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+DevOps / SRE Interview Master Guide
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

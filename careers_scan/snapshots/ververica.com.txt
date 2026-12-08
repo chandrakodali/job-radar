@@ -20,6 +20,45 @@ HR/ Technical interview
 Final Interview
 Job offer
 Current Openings
+Social Media & Video Creator (m/f/d) - Remote - Spain | On site
+Published on: 2026-12-07 | Intern
+ABOUT VERVERICA
+We’re the company behind Apache Flink® and Apache Fluss™. This open-source technology lets businesses act on data the second it happens: catching fraud before a payment goes through, or updating recommendations while you scroll. Engineering teams around the world build on what we make.
+THE ROLE
+You’ll shape how Ververica shows up on social media. That starts with LinkedIn and YouTube, then TikTok, Instagram and whatever platform comes next. We care about more than likes. We want the right people curious enough to start a conversation with us. You’ll work closely with our marketing and sales teams, and you’ll have real freedom to experiment.
+WHAT YOU’LL DO
+Make short-form video your main format, from idea to filming, editing and publishing
+Grow our LinkedIn with content engineers actually stop scrolling for
+Build our YouTube channel with Shorts, interviews and longer explainers
+Bring TikTok, Instagram and other social channels to life with your own ideas
+Build your personal brand as a corporate influencer, because people follow people more than company pages
+Spot trends early and adapt them for a technical B2B brand
+Travel to an event at least once a month to interview speakers, attendees and customers on camera, then turn the footage into content
+Launch your own formats: challenges, street-style interviews, recurring series, or anything else you come up with
+Track what works and what doesn’t, share it with the team, and adjust based on the numbers
+Work with sales and marketing so your content leads to real conversations, not just views
+WHAT YOU BRING
+Must-haves
+You’re an enrolled student and can work 20 hours a week
+You already make video content for yourself, a club, a brand or anyone else (phone-shot counts)
+You know what makes LinkedIn, YouTube, TikTok and Instagram tick
+You’re comfortable on camera and happy to walk up to strangers with a mic
+You like numbers enough to learn from them
+You’re happy to travel about once a month
+You speak fluent English
+Nice-to-haves
+Some understanding of data or AI, or a real curiosity to learn (we’ll teach you the streaming side)
+Other languages
+Curiosity matters more than credentials. If you tick most of these boxes, apply.
+WHAT YOU GET
+Full creative freedom: bring us your craziest ideas and we’ll back them
+Travel: monthly events plus regular team events in cool locations around Europe
+A crash course in real-time data and AI, one of the most in-demand areas in tech
+Work from our Barcelona office alongside the marketing and sales teams
+A team that gives you room to experiment and learn fast
+HOW TO APPLY
+Apply through the link below and include a link to something you’ve made, on any platform and about any topic. We’d rather see your content than read your CV.
+Apply Now
 Senior Product Designer (m/f/d) - Remote - Poland
 Published on: 2026-11-27 | Permanent
 About us
@@ -76,7 +115,6 @@ Fully remote with flexible hours.
 Competitive salary and benefits, plus budget for learning and conferences.
 How to apply
 Send your CV and a portfolio with at least one AI feature you shipped and one spec you delivered as code. A Storybook link or repo beats screenshots.
-Apply Now
 Senior Product Designer (m/f/d) - Remote - Netherlands
 Senior Product Designer (m/f/d) - Remote - Spain
 Senior Software Engineer (m/f/d) - Remote - Poland
@@ -122,7 +160,6 @@ Senior Software Engineer (m/f/d) - Remote - Netherlands
 Senior Software Engineer (m/f/d) - Remote - Spain
 Technical Support Engineer (m/f/d) - Remote - USA - CA
 Published on: 2026-10-13 | Permanent
-ABOUT VERVERICA
 Ververica is the original creator of Apache Flink® and remains a core contributor to it. Flink is the leading open-source engine for stream and batch processing. It runs mission-critical workloads at Netflix, Alibaba, Amazon and Uber, as well as at banks, telcos and global enterprises.
 We build Ververica Unified Streaming Data Platform, an enterprise-grade platform for real-time data on top of Flink. Backed by one of the world's largest tech companies, we combine open-source innovation with long-term stability.
 WHY THIS ROLE MATTERS
@@ -138,7 +175,6 @@ Explain solutions and best practices clearly to engineers and non-technical stak
 Keep accurate records of cases and resolutions in our ticketing system.
 Turn what you learn into knowledge base articles, tutorials and runbooks that help customers and teammates.
 Keep sharpening your skills in cloud technologies and stream processing, and share them with the team.
-WHAT YOU BRING
 2+ years in technical support or a similar hands-on role, ideally with cloud-based products.
 Solid knowledge of at least one major cloud platform (AWS, Azure or Google Cloud).
 Practical experience with containers and Kubernetes. Our product runs on Kubernetes, so this matters.

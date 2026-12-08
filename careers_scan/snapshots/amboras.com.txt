@@ -1,9 +1,14 @@
 Careers
 Come build with us.
-Tell us which seat you’re after and show us your work. That’s the whole application.
+We’re hiring a Founding AI Engineer. Read the role and apply in a few minutes.
 What happens next
 Every application is read by a person. If it’s a fit, you’ll hear from us with a short first conversation.
 Response time
 We reply within a week. If you haven’t heard back by then, nudge us.
 Questions
 support@amboras.com
+Open role
+Founding AI Engineer
+Engineering · San Francisco · Full time · On-site
+Build the AI that spins up whole stores, writes their copy, and powers the agents merchants talk to. Models, evals and prompt architecture are yours to own.
+Apply now

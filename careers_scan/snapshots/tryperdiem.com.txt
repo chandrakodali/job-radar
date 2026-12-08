@@ -8,6 +8,7 @@ Merchant App
 Merchant Dashboard
 Loyalty
 Loyalty & Rewards
+Gamification
 Marketing
 Guest Engagement Platform
 Push Notifications

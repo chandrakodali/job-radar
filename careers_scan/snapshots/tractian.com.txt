@@ -72,7 +72,7 @@ The Observability Layer for the Physical World
 YC Root Access · Youtube
 Careers at tractian
 Job Openings
-97 result(s)
+100 result(s)
 Work Type
 Remote
 Hybrid
@@ -100,12 +100,13 @@ CAE Engineer
 Research and Development / Mechanical Engineering
 Design Coordinator
 Marketing / Graphic Design
+Director of GTM Engineering & Ops
+Chicago, IL
+San Diego, CA
+Austin, TX
 Enterprise Account Executive
 Mexico City, D.F.
 Sales / Enterprise
-Chicago, IL
-Austin, TX
-San Diego, CA
 Field Analyst
 Customer Success
 Firmware Quality Assurance Analyst
@@ -153,7 +154,6 @@ Senior Finance Analyst - Accounts Receivable
 Senior Firmware Engineer
 Senior Frontend Software Engineer
 Software Development / Front-End Engineering
-Senior GTM Enablement Lead
 Senior Product Designer
 Product / Product Design
 Senior Sales Recruiter

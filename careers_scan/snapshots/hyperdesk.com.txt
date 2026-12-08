@@ -38,7 +38,6 @@ Book a demo How switching works
 Works with your tools and your agents
 Approve from Slack, keep your email and calendar, and connect the AI agents your team already uses through MCP.
 Slack Channel
-WhatsApp Channel
 Gmail Email
 Outlook Email
 Google Calendar Calendar
@@ -63,4 +62,4 @@ No. The agents propose moves and show their sources. Nothing reaches a candidate
 We use Ashby, Greenhouse or Lever. Can we switch?
 Yes. We import your jobs, candidates and history, and walk you through the move on a call.
 Meet your agents
-15 minutes. Plans from $149 a month .
+15 minutes. Plans from $249 a month .

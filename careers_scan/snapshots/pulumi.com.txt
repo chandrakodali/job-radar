@@ -42,7 +42,7 @@ A company match on your 401(k), plus company-paid life insurance.
 Remote work fund
 Funds for your home office, coworking, internet, and phone.
 Wellness
-Funds for whatever keeps you healthy.
+Funds to use toward your physical and mental health.
 Learning
 Funds for courses, certifications, books, and conferences.
 Team activities
@@ -53,6 +53,7 @@ New laptop
 A new laptop when you join, refreshed from your third year.
 Seattle office
 A downtown office that's open around the clock.
+Health coverage and the 401(k) match are for employees in the US. Outside the US, benefits depend on your country.
 Hackathons
 Hack on anything, every quarter
 Last time, we met up in Lisbon, Seattle, and Chicago to hack in person.
@@ -62,6 +63,7 @@ Join our team
 Open positions
 Solutions Architect Customer Engineering San Francisco, CA
 Senior Software Engineer, Agentic AI Engineering PST
+Senior Product Marketing Manager Marketing Remote
 Enterprise Account Executive (EMEA) Sales London
 There are no open positions right now. New ones show up here as soon as they open.
 Unless otherwise specified, all of our open positions are remote.

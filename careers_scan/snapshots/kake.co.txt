@@ -22,8 +22,6 @@ Senior Fullstack (Ruby On Rails/TypeScript/React) Engineer
 TypeScript React Frontend Ruby on Rails
 Senior Backend Engineer
 Node.js TypeScript NestJS GCP REST API Kubernetes GitHub
-Senior Data Analyst
-Power BI Snowflake SQL Python DAX Microsoft Fabric ETL Azure Synapse DBT
 Senior Forward Deployed Engineer (Backend-leaning)
 FDE TypeScript Python Fast API Node.js Express.js LLM AI AI Native Product PostgreSQL GCP Functions Jobs React
 Senior Rust Engineer
@@ -39,8 +37,6 @@ Senior React Native Engineer
 React Native iOS Android TypeScript Redux CI/CD Fintech
 Senior AI/LLM Engineer (Python)
 AI Engineer AI LLM Engineering LLM Python Fast API LangChain RAG
-Senior QA Engineer – AI Agentic Workflows
-Automated Testing QA Automation AI
 Senior iOS Video Engineer
 iOS Swift SwiftUI uikit Xcode Figma websockets REST API Kotlin Multiplatform iOS SDK tvOS
 Senior Full Stack Engineer (Node/React)
@@ -113,14 +109,6 @@ Senior Product Data Scientist
 SQL Python
 Senior DevOps Engineer
 DevOps CI/CD Cloud Network Docker Kubernetes Infrastructure AWS Azure GCP
-Senior Security Engineer (AI/LLM Trainer)
-Security AppSec Python Docker Linux
-Senior DevOps Engineer (AI/LLM Trainer)
-DevOps Python Docker Linux
-Senior Data Engineer (AI/LLM Trainer)
-Python TypeScript PostgreSQL Docker Linux
-Senior Backend Engineer (AI/LLM Trainer)
-Python Fast API Node.js TypeScript Docker Linux
 Node.js TypeScript Python GCP LLM
 Pipelines Android Video streaming
 Senior Backend Engineer (Node.js/TypeScript)

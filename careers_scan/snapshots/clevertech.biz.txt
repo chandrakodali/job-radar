@@ -53,15 +53,7 @@ Azure
 Data Tech Lead - Databricks
 Tech Lead
 Amazon Web Services (AWS)
-AI-Native Cyber Security Manager
-AWS Certified Advanced Networking – Specialty
-AWS Certified Cloud Practitioner
-AWS Certified Data Analytics - Specialty
-AWS Certified Database – Specialty
-AWS Certified Data Engineer – Associate
-AWS Certified Developer – Associate
-+ 8 more
 Senior Databricks Engineer
-Agentic Quality Engineering
-Quality Assurance and Testing
 Senior Azure Databricks Engineer
+Senior Forward Deployed Engineer - Databricks Apps
+Senior AI-Native Software Engineer, Product R&D

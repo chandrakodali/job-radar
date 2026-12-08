@@ -60,16 +60,14 @@ Full Autonomy
 Full Autonomy. Agents work together to perform fully autonomous test cycles with little to no human intervention
 Platform
 Overview
-Agent Tasks
-Architecture
-Agentic SDLC
+AI DLC
 MCP
 Pricing
-Who's it for
-Testers
-Developers
-Leaders
-Enterprise
+Solutions
+PR Review
+Exploration
+Regression
+Release Check
 Resources
 Blog
 Automated Testing
