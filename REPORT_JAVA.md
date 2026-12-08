@@ -1,17 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Tue Dec 8, 12:13 PM CST from 15,868 company job boards.
+**70 jobs**, newest first. Updated Tue Dec 8, 12:32 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-56 repeat listings (same company and title in another place or on another source) are merged into one row.
+57 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (9)](#tuesday-dec-8-9) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (6)](#tuesday-dec-1-6)
+Coverage check: of 5,823 matching jobs that job sites and feeds listed this week, 2,637 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 8 (9)
+Jump to: [Tue 8 (11)](#tuesday-dec-8-11) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (14)](#thursday-dec-3-14) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (6)](#tuesday-dec-1-6)
+
+## Tuesday, Dec 8 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:32 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143717) | IBM | Plano, United States +3 more (hybrid) | 50 |  |
+| 12:30 PM | [Software Development Engineer – Apps, Enterprise Technology Services](https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services) | Apple | United States of America | 50 | requires Java |
 | 11:34 AM | [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017535) | American Express | TX, United States (remote) | 37 | 4+ yrs exp; requires Java |
 | 11:23 AM | [Software Engineer III (Full Stack)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809736) | JP Morgan Chase | Jersey City, NJ, United States +7 more | 45 | 3+ yrs exp; senior title; requires Java |
 | date only | [Software Engineer](https://apply.workable.com/pavago/j/4BCDA6E3D9/) | Pavago | United States (remote) | 47 | requires Java |
@@ -69,12 +73,11 @@ Jump to: [Tue 8 (9)](#tuesday-dec-8-9) · [Mon 7 (15)](#monday-dec-7-15) · [Sun
 | 8:26 AM (seen) | [(Contractor) Senior Pin Pad Developer (Java/EMV)](https://ats.rippling.com/sparq/jobs/b590bb4c-aa69-45c8-929d-349bb4184407) | Sparq | Atlanta, GA (hybrid) | 45 | senior title, years not stated |
 | 12:44 AM | [Software Engineer II - Backend](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302438) | Uber | San Francisco, CA, United States; New Y… | 35 | 3+ yrs exp; requires Java |
 
-## Thursday, Dec 3 (15)
+## Thursday, Dec 3 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 45 | requires Java |
-| 6:27 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=145131) | IBM | Dallas, United States +2 more (hybrid) | 50 | repost |
 | 4:28 PM | [Software Engineer Web Java Pr](https://softtek.eightfold.ai/careers/job/893399088405) | Softtek | MX (onsite) | 65 | location unclear |
 | 3:54 PM | [Software Engineer, Data Platform](https://sofi.com/careers/job/8223788003?gh_jid=8223788003) | Sofi | Seattle, Washington | 60 | 0-2 yrs exp; requires Java |
 | 3:19 PM | [Senior Software Engineer - Simulation Data Platform](https://jobs.lever.co/zoox/17553007-7510-462d-b51f-be00606f7265) | Zoox | Foster City, CA (hybrid) | 45 | senior title, years not stated; requires Java |
