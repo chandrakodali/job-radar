@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**219 jobs**, newest first. Updated Tue Dec 8, 1:37 PM CST from 15,823 company job boards and other sources.
+**219 jobs**, newest first. Updated Tue Dec 8, 1:52 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 103 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,039 matching jobs that job sites and feeds listed this week, 1,713 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (34)](#tuesday-dec-8-34) · [Mon 7 (27)](#monday-dec-7-27) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (18)](#tuesday-dec-1-18)
 
@@ -269,7 +267,7 @@ Jump to: [Tue 8 (34)](#tuesday-dec-8-34) · [Mon 7 (27)](#monday-dec-7-27) · [S
 | 2:48 PM | [HPC Platform Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75134) | Ford Motor Company | Dearborn, MI, United States (remote) | 57 | 3+ yrs exp |
 | 2:48 PM | [HPC Platform Engineer](https://ford.eightfold.ai/careers/job/563568454302491) | Ford | Dearborn, MI, US (onsite) | 65 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (423)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (419)
 
 <details><summary>Show</summary>
 
