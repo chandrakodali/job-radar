@@ -1,20 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**381 jobs**, newest first. Updated Tue Dec 8, 12:48 AM CST from 15,868 company job boards and other sources.
+**379 jobs**, newest first. Updated Tue Dec 8, 1:28 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 242 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (62)](#tuesday-dec-1-62)
+Coverage check: of 4,212 matching jobs that job sites and feeds listed this week, 1,357 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 8 (3)
+Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (59)](#tuesday-dec-1-59)
+
+## Tuesday, Dec 8 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/F7B42EDA87/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [System Development Engineer, Robotics Delivery & Packaging Innovation…](https://www.amazon.jobs/en/jobs/10622795/system-development-engineer-robotics-delivery-packaging-innovation-rdpi-rdpi-hardware-solutions) | Amazon.com Services LLC | Westborough, Massachusetts, USA | 75 | 1+ yrs exp |
 | date only | [Associate AI Engineer](https://www.careers.zurich.com/job/Singapore-Associate-AI-Engineer/1379497757/) | Zurich Insurance |  | 80 | entry-level title; 1+ yrs exp; location unclear |
+| 12:24 AM | [Software Engineer I - AV Labs - Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305890) | Uber | Sunnyvale, CA, United States | 75 | entry-level title |
 
 ## Monday, Dec 7 (79)
 
@@ -362,7 +365,7 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
-## Tuesday, Dec 1 (62)
+## Tuesday, Dec 1 (59)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -425,11 +428,8 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 6:54 AM | [Trainee Software Development – AI & Automation (d/m/w)](https://listan-gmbh.jobs.personio.com/job/2916197) | Listan Gmbh Jobs Personio Com | Glinde; Hybrid (hybrid) | 75 | entry-level title; location unclear |
 | 6:26 AM | [Junior Software Developer - AI & Automation (d/m/w)](https://listan-gmbh.jobs.personio.com/job/2916162) | Listan Gmbh Jobs Personio Com | Glinde; Hybrid (hybrid) | 75 | entry-level title; location unclear |
 | 5:13 AM | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148536-help-desk-associate-bureau-of-early-intervention) | Cityofnewyork | Long Island City, NY, United States | 75 | entry-level title |
-| 1:00 AM | [Technology Support Specialist 1](https://jobs.dayforcehcm.com/en-US/fotf/CANDIDATEPORTAL/jobs/10155) | Fotf | Colorado Springs, CO, US | 85 | entry-level title; 1+ yrs exp |
-| 1:00 AM | [Coder I](https://careers-commonspirit.icims.com/jobs/511533/coder-i/job) | Dignity Health Medical Group | Remote (remote) | 72 | entry-level title |
-| 1:00 AM | [Technology Services Engineer I](https://jobs.dayforcehcm.com/en-US/facllc/AEI/jobs/2289) | Facllc | Chapel Hill, NC, US | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1688)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1691)
 
 <details><summary>Show</summary>
 
@@ -442,6 +442,9 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | date only | [Applications Engineer](https://careers.acuityinc.com/job/Applications-Engineer/1456657800/) | Acuity |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Hardware Solutions Engineer](https://safetrust.bamboohr.com/careers/101) | Safetrust | Winter Park, Florida, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
+| 1:27 AM | [Security Operations Engineer](https://jobs.ashbyhq.com/trust-wallet/88fa5fae-9333-49b1-93b5-a18a440bef4d) | Trust Wallet | Remote - Global (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
+| 1:16 AM | [Business Systems Analyst](https://jobs.lever.co/jobgether/e32a6d38-16e6-41fe-9709-0599ff619d33) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| 1:08 AM | [AI/ML Ops Engineer](https://jobs.lever.co/jobgether/b914dcad-9027-454c-80ae-d80b1f155319) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:13 AM | [Oracle Developer](https://jobs.lever.co/jobgether/8c80fe9d-453a-4e93-b5bc-f6761ce5fb0f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Must be a United States citizen |
 | 12:09 AM | [AI Governance & Compliance Specialist (Core 5–9 years)](https://jobs.lever.co/jobgether/1a59d683-bd23-4464-a3ed-cd0c6900b85c) | Jobgether | US (remote) | 42 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | 11:00 PM | [Data Scientist - Materials R&D - Remote-Travel](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7630) | Ipg | Marysville, MI, US | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
@@ -832,8 +835,5 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 7:08 PM | [SAP SD Consultant / PM (Korean Bilingual Required)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265496-sap-sd-consultant-pm-korean-bilingual-required-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:05 PM | [Information Security Specialist / IT Security Administrator(Korean Bi…](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265316-information-security-specialist-it-security-administrator-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:37 PM | [Mobile Building Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711919) | Bevara Building Services | Milwaukee, WI, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 6:24 PM (seen) | [Security Engineer](https://app.dover.com/apply/attention/8453afc3-e296-467a-b5a1-f46f411335ea) | Attention | New York City, NY (onsite) | 65 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 6:13 PM | [Mission Integration Analyst (C-sUAS)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711791) | Sherpa 6 | Alexandria, VA, United States | 45 | rules: 8+ yrs exp; needs: Security Clearance |
 
 </details>
