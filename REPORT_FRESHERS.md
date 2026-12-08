@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**388 jobs**, newest first. Updated Tue Dec 8, 2:20 PM CST from 15,823 company job boards and other sources.
+**387 jobs**, newest first. Updated Tue Dec 8, 2:37 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 243 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,450 matching jobs that job sites and feeds listed this week, 1,451 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (53)](#tuesday-dec-8-53) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (19)](#tuesday-dec-1-19)
+Jump to: [Tue 8 (53)](#tuesday-dec-8-53) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (18)](#tuesday-dec-1-18)
 
 ## Tuesday, Dec 8 (53)
 
@@ -414,7 +412,7 @@ Jump to: [Tue 8 (53)](#tuesday-dec-8-53) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
-## Tuesday, Dec 1 (19)
+## Tuesday, Dec 1 (18)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -436,9 +434,8 @@ Jump to: [Tue 8 (53)](#tuesday-dec-8-53) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 3:31 PM | [Business Analyst](https://eozs.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5129) | Eozs Fa Us6 Oraclecloud Com | Columbia, SC, United States | 75 | 1+ yrs exp |
 | 3:01 PM | [Entry-Level Compliance Support Associate](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4356954) | CU*Answers | Grand Rapids, MI, United States | 75 | entry-level title |
 | 2:54 PM | [Technical Business Analyst I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6cc61e6e-cf11-49a7-a84a-a7bd3ede190a&ccId=19000101_000001&jobId=9202566852373_1&lang=en_US) | 6Cc61E6E Cf11 49A7 A84A A7Bd3… | Earth City, MO | 75 | entry-level title |
-| 2:23 PM | [Location Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2412e7d-8497-4d57-b3cf-0936fddbadb4&ccId=19000101_000001&jobId=9201292484589_36&lang=en_US) | D2412E7D 8497 4D57 B3Cf 0936F… | Albert City, IA | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1671)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1645)
 
 <details><summary>Show</summary>
 
