@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**379 jobs**, newest first. Updated Tue Dec 8, 2:42 AM CST from 15,868 company job boards and other sources.
+**379 jobs**, newest first. Updated Tue Dec 8, 3:26 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 242 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,273 matching jobs that job sites and feeds listed this week, 1,381 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (59)](#tuesday-dec-1-59)
 
@@ -427,7 +429,7 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 6:26 AM | [Junior Software Developer - AI & Automation (d/m/w)](https://listan-gmbh.jobs.personio.com/job/2916162) | Listan Gmbh Jobs Personio Com | Glinde; Hybrid (hybrid) | 75 | entry-level title; location unclear |
 | 5:13 AM | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148536-help-desk-associate-bureau-of-early-intervention) | Cityofnewyork | Long Island City, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1690)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1686)
 
 <details><summary>Show</summary>
 
