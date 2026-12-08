@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 8, 4:25 PM CST from 15,823 company job boards and other sources.
+**47 jobs**, newest first. Updated Tue Dec 8, 4:41 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 946 matching jobs that job sites and feeds listed this week, 230 (24%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (7)](#tuesday-dec-8-7) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (4)](#tuesday-dec-1-4)
 
@@ -92,7 +90,7 @@ Jump to: [Tue 8 (7)](#tuesday-dec-8-7) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 | 8:06 PM | [Cloud Network Engineer I](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003676) | GCI | Anchorage, AK, United States | 85 | entry-level title; 1+ yrs exp |
 | 4:47 PM | [Senior C#/.NET Engineer](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/92434) | Edmn Fa Us2 Oraclecloud Com | Jersey City, NJ, United States (remote) | 47 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
@@ -190,7 +188,6 @@ Jump to: [Tue 8 (7)](#tuesday-dec-8-7) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 | 9:16 PM | [Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702406) | Sherpa 6 | SPRINGFIELD, VA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:19 PM | [Senior Network Services Engineer, US Citizenship required](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352359) | Oracle | United States | 55 | rules: 3+ yrs exp; senior title; needs: US Citizenship required |
 | 6:08 PM | [Network Engineer, Senior](https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/20262357) | Blue Shield of California | Oakland, CA, United States; CA, United … | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 4:01 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/d2consulting/jobs/5498387008) | D2Consulting | Springfield, VA | 40 | rules: 15+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 12:04 PM | [1700 - Network Engineer III](https://jobs.workable.com/view/jQcjtT5LJnz4ooQdiFnk7A/1700---network-engineer-iii-in-san-diego-at-sigma-defense) | Sigma Defense | San Diego, California (onsite) | 60 | rules: senior title, years not stated; needs: security clearance |
 
 </details>
