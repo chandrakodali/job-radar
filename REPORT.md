@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**218 jobs**, newest first. Updated Tue Dec 8, 10:07 AM CST from 15,823 company job boards and other sources.
+**215 jobs**, newest first. Updated Tue Dec 8, 10:20 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,912 matching jobs that job sites and feeds listed this week, 1,651 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (31)](#monday-dec-7-31) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (37)](#tuesday-dec-1-37)
+Jump to: [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (31)](#monday-dec-7-31) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (34)](#tuesday-dec-1-34)
 
 ## Tuesday, Dec 8 (8)
 
@@ -226,7 +224,7 @@ Jump to: [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (31)](#monday-dec-7-31) · [Sun
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (37)
+## Tuesday, Dec 1 (34)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -264,11 +262,8 @@ Jump to: [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (31)](#monday-dec-7-31) · [Sun
 | 10:31 AM | [SRE to own CI](https://news.ycombinator.com/item?id=50717072) | Fairstone Bank, N.A. | Remote (US) or Wilmington, DE (remote) | 57 | no future H-1B sponsorship |
 | 10:31 AM | [Kubernetes](https://news.ycombinator.com/item?id=50717072) | Fairstone Bank, N.A. | Remote (US) or Wilmington, DE (remote) | 57 | no future H-1B sponsorship |
 | 10:31 AM | [Terraform for it.](https://news.ycombinator.com/item?id=50717072) | Fairstone Bank, N.A. | Remote (US) or Wilmington, DE (remote) | 57 | no future H-1B sponsorship |
-| 10:14 AM | [Senior SRE](https://news.ycombinator.com/item?id=50716855) | Prowork | NYC/SF ONSITE | 55 | senior title, years not stated |
-| 10:10 AM | [DevOps Engineer OpenCloud & OnPrem Pr](https://softtek.eightfold.ai/careers/job/893398605815) | Softtek | MX; CO (hybrid) | 65 | location unclear |
-| 10:07 AM (seen) | [Cloud & Security Engineer](https://ats.rippling.com/careers-neuronetics/jobs/50452a07-b8a8-451c-be27-cafff691be62) | Careers Neuronetics | Malvern, PA (onsite) | 55 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (425)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (422)
 
 <details><summary>Show</summary>
 
