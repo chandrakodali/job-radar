@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Mon Dec 7, 11:08 PM CST from 15,868 company job boards.
+**71 jobs**, newest first. Updated Mon Dec 7, 11:09 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-60 repeat listings (same company and title in another place or on another source) are merged into one row.
+63 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,343 matching jobs that job sites and feeds listed this week, 2,364 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (17)](#tuesday-dec-1-17)
 
@@ -12,7 +14,7 @@ Jump to: [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 10:46 PM | [Software Engineer - Java/ Go, RestAPI - GNST](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016944) | American Express | CA, United States (remote) | 62 |  |
+| 10:49 PM | [Software Engineer - Java/ Go, RestAPI - GNST](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016942) | American Express | Phoenix, AZ, United States +1 more (hybrid) | 70 |  |
 | 7:35 PM | [Software Engineer II, Minecraft](https://microsoft.eightfold.ai/careers/job/1970393557021741) | Microsoft | Redmond, WA, US (onsite) | 60 | 2+ yrs exp; requires Java |
 | 6:59 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350173) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 | 6:31 PM | [App Maint Engineer Web Java Jr](https://softtek.eightfold.ai/careers/job/893399091321) | Softtek | MX (hybrid) | 75 | entry-level title; location unclear |
