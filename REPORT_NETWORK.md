@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**48 jobs**, newest first. Updated Mon Dec 7, 6:44 PM CST from 15,868 company job boards and other sources.
+**47 jobs**, newest first. Updated Mon Dec 7, 7:30 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (2)](#monday-nov-30-2)
+Coverage check: of 850 matching jobs that job sites and feeds listed this week, 203 (23%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10) · [Mon 30 (1)](#monday-nov-30-1)
 
 ## Monday, Dec 7 (6)
 
@@ -84,12 +86,11 @@ Jump to: [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 9:38 AM | [Associate Systems Engineer](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009) | Custom Computer Specialists | Willmington, Delaware | 60 | entry-level title; network work in the text |
 | 8:11 AM | [Level 1 NOC Engineer- Rotating Shift](https://jobs.lever.co/wachter/7d6fb787-dcff-48ac-92c9-f6fee216432d) | Wachter | MT Laurel, NJ (onsite) | 90 | entry-level title; 1+ yrs exp |
 
-## Monday, Nov 30 (2)
+## Monday, Nov 30 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Wireless Engineer](https://careers-sentinel.icims.com/jobs/5259/wireless-engineer/job) | Sentinel Technologies | Downers Grove, IL, United States | 70 | 2+ yrs exp; no future H-1B sponsorship |
-| 7:19 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697884) | Entech Computer Services LLC | Fort Lauderdale, FL, United States | 55 | E-Verify; network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
