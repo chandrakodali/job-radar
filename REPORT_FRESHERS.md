@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**380 jobs**, newest first. Updated Tue Dec 8, 5:44 AM CST from 15,868 company job boards and other sources.
+**380 jobs**, newest first. Updated Tue Dec 8, 6:28 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 240 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (58)](#tuesday-dec-1-58)
+Coverage check: of 4,333 matching jobs that job sites and feeds listed this week, 1,405 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (80)](#monday-dec-7-80) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (57)](#tuesday-dec-1-57)
 
 ## Tuesday, Dec 8 (6)
 
@@ -19,13 +21,14 @@ Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 3:26 AM | [Administrative Support Team Associate, Easton - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830357) | Macy's | Columbus, OH, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:24 AM | [Software Engineer I - AV Labs - Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305890) | Uber | Sunnyvale, CA, United States | 75 | entry-level title |
 
-## Monday, Dec 7 (79)
+## Monday, Dec 7 (80)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:59 PM | [Machine Learning Engineer I - Semantics, AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884) | Uber | Sunnyvale, CA, United States | 75 | entry-level title |
 | 8:24 PM | [ISG Software Engineer 1](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) | Dell Technologies | Hopkinton, MA, United States (onsite) | 80 | entry-level title |
 | 8:06 PM | [IT Helpdesk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716001) | COGENT BANK | Lake Mary, FL, United States | 75 | 1+ yrs exp |
+| 6:31 PM | [Associate Application Security Engineer - Mid-Atlantic region (Remote…](https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004) | GuidePoint Security | Remote (remote) | 67 | entry-level title; location unclear |
 | 5:57 PM | [Game Developer](https://jobs.ashbyhq.com/machinacognita/731cc93c-855f-4063-8aaa-ac25d3a0d12d) | Machina Cognita Technologies | Carlsbad (onsite) | 80 | 1+ yrs exp |
 | 5:44 PM | [Associate Software Engineer](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) | Dhigroupinc | Denver, CO; Des Moines, IA; Field | 75 | entry-level title |
 | 5:34 PM | [Seasonal Customer Support Associate, Part Time - Bloomie's Old Orchard](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/95338) | Ebwh Fa Us2 Oraclecloud Com | Skokie, IL, United States +32 more | 75 | entry-level title |
@@ -365,7 +368,7 @@ Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
-## Tuesday, Dec 1 (58)
+## Tuesday, Dec 1 (57)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -426,9 +429,8 @@ Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 7:52 AM | [Development Program: Digital Integrated Solutions Engineer](https://eaton.eightfold.ai/careers/job/687238090590) | Eaton | PA,US; Menomonee Falls, WI, US; Chandle… (onsite) | 80 | entry level (from the text) |
 | 6:56 AM | [Revenue System Support Analyst](https://boards.greenhouse.io/tegnainc/jobs/5298902007?gh_jid=5298902007) | Tegnainc | Tysons, Virginia, United States | 75 | 1+ yrs exp |
 | 6:54 AM | [Trainee Software Development – AI & Automation (d/m/w)](https://listan-gmbh.jobs.personio.com/job/2916197) | Listan Gmbh Jobs Personio Com | Glinde; Hybrid (hybrid) | 75 | entry-level title; location unclear |
-| 6:26 AM | [Junior Software Developer - AI & Automation (d/m/w)](https://listan-gmbh.jobs.personio.com/job/2916162) | Listan Gmbh Jobs Personio Com | Glinde; Hybrid (hybrid) | 75 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1689)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1691)
 
 <details><summary>Show</summary>
 
@@ -442,6 +444,8 @@ Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | date only | [Hardware Solutions Engineer](https://safetrust.bamboohr.com/careers/101) | Safetrust | Winter Park, Florida, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Infrastructure and Lab Engineer, DevOps](https://nvidia.eightfold.ai/careers/job/893399159873) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:06 AM | [Network Engineer](https://ericsson.eightfold.ai/careers/job/563121777679983) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 6:06 AM | [Trade Systems and Data Specialist](https://jobs.lever.co/jobgether/2025527f-d7eb-4046-8e12-00e3166124de) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:34 AM | [Data and Compliance Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301661-data-and-compliance-specialist) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:27 AM | [AI Forward Deployed Engineer](https://jobs.lever.co/jobgether/aed18d58-ed53-4b98-af72-46bdb4426072) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:08 AM | [Application Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301016-application-security-engineer) | Cityofnewyork | New York City, NY, United States | 65 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
@@ -832,7 +836,5 @@ Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 11:08 PM | [Cyber Security Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563146) | CompQsoft, Inc. | San Diego, CA, United States | 68 | rules: 2+ yrs exp; needs: security clearance |
 | 11:08 PM | [SAP Middleware Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640750) | CompQsoft, Inc. | Aberdeen Proving Ground (APG), MD, Unit… | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Microsoft Dynamics Tier 3 System Administrator](https://careers-gotyto.icims.com/jobs/2462/microsoft-dynamics-tier-3-system-administrator/job) | TALON | Arlington, VA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:57 PM | [IT Help Desk Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8765d173-d093-4acc-b89b-cd86baa956b2&ccId=19000101_000001&jobId=9207723743902_49&lang=en_US) | 8765D173 D093 4Acc B89B Cd86B… | Hoffman Estates, IL | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 9:29 PM | [Application Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699715) | Knight Federal Solutions Inc | Washington, DC, United States | 53 | rules: 3+ yrs exp; needs: TS/SCI clearance |
 
 </details>
