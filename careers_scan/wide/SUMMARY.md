@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-07.
+Updated 2026-12-08.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28602
-- 2: 140100
-- 3: 395965
-- 4: 118582
-- 5: 38252
-- 9: 142211
+- 1: 28482
+- 2: 140218
+- 3: 396174
+- 4: 118624
+- 5: 38269
+- 9: 141945
 
 ## By category
 
-- unknown: 142211
-- ats: 53249
-- blocked: 3706
-- careers_page_unclear: 368027
-- doc: 1565
-- email: 69001
-- external_board: 9375
-- form: 98136
+- unknown: 141945
+- ats: 53274
+- blocked: 3711
+- careers_page_unclear: 368217
+- doc: 1562
+- email: 68986
+- external_board: 9383
+- form: 98152
 - js_only: 620
-- no_careers_page: 55958
-- no_openings: 27938
-- robots_disallowed: 9632
-- unreachable: 24294
+- no_careers_page: 55967
+- no_openings: 27957
+- robots_disallowed: 9640
+- unreachable: 24298
 
 ## By us
 
-- unknown: 142211
-- non_us: 48472
-- unknown: 374715
-- us: 298314
+- unknown: 141945
+- non_us: 48506
+- unknown: 374836
+- us: 298425
 
 ## By via
 
-- unknown: 142211
-- archive: 57233
-- live: 664268
+- unknown: 141945
+- archive: 57239
+- live: 664528
 
 ## Tier 1 sites
 
@@ -233,7 +233,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 360 Wealth Management (360wealthmanagement.com)
 - 360-365.com (360-365.com)
 - 360digitmg.com (360digitmg.com)
-- 360DSGN / Digital Media Agency - Web Design (360dsgn.com)
 - 360Facilities (360-facilities.com)
 - 360insights (360insights.com)
 - 360PropertySourcing (360propertysourcing.com)
@@ -246,3 +245,4 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3CX Phone System (3cxhost.com)
 - 3D Architectural Visualization (yantramstudio.com)
 - 3D International (3di-bahrain.com)
+- 3D Productions (3d-productions.net)
