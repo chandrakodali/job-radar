@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**387 jobs**, newest first. Updated Tue Dec 8, 5:20 PM CST from 15,823 company job boards and other sources.
+**386 jobs**, newest first. Updated Tue Dec 8, 5:42 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 243 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,508 matching jobs that job sites and feeds listed this week, 1,474 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (62)](#tuesday-dec-8-62) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (69)](#wednesday-dec-2-69) · [Tue 1 (10)](#tuesday-dec-1-10)
+Jump to: [Tue 8 (62)](#tuesday-dec-8-62) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (69)](#wednesday-dec-2-69) · [Tue 1 (9)](#tuesday-dec-1-9)
 
 ## Tuesday, Dec 8 (62)
 
@@ -422,7 +420,7 @@ Jump to: [Tue 8 (62)](#tuesday-dec-8-62) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
-## Tuesday, Dec 1 (10)
+## Tuesday, Dec 1 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -435,9 +433,8 @@ Jump to: [Tue 8 (62)](#tuesday-dec-8-62) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 8:06 PM | [Cloud Network Engineer I](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003676) | GCI | Anchorage, AK, United States | 85 | entry-level title; 1+ yrs exp |
 | 7:53 PM | [Software Engineer I, Fullstack (Disputes Platform)](https://job-boards.greenhouse.io/affirm/jobs/8221921003) | Affirm | Remote US (remote) | 72 | entry-level title |
 | 6:37 PM | [Laboratory Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205532) | Northwell Health | Lake Success, Nassau, United States | 75 | entry-level title |
-| 5:28 PM | [Merchandising Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828998) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1664)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1648)
 
 <details><summary>Show</summary>
 
@@ -501,7 +498,7 @@ Jump to: [Tue 8 (62)](#tuesday-dec-8-62) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 2:35 PM | [Junior Systems Engineer](https://job-boards.greenhouse.io/grvty/jobs/4540736009) | GRVTY | Sterling, Virginia, United States | 70 | rules: entry-level title; 4+ yrs exp; needs: TS/SCI clearance |
 | 2:34 PM | [Mid-level Full stack Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720092) | B0291521 07E0 416D A243 75569… | USA (remote) | 47 | rules: 5+ yrs exp; E-Verify; needs: Security Clearance |
 | 2:30 PM | [TCL Quality Assurance Specialist (Remote NC)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=11234a05-dd20-44aa-9b1f-ca7bb9f6eba3&ccId=19000101_000001&jobId=9201266239151_134&lang=en_US) | 11234A05 Dd20 44Aa 9B1F Ca7Bb… | Remote, NC | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 2:20 PM (seen) | [Community Support Specialist - Youth](https://compasshealthnetwork.pinpointhq.com/en/postings/03228096-0719-4a67-8c9f-8e78343f317f) | Compasshealthnetwork | Arnold - Municipal Drive +7 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 2:20 PM (seen) | [Community Support Specialist - Youth](https://compasshealthnetwork.pinpointhq.com/en/postings/03228096-0719-4a67-8c9f-8e78343f317f) | Compasshealthnetwork | Arnold - Municipal Drive +6 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:20 PM (seen) | [Salesforce Developer](https://tpl.catsone.com/careers/13305-General/jobs/16879856-Salesforce-Developer/) | Tpl |  | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 2:18 PM | [IT Analyst](https://job-boards.greenhouse.io/octus/jobs/5318575007) | Octus | New York, New York, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 2:18 PM | [Applied AI & Machine Learning Engineer - Remote](https://jobs.smartrecruiters.com/AECOM2/744000166060964-applied-ai-machine-learning-engineer-remote) | AECOM | Atlanta, GA, United States +4 more (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
