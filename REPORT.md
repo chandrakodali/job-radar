@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**219 jobs**, newest first. Updated Mon Dec 7, 8:51 PM CST from 15,868 company job boards and other sources.
+**219 jobs**, newest first. Updated Mon Dec 7, 9:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,529 matching jobs that job sites and feeds listed this week, 1,441 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (27)](#monday-dec-7-27) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (5)](#monday-nov-30-5)
 
@@ -267,12 +269,13 @@ Jump to: [Mon 7 (27)](#monday-dec-7-27) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 11:00 PM | [Dev Ops Engineer](https://careers-turn5.icims.com/jobs/3852/dev-ops-engineer/job) | Turn5, Inc. | Paoli, PA, United States | 65 |  |
 | 10:23 PM | [Cloud Platform Infrastructure Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014464) | Emerson Electric | Austin, TX, United States (hybrid) | 75 | 2+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (431)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (432)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:45 PM | [Sr. Site Reliability Engineer](https://jobs.lever.co/jobgether/fbf31ac6-f959-4ea2-af29-53ec56009260) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:34 PM | [Senior IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706532) | Trak Tecom Corporation | Tampa, FL, United States | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 6:31 PM | [Senior Application Security Engineer - Mid-Atlantic region (Remote in…](https://boards.greenhouse.io/guidepointsecurity/jobs/6282593004?gh_jid=6282593004) | GuidePoint Security | Remote (remote) | 37 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 6:08 PM | [Senior Fullstack Software Engineer, AI Observability & Evals Platform](https://jobs.ashbyhq.com/langchain/4beade3b-0bf2-4720-b553-0309880e22b4) | Langchain | New York, NY (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -672,7 +675,6 @@ Jump to: [Mon 7 (27)](#monday-dec-7-27) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 10:37 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:07 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/blitzy/86fba319-cab0-4e87-887d-5a496a09b989) | Blitzy | Cambridge, MA (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 9:54 AM | [Senior Executive Assistant - Site Reliability Engineering](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809674) | JP Morgan Chase | Jersey City, NJ, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
 
