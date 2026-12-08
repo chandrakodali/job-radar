@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Tue Dec 8, 10:55 AM CST from 15,868 company job boards and other sources.
+**208 jobs**, newest first. Updated Tue Dec 8, 11:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (10)](#tuesday-dec-8-10) · [Mon 7 (30)](#monday-dec-7-30) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (28)](#tuesday-dec-1-28)
+Coverage check: of 3,976 matching jobs that job sites and feeds listed this week, 1,676 (42%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 8 (10)](#tuesday-dec-8-10) · [Mon 7 (30)](#monday-dec-7-30) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (26)](#tuesday-dec-1-26)
 
 ## Tuesday, Dec 8 (10)
 
@@ -225,7 +227,7 @@ Jump to: [Tue 8 (10)](#tuesday-dec-8-10) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (28)
+## Tuesday, Dec 1 (26)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -255,10 +257,8 @@ Jump to: [Tue 8 (10)](#tuesday-dec-8-10) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | 11:45 AM | [ML Infrastructure Engineer, MLOps / Data](https://news.ycombinator.com/item?id=50718260) | Perpetual Automata | Research, ML, infra, systems, GTM, ops | 58 |  |
 | 11:14 AM | [SRE](https://news.ycombinator.com/item?id=50717722) | Synteq | Austin, TX & Chicago, IL | 65 |  |
 | 11:09 AM | [FinOps Engineer (AWS](https://news.ycombinator.com/item?id=50717662) | Looking for Work |  | 45 | location unclear |
-| date only | [Senior Infrastructure Software Engineer](https://apply.workable.com/raydar/j/3365182A5D/) | Raydar | United States (remote) | 45 | senior title, years not stated |
-| date only | [Azure Integration Services Developer](https://careers.capgemini.com/job/Bridgewater%2C-NJ-Azure-Integration-Services-Developer-NJ/1462315233/) | Capgemini | Bridgewater, NJ, United States | 48 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (421)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (419)
 
 <details><summary>Show</summary>
 
@@ -269,6 +269,7 @@ Jump to: [Tue 8 (10)](#tuesday-dec-8-10) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | date only | [Senior Software Engineer, AI Storage Infrastructure](https://nvidia.eightfold.ai/careers/job/893399160432) | Nvidia | Santa Clara, CA, US; CA,US (remote) | 37 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Security DevOps Engineer](https://imanagecom.applytojob.com/apply/W5PKECQu8c/Security-DevOps-Engineer) | iManage | Chicago, IL | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Sr. Systems Engineer / Cloud Administrator](https://ngc.eightfold.ai/careers/job/1340070439904) | Ngc | US (onsite) | 50 | rules: 6+ yrs exp; senior title; needs: CLEARANCE REQUIRED |
+| date only | [Sr PGD Reliability Engineer - High Voltage](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Sr-PGD-Reliability-Engineer-High-Voltage-FL-33410/1456830600/) | NextEra Energy | Palm Beach Gardens, FL, United States | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | 10:19 AM | [Linux Administrator](https://jobs.workable.com/view/1mnBBUagtx4tDwJ7xsMWLy/linux-administrator-in-charleston-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Charleston, South Carolina (onsite) | 55 | rules: needs: Secret clearance |
 | 9:59 AM | [Senior Site Reliability Engineer](https://boards.eu.greenhouse.io/nice/jobs/5071800101?gh_jid=5071800101) | NiCE | USA - Sandy, UT | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 9:57 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/spear-ai/7e0b2324-e477-4cc3-9a93-00f73adf0cac) | Spear Ai | Falmouth, MA / On-site (onsite) | 70 | rules: needs: security clearance |
@@ -663,7 +664,6 @@ Jump to: [Tue 8 (10)](#tuesday-dec-8-10) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | 11:54 AM | [Senior AI Platform Engineer Engineer](https://www.bill.com/job?6275133004&gh_jid=6275133004) | Billcom | United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:23 AM | [Senior Cloud Network and Security Engineer](https://jobs.smartrecruiters.com/AIRCommunities/744000164618649-senior-cloud-network-and-security-engineer-) | AIRCommunities | Denver, CO, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:20 AM | [Cloud Developer Security Operations Engineer](https://job-boards.greenhouse.io/arcboatcompany/jobs/5497202008) | Arc | Torrance, CA | 45 | rules: 7+ yrs exp; needs: ITAR |
-| 11:18 AM | [Senior Cloud Operations Engineer](https://boards.greenhouse.io/neo4j/jobs/4733061006?gh_jid=4733061006) | Neo4J | Remote: West Coast US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 
 </details>
 
