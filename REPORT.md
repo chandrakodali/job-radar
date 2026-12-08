@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**217 jobs**, newest first. Updated Tue Dec 8, 3:37 PM CST from 15,823 company job boards and other sources.
+**216 jobs**, newest first. Updated Tue Dec 8, 3:50 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 102 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,078 matching jobs that job sites and feeds listed this week, 1,737 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (27)](#monday-dec-7-27) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (13)](#tuesday-dec-1-13)
+Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (27)](#monday-dec-7-27) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (12)](#tuesday-dec-1-12)
 
 ## Tuesday, Dec 8 (37)
 
@@ -249,7 +247,7 @@ Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (27)](#monday-dec-7-27) · [S
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (13)
+## Tuesday, Dec 1 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -265,9 +263,8 @@ Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (27)](#monday-dec-7-27) · [S
 | 4:22 PM | [Site Reliability Engineer II](https://microsoft.eightfold.ai/careers/job/1970393557051412) | Microsoft | Redmond, WA, US (onsite) | 75 | 2+ yrs exp |
 | 4:16 PM | [Software Engineers (SRE](https://news.ycombinator.com/item?id=50721824) | Radar Labs | Software Engineers (SRE, ML, backend, f… | 65 |  |
 | 4:00 PM | [Infrastructure Support Engineer (Windows & VMware)](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7142) | Black Box | NEWARK, NJ, United States | 60 | 4+ yrs exp |
-| 3:45 PM | [Senior Site Reliability Engineer, Konnect](https://jobs.ashbyhq.com/kong/a6bde61a-e506-47ea-9626-76bf97a69b88) | Kong | Washington, United States (remote) | 62 | senior title, years not stated; priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (422)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (420)
 
 <details><summary>Show</summary>
 
@@ -615,10 +612,10 @@ Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (27)](#monday-dec-7-27) · [S
 | 11:43 AM | [Cloud Solutions Enablement Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4733431006?gh_jid=4733431006) | Accenture | Suitland, MD | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
 | 11:07 AM | [Senior Solutioner - AI CX Tech Ops](https://job-boards.greenhouse.io/bamboohr17/jobs/6190302004) | Bamboohr17 | Utah / Remote (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:07 AM (seen) | [Network Administrator](https://jobs.jobvite.com/jbs/job/oMpUAfwp) | JBS Foods | Carrollton, Georgia | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/122) | Michiganbroadbandservices | Marquette, Michigan +1 more | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior NPI to Mass Production Engineer](https://nvidia.eightfold.ai/careers/job/893399060315) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior QA Automation Engineer, Network Simulation Platform](https://nvidia.eightfold.ai/careers/job/893399060319) | Nvidia | Yokne'am Illit, North District, IL; Ra'… (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Product Quality and Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893399060396) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/122) | Michiganbroadbandservices | Marquette, Michigan | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Linux System Administrator - Prime Contract](https://setofx.applytojob.com/apply/BZkqGBbszK/Linux-System-Administrator-Prime-Contract) | Set of X | Annapolis Junction, MD | 30 | rules: 5+ yrs exp; needs: TS/SCI clearance |
 | date only | [Network Engineer](https://setofx.applytojob.com/apply/IlL7qe4jbH/Network-Engineer) | Set of X | Ft Meade; Hanover, MD | 30 | rules: 12+ yrs exp; needs: TS/SCI clearance |
 | date only | [Software Engineer (DevOps Focused)](https://setofx.applytojob.com/apply/A7queK65RF/Software-Engineer-DevOps-Focused) | Set of X | Ft Meade; Hanover, MD | 45 | rules: 8+ yrs exp; needs: TS/SCI clearance |
