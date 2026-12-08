@@ -1,14 +1,22 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 8, 7:18 AM CST from 15,868 company job boards and other sources.
+**47 jobs**, newest first. Updated Tue Dec 8, 7:59 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-8 repeat listings (same company and title in another place or on another source) are merged into one row.
+9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (7)](#monday-dec-7-7) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10)
+Coverage check: of 920 matching jobs that job sites and feeds listed this week, 221 (24%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (7)
+Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10)
+
+## Tuesday, Dec 8 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States +1 more | 75 | 2+ yrs exp |
+
+## Monday, Dec 7 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -18,7 +26,6 @@ Jump to: [Mon 7 (7)](#monday-dec-7-7) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 11:46 AM | [Senior Network Engineer, AI Infra](https://careers.roblox.com/jobs/8440674?gh_jid=8440674) | Roblox | San Mateo, CA, United States | 60 | 3+ yrs exp; senior title |
 | date only | [Senior Load Balancer Engineer - ETS](https://morganstanley.eightfold.ai/careers/job/549798615561) | Morganstanley | HK (onsite) | 55 | senior title, years not stated; location unclear |
 | date only | [Network Specialist- Logistics Operations III](https://appliedmaterials.eightfold.ai/careers/job/790319900406) | Appliedmaterials | Austin, TX, US (onsite) | 73 | 2+ yrs exp; senior title |
-| 9:44 AM | [Network Administrator - (Full-time, On-site)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172593) | Community Health Systems | Jackson, MS, United States | 75 | 2+ yrs exp |
 
 ## Sunday, Dec 6 (2)
 
@@ -85,12 +92,13 @@ Jump to: [Mon 7 (7)](#monday-dec-7-7) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 9:38 AM | [Associate Systems Engineer](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009) | Custom Computer Specialists | Willmington, Delaware | 60 | entry-level title; network work in the text |
 | 8:11 AM | [Level 1 NOC Engineer- Rotating Shift](https://jobs.lever.co/wachter/7d6fb787-dcff-48ac-92c9-f6fee216432d) | Wachter | MT Laurel, NJ (onsite) | 90 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:00 AM | [Senior Network Reliability Engineer](https://fiber.google.com/careers/job/?gh_jid=6270147004) | Googlefiber | Remote (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:06 AM | [Network Engineer](https://ericsson.eightfold.ai/careers/job/563121777679983) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:00 PM | [Network Configuration/Performance Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327973447_51&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Huntsville, AL | 45 | rules: 3+ yrs exp; network work in the text; needs: Top Secret Cleara… |
 | 8:00 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7184) | Black Box | LOS ANGELES, CA, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
