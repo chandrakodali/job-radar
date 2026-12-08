@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Tue Dec 8, 12:41 PM CST from 15,868 company job boards and other sources.
+**45 jobs**, newest first. Updated Tue Dec 8, 12:54 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (5)](#tuesday-dec-1-5)
+Coverage check: of 931 matching jobs that job sites and feeds listed this week, 225 (24%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 8 (3)
+Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (5)](#tuesday-dec-1-5)
+
+## Tuesday, Dec 8 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:07 PM | [Network Operations Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ea0d6dd-d104-4b54-b37d-58026df56940&ccId=19000101_000001&jobId=9201899794388_60&lang=en_US) | 2Ea0D6Dd D104 4B54 B37D 58026… | Marietta, GA | 75 | 1+ yrs exp |
 | 12:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 55 | repost |
 | 12:25 PM (seen) | [Network Administrator II (WAN)](https://ats.rippling.com/dlsengineering/jobs/2c987b6f-cc51-43e6-b8ec-19a0b51345c0) | DLS Engineering Associates, I… | San Antonio, TX (onsite) | 50 |  |
 | 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States +1 more | 75 | 2+ yrs exp |
@@ -87,7 +90,7 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 | 4:47 PM | [Senior C#/.NET Engineer](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/92434) | Edmn Fa Us2 Oraclecloud Com | Jersey City, NJ, United States (remote) | 47 | senior title, years not stated |
 | 3:32 PM | [IT Security & Infrastructure Engineer](https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8) | Easy Street Capital | Irvine, California (onsite) | 55 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (95)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
 
 <details><summary>Show</summary>
 
@@ -95,6 +98,7 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 |---|---|---|---|---:|---|
 | 3:41 PM | [NOC Analyst Tier I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2d1195d-4e18-4381-90b5-d30d98e6e78e&ccId=19000101_000001&jobId=9201608168107_63&lang=en_US) | D2D1195D 4E18 4381 90B5 D30D9… | Strongsville, OH | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | date only | [Sr. Systems Engineer / Cloud Administrator](https://ngc.eightfold.ai/careers/job/1340070439904) | Ngc | US (onsite) | 35 | rules: 6+ yrs exp; senior title; network work in the text; needs: CLE… |
+| date only | [Senior Network Security Engineer](https://hp.eightfold.ai/careers/job/44485225) | Hp | Spring, TX, US; Austin, TX, US (onsite) | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:32 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/goodsservices/jobs/8227798003) | Goodsservices | Mexico-Hybrid, US-Hybrid (hybrid) | 50 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 8:55 AM | [System Administrator Level III](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589167) | Daca5984 27Fe 4268 9245 25C20… | USA (remote) | 27 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:31 AM | [Network Engineer 3 (Commerce IT)](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32722) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
