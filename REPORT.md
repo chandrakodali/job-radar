@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Tue Dec 8, 2:07 AM CST from 15,823 company job boards and other sources.
+**210 jobs**, newest first. Updated Tue Dec 8, 2:22 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,695 matching jobs that job sites and feeds listed this week, 1,529 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (40)](#tuesday-dec-1-40)
 
@@ -255,7 +253,7 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 7:35 AM | [Senior Infrastructure Engineer](https://jobs.workable.com/view/ebrxQnzLqqET1MefTa7tYt/remote-senior-infrastructure-engineer-in-united-states-at-laravel) | Laravel | Remote, US (remote) | 52 | senior title, years not stated |
 | 7:00 AM | [Systems Administrator - End User Services & IT Planning - Akron First…](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105130) | FirstEnergy | Akron, OH, United States | 55 | 2+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (433)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (431)
 
 <details><summary>Show</summary>
 
@@ -641,8 +639,6 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 11:20 AM | [Cloud Developer Security Operations Engineer](https://job-boards.greenhouse.io/arcboatcompany/jobs/5497202008) | Arc | Torrance, CA | 45 | rules: 7+ yrs exp; needs: ITAR |
 | 11:18 AM | [Senior Cloud Operations Engineer](https://boards.greenhouse.io/neo4j/jobs/4733061006?gh_jid=4733061006) | Neo4J | Remote: West Coast US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 11:14 AM | [Junior Network Administrator](https://news.ycombinator.com/item?id=50717722) | Synteq | Austin, TX & Chicago, IL | 60 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
-| date only | [Mission Operations Systems Development Engineer, Optical Inter-Satell…](https://www.amazon.jobs/en/jobs/10613687/mission-operations-systems-development-engineer-optical-inter-satellite-link) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 65 | rules: needs: must be a U.S. citizen |
-| date only | [Senior Software Engineer, Cloud Platform](https://nvidia.eightfold.ai/careers/job/893398376489) | Nvidia | GB (remote) | 32 | rules: 8+ yrs exp; senior title; location unclear; asks for 8+ years … |
 | date only | [Network Engineer 3](https://apply.workable.com/tomorrow-hire/j/883C0052CF/) | Tomorrow Hire | Wise, Virginia, United States | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Systems Development Engineer, Keya](https://www.amazon.jobs/en/jobs/10617712/systems-development-engineer-keya) | Amazon Development Center U.S… | Jessup, Maryland, USA | 65 | rules: needs: security clearance |
 | date only | [EDA Infrastructure & License Management Engineer](https://globalfoundries.eightfold.ai/careers/job/563980771117017) | Globalfoundries | Austin, TX, US; Richardson, TX, US; Ess… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -661,6 +657,8 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | date only | [DevOps Engineer - Level 3 (AHT)](https://ngc.eightfold.ai/careers/job/1340072943037) | Ngc | Colorado Springs, CO, US (onsite) | 58 | rules: 3+ yrs exp; senior title; needs: security clearance |
 | date only | [Senior Software Engineer - DGX Cloud Production Engineering](https://nvidia.eightfold.ai/careers/job/893395177095) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Reliability Engineer](https://jobs.jobvite.com/hoodindustries/job/ojlaBfw9) | Hood Lumber | Bogalusa, Louisiana, United States | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
+| 10:37 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 
 </details>
 
