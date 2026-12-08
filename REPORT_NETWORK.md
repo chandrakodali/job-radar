@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 8, 4:41 PM CST from 15,868 company job boards and other sources.
+**46 jobs**, newest first. Updated Tue Dec 8, 5:28 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (7)](#tuesday-dec-8-7) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (4)](#tuesday-dec-1-4)
+Coverage check: of 956 matching jobs that job sites and feeds listed this week, 235 (24%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 8 (7)](#tuesday-dec-8-7) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (3)](#tuesday-dec-1-3)
 
 ## Tuesday, Dec 8 (7)
 
@@ -81,14 +83,13 @@ Jump to: [Tue 8 (7)](#tuesday-dec-8-7) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 | date only | [Senior Network Engineer — Enterprise, Retail & Store Connectivity](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000IQ&lang=en) | Bealls | US-FL-Bradenton | 55 | senior title, years not stated |
 | 10:46 AM | [Network Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917237394) | Mtsi Va | Colorado Springs, CO, US (onsite) | 55 | network work in the text |
 
-## Tuesday, Dec 1 (4)
+## Tuesday, Dec 1 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16838) | Kgs | Arlington, VA, US; Washington, DC, US | 60 | 3+ yrs exp |
 | 10:43 PM | [Network Engineer](https://jobs.workable.com/view/cMrXVJKuvzgWizSoabE2CX/remote-network-engineer-in-united-states-at-proarch) | ProArch | Remote, US (remote) | 62 |  |
 | 8:06 PM | [Cloud Network Engineer I](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003676) | GCI | Anchorage, AK, United States | 85 | entry-level title; 1+ yrs exp |
-| 4:47 PM | [Senior C#/.NET Engineer](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/92434) | Edmn Fa Us2 Oraclecloud Com | Jersey City, NJ, United States (remote) | 47 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
