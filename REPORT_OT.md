@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**10 jobs**, newest first. Updated Tue Dec 8, 10:20 AM CST from 15,868 company job boards and other sources.
+**7 jobs**, newest first. Updated Tue Dec 8, 12:30 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (3)](#tuesday-dec-1-3)
+Coverage check: of 1,730 matching jobs that job sites and feeds listed this week, 554 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
 
 ## Monday, Dec 7 (1)
 
@@ -27,14 +29,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 
 | date only | [SCADA Technician](https://apply.workable.com/terabase-energy/j/96DDAB193D/) | Terabase | United States (remote) | 62 |  |
 | 10:18 AM | [Appeals Specialist II - RN/PT/OT/SLP (Litigation Team)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172550) | Community Health Systems | United States | 55 | 3+ yrs exp |
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; OT network work in the text |
-
-## Tuesday, Dec 1 (3)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:17 AM | [SCADA and Controls Warranty Engineer](https://jobs.workable.com/view/suy1BzJy9JJEGqpBN1WNRo/remote-scada-and-controls-warranty-engineer-in-woodland-at-terabase-energy) | Terabase Energy | Woodland, California (remote) (remote) | 62 |  |
-| date only | [SCADA and Controls Warranty Engineer](https://apply.workable.com/terabase-energy/j/AC038CB75A/) | Terabase | Woodland, California, United States (remote) | 72 | 2+ yrs exp |
-| 10:21 AM | [NERC CIP Compliance Specialist](https://jobs.lever.co/camstex/315f5d63-ebe5-4ce2-8d06-0bd4552a3467) | CAMS | Houston, Texas (hybrid) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
 
