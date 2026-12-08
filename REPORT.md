@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**215 jobs**, newest first. Updated Mon Dec 7, 11:51 PM CST from 15,868 company job boards and other sources.
+**212 jobs**, newest first. Updated Tue Dec 8, 12:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-89 repeat listings (same company and title in another place or on another source) are merged into one row.
+95 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (45)](#tuesday-dec-1-45)
+Coverage check: of 3,634 matching jobs that job sites and feeds listed this week, 1,492 (41%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (42)](#tuesday-dec-1-42)
 
 ## Monday, Dec 7 (28)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:48 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342351) | Oracle | Nashville, TN, United States; United St… | 50 | senior title, years not stated; repost |
 | 11:37 PM (seen) | [SRE II Enterprise Tech Support (Virtualization & Networking)](https://jobs.jobvite.com/nutanix/job/obzYAfw2) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 5:33 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/creditgenie/0336e012-d51b-49a8-a1ee-d124fa4e3fdd) | Creditgenie | Plymouth Meeting, PA; Philadelphia, PA;… (onsite) | 70 |  |
 | 5:30 PM | [Cloudforce One REACT Analyst](https://boards.greenhouse.io/cloudflare/jobs/8448304?gh_jid=8448304) | Cloudflare | Hybrid (hybrid) | 70 | 3+ yrs exp; no future H-1B sponsorship; priority company |
@@ -36,7 +39,6 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 10:45 AM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000165801298-site-reliability-engineer) | NBCUniversal | New York, NEW YORK, United States (hybrid) | 65 | 3+ yrs exp |
 | 10:44 AM | [Procurement Operations Business Partner, Compute Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5503155008) | Anthropic | San Francisco, CA; Seattle, WA | 65 |  |
 | 10:28 AM | [Software Engineer, Infrastructure Security](https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d) | Notion | San Francisco, California; New York, Ne… (hybrid) | 70 |  |
-| 10:27 AM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/347191) | Oracle | Nashville, TN, United States; United St… | 55 | 4+ yrs exp; senior title; repost |
 | 8:54 AM | [IT Support & Cloud Operations Specialist (all genders)](https://bitmovin.com/careers/8974155002?gh_jid=8974155002) | Bitmovin | Klagenfurt am Wörthersee | 65 |  |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
 | 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
@@ -208,7 +210,7 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (45)
+## Tuesday, Dec 1 (42)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -254,9 +256,6 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 7:00 AM | [Systems Administrator - End User Services & IT Planning - Akron First…](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105130) | FirstEnergy | Akron, OH, United States | 55 | 2+ yrs exp; no future H-1B sponsorship |
 | 2:01 AM | [Cloud Infrastructure & Security Engineer](https://jobs.ashbyhq.com/worldengine/79d738c7-8e44-4a42-a461-221b1f2a0f7c) | WorldEngine AI | SF Bay Area (onsite) | 70 |  |
 | 2:00 AM | [Software Engineer, Robotics System and Fleet Reliability](https://jobs.ashbyhq.com/worldengine/e21a9397-606d-4800-94f9-56b983820a21) | WorldEngine AI | SF Bay Area (onsite) | 70 |  |
-| 12:07 AM (seen) | [Senior Security Specialist, Infrastructure - Global Security Organiza…](https://lifeattiktok.com/search/7711367074397309237) | TikTok | New York, New York, United States of Am… | 40 | senior title, years not stated |
-| 12:07 AM (seen) | [Site Reliability Engineer - Data Infrastructure](https://lifeattiktok.com/search/7706615931493239093) | TikTok | San Jose, California, United States of … | 50 |  |
-| 12:01 AM | [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer) | Upstart | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (433)
 
