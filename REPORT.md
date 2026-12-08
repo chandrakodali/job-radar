@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**214 jobs**, newest first. Updated Tue Dec 8, 7:52 AM CST from 15,868 company job boards and other sources.
+**214 jobs**, newest first. Updated Tue Dec 8, 8:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,876 matching jobs that job sites and feeds listed this week, 1,627 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (30)](#monday-dec-7-30) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (38)](#tuesday-dec-1-38)
 
@@ -262,7 +264,7 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (30)](#monday-dec-7-30) · [Sun
 | 10:10 AM | [DevOps Engineer OpenCloud & OnPrem Pr](https://softtek.eightfold.ai/careers/job/893398605815) | Softtek | MX; CO (hybrid) | 65 | location unclear |
 | 10:07 AM (seen) | [Cloud & Security Engineer](https://ats.rippling.com/careers-neuronetics/jobs/50452a07-b8a8-451c-be27-cafff691be62) | Careers Neuronetics | Malvern, PA (onsite) | 55 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (426)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (429)
 
 <details><summary>Show</summary>
 
@@ -271,6 +273,10 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (30)](#monday-dec-7-30) · [Sun
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/B93231610C/) | Raydar | Honolulu, Hawaii, United States | 65 | rules: needs: security clearance |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Senior Software Engineer, AI Storage Infrastructure](https://nvidia.eightfold.ai/careers/job/893399160432) | Nvidia | Santa Clara, CA, US; CA,US (remote) | 37 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 8:08 AM | [Site Reliability Engineer (IC3)](https://jobs.lever.co/jobgether/ec55da77-4705-468d-b6c9-4608e4e840db) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:00 AM | [Senior Network Reliability Engineer](https://fiber.google.com/careers/job/?gh_jid=6270147004) | Googlefiber | Remote (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 7:44 AM | [Senior Cloud and Systems Integration Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917330343) | Mtsi Va | Lorton, VA, US (onsite) | 50 | rules: 15+ yrs exp; senior title; needs: TS/SCI clearance |
+| 7:43 AM | [Senior Site Reliability Engineer](https://jobs.smartrecruiters.com/Nexthink/744000165983590-senior-site-reliability-engineer-) | Nexthink | Boston, MA, United States (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:59 AM | [Production Engineer](https://jobs.lever.co/erg/d2038a6a-b2d5-4c4a-97f2-27e4bf262dc3) | Eastern Research Group | Indian Head, MD (onsite) | 50 | rules: 4+ yrs exp; needs: security clearance |
 | 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States +1 more | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:06 AM | [Network Engineer](https://ericsson.eightfold.ai/careers/job/563121777679983) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -505,7 +511,6 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (30)](#monday-dec-7-30) · [Sun
 | 8:15 AM | [Sr. Microsoft O365 Cloud Engineer](https://jobs.lever.co/jobgether/5f670432-2e5f-492b-8cd3-a7ee64ab256b) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 8:12 AM | [Senior Cloud Automation Engineer](https://jobs.lever.co/jobgether/1f2a7b4c-2850-4827-a934-22edec78207d) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:58 AM | [Senior Infrastructure Engineer](https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009) | Nimble Robotics | San Francisco, CA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 6:43 AM | [Site Reliability Engineer - SWE](https://jobs.lever.co/jobgether/c8f36859-6431-44ba-9ba7-7f8f07e4bebd) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 27 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:06 AM | [Data Science Operations / MLOps Engineer](https://jobs.lever.co/jobgether/2c6d010c-8c06-47ab-8e84-d97685e37e6f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
@@ -665,9 +670,6 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (30)](#monday-dec-7-30) · [Sun
 | date only | [Systems Administrator](https://rsisecurity.applytojob.com/apply/jktif6sj4H/Systems-Administrator) | RSI Security | United States | 45 | rules: no future H-1B sponsorship; needs: ITAR |
 | date only | [Tech Ops Engineer I (AMZ1549793)](https://www.amazon.jobs/en/jobs/10618416/tech-ops-engineer-i-amz1549793) | Amazon Data Services, Inc. | Morrisville, Pennsylvania, USA | 40 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Platform Software Engineer – AI/ML & GPU Infrastructure](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028119EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Reliability Engineer, Senior](https://qualcomm.eightfold.ai/careers/job/446722454800) | Qualcomm | San Diego, CA, US (onsite) | 33 | rules: senior title, years not stated; adjacent title, little DevOps/… |
-| date only | [DevOps Engineer - Level 3 (AHT)](https://ngc.eightfold.ai/careers/job/1340072943037) | Ngc | Colorado Springs, CO, US (onsite) | 58 | rules: 3+ yrs exp; senior title; needs: security clearance |
-| date only | [Senior Software Engineer - DGX Cloud Production Engineering](https://nvidia.eightfold.ai/careers/job/893395177095) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
