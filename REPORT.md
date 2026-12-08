@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**222 jobs**, newest first. Updated Mon Dec 7, 6:37 PM CST from 15,823 company job boards and other sources.
+**222 jobs**, newest first. Updated Mon Dec 7, 6:51 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,447 matching jobs that job sites and feeds listed this week, 1,389 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (45)](#tuesday-dec-1-45) · [Mon 30 (7)](#monday-nov-30-7)
 
@@ -272,7 +270,7 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 7:19 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697884) | Entech Computer Services LLC | Fort Lauderdale, FL, United States | 55 | E-Verify |
 | 7:12 PM | [Senior Security Engineer, Application & Cloud](https://jobs.ashbyhq.com/radai/03ddc1ac-372e-4c63-aa3d-8c98068beda8) | Radai | San Francisco - Onsite; United States -… (hybrid) | 65 | 4+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (436)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (435)
 
 <details><summary>Show</summary>
 
