@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**213 jobs**, newest first. Updated Tue Dec 8, 4:07 PM CST from 15,823 company job boards and other sources.
+**212 jobs**, newest first. Updated Tue Dec 8, 4:20 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-102 repeat listings (same company and title in another place or on another source) are merged into one row.
+101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,097 matching jobs that job sites and feeds listed this week, 1,749 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (26)](#monday-dec-7-26) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (11)](#tuesday-dec-1-11)
+Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (26)](#monday-dec-7-26) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (10)](#tuesday-dec-1-10)
 
 ## Tuesday, Dec 8 (37)
 
@@ -247,7 +245,7 @@ Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (26)](#monday-dec-7-26) · [S
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (11)
+## Tuesday, Dec 1 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -261,9 +259,8 @@ Jump to: [Tue 8 (37)](#tuesday-dec-8-37) · [Mon 7 (26)](#monday-dec-7-26) · [S
 | 5:12 PM | [DevOps Engineer - Infrastructure](https://job-boards.greenhouse.io/kodiak/jobs/4529841009) | Kodiak Robotics | Mountain View, CA | 65 |  |
 | 5:03 PM | [DevSecOps Engineer, Mid](https://job-boards.greenhouse.io/ntconcepts/jobs/6276846004) | Ntconcepts | Chantilly, VA; Vienna, VA | 60 | 3+ yrs exp |
 | 4:22 PM | [Site Reliability Engineer II](https://microsoft.eightfold.ai/careers/job/1970393557051412) | Microsoft | Redmond, WA, US (onsite) | 75 | 2+ yrs exp |
-| 4:16 PM | [Software Engineers (SRE](https://news.ycombinator.com/item?id=50721824) | Radar Labs | Software Engineers (SRE, ML, backend, f… | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (424)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (422)
 
 <details><summary>Show</summary>
 
