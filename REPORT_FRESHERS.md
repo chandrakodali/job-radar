@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**380 jobs**, newest first. Updated Tue Dec 8, 6:28 AM CST from 15,823 company job boards and other sources.
+**380 jobs**, newest first. Updated Tue Dec 8, 6:45 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 240 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,333 matching jobs that job sites and feeds listed this week, 1,405 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (80)](#monday-dec-7-80) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (57)](#tuesday-dec-1-57)
 
@@ -430,7 +428,7 @@ Jump to: [Tue 8 (6)](#tuesday-dec-8-6) · [Mon 7 (80)](#monday-dec-7-80) · [Sun
 | 6:56 AM | [Revenue System Support Analyst](https://boards.greenhouse.io/tegnainc/jobs/5298902007?gh_jid=5298902007) | Tegnainc | Tysons, Virginia, United States | 75 | 1+ yrs exp |
 | 6:54 AM | [Trainee Software Development – AI & Automation (d/m/w)](https://listan-gmbh.jobs.personio.com/job/2916197) | Listan Gmbh Jobs Personio Com | Glinde; Hybrid (hybrid) | 75 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1691)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1688)
 
 <details><summary>Show</summary>
 
