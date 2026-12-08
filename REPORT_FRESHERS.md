@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**379 jobs**, newest first. Updated Tue Dec 8, 1:44 AM CST from 15,868 company job boards and other sources.
+**379 jobs**, newest first. Updated Tue Dec 8, 2:26 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 242 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,222 matching jobs that job sites and feeds listed this week, 1,359 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (59)](#tuesday-dec-1-59)
 
@@ -427,7 +429,7 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 6:26 AM | [Junior Software Developer - AI & Automation (d/m/w)](https://listan-gmbh.jobs.personio.com/job/2916162) | Listan Gmbh Jobs Personio Com | Glinde; Hybrid (hybrid) | 75 | entry-level title; location unclear |
 | 5:13 AM | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148536-help-desk-associate-bureau-of-early-intervention) | Cityofnewyork | Long Island City, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1691)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1695)
 
 <details><summary>Show</summary>
 
@@ -440,6 +442,10 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | date only | [Applications Engineer](https://careers.acuityinc.com/job/Applications-Engineer/1456657800/) | Acuity |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Hardware Solutions Engineer](https://safetrust.bamboohr.com/careers/101) | Safetrust | Winter Park, Florida, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
+| 2:14 AM | [Founding Solutions Consultant](https://jobs.lever.co/jobgether/754eb181-7927-490c-bd16-7c570fa7fcac) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 2:11 AM | [IT Analyst - Workday Payroll](https://jobs.lever.co/jobgether/58ed61e3-4e43-4bba-a3e6-0f6c6eb5f6a2) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 2:07 AM | [Security Technology Consultant](https://job-boards.greenhouse.io/anthropic/jobs/5501601008) | Anthropic | Remote-Friendly (Travel Required), Unit… (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 1:45 AM | [Technical Account Specialist](https://jobs.lever.co/jobgether/7f29d48b-cdd6-406d-90df-136a611b350a) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:27 AM | [Security Operations Engineer](https://jobs.ashbyhq.com/trust-wallet/88fa5fae-9333-49b1-93b5-a18a440bef4d) | Trust Wallet | Remote - Global (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 1:16 AM | [Business Systems Analyst](https://jobs.lever.co/jobgether/e32a6d38-16e6-41fe-9709-0599ff619d33) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:08 AM | [AI/ML Ops Engineer](https://jobs.lever.co/jobgether/b914dcad-9027-454c-80ae-d80b1f155319) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -829,9 +835,5 @@ Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (79)](#monday-dec-7-79) · [Sun
 | 8:15 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711967) | DWYER INSTRUMENTS, LLC | Westerville, OH, United States | 43 | rules: 10+ yrs exp; E-Verify; needs: ITAR |
 | 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 60 | rules: 4+ yrs exp; needs: Security Clearance |
 | 7:52 PM | [Global Security Operations Center Operator](https://boards.greenhouse.io/vast/jobs/4734192006?gh_jid=4734192006) | VAST | Long Beach, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 7:11 PM | [Logistics MCS (Material Control System) Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265167-logistics-mcs-material-control-system-engineer-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 7:08 PM | [SAP SD Consultant / PM (Korean Bilingual Required)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265496-sap-sd-consultant-pm-korean-bilingual-required-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 7:05 PM | [Information Security Specialist / IT Security Administrator(Korean Bi…](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265316-information-security-specialist-it-security-administrator-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:37 PM | [Mobile Building Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711919) | Bevara Building Services | Milwaukee, WI, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
