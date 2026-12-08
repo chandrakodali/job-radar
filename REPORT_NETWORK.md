@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 8, 7:59 AM CST from 15,823 company job boards and other sources.
+**46 jobs**, newest first. Updated Tue Dec 8, 8:21 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 920 matching jobs that job sites and feeds listed this week, 221 (24%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10)
+Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (9)](#tuesday-dec-1-9)
 
 ## Tuesday, Dec 8 (1)
 
@@ -77,7 +75,7 @@ Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 | date only | [Senior Network Engineer — Enterprise, Retail & Store Connectivity](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000IQ&lang=en) | Bealls | US-FL-Bradenton | 55 | senior title, years not stated |
 | 10:46 AM | [Network Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917237394) | Mtsi Va | Colorado Springs, CO, US (onsite) | 55 | network work in the text |
 
-## Tuesday, Dec 1 (10)
+## Tuesday, Dec 1 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -90,7 +88,6 @@ Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 | date only | [Network Security Administrator](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5012) | UCSF | San Francisco, CA, United States | 45 | 3+ yrs exp; network work in the text |
 | 10:31 AM (seen) | [Network Administrator](https://jobs.jobvite.com/pilgrims/job/oMpUAfwp) | Pilgrims | Carrollton, Georgia | 45 | 3+ yrs exp |
 | 9:38 AM | [Associate Systems Engineer](https://job-boards.greenhouse.io/customcomputerspecialists/jobs/4515011009) | Custom Computer Specialists | Willmington, Delaware | 60 | entry-level title; network work in the text |
-| 8:11 AM | [Level 1 NOC Engineer- Rotating Shift](https://jobs.lever.co/wachter/7d6fb787-dcff-48ac-92c9-f6fee216432d) | Wachter | MT Laurel, NJ (onsite) | 90 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
