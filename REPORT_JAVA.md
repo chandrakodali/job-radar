@@ -1,17 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Tue Dec 8, 8:08 AM CST from 15,868 company job boards.
+**69 jobs**, newest first. Updated Tue Dec 8, 8:54 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-67 repeat listings (same company and title in another place or on another source) are merged into one row.
+68 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (12)](#tuesday-dec-1-12)
+Coverage check: of 5,719 matching jobs that job sites and feeds listed this week, 2,567 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 8 (2)
+Jump to: [Tue 8 (4)](#tuesday-dec-8-4) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (10)](#tuesday-dec-1-10)
+
+## Tuesday, Dec 8 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Engineer](https://apply.workable.com/pavago/j/4BCDA6E3D9/) | Pavago | United States (remote) | 47 | requires Java |
+| 8:00 AM | [Software Engineer II](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26675) | Pearson | Bloomington, MN, United States (remote) | 37 | 3+ yrs exp; requires Java |
 | 7:29 AM | [SR Software Engineer - Data](https://mercadolibre.eightfold.ai/careers/job/45034256) | Mercadolibre | BR (onsite) | 40 | senior title, years not stated; location unclear; requires Java |
 | 7:01 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84749) | BNY | Jersey City, NJ, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 
@@ -100,7 +104,7 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (15)](#monday-dec-7-15) · [Sun
 | date only | [Sr. Java Full Stack Developer](https://hdjassociates.zohorecruit.com/jobs/Careers/387481000007684155/Sr-Java-Full-Stack-Developer) | Hdjassociates | Pittsburgh, Pennsylvania, United States | 43 | senior title, years not stated |
 | 9:18 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/kayak/fd8e3038-dde9-40ed-9dba-6b3b49ecb7d3) | KAYAK | Concord Office (hybrid) | 45 | senior title, years not stated; requires Java |
 
-## Tuesday, Dec 1 (12)
+## Tuesday, Dec 1 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -114,8 +118,6 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (15)](#monday-dec-7-15) · [Sun
 | 10:34 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352220) | Oracle | Seattle, WA, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 9:32 AM | [Senior Software Engineer, Platform](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351318) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 9:31 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351320) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
-| 8:44 AM | [Java Full Stack Engineer - Professional](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/705364) | HEXAWARE | United States | 65 | repost |
-| 8:25 AM | [Senior Software Engineer - Kubernetes](https://microsoft.eightfold.ai/careers/job/1970393556961670) | Microsoft | Redmond, WA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (103)
 
