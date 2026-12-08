@@ -1,14 +1,16 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Mon Dec 7, 11:25 PM CST from 15,868 company job boards.
+**72 jobs**, newest first. Updated Tue Dec 8, 12:28 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 63 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (17)](#tuesday-dec-1-17)
+Coverage check: of 5,368 matching jobs that job sites and feeds listed this week, 2,382 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 7 (14)
+Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (17)](#tuesday-dec-1-17)
+
+## Monday, Dec 7 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -25,6 +27,7 @@ Jump to: [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 
 | date only | [Associate, Software Engineer](https://morganstanley.eightfold.ai/careers/job/549798011139) | Morganstanley | Alpharetta, GA, US (onsite) | 75 | entry-level title; 1+ yrs exp; requires Java |
 | date only | [Software Engineer](https://paypal.eightfold.ai/careers/job/274923558917) | PayPal | New York, NY, US; Austin, TX, US (onsite) | 65 | 2+ yrs exp; requires Java |
 | date only | [Sr Software Engineer](https://paypal.eightfold.ai/careers/job/274923559068) | PayPal | San Jose, CA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
+| date only | [Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032445EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 33 | 3+ yrs exp; requires Java |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 45 | 3+ yrs exp; senior title; requires Java |
 
 ## Sunday, Dec 6 (3)
@@ -132,6 +135,7 @@ Jump to: [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 
 | 12:10 PM | [Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000165815629-full-stack-java-engineer) | Miratech1 | US, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Security Data Platform Engineer](https://citi.eightfold.ai/careers/job/859039172651) | Citi | Mississauga, ON, CA +1 more (hybrid) | 35 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | date only | [Sr Software Engineer](https://paypal.eightfold.ai/careers/job/274923558952) | PayPal | Austin, TX, US; New York, NY, US (onsite) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
+| date only | [Senior Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032696EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 18 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 10:46 AM | [Senior Software Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26090) | Pearson | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 10:42 AM | [Full Stack Software Developer (Job 1540)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5307059007) | Dlhcorporation | Fort Detrick, Maryland | 30 | rules: 5+ yrs exp; requires Java; needs: Secret Clearance |
 | 8:49 AM | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full…](https://jobs.smartrecruiters.com/SyncreonConsulting/744000165771526-java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
@@ -223,7 +227,6 @@ Jump to: [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 
 | 8:17 AM | [Junior Software Engineer](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) | Sparksoft | Columbia, Maryland - Hybrid (hybrid) | 45 | rules: entry-level title; 5+ yrs exp; requires Java; needs: Public Tr… |
 | 2:06 AM | [Senior Backend Engineer - Data](https://placer.ai/company/we-are-hiring/?gh_jid=8220702003) | Placerlabs | Ramat Gan, | 25 | rules: 5+ yrs exp; senior title; location unclear; requires Java; ask… |
 | 12:00 AM | [Senior JAVA Voice Engineer (CX Platform) - Remote (New York)](https://jobs.lever.co/jobgether/b00221f9-cefa-43fb-ab45-4628e449dac3) | Jobgether | New York, NY (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 11:00 PM | [Senior Software Engineer, CCV Development](https://careers-cotiviti.icims.com/jobs/24117/senior-software-engineer%2c-ccv-development/job) | Cotiviti | South Jordan, UT, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/24876/senior-software-engineer/job) | Cotiviti | South Jordan, UT, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
 
