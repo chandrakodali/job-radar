@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**384 jobs**, newest first. Updated Tue Dec 8, 9:51 AM CST from 15,823 company job boards and other sources.
+**379 jobs**, newest first. Updated Tue Dec 8, 10:10 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-240 repeat listings (same company and title in another place or on another source) are merged into one row.
+233 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,392 matching jobs that job sites and feeds listed this week, 1,428 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (80)](#monday-dec-7-80) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (47)](#tuesday-dec-1-47)
+Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (80)](#monday-dec-7-80) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (70)](#wednesday-dec-2-70) · [Tue 1 (42)](#tuesday-dec-1-42)
 
 ## Tuesday, Dec 8 (21)
 
@@ -372,7 +370,7 @@ Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (80)](#monday-dec-7-80) · [S
 | 9:23 AM (seen) | [Data Acquisition Associate Imaging - Contract - 26430](https://jobs.jobvite.com/drillinginfo/job/oKj0Afwn) | Drillinginfo |  | 70 | entry-level title; 0-2 yrs exp |
 | 9:07 AM | [Quality Assurance Engineer](https://job-boards.greenhouse.io/racapitalmanagementllc/jobs/5496886008) | RA Capital Management | Boston, MA | 70 | 1+ yrs exp; no future H-1B sponsorship |
 | 8:46 AM | [Application Engineer Analytical Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000164811120-application-engineer-analytical-instrumentation) | Anton Paar | Ashland, VA, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 6:27 AM | [Visual Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829013) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States +1 more | 75 | entry-level title |
+| 6:27 AM | [Visual Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829013) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 5:33 AM | [Quality Assurance Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180316-quality-assurance-specialist) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 3:26 AM | [Vendor Stock Support Associate, Galleria at Houston - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829122) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Westland](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829108) | Macy's | Hialeah, FL, United States | 75 | entry-level title; repost |
@@ -382,7 +380,7 @@ Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (80)](#monday-dec-7-80) · [S
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
 | 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
-## Tuesday, Dec 1 (47)
+## Tuesday, Dec 1 (42)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -428,11 +426,6 @@ Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (80)](#monday-dec-7-80) · [S
 | 10:49 AM | [QGenda Technical Engineer - New Grad](https://job-boards.greenhouse.io/hearst/jobs/4517400009) | Hearst | Atlanta, GA, United States | 75 | entry-level title |
 | 10:27 AM | [Technology Technician - Woodland Elementary School](https://enmv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1015024) | Enmv Fa Us2 Oraclecloud Com | CO, United States | 75 | 1+ yrs exp |
 | 10:27 AM | [IT Operations Specialist](https://jobs.ashbyhq.com/contoro/08be7696-95e6-4b53-b459-7964d6102e28) | Contoro | Austin, TX (onsite) | 80 | 1+ yrs exp |
-| 10:10 AM | [Support Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345427) | Oracle | Kansas City, MO, United States; Orlando… | 75 | entry-level title |
-| 10:02 AM | [Administrative Support Team Associate, Herald Square - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828775) | Macy's | New York, NY, United States | 85 | entry-level title; 1+ yrs exp; repost |
-| 10:02 AM | [Seasonal Fulfillment and Receiving Support Associate, Parks at Arling…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_828745) | Macy's | Arlington, TX, United States | 75 | entry-level title |
-| 10:02 AM | [Seasonal Lease Support Associate - Saint Laurent, Part Time - 59th St…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828788) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
-| 10:02 AM | [Seasonal Support Stock Associate - Maje, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_828789) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1693)
 
