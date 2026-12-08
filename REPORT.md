@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**214 jobs**, newest first. Updated Tue Dec 8, 12:37 PM CST from 15,823 company job boards and other sources.
+**214 jobs**, newest first. Updated Tue Dec 8, 12:50 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 100 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,994 matching jobs that job sites and feeds listed this week, 1,688 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (25)](#tuesday-dec-8-25) · [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (21)](#tuesday-dec-1-21)
 
@@ -264,7 +262,7 @@ Jump to: [Tue 8 (25)](#tuesday-dec-8-25) · [Mon 7 (28)](#monday-dec-7-28) · [S
 | 12:57 PM | [Senior Infrastructure SRE](https://jobs.apple.com/en-us/details/200696244/senior-infrastructure-sre) | Apple | United States of America | 55 | senior title, years not stated |
 | 12:57 PM | [Database Systems SRE, ASE Coordination SRE](https://jobs.apple.com/en-us/details/200697078/database-systems-sre-ase-coordination-sre) | Apple | United States of America | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (420)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (418)
 
 <details><summary>Show</summary>
 
