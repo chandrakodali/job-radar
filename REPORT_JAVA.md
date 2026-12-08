@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Tue Dec 8, 1:56 PM CST from 15,823 company job boards.
+**73 jobs**, newest first. Updated Tue Dec 8, 2:13 PM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 57 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,877 matching jobs that job sites and feeds listed this week, 2,672 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (15)](#tuesday-dec-8-15) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (14)](#thursday-dec-3-14) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (5)](#tuesday-dec-1-5)
 
@@ -123,7 +121,7 @@ Jump to: [Tue 8 (15)](#tuesday-dec-8-15) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | 3:58 PM | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | IMC Trading | Chicago, United States | 50 | requires Java |
 | 3:02 PM | [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; senior title; E-Verify; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (103)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
@@ -223,11 +221,6 @@ Jump to: [Tue 8 (15)](#tuesday-dec-8-15) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | 3:08 PM | [Software Engineer](https://ford.eightfold.ai/careers/job/563568454302499) | Ford | Dearborn, MI, US (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 2:00 PM | [Senior Software Engineer](https://ford.eightfold.ai/careers/job/563568454302358) | Ford | Dearborn, MI, US (onsite) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 2:00 PM | [Senior Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75126) | Ford Motor Company | Dearborn, MI, United States (onsite) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 1:54 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/goldenpetbrands/jobs/4758370005) | Golden Pet Brands | Hybrid (El Segundo, CA and/or Burbank, … (hybrid) | 35 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
-| 1:48 PM | [Software Engineer III](https://ecwr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/work4estes/job/17613) | Ecwr Fa Us2 Oraclecloud Com | Richmond, VA, United States (onsite) | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
-| 1:27 PM | [Full Stack Software Engineer](https://job-boards.greenhouse.io/grvty/jobs/4529363009) | GRVTY | Herndon, Virginia, United States | 60 | rules: 2+ yrs exp; requires Java; needs: TS/SCI clearance |
-| 1:15 PM | [Senior Software Engineer (Java) - Credit Card Payments](https://job-boards.greenhouse.io/adyen/jobs/8430913) | Adyen | Chicago | 40 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
-| 1:11 PM | [DevSecOps/Software Development Engineer](https://job-boards.greenhouse.io/grvty/jobs/4529295009) | GRVTY | Herndon, Virginia, United States | 45 | rules: 3+ yrs exp; requires Java; needs: TS/SCI clearance |
 | date only | [Senior Software Engineer - 2026](https://apply.workable.com/enfos-inc/j/77DF64C44E/) | ENFOS | Durham, North Carolina, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Software Engineer (2026-0265)](https://acclaimtechnicalservices.applytojob.com/apply/rFiru7RQDF/Software-Engineer-20260265) | Acclaim Technical Services | Chantilly, VA | 50 | rules: requires Java; needs: security clearance |
 | date only | [Associate Software Engineer](https://ngc.eightfold.ai/careers/job/1340075652828) | Ngc | Hollywood, MD, US (onsite) | 68 | rules: entry-level title; 1+ yrs exp; requires Java; needs: Secret Cl… |
