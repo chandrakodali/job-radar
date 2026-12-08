@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 8, 2:08 AM CST from 15,868 company job boards and other sources.
+**47 jobs**, newest first. Updated Tue Dec 8, 2:51 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 887 matching jobs that job sites and feeds listed this week, 213 (24%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (7)](#monday-dec-7-7) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (10)](#tuesday-dec-1-10)
 
@@ -181,7 +183,7 @@ Jump to: [Mon 7 (7)](#monday-dec-7-7) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 
 | 11:38 AM | [NOC Analyst Tier I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2d1195d-4e18-4381-90b5-d30d98e6e78e&ccId=19000101_000001&jobId=9201605099773_143&lang=en_US) | D2D1195D 4E18 4381 90B5 D30D9… | Strongsville, OH | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | 11:32 AM | [NOC Analyst Tier II](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2d1195d-4e18-4381-90b5-d30d98e6e78e&ccId=19000101_000001&jobId=9201605099725_101&lang=en_US) | D2D1195D 4E18 4381 90B5 D30D9… | Strongsville, OH | 70 | rules: 2+ yrs exp; needs: Security Clearance |
 | 11:23 AM | [Senior Cloud Network and Security Engineer](https://jobs.smartrecruiters.com/AIRCommunities/744000164618649-senior-cloud-network-and-security-engineer-) | AIRCommunities | Denver, CO, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
-| date only | [Network Engineer 3](https://apply.workable.com/tomorrow-hire/j/883C0052CF/) | Tomorrow Hire | Wise, Virginia, United States +1 more | 40 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
+| date only | [Network Engineer 3](https://apply.workable.com/tomorrow-hire/j/883C0052CF/) | Tomorrow Hire | Wise, Virginia, United States | 40 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Network L3 Engineer](https://careers.capgemini.com/job/Irving%2C-TX-Network-L3-Engineer-TX-75014/1462323233/) | Capgemini | Irving, TX, United States | 30 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
 | date only | [Network Engineer II](https://apply.workable.com/thorlabs/j/2B97CAD42B/) | Thorlabs | Newton, New Jersey, United States | 40 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
