@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**72 jobs**, newest first. Updated Mon Dec 7, 9:07 PM CST from 15,868 company job boards.
+**72 jobs**, newest first. Updated Mon Dec 7, 9:51 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 59 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,321 matching jobs that job sites and feeds listed this week, 2,350 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (17)](#tuesday-dec-1-17) · [Mon 30 (2)](#monday-nov-30-2)
 
@@ -120,12 +122,13 @@ Jump to: [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 
 | 11:00 PM | [Associate Software Engineer](https://careers-powerschool.icims.com/jobs/53182/associate-software-engineer---ic1-%28sofeng---software-engineering%29/job) | PowerSchool Group | Plano, TX, United States | 70 | entry-level title; 1+ yrs exp; requires Java |
 | 10:10 PM | [Software Engineer III](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26800) | Pearson | Durham, NC, United States (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (105)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (106)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:28 PM | [Sr Software Engineer, Core Services](https://boards.greenhouse.io/blacksky/jobs/8930128002?gh_jid=8930128002) | BlackSky | Seattle, WA; Remote, USA (remote) | 27 | rules: 6+ yrs exp; senior title; requires Java; needs: must be a U.S.… |
 | 7:11 PM | [JAVA Developer](https://jobs.lever.co/jobgether/772201d5-cc9b-4567-947e-b5026144fc28) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 6:46 PM | [Senior Full Stack Developer - IRS](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc97b1f5-9462-4451-8243-1b9f1aca2466&ccId=19000101_000001&jobId=9202040138274_1&lang=en_US) | Dc97B1F5 9462 4451 8243 1B9F1… | RMTUS, US | 30 | rules: 8+ yrs exp; senior title; requires Java; needs: Clearance Requ… |
 | 5:43 PM | [Custom Application Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4734614006?gh_jid=4734614006) | Accenture | Herndon, VA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
