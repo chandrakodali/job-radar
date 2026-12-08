@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**213 jobs**, newest first. Updated Tue Dec 8, 6:21 AM CST from 15,868 company job boards and other sources.
+**213 jobs**, newest first. Updated Tue Dec 8, 6:37 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,817 matching jobs that job sites and feeds listed this week, 1,590 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (29)](#monday-dec-7-29) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (40)](#tuesday-dec-1-40)
 
@@ -261,7 +263,7 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (29)](#monday-dec-7-29) · [Sun
 | 7:35 AM | [Senior Infrastructure Engineer](https://jobs.workable.com/view/ebrxQnzLqqET1MefTa7tYt/remote-senior-infrastructure-engineer-in-united-states-at-laravel) | Laravel | Remote, US (remote) | 52 | senior title, years not stated |
 | 7:00 AM | [Systems Administrator - End User Services & IT Planning - Akron First…](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105130) | FirstEnergy | Akron, OH, United States | 55 | 2+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (426)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (427)
 
 <details><summary>Show</summary>
 
@@ -270,6 +272,7 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (29)](#monday-dec-7-29) · [Sun
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/B93231610C/) | Raydar | Honolulu, Hawaii, United States | 65 | rules: needs: security clearance |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Senior Software Engineer, AI Storage Infrastructure](https://nvidia.eightfold.ai/careers/job/893399160432) | Nvidia | Santa Clara, CA, US; CA,US (remote) | 37 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 6:06 AM | [Network Engineer](https://ericsson.eightfold.ai/careers/job/563121777679983) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:56 AM | [Identity Management Systems Administrator, Tier II](https://jobs.lever.co/jobgether/b9124b2b-02ac-4cca-8ebc-44d2261c4fd8) | Jobgether | US (remote) | 37 | rules: 3+ yrs exp; needs: security clearance |
 | 1:08 AM | [AI/ML Ops Engineer](https://jobs.lever.co/jobgether/b914dcad-9027-454c-80ae-d80b1f155319) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:45 PM | [Sr. Site Reliability Engineer](https://jobs.lever.co/jobgether/fbf31ac6-f959-4ea2-af29-53ec56009260) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -666,7 +669,6 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (29)](#monday-dec-7-29) · [Sun
 | date only | [DevOps Engineer - Level 3 (AHT)](https://ngc.eightfold.ai/careers/job/1340072943037) | Ngc | Colorado Springs, CO, US (onsite) | 58 | rules: 3+ yrs exp; senior title; needs: security clearance |
 | date only | [Senior Software Engineer - DGX Cloud Production Engineering](https://nvidia.eightfold.ai/careers/job/893395177095) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Reliability Engineer](https://jobs.jobvite.com/hoodindustries/job/ojlaBfw9) | Hood Lumber | Bogalusa, Louisiana, United States | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 
 </details>
 
