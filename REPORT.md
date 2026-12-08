@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**212 jobs**, newest first. Updated Tue Dec 8, 12:50 AM CST from 15,868 company job boards and other sources.
+**212 jobs**, newest first. Updated Tue Dec 8, 1:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,652 matching jobs that job sites and feeds listed this week, 1,504 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (42)](#tuesday-dec-1-42)
 
@@ -255,7 +257,7 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | 2:01 AM | [Cloud Infrastructure & Security Engineer](https://jobs.ashbyhq.com/worldengine/79d738c7-8e44-4a42-a461-221b1f2a0f7c) | WorldEngine AI | SF Bay Area (onsite) | 70 |  |
 | 2:00 AM | [Software Engineer, Robotics System and Fleet Reliability](https://jobs.ashbyhq.com/worldengine/e21a9397-606d-4800-94f9-56b983820a21) | WorldEngine AI | SF Bay Area (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (433)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (434)
 
 <details><summary>Show</summary>
 
@@ -263,6 +265,7 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 |---|---|---|---|---:|---|
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/B93231610C/) | Raydar | Honolulu, Hawaii, United States | 65 | rules: needs: security clearance |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
+| 1:08 AM | [AI/ML Ops Engineer](https://jobs.lever.co/jobgether/b914dcad-9027-454c-80ae-d80b1f155319) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:45 PM | [Sr. Site Reliability Engineer](https://jobs.lever.co/jobgether/fbf31ac6-f959-4ea2-af29-53ec56009260) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:34 PM | [Senior IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706532) | Trak Tecom Corporation | Tampa, FL, United States | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 6:31 PM | [Senior Application Security Engineer - Mid-Atlantic region (Remote in…](https://boards.greenhouse.io/guidepointsecurity/jobs/6282593004?gh_jid=6282593004) | GuidePoint Security | Remote (remote) | 37 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
@@ -660,7 +663,6 @@ Jump to: [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sa
 | date only | [DevOps Engineer - Level 3 (AHT)](https://ngc.eightfold.ai/careers/job/1340072943037) | Ngc | Colorado Springs, CO, US (onsite) | 58 | rules: 3+ yrs exp; senior title; needs: security clearance |
 | date only | [Senior Software Engineer - DGX Cloud Production Engineering](https://nvidia.eightfold.ai/careers/job/893395177095) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Reliability Engineer](https://jobs.jobvite.com/hoodindustries/job/ojlaBfw9) | Hood Lumber | Bogalusa, Louisiana, United States | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 
 </details>
 
