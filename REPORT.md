@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**217 jobs**, newest first. Updated Tue Dec 8, 1:07 PM CST from 15,823 company job boards and other sources.
+**216 jobs**, newest first. Updated Tue Dec 8, 1:20 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,013 matching jobs that job sites and feeds listed this week, 1,700 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (30)](#tuesday-dec-8-30) · [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (19)](#tuesday-dec-1-19)
+Jump to: [Tue 8 (30)](#tuesday-dec-8-30) · [Mon 7 (28)](#monday-dec-7-28) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (18)](#tuesday-dec-1-18)
 
 ## Tuesday, Dec 8 (30)
 
@@ -243,7 +241,7 @@ Jump to: [Tue 8 (30)](#tuesday-dec-8-30) · [Mon 7 (28)](#monday-dec-7-28) · [S
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (19)
+## Tuesday, Dec 1 (18)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -265,7 +263,6 @@ Jump to: [Tue 8 (30)](#tuesday-dec-8-30) · [Mon 7 (28)](#monday-dec-7-28) · [S
 | 3:00 PM | [Senior Security & Infrastructure Engineer](https://jobs.workable.com/view/nJVVn6aZBso2HtZV3m9Eb5/hybrid-senior-security-%26-infrastructure-engineer-in-new-york-at-curbwaste) | CurbWaste | New York, New York (hybrid) | 60 | senior title, years not stated |
 | 2:48 PM | [HPC Platform Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75134) | Ford Motor Company | Dearborn, MI, United States (remote) | 57 | 3+ yrs exp |
 | 2:48 PM | [HPC Platform Engineer](https://ford.eightfold.ai/careers/job/563568454302491) | Ford | Dearborn, MI, US (onsite) | 65 | 3+ yrs exp |
-| 1:07 PM | [Sr. DevOps Engineer](https://jobs.gem.com/groq/am9icG9zdDqpuchNP7nU1syBg7Oav2m_) | Groq | San Francisco Bay Area; New York City A… (onsite) | 60 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (419)
 
