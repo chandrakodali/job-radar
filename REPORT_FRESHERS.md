@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**383 jobs**, newest first. Updated Mon Dec 7, 11:53 PM CST from 15,868 company job boards and other sources.
+**384 jobs**, newest first. Updated Tue Dec 8, 12:24 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 242 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (78)](#monday-dec-7-78) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65)
+Coverage check: of 4,212 matching jobs that job sites and feeds listed this week, 1,357 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (67)](#friday-dec-4-67) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (71)](#wednesday-dec-2-71) · [Tue 1 (65)](#tuesday-dec-1-65)
 
 ## Tuesday, Dec 8 (3)
 
@@ -16,10 +18,11 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (78)](#monday-dec-7-78) · [Sun
 | date only | [System Development Engineer, Robotics Delivery & Packaging Innovation…](https://www.amazon.jobs/en/jobs/10622795/system-development-engineer-robotics-delivery-packaging-innovation-rdpi-rdpi-hardware-solutions) | Amazon.com Services LLC | Westborough, Massachusetts, USA | 75 | 1+ yrs exp |
 | date only | [Associate AI Engineer](https://www.careers.zurich.com/job/Singapore-Associate-AI-Engineer/1379497757/) | Zurich Insurance |  | 80 | entry-level title; 1+ yrs exp; location unclear |
 
-## Monday, Dec 7 (78)
+## Monday, Dec 7 (79)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:59 PM | [Machine Learning Engineer I - Semantics, AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305884) | Uber | Sunnyvale, CA, United States | 75 | entry-level title |
 | 8:24 PM | [ISG Software Engineer 1](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) | Dell Technologies | Hopkinton, MA, United States (onsite) | 80 | entry-level title |
 | 8:06 PM | [IT Helpdesk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716001) | COGENT BANK | Lake Mary, FL, United States | 75 | 1+ yrs exp |
 | 5:57 PM | [Game Developer](https://jobs.ashbyhq.com/machinacognita/731cc93c-855f-4063-8aaa-ac25d3a0d12d) | Machina Cognita Technologies | Carlsbad (onsite) | 80 | 1+ yrs exp |
@@ -431,18 +434,21 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (78)](#monday-dec-7-78) · [Sun
 | 12:27 AM (seen) | [iOS Software Engineer, Monetization Client - Ads Core Technology, Dem…](https://lifeattiktok.com/search/7484327938503182600) | TikTok | San Jose, California, United States of … | 70 | 1+ yrs exp; entry level (from the text) |
 | 12:25 AM | [Credentialing Admin Support Associate - FlexStaff](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/205346) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1694)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1696)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Robotics Field Hardware Support Engineer, Robotics Technical Services…](https://www.amazon.jobs/en/jobs/10622790/robotics-field-hardware-support-engineer-robotics-technical-services-rts) | Amazon.com Services LLC | Salinas, California, USA | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [IT Apex Cupid Analyst](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12462) | UCSF | San Francisco, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, FinTech Ledger Technology](https://www.amazon.jobs/en/jobs/10622826/software-development-engineer-fintech-ledger-technology) | Amazon.com Services LLC | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Applications Engineer](https://careers.acuityinc.com/job/Applications-Engineer/1456657800/) | Acuity |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Hardware Solutions Engineer](https://safetrust.bamboohr.com/careers/101) | Safetrust | Winter Park, Florida, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
+| 12:13 AM | [Oracle Developer](https://jobs.lever.co/jobgether/8c80fe9d-453a-4e93-b5bc-f6761ce5fb0f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Must be a United States citizen |
+| 12:09 AM | [AI Governance & Compliance Specialist (Core 5–9 years)](https://jobs.lever.co/jobgether/1a59d683-bd23-4464-a3ed-cd0c6900b85c) | Jobgether | US (remote) | 42 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | 11:00 PM | [Data Scientist - Materials R&D - Remote-Travel](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7630) | Ipg | Marysville, MI, US | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 11:00 PM | [Software Engineer, Quality Assurance](https://careers-cotiviti.icims.com/jobs/25602/software-engineer%2c-quality-assurance/job) | Cotiviti | South Jordan, UT, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:57 PM | [Data Analyst](https://jobs.lever.co/jobgether/df0bc076-1c73-404b-96d7-ea7567ec6f4f) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -834,8 +840,5 @@ Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (78)](#monday-dec-7-78) · [Sun
 | 6:24 PM (seen) | [Security Engineer](https://app.dover.com/apply/attention/8453afc3-e296-467a-b5a1-f46f411335ea) | Attention | New York City, NY (onsite) | 65 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:13 PM | [Mission Integration Analyst (C-sUAS)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711791) | Sherpa 6 | Alexandria, VA, United States | 45 | rules: 8+ yrs exp; needs: Security Clearance |
-| 6:11 PM | [Java Application Support Engineer – VPC Operations(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264586-java-application-support-engineer-vpc-operations-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 45 | rules: 5+ yrs exp; needs: Must be a U.S. citizen |
-| 6:09 PM | [Full Stack Software Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711779) | Sherpa 6 | SPRINGFIELD, VA, United States | 45 | rules: 6+ yrs exp; needs: Security Clearance |
-| 5:59 PM | [Medical Plans And Programmes Support Specialist](https://spektrum-group.com/jobs?gh_jid=5057670101) | Spektrum | Norfolk, Virginia | 45 | rules: 10+ yrs exp; needs: Security Clearance |
 
 </details>
