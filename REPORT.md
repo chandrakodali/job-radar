@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Tue Dec 8, 11:37 AM CST from 15,823 company job boards and other sources.
+**209 jobs**, newest first. Updated Tue Dec 8, 11:50 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,976 matching jobs that job sites and feeds listed this week, 1,676 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (14)](#tuesday-dec-8-14) · [Mon 7 (30)](#monday-dec-7-30) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (24)](#tuesday-dec-1-24)
+Jump to: [Tue 8 (14)](#tuesday-dec-8-14) · [Mon 7 (30)](#monday-dec-7-30) · [Sun 6 (12)](#sunday-dec-6-12) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (38)](#friday-dec-4-38) · [Thu 3 (48)](#thursday-dec-3-48) · [Wed 2 (41)](#wednesday-dec-2-41) · [Tue 1 (23)](#tuesday-dec-1-23)
 
 ## Tuesday, Dec 8 (14)
 
@@ -231,7 +229,7 @@ Jump to: [Tue 8 (14)](#tuesday-dec-8-14) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:02 AM | [You have solid experience with Golang, Typescript, and Kubernetes](https://news.ycombinator.com/item?id=50726835) | Grafana Labs | Remote (US/Canada) (remote) | 62 |  |
 
-## Tuesday, Dec 1 (24)
+## Tuesday, Dec 1 (23)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -258,9 +256,8 @@ Jump to: [Tue 8 (14)](#tuesday-dec-8-14) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | 12:57 PM | [Database Systems SRE, ASE Coordination SRE](https://jobs.apple.com/en-us/details/200697078/database-systems-sre-ase-coordination-sre) | Apple | United States of America | 65 |  |
 | 12:30 PM | [Infrastructure Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809855) | JP Morgan Chase | Plano, TX, United States | 60 | 3+ yrs exp; senior title; repost |
 | 12:22 PM | [Stack: TypeScript, React, Python, Postgres. Google Cloud, Kubernetes,…](https://news.ycombinator.com/item?id=50718847) | Paramark | San Francisco HYBRID (3 days/wk) or REM… (remote) | 62 |  |
-| 11:45 AM | [ML Infrastructure Engineer, MLOps / Data](https://news.ycombinator.com/item?id=50718260) | Perpetual Automata | Research, ML, infra, systems, GTM, ops | 58 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (424)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (419)
 
 <details><summary>Show</summary>
 
@@ -650,7 +647,6 @@ Jump to: [Tue 8 (14)](#tuesday-dec-8-14) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | 6:08 PM | [Network Engineer, Senior](https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20262357) | Ecge Fa Us2 Oraclecloud Com | Oakland, CA, United States; CA, United … | 25 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:59 PM | [Cloud Infrastructure Security SWE](https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b) | Arena | SF Bay Area (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:27 PM | [Telemetry Engineer II](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9e26f425-d064-4c19-9e7b-cc8236837a7c&ccId=19000101_000001&jobId=9200922096148_12&lang=en_US) | 9E26F425 D064 4C19 9E7B Cc823… | Huntsville, AL | 40 | rules: 3+ yrs exp; needs: Security Clearance |
-| 5:00 PM | [Network and Computer Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4700553) | Accora | Fort Belvoir, VA, United States | 35 | rules: 6+ yrs exp; E-Verify; needs: Security Clearance |
 | 4:29 PM | [Senior Space Build Reliability Engineer, Hardware](https://job-boards.greenhouse.io/vardaspace/jobs/8221838003) | Varda Space | El Segundo, California, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: ITAR |
 | 4:05 PM | [Oracle Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5498402008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 | 4:01 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/d2consulting/jobs/5498387008) | D2Consulting | Springfield, VA | 25 | rules: 15+ yrs exp; senior title; staffing/consulting firm: verify it… |
@@ -666,6 +662,7 @@ Jump to: [Tue 8 (14)](#tuesday-dec-8-14) · [Mon 7 (30)](#monday-dec-7-30) · [S
 | 1:24 PM | [Senior Network Infrastructure Operations & Security Engineer](https://ford.eightfold.ai/careers/job/563568454240997) | Ford | US (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:18 PM | [DevOps Engineer](https://job-boards.greenhouse.io/grvty/jobs/4529318009) | GRVTY | Herndon, Virginia, United States | 60 | rules: 3+ yrs exp; needs: TS/SCI clearance |
 | 1:11 PM | [DevSecOps/Software Development Engineer](https://job-boards.greenhouse.io/grvty/jobs/4529295009) | GRVTY | Herndon, Virginia, United States | 60 | rules: 3+ yrs exp; needs: TS/SCI clearance |
+| 12:17 PM | [Senior Application Security Engineer](https://jobs.ashbyhq.com/horizon3ai/da9f0a96-7c11-40ed-b5fd-18af58d734e9) | Horizon3.ai | US, Remote (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 
 </details>
 
