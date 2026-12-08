@@ -1,26 +1,29 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**43 jobs**, newest first. Updated Tue Dec 8, 11:18 AM CST from 15,868 company job boards and other sources.
+**44 jobs**, newest first. Updated Tue Dec 8, 12:25 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-7 repeat listings (same company and title in another place or on another source) are merged into one row.
+8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (7)](#monday-dec-7-7) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (5)](#tuesday-dec-1-5)
+Coverage check: of 931 matching jobs that job sites and feeds listed this week, 225 (24%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 8 (1)
+Jump to: [Tue 8 (3)](#tuesday-dec-8-3) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (5)](#tuesday-dec-1-5)
+
+## Tuesday, Dec 8 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 55 | repost |
+| 12:25 PM (seen) | [Network Administrator II (WAN)](https://ats.rippling.com/dlsengineering/jobs/2c987b6f-cc51-43e6-b8ec-19a0b51345c0) | DLS Engineering Associates, I… | San Antonio, TX (onsite) | 50 |  |
 | 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States +1 more | 75 | 2+ yrs exp |
 
-## Monday, Dec 7 (7)
+## Monday, Dec 7 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 85 | entry-level title; 2+ yrs exp |
 | 5:57 PM | [COMPUTER AND NETWORK TECHNICIAN (IT II)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4364753) | Hocking Valley Community Hosp… | Logan, OH, United States | 70 | 2+ yrs exp |
-| 3:58 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/76757682-8079-4d22-8743-d5b26654345d) | Bluemantis | Onsite (onsite) | 55 |  |
 | 2:27 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7179) | Black Box | RICHARDSON, TX, United States +3 more | 85 | entry-level title; 2+ yrs exp |
 | 11:46 AM | [Senior Network Engineer, AI Infra](https://careers.roblox.com/jobs/8440674?gh_jid=8440674) | Roblox | San Mateo, CA, United States | 60 | 3+ yrs exp; senior title |
 | date only | [Senior Load Balancer Engineer - ETS](https://morganstanley.eightfold.ai/careers/job/549798615561) | Morganstanley | HK (onsite) | 55 | senior title, years not stated; location unclear |
@@ -86,7 +89,7 @@ Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (7)](#monday-dec-7-7) · [Sun 6
 | 4:47 PM | [Senior C#/.NET Engineer](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/92434) | Edmn Fa Us2 Oraclecloud Com | Jersey City, NJ, United States (remote) | 47 | senior title, years not stated |
 | 3:32 PM | [IT Security & Infrastructure Engineer](https://jobs.lever.co/easystreetcap/3397cfa7-9048-4739-97c8-4a4eed24aba8) | Easy Street Capital | Irvine, California (onsite) | 55 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (100)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
@@ -185,10 +188,8 @@ Jump to: [Tue 8 (1)](#tuesday-dec-8-1) · [Mon 7 (7)](#monday-dec-7-7) · [Sun 6
 | 1:24 PM | [Senior Network Infrastructure Operations & Security Engineer](https://ford.eightfold.ai/careers/job/563568454240997) | Ford | US (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 1:22 PM | [Sr Network Security Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017164406-sr-network-security-engineer) | Wabtec | Fort Worth, TX, United States +3 more (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [1700 - Network Engineer III](https://apply.workable.com/sigmadefense/j/ADEF1E5B14/) | Sigma Defense | San Diego, California, United States +1… | 60 | rules: 4+ yrs exp; senior title; needs: security clearance |
-| 11:23 AM | [Senior Cloud Network and Security Engineer](https://jobs.smartrecruiters.com/AIRCommunities/744000164618649-senior-cloud-network-and-security-engineer-) | AIRCommunities | Denver, CO, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
 | date only | [Network L3 Engineer](https://careers.capgemini.com/job/Irving%2C-TX-Network-L3-Engineer-TX-75014/1462323233/) | Capgemini | Irving, TX, United States | 30 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
 | date only | [Network Engineer II](https://apply.workable.com/thorlabs/j/2B97CAD42B/) | Thorlabs | Newton, New Jersey, United States | 40 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 10:56 AM | [Senior Network Developer - Network Reliability](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/349748) | Oracle | Seattle, WA, United States; Nashville, … | 40 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 11:00 PM | [Junior Network Engineer](https://hotjobs-teksynap.icims.com/jobs/10590/junior-network-engineer/job) | UNAVAILABLE | Huntsville, AL, United States | 85 | rules: entry-level title; 1+ yrs exp; needs: security clearance |
 | 7:18 PM | [IT Systems Engineer](https://jobs.lever.co/arraylabs.io/895b787d-7609-4195-b210-07fd666ae93e) | Array Labs | Redwood City, CA (onsite) | 50 | rules: 3+ yrs exp; network work in the text; needs: security clearance |
 | 9:59 AM | [Network Engineering SME](https://job-boards.greenhouse.io/agecareers/jobs/5493639008) | Agecareers | Remote, US (remote) | 35 | rules: 12+ yrs exp; needs: security clearance |
