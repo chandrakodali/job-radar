@@ -1,12 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Mon Dec 7, 10:59 PM CST from 15,823 company job boards and other sources.
+**11 jobs**, newest first. Updated Mon Dec 7, 11:16 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Coverage check: of 1,595 matching jobs that job sites and feeds listed this week, 512 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4) · [Mon 30 (3)](#monday-nov-30-3)
+Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4) · [Tue 1 (4)](#tuesday-dec-1-4)
 
 ## Monday, Dec 7 (1)
 
@@ -38,14 +36,6 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 
 | date only | [SCADA and Controls Warranty Engineer](https://apply.workable.com/terabase-energy/j/AC038CB75A/) | Terabase | Woodland, California, United States (remote) | 72 | 2+ yrs exp |
 | 10:21 AM | [NERC CIP Compliance Specialist](https://jobs.lever.co/camstex/315f5d63-ebe5-4ce2-8d06-0bd4552a3467) | CAMS | Houston, Texas (hybrid) | 70 |  |
 | 1:47 AM | [OT Network & Systems Administrator](https://jobs.lever.co/jobgether/9c6da041-8768-4330-b3f5-62e1c1bad028) | Jobgether | US (remote) | 62 |  |
-
-## Monday, Nov 30 (3)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [IT Operation Services - OT System Administrator](https://jobs.dayforcehcm.com/en-US/smcnorthamerica/CANDIDATEPORTAL/jobs/8070) | Smcnorthamerica | Noblesville, IN, US | 75 | 1+ yrs exp |
-| 11:00 PM | [US - NE - Fayetteville - IT/OT Specialist](https://jobs.dayforcehcm.com/en-US/stellajones/stellajonesus/jobs/29544) | Stellajones | Fayetteville, TN, US | 60 | 3+ yrs exp |
-| 11:00 PM | [Shelf - SCADA Technician](https://field-english-danos.icims.com/jobs/7449/shelf---scada-technician/job) | Danos, LLC | Houma, LA, United States; Lafayette, LA… | 60 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
 
