@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Tue Dec 8, 2:47 AM CST from 15,868 company job boards.
+**69 jobs**, newest first. Updated Tue Dec 8, 3:30 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 63 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,506 matching jobs that job sites and feeds listed this week, 2,449 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (14)](#tuesday-dec-1-14)
 
@@ -112,7 +114,7 @@ Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 
 | 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810347) | JP Morgan Chase | Palo Alto, CA, United States | 45 | 4+ yrs exp; requires Java |
 | 7:19 AM | [Software Engineer III-Full Stack Java Trading Platform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810760) | JP Morgan Chase | Jersey City, NJ, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (104)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (103)
 
 <details><summary>Show</summary>
 
@@ -220,7 +222,6 @@ Jump to: [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (3)](#sunday-dec-6-3) · [Sat 
 | 10:54 AM (seen) | [Software Engineer III](https://jobs.jobvite.com/actionet-review/job/oDO9BfwV) | Actionet Review |  | 15 | rules: 6+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 10:42 AM | [Software Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5311569007) | M9Solutions | McLeansville, NC - Secret clearance req… | 60 | rules: 2+ yrs exp; requires Java; needs: Secret clearance |
 | 8:17 AM | [Junior Software Engineer](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) | Sparksoft | Columbia, Maryland - Hybrid (hybrid) | 45 | rules: entry-level title; 5+ yrs exp; requires Java; needs: Public Tr… |
-| 2:06 AM | [Senior Backend Engineer - Data](https://placer.ai/company/we-are-hiring/?gh_jid=8220702003) | Placerlabs | Ramat Gan, | 25 | rules: 5+ yrs exp; senior title; location unclear; requires Java; ask… |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
 
 </details>
