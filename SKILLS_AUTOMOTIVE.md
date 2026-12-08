@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1945 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **1946 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,15 +8,15 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1026 jobs (53%) | 738 (38%) |
+| Embedded software | 1027 jobs (53%) | 738 (38%) |
 | C++ | 878 jobs (45%) | 581 (30%) |
-| Python | 762 jobs (39%) | 471 (24%) |
+| Python | 763 jobs (39%) | 471 (24%) |
 | C | 641 jobs (33%) | 432 (22%) |
 | Controls/algorithms | 631 jobs (32%) | 307 (16%) |
 | CAN/CAN FD | 536 jobs (28%) | 290 (15%) |
-| Functional safety | 502 jobs (26%) | 214 (11%) |
+| Functional safety | 503 jobs (26%) | 214 (11%) |
 | Requirements engineering | 439 jobs (23%) | 142 (7%) |
-| MATLAB | 415 jobs (21%) | 235 (12%) |
+| MATLAB | 416 jobs (21%) | 235 (12%) |
 | Requirements-based testing | 346 jobs (18%) | 52 (3%) |
 | Simulink | 346 jobs (18%) | 187 (10%) |
 | Automotive software | 324 jobs (17%) | 120 (6%) |
@@ -26,7 +26,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Code reviews | 275 jobs (14%) | 49 (3%) |
 | ADAS | 266 jobs (14%) | 115 (6%) |
 | ISO 26262 | 266 jobs (14%) | 133 (7%) |
-| ECU software | 261 jobs (13%) | 81 (4%) |
+| ECU software | 262 jobs (13%) | 81 (4%) |
 | Software integration/build/release | 258 jobs (13%) | 111 (6%) |
 | SIL testing | 210 jobs (11%) | 60 (3%) |
 | Model-based design | 149 jobs (8%) | 77 (4%) |
