@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Tue Dec 8, 11:57 AM CST from 15,823 company job boards.
+**69 jobs**, newest first. Updated Tue Dec 8, 12:13 PM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 56 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 5,823 matching jobs that job sites and feeds listed this week, 2,637 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (9)](#tuesday-dec-8-9) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (15)](#thursday-dec-3-15) · [Wed 2 (12)](#wednesday-dec-2-12) · [Tue 1 (6)](#tuesday-dec-1-6)
 
@@ -119,7 +117,7 @@ Jump to: [Tue 8 (9)](#tuesday-dec-8-9) · [Mon 7 (15)](#monday-dec-7-15) · [Sun
 | 3:02 PM | [Software Development Engineer 3](https://job-boards.greenhouse.io/twilio/jobs/8405803) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; senior title; E-Verify; requires Java |
 | 1:41 PM | [Backend Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8967463002) | Atoms | San Francisco, CA | 50 | requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (104)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (100)
 
 <details><summary>Show</summary>
 
@@ -208,7 +206,6 @@ Jump to: [Tue 8 (9)](#tuesday-dec-8-9) · [Mon 7 (15)](#monday-dec-7-15) · [Sun
 | 5:11 AM | [Java Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179481-java-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Full Stack Software Developer](https://careers-gotyto.icims.com/jobs/2460/full-stack-software-developer/job) | TALON | Remote, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:00 PM | [Senior Software Developer](https://careers-bcore.icims.com/jobs/3529/senior-software-developer/job) | Bcore | VA, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
-| 5:28 PM | [Full Stack Software Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1e214623-c126-4ee7-a61f-d40253fd1123&ccId=19000101_000001&jobId=742084417_544&lang=en_US) | 1E214623 C126 4Ee7 A61F D4025… | Remote, US | 35 | rules: 5+ yrs exp; E-Verify; requires Java; needs: security clearance |
 | 5:09 PM | [Senior Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011685) | American Express | Phoenix, AZ, United States (hybrid) | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 3:50 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/tebra/jobs/4759623005) | Tebra | United States - Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 3:40 PM | [Senior Software Engineer- Openflow](https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc) | Snowflake | US-CA-Menlo Park | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
@@ -222,9 +219,6 @@ Jump to: [Tue 8 (9)](#tuesday-dec-8-9) · [Mon 7 (15)](#monday-dec-7-15) · [Sun
 | 1:15 PM | [Senior Software Engineer (Java) - Credit Card Payments](https://job-boards.greenhouse.io/adyen/jobs/8430913) | Adyen | Chicago | 40 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 1:11 PM | [DevSecOps/Software Development Engineer](https://job-boards.greenhouse.io/grvty/jobs/4529295009) | GRVTY | Herndon, Virginia, United States | 45 | rules: 3+ yrs exp; requires Java; needs: TS/SCI clearance |
 | 12:27 PM | [Software Engineer II – Java/Spring, React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809157) | JP Morgan Chase | Chicago, IL, United States | 40 | rules: 7+ yrs exp; needs: Security Clearance |
-| 11:53 AM | [Full Stack Engineer, Senior](https://ecge.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/20262370) | Blue Shield of California | Oakland, CA, United States; CA, United … | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 11:50 AM | [Software Developer (Systems Software)](https://job-boards.greenhouse.io/grvty/jobs/4529076009) | GRVTY | Chantilly, Virginia, United States | 50 | rules: requires Java; needs: Active TS/SCI |
-| 11:17 AM | [Full Stack Developer](https://job-boards.greenhouse.io/grvty/jobs/4528994009) | GRVTY | McLean, Virginia, United States | 60 | rules: 1+ yrs exp; requires Java; needs: Active TS/SCI |
 | date only | [Senior Software Engineer - 2026](https://apply.workable.com/enfos-inc/j/77DF64C44E/) | ENFOS | Durham, North Carolina, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Software Engineer (2026-0265)](https://acclaimtechnicalservices.applytojob.com/apply/rFiru7RQDF/Software-Engineer-20260265) | Acclaim Technical Services | Chantilly, VA | 50 | rules: requires Java; needs: security clearance |
 | date only | [Associate Software Engineer](https://ngc.eightfold.ai/careers/job/1340075652828) | Ngc | Hollywood, MD, US (onsite) | 68 | rules: entry-level title; 1+ yrs exp; requires Java; needs: Secret Cl… |
