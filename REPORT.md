@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**208 jobs**, newest first. Updated Tue Dec 8, 7:37 PM CST from 15,823 company job boards and other sources.
+**208 jobs**, newest first. Updated Tue Dec 8, 7:52 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,851 matching jobs that job sites and feeds listed this week, 1,723 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (40)](#wednesday-dec-2-40) · [Tue 1 (2)](#tuesday-dec-1-2)
 
