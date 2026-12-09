@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Wed Dec 9, 3:22 PM CST from 15,868 company job boards and other sources.
+**11 jobs**, newest first. Updated Wed Dec 9, 5:31 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,875 matching jobs that job sites and feeds listed this week, 646 (34%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
 
@@ -42,12 +44,13 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mo
 | 10:18 AM | [Appeals Specialist II - RN/PT/OT/SLP (Litigation Team)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172550) | Community Health Systems | United States | 55 | 3+ yrs exp |
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; OT network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (14)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:34 PM | [IT/OT Specialist](https://jobs.gem.com/butcher-power-products/am9icG9zdDrMIpUR13ARh1mMkEVl8GBB) | Butcher Power Products | 410 West Rd, Houston Texas 77038 (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:21 PM | [CDL / Hourly Pay with OT / FREE Benefits (Operations Specialist)](https://job-boards.greenhouse.io/stackav/jobs/5317549007) | StackAV | New Stanton, PA (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075741606) | Ngc | Iuka, MS, US (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret clearance |
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
@@ -61,8 +64,5 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mo
 | date only | [SCADA Patch Validation Lab Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125186EXTERNALENGLOBAL) | Quest Global | Schenectady, New York, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:34 AM | [Digital Power Controls Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4628499) | 4D265716 84A9 4C4E 85D8 1382F… | USA | 30 | rules: 10+ yrs exp; OT network work in the text; asks for 10+ years o… |
 | 9:56 AM | [Senior Engineer, Operational Technology](https://eaton.eightfold.ai/careers/job/687240154930) | Eaton | Charlotte, NC, US; Beachwood, OH, US; J… (onsite) | 50 | rules: 5+ yrs exp; senior title; needs: must be a U.S. person |
-| 4:01 PM | [Network Security Engineer, Operational Technology](https://coreweave.com/careers/job?4733366006&board=coreweave&gh_jid=4733366006) | CoreWeave | New York, NY | 55 | rules: 5+ yrs exp; priority company; asks for 5+ years of experience |
-| 2:02 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6278401004?gh_jid=6278401004) | Redwood Materials | San Francisco, California, United States | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
-| date only | [Industrial Security Specialist II](https://bluecanyontech.bamboohr.com/careers/1041) | Bluecanyontech | Boulder, Colorado | 60 | rules: needs: security clearance |
 
 </details>
