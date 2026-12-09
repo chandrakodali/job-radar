@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**209 jobs**, newest first. Updated Tue Dec 8, 10:20 PM CST from 15,868 company job boards and other sources.
+**209 jobs**, newest first. Updated Tue Dec 8, 10:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,938 matching jobs that job sites and feeds listed this week, 1,772 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (40)](#wednesday-dec-2-40) · [Tue 1 (1)](#tuesday-dec-1-1)
 
@@ -257,13 +259,15 @@ Jump to: [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (25)](#monday-dec-7-25) · [S
 |---|---|---|---|---:|---|
 | 11:00 PM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32292) | Asrcfh | Huntsville, AL, US | 45 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (419)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (421)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Engineer - Oracle Cloud Infrastructure](https://careers.acuityinc.com/job/Senior-Engineer-Oracle-Cloud-Infrastructure/1457050200/) | Acuity |  | 45 | rules: 6+ yrs exp; senior title; location unclear; E-Verify; asks for… |
+| 10:43 PM | [DevSecOps / Protein Metrics](https://jobs.lever.co/jobgether/70210c6c-93a1-42d7-979e-717645bd6f3e) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
+| 10:42 PM | [Cloud Engineer](https://jobs.lever.co/jobgether/130a0c05-a5ab-4110-98d4-dcad3025a7d4) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: ITAR |
 | 10:26 PM | [Senior DevOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=9203222290318_70&lang=en_US) | 553B3B64 Bbe3 4Ed0 B7C0 Bdb1B… | Revelation Pharma Corp LLC -REMOTE, US | 40 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 10:09 PM | [Senior Network Engineer](https://jobs.lever.co/jobgether/2b4dd035-eef5-44d0-be60-10bb30fe7242) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:06 PM | [Senior DevSecOps Engineer](https://jobs.lever.co/jobgether/b4cfd5e8-8967-4d88-9c89-94c99ebc8db8) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -661,8 +665,6 @@ Jump to: [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (25)](#monday-dec-7-25) · [S
 | 7:00 AM | [People Technology Learning and System Administrator](https://jobs.dayforcehcm.com/en-US/sanitarium/CANDIDATEPORTAL/jobs/2662) | Sanitarium | Berkeley Vale, NSW, AU | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 5:32 AM | [Senior Cloud Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179951-senior-cloud-engineer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 3:42 AM | [Senior DevOps Engineer Remote (San Francisco Bay Area)](https://jobs.lever.co/jobgether/5ad5a10e-9589-4e8e-a02a-d98b8c1dba7e) | Jobgether | San Francisco Bay Area +3 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 3:19 AM | [Senior DevOps Engineer](https://jobs.lever.co/jobgether/56341d1a-9abb-42a2-9392-82fb89a2eae6) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 2:07 AM | [Senior Network Infrastructure Operations & Security Engineer - Remote…](https://jobs.lever.co/jobgether/4a3930a8-e2d1-4daf-9054-46b1c37f50af) | Jobgether | San Francisco Bay Area +1 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
 
