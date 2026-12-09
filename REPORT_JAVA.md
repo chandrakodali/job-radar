@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Wed Dec 9, 1:13 PM CST from 15,868 company job boards.
+**70 jobs**, newest first. Updated Wed Dec 9, 1:58 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-60 repeat listings (same company and title in another place or on another source) are merged into one row.
+54 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (7)](#wednesday-dec-9-7) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (2)](#wednesday-dec-2-2)
+Coverage check: of 6,309 matching jobs that job sites and feeds listed this week, 3,071 (48%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 9 (7)](#wednesday-dec-9-7) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (2)](#wednesday-dec-2-2)
 
 ## Wednesday, Dec 9 (7)
 
@@ -20,10 +22,11 @@ Jump to: [Wed 9 (7)](#wednesday-dec-9-7) · [Tue 8 (21)](#tuesday-dec-8-21) · [
 | 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
 | 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
-## Tuesday, Dec 8 (21)
+## Tuesday, Dec 8 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Senior Software Engineer](https://careers-americas.icims.com/jobs/31203/senior-software-engineer/job) | Atlassian | San Francisco, CA, United States (remote) | 42 | 4+ yrs exp; senior title; requires Java |
 | 10:32 PM | [IRS CAS-Senior Software Developer/Engineer CBS-O&M](https://jobs.lever.co/jobgether/761272d2-cb7a-4e4c-a669-68d8206a589d) | Jobgether | US (remote) | 37 | senior title, years not stated; requires Java |
 | 5:01 PM | [Senior Software Engineer, Systems Infrastructure, Public Key Infra](https://jobs.smartrecruiters.com/LinkedIn3/744000166077550-senior-software-engineer-systems-infrastructure-public-key-infra) | LinkedIn | Mountain View, CA, United States | 65 | 2+ yrs exp; senior title; E-Verify; requires Java; repost |
 | 4:20 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557026831) | Microsoft | MX +1 more (onsite) | 50 | location unclear; requires Java |
@@ -117,17 +120,19 @@ Jump to: [Wed 9 (7)](#wednesday-dec-9-7) · [Tue 8 (21)](#tuesday-dec-8-21) · [
 | 7:01 PM | [1214 - AWS Java Developer](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) | Gofasti | Remote (remote) | 52 | 3+ yrs exp; location unclear |
 | 4:03 PM | [Fullstack Software Engineer III - Java/Spring/Cloud/ReactJS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806611) | JP Morgan Chase | OH, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Java Developer (experience with blockchain and crypto)](https://intellecteu.bamboohr.com/careers/465) | Intellecteu | Remote | 40 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
+| date only | [Senior Software Engineer- Backend Java](https://paypal.eightfold.ai/careers/job/274923559074) | PayPal | San Jose, CA, US (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:36 AM | [Senior Web Developer (5900)](https://www.smxtech.com/careers/?gh_jid=8229679003) | Smxtech | Port Hueneme, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; requires… |
 | 9:24 AM | [Java developer - Kafka, MQ, FIX, FpML - 15+ Years of experience (Full…](https://jobs.smartrecruiters.com/SyncreonConsulting/744000166251767-java-developer-kafka-mq-fix-fpml-15-years-of-experience-full-time-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 9:08 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/Overjet/aae3bf21-4cf5-4d9d-aad3-e9e5f49ecbe5) | Overjet | San Mateo, CA (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 12:00 AM | [Business Applications Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17078) | Kgs | Fort Meade, MD, US | 30 | rules: 10+ yrs exp; requires Java; needs: security clearance |
+| 11:00 PM | [Senior Backend Software Engineer, Core Data Platform](https://careers-americas.icims.com/jobs/31134/senior-backend-software-engineer%2c-core-data-platform/job) | Atlassian | San Francisco, CA, United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 10:02 PM | [Senior Software Engineer](https://jobs.lever.co/jobgether/ebdcd65a-f4c4-424e-bb31-c53921291523) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:45 PM | [Software Engineer – CEM Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=385aef2c-8264-416b-b765-e721a66bcec6&ccId=19000101_000001&jobId=9206157737342_64&lang=en_US) | 385Aef2C 8264 416B B765 E721A… | Client Site - San Antonio, TX | 45 | rules: 3+ yrs exp; requires Java; needs: security clearance |
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://ford.eightfold.ai/careers/job/563568454323442) | Ford | US (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
