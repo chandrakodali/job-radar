@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **15,904 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,960 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Wed Dec 09, 03:54 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Wed Dec 09, 07:13 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (7)
 
@@ -16,9 +16,9 @@ Last new match: **Wed Dec 09, 03:54 AM EST**. Score is 0–100 and uses no AI: t
 | 76 | [Embedded Software Engineer-Audio](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72872) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Dec 08 | Embedded software, CAN/CAN FD, SWC/RTE design, C++, Automotive software, Code reviews | Embedded Linux/kernel, RTOS, QNX, Android Automotive, Vehic… | 3+ yrs; sponsors visas |
 | 70 | [Senior Software Engineer](https://jobs.ashbyhq.com/rivianvw.tech/c93c1a90-2966-41a3-afbe-16282d2e13e7) | Rivian and Volkswagen Group T… | Palo Alto, California (onsite) | Dec 08 | SIL testing, C, C++, Jenkins/CI, Git, Python | HIL testing, Java, Rust | 5+ yrs |
 
-## Found in the last 60 days, posted earlier (2066)
+## Found in the last 60 days, posted earlier (2067)
 
-Showing the 400 best of 2066; the rest are in the full history file.
+Showing the 400 best of 2067; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -423,7 +423,7 @@ Showing the 400 best of 2066; the rest are in the full history file.
 | 74 | [Embedded Platform Diagnostics Engineer](https://ford.eightfold.ai/careers/job/563568454174453) | Ford | Allen Park, MI, US (onsite) | Nov 13 | Requirements engineering, C, CAN/CAN FD, ECU software, Embedded software, C++, Automotive… | BSW/MCAL configuration, UDS/diagnostics, Motor control, Veh… | 3+ yrs |
 | 74 | [Firmware Engineer, Amazon Robotics](https://www.amazon.jobs/en/jobs/10605748/firmware-engineer-amazon-robotics) | Amazon.com Services LLC | North Reading, Massachusetts, USA | Nov 15 | C, CAN/CAN FD, Embedded software, C++, Functional safety, Jenkins/CI, Controls/algorithms… | Hardware design (FPGA/PCB/analog), Motor control, Microcont… | 5+ yrs |
 
-## Hidden from alerts: clearance/citizenship or rejected by the AI check (1190 in the last 60 days)
+## Hidden from alerts: clearance/citizenship or rejected by the AI check (1191 in the last 60 days)
 
 Jobs that need a security clearance, US citizenship or ITAR status, jobs asking for 10+ years of experience, jobs whose text names none of the resume's tools, and jobs the AI check of the full description against the resume judged a different kind of job. The reason is in the Notes column. Listed so nothing is dropped silently.
 
