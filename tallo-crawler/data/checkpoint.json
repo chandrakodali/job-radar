@@ -18,18 +18,6 @@
   "core_remaining": 0,
   "pending": [
     {
-      "url": "https://tallo.com/talent/job/browse/technology/network-or-systems-administrator/wi/sturtevant",
-      "label": "Sturtevant",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
-      "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/ar/maumelle",
-      "label": "Maumelle",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
       "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/ca/danville",
       "label": "Danville",
       "count": 1,
