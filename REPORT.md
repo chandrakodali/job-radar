@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**209 jobs**, newest first. Updated Wed Dec 9, 5:21 AM CST from 15,868 company job boards and other sources.
+**210 jobs**, newest first. Updated Wed Dec 9, 5:37 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (37)](#wednesday-dec-2-37)
+Coverage check: of 4,166 matching jobs that job sites and feeds listed this week, 1,882 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (2)
+Jump to: [Wed 9 (3)](#wednesday-dec-9-3) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (37)](#wednesday-dec-2-37)
+
+## Wednesday, Dec 9 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [DevOps Engineer](https://nvidia.eightfold.ai/careers/job/893392257048) | Nvidia | Ra'anana, Center District, IL (onsite) | 75 | 2+ yrs exp |
+| 5:39 AM | [DevOps Deployment Specialist](https://jobs.lever.co/jobgether/af76c3db-a018-4f31-953b-ab79df5a6923) | Jobgether | US (remote) | 72 | 2+ yrs exp |
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
 
 ## Tuesday, Dec 8 (47)
@@ -257,7 +260,7 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 7:31 AM | [Senior Data and Cloud Engineer, AI for Science](https://microsoft.eightfold.ai/careers/job/1970393557050065) | Microsoft | Berlin, BE, DE; Amsterdam, NH, NL; Lond… (onsite) | 60 | senior title, years not stated |
 | 5:55 AM | [Senior Infrastructure Engineer](https://jobs.lever.co/jobgether/6960e0fe-4a77-4a4d-9cb1-a8e362db9734) | Jobgether | US (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (413)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (412)
 
 <details><summary>Show</summary>
 
@@ -659,10 +662,10 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 7:53 AM | [OpenShift Platform Engineer](https://jobs.lever.co/jobgether/8d37ac42-0d72-492a-a34a-0e2b4764b0b5) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 7:43 AM | [Senior Windows Systems Administrator](https://job-boards.greenhouse.io/assystinc/jobs/4530352009) | ASSYST | Washington, DC | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:00 AM | [People Technology Learning and System Administrator](https://jobs.dayforcehcm.com/en-US/sanitarium/CANDIDATEPORTAL/jobs/2662) | Sanitarium | Berkeley Vale, NSW, AU | 50 | rules: adjacent title, little DevOps/cloud work in the text |
-| 5:32 AM | [Senior Cloud Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179951-senior-cloud-engineer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:00 AM | [Sr. System Administrator](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34854) | Brs | Fort Meade, MD, US | 40 | rules: senior title, years not stated; needs: Secret Clearance |
 | 12:00 AM | [IT Cloud Engineer II](https://jobs.dayforcehcm.com/en-US/amphenol/AMPHENOLCITCAREERS/jobs/11538) | Amphenol | St. Augustine, FL, US (remote) | 52 | rules: 3+ yrs exp; needs: ITAR |
 | 11:00 PM | [Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16838) | Kgs | Arlington, VA, US; Washington, DC, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 11:00 PM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16834) | Kgs | Carlsbad, NM, US | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 
 </details>
 
