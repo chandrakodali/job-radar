@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**212 jobs**, newest first. Updated Wed Dec 9, 1:37 PM CST from 15,823 company job boards and other sources.
+**212 jobs**, newest first. Updated Wed Dec 9, 1:51 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 96 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,416 matching jobs that job sites and feeds listed this week, 2,014 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (26)](#monday-dec-7-26) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (17)](#wednesday-dec-2-17)
 
@@ -262,7 +260,7 @@ Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 2:37 PM | [Senior Platform Engineer](https://jobs.ashbyhq.com/CloudZero/d83190c2-7f3e-44ac-ae71-25d2b593958f) | CloudZero | Boston, MA; San Francisco, CA (hybrid) | 60 | senior title, years not stated |
 | 2:05 PM | [Network Engineer](https://stripe.com/jobs/search?gh_jid=8407673) | Stripe | San Francisco | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (400)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (397)
 
 <details><summary>Show</summary>
 
@@ -648,9 +646,7 @@ Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 2:07 PM (seen) | [Client Endpoint Systems Administrator](https://jobs.jobvite.com/savers/job/or39BfwY) | Savers | Hybrid Remote , Meridian, Idaho | 20 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | 1:49 PM | [Senior Platform Systems Engineer](https://microsoft.eightfold.ai/careers/job/1970393556991353) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:46 PM | [Senior Platform Engineer](https://job-boards.greenhouse.io/inversionspace/jobs/4760188005) | Inversion Space | Playa Vista, California, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
-| 1:37 PM (seen) | [Software Engineer 4 - AIOps/MLOps](https://jobs.jobvite.com/nutanix/job/oZM0Afw5) | Nutanix |  | 30 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 1:34 PM | [IT Infrastructure](https://news.ycombinator.com/item?id=50734621) | Rangeview | El Segundo, CA | 50 | rules: needs: ITAR |
-| 1:24 PM | [IT Systems Engineer](https://job-boards.greenhouse.io/ciq/jobs/5498383008) | Ciq | Hybrid (hybrid) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 15 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Integration & Cloud Infrastructure Engineer](https://ngc.eightfold.ai/careers/job/1340075669945) | Ngc | San Diego, CA, US; El Segundo, CA, US (onsite) | 65 | rules: 3+ yrs exp; needs: secret clearance |
 | date only | [Reliability Engineer, Amazon Leo](https://www.amazon.jobs/en/jobs/10619514/reliability-engineer-amazon-leo) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
@@ -658,7 +654,6 @@ Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | date only | [Senior AWS Engineer](https://careers.capgemini.com/job/New-York-Senior-AWS-Engineer/1462767533/) | Capgemini | New York, United States | 33 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 7:00 AM | [People Technology Learning and System Administrator](https://jobs.dayforcehcm.com/en-US/sanitarium/CANDIDATEPORTAL/jobs/2662) | Sanitarium | Berkeley Vale, NSW, AU | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 12:00 AM | [Sr. System Administrator](https://jobs.dayforcehcm.com/en-US/brs/EISCANDIDATEPORTAL/jobs/34853) | Brs | Fort Meade, MD, US | 28 | rules: senior title, years not stated; needs: Secret Clearance |
-| 11:00 PM | [Enterprise Infrastructure Services Engineer III](https://careersenus-itt-inc.icims.com/jobs/20706/enterprise-infrastructure-services-engineer-iii/job) | ITT | Remote, NY, United States (remote) | 42 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 11:00 PM | [Senior Cloud Security Engineer (AWS & GCP)](https://careers-gotyto.icims.com/jobs/2464/senior-cloud-security-engineer-%28aws-%26-gcp%29/job) | TALON | Remote, United States | 45 | rules: 6+ yrs exp; senior title; needs: security clearance |
 | 11:00 PM | [Senior Cloud Platform Engineer](https://jobs.dayforcehcm.com/en-US/stanleymartin/CANDIDATEPORTAL/jobs/13612) | Stanleymartin | Reston, VA, US | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:00 PM | [Senior Systems Administrator — Windows/Linux, STIG/RMF](https://careers-fedwriters.icims.com/jobs/2701/senior-systems-administrator-%e2%80%94-windows-linux%2c-stig-rmf/job) | FedWriters | Dahlgren, VA, United States | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
