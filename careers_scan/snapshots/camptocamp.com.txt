@@ -63,13 +63,13 @@ Gustav-Heinemann-Ring 123
 +49 89 2620 899 00
 info@camptocamp.de
 Go to all Locations
+Join us at PGSession 19
+On 12 January 2027, Camptocamp's PostgreSQL contributor and infrastructure developer Julien Acroute will join forces with Dalibo for a three-hour hands-on workshop.
+Read more
 Modernizing GeoNetwork 4
 Join the initiative to migrate to Spring 7
-Read more
 Camptocamp is Now a Certified B Corp!
 We are thrilled to announce that as of September 2026, Camptocamp (across Switzerland, France, and Germany) is officially a Certified B Corp!
-"On the shores of Lake Geneva" — Teaching machines to understand where you mean
-We built etter, an open-source Python library that turns natural language location descriptions into spatial filters. You give it "north of Lausanne" or "on the shores of Lake Geneva" — it gives you a GeoJSON geometry your app can use directly. It's LLM-agnostic, multilingual, and handles the kind of spatial nuance that breaks naive approaches. If you build location-aware products, you'll want to read this.
 Go to all News & Events
 Geospatial Solutions
 Business Management Software (Odoo)

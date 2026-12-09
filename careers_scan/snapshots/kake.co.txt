@@ -8,10 +8,8 @@ we encourage you to apply regardless as we've always got things cooking!
 Loading jobs…
 Enter the skill(s) that fit your interests and background
 AI helps our recruiting team assess and prioritize applications. Our team makes the final hiring decisions. How we use AI in recruiting
-Senior Data Analyst
-Timezone: GMT-5
-Power BI Snowflake SQL Python DAX Microsoft Fabric ETL Azure Synapse DBT
 Microsoft Dynamics (Great Plains) Specialist
+Timezone: GMT-5
 Great Plains SQL
 Senior Software Engineer (Go/AWS)
 Timezone: GMT-8

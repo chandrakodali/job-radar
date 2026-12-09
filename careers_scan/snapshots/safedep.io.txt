@@ -97,6 +97,8 @@ Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
 2026-12-09
+Fivetran's Release-Signing Key Exposed in CI Attack
+On 8 December 2026, three accounts with write access pushed secret-stealing code to fivetran/terraform-provider-fivetran and fivetran/go-fivetran. None of it was merged. The code ran in CI anyway, wrote encrypted secrets into public commits and job logs, and one payload collected the release-signing GPG key.
 Fake GitHub Game Cheats Use ClickFix to Drop an Infostealer
 171 star-farmed GitHub cheat and crack repos lead to hacked sites that trick users into running PowerShell. The stealer payload unpacks only on real Windows.
 2026-12-07
@@ -108,9 +110,6 @@ A GitHub repository with 1.5k stars offers a free AI API from MIT. The API has n
 2026-12-05
 How a GitHub Account Farm Fakes Developer History
 An automated service builds GitHub repositories in about one minute each, with template code, an auto-merged pull request and a fake co-author. As of 5 December 2026, SafeDep found 688 such repositories across 79 accounts. One of the accounts, minisolar, later published the fake Telegram CVE exploit that installs Epsilon Stealer.
-2026-12-04
-Fake Telegram CVE Exploit Installs Epsilon Stealer
-A GitHub proof of concept for CVE-2026-148392, a Telegram Desktop bug that does not exist, installs pyparserdecode from PyPI. The package takes over the pyparsing import name, reads a PowerShell command from a JPEG and installs Epsilon Stealer. The operator is the one behind the June 2026 axios typosquats.
 All research on the blog
 Ship code. Not malware.
 Start free with your first endpoint or repository, then roll out across your organization at your own pace.

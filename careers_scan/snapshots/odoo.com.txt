@@ -7,27 +7,27 @@ Kenya 12
 United Arab Emirates 13
 Italy 4
 Australia 4
-Belgium 43
+Belgium 44
 Philippines 8
 Hong Kong 15
 Spain 9
 Germany 10
 France 5
-United States 22
 Brazil 8
-Indonesia 16
+United States 21
 Luxembourg 3
+Indonesia 16
 Mexico 8
 Offices
-All Offices 22
-Odoo Inc. 20
+All Offices 21
+Odoo Inc. 19
 Odoo Inc. (Buffalo, NY) 2
 Departments
-All Departments 22
+All Departments 21
 Research & Development 1
 Human Resources 1
 Content & Learning 1
-Direct Sales 5
+Direct Sales 4
 Finance 1
 Direct Customer Success 3
 Partnership Recruitment 4
@@ -51,10 +51,10 @@ Hong Kong
 Spain
 Germany
 France
-United States
 Brazil
-Indonesia
+United States
 Luxembourg
+Indonesia
 Mexico
 All Offices
 Odoo Inc.
@@ -93,20 +93,19 @@ Marketing / Content & Learning
 Account Executive, French
 Sales / Direct Sales
 Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations. Apply now!
-Account Executive
-Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
 GTM Account Executive, North America
+Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
+Account Executive
 Senior Accountant
 Administration / Finance
-Account Executive (Spanish)
-Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across Latin America. Apply now!
-Customer Success Manager, Direct
+Customer Care Associate (Indirect)
 Sales / Direct Customer Success
 Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
-Partner Account Executive, Dutch
+Partner Account Executive, French
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
-Customer Care Associate (Indirect)
+Customer Success Manager, Direct
+Partner Account Executive, Dutch
 Customer Success Manager, Indirect
 Sales / Indirect Customer Success
 Job Events

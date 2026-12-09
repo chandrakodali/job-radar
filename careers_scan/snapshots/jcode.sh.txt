@@ -233,23 +233,106 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-08 · today
+2026-12-09 · today
 Changes since v1.5.0
 Automatically listed from commit messages.
 docs update downloads badge
+commit Publish stdio decoder fixtures checked against actual bridge output
+commit Allow headless runs to override reasoning effort
+commit Share the extracted recovery helper with sibling bridge tests
+commit Expose selected model reasoning levels to CLI wrappers
+commit Reserve a fresh SDK version for the additive bridge release
+commit Test creation-time tool restrictions at registry dispatch
+commit Separate text framing, protocol buffering, and ACP envelope tests
+commit Negotiate lossless bounded tool output frames across harness SDKs
+commit Signal session-scoped completion after live MCP discovery settles
+commit Deliver MCP discovery readiness after correlated harness attachment
+commit Advertise additive harness protocol revision 1.12
+commit Expose terminal turn outcomes and opt-in owned-session cleanup on stdio EOF
+commit Align terminal lifecycle fields with concurrent bridge changes
+commit Enforce persisted creation-time tool restrictions across harness sessions
+commit Give model list parser test sufficient stack
+commit Prepare v1.5.1 bridge release metadata
+commit Reject delegated native execution for tool-restricted sessions
+commit Give headless CLI parser tests sufficient stack
+commit Format new bridge lifecycle and policy paths
+commit Restore terminal-sized cards to the serverless dashboard
+commit Extract MCP startup registration and handle disconnected observers
+commit Extract session policy setup and SDK tool controls without raising budgets
+commit Group bridge outcome and context tests and CLI reports by feature
+commit Show the compact serverless dashboard layout
+docs record gateway generation 20261208 rollout
+commit Expose durable measured session usage in gateway status
+commit Show session tokens, API-equivalent cost and model in dashboard cards
+commit Measure native serverless token usage and API-equivalent cost per request
+commit Expose bounded session prompt previews only to authenticated gateway admins
+commit Preview the last prompt in each serverless session row
+commit Preserve official ACP routing in model context and catalog caches
+commit Report the running client version on serverless turns
+commit Carry recent visible conversation into the first Antigravity turn after switching
+commit Preserve ACP tool progress, turn usage and live sessions on 503
+commit Persist self-reported client version for accepted gateway turns
+commit Allow earned resets before a configurable fallback priority
+commit Report Antigravity local turns and account for official ACP routes
+commit Distinguish the gateway runtime and per-session client versions
+commit Stamp accepted gateway turns with runtime version and private plan title
+commit Send the explicit local plan title with serverless turns
+commit Show last-turn runtime, client and plan in the serverless session table
+commit Add a usage runtime command exposing the account router to harness clients
+commit Document staged gateway telemetry rollout and rollback
+commit Pair runtime and client versions in one session column
+commit Track measured input and output tokens independently across turns
+commit Show compact directional token counts per session
+commit Backfill missing gateway summaries from scoped historical checkpoints at startup
+commit Illustrate compact session token and version columns
+commit Stamp gateway sessions with the running semantic version
+commit Color session accounting and show semantic runtime/client versions
+commit Record submitting client OS on accepted serverless turns
+commit Capture the published stable release at gateway turn acceptance
+commit Show OS, at-use version freshness and tenant entitlements in the dashboard
+commit Report verified tenant plans and monthly metered quota to authenticated admins
+commit Track the selected named executor in admin session usage
+commit Attribute bounded EC2 compute shares from tenant executor CPU time
+commit Document scope and limits of tenant hardware run rates
+commit Show selected executors and attributable compute cost in dashboard cards
+commit Refresh the serverless grant on restart after a missing vault route
+commit Show the last user-facing turn error and its age per serverless session
+commit Show queued follow-ups beside the prompt instead of above it
+commit Cover grant invalidation for missing vault accounts
+commit Show masked account router inline on credential and quota failures
+commit Color serverless dashboard providers, quota, and subscription columns
+commit Show dashboard provider and quota colors in the demo
+commit Track accepted serverless prompts independently of completions
+commit Reconcile overlapping prompt counter edits
+commit Label buffered serverless turns as waiting rather than streaming
+commit Prefix last prompt previews with a color-coded submission number
+commit Add opt-in elastic Linux worker with idle teardown and durable workspace
+commit Illustrate numbered prompt previews
+commit Show verified account age beside serverless tenant emails
+commit Use the chat-style 3> marker for dashboard prompt numbers
+commit Distinguish session lifecycle states by color
+commit Illustrate session status colors
+commit Keep execution locality paired with admin session telemetry
+commit Tag dashboard execution environments relative to the submitting client
+commit Show selected worker locality in the environment preview
+commit Pass optional worker identity through gateway upgrades
+commit Add onboarding section to the serverless runtime card
+commit Measure selected execution worker locality using opaque client identities
+commit Verify selected worker locality through a live serverless turn
 v1.5.0
+2026-12-08 · 1d ago
 Serverless sessions with your own provider accounts
 Release highlights.
 highlight Choose serverless or local execution during onboarding, and sign in without an email code when an existing provider login verifies your address
 highlight Serverless Claude and OpenAI turns stream through their native providers and respect your selected model, reasoning effort, saved account and automatic failover preferences
 highlight The serverless dashboard shows which sessions are working, how long others have been idle and when past sessions closed
 v1.4.0
-2026-12-02 · 6d ago
+2026-12-02 · 7d ago
 ACP images, faster startup, and reliable recovery
 highlight Antigravity now connects and signs in through its official ACP integration
 highlight ACP conversations support image attachments and durable session restoration
 v1.3.2
-2026-12-01 · 7d ago
+2026-12-01 · 8d ago
 Release notes pending. Automatically listed from commit messages.
 fix prefer discovered future GPT frontier models in fallback ranking
 v1.3.1

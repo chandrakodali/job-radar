@@ -1,5 +1,5 @@
 Work at Lucebox.
-We're building a local AI workstation and the open source engine that runs on it, backed by Y Combinator.
+Building local AI hardware and an open source engine, YC-backed.
 Open roles
 Founding AI Researcher
 Research how models keep getting better after they ship.

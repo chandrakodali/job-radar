@@ -49,7 +49,7 @@ Generative AI
 AI Integration
 AI Agents
 AI Automation
-Agent AI
+Agentic AI
 RAG Development
 Enterprise AI Platform
 Enterprise AI Development

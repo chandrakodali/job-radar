@@ -1,13 +1,9 @@
 Showing 1–12 of 179 results
 Fruits & Veggies (Delhi NCR)
-Organic Strawberry
-₹ 200.00
-Add Item
-This product has multiple variants. The options may be chosen on the product page
-200 g
-Organic Strawberry quantity
 Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg
 ₹ 160.00
+Add Item
+This product has multiple variants. The options may be chosen on the product page
 1 kg
 Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg quantity
 Organic Elaichi Banana (Semi Ripe) 11pcs/kg
@@ -96,6 +92,7 @@ Organic Mustard Leaves – Sarson Saag (with little holes & spots)
 Price range: ₹35.00 through ₹60.00
 Organic Mustard Leaves - Sarson Saag (with little holes & spots) quantity
 Organic Kumbhkat Lemon
+200 g
 Organic Kumbhkat Lemon quantity
 Organic Karela/Bitter Gourd
 ₹ 65.00
@@ -132,17 +129,12 @@ Organic Iceberg Lettuce quantity
 Desi Raw Papaya (Green)
 ₹ 60.00
 Desi Raw Papaya (Green) quantity
-Organic Parwal / Pointed Gourd
-Organic Parwal / Pointed Gourd quantity
 Organic Dill leaves
 Organic Dill leaves quantity
 Organic Sem Phali
 Organic Sem Phali quantity
 Organic Chappan Tinda
 Organic Chappan Tinda quantity
-Desi Red Radish
-Price range: ₹55.00 through ₹90.00
-Desi Red Radish quantity
 Organic Raw Banana
 Organic Raw Banana quantity
 Organic Desi Kachchi Haldi
@@ -196,9 +188,6 @@ Price range: ₹70.00 through ₹125.00
 Stone-Ground Jowar Flour | Cold-pressed quantity
 Stone-Ground Ragi Flour | Cold-pressed
 Stone-Ground Ragi Flour | Cold-pressed quantity
-Stone-Ground Bajra/Pearl Millet Flour | Cold-pressed
-Price range: ₹65.00 through ₹115.00
-Stone-Ground Bajra/Pearl Millet Flour | Cold-pressed quantity
 Sprouted Ragi Flour | Cold-pressed
 Price range: ₹100.00 through ₹185.00
 Sprouted Ragi Flour | Cold-pressed quantity
@@ -209,6 +198,8 @@ Rice Flour
 Price range: ₹60.00 through ₹100.00
 Rice Flour quantity
 Out of stock
+Stone-Ground Bajra/Pearl Millet Flour | Cold-pressed
+Price range: ₹65.00 through ₹115.00
 Sprouted Bajra Flour | Cold-pressed
 Sprouted Ragi & Bajra Flour Combo | Cold-pressed
 Price range: ₹195.00 through ₹360.00
@@ -403,9 +394,6 @@ Millets & Superfoods
 Amaranth Whole
 Price range: ₹85.00 through ₹150.00
 Amaranth Whole quantity
-Unpolished Brown Top Millet
-Price range: ₹105.00 through ₹195.00
-Unpolished Brown Top Millet quantity
 Jowar Poha
 Price range: ₹110.00 through ₹215.00
 Jowar Poha quantity
@@ -424,6 +412,8 @@ Price range: ₹110.00 through ₹190.00
 Unpolished Proso Millet quantity
 Sridhanya Unpolished Millet Combo
 Price range: ₹426.00 through ₹774.00
+Unpolished Brown Top Millet
+Price range: ₹105.00 through ₹195.00
 Unpolished Barnyard Millet
 Price range: ₹90.00 through ₹160.00
 Rice

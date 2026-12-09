@@ -92,6 +92,8 @@ São Paulo, SP
 Monterrey, NL
 Account Executive
 Account Executive - Commercial
+Accounts Receivable Analyst
+Business Operations
 AI Engineer
 Software Development
 Analytics Intern - GTM
@@ -161,7 +163,6 @@ Recruiting
 Software Engineer
 Software Engineering Intern
 Solutions Engineer
-Staff Backend Software Engineer
 Staff Frontend Software Engineer
 Technical Account Manager
 Customer Success / Account Management

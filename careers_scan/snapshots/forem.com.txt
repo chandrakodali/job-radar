@@ -14,100 +14,107 @@ Dec 8
 # ai
 # career
 # watercooler
-97 reactions
-55 comments
+125 reactions
+114 comments
 3 min read
+The Third Cup: Our Stories, So Far
+Late-night retrospective of guest posts
+xulingfeng
+for The Third Cup
+Dec 9
+# programming
+# writing
+70 reactions
+42 comments
+12 min read
 What's the One Thing You Never Let AI Touch in Your Codebase?
 Auth and money top the danger list
 Harsh
-# programming
-36 reactions
-36 comments
+39 reactions
+66 comments
 4 min read
-AI Detectors and Second-Language English: An FAQ for Developers
-Miles W
-# writing
-# learning
-1 comment
-5 min read
-The AI answered my question. The question was wrong.
-Raviraj Jariwala
-# productivity
-# webdev
-Running Your Team's Year-End Retro in 2026: My 7-Step Mac Workflow From 'What Did We Even Ship?' to Action Items People Do
-E Daugherty
-# macos
-Add Comment
-Export every Greenhouse job to CSV, pay ranges included
-Veridian Software
-# python
-# tutorial
-# api
-8 min read
-I Made My Portfolio Into MINECRAFT
-Gursimar
-# gamedev
-# design
-1 reaction
-1 min read
-California Has Fewer Open Jobs Per Worker Than Texas or Florida
-MobiusEngine Jobs
-# jobs
-# datascience
-2 min read
-EoR vs contractor in Indonesia (2026): what each route costs on top of salary
-Kelvin
-# remote
-# hiring
-# startup
-20 React Native interview questions senior engineers actually get asked (2026)
-Rinav Rishan
-# interview
-# reactnative
-# javascript
-25 min read
-How to Answer "Tell Me About a Time You Managed an Underperformer" (Without Sounding Like You're Blaming Them)
-RainbowRoadPrep
-# engineeringmanager
-# leadership
-The five stages of a late invoice, and the email to send at each one
-QuietKit
-Reading the public job feeds of Personio, Teamtailor and Pinpoint
-7 min read
-Middle management as we knew it is gone. I'm a coach now.
-Tomas Grasl
-# management
-The Postmortem I Wrote About Myself
+My Commit History Knows What I Won't Say.
 AheadKit
 # story
 # beginners
-6 min read
+1 reaction
+Add Comment
+5 min read
+A plus sign, Facebook's source code, and the Stack Overflow I miss
+Josip Codes
+# javascript
+# stackoverflow
+# webdev
+I Became a Tech Lead Overnight and Didn't Know How to Assign Tasks to Junior Developers
+Roman Popovych
+# leadership
+# softwareengineering
+# startup
+Mono went quiet on Nov 16. My whole Cloudflare account had hit one free limit
+Abdul Wasay Lodhi
+# showdev
+# buildinpublic
+1 comment
+1 min read
+7 SQL interview patterns, and the edge case each one hides
+Uttej I
+# sql
+# interview
+# database
+5 reactions
+Get jobs and salaries from Greenhouse, Lever and Ashby with their public APIs (Python)
+Japan Data
+# python
+# api
+# datascience
+A Self-Media Content Workflow with AI That Survives More Than Two Weeks
+Tao Luo
+# productivity
+Forward deployed engineer salary: what 41 employers post as base pay
+Denys Zaichenko
+for Denys
+# salary
+9 min read
+Writing an SEO scope of work a freelancer can deliver and a client can check
+Rocky V
+# seo
+# freelance
+Dev PJ: quanto você precisa faturar por hora para ter 13º e férias em 2027 (com Python)
+Caixa Redondo 2027
+# braziliandevs
+Why one probation meeting in month five is too late
+Sascha Mirow-Stanitzok
+# management
+Job alerts straight from company career pages (Greenhouse, Lever, Ashby and three more)
+Foundry Apps
+# tutorial
+7 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
-Salesforce SMTS Interview Experience (Offer Accepted)
 Want to make DEV your full-time job? We're hiring a Community Manager!
+Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
+The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 Don't Be a Proxy Between Me and Your AI
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
-The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-What an Anthropic hiring manager stopped asking candidates to do
 The 2026 Software Engineer Job Market in 6 Numbers
-Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
+What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
-My AI-assisted coding interview was a lesson in reading unfamiliar code
 Why Learn Rust in 2026? A Developer's Guide
+My AI-assisted coding interview was a lesson in reading unfamiliar code
+Company career page scraper: every open job from any company, by name or domain
 No Human Will Ever Write Code Better Than LLMs? Better at What?
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+DevOps / SRE Interview Master Guide
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

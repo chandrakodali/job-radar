@@ -96,7 +96,6 @@ AI Technical Engineer
 Finance Department
 Global Payroll Analyst
 GTM Finance Manager
-Senior Sales Compensation Analyst
 Revenue Technical Accounting Senior Manager
 IT & Sec Department
 Manager Security Engineer, Operations
@@ -141,7 +140,6 @@ Senior Solutions Architect, Enterprise
 Remote, Washington, United States, AMER
 Regional Director
 Remote, Illinois, United States, AMER
-Sales Director
 Enterprise Account Executive
 Remote, Minnesota, United States, AMER
 Business Development Representative (Sydney)
@@ -153,6 +151,7 @@ Remote, Texas, United States, AMER
 Senior Solutions Architect
 Manager, Sales Engineering Specialists
 Principal Partner Solutions Architect (GSI)
+Senior Sales Compensation Analyst
 Sales Compensation Manager Systems and Analytics ( East Coast)
 Senior Value Engineer
 Senior Pricing Enablement Manager
