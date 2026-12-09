@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Wed Dec 9, 4:00 PM CST from 15,868 company job boards and other sources.
+**47 jobs**, newest first. Updated Wed Dec 9, 4:30 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 974 matching jobs that job sites and feeds listed this week, 254 (26%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (2)](#wednesday-dec-2-2)
 
@@ -90,7 +92,7 @@ Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (8)](#tuesday-dec-8-8) · [
 | 11:00 PM | [Systems Engineer](https://careers-kyocera.icims.com/jobs/3731/systems-engineer/job) | Kyocera Document Solutions Am… | Santa Rosa, CA, United States | 45 | 4+ yrs exp; network work in the text |
 | 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
 <details><summary>Show</summary>
 
@@ -110,6 +112,7 @@ Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (8)](#tuesday-dec-8-8) · [
 | 11:00 PM | [UEWR System Administrator](https://careers-indyneinc.icims.com/jobs/5930/uewr-system-administrator/job) | InDyne | BEALE AFB, CA, United States | 30 | rules: 8+ yrs exp; network work in the text; needs: Security Clearance |
 | 11:00 PM | [Data Center Engineer](https://careers-industechnology.icims.com/jobs/2547/data-center-engineer/job) | INDUS Technology, Inc. | Newport, RI, United States | 55 | rules: 2+ yrs exp; no future H-1B sponsorship; network work in the te… |
 | 11:00 PM | [Senior Systems Administrator](https://careers-atlas-aerospace.icims.com/jobs/2639/senior-systems-administrator/job) | Atlas | Wichita, KS, United States | 30 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
+| 11:00 PM | [Cloud Network Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17137) | Kgs | Washington, DC, US (remote) | 42 | rules: 6+ yrs exp; needs: Public Trust clearance |
 | 10:09 PM | [Senior Network Engineer](https://jobs.lever.co/jobgether/2b4dd035-eef5-44d0-be60-10bb30fe7242) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:46 PM | [Network Security Engineer](https://jobs.ashbyhq.com/applied/fa47dbfb-9c03-4446-a1cc-bdbe2a30d655) | Applied Intuition | Sunnyvale (onsite) | 50 | rules: 8+ yrs exp; needs: ITAR |
 | 7:33 PM | [Network Specialist / C-sUAS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4712553) | Sherpa 6 | Alexandria, VA, United States | 45 | rules: 8+ yrs exp; needs: Security Clearance |
