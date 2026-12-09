@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**391 jobs**, newest first. Updated Wed Dec 9, 9:21 AM CST from 15,823 company job boards and other sources.
+**390 jobs**, newest first. Updated Wed Dec 9, 9:37 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 234 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,102 matching jobs that job sites and feeds listed this week, 1,342 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 9 (19)](#wednesday-dec-9-19) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (58)](#wednesday-dec-2-58)
+Jump to: [Wed 9 (19)](#wednesday-dec-9-19) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (57)](#wednesday-dec-2-57)
 
 ## Wednesday, Dec 9 (19)
 
@@ -378,7 +376,7 @@ Jump to: [Wed 9 (19)](#wednesday-dec-9-19) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 | 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 2 (58)
+## Wednesday, Dec 2 (57)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -439,9 +437,8 @@ Jump to: [Wed 9 (19)](#wednesday-dec-9-19) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | 10:05 AM | [Data Scientist I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704143) | 1Ca6E21B 05E4 4Ea7 96A8 E7C65… | USA | 78 | entry-level title; 0-2 yrs exp |
 | 10:02 AM | [Data Engineering Analyst - Corporate Technology](https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5089) | Jefferies | Jersey City, NJ, United States | 75 | 1+ yrs exp |
 | 9:46 AM | [Epic Applications Analyst - Healthy Planet](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/191008) | Northwell Health | Melville, Suffolk, United States | 75 | 1+ yrs exp |
-| 9:23 AM (seen) | [Data Acquisition Associate Imaging - Contract - 26430](https://jobs.jobvite.com/drillinginfo/job/oKj0Afwn) | Drillinginfo |  | 70 | entry-level title; 0-2 yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1658)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1638)
 
 <details><summary>Show</summary>
 
