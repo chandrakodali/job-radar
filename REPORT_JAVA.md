@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Wed Dec 9, 12:00 PM CST from 15,823 company job boards.
+**71 jobs**, newest first. Updated Wed Dec 9, 12:16 PM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 61 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 6,253 matching jobs that job sites and feeds listed this week, 3,023 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (5)](#wednesday-dec-2-5)
 
@@ -121,7 +119,7 @@ Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (21)](#tuesday-dec-8-21) · [
 | 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73967) | Ford Motor Company | Redford, MI, United States (hybrid) | 55 | 3+ yrs exp; sponsors visas; requires Java |
 | 12:30 PM | [Software Developer III](https://jobs.dayforcehcm.com/en-US/acv/CANDIDATEPORTAL/jobs/41456) | Acv | Buffalo, NY, US (remote) | 42 | 3+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (105)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
 
 <details><summary>Show</summary>
 
@@ -218,18 +216,10 @@ Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (21)](#tuesday-dec-8-21) · [
 | 2:14 PM | [Sr Software Engineer](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6447) | Myriad Genetics | United States (remote) | 27 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 1:42 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/reddit/jobs/8433650) | Reddit | New York City, NY | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 12:24 PM | [Cloud Software Engineer Sr](https://job-boards.greenhouse.io/eleviassociates/jobs/8222547003) | Eleviassociates | Fort Meade, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
-| 12:04 PM | [Sr Software Engineer](https://job-boards.greenhouse.io/eleviassociates/jobs/8222513003) | Eleviassociates | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
-| 11:39 AM | [Senior Software Engineer](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26016262) | Egug Fa Us2 Oraclecloud Com | Phoenix, AZ, United States (hybrid) | 30 | rules: 10+ yrs exp; senior title; requires Java; asks for 10+ years o… |
 | 11:30 AM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352476) | Oracle | United States | 25 | rules: 6+ yrs exp; senior title; requires Java; needs: security clear… |
-| date only | [Java Developer](https://setofx.applytojob.com/apply/xIflKsuuw2/Java-Developer) | Set of X | Annapolis Junction, MD | 45 | rules: 15+ yrs exp; needs: TS/SCI clearance |
-| date only | [Java Software Engineer with Python experience](https://setofx.applytojob.com/apply/69wc5MhGtR/Java-Software-Engineer-With-Python-Experience) | Set of X | Ft Meade; Hanover, MD | 60 | rules: 4+ yrs exp; needs: TS/SCI clearance |
-| date only | [Software Engineer Level 2 (AHT)](https://ngc.eightfold.ai/careers/job/1340075668222) | Ngc | Aurora, CO, US (onsite) | 60 | rules: 2+ yrs exp; requires Java; needs: Top Secret clearance |
-| date only | [Cloud Software Engineer, Level 3](https://independentsoftware.applytojob.com/apply/ExaDyYPQto/Cloud-Software-Engineer-Level-3) | Independent Software | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; needs: active TS |
-| date only | [Software Engineer (Backend Focus)](https://setofx.applytojob.com/apply/HFOgckJMru/Software-Engineer-Backend-Focus) | Set of X | Annapolis Junction, MD | 50 | rules: requires Java; needs: TS/SCI clearance |
-| date only | [Software Integration Engineer](https://setofx.applytojob.com/apply/KWuBA6fL8u/Software-Integration-Engineer) | Set of X | Annapolis Junction, MD | 45 | rules: 4+ yrs exp; requires Java; needs: TS/SCI clearance |
 | date only | [Senior Software Engineer (Boulder)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028117EXTERNALENGLOBAL) | Cisco | Boulder, Colorado, United States of Ame… | 25 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
+| date only | [Software Engineer Level 2 (AHT)](https://ngc.eightfold.ai/careers/job/1340075672217) | Ngc | Aurora, CO, US (onsite) | 60 | rules: 2+ yrs exp; requires Java; needs: Secret clearance |
 | date only | [Software Engineer Level 3 or 4 (AHT)](https://ngc.eightfold.ai/careers/job/1340075670836) | Ngc | Aurora, CO, US (onsite) | 58 | rules: 1+ yrs exp; senior title; requires Java; needs: Secret clearan… |
-| 11:00 PM | [Full Stack Software Developer](https://careers-gotyto.icims.com/jobs/2460/full-stack-software-developer/job) | TALON | Remote, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:00 PM | [Senior Software Developer](https://careers-bcore.icims.com/jobs/3529/senior-software-developer/job) | Bcore | VA, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
 
