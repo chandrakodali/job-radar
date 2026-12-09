@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**390 jobs**, newest first. Updated Wed Dec 9, 10:21 AM CST from 15,823 company job boards and other sources.
+**386 jobs**, newest first. Updated Wed Dec 9, 10:39 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-235 repeat listings (same company and title in another place or on another source) are merged into one row.
+234 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,151 matching jobs that job sites and feeds listed this week, 1,364 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (67)](#tuesday-dec-8-67) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (53)](#wednesday-dec-2-53)
+Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (67)](#tuesday-dec-8-67) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (49)](#wednesday-dec-2-49)
 
 ## Wednesday, Dec 9 (24)
 
@@ -382,7 +380,7 @@ Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (67)](#tuesday-dec-8-67) ·
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 | 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 2 (53)
+## Wednesday, Dec 2 (49)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -435,12 +433,8 @@ Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (67)](#tuesday-dec-8-67) ·
 | 10:57 AM | [Workforce AI Transformation Associate](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5094) | Verisk | Jersey City, NJ, United States (remote) | 72 | entry-level title |
 | 10:51 AM | [Software Engineer, Modeling and Simulation](https://job-boards.greenhouse.io/kairospower/jobs/6240950004) | Kairos Power | Alameda, CA or Remote (remote) | 77 | entry level (from the text); E-Verify |
 | 10:47 AM | [Information Security Engineer](https://job-boards.greenhouse.io/memx/jobs/5498769008) | MEMX | United States (remote) | 82 | 1+ yrs exp; entry level (from the text) |
-| 10:28 AM | [Data Scientist](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5091) | American Bureau of Shipping | Houston, TX, United States (hybrid) | 80 | 0-2 yrs exp |
-| 10:25 AM (seen) | [Entry Level Software Engineer 2027](https://careers.ibm.com/careers/JobDetail?jobId=146407) | IBM | Austin, United States (hybrid) | 65 | entry-level title |
-| 10:23 AM | [Business Analyst - Disputes](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809333) | JP Morgan Chase | Tampa, FL, United States | 75 | entry level (from the text) |
-| 10:21 AM | [Associate Consultant](https://jobs.smartrecruiters.com/Ramboll3/744000164837047-associate-consultant-) | Ramboll | Atlanta, Georgia, , United States | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1668)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1636)
 
 <details><summary>Show</summary>
 
@@ -692,13 +686,13 @@ Jump to: [Wed 9 (24)](#wednesday-dec-9-24) · [Tue 8 (67)](#tuesday-dec-8-67) ·
 | 11:07 AM | [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/9fff2278-a6dd-48e7-9507-32a13b2ff178) | Clera | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:02 AM | [Test Technician](https://job-boards.greenhouse.io/rocketems/jobs/4540772009) | Rocket EMS | San Jose,CA | 75 | rules: 2+ yrs exp; needs: ITAR |
 | 11:00 AM | [Business Systems Analyst (ITAM)](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/49325) | VITAS Healthcare | Miramar, FL, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Software Engineer - Integration and Test](https://ngc.eightfold.ai/careers/job/1340074462498) | Ngc | San Diego, CA, US +2 more (onsite) | 50 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | date only | [Solutions Engineer - US Commercial, Atlanta](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033099EXTERNALENGLOBAL) | Cisco | Atlanta, Georgia, United States of Amer… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Applied AI Engineer](https://jobs.jobvite.com/visionist/job/oAccBfwj) | Visionist | Columbia, MD, United States | 60 | rules: 4+ yrs exp; needs: security clearance |
 | date only | [Control Systems Engineer – Rapid Response Team, OMHS Field Technical …](https://www.amazon.jobs/en/jobs/10623227/control-systems-engineer-rapid-response-team-omhs-field-technical-support) | Amazon.com Services LLC | Coppell, Texas, USA +1 more | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Site Reliability Engineer (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2027347EXTERNALENGLOBAL) | Cisco | Dallas, Texas, United States of America… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Systems Administrator 2 (FST - 157)](https://jobs.jobvite.com/sagecor/job/o3acBfwK) | SageCor Solutions | Annapolis Junction, Maryland, United St… | 33 | rules: 10+ yrs exp; needs: Active TS/SCI |
+| date only | [Software Engineer - Integration and Test](https://ngc.eightfold.ai/careers/job/1340074462498) | Ngc | San Diego, CA, US +1 more (onsite) | 50 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | date only | [Robotics Field Hardware Support Engineer, Robotics Technical Services…](https://www.amazon.jobs/en/jobs/10622790/robotics-field-hardware-support-engineer-robotics-technical-services-rts) | Amazon.com Services LLC | Salinas, California, USA | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [IT Apex Cupid Analyst](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12462) | UCSF | San Francisco, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, FinTech Ledger Technology](https://www.amazon.jobs/en/jobs/10622826/software-development-engineer-fintech-ledger-technology) | Amazon.com Services LLC | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
