@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Tue Dec 8, 11:05 PM CST from 15,868 company job boards.
+**72 jobs**, newest first. Updated Tue Dec 8, 11:56 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-64 repeat listings (same company and title in another place or on another source) are merged into one row.
+63 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (13)](#thursday-dec-3-13) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (1)](#tuesday-dec-1-1)
+Coverage check: of 5,731 matching jobs that job sites and feeds listed this week, 2,699 (47%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (13)](#thursday-dec-3-13) · [Wed 2 (11)](#wednesday-dec-2-11)
 
 ## Tuesday, Dec 8 (21)
 
@@ -20,7 +22,7 @@ Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | 2:00 PM | [Sr Software Engineer - Delivery Matching](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302459) | Uber | San Francisco, CA, United States; Sunny… | 40 | 3+ yrs exp; senior title; requires Java |
 | 1:24 PM | [Java Full Stack Engineer - Professional](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/715912) | HEXAWARE | United States | 65 | repost |
 | 12:51 PM | [Software Engineer](https://www.fanduel.careers/open-positions?gh_jid=8430228) | Fanduel | Atlanta, Georgia, United States | 50 | requires Java |
-| 12:32 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143717) | IBM | Plano, United States +3 more (hybrid) | 50 |  |
+| 12:32 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143717) | IBM | Plano, United States +2 more (hybrid) | 50 |  |
 | 12:30 PM | [Software Development Engineer – Apps, Enterprise Technology Services](https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services) | Apple | United States of America | 50 | requires Java |
 | 12:17 PM | [Software Engineer](https://johndeere.eightfold.ai/careers/job/137484450757) | John Deere | Johnston, IA, US (onsite) | 50 | 3+ yrs exp; requires Java |
 | 11:34 AM | [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017535) | American Express | TX, United States (remote) | 37 | 4+ yrs exp; requires Java |
@@ -114,12 +116,6 @@ Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | date only | [Digital Software Engineer Intermediate Analyst Officer](https://citi.eightfold.ai/careers/job/859039178228) | Citi | Irving, TX, US (hybrid) | 58 | 2+ yrs exp; requires Java |
 | date only | [Sr. Java Full Stack Developer](https://hdjassociates.zohorecruit.com/jobs/Careers/387481000007684155/Sr-Java-Full-Stack-Developer) | Hdjassociates | Pittsburgh, Pennsylvania, United States | 43 | senior title, years not stated |
 | 9:18 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/kayak/fd8e3038-dde9-40ed-9dba-6b3b49ecb7d3) | KAYAK | Concord Office (hybrid) | 45 | senior title, years not stated; requires Java |
-
-## Tuesday, Dec 1 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:22 PM | [Sr. Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=64b85cdf-e793-428c-847d-3c083156603d&ccId=1593362092_8566&jobId=9201496631650_55&lang=en_US) | 64B85Cdf E793 428C 847D 3C083… |  | 50 | 3+ yrs exp; senior title; E-Verify; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (106)
 
