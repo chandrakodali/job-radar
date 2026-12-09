@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Tue Dec 8, 7:16 PM CST from 15,868 company job boards.
+**74 jobs**, newest first. Updated Tue Dec 8, 7:59 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 65 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,597 matching jobs that job sites and feeds listed this week, 2,621 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (20)](#tuesday-dec-8-20) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (13)](#thursday-dec-3-13) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (3)](#tuesday-dec-1-3)
 
@@ -122,13 +124,15 @@ Jump to: [Tue 8 (20)](#tuesday-dec-8-20) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | 11:00 PM | [Software Engineer-Compliance Engineering](https://careers-cotiviti.icims.com/jobs/23820/software-engineer-compliance-engineering/job) | Cotiviti | Remote, United States | 60 | 2+ yrs exp; requires Java |
 | 11:00 PM | [Software Engineer II](https://careers-mercuryinsurance.icims.com/jobs/8211/software-engineer-ii/job) | Mercury Insurance | Remote, United States | 55 | 2+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (102)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (104)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:45 PM | [Software Engineer – CEM Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=385aef2c-8264-416b-b765-e721a66bcec6&ccId=19000101_000001&jobId=9206157737342_64&lang=en_US) | 385Aef2C 8264 416B B765 E721A… | Client Site - San Antonio, TX | 45 | rules: 3+ yrs exp; requires Java; needs: security clearance |
+| 7:53 PM | [Senior Software Engineer, Spend](https://jobs.ashbyhq.com/airwallex/fd520779-25ce-427e-9082-0856ea194624) | Airwallex | US - San Francisco (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
+| 7:26 PM | [Software Engineer II](https://jobs.smartrecruiters.com/Dominos/744000166100881-software-engineer-ii) | Domino's | Ann Arbor, MI, United States | 25 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 6:58 PM | [Senio Software Engineer](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14) | Snowflake | US-CA-Menlo Park | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 5:30 PM | [API Developer](https://jobs.lever.co/pingwind/1de2241c-1acc-4968-b5cd-4e04fdffc98e) | PingWind | Remote (remote) | 27 | rules: 8+ yrs exp; requires Java; needs: Public Trust clearance |
 | 3:43 PM | [Software Engineer](https://ford.eightfold.ai/careers/job/563568453815882) | Ford | Dearborn, MI, US (hybrid) | 35 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
