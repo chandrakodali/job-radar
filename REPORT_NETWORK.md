@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Wed Dec 9, 11:44 AM CST from 15,868 company job boards and other sources.
+**42 jobs**, newest first. Updated Wed Dec 9, 12:27 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (5)](#wednesday-dec-2-5)
+Coverage check: of 960 matching jobs that job sites and feeds listed this week, 248 (25%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (3)](#wednesday-dec-2-3)
 
 ## Wednesday, Dec 9 (6)
 
@@ -77,22 +79,22 @@ Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mo
 | 8:37 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017215396-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
 | 2:00 AM | [CHG - I.T. - Network Security Engineer](https://jobs.dayforcehcm.com/en-US/dtlvgroup/Circa/jobs/22307) | Dtlvgroup | Las Vegas, NV, US | 60 | 3+ yrs exp |
 
-## Wednesday, Dec 2 (5)
+## Wednesday, Dec 2 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Systems Engineer](https://careers-kyocera.icims.com/jobs/3731/systems-engineer/job) | Kyocera Document Solutions Am… | Santa Rosa, CA, United States | 45 | 4+ yrs exp; network work in the text |
 | 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp; network work in the text |
 | 2:05 PM | [Network Engineer](https://stripe.com/jobs/search?gh_jid=8407673) | Stripe | San Francisco | 65 |  |
-| 12:08 PM | [Infrastructure Engineer - IT Operations](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118410) | INTEGRIS Health | OK, United States (onsite) | 50 | 4+ yrs exp; network work in the text |
-| 12:02 PM (seen) | [Network Administrator](https://jobs.jobvite.com/jbs/job/oMpUAfwp) | JBS Foods | Carrollton, Georgia | 45 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (86)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (87)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:20 PM | [Network & Systems Administrator (Level III)](https://jobs.workable.com/view/4z3b7KzasZWaDVLhDSXb6C/network-%26-systems-administrator-(level-iii)-in-thornton-at-miller-international-inc.) | Miller International Inc. | Thornton, Colorado (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
+| 11:40 AM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/astranis/jobs/4734821006) | Astranis | San Francisco | 30 | rules: 6+ yrs exp; senior title; network work in the text; needs: mus… |
 | 11:05 AM | [Space Datacenter Networking Engineer](https://jobs.ashbyhq.com/cowboyspace/287b0b0a-1829-460b-9b2b-41185c92233d) | Cowboy Space | San Carlos, California (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Senior 5G Core Network & Security Engineer](https://rpigroup.applytojob.com/apply/svOjswVWhx/Senior-5G-Core-Network-Security-Engineer) | RPI Group Inc | San Diego, CA | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: sec… |
 | 8:25 AM | [Telecommunications Network Analyst I-59024-001](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044493) | Ejis Fa Us6 Oraclecloud Com | United States | 50 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
@@ -176,7 +178,6 @@ Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mo
 | 2:02 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6278401004?gh_jid=6278401004) | Redwood Materials | San Francisco, California, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:14 PM | [Senior Network Security & Automation Engineer (L 3)](https://job-boards.greenhouse.io/rocketems/jobs/4530960009) | Rocket EMS | San Jose,CA | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: ITAR |
-| date only | [Network Engineer](https://setofx.applytojob.com/apply/IlL7qe4jbH/Network-Engineer) | Set of X | Ft Meade; Hanover, MD | 45 | rules: 12+ yrs exp; needs: TS/SCI clearance |
 | date only | [Software Integration & Cloud Infrastructure Engineer](https://ngc.eightfold.ai/careers/job/1340075669945) | Ngc | San Diego, CA, US; El Segundo, CA, US (onsite) | 50 | rules: 3+ yrs exp; network work in the text; needs: secret clearance |
 | 11:00 PM | [System Administrator](https://careers-e2.icims.com/jobs/6859/system-administrator/job) | E2 Consulting Engineers | Emeryville, CA, United States | 25 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; networ… |
 
