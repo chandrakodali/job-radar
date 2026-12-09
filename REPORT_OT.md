@@ -1,10 +1,19 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**7 jobs**, newest first. Updated Tue Dec 8, 4:46 PM CST from 15,868 company job boards and other sources.
+**9 jobs**, newest first. Updated Tue Dec 8, 6:30 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
+Coverage check: of 1,667 matching jobs that job sites and feeds listed this week, 561 (33%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
+
+## Tuesday, Dec 8 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 5:46 PM | [SCADA Engineer](https://jobs.workable.com/view/gywPRyoDjYCy2qBZymkoNf/remote-scada-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (remote) (remote) | 62 |  |
+| date only | [SCADA Engineer](https://apply.workable.com/terabase-energy/j/BDA9FF153A/) | Terabase | Berkeley, California, United States (remote) | 65 | 2+ yrs exp |
 
 ## Monday, Dec 7 (1)
 
@@ -35,7 +44,7 @@ Jump to: [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 12:21 PM | [CDL / Hourly Pay with OT / FREE Benefits (Operations Specialist)](https://job-boards.greenhouse.io/stackav/jobs/5317549007) | StackAV | New Stanton, PA (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075741606) | Ngc | Iuka, MS, US +1 more (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret clearance |
+| date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075741606) | Ngc | Iuka, MS, US (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret clearance |
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
 | 7:53 AM | [Sr. Industrial Security Specialist](https://www.esri.com/careers/5317007007?gh_jid=5317007007) | Esri | Vienna, Virginia, United States | 45 | rules: 5+ yrs exp; senior title; needs: Security clearance |
 | 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; needs: Security Clear… |
