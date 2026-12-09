@@ -1,18 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**72 jobs**, newest first. Updated Tue Dec 8, 5:15 PM CST from 15,868 company job boards.
+**74 jobs**, newest first. Updated Tue Dec 8, 5:57 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-65 repeat listings (same company and title in another place or on another source) are merged into one row.
+66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (18)](#tuesday-dec-8-18) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (13)](#thursday-dec-3-13) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (3)](#tuesday-dec-1-3)
+Coverage check: of 6,034 matching jobs that job sites and feeds listed this week, 2,765 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 8 (18)
+Jump to: [Tue 8 (20)](#tuesday-dec-8-20) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (13)](#thursday-dec-3-13) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (3)](#tuesday-dec-1-3)
+
+## Tuesday, Dec 8 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 4:58 PM | [Senior Software Engineer, Systems Infrastructure, Public Key Infra](https://jobs.smartrecruiters.com/LinkedIn3/744000166077550-senior-software-engineer-systems-infrastructure-public-key-infra) | LinkedIn | Mountain View, CA, United States | 65 | 2+ yrs exp; senior title; E-Verify; requires Java |
+| 5:01 PM | [Senior Software Engineer, Systems Infrastructure, Public Key Infra](https://jobs.smartrecruiters.com/LinkedIn3/744000166077550-senior-software-engineer-systems-infrastructure-public-key-infra) | LinkedIn | Mountain View, CA, United States | 65 | 2+ yrs exp; senior title; E-Verify; requires Java; repost |
 | 4:20 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557026831) | Microsoft | MX +1 more (onsite) | 50 | location unclear; requires Java |
 | 4:10 PM | [Senior Software Engineer - Data](https://microsoft.eightfold.ai/careers/job/1970393556998407) | Microsoft | Redmond, WA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 | 2:52 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/353368) | Eeho Fa Us2 Oraclecloud Com | Austin, TX, United States | 50 | 2+ yrs exp; requires Java |
@@ -25,6 +27,8 @@ Jump to: [Tue 8 (18)](#tuesday-dec-8-18) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | 11:34 AM | [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017535) | American Express | TX, United States (remote) | 37 | 4+ yrs exp; requires Java |
 | 11:23 AM | [Software Engineer III (Full Stack)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809736) | JP Morgan Chase | Jersey City, NJ, United States +7 more | 45 | 3+ yrs exp; senior title; requires Java |
 | date only | [Software Engineer](https://apply.workable.com/pavago/j/4BCDA6E3D9/) | Pavago | United States (remote) | 47 | requires Java |
+| date only | [Backend Java Developer](https://citi.eightfold.ai/careers/job/859039178231) | Citi | Irving, TX, US (hybrid) | 80 | 2+ yrs exp |
+| date only | [Software Engineer](https://careers.acuityinc.com/job/Washington-Software-Engineer-MO-63090/1457028600/) | Acuity | Washington, MO, US | 50 | E-Verify; no future H-1B sponsorship; requires Java |
 | 9:34 AM | [Graduate - Software Engineer (Java/Linux)](https://amdocs.eightfold.ai/careers/job/563431015331019) | Amdocs | Brampton, ON, CA (hybrid) | 90 | entry-level title; 0-2 yrs exp |
 | 9:19 AM | [ATM Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717811) | Caf8D8F9 Fb8E 4B37 8C79 16A37… | USA | 45 | 3+ yrs exp; requires Java |
 | 8:00 AM | [Software Engineer II](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26675) | Pearson | Bloomington, MN, United States (remote) | 37 | 3+ yrs exp; requires Java |
@@ -120,13 +124,14 @@ Jump to: [Tue 8 (18)](#tuesday-dec-8-18) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | 11:00 PM | [Software Engineer-Compliance Engineering](https://careers-cotiviti.icims.com/jobs/23820/software-engineer-compliance-engineering/job) | Cotiviti | Remote, United States | 60 | 2+ yrs exp; requires Java |
 | 11:00 PM | [Software Engineer II](https://careers-mercuryinsurance.icims.com/jobs/8211/software-engineer-ii/job) | Mercury Insurance | Remote, United States | 55 | 2+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (101)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (102)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:45 PM | [Software Engineer – CEM Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=385aef2c-8264-416b-b765-e721a66bcec6&ccId=19000101_000001&jobId=9206157737342_64&lang=en_US) | 385Aef2C 8264 416B B765 E721A… | Client Site - San Antonio, TX | 45 | rules: 3+ yrs exp; requires Java; needs: security clearance |
+| 5:30 PM | [API Developer](https://jobs.lever.co/pingwind/1de2241c-1acc-4968-b5cd-4e04fdffc98e) | PingWind | Remote (remote) | 27 | rules: 8+ yrs exp; requires Java; needs: Public Trust clearance |
 | 3:43 PM | [Software Engineer](https://ford.eightfold.ai/careers/job/563568453815882) | Ford | Dearborn, MI, US (hybrid) | 35 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
 | 3:43 PM | [Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/70773) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
 | 2:56 PM (seen) | [Software Engineer 4 - Database Management Services](https://jobs.jobvite.com/nutanix/job/oTcTAfwi) | Nutanix |  | 10 | rules: 5+ yrs exp; location unclear; requires Java; asks for 5+ years… |
