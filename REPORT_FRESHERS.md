@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**389 jobs**, newest first. Updated Wed Dec 9, 8:20 AM CST from 15,823 company job boards and other sources.
+**389 jobs**, newest first. Updated Wed Dec 9, 8:36 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 236 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,092 matching jobs that job sites and feeds listed this week, 1,340 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (15)](#wednesday-dec-9-15) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (60)](#wednesday-dec-2-60)
 
@@ -439,7 +437,7 @@ Jump to: [Wed 9 (15)](#wednesday-dec-9-15) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | 9:07 AM | [Quality Assurance Engineer](https://job-boards.greenhouse.io/racapitalmanagementllc/jobs/5496886008) | RA Capital Management | Boston, MA | 70 | 1+ yrs exp; no future H-1B sponsorship |
 | 8:46 AM | [Application Engineer Analytical Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000164811120-application-engineer-analytical-instrumentation) | Anton Paar | Ashland, VA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1654)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1638)
 
 <details><summary>Show</summary>
 
@@ -637,7 +635,6 @@ Jump to: [Wed 9 (15)](#wednesday-dec-9-15) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | 11:07 AM | [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/9fff2278-a6dd-48e7-9507-32a13b2ff178) | Clera | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:02 AM | [Test Technician](https://job-boards.greenhouse.io/rocketems/jobs/4540772009) | Rocket EMS | San Jose,CA | 75 | rules: 2+ yrs exp; needs: ITAR |
 | 11:00 AM | [Business Systems Analyst (ITAM)](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/49325) | VITAS Healthcare | Miramar, FL, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Software Engineer / Software Developer](https://jobs.jobvite.com/altamiracorps/job/oH2cBfwg) | Altamira Technologies | Fairborn, OH, United States | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
 | date only | [Software Engineer - Integration and Test](https://ngc.eightfold.ai/careers/job/1340074462498) | Ngc | San Diego, CA, US +2 more (onsite) | 50 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | date only | [Solutions Engineer - US Commercial, Atlanta](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033099EXTERNALENGLOBAL) | Cisco | Atlanta, Georgia, United States of Amer… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Applied AI Engineer](https://jobs.jobvite.com/visionist/job/oAccBfwj) | Visionist | Columbia, MD, United States | 60 | rules: 4+ yrs exp; needs: security clearance |
@@ -662,6 +659,7 @@ Jump to: [Wed 9 (15)](#wednesday-dec-9-15) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | date only | [Analytics Engineer I](https://apply.workable.com/thorlabs/j/40BC2A67B2/) | Thorlabs | Newton, New Jersey, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | date only | [2027 Associate Systems Engineer/Systems Engineer - Gilbert AZ](https://ngc.eightfold.ai/careers/job/1340074147277) | Ngc | Gilbert, AZ, US (onsite) | 80 | rules: entry-level title; needs: security clearance |
 | date only | [2027 Associate Software Systems Engineer / Software Systems Engineer …](https://ngc.eightfold.ai/careers/job/1340075765183) | Ngc | Huntsville, AL, US (onsite) | 80 | rules: entry-level title; needs: security clearance |
+| date only | [Software Engineer / Software Developer](https://jobs.jobvite.com/altamiracorps/job/oH2cBfwg) | Altamira Technologies | Fairborn, OH, United States | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
 | date only | [SFMC Email Developer](https://abstra.bamboohr.com/careers/248) | Abstra | Remote | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Sentinel - Natural & Induced Environments Systems Engineer (T3) - 207…](https://ngc.eightfold.ai/careers/job/1340075423810) | Ngc | Roy, UT, US (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | date only | [Site Reliability Engineer](https://niyamit.bamboohr.com/careers/458) | Niyamit | Fairfax, Virginia, United States | 60 | rules: 3+ yrs exp; needs: security clearance |
