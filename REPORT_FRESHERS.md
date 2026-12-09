@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**375 jobs**, newest first. Updated Wed Dec 9, 11:21 AM CST from 15,823 company job boards and other sources.
+**374 jobs**, newest first. Updated Wed Dec 9, 11:37 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 243 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,151 matching jobs that job sites and feeds listed this week, 1,364 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 9 (29)](#wednesday-dec-9-29) · [Tue 8 (67)](#tuesday-dec-8-67) · [Mon 7 (82)](#monday-dec-7-82) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (32)](#wednesday-dec-2-32)
+Jump to: [Wed 9 (29)](#wednesday-dec-9-29) · [Tue 8 (67)](#tuesday-dec-8-67) · [Mon 7 (82)](#monday-dec-7-82) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (31)](#wednesday-dec-2-31)
 
 ## Wednesday, Dec 9 (29)
 
@@ -388,7 +386,7 @@ Jump to: [Wed 9 (29)](#wednesday-dec-9-29) · [Tue 8 (67)](#tuesday-dec-8-67) ·
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 | 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 2 (32)
+## Wednesday, Dec 2 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -423,9 +421,8 @@ Jump to: [Wed 9 (29)](#wednesday-dec-9-29) · [Tue 8 (67)](#tuesday-dec-8-67) ·
 | 2:19 PM | [Metrology Data Analyst - Quality Dept](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201338526365_372&lang=en_US) | 25319558 D6A9 48Ab 93D2 99E48… | Moraine, OH | 75 | entry level (from the text) |
 | 12:35 PM | [Epic Security Analyst - It Applications Integration](https://erym.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28951) | Erym Fa Us6 Oraclecloud Com | SC, United States (hybrid) | 90 | 1+ yrs exp; entry level (from the text) |
 | 12:23 PM (seen) | [Entry Level Hardware Developer 2027 -Poughkeepsie, NY](https://careers.ibm.com/careers/JobDetail?jobId=130784) | IBM | POUGHKEEPSIE, United States (hybrid) | 65 | entry-level title |
-| 11:30 AM | [Overnight Fleet Support Administrator (Ronald Reagan Washington Natio…](https://jobs.smartrecruiters.com/SIXT/744000164853169-overnight-fleet-support-administrator-ronald-reagan-washington-national-airport-) | Sixt | Arlington, Virginia, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1663)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1629)
 
 <details><summary>Show</summary>
 
