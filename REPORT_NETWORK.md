@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**42 jobs**, newest first. Updated Wed Dec 9, 12:43 PM CST from 15,868 company job boards and other sources.
+**42 jobs**, newest first. Updated Wed Dec 9, 1:27 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 960 matching jobs that job sites and feeds listed this week, 248 (25%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (3)](#wednesday-dec-2-3)
 
@@ -85,7 +87,7 @@ Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mo
 | 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp; network work in the text |
 | 2:05 PM | [Network Engineer](https://stripe.com/jobs/search?gh_jid=8407673) | Stripe | San Francisco | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (87)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (86)
 
 <details><summary>Show</summary>
 
@@ -175,7 +177,6 @@ Jump to: [Wed 9 (6)](#wednesday-dec-9-6) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mo
 | 2:34 PM | [Sr. Special Communications Systems Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4732073006?gh_jid=4732073006) | Accenture | Springfield, VA | 20 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; network… |
 | 2:02 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6278401004?gh_jid=6278401004) | Redwood Materials | San Francisco, California, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:14 PM | [Senior Network Security & Automation Engineer (L 3)](https://job-boards.greenhouse.io/rocketems/jobs/4530960009) | Rocket EMS | San Jose,CA | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: ITAR |
 | date only | [Software Integration & Cloud Infrastructure Engineer](https://ngc.eightfold.ai/careers/job/1340075669945) | Ngc | San Diego, CA, US; El Segundo, CA, US (onsite) | 50 | rules: 3+ yrs exp; network work in the text; needs: secret clearance |
 | 11:00 PM | [System Administrator](https://careers-e2.icims.com/jobs/6859/system-administrator/job) | E2 Consulting Engineers | Emeryville, CA, United States | 25 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; networ… |
 
