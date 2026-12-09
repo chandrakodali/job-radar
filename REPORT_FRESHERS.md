@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**385 jobs**, newest first. Updated Wed Dec 9, 3:47 PM CST from 15,823 company job boards and other sources.
+**384 jobs**, newest first. Updated Wed Dec 9, 4:03 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 263 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,221 matching jobs that job sites and feeds listed this week, 1,390 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (52)](#wednesday-dec-9-52) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (82)](#monday-dec-7-82) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (75)](#thursday-dec-3-75) · [Wed 2 (22)](#wednesday-dec-2-22)
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (52)](#wednesday-dec-9-52) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (82)](#monday-dec-7-82) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (75)](#thursday-dec-3-75) · [Wed 2 (21)](#wednesday-dec-2-21)
 
 ## Thursday, Dec 10 (1)
 
@@ -413,7 +411,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (52)](#wednesday-dec-9-52) �
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 | 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 2 (22)
+## Wednesday, Dec 2 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -438,7 +436,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (52)](#wednesday-dec-9-52) �
 | 4:14 PM | [Data Center Technician I - Ohio](https://ericsson.eightfold.ai/careers/job/563121777647293) | Ericsson | New Albany, OH, US (onsite) | 75 | entry-level title; no future H-1B sponsorship |
 | 4:11 PM | [IT Service Desk Analyst - On-Site](https://job-boards.greenhouse.io/hermansoncompany/jobs/5499713008) | Hermansoncompany | Kent, Washington, United States | 75 | 1+ yrs exp |
 | 4:03 PM | [Embedded Security Operations Center Operator](https://jobs.smartrecruiters.com/SibyllineLtd/744000164903381-embedded-security-operations-center-operator) | SibyllineLtd | Los Angeles, CA, United States | 75 | 1+ yrs exp; repost |
-| 3:48 PM | [Recovery Support Specialist-As Needed, Mobile Crisis Response](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164900419-recovery-support-specialist-as-needed-mobile-crisis-response) | Northwestern Medicine | DeKalb, IL, United States | 75 | entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1641)
 
