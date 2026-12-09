@@ -53,10 +53,11 @@ We are Artificial Societies. Thank you for being part of our journey.
 Open positions
 Engineering
 ML Engineer London
-Forward Deployed Engineer London
 Member of Technical Staff London
 Growth Engineer London
 Lead Product Engineer London
+Deployment
+Forward Deployed Engineer London
 Operations
 Founders Associate London
 Sales

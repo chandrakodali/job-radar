@@ -7,7 +7,7 @@ Everyone who applied
 Agents found who fits
 Your team let them through
 Humans and agents
-Agents do the recruiting. They bring every move, with its evidence, and your team makes the calls.
+Agents do the recruiting. They bring their moves, with its evidence, and your team makes the calls.
 to evidence
 First email to Maya Drafted from the profile Sent
 Sample data
@@ -56,9 +56,9 @@ Your candidates
 Your history
 The move
 How is Hyperdesk different from Ashby?
-Hyperdesk is built around agents. They do the sourcing, application review, scheduling and interview notes inside the ATS, and bring every move to your team to approve, with the evidence behind it.
+Hyperdesk is built around agents. They do the sourcing, application review, scheduling and interview notes inside the ATS, and bring their moves to your team to approve, with the evidence behind it.
 Does the AI decide who we hire?
-No. The agents propose moves and show their sources. Nothing reaches a candidate until someone on your team approves it, in Hyperdesk or in Slack.
+No. The agents propose moves and show their sources. Nothing reaches a candidate until someone on your team approves it, in Hyperdesk or in Slack, unless an admin chooses to let some kinds of steps run on their own (Auto-run).
 We use Ashby, Greenhouse or Lever. Can we switch?
 Yes. We import your jobs, candidates and history, and walk you through the move on a call.
 Meet your agents

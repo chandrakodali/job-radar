@@ -1,0 +1,86 @@
+New in Learn Python: Part IV, Dictionaries & Data. Free Course!
+Start Part IV
+Dismiss
+Become a Better Dev
+We teach you the essential skills to succeed as a dev in the AI age.
+Try it for free
+Takes 2 min - no signup
+Join 2 million learners from companies like
+Discover
+Started
+Completed
+Filter 74 results...
+Most Popular
+The Fullstack Developer Path
+Fullstack 20 modules Beginner Duration
+114.6 hrs
+Learn the entire stack from backend to frontend. Focused on hireable skills from the JavaScript ecosystem, including React, Node, Express, Next, TypeScript, and even AI engineering. A one-stop shop for breaking into tech.
+Pro Hot
+Learn Agentic Coding
+AI 31 lessons Intermediate Duration
+112 min
+Learn to code the modern way with an AI coding agent. Cover prompting, planning, testing, Git, permissions, MCP, skills, secrets, and more, while building software faster and more reliably with AI.
+Free New
+Learn React
+In partnership with MDN
+React 6 modules Intermediate Duration
+15.3 hrs
+This is the ideal starting point for anyone eager to learn modern React basics in the most interactive, hands-on way possible.
+Free Hot
+Learn JavaScript
+JavaScript 8 modules Beginner Duration
+9.4 hrs
+Learn the basics of JavaScript by solving 140+ interactive coding challenges. Along the way you will build a game, a browser extension, and even a mobile app!
+The Backend Developer Path
+Backend_ 12 modules Intermediate Duration
+40.1 hrs
+The comprehensive path to becoming a backend developer. Focused on in-demand skills from the JavaScript ecosystem, including Node, Express, and TypeScript, this path also explores databases, cybersecurity, DevOps, APIs, algorithms, and more.
+Pro Updated
+Learn AI Agents
+AI 32 lessons Intermediate Duration
+2.9 hrs
+Go beyond chatbots and learn how to build AI agents that reason, use tools, call APIs, and complete multi-step tasks. Create LLM-powered systems that plan, make decisions, and take meaningful action in real-world applications.
+Pro
+The Frontend Developer Path
+Frontend 13 modules Beginner Duration
+81.8 hrs
+Launch your career as a frontend developer with this immersive path. Created in collaboration with Mozilla MDN, ensuring that you'll learn the latest best practices for modern web development, and stand out from other job applicants.
+Learn HTML and CSS
+CSS 6 modules Beginner Duration
+6.4 hrs
+This course will teach you HTML and CSS through building and deploying five awesome projects. It is also fully interactive, with over 75 coding challenges. There are no prerequisites, so it is suitable for absolute beginners.
+The AI Engineer Path
+AI 9 modules Intermediate Duration
+13.2 hrs
+Build apps powered by generative AI - an essential skill for product teams at startups, agencies, and large corporations. Learn about agents, RAG, MCP, multimodality, context engineering, and more.
+Learn Git and Github
+Fullstack 41 lessons Intermediate Duration
+Learn how to confidently track changes, experiment safely, and collaborate on real projects using the same workflows professional developers rely on every day.
+Pro New
+Learn Cybersecurity
+Backend 4 modules Intermediate Duration
+5.1 hrs
+Learn the security mindset that separates professional developers from hobbyists. Through hands-on challenges, you'll learn to identify vulnerabilities, defend against common attacks, and build applications users can trust.
+Data Structures and Algorithms
+Algorithms 61 lessons Advanced Duration
+4.7 hrs
+Build a solid foundation in data structures and algorithms, the key to writing efficient code and acing technical interview challenges. You'll learn Big O, recursion, sorting, searching, and core data structures like stacks, queues, trees, and graphs, all with tons of challenges.
+Learn Python
+Python 4 modules Beginner Duration
+6 hrs
+Discover Python, one of the most in-demand programming languages, from the ground up, building four real projects along the way: an expense-splitting app, a word-scramble game, and a karaoke queue manager.
+Learn SQL
+Fullstack 50 lessons Beginner Duration
+3.5 hrs
+Discover how to build efficient, data-driven applications using SQL, the essential database language.
+Learn TypeScript
+TypeScript 79 lessons Intermediate Duration
+4.3 hrs
+This course introduces you to the essential building blocks of TypeScript through a hands-on approach. You'll explore the fundamentals of TypeScript, TS in React and TS in Express, plus build a TS-based project.
+Free
+Learn Node.js
+Fullstack 50 lessons Intermediate Duration
+3.8 hrs
+Discover how to craft fast, efficient backends with Node.js, the go-to runtime for modern web developers. From APIs to fullstack apps, see how Node.js makes backend development smooth, scalable, and fun.
+Allow
+Deny

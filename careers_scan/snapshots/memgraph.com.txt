@@ -1,6 +1,6 @@
 Join our Community Call: Introducing Memgraph Lore: The Graph Intelligence Workspace →
 Get a demo
-Get started
+Download
 Careers
 Help us build the future of graph computation
 We can't get there alone. Take a look at the jobs below to see if we're a good match.
@@ -25,17 +25,18 @@ Home-office and team benefits
 Funds to equip you with the right tools. From your desk setup to team gatherings, we invest in what helps you work and connect well.
 Open positions
 Please remember to submit your applications in English. It helps us get to know you better!
+Get started
 Don't see the right position for you at this moment?
 Apply through Open Applications and the team will keep you in mind for future openings.
 Apply now Request 30-day trial
-Product
-Database Tools & integrations Lab Vector search Zero ETL
+Products
+Memgraph Memgraph Zero Lore Memgraph Lab Tools & integrations Vector search
+Enterprise
+Overview AI Platform 30-day trial Pricing JumpStart Partners Support Legal
+Resources
+Docs Set up Lore Blog On demand Office hours Use cases GraphRAG demo
 Compare
 vs Neo4j vs ArangoDB vs FalkorDB vs Amazon Neptune
-Enterprise
-Overview AI Platform Pricing Partners Support Legal 30-day trial
-Resources
-Docs Use Cases Blog On demand GraphRAG demo Office hours
 Company
-About us Careers Media Contact us
+About us Careers Contact us Media
 Terms & Privacy

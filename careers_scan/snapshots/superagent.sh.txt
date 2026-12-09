@@ -29,8 +29,10 @@ Dependency Validation
 Find out which dependency vulnerabilities affect your app and which updates fix them.
 Image Validation
 Check which advisories affect your container images and verify that replacements fix them and start successfully.
+Site Guard
+Deploy decoys through your existing DNS connection. When a hacking agent takes the bait, Block mode stops its follow-up requests at the edge.
+More products
 Script Guard
-Track changes to third-party scripts on your website and investigate suspicious code.
 “Superagent lets us focus on what Capchase does well. Even as threats increase, we can sleep at night knowing Superagent is there to help keep us safe.”
 Edited for clarity
 Daniel Füvesi
@@ -63,13 +65,12 @@ You get ongoing product and model updates backed by security research. Security 
 You do the work of a security company. Track research, update prompts and tests, and give agents past findings and decisions.
 Changelog
 View changelog
+Dec 8, 2026
+Catch AI hacking tools like Strix and ARTEX with decoys on your Cloudflare-proxied app, block their follow-up requests, and get webhook alerts when a visitor takes the bait.
 Nov 24, 2026
 Superagent for Slack
 Ask Superagent about security risk in Slack, start red-team assessments, and get verified findings in your channels.
 Track website scripts through Cloudflare, compare captured versions, and get alerts when Superagent finds suspicious code.
-Nov 21, 2026
-Wildcard tags for image validation
-Track deployment tags with wildcards and follow the newest matching image versions in Amazon ECR and Google Artifact Registry.
 Frequently asked questions
 How do I get started?
 Create an account, connect the software you want to protect, and choose your first security check. For repositories, install the Superagent Security GitHub App and select which repositories to connect. Read the setup guide .

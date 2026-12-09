@@ -1,5 +1,5 @@
 222
-11/3/2026
+12/8/2026
 222.place
 careers
 welcome to 222
@@ -9,7 +9,7 @@ social fabric
 engineering chance
 mission
 w e a r e o n a m i s s i o n t o m a x i m i z e t h e p r o b a b i l i t y o f a n i n r e a l l i f e ( I R L ) f u t u r e . a t o u r c o r e , w e a r e a r e l a t i o n s h i p s c o m p a n y . w e ' r e b u i l d i n g p r o d u c t s t o h e l p h u m a n i t y f o r m , d e e p e n , & m a i n t a i n m e a n i n g f u l r e l a t i o n s h i p s w i t h o t h e r p e o p l e & p l a c e s o n a r e c u r r i n g b a s i s .
-we have 5 open roles
+we have 6 open roles
 222 is comprised of engineers, ML researchers, designers, operators, & artists. we work in person every day at our office in the heart of soho in new york city.
 role
 location
@@ -20,6 +20,7 @@ creator growth lead
 product designer
 storyteller & video editor
 machine learning engineer
+quantitative data analyst
 origins
 predicting human social behavior
 222 started as a backyard research project where we'd host dinners for our friends.

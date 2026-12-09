@@ -1,22 +1,3 @@
-Products
-Rent GPUs
-GPU catalog
-Dedicated endpoints
-Inference API
-Sandboxes
-Pricing
-Inference Pricing
-Sandbox Pricing
-Compare Providers
-Pricing Calculator
-LLM Cost Calculator
-Company
-About
-Become a Provider
-More
-Docs
-Blog
-Sign in Start building
 Resilient compute,
 for everyone.
 OpenRelay (also written Open Relay) is a distributed overlay network for GPU inference. We connect consumer GPUs into a fault-tolerant mesh. Nodes can fail: we don't care. Traffic automatically routes around failures. Anyone can join.

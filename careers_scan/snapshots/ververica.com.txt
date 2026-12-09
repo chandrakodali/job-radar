@@ -20,7 +20,7 @@ HR/ Technical interview
 Final Interview
 Job offer
 Current Openings
-Social Media & Video Creator (m/f/d) - Remote - Spain | On site
+Working Student: Social Media & Video Creator (m/f/d) - Remote - Spain | On site
 Published on: 2026-12-07 | Intern
 ABOUT VERVERICA
 We’re the company behind Apache Flink® and Apache Fluss™. This open-source technology lets businesses act on data the second it happens: catching fraud before a payment goes through, or updating recommendations while you scroll. Engineering teams around the world build on what we make.

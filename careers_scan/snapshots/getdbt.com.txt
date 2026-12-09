@@ -45,7 +45,6 @@ Denver, Colorado, United States, AMER
 Customer Solutions Architect (NYC)
 USA - New York (dbt)
 Manager, Account Management
-Customer Success Manager (Denver)
 Customer Support Department
 Senior Escalations Manager
 Engineering Department
@@ -85,6 +84,7 @@ Senior Software Engineer, Developer Experience
 Novi Sad, South Bačka, Serbia, EMEA
 Senior Site Reliability Engineer
 Senior Software Engineer - Fusion Adapters
+Lead Full Stack Engineer
 Staff Program Manager, Knowledge Management
 Engineering Manager
 Staff Software Engineer, Backend
@@ -92,11 +92,11 @@ USA - New York
 Principal Software Engineer
 Remote, Arizona, United States, AMER
 Senior Staff Forward Deployed Engineer
+AI Technical Engineer
 Finance Department
 Global Payroll Analyst
 GTM Finance Manager
-Director, SOX Compliance & Internal Controls
-Sales Compensation Manager Systems and Analytics
+Senior Sales Compensation Analyst
 Revenue Technical Accounting Senior Manager
 IT & Sec Department
 Manager Security Engineer, Operations
@@ -111,8 +111,9 @@ Enterprise Demand Generation Lead, North America
 Enterprise Growth Marketing Lead, EMEA
 London, England, United Kingdom
 Dublin, Dublin, Ireland
-Staff Web Designer
-Senior Web Growth & Analytics Manager
+Staff Web Designer ( Hybrid)
+Staff Web Designer (Hybrid)
+Senior Web Growth & Analytics Manager (Hrbrid)
 Product Department
 Product Manager, Integrations
 Staff Product Manager, Connectors
@@ -152,7 +153,6 @@ Remote, Texas, United States, AMER
 Senior Solutions Architect
 Manager, Sales Engineering Specialists
 Principal Partner Solutions Architect (GSI)
-Senior Sales Compensation Analyst
 Sales Compensation Manager Systems and Analytics ( East Coast)
 Senior Value Engineer
 Senior Pricing Enablement Manager
@@ -170,14 +170,13 @@ Business Development Representative, German Speaking
 Dublin, Dublin, Ireland, EMEA
 Sales Development Representative, Italian and Spanish Speaker
 IRL - Dublin (dbt)
-Sales Development Representative, German Speaking
 Business Development Rep, Enterprise, DACH
 Sales Development Representative, Enterprise
 Business Development Rep, Enterprise, German Speaking
+Sales Development Representative, Spanish Speaker
 Strategy & Operations Department
 Revenue Operations Manager
 Global Head of Deal Strategy and Operations
-Director, Enterprise Sales Field Operations, Americas
 Systems Engineering Department
 Senior Staff Systems Engineer, Data & Integrations
 Senior Systems Engineer, Data and Integrations

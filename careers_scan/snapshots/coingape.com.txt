@@ -1,29 +1,29 @@
 Nominations are now live for Crypto Impact Awards 2026
 Nominate Now
 btc
-$47,366
-▲ 7.11%
+$47,593
+▼ 0.58%
 eth
-$1,472
-▲ 5.41%
+$1,441
+▼ 3.15%
 bnb
-$460
-▲ 4.61%
+$450
+▼ 2.68%
 sol
-$61
-▲ 4.40%
+$60
+▼ 3.41%
 xrp
-$0.7793
-▲ 5.01%
+$0.7927
+▲ 0.37%
 usdc
 $0.9997
-▲ 0.02%
+▼ 0.01%
 ada
-$0.1296
-▲ 6.52%
+$0.1290
+▼ 1.06%
 doge
-$0.0497
-▲ 9.53%
+$0.0488
+▼ 2.58%
 Buy
 Buy on Binance
 Powered by

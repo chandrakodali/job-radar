@@ -53,6 +53,10 @@ Who it's for
 Built for what you need
 One person or every team. One way of working.
 Enterprise
+01 Enterprise One system. Every team on it.
+02 Startups From the spec to shipped.
+03 Agencies Each client. Their own system.
+04 Solo builders One person. A whole product.
 Features
 Start from what you have.
 Bring in your repo, your Figma files, or the app your agent started, and keep going from there.
@@ -168,7 +172,7 @@ Polymet has completed a SOC 2 Type II audit, and shares the report with Enterpri
 SSO and SAML are part of Enterprise, with audit logs and dedicated support.
 Security, privacy and terms are in the docs, at docs.polymet.ai.
 500 credits every 30 days, unlimited collaborators, projects and live links, design systems, the canvas, visual editing, Figma import and export, GitHub and ZIP import, and the Polymet MCP server.
-Credits pay for generations. Pro and Team are priced by the credits you choose; unused plan credits stay spendable for 30 days after each renewal, and on a yearly plan they build up all year. Credit packs add more when you need them.
+Credits pay for generations, by how complex each one is: a short edit costs little, a large build more. Pro and Team are priced by the credits you choose; unused plan credits stay spendable for 30 days after each renewal, and on a yearly plan they build up all year. Credit packs add more when you need them.
 Everything in Pro, plus controls for a team: roles, user limits, folders and usage logs. The Team card has the full list.
 Volume-based. Book a demo and we'll size it with you.
 Start building

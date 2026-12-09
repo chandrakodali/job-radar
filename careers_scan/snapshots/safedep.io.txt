@@ -96,6 +96,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-09
+Fake GitHub Game Cheats Use ClickFix to Drop an Infostealer
+171 star-farmed GitHub cheat and crack repos lead to hacked sites that trick users into running PowerShell. The stealer payload unpacks only on real Windows.
 2026-12-07
 Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories
 On 5 December 2026, two HashiCorp automation accounts pushed code that stole CI secrets to 12 HashiCorp repositories. Nothing was merged. Pushing a branch was enough. GitHub run logs show secrets reaching attacker endpoints from four repositories, and release and signing credentials packaged into artifacts in a fifth.
@@ -108,9 +111,6 @@ An automated service builds GitHub repositories in about one minute each, with t
 2026-12-04
 Fake Telegram CVE Exploit Installs Epsilon Stealer
 A GitHub proof of concept for CVE-2026-148392, a Telegram Desktop bug that does not exist, installs pyparserdecode from PyPI. The package takes over the pyparsing import name, reads a PowerShell command from a JPEG and installs Epsilon Stealer. The operator is the one behind the June 2026 axios typosquats.
-2026-11-28
-PolinRider Moves to Python with an Ethereum Calldata Loader
-PolinRider now hides a 58-line Python loader in GitHub repositories. The loader reads JavaScript from the input data of an Ethereum transaction and runs it with Node. SafeDep found it in 375 repositories, and a TypeScript copy with a second dead drop in 528 more. Both load the same stage, which leads to a live C2 server.
 All research on the blog
 Ship code. Not malware.
 Start free with your first endpoint or repository, then roll out across your organization at your own pace.

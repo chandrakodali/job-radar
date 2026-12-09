@@ -119,9 +119,9 @@ supermemory is SOC 2 certified, HIPAA compliant and GDPR aligned. We will sign y
 Trust center Self-hosting in the docs
 Writing
 Engineering notes, reports and launches from the team. We’re a small team in San Francisco. See open roles .
+December 8, 2026 Don’t Judge a Benchmark by its Cover: We Found 51 Defects in BEAM
 December 6, 2026 We built a memory plugin for Antigravity (sharp recall, light on tokens)
 November 25, 2026 We cracked open ChatGPT's memory and built a plugin that makes it insane
-November 3, 2026 How we built insanely good memory for grok bot (by making it a teammate instead)
 See all writing
 Intelligence without memory is just randomness.
 supermemory gives your agent long-term memory of every user. Paste one prompt into your coding agent and it wires memory into your project.

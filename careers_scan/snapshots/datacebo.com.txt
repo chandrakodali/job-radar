@@ -51,18 +51,17 @@ Careers We're hiring
 Customers
 Customer stories
 Resources
+Product resources
+SDV Docs
+Release notes
+DataCebo Forum
+Blog
 Learning
 DataCebo hub
-Blog
-Basetransformer
-Research
-SDV Docs
-News and events
-Newsroom
 Announcements
+Research
+Basetransformer
+Newsroom
 Get help
 Support
 Licenses
-Release notes
-DataCebo Forum
-Video tutorials

@@ -1,15 +1,8 @@
 Home Product Resources About Careers Contact us
 CAREERS
 Come build with us
-Automating how the world's goods are moved
+Build robots for zero-touch logistics.
 About us
-Who we are
-We're a small team with an office and a mini-factory in Amsterdam, with an actual shipping container inside. Everyone is hands-on: writing code, on the road to the warehouse, helping each other out where needed.
-We come from military drones, surgical robots, LLM research, and world models. Now we build robots that do real work in the real world.
-What we're building
-AI-powered robots for the hardest, most demanding job in logistics: unloading loose-loaded shipping containers at the dock door, the entry point of the entire supply chain.
-Our robots work in the field, doing the job for paying customers. For 3 months in a row, we have doubled our customer base. We operate across western Europe, with global growth ahead of us. Now we need more engineers to keep up with demand.
-Continue reading about us →
 Open roles
 Mechanical Engineer (Robotics) Amsterdam, NH, NL · Full-time · Offers equity · 3+ years Design, prototype and improve robot mechanisms and subsystems with the engineering team. Forward Deployed Engineer (Robotics) Amsterdam, NH, NL · Full-time · Offers equity · 1+ years Deploy and improve robots in customer warehouses, making zero-touch logistics work in the real world. Head of Marketing Amsterdam, NH, NL · Offers equity · 2+ years Lead Servo7's marketing and tell the story of building robots for zero-touch logistics. Marketing Internship Amsterdam, NH, NL · Internship · Early career Film, edit and share the journey from container unloading robots to zero-touch logistics.
 Don't see your role?

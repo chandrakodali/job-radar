@@ -29,7 +29,7 @@ Agree on the engagement
 Before an offer, agree on scope, compensation, and availability. Any additional exercise will be explained in advance.
 Build digital subsystems or own analog and mixed-signal layout for our custom ASIC programs. Select a role for its scope, requirements and application form.
 Senior Digital IC Engineer — RTL Design & Verification
-Contract · Remote (US)
+Full-time / Contract · Remote (US)
 Analog & Mixed-Signal IC Layout Engineer
 Don’t see your role? Write to founders@visiblsemi.com .
 FAQ
@@ -39,8 +39,8 @@ What work do the roles involve?
 The digital role covers RTL, verification and synthesis handoff. The layout role covers analog/mixed-signal physical design, DRC/LVS/PEX and integration handoff. Each listing describes its own experience requirements and responsibilities.
 Where is the role based?
 This is a remote opportunity. This is a US-based role with regular overlap with our Pacific-time engineering team. Canadian citizens are welcome to apply, and we can provide employer documentation to support TN status for eligible candidates working in the US. See each role for its engagement and eligibility details.
-Is this contract or full-time, and how is compensation handled?
-This is a paid remote contract opportunity, with scope, weekly commitment, and compensation agreed before starting. We’re also open to full-time employment. For the digital role, the displayed $180,000–$250,000 USD range is annual base salary for the full-time option only. For the layout role, the $160,000–$220,000 USD range is annual base salary for the full-time option only. Contract compensation is agreed separately for each assignment.
+Are the roles full-time or contract, and how is compensation handled?
+Both roles are available as full-time employment or a paid remote contract, with scope, weekly commitment, and compensation agreed before starting. For the digital role, the displayed $180,000–$250,000 USD range is annual base salary for the full-time option only. For the layout role, the $160,000–$220,000 USD range is annual base salary for the full-time option only. Contract compensation is agreed separately for each assignment.
 What is the team’s background?
 Our technical leaders bring chip-design experience from Microsoft, Intel, and Arm. We combine hardware engineering with software and automation to make custom silicon more accessible. We value open communication, mutual support, and a positive contribution to how the team works together.
 Are you hiring for other roles?

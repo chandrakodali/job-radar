@@ -42,13 +42,14 @@ Submit your resume and tell us what you're looking for. We'll keep your informat
 LATEST BLOGS
 Find Out What's Happening At Improving
 Want to learn what it's like to work for Improving? Discover some of our blogs that showcase the company culture.
+Observability
+Amazon OpenSearch Service vs ClickHouse for Agentic Workloads
+A benchmark of self-managed ClickHouse and Amazon OpenSearch Service’s new columnar engine on speed, storage, setup, and operations.
 When Enterprise LLM Fine-Tuning Is Worth the Investment
 Learn when LLM fine-tuning is worth it for enterprise teams, how LoRA and QLoRA compare, and the checks.
 Software Development
 Building the Right Team: How Enterprises Choose Custom Software Partners
 How enterprise leaders assess custom software vendors, compare delivery models, and select a build partner with the depth their roadmap requires.
-How to Build Predictive Analytics Solutions in 2027
-Predictive analytics only pays off when predictions arrive early enough to act on. Learn the three tests that make a model decision-ready before you build.
 FAQS
 Popular Questions About Working at Improving
 Still have questions about working at Improving? Below, we answer some of the most common inquiries we receive. If you still can't find what you’re looking for, feel free to reach out using the form below and our team will be happy to help.

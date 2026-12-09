@@ -1,4 +1,4 @@
-Announcing Hatchet v2 & our $5.7M seed round →
+Hatchet is now a durable execution engine for Pydantic AI →
 Use Case
 Effortlessly run background jobs
 Hatchet enables you to run background jobs at scale. Hatchet’s engine implements a performant, push-based scheduler which can handle thousands of runs per second across hundreds of workers.

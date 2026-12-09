@@ -1,16 +1,20 @@
 people
-4 people
+5 people
 languages
 24 languages
 win rate over ElevenLabs
 78% win rate over ElevenLabs
 to first audio
 39 ms to first audio
-The labs we are measured against are a thousand times our size. We would like to find out how far four people can get.
+The labs we are measured against are a thousand times our size. We would like to find out how far five people can get.
 Win rate from our own blind listening test, published with the open model. Latency is inference time to first audio for kugel-3-turbo, under 100 ms end to end on the hosted API.
 Open roles
-None open right now.
-No open roles right now. The form below still reaches us.
+1 open · Berlin Mitte
+Founding Enterprise Sales
+Open new enterprise accounts, lead the first conversations and turn your own outreach into qualified opportunities. As the role grows, you can take selected accounts through to close.
+Berlin Mitte · On-site · Full-time
+Apply on Y Combinator with your CV or LinkedIn profile and a few lines about one result you created yourself. No cover letter needed.
+View role and apply
 We hire ahead of what we post
 Send us three things you have made that you are proud of. Code is welcome, and so is everything else: a short film, a brand, an event, a website, a campaign, a side project. One paragraph on what you would work on here beats any cover letter.
 We train the model. We do not wrap somebody else’s API.
@@ -26,17 +30,17 @@ Our model runs on-premise, in customers’ own Kubernetes, where we cannot log i
 The day the espresso machine arrived.
 How we work
 You ship in week one.
-Not a tutorial task. Something a customer hits. At four people there is no bench to warm.
+Not a tutorial task. Something a customer hits. At five people there is no bench to warm.
 Whoever notices, owns it.
 No tickets thrown over a wall, because there is no wall. You will be in the training code, a Helm chart and the onboarding copy in the same week. The instinct we hire for is “this is mine, I will figure it out”.
 Measured, not believed.
 Every quality claim has a benchmark behind it before it reaches a slide. We published the listening test that ranks us, including the runs where we lose.
 Write it down.
-Decisions live in the repo, not in someone’s head. This is what lets four people move like more than four.
+Decisions live in the repo, not in someone’s head. This is what lets five people move like more than five.
 Boring where it counts.
 Audit trails, retention rules, data residency. Not overhead here, it is the product. We are deliberately unexciting about other people’s data.
-Four people, so far
-There is no management layer between you and the model, and no decision you are too junior to be in the room for. That is not a perk we are offering, it is arithmetic.
+People you will work with
+There is no management layer between you and the model, and no decision you are too junior to be in the room for. That is not a perk we are offering, it is how this team works.
 Kajo Kratzenstein
 Co-founder
 Spent two years researching text-to-speech at the Hasso-Plattner-Institut and built the model that became Kugel. Before that, shipped a production aneurysm-detection model at Floy.
@@ -58,7 +62,7 @@ Salary bands are on every posting. You never have to ask first.
 Equity in every offer.
 The hardware you ask for, and GPUs when the work needs them.
 An office on Rosenthaler Straße in Mitte, and an espresso machine we take personally.
-Where the four desks are.
+Our Berlin office.
 How we hire
 On AI tools
 Use them. We do, all day. We care what you ship and whether you can explain every line of it, not whether you typed it.
@@ -68,7 +72,7 @@ Questions
 Do I need to speak German?
 We work in English, and most roles do not need German at all. Content and go-to-market roles are the exception, because a good part of our founder content is in German: those postings say so, and they mean C2 level, written and spoken.
 Do you take working students?
-No. At four people every role has to own something end to end, and that is not a fair thing to ask of someone who is also studying full-time. If that changes we will post the role here rather than take speculative applications for it.
+No. At our size every role has to own something end to end, and that is not a fair thing to ask of someone who is also studying full-time. If that changes we will post the role here rather than take speculative applications for it.
 Do I need speech or audio ML experience?
 No, for most roles. We need people who are good at systems and fast at learning a domain. Tell us in your application what you would need to learn.
 I applied before. Can I apply again?

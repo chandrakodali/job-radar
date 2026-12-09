@@ -6,103 +6,108 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-What are your goals for the week? #208
-Chris Jarvis
-Dec 7
-# discuss
-# career
-# productivity
-# sideprojects
-5 reactions
-1 comment
-2 min read
-What Entering 50+ Hackathons in Two Months Taught Me About Shipping
-Jefri Maulana Saleh
+Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
+Developers debate ownership versus grunt work
+Maame Afua A. P. Fordjour
 Dec 8
-# hackathon
-# webdev
-Add Comment
-5 min read
-The same CGPA of 8 can mean 72.5% or 85%
-thefstack
-# india
-# students
-# beginners
-I Analyzed 7,381 Live Job Postings Across 24 AI & Tech Companies — Real Base Salaries, Remote Rates & Entry-Level Ratios
-SignalForge
+# discuss
 # ai
-# mcp
+# career
+# watercooler
+97 reactions
+55 comments
 3 min read
-The $102K offer was worse than the $95K offer
-Paul Jackson
-# money
-# negotiation
-# personalfinance
-4 min read
-How to Structure a Work Report Your Manager Will Actually Read
-Tao Luo
-# writing
-Your Client Isn't Slow. Your Review Loop Has No States.
-Plainwork Studio
-# freelance
-# startup
-9 min read
-What to put in writing before taking a Roblox commission
-aguro_key
-# gamedev
-How to Scrape & Monitor Startup Jobs (Greenhouse, Lever, Ashby) with Python in 10 Lines
-GP Digital
-# python
-# api
-# webscraping
-Build a Job Postings Feed from Public ATS Job Board APIs
-Public Job Feeds
-# tutorial
-13 min read
-How to Monetize a Technical Blog in 2026: Beyond Dead Banner Ads
-syncore
+What's the One Thing You Never Let AI Touch in Your Codebase?
+Auth and money top the danger list
+Harsh
 # programming
-I Let an AI Assistant Handle Half of My Job Hunt. Here's What I Kept for Myself.
-그로스노트
-Unpopular Opinion: "Hey, Quick Question?" Is a Bug. 8 Hot Takes on Developer Slack Messages (2026)
+36 reactions
+36 comments
+4 min read
+AI Detectors and Second-Language English: An FAQ for Developers
+Miles W
+# writing
+# learning
+1 comment
+5 min read
+The AI answered my question. The question was wrong.
+Raviraj Jariwala
+# productivity
+# webdev
+Running Your Team's Year-End Retro in 2026: My 7-Step Mac Workflow From 'What Did We Even Ship?' to Action Items People Do
 E Daugherty
 # macos
-# tools
-An IIT student just got a ₹9 crore offer from a trading firm. How trading systems work, with a Python matching engine
-hitesh
-# systemdesign
-7 min read
-Sending small fixes to big projects
-emre öcel
-# opensource
-# github
+Add Comment
+Export every Greenhouse job to CSV, pay ranges included
+Veridian Software
+# python
+# tutorial
+# api
+8 min read
+I Made My Portfolio Into MINECRAFT
+Gursimar
+# gamedev
+# design
 1 reaction
+1 min read
+California Has Fewer Open Jobs Per Worker Than Texas or Florida
+MobiusEngine Jobs
+# jobs
+# datascience
+2 min read
+EoR vs contractor in Indonesia (2026): what each route costs on top of salary
+Kelvin
+# remote
+# hiring
+# startup
+20 React Native interview questions senior engineers actually get asked (2026)
+Rinav Rishan
+# interview
+# reactnative
+# javascript
+25 min read
+How to Answer "Tell Me About a Time You Managed an Underperformer" (Without Sounding Like You're Blaming Them)
+RainbowRoadPrep
+# engineeringmanager
+# leadership
+The five stages of a late invoice, and the email to send at each one
+QuietKit
+Reading the public job feeds of Personio, Teamtailor and Pinpoint
+7 min read
+Middle management as we knew it is gone. I'm a coach now.
+Tomas Grasl
+# management
+The Postmortem I Wrote About Myself
+AheadKit
+# story
+# beginners
+6 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
-How I Feel about the Grace Hopper Celebration Getting Cancelled
 The Software Entropy in the AI Era
+How I Feel about the Grace Hopper Celebration Getting Cancelled
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
-Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
-Want to make DEV your full-time job? We're hiring a Community Manager!
 Salesforce SMTS Interview Experience (Offer Accepted)
+Want to make DEV your full-time job? We're hiring a Community Manager!
 A Simple Guide to Passing the Claude Certified Developer Exam
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 Don't Be a Proxy Between Me and Your AI
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
+The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
 The 2026 Software Engineer Job Market in 6 Numbers
-The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
+Should You Still Learn to Code in 2026? An Honest Take From a Student Who's Still Grinding
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
-Why Learn Rust in 2026? A Developer's Guide
 My AI-assisted coding interview was a lesson in reading unfamiliar code
-Company career page scraper: every open job from any company, by name or domain
-DevOps / SRE Interview Master Guide
+Why Learn Rust in 2026? A Developer's Guide
+No Human Will Ever Write Code Better Than LLMs? Better at What?
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

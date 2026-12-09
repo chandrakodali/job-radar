@@ -6,23 +6,61 @@ Join a diverse team dedicated to impacting change to the everyday lives of its c
 Join us
 Join the team
 Our recent positions
-Operations Marketplace Manager
+Sales acquisition
 Full-time Algiers, Algeria
+- Build and manage a pipeline of target sellers by category (brands, distributors, retailers, wholesalers, auto-entrepreneurs), in the field, by phone and on social networks.
 E-Commerce
-Compliance Manager (Financial Services)
-Key Responsibilities
-Operations
-Store Supervisor
+Sales Manager -Marketplace -
+En tant que Sales Manager – Marketplace, vous êtes le moteur de la croissance de l'offre sur notre plateforme. Vous pilotez la stratégie commerciale d'acquisition des vendeurs (sellers), encadrez l'équipe commerciale sur le terrain et négociez directement avec les comptes clés et marques stratégiques. Votre objectif est d'assurer un catalogue riche, compétitif et performant tout en maintenant un haut niveau de qualité opérationnelle.
+Project Management Lead
 We offer on-demand services such as ride-hailing and last-mile delivery. Building on this infrastructure, we are now introducing financial services to help our users pay, save and borrow digitally.
-Senior Product Manager (Growth)
-Fulltime Algiers, Algeria
-Product & Tech
+Brand & Communication
+Project Manager Brand & Com (Contrat 6 mois)
 Role
 Team
 Location
 Description
 Algiers, Algeria
+Main Responsibilities
+- Pitch the Yassir marketplace offer (super-app audience, delivery handled by logistics partners, payment collection and payouts, seller tools) and explain the commission grid and seller rules.
+- Negotiate within approved commission levels, escalate big-seller and brand deals, and get seller contracts signed.
+- Collect and check onboarding documents (RC, tax details and RIB for companies; ID and NIN for individuals).
+- Help sellers create their shop and publish their first products (categories, prices, stock, photos).
+- Follow each new seller until the first order is shipped and paid out, then hand over to the Seller Experience team.
+- Keep the CRM up to date and report weekly on sellers signed and activated against targets.
+- Share seller feedback (commissions, delivery, payment, tools) with the commercial and product teams.
+Job Requirements
+- 2 to 4 years in B2B sales, field sales or merchant acquisition, with proven targets achieved.
+- Experience with a marketplace, e-commerce, delivery or payment platform is a strong plus.
+- Good knowledge of Algerian retail and distribution networks.
+- Strong pitching, negotiation and closing skills; organised pipeline and CRM management.
+- Comfortable with digital tools and with explaining commissions, margins and payouts to sellers.
+- Fluent Arabic (including Darja) and French; English is a plus.
+- Bachelor's degree in business or equivalent experience; driving licence, regular field travel.
+Poste :
+Missions principales
+Stratégie commerciale & Acquisition : Définir et piloter le plan commercial vendeurs de la marketplace (catégories cibles, marques et vendeurs prioritaires, objectifs mensuels d'acquisition).
+Management & Coaching d'équipe : Encadrer, motiver et accompagner l'équipe Sales Acquisition au quotidien (revues de pipeline, coaching terrain, suivi des objectifs hebdomadaires et évaluation des performances).
+Négociation Grands Comptes : Négocier et signer personnellement les comptes stratégiques (gros vendeurs, marques, distributeurs officiels), y compris les accords de commissions exceptionnels dans le respect de la grille approuvée.
+Politique de commissionnement : Appliquer la politique tarifaire (taux de lancement, paliers de croissance et taux exceptionnels) et proposer des ajustements pertinents selon les retours du marché.
+Développement de la performance vendeurs (Account Management) : Accompagner la croissance des vendeurs actifs en optimisant la profondeur d'assortiment, la compétitivité prix, la disponibilité des stocks ainsi que leur participation aux campagnes promotionnelles et ventes flash.
+Suivi de la qualité & Opérations : Surveiller les indicateurs de qualité vendeurs en étroite collaboration avec les équipes Seller Experience et Opérations (délais d'expédition, taux d'annulation, retours) et mettre en place des plans d'action correctifs pour les vendeurs sous-performants.
+Reporting & Pilotage KPI : Assurer un reporting hebdomadaire précis auprès du Head of E-commerce sur les indicateurs clés : vendeurs signés, activés et productifs, nombre de références (SKU) en ligne et volume d'affaires (GMV) par catégorie.
+Veille concurrentielle & Remontée terrain : Assurer une veille active du marché et de la concurrence, et partager les retours des vendeurs avec les équipes Produit, Marketing et Logistique pour améliorer l'expérience globale.
+Profil recherché (Job Requirements)
+Formation & Expérience : Bac +4/5 en Commerce, Vente, Gestion ou domaine équivalent, avec 3 à 5 ans d'expérience minimum en développement commercial B2B, idéalement dans le secteur du e-commerce, de la marketplace ou de la distribution (FMCG / Retail).
+Leadership avéré : Expérience réussie dans le management et le coaching d'une équipe de commerciaux terrain (chasseurs / Acquisition).
+Tempérament de négociateur : Excellentes capacités de négociation et de closing auprès d'interlocuteurs de haut niveau (directeurs commerciaux, distributeurs officiels, marques).
+Culture de la donnée (Data-driven) : Maîtrise des KPI commerciaux et e-commerce (GMV, taux d'activation, conversion, marge/commission) et excellente maîtrise d'Excel / Google Sheets.
+Orientation résultats & terrain : Forte capacité d'exécution, esprit analytique, proactivité et aptitude à travailler en transverse avec des équipes opérationnelles, produit et marketing.
+Langues : Maîtrise courante du français et de l'anglais (l'arabe est un atout selon le marché local).
+Yassir is the leading super App in the Maghreb region set to changing the way daily services are provided. It currently operates in 45 cities across Algeria, Morocco and Tunisia with recent expansions into France, Canada and Sub-Saharan Africa. It is backed (~$200M in funding) by VCs from Silicon Valley, Europe and other parts of the world.
+Helping usher the continent into a digital economy era. We’re not just about serving people - we’re about creating a marketplace to bring people what they need while infusing social values.
+Operations Marketplace Manager
+Compliance Manager (Financial Services)
+Operations
 Yassir is looking for an experienced Compliance Manager to lead regulatory compliance for its Financial Services activities in Algeria, with a primary focus on securing the Payment Service Provider (PSP) licence from the Bank of Algeria and ensuring full compliance across wallet and payment operations.
+Key Responsibilities
 Lead the PSP licensing process and manage relationships with the Bank of Algeria and relevant regulatory authorities.
 Develop and implement the compliance framework, policies and procedures.
 Oversee AML/CFT, KYC, sanctions screening and transaction monitoring activities.
@@ -39,11 +77,6 @@ Experience developing compliance frameworks and AML programmes from scratch.
 Degree in Law, Finance, Economics or a related field.
 Fluent in Arabic and French, with good professional English.
 Nice to have: Experience in mobile money, digital wallets, payment services or fintech, as well as CAMS, ICA or equivalent certifications.
-Yassir is the leading super App in the Maghreb region set to changing the way daily services are provided. It currently operates in 45 cities across Algeria, Morocco and Tunisia with recent expansions into France, Canada and Sub-Saharan Africa. It is backed (~$200M in funding) by VCs from Silicon Valley, Europe and other parts of the world.
-Helping usher the continent into a digital economy era. We’re not just about serving people - we’re about creating a marketplace to bring people what they need while infusing social values.
-Ticketing Agent
-Marketing
-Technical Product Manager
 See more
 About us
 Mission

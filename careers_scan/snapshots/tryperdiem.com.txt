@@ -3,6 +3,7 @@ Mobile Apps
 Web Ordering
 Catering
 Delivery & Shipping
+Menu Management
 Franchises App
 Merchant App
 Merchant Dashboard

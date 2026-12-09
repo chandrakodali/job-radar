@@ -1,4 +1,5 @@
-Advent of Hack Day 7: Take the Challenge →
+Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more →
+Click to read the latest blog post: Callhome: An Open-Source webhook.site Alternative for Coding Agents
 Join Our Mission
 Our mission is to make all software effortlessly secure. We're looking for talented individuals who want to help us build the future of security.
 Get to know our interview process and paid work trial , and read our Series A announcement for more about the company you would be joining.
@@ -19,4 +20,4 @@ Growth • San Francisco, CA • Full-time
 Don't see a perfect fit?
 We're always looking for exceptional talent. Send us your resume and tell us how you can contribute to our mission.
 Get in Touch
-Advent of Hack Day 7: Take the Challenge → Latest CVE alert: CVE-2026-142183
+Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2024-12401

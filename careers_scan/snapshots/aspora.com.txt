@@ -6,10 +6,10 @@ Send money See how it connects
 Send money ?
 You send
 GBP .00
-£1 = ₹120.36
+£1 = ₹120.44
 They receive
-INR 1,20,360 .00
-Remitly gives ₹ 220.00 less
+INR 1,20,440 .00
+Remitly gives ₹ 270.00 less
 Zero fee transfers*
 2 million+ users have trusted us
 with their finances
@@ -39,14 +39,14 @@ A plan for later.
 Whatever the money is for,
 it moves through one place.
 £1,000
-₹1,20,360
+₹1,20,440
 Paid Converting Arrived
 Send
 Move it home
 To family, or to yourself, at the live Google rate.
 NRE account Tax-free
 Received from Aspora
-+ ₹1,20,360.00
++ ₹1,20,440.00
 Save
 Keep it in India
 Land it in your NRE account and earn up to 7% p.a. on balances above ₹10 lakh*, tax-free.
@@ -62,14 +62,14 @@ Our fee, if any, is shown before you send.
 Most transfers reach Indian banks
 in minutes.
 recipient gets on £1,000
-₹ 1,20,360.00
+₹ 1,20,440.00
 Remitly
-₹ 1,20,140.00
+₹ 1,20,170.00
 Wise
-₹ 1,19,730.20
+₹ 1,19,769.99
 Skrill
-₹ 1,19,640.00
-Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 8 Dec 2026, 3:12 AM UK time.
+₹ 1,19,670.00
+Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 9 Dec 2026, 12:20 AM UK time.
 Save · NRI Banking
 An Indian bank account
 that lives where you do
