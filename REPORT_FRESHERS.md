@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**385 jobs**, newest first. Updated Wed Dec 9, 12:22 AM CST from 15,823 company job boards and other sources.
+**384 jobs**, newest first. Updated Wed Dec 9, 12:38 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 243 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,921 matching jobs that job sites and feeds listed this week, 1,273 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (69)](#wednesday-dec-2-69)
+Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (68)](#wednesday-dec-2-68)
 
 ## Wednesday, Dec 9 (2)
 
@@ -361,7 +359,7 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (68)](#tuesday-dec-8-68) · [
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 | 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 2 (69)
+## Wednesday, Dec 2 (68)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -433,7 +431,6 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (68)](#tuesday-dec-8-68) · [
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Chapel Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829056) | Macy's | Colorado Springs, CO, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Altamonte](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829065) | Macy's | Altamonte Springs, FL, United States | 75 | entry-level title |
 | 1:00 AM | [Junior Web Developer](https://jobs.dayforcehcm.com/en-US/packportal/CANDIDATEPORTAL/jobs/3079) | Packportal | Minneapolis, MN, US | 90 | entry-level title; 0-2 yrs exp; E-Verify |
-| 12:32 AM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39892EXTERNALENUS) | Molson Coors Beverage Company | Milwaukee, US-WI, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1653)
 
