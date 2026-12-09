@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Wed Dec 9, 6:50 AM CST from 15,868 company job boards and other sources.
+**210 jobs**, newest first. Updated Wed Dec 9, 7:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,206 matching jobs that job sites and feeds listed this week, 1,906 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (4)](#wednesday-dec-9-4) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (36)](#wednesday-dec-2-36)
 
@@ -302,6 +304,7 @@ Jump to: [Wed 9 (4)](#wednesday-dec-9-4) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 11:21 AM | [Senior Cloud Engineer](https://job-boards.greenhouse.io/goldenpetbrands/jobs/4758406005) | Golden Pet Brands | United States | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:16 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8) | Pivotal Health | Remote - US; Williamsburg, NY; Santa Mo… (remote) | 37 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Senior Infrastructure Engineer - AI, Automation, Observability and Mo…](https://nvidia.eightfold.ai/careers/job/893397627140) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
+| date only | [Systems Administrator 2 (FST - 157)](https://jobs.jobvite.com/sagecor/job/o3acBfwK) | SageCor Solutions | Annapolis Junction, Maryland, United St… | 18 | rules: 10+ yrs exp; needs: Active TS/SCI |
 | date only | [Infrastructure Engineer](https://apply.workable.com/raydar/j/B93231610C/) | Raydar | Honolulu, Hawaii, United States | 65 | rules: needs: security clearance |
 | date only | [Software Development Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10622720/software-development-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Senior Software Engineer, AI Storage Infrastructure](https://nvidia.eightfold.ai/careers/job/893399160432) | Nvidia | Santa Clara, CA, US; CA,US (remote) | 37 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -555,7 +558,6 @@ Jump to: [Wed 9 (4)](#wednesday-dec-9-4) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | date only | [Azure DevOps Engineer](https://careers.capgemini.com/job/Irving%2C-TX-Azure-DevOps-Engineer-TX-75014/1463153733/) | Capgemini | Irving, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/DB3FC9EE5B/) | qode.world | District of Columbia, District of Colum… | 30 | rules: 8+ yrs exp; needs: Security Clearance |
 | date only | [Senior Cloud Software Engineer, DGXC Data Services](https://nvidia.eightfold.ai/careers/job/893391032332) | Nvidia | Santa Clara, CA, US; US (remote) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Systems Administrator 2 (EAI - 136)](https://jobs.jobvite.com/sagecor/job/oD2bBfwb) | SageCor Solutions | Laurel, Maryland, United States | 13 | rules: 10+ yrs exp; needs: Active TS/SCI |
 | 10:55 AM | [Network Administrator - Senior (SMDC)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5500402008) | Data Systems Analysts | Colorado Springs, CO | 45 | rules: senior title, years not stated; E-Verify; needs: security clea… |
 | 10:49 AM | [Senior Robotics Infrastructure Engineer](https://jobs.lever.co/multiplylabs/9f84f79a-a49a-421e-8844-01f698497b4b) | Multiply Labs | San Francisco (onsite) | 55 | rules: 5+ yrs exp; senior title; sponsors visas; asks for 5+ years of… |
 | 10:27 AM | [Cloud Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917257316) | Mtsi Va | Dayton, OH, US (onsite) | 50 | rules: 6+ yrs exp; needs: security clearance |
