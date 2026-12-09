@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-08.
+Updated 2026-12-09.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28482
-- 2: 140218
-- 3: 396174
-- 4: 118624
-- 5: 38269
-- 9: 141945
+- 1: 28356
+- 2: 140299
+- 3: 396328
+- 4: 118649
+- 5: 38272
+- 9: 141808
 
 ## By category
 
-- unknown: 141945
-- ats: 53274
-- blocked: 3711
-- careers_page_unclear: 368217
+- unknown: 141808
+- ats: 53288
+- blocked: 3712
+- careers_page_unclear: 368358
 - doc: 1562
-- email: 68986
-- external_board: 9383
-- form: 98152
+- email: 68963
+- external_board: 9388
+- form: 98130
 - js_only: 620
-- no_careers_page: 55967
-- no_openings: 27957
-- robots_disallowed: 9640
+- no_careers_page: 55973
+- no_openings: 27970
+- robots_disallowed: 9642
 - unreachable: 24298
 
 ## By us
 
-- unknown: 141945
-- non_us: 48506
-- unknown: 374836
-- us: 298425
+- unknown: 141808
+- non_us: 48526
+- unknown: 374902
+- us: 298476
 
 ## By via
 
-- unknown: 141945
-- archive: 57239
-- live: 664528
+- unknown: 141808
+- archive: 57279
+- live: 664625
 
 ## Tier 1 sites
 
@@ -110,6 +110,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - (1SS&C) (1sourcesecurity.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
 - (973) 763-6611 (uniontool-mold.com)
+- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
 - - Katikies Hotels Greece (katikies.com)
@@ -209,7 +210,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 2P Consulting (2pconsultants.com)
 - 2pointers (2pointers.io)
 - 2Ring (2ring.com)
-- 2RW / Mechanical, Electrical, Plumbing and Fire Protection … (2rw.com)
 - 2Wtrade (2wtrade.com)
 - 2X TOOL (2xtool.com)
 - 2x1app.com (2x1app.com)
