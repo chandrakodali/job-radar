@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Tue Dec 8, 6:48 PM CST from 15,868 company job boards and other sources.
+**9 jobs**, newest first. Updated Tue Dec 8, 8:12 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,667 matching jobs that job sites and feeds listed this week, 561 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
 
@@ -35,7 +37,7 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4
 | 10:18 AM | [Appeals Specialist II - RN/PT/OT/SLP (Litigation Team)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172550) | Community Health Systems | United States | 55 | 3+ yrs exp |
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; OT network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (18)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
 
 <details><summary>Show</summary>
 
@@ -58,6 +60,5 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4
 | 2:02 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6278401004?gh_jid=6278401004) | Redwood Materials | San Francisco, California, United States | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 | date only | [Associate Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075667910) | Ngc | El Segundo, CA, US (onsite) | 75 | rules: entry-level title; 4+ yrs exp; needs: security clearance |
 | date only | [Industrial Security Specialist II](https://bluecanyontech.bamboohr.com/careers/1041) | Bluecanyontech | Boulder, Colorado | 60 | rules: needs: security clearance |
-| 9:16 PM | [Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702406) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
 
 </details>
