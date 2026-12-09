@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**384 jobs**, newest first. Updated Wed Dec 9, 4:21 AM CST from 15,823 company job boards and other sources.
+**384 jobs**, newest first. Updated Wed Dec 9, 4:39 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 242 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,032 matching jobs that job sites and feeds listed this week, 1,317 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (8)](#wednesday-dec-9-8) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (62)](#wednesday-dec-2-62)
 
@@ -434,7 +432,7 @@ Jump to: [Wed 9 (8)](#wednesday-dec-9-8) · [Tue 8 (68)](#tuesday-dec-8-68) · [
 | 6:27 AM | [Visual Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829013) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 5:33 AM | [Quality Assurance Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017180316-quality-assurance-specialist) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1650)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1648)
 
 <details><summary>Show</summary>
 
