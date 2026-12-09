@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**212 jobs**, newest first. Updated Wed Dec 9, 12:07 PM CST from 15,823 company job boards and other sources.
+**211 jobs**, newest first. Updated Wed Dec 9, 12:20 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 96 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,372 matching jobs that job sites and feeds listed this week, 1,990 (45%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 9 (22)](#wednesday-dec-9-22) · [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (21)](#wednesday-dec-2-21)
+Jump to: [Wed 9 (22)](#wednesday-dec-9-22) · [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (20)](#wednesday-dec-2-20)
 
 ## Wednesday, Dec 9 (22)
 
@@ -236,7 +234,7 @@ Jump to: [Wed 9 (22)](#wednesday-dec-9-22) · [Tue 8 (46)](#tuesday-dec-8-46) ·
 | 1:00 AM | [Senior System Administrator](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8498) | Bwp | Owensboro, KY, US; Houston, TX, US | 40 | senior title, years not stated |
 | 12:03 AM | [Enterprise Platform Engineer, EMEA](https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea) | Abnormal | Remote, US (Anywhere in the World) (remote) | 62 |  |
 
-## Wednesday, Dec 2 (21)
+## Wednesday, Dec 2 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -260,7 +258,6 @@ Jump to: [Wed 9 (22)](#wednesday-dec-9-22) · [Tue 8 (46)](#tuesday-dec-8-46) ·
 | 1:26 PM | [Senior Cloud Support Engineer I](https://jobs.smartrecruiters.com/MicroStrategy1/744000164872037-senior-cloud-support-engineer-i) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 70 | entry-level title; 3+ yrs exp; senior title |
 | 12:48 PM | [Security Engineer - Platform](https://jobs.ashbyhq.com/somana.tech/ede86230-d67c-4bf7-8018-c1e46cb5bd78) | Somana Tech | New York City (onsite) | 53 | 4+ yrs exp |
 | 12:44 PM | [Site Reliability Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4707) | Akamai Technologies | United States (remote) | 67 | 2+ yrs exp; repost |
-| 12:08 PM | [Infrastructure Engineer - IT Operations](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118410) | INTEGRIS Health | OK, United States (onsite) | 65 | 4+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (402)
 
