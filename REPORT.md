@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**209 jobs**, newest first. Updated Tue Dec 8, 8:50 PM CST from 15,868 company job boards and other sources.
+**209 jobs**, newest first. Updated Tue Dec 8, 9:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,893 matching jobs that job sites and feeds listed this week, 1,747 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (40)](#wednesday-dec-2-40) · [Tue 1 (1)](#tuesday-dec-1-1)
 
@@ -257,15 +259,17 @@ Jump to: [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (25)](#monday-dec-7-25) · [S
 |---|---|---|---|---:|---|
 | 11:00 PM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32292) | Asrcfh | Huntsville, AL, US | 45 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (418)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (419)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior Engineer - Oracle Cloud Infrastructure](https://careers.acuityinc.com/job/Senior-Engineer-Oracle-Cloud-Infrastructure/1457050200/) | Acuity |  | 45 | rules: 6+ yrs exp; senior title; location unclear; E-Verify; asks for… |
 | 10:26 PM | [Senior DevOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=9203222290318_70&lang=en_US) | 553B3B64 Bbe3 4Ed0 B7C0 Bdb1B… | Revelation Pharma Corp LLC -REMOTE, US | 40 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 8:41 PM | [Production Engineering Specialist (Entry level)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4585699) | Futaba Industrial Texas Corp | San Antonio, TX, United States | 60 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75285) | Ford Motor Company | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://ford.eightfold.ai/careers/job/563568454323442) | Ford | US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:18 PM | [Cloud Computing Specialist – Senior](https://jobs.lever.co/jobgether/c512bcb0-8931-4c9a-bf9c-2ec40c3377f8) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; needs: Public Trust clearance |
 | 8:18 PM | [Cloud Security Engineer](https://jobs.ashbyhq.com/chambercardio/69070b37-8bff-4acd-b31e-aabb16457813) | Chamber Cardio | Remote (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: US Citizenship … |
 | 7:45 PM | [IT Ops Engineer](https://jobs.ashbyhq.com/42dot/837b9747-01b0-43d3-bf57-b1bb91412701) | 42dot | Sunnyvale, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -661,8 +665,6 @@ Jump to: [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (25)](#monday-dec-7-25) · [S
 | 3:19 AM | [Senior DevOps Engineer](https://jobs.lever.co/jobgether/56341d1a-9abb-42a2-9392-82fb89a2eae6) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:07 AM | [Senior Network Infrastructure Operations & Security Engineer - Remote…](https://jobs.lever.co/jobgether/4a3930a8-e2d1-4daf-9054-46b1c37f50af) | Jobgether | San Francisco Bay Area +1 more (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:03 AM | [ServiceNow Scrum Master with SAFe 6.0 & Azure DevOps  Remote (San Fra…](https://jobs.lever.co/jobgether/2231412e-37fb-4ba5-a644-d170807c365e) | Jobgether | San Francisco Bay Area +3 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:52 AM | [Network Engineer](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/6975) | Black Box | United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:49 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/syntro/05f0976c-b5bf-476e-8c3f-36d08044918a) | Syntro | San Francisco (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
 
