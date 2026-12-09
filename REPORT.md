@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Wed Dec 9, 4:52 AM CST from 15,868 company job boards and other sources.
+**210 jobs**, newest first. Updated Wed Dec 9, 5:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,166 matching jobs that job sites and feeds listed this week, 1,882 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (38)](#wednesday-dec-2-38)
 
@@ -258,13 +260,14 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 5:55 AM | [Senior Infrastructure Engineer](https://jobs.lever.co/jobgether/6960e0fe-4a77-4a4d-9cb1-a8e362db9734) | Jobgether | US (remote) | 52 | senior title, years not stated |
 | 5:12 AM | [Senior DevOps Engineer: https://join.com/companies/sustaindde/1698373…](https://news.ycombinator.com/item?id=50727692) | Sustaind | Remote (remote) | 47 | senior title, years not stated; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (412)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (413)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Engineer - Oracle Cloud Infrastructure](https://careers.acuityinc.com/job/Senior-Engineer-Oracle-Cloud-Infrastructure/1457050200/) | Acuity |  | 45 | rules: 6+ yrs exp; senior title; location unclear; E-Verify; asks for… |
+| 5:08 AM | [Senior DevOps Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332096-senior-devops-engineer) | Cityofnewyork | Brooklyn, NY, United States | 50 | rules: 6+ yrs exp; senior title; E-Verify; asks for 6+ years of exper… |
 | 10:43 PM | [DevSecOps / Protein Metrics](https://jobs.lever.co/jobgether/70210c6c-93a1-42d7-979e-717645bd6f3e) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 10:42 PM | [Cloud Engineer](https://jobs.lever.co/jobgether/130a0c05-a5ab-4110-98d4-dcad3025a7d4) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: ITAR |
 | 10:26 PM | [Senior DevOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=9203222290318_70&lang=en_US) | 553B3B64 Bbe3 4Ed0 B7C0 Bdb1B… | Revelation Pharma Corp LLC -REMOTE, US | 40 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
@@ -663,7 +666,6 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 12:00 AM | [Sr. System Administrator](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34854) | Brs | Fort Meade, MD, US | 40 | rules: senior title, years not stated; needs: Secret Clearance |
 | 12:00 AM | [IT Cloud Engineer II](https://jobs.dayforcehcm.com/en-US/amphenol/AMPHENOLCITCAREERS/jobs/11538) | Amphenol | St. Augustine, FL, US (remote) | 52 | rules: 3+ yrs exp; needs: ITAR |
 | 11:00 PM | [Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16838) | Kgs | Arlington, VA, US; Washington, DC, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 11:00 PM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16834) | Kgs | Carlsbad, NM, US | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 
 </details>
 
