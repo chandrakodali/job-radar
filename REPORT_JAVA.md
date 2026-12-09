@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**72 jobs**, newest first. Updated Wed Dec 9, 4:41 PM CST from 15,868 company job boards.
+**73 jobs**, newest first. Updated Wed Dec 9, 5:24 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-54 repeat listings (same company and title in another place or on another source) are merged into one row.
+55 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (10)](#wednesday-dec-9-10) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (1)](#wednesday-dec-2-1)
+Coverage check: of 6,447 matching jobs that job sites and feeds listed this week, 3,158 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (10)
+Jump to: [Wed 9 (11)](#wednesday-dec-9-11) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (1)](#wednesday-dec-2-1)
+
+## Wednesday, Dec 9 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:40 PM | [Senior Software Engineer (CI/CD Platform)](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8930101002) | Ifoodcarreiras | Remoto | 35 | senior title, years not stated; location unclear; requires Java |
 | 3:43 PM | [Full Stack Software Engineer (Java / Spring Boot) - W2 Position](https://jobs.smartrecruiters.com/SyncreonConsulting/744000166315350-full-stack-software-engineer-java-spring-boot-w2-position-) | Syncreon Consulting | New York, NY, United States | 60 | staffing/consulting firm: verify it's real; repost |
 | 2:12 PM | [Software Engineer II - Java, React, AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796549) | JP Morgan Chase | Tampa, FL, United States | 55 | 4+ yrs exp |
 | 1:56 PM | [Software Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042) | Emerson Electric | Austin, TX, United States (hybrid) | 65 | 0-2 yrs exp; requires Java |
@@ -120,7 +123,7 @@ Jump to: [Wed 9 (10)](#wednesday-dec-9-10) · [Tue 8 (22)](#tuesday-dec-8-22) ·
 |---|---|---|---|---:|---|
 | 7:01 PM | [1214 - AWS Java Developer](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) | Gofasti | Remote (remote) | 52 | 3+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (101)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
@@ -220,10 +223,7 @@ Jump to: [Wed 9 (10)](#wednesday-dec-9-10) · [Tue 8 (22)](#tuesday-dec-8-22) ·
 | 11:00 PM | [Software Engineer](https://careers-softtechconsulting.icims.com/jobs/3461/software-engineer/job) | Soft Tech Consulting | Suitland, MD, United States | 25 | rules: 6+ yrs exp; staffing/consulting firm: verify it's real; requir… |
 | 6:24 PM | [Full Stack Developer](https://job-boards.greenhouse.io/trace3/jobs/8439954) | Trace3 | Colorado Springs, CO | 45 | rules: 4+ yrs exp; requires Java; needs: Secret Clearance |
 | 5:34 PM | [Senior Software Engineer - IAM](https://careers.roblox.com/jobs/8265850?gh_jid=8265850) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 4:02 PM | [Java Developer](https://jobs.lever.co/purvis/07e86c64-97a7-4140-928c-21936d90224a) | Purvis Systems | Newport, RI (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:30 AM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352476) | Oracle | United States | 25 | rules: 6+ yrs exp; senior title; requires Java; needs: security clear… |
-| date only | [Senior Software Engineer (Boulder)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028117EXTERNALENGLOBAL) | Cisco | Boulder, Colorado, United States of Ame… | 25 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
-| date only | [Software Engineer Level 2 (AHT)](https://ngc.eightfold.ai/careers/job/1340075672217) | Ngc | Aurora, CO, US (onsite) | 60 | rules: 2+ yrs exp; requires Java; needs: Secret clearance |
 | date only | [Software Engineer Level 3 or 4 (AHT)](https://ngc.eightfold.ai/careers/job/1340075670836) | Ngc | Aurora, CO, US (onsite) | 58 | rules: 1+ yrs exp; senior title; requires Java; needs: Secret clearan… |
 | 11:00 PM | [Senior Software Developer](https://careers-bcore.icims.com/jobs/3529/senior-software-developer/job) | Bcore | VA, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
