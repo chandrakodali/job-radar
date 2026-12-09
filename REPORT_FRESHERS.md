@@ -1,14 +1,16 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**387 jobs**, newest first. Updated Wed Dec 9, 5:37 AM CST from 15,868 company job boards and other sources.
+**388 jobs**, newest first. Updated Wed Dec 9, 6:22 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 242 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (61)](#wednesday-dec-2-61)
+Coverage check: of 4,042 matching jobs that job sites and feeds listed this week, 1,319 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (12)
+Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (61)](#wednesday-dec-2-61)
+
+## Wednesday, Dec 9 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -16,6 +18,7 @@ Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | date only | [Technical Writer - Import/Export Specialist, ACT University](https://www.amazon.jobs/en/jobs/10624195/technical-writer-import-export-specialist-act-university) | Amazon.com Services LLC | Nashville, Tennessee, USA | 75 | 1+ yrs exp |
 | date only | [Performance & Business Intelligence Analyst](https://windcave.bamboohr.com/careers/179) | Windcave | Santa Venera, MT | 75 | entry level (from the text) |
 | date only | [System Integration Engineer](https://appliedmaterials.eightfold.ai/careers/job/790314042118) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 80 | entry level (from the text) |
+| 6:11 AM | [Client Onboarding Implementation Transfer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815106) | JP Morgan Chase | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:24 AM | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333006-help-desk-associate-bureau-of-early-intervention) | Cityofnewyork | Long Island City, NY, United States | 75 | entry-level title; repost |
 | 5:21 AM (seen) | [Junior Rust Engineer (Virtualisation/Systems Engineering)](https://jobs.jobvite.com/nutanix/job/oSr5AfwI) | Nutanix |  | 65 | entry-level title; 1+ yrs exp; location unclear |
 | 5:21 AM (seen) | [Junior Software Engineer (Virtualisation/Systems Engineering)](https://jobs.jobvite.com/nutanix/job/oXr5AfwN) | Nutanix |  | 65 | entry-level title; 1+ yrs exp; location unclear |
@@ -435,7 +438,7 @@ Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | 8:46 AM | [Application Engineer Analytical Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000164811120-application-engineer-analytical-instrumentation) | Anton Paar | Ashland, VA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 6:27 AM | [Visual Support Associate, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829013) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1645)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1650)
 
 <details><summary>Show</summary>
 
@@ -449,6 +452,12 @@ Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | date only | [Hardware Systems Engineer](https://sigmadesign.applytojob.com/apply/WOlUqtkdq1/Hardware-Systems-Engineer) | Sigma Design | Redmond, WA | 45 | rules: 5+ yrs exp; needs: ITAR |
 | date only | [Applications Programmer](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12152) | UCSF | San Francisco, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [DevOps Engineer](https://nvidia.eightfold.ai/careers/job/893392257048) | Nvidia | Ra'anana, Center District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:24 AM | [GitHub Enterprise Platform Engineer](https://jobs.lever.co/jobgether/5a0a3dd4-829e-49d8-8bb5-604c0369e3b5) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 6:22 AM | [SEO Data Scientist](https://jobs.lever.co/jobgether/45118e6b-4cdc-43e2-b900-fbc346668ba0) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:39 AM | [DevOps Deployment Specialist](https://jobs.lever.co/jobgether/af76c3db-a018-4f31-953b-ab79df5a6923) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:37 AM | [Data and Compliance Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333686-data-and-compliance-specialist) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:36 AM | [Wireless Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333576-wireless-support-specialist) | Cityofnewyork | Brooklyn, NY, United States | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
+| 5:33 AM | [Junior Engineer (Design)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333366-junior-engineer-design-) | Cityofnewyork | New York City, NY, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 5:10 AM | [Data Scientist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017332236-data-scientist) | Cityofnewyork | Brooklyn, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 5:08 AM | [Security Operations Engineer aa](https://jobs.lever.co/jobgether/52e213bf-fad6-4a50-880a-a6f31e40cf6c) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:57 AM | [Application Engineer](https://www.augury.com/careers/8978072002?gh_jid=8978072002) | Augury | US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -721,7 +730,6 @@ Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | 6:42 AM | [Founding Applied AI Engineer](https://jobs.ashbyhq.com/Clera/ffc62ec0-01f8-435e-ad5d-6d482a756d53) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 6:06 AM | [Network Engineer](https://ericsson.eightfold.ai/careers/job/563121777679983) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:06 AM | [Trade Systems and Data Specialist](https://jobs.lever.co/jobgether/2025527f-d7eb-4046-8e12-00e3166124de) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 5:34 AM | [Data and Compliance Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301661-data-and-compliance-specialist) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:27 AM | [AI Forward Deployed Engineer](https://jobs.lever.co/jobgether/aed18d58-ed53-4b98-af72-46bdb4426072) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:08 AM | [Application Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301016-application-security-engineer) | Cityofnewyork | New York City, NY, United States | 65 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
 | 5:06 AM | [Mainframe Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300956-mainframe-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
@@ -836,10 +844,5 @@ Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (68)](#tuesday-dec-8-68) ·
 | 3:42 PM | [Technical Lab Specialist - Serology](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/75939) | Hdox Fa Us6 Oraclecloud Com | Lewisville, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:40 PM | [Data and Applied Scientist](https://microsoft.eightfold.ai/careers/job/1970393557114664) | Microsoft | Redmond, WA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:36 PM | [Applied AI Engineer](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23378) | EXL | New York, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:31 PM | [Appian Developer](https://jobs.ashbyhq.com/allwyn-corp/08d9eb26-3311-4bdd-b08b-a7577e06e777) | Allwyn Corp | Allwyn US- Remote (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 3:30 PM | [Power Systems Engineer - PSCAD - Data Centers](https://job-boards.greenhouse.io/olsson/jobs/5504369008) | Olsson | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:29 PM | [Business System Analyst for N-MCS System](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017292371-business-system-analyst-for-n-mcs-system) | SBTGlobalInc | Plano, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:29 PM | [Associate Software Engineer - IS Mod - Limited Tenure](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397292) | Mayo Clinic | Rochester, MN, United States | 65 | rules: entry-level title; 4+ yrs exp; no future H-1B sponsorship; ask… |
-| 3:28 PM (seen) | [AV Support Associate, Customer Care Operations](https://app.careerpuck.com/job-board/lyft/job/w_6T8OYB) | Lyft | Nashville, TN | 40 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
