@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Wed Dec 9, 4:46 PM CST from 15,868 company job boards and other sources.
+**48 jobs**, newest first. Updated Wed Dec 9, 5:28 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (2)](#wednesday-dec-2-2)
+Coverage check: of 974 matching jobs that job sites and feeds listed this week, 254 (26%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (12)
+Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (2)](#wednesday-dec-2-2)
+
+## Wednesday, Dec 9 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:36 PM | [DATA CENTER ENGINEER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681964) | XR Trading LLC | Chicago, IL, United States | 45 | no future H-1B sponsorship; network work in the text |
 | 8:45 PM | [Wi-Fi Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721410) | Summit Broadband | Orlando, FL, United States | 80 | 1+ yrs exp; E-Verify |
 | 3:57 PM | [Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721876) | FiberLight LLC | Allen, TX, United States | 60 | 3+ yrs exp |
 | 3:22 PM | [Senior Network Engineer, Edge & Backbone](https://job-boards.greenhouse.io/lightningai/jobs/8230246003) | Lightningai | Remote (remote) | 47 | senior title, years not stated; location unclear |
