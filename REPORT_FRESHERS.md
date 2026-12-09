@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**388 jobs**, newest first. Updated Tue Dec 8, 9:21 PM CST from 15,823 company job boards and other sources.
+**388 jobs**, newest first. Updated Tue Dec 8, 9:37 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 245 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,860 matching jobs that job sites and feeds listed this week, 1,250 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (69)](#wednesday-dec-2-69) · [Tue 1 (5)](#tuesday-dec-1-5)
 
@@ -438,7 +436,7 @@ Jump to: [Tue 8 (68)](#tuesday-dec-8-68) · [Mon 7 (81)](#monday-dec-7-81) · [S
 | 11:00 PM | [Technology Change and Communications Analyst](https://jobs.dayforcehcm.com/en-US/janney/CANDIDATEPORTAL/jobs/8970) | Janney | Philadelphia, PA, US | 85 | 1+ yrs exp; entry level (from the text) |
 | 10:23 PM (seen) | [Inside Systems Engineer](https://jobs.jobvite.com/nutanix/job/oTqaBfwO) | Nutanix |  | 55 | 1+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1651)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1650)
 
 <details><summary>Show</summary>
 
