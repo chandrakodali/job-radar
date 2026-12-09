@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**379 jobs**, newest first. Updated Wed Dec 9, 1:20 PM CST from 15,823 company job boards and other sources.
+**379 jobs**, newest first. Updated Wed Dec 9, 1:38 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-245 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,212 matching jobs that job sites and feeds listed this week, 1,388 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+241 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (36)](#wednesday-dec-9-36) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (82)](#monday-dec-7-82) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (66)](#friday-dec-4-66) · [Thu 3 (76)](#thursday-dec-3-76) · [Wed 2 (29)](#wednesday-dec-2-29)
 
@@ -177,7 +175,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (36)](#wednesday-dec-9-36) �
 | 1:04 PM | [System Support Analyst I - (Windows/Linux/PACS)](https://jobs.smartrecruiters.com/Intelerad/744000165824509-system-support-analyst-i-windows-linux-pacs-) | Intelerad | Remote, UNITED STATES, United States (hybrid) | 80 | entry-level title |
 | 12:41 PM | [Test Technician (Swing Shift)](https://jobs.gem.com/the-boring-company/am9icG9zdDpzVF_UPHvz0zTTPccelfSJ) | The Boring Company | Bastrop, TX (onsite) | 80 | 1+ yrs exp |
 | 12:41 PM | [Applications and Systems Engineer 1 - PDX SMOKE TEST](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015180) | Emerson Electric | St. Louis, MO, United States (hybrid) | 80 | entry-level title |
-| 12:39 PM | [Operational Support Associate (San Antonio Airport)](https://jobs.smartrecruiters.com/SIXT/744000165819854-operational-support-associate-san-antonio-airport-) | Sixt | San Antonio, TX, United States +3 more | 75 | entry-level title; repost |
+| 12:39 PM | [Operational Support Associate (San Antonio Airport)](https://jobs.smartrecruiters.com/SIXT/744000165819854-operational-support-associate-san-antonio-airport-) | Sixt | San Antonio, TX, United States +2 more | 75 | entry-level title; repost |
 | 12:33 PM | [Entry Level Business Application Specialist](https://jobs.smartrecruiters.com/Eurofins/744000165819082-entry-level-business-application-specialist) | Eurofins | Lancaster, PA, United States | 75 | entry-level title |
 | 12:16 PM | [Fleet Support Administrator (Dulles Airport)](https://jobs.smartrecruiters.com/SIXT/744000165816699-fleet-support-administrator-dulles-airport-) | Sixt | Dulles, VA, United States +3 more | 75 | 1+ yrs exp |
 | 12:00 PM | [Security Associate - Full Time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28056) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States +1 more (onsite) | 80 | entry-level title; repost |
@@ -434,7 +432,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (36)](#wednesday-dec-9-36) �
 | 2:28 PM | [IT Support Specialist](https://jobs.smartrecruiters.com/USPhysicalTherapy2/3743990017198674-it-support-specialist) | USPhysicalTherapy2 | Fairfax, VA, United States | 75 | entry level (from the text) |
 | 2:19 PM | [Metrology Data Analyst - Quality Dept](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&jobId=9201338526365_372&lang=en_US) | 25319558 D6A9 48Ab 93D2 99E48… | Moraine, OH | 75 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1648)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1619)
 
 <details><summary>Show</summary>
 
@@ -493,9 +491,9 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (36)](#wednesday-dec-9-36) �
 | 11:12 AM | [Test Engineer](https://jobs.ashbyhq.com/cowboyspace/d768bf8e-6c6d-4ed6-90d6-9ffa7f8f475a) | Cowboy Space | Kent, Washington (onsite) | 65 | rules: 4+ yrs exp; needs: must be a U.S. citizen |
 | 11:03 AM | [QA Engineer](https://jobs.ashbyhq.com/Clera/21115424-02eb-48e6-b51a-b5f29a96c595) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:01 AM | [JDE EnterpriseOne Technical Consultant / Contract](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722239) | D2E09A05 Ec49 4Fbd Abec A9415… | USA (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032855EXTERNALENGLOBAL) | Cisco | Nashville, Tennessee, United States of … | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Software Engineer (NextGen AI RAG Search)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2029566EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10624278/software-development-engineer) | Amazon.com Services LLC | New York, New York, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032855EXTERNALENGLOBAL) | Cisco | Nashville, Tennessee, United States of … | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Computer Systems Analyst](https://ngc.eightfold.ai/careers/job/1340075668280) | Ngc | Palmdale, CA, US +2 more (onsite) | 50 | rules: 6+ yrs exp; needs: security clearance |
 | date only | [Sentinel - Systems Support Engineer - 20172](https://ngc.eightfold.ai/careers/job/1340075514279) | Ngc | Roy, UT, US (onsite) | 80 | rules: 2+ yrs exp; needs: security clearance |
 | date only | [AI Language Specialist / Spanish L2 Expertise](https://apply.workable.com/volga-partners/j/FC873E07FE/) | Volga Partners | Texas, United States +10 more (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
