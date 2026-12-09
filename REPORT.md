@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**212 jobs**, newest first. Updated Wed Dec 9, 8:37 AM CST from 15,823 company job boards and other sources.
+**212 jobs**, newest first. Updated Wed Dec 9, 8:50 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 113 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,253 matching jobs that job sites and feeds listed this week, 1,931 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (8)](#wednesday-dec-9-8) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (34)](#wednesday-dec-2-34)
 
@@ -262,7 +260,7 @@ Jump to: [Wed 9 (8)](#wednesday-dec-9-8) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | date only | [Application Security Engineer](https://apply.workable.com/samsung-sds-america/j/1A94388883/) | Samsung Sds America | Plano, Texas, United States | 63 | 2+ yrs exp |
 | 9:23 AM | [DevSecOps Engineer](https://jobs.ashbyhq.com/kaizenlabs/d80c1afc-7b33-4488-8efc-5d34522b7502) | Kaizenlabs | New York, NY (hybrid) | 65 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (414)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (412)
 
 <details><summary>Show</summary>
 
@@ -636,7 +634,6 @@ Jump to: [Wed 9 (8)](#wednesday-dec-9-8) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 11:43 AM | [Cloud Solutions Enablement Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4733431006?gh_jid=4733431006) | Accenture | Suitland, MD | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
 | 11:07 AM | [Senior Solutioner - AI CX Tech Ops](https://job-boards.greenhouse.io/bamboohr17/jobs/6190302004) | Bamboohr17 | Utah / Remote (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:07 AM (seen) | [Network Administrator](https://jobs.jobvite.com/jbs/job/oMpUAfwp) | JBS Foods | Carrollton, Georgia | 30 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| date only | [NETWORK ADMINISTRATOR](https://michiganbroadbandservices.bamboohr.com/careers/122) | Michiganbroadbandservices | Marquette, Michigan | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Linux System Administrator - Prime Contract](https://setofx.applytojob.com/apply/BZkqGBbszK/Linux-System-Administrator-Prime-Contract) | Set of X | Annapolis Junction, MD | 30 | rules: 5+ yrs exp; needs: TS/SCI clearance |
 | date only | [Network Engineer](https://setofx.applytojob.com/apply/IlL7qe4jbH/Network-Engineer) | Set of X | Ft Meade; Hanover, MD | 30 | rules: 12+ yrs exp; needs: TS/SCI clearance |
 | date only | [Software Engineer (DevOps Focused)](https://setofx.applytojob.com/apply/A7queK65RF/Software-Engineer-DevOps-Focused) | Set of X | Ft Meade; Hanover, MD | 45 | rules: 8+ yrs exp; needs: TS/SCI clearance |
@@ -663,11 +660,12 @@ Jump to: [Wed 9 (8)](#wednesday-dec-9-8) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 9:07 AM (seen) | [Network Administrator/Network Engineer (II) / Req#4807](https://jobs.jobvite.com/actionet-review/job/ocP9Bfwv) | Actionet Review | Germantown, Maryland | 10 | rules: 6+ yrs exp; needs: clearance required |
 | 9:07 AM (seen) | [Senior System Administrator / Req#4808](https://jobs.jobvite.com/actionet-review/job/ojP9BfwC) | Actionet Review | Germantown, Maryland | 15 | rules: 7+ yrs exp; senior title; needs: clearance required |
 | 8:46 AM | [Senior UNIX System Engineer (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5155644008) | Data Systems Analysts | Radford, VA | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
-| 8:25 AM | [Senior Enterprise Systems Administrator](https://job-boards.greenhouse.io/doitintl/jobs/8221368003) | Doitintl | Remote US Central (remote) | 37 | rules: 3+ yrs exp; senior title; no future H-1B sponsorship; adjacent… |
 | 7:55 AM | [Subject Matter Expert (Lean Six Sigma and Lean/ DEVOPS INSTITUTE)](https://jobs.workable.com/view/9JQgLyMo7eVLQEAmGJa3Fk/remote-subject-matter-expert-(lean-six-sigma-and-lean%2F-devops-institute)-in-united-states-at-peoplecert) | PEOPLECERT | Remote, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:00 AM | [People Technology Learning and System Administrator](https://jobs.dayforcehcm.com/en-US/sanitarium/CANDIDATEPORTAL/jobs/2662) | Sanitarium | Berkeley Vale, NSW, AU | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 12:00 AM | [Sr. System Administrator](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34854) | Brs | Fort Meade, MD, US | 40 | rules: senior title, years not stated; needs: Secret Clearance |
 | 12:00 AM | [IT Cloud Engineer II](https://jobs.dayforcehcm.com/en-US/amphenol/AMPHENOLCITCAREERS/jobs/11538) | Amphenol | St. Augustine, FL, US (remote) | 52 | rules: 3+ yrs exp; needs: ITAR |
+| 11:00 PM | [Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16838) | Kgs | Arlington, VA, US; Washington, DC, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 11:00 PM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16834) | Kgs | Carlsbad, NM, US | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 
 </details>
 
