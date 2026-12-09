@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Wed Dec 9, 12:57 PM CST from 15,823 company job boards.
+**69 jobs**, newest first. Updated Wed Dec 9, 1:13 PM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-61 repeat listings (same company and title in another place or on another source) are merged into one row.
+60 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 6,281 matching jobs that job sites and feeds listed this week, 3,047 (48%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 9 (7)](#wednesday-dec-9-7) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (4)](#wednesday-dec-2-4)
+Jump to: [Wed 9 (7)](#wednesday-dec-9-7) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (2)](#wednesday-dec-2-2)
 
 ## Wednesday, Dec 9 (7)
 
@@ -112,14 +110,12 @@ Jump to: [Wed 9 (7)](#wednesday-dec-9-7) · [Tue 8 (21)](#tuesday-dec-8-21) · [
 | 10:40 AM | [Software Engineer III](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5316099007) | Tracelinkinc | US - MA - Wilmington | 45 | 3+ yrs exp; senior title; requires Java |
 | 7:00 AM | [Senior Software Engineer - Corporate Systems](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/95150) | Macy's | Johns Creek, GA, United States | 40 | senior title, years not stated; requires Java |
 
-## Wednesday, Dec 2 (4)
+## Wednesday, Dec 2 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:01 PM | [1214 - AWS Java Developer](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) | Gofasti | Remote (remote) | 52 | 3+ yrs exp; location unclear |
 | 4:03 PM | [Fullstack Software Engineer III - Java/Spring/Cloud/ReactJS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806611) | JP Morgan Chase | OH, United States | 60 | 3+ yrs exp; senior title |
-| 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://ford.eightfold.ai/careers/job/563568454162986) | Ford | Redford Charter Twp, MI, US (onsite) | 55 | 3+ yrs exp; sponsors visas; requires Java |
-| 1:11 PM | [Software Engineer, Real-Time Data and Streaming](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73967) | Ford Motor Company | Redford, MI, United States (hybrid) | 55 | 3+ yrs exp; sponsors visas; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
 
