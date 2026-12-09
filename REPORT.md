@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**212 jobs**, newest first. Updated Wed Dec 9, 11:37 AM CST from 15,823 company job boards and other sources.
+**212 jobs**, newest first. Updated Wed Dec 9, 11:50 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,352 matching jobs that job sites and feeds listed this week, 1,978 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (21)](#wednesday-dec-9-21) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (21)](#wednesday-dec-2-21)
 
@@ -262,7 +260,7 @@ Jump to: [Wed 9 (21)](#wednesday-dec-9-21) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 12:44 PM | [Site Reliability Engineer II](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4707) | Akamai Technologies | United States (remote) | 67 | 2+ yrs exp; repost |
 | 12:08 PM | [Infrastructure Engineer - IT Operations](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118410) | INTEGRIS Health | OK, United States (onsite) | 65 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (408)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (405)
 
 <details><summary>Show</summary>
 
@@ -622,7 +620,6 @@ Jump to: [Wed 9 (21)](#wednesday-dec-9-21) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 6:01 PM | [Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4505898) | CloudHQ LLC | Ashburn, VA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:47 PM | [Senior Site Reliability Engineer](https://job-boards.greenhouse.io/pingidentity/jobs/8950766002) | Ping Identity | USA - Remote (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 5:41 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/hadrian-automation/e8c6948b-7047-4aa2-95bd-268b08bf3626) | Hadrian | Los Angeles, CA; San Francisco Bay Area… (onsite) | 50 | rules: 8+ yrs exp; needs: must be a U.S. citizen |
-| 5:34 PM | [Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4461015) | Systech Federal | Chantilly, VA, United States | 65 | rules: needs: active TS/SCI |
 | 5:28 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4733490006&board=coreweave&gh_jid=4733490006) | CoreWeave | Sunnyvale, CA | 40 | rules: 7+ yrs exp; senior title; priority company; asks for 7+ years … |
 | 5:18 PM | [Senior Data Platform Engineer, Enterprise Data](https://jobs.ashbyhq.com/radiant-industries/2223509e-53a4-4253-b0b1-ffe9ddb25f36) | Radiant | El Segundo, CA (onsite) | 50 | rules: 5+ yrs exp; senior title; needs: ITAR |
 | 5:09 PM | [Site Reliability Engineer](https://www.netskope.com/company/careers/open-positions/?gh_jid=8438470) | Netskope | Santa Clara, California, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -662,12 +659,13 @@ Jump to: [Wed 9 (21)](#wednesday-dec-9-21) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 7:00 AM | [People Technology Learning and System Administrator](https://jobs.dayforcehcm.com/en-US/sanitarium/CANDIDATEPORTAL/jobs/2662) | Sanitarium | Berkeley Vale, NSW, AU | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 12:00 AM | [IT Cloud Engineer II](https://jobs.dayforcehcm.com/en-US/amphenol/AMPHENOLCITCAREERS/jobs/11538) | Amphenol | St. Augustine, FL, US (remote) | 52 | rules: 3+ yrs exp; needs: ITAR |
 | 12:00 AM | [Sr. System Administrator](https://jobs.dayforcehcm.com/en-US/brs/EISCANDIDATEPORTAL/jobs/34853) | Brs | Fort Meade, MD, US | 28 | rules: senior title, years not stated; needs: Secret Clearance |
-| 11:00 PM | [Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16838) | Kgs | Arlington, VA, US; Washington, DC, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 11:00 PM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16834) | Kgs | Carlsbad, NM, US | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Senior Azure Application Developer](https://careers-allnativegroup.icims.com/jobs/11046/senior-azure-application-developer/job) | All Native Group | Washington, DC, United States | 45 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 11:00 PM | [Dev-Ops Engineer](https://careers-allnativegroup.icims.com/jobs/11043/dev-ops-engineer/job) | All Native Group | Washington, DC, United States | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 11:00 PM | [Enterprise Infrastructure Services Engineer III](https://careersenus-itt-inc.icims.com/jobs/20706/enterprise-infrastructure-services-engineer-iii/job) | ITT | Remote, NY, United States (remote) | 42 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 11:00 PM | [Senior Cloud Security Engineer (AWS & GCP)](https://careers-gotyto.icims.com/jobs/2464/senior-cloud-security-engineer-%28aws-%26-gcp%29/job) | TALON | Remote, United States | 45 | rules: 6+ yrs exp; senior title; needs: security clearance |
+| 11:00 PM | [Senior Cloud Platform Engineer](https://jobs.dayforcehcm.com/en-US/stanleymartin/CANDIDATEPORTAL/jobs/13612) | Stanleymartin | Reston, VA, US | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 11:00 PM | [Senior Systems Administrator — Windows/Linux, STIG/RMF](https://careers-fedwriters.icims.com/jobs/2701/senior-systems-administrator-%e2%80%94-windows-linux%2c-stig-rmf/job) | FedWriters | Dahlgren, VA, United States | 30 | rules: 7+ yrs exp; senior title; needs: security clearance |
+| 11:00 PM | [Monitoring/SRE Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16875) | Kgs | Washington, DC, US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
 
 </details>
 
