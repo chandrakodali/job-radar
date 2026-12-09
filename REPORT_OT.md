@@ -1,10 +1,18 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Wed Dec 9, 11:18 AM CST from 15,868 company job boards and other sources.
+**10 jobs**, newest first. Updated Wed Dec 9, 12:32 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
+Coverage check: of 1,832 matching jobs that job sites and feeds listed this week, 628 (34%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 9 (1)](#wednesday-dec-9-1) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
+
+## Wednesday, Dec 9 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [SCADA Programming Technician](https://careers.hfsinclair.com/job/Casper-SCADA-Programming-Technician-WY-82604/1457265900/) | HF Sinclair | Casper, WY, United States | 60 | 3+ yrs exp |
 
 ## Tuesday, Dec 8 (2)
 
@@ -35,7 +43,7 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4
 | 10:18 AM | [Appeals Specialist II - RN/PT/OT/SLP (Litigation Team)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172550) | Community Health Systems | United States | 55 | 3+ yrs exp |
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; OT network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
 
 <details><summary>Show</summary>
 
@@ -56,7 +64,6 @@ Jump to: [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4
 | 9:56 AM | [Senior Engineer, Operational Technology](https://eaton.eightfold.ai/careers/job/687240154930) | Eaton | Charlotte, NC, US; Beachwood, OH, US; J… (onsite) | 50 | rules: 5+ yrs exp; senior title; needs: must be a U.S. person |
 | 4:01 PM | [Network Security Engineer, Operational Technology](https://coreweave.com/careers/job?4733366006&board=coreweave&gh_jid=4733366006) | CoreWeave | New York, NY | 55 | rules: 5+ yrs exp; priority company; asks for 5+ years of experience |
 | 2:02 PM | [Senior Network Engineer, Energy Storage](https://boards.greenhouse.io/redwoodmaterials/jobs/6278401004?gh_jid=6278401004) | Redwood Materials | San Francisco, California, United States | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
-| date only | [Associate Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075667910) | Ngc | El Segundo, CA, US (onsite) | 75 | rules: entry-level title; 4+ yrs exp; needs: security clearance |
 | date only | [Industrial Security Specialist II](https://bluecanyontech.bamboohr.com/careers/1041) | Bluecanyontech | Boulder, Colorado | 60 | rules: needs: security clearance |
 
 </details>
