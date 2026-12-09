@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**208 jobs**, newest first. Updated Tue Dec 8, 11:51 PM CST from 15,868 company job boards and other sources.
+**209 jobs**, newest first. Updated Wed Dec 9, 12:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (39)](#wednesday-dec-2-39)
+Coverage check: of 3,997 matching jobs that job sites and feeds listed this week, 1,796 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 8 (46)
+Jump to: [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (39)](#wednesday-dec-2-39)
+
+## Tuesday, Dec 8 (47)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:07 PM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/oIJVAfwG) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
+| 11:00 PM | [Cloud Infrastructure Engineer](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7656) | Ipg | Washington, DC, US; Jacksonville, FL, U… | 60 | 4+ yrs exp |
 | 8:21 PM | [IT & Internal Systems Engineer (AI-First)](https://job-boards.greenhouse.io/newsbreak/jobs/4735084006) | NewsBreak | Mountain View, California, United States | 45 | 3+ yrs exp |
 | 8:14 PM | [Software Engineer, Algorithms & Infrastructure](https://jobs.ashbyhq.com/base-power/0ccc74f5-3330-4379-9faa-6ca1b39d4593) | Base Power | Austin, TX (onsite) | 70 |  |
 | 6:58 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352069) | Oracle | Nashville, TN, United States; United St… | 50 | senior title, years not stated; repost |
@@ -641,7 +644,7 @@ Jump to: [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (25)](#monday-dec-7-25) · [S
 | 9:59 AM | [Cloud Security Engineer](https://jobs.ashbyhq.com/kaizenlabs/e7d6c0e3-7d00-473e-b8aa-7ab70f61c101) | Kaizenlabs | Washington, D.C. (hybrid) | 65 | rules: 3+ yrs exp; needs: security clearance |
 | 9:29 AM | [Senior Storage Administrator (Systems Administrator – Senior)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201175008) | Data Systems Analysts | Radford, VA | 50 | rules: 3+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
 | 9:29 AM | [Senior Network Administrator (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5201199008) | Data Systems Analysts | Radford, VA | 35 | rules: 5+ yrs exp; senior title; E-Verify; needs: Secret Clearance |
-| 9:25 AM | [Cloud Landing Zone Engineer - Remote (Seattle)](https://jobs.lever.co/jobgether/feacb899-734d-45be-bd66-ddaba39da91a) | Jobgether | Seattle, WA +6 more (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 9:25 AM | [Cloud Landing Zone Engineer - Remote (Seattle)](https://jobs.lever.co/jobgether/feacb899-734d-45be-bd66-ddaba39da91a) | Jobgether | Seattle, WA +5 more (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 9:22 AM | [Senior Cloud Engineer (ALTESS)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5231471008) | Data Systems Analysts | Radford, VA | 60 | rules: senior title, years not stated; E-Verify; needs: Secret Cleara… |
 | 9:18 AM | [Senior Network Engineer](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/364260) | Lifepoint Health | Brentwood, TN, United States (hybrid) | 30 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 9:16 AM | [Sr. Site Reliability Engineer, Platform SRE](https://careers.rivian.com/jobs/39055?lang=en-us) | Rivian | Normal, Illinois; Atlanta, Georgia | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
