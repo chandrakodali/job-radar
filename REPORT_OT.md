@@ -1,15 +1,18 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**10 jobs**, newest first. Updated Wed Dec 9, 12:54 PM CST from 15,868 company job boards and other sources.
+**11 jobs**, newest first. Updated Wed Dec 9, 3:01 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Wed 9 (1)](#wednesday-dec-9-1) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
+Coverage check: of 1,868 matching jobs that job sites and feeds listed this week, 646 (34%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (1)
+Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
+
+## Wednesday, Dec 9 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:04 PM | [Engineer, OT Infrastructure Americas](https://jobs.newmont.com/us/en/job/NMCNMCUS45216EXTERNALENUS) | Newmont | Denver, Colorado, United States (hybrid) | 70 |  |
 | date only | [SCADA Programming Technician](https://careers.hfsinclair.com/job/Casper-SCADA-Programming-Technician-WY-82604/1457265900/) | HF Sinclair | Casper, WY, United States | 60 | 3+ yrs exp |
 
 ## Tuesday, Dec 8 (2)
