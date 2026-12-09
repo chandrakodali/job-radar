@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**72 jobs**, newest first. Updated Wed Dec 9, 5:20 AM CST from 15,868 company job boards.
+**72 jobs**, newest first. Updated Wed Dec 9, 6:00 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 60 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,995 matching jobs that job sites and feeds listed this week, 2,862 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (13)](#thursday-dec-3-13) · [Wed 2 (11)](#wednesday-dec-2-11)
 
@@ -121,6 +123,7 @@ Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [S
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior Java Developer (experience with blockchain and crypto)](https://intellecteu.bamboohr.com/careers/465) | Intellecteu | Remote | 40 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
 | 10:02 PM | [Senior Software Engineer](https://jobs.lever.co/jobgether/ebdcd65a-f4c4-424e-bb31-c53921291523) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:45 PM | [Software Engineer – CEM Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=385aef2c-8264-416b-b765-e721a66bcec6&ccId=19000101_000001&jobId=9206157737342_64&lang=en_US) | 385Aef2C 8264 416B B765 E721A… | Client Site - San Antonio, TX | 45 | rules: 3+ yrs exp; requires Java; needs: security clearance |
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://ford.eightfold.ai/careers/job/563568454323442) | Ford | US (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
@@ -223,7 +226,6 @@ Jump to: [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (15)](#monday-dec-7-15) · [S
 | 10:11 AM | [Cloud Engineer / Back End Java Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4721353006?gh_jid=4721353006) | Accenture | Washington, DC | 35 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: Top Secret clea… |
 | 9:40 AM | [Senior Software Development Engineer, Execution Services - Options](https://jobs.ashbyhq.com/drivewealth/8f0b8c9d-8e88-4f12-85dc-7df3621c438a) | DriveWealth | Chicago, IL +1 more (hybrid) | 30 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; require… |
 | 8:44 AM | [Senior Software Engineering](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/25308) | Pearson | United States (remote) | 27 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
-| 5:11 AM | [Java Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017179481-java-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Full Stack Software Developer](https://careers-gotyto.icims.com/jobs/2460/full-stack-software-developer/job) | TALON | Remote, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:00 PM | [Senior Software Developer](https://careers-bcore.icims.com/jobs/3529/senior-software-developer/job) | Bcore | VA, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
