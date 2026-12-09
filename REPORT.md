@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Wed Dec 9, 5:51 AM CST from 15,868 company job boards and other sources.
+**210 jobs**, newest first. Updated Wed Dec 9, 6:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 112 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (3)](#wednesday-dec-9-3) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (37)](#wednesday-dec-2-37)
+Coverage check: of 4,186 matching jobs that job sites and feeds listed this week, 1,894 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (3)
+Jump to: [Wed 9 (4)](#wednesday-dec-9-4) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (3)](#saturday-dec-5-3) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (47)](#thursday-dec-3-47) · [Wed 2 (36)](#wednesday-dec-2-36)
+
+## Wednesday, Dec 9 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [DevOps Engineer](https://nvidia.eightfold.ai/careers/job/893392257048) | Nvidia | Ra'anana, Center District, IL (onsite) | 75 | 2+ yrs exp |
+| date only | [devops](https://shoprenter.homerun.co/devops) | Shoprenter |  | 60 | location unclear |
 | 5:39 AM | [DevOps Deployment Specialist](https://jobs.lever.co/jobgether/af76c3db-a018-4f31-953b-ab79df5a6923) | Jobgether | US (remote) | 72 | 2+ yrs exp |
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
 
@@ -216,7 +219,7 @@ Jump to: [Wed 9 (3)](#wednesday-dec-9-3) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 1:00 AM | [Senior System Administrator](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8498) | Bwp | Owensboro, KY, US; Houston, TX, US | 40 | senior title, years not stated |
 | 12:03 AM | [Enterprise Platform Engineer, EMEA](https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea) | Abnormal | Remote, US (Anywhere in the World) (remote) | 62 |  |
 
-## Wednesday, Dec 2 (37)
+## Wednesday, Dec 2 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -256,7 +259,6 @@ Jump to: [Wed 9 (3)](#wednesday-dec-9-3) · [Tue 8 (47)](#tuesday-dec-8-47) · [
 | 9:23 AM | [DevSecOps Engineer](https://jobs.ashbyhq.com/kaizenlabs/d80c1afc-7b33-4488-8efc-5d34522b7502) | Kaizenlabs | New York, NY (hybrid) | 65 | 3+ yrs exp |
 | 7:48 AM | [Senior Deployment Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8437854) | DigitalOcean | New York | 55 | 4+ yrs exp; senior title; priority company |
 | 7:31 AM | [Senior Data and Cloud Engineer, AI for Science](https://microsoft.eightfold.ai/careers/job/1970393557050065) | Microsoft | Berlin, BE, DE; Amsterdam, NH, NL; Lond… (onsite) | 60 | senior title, years not stated |
-| 5:55 AM | [Senior Infrastructure Engineer](https://jobs.lever.co/jobgether/6960e0fe-4a77-4a4d-9cb1-a8e362db9734) | Jobgether | US (remote) | 52 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (412)
 
