@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Tue Dec 8, 10:56 PM CST from 15,823 company job boards and other sources.
+**44 jobs**, newest first. Updated Tue Dec 8, 11:19 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 904 matching jobs that job sites and feeds listed this week, 224 (24%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11) · [Tue 1 (1)](#tuesday-dec-1-1)
+Jump to: [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (11)](#wednesday-dec-2-11)
 
 ## Tuesday, Dec 8 (8)
 
@@ -83,12 +81,6 @@ Jump to: [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6
 | date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/F6770238DC/) | Thrive 7 | United States (remote) | 42 | 3+ yrs exp; network work in the text |
 | date only | [Senior Network Engineer — Enterprise, Retail & Store Connectivity](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000IQ&lang=en) | Bealls | US-FL-Bradenton | 55 | senior title, years not stated |
 | 10:46 AM | [Network Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917237394) | Mtsi Va | Colorado Springs, CO, US (onsite) | 55 | network work in the text |
-
-## Tuesday, Dec 1 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16838) | Kgs | Arlington, VA, US; Washington, DC, US | 60 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
