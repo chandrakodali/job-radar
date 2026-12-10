@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**211 jobs**, newest first. Updated Thu Dec 10, 9:37 AM CST from 15,823 company job boards and other sources.
+**211 jobs**, newest first. Updated Thu Dec 10, 9:51 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 101 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,549 matching jobs that job sites and feeds listed this week, 2,217 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (34)](#thursday-dec-3-34)
 
@@ -261,7 +259,7 @@ Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 10:09 AM | [Tier 2 Network Engineer, End User Support](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707658) | 26F3B5C7 C503 49F8 9Cb4 B56B2… | PA, USA | 40 | 3+ yrs exp |
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (400)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (395)
 
 <details><summary>Show</summary>
 
@@ -611,8 +609,6 @@ Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 3:36 PM | [Network Engineer](https://jobs.workable.com/view/x2xBCo9xGrHBnRvbzDPTL3/hybrid-network-engineer-in-maryland-at-qode) | Qode | Maryland, Maryland (hybrid) | 55 | rules: needs: Security Clearance |
 | 3:24 PM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205257546885_77&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 8+ yrs exp; senior title; needs: TS/SCI clearance |
 | 3:03 PM | [Global Network Engineer III](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261233) | GM financial | Arlington, TX, United States (hybrid) | 35 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 3:01 PM | [Senior Linux Systems Administrator - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205256838752_44&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
-| 2:38 PM | [Linux Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=199260cf-4b15-410c-9970-1d94a408c2d5&ccId=19000101_000001&jobId=9201502828146_69&lang=en_US) | 199260Cf 4B15 410C 9970 1D94A… | Laurel, MD | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:36 PM | [Senior IT Systems Engineer](https://www.salesloft.com/company/careers?gh_jid=8411429) | Salesloft | United States, Remote (remote) | 57 | rules: 2+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
 | 2:25 PM | [Cloud Engineer (IMDS / MSM)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623747) | Citizant Inc | Montgomery, AL, United States | 33 | rules: 7+ yrs exp; needs: security clearance |
 | 2:19 PM | [Infrastructure Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810963) | JP Morgan Chase | Plano, TX, United States; Columbus, OH,… | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -629,7 +625,6 @@ Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 11:44 AM | [DevSecOps Engineer](https://job-boards.greenhouse.io/zone5technologies/jobs/5499900008) | Zone 5 Technologies | United States (remote) | 47 | rules: 5+ yrs exp; E-Verify; needs: security clearance |
 | 11:37 AM (seen) | [Enterprise DevOps Engineer Kubernetes Terraform AWS](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16878702-Enterprise--DevOps-Engineer--Kubernetes-Terraform-AWS/) | Erias |  | 30 | rules: 14+ yrs exp; needs: security clearance |
 | 11:33 AM | [IAM DevOps Engineer - Ping Identity Engineer / PingFederate](https://jobs.smartrecruiters.com/Endava/744000165098339-iam-devops-engineer-ping-identity-engineer-pingfederate) | Endava | Remote, , United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Retail Systems Administrator](https://jobs.jobvite.com/willsgroup/job/ofUaBfwE) | Wills Group, Inc | La Plata, Maryland, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Supv Infrastructure Operations](https://careers.dominionenergy.com/job/RICHMOND-Supv-Infrastructure-Operations-VA-23219/1455623800/) | Dominion Energy | RICHMOND, VA, US | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Application System Administrator](https://mhvfcu.bamboohr.com/careers/676) | Mhvfcu | Kingston, New York | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Systems Administrator 3rd Shift](https://apply.workable.com/ignite-33/j/86620659F8/) | Ignite 33 | Memphis, Tennessee, United States | 45 | rules: 3+ yrs exp; needs: U.S. Citizenship Required |
@@ -647,8 +642,6 @@ Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 10:10 AM | [AWS Infrastructure Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4622227) | 20687Ad0 2Fa2 4254 8387 3362E… | VA, USA (remote) | 42 | rules: 9+ yrs exp; needs: Public Trust clearance |
 | 10:10 AM | [DevSecOps Engineer - Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4622441) | 20687Ad0 2Fa2 4254 8387 3362E… | VA, USA (remote) | 42 | rules: 9+ yrs exp; needs: Public Trust clearance |
 | 9:44 AM | [Computer Systems Specialist / Junior Network Administrator](https://job-boards.greenhouse.io/agecareers/jobs/5500293008) | Agecareers | Columbus, OH | 70 | rules: entry-level title; 2+ yrs exp; needs: Secret clearance |
-| 9:35 AM | [Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917256092) | Mtsi Va | Dayton, OH, US (onsite) | 35 | rules: 6+ yrs exp; needs: Top Secret clearance |
-| 9:11 AM | [Linux Systems Administrator](https://job-boards.greenhouse.io/assystinc/jobs/4532008009) | ASSYST | Washington D.C.(Remote) (remote) | 47 | rules: needs: security clearance |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
 | 11:00 PM | [Linux System Administrator III](https://careers-simventions.icims.com/jobs/1739/linux-system-administrator-iii/job) | SimVentions | Patuxent River, MD, United States | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret Clearance |
 | 11:00 PM | [Cloud Engineer](https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7630) | Cna | Arlington, VA, US | 45 | rules: 7+ yrs exp; needs: security clearance |
