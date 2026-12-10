@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**382 jobs**, newest first. Updated Thu Dec 10, 3:51 AM CST from 15,823 company job boards and other sources.
+**381 jobs**, newest first. Updated Thu Dec 10, 4:07 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 262 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,725 matching jobs that job sites and feeds listed this week, 1,334 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (5)](#thursday-dec-10-5) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (72)](#thursday-dec-3-72)
+Jump to: [Thu 10 (5)](#thursday-dec-10-5) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (71)](#thursday-dec-3-71)
 
 ## Thursday, Dec 10 (5)
 
@@ -355,7 +353,7 @@ Jump to: [Thu 10 (5)](#thursday-dec-10-5) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 3:25 AM | [Rotational Analyst, 2027 Leadership Development Program](https://jobs.lever.co/ion/0c3afe1b-2d76-40d3-bb66-3269dee1cecd) | ION Group | New York or Chicago (onsite) | 80 | entry-level title |
 | 1:17 AM | [Data Entry Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710282) | Cocoon House | Everett, WA, United States | 68 | entry-level title |
 
-## Thursday, Dec 3 (72)
+## Thursday, Dec 3 (71)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -430,7 +428,6 @@ Jump to: [Thu 10 (5)](#thursday-dec-10-5) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 7:25 AM | [Human Resources Consulting Junior Consultant](https://jobs.smartrecruiters.com/prosidianconsulting/744000165040289-human-resources-consulting-junior-consultant-) | Prosidian Consulting | Atlanta, GA, United States | 80 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 | 5:22 AM | [Onsite Support Technician - Tier 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=567e686e-7575-49d9-b29f-985e7365f987&ccId=19000101_000001&jobId=9202926977467_19&lang=en_US) | 567E686E 7575 49D9 B29F 985E7… | Duck Key, FL; Marathon, FL | 73 | entry-level title; E-Verify |
 | 4:39 AM | [Operations Consulting Junior Consultant](https://jobs.smartrecruiters.com/prosidianconsulting/744000165004404-operations-consulting-junior-consultant-) | Prosidian Consulting | Atlanta, GA, United States | 80 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
-| 4:00 AM | [Strategic Business Analyst (HCM)](https://jobs.dayforcehcm.com/en-US/wenco/CANDIDATEPORTAL/jobs/3093) | Wenco | Richmond, BC, CA | 85 | 0-2 yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1617)
 
