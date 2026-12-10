@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**215 jobs**, newest first. Updated Thu Dec 10, 2:07 AM CST from 15,823 company job boards and other sources.
+**212 jobs**, newest first. Updated Thu Dec 10, 2:21 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,394 matching jobs that job sites and feeds listed this week, 2,118 (48%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (43)](#thursday-dec-3-43)
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (40)](#thursday-dec-3-40)
 
 ## Thursday, Dec 10 (1)
 
@@ -217,7 +215,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 3:07 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | 3+ yrs exp |
 | 12:35 AM | [Software Engineer II, Data Infrastructure - AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305858) | Uber | Sunnyvale, CA, United States | 55 |  |
 
-## Thursday, Dec 3 (43)
+## Thursday, Dec 3 (40)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -261,9 +259,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 7:11 AM | [Senior Oracle EPM Cloud Developer – Planning (PBCS/EPBCS)](https://job-boards.greenhouse.io/formativgroup/jobs/4531634009) | Formativgroup | Remote/United States - Full Time - Proj… (remote) | 52 | 4+ yrs exp; senior title; no future H-1B sponsorship |
 | 6:50 AM | [Release Engineer](https://jobs.smartrecruiters.com/CieloProjects/744000165030399-release-engineer) | Cieloprojects | New York, NY, United States | 45 | 3+ yrs exp |
 | 4:07 AM (seen) | [SMPO Delivery Consultant (DevOps / SCM Modernization)](https://careers.ibm.com/careers/JobDetail?jobId=147668) | IBM | Detroit, United States (hybrid) | 50 |  |
-| 2:20 AM | [Platform Engineer](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
-| 2:20 AM | [SRE](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
-| 2:20 AM | [DevOps Engineer](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (392)
 
