@@ -1,10 +1,18 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Thu Dec 10, 9:47 AM CST from 15,868 company job boards and other sources.
+**9 jobs**, newest first. Updated Thu Dec 10, 12:00 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (4)](#thursday-dec-3-4)
+Coverage check: of 1,919 matching jobs that job sites and feeds listed this week, 711 (37%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (1)](#thursday-dec-3-1)
+
+## Thursday, Dec 10 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 12:00 PM (seen) | [OT Security Engineer 3465](https://geniusroad.catsone.com/careers/41437-General/jobs/16879596-OT-Security-Engineer-3465/) | Geniusroad |  | 45 | 4+ yrs exp |
 
 ## Wednesday, Dec 9 (2)
 
@@ -33,14 +41,11 @@ Jump to: [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mo
 | 2:55 PM | [Senior Security Engineer, OT Security Operations](https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006) | CoreWeave | Sunnyvale, CA | 70 | 3+ yrs exp; senior title; priority company |
 | 2:09 PM | [Senior Security Engineer](https://microsoft.eightfold.ai/careers/job/1970393557075199) | Microsoft | US (onsite) | 50 | 4+ yrs exp; senior title; OT network work in the text |
 
-## Thursday, Dec 3 (4)
+## Thursday, Dec 3 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:19 PM | [SCADA Technician](https://jobs.workable.com/view/qpfXgUyVz2utJfBUJBUNiE/remote-scada-technician-in-united-states-at-terabase-energy) | Terabase Energy | Remote, US (remote) | 62 |  |
-| date only | [SCADA Technician](https://apply.workable.com/terabase-energy/j/96DDAB193D/) | Terabase | United States (remote) | 62 |  |
-| 10:18 AM | [Appeals Specialist II - RN/PT/OT/SLP (Litigation Team)](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172550) | Community Health Systems | United States | 55 | 3+ yrs exp |
-| 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; OT network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
 
