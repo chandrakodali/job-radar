@@ -1,20 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**381 jobs**, newest first. Updated Thu Dec 10, 3:20 AM CST from 15,868 company job boards and other sources.
+**382 jobs**, newest first. Updated Thu Dec 10, 3:51 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-263 repeat listings (same company and title in another place or on another source) are merged into one row.
+262 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (4)](#thursday-dec-10-4) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (72)](#thursday-dec-3-72)
+Coverage check: of 3,725 matching jobs that job sites and feeds listed this week, 1,334 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (4)
+Jump to: [Thu 10 (5)](#thursday-dec-10-5) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (72)](#thursday-dec-3-72)
+
+## Thursday, Dec 10 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Test Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54e1b7f0-547d-444b-870d-ceed2867231e&ccId=19000101_000001&jobId=9201659442296_3&lang=en_US) | 54E1B7F0 547D 444B 870D Ceed2… | Austin, TX | 75 | entry level (from the text) |
 | date only | [Associate Engineer, Process Engineering (Jan 2027 Rec Drive)](https://globalfoundries.eightfold.ai/careers/job/563980771227084) | Globalfoundries | SG (onsite) | 85 | entry-level title; 1+ yrs exp; location unclear |
 | date only | [Associate Engineer, Equipment Engineering (Jan 2027 Rec Drive)](https://globalfoundries.eightfold.ai/careers/job/563980771227087) | Globalfoundries | SG (onsite) | 85 | entry-level title; 1+ yrs exp; location unclear |
+| 3:37 AM | [Seasonal Fulfillment and Receiving Support Associate, Chandler Fashio…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830721) | Macy's | Chandler, AZ, United States | 75 | entry-level title |
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 
 ## Wednesday, Dec 9 (72)
@@ -265,7 +268,7 @@ Jump to: [Thu 10 (4)](#thursday-dec-10-4) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 3:29 AM | [Merchandising Support Associate - SKIMS, Part Time - Century City](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830065) | Ebwh Fa Us2 Oraclecloud Com | Los Angeles, CA, United States +21 more | 75 | entry-level title |
 | 3:29 AM | [Vendor Stock Support Associate, Short Hills - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830004) | Macy's | Short Hills, NJ, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:29 AM | [Seasonal Administrative Support Associate, Part Time - Orlando](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829961) | Ebwh Fa Us2 Oraclecloud Com | Orlando, FL, United States +3 more | 85 | entry-level title; 1+ yrs exp |
-| 3:29 AM | [Seasonal Receiving Support Associate, Part Time - Roosevelt Field](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829935) | Ebwh Fa Us2 Oraclecloud Com | Garden City, NY, United States +8 more | 75 | entry-level title |
+| 3:29 AM | [Seasonal Receiving Support Associate, Part Time - Roosevelt Field](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829935) | Ebwh Fa Us2 Oraclecloud Com | Garden City, NY, United States +7 more | 75 | entry-level title |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Menlo Park](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829938) | Macy's | Edison, NJ, United States | 75 | entry-level title |
 | 3:28 AM | [Administrative Support Team Associate, Northlake Mall - NC - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829909) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:28 AM | [Administrative Support Team Associate, Palisades Center - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829878) | Macy's | West Nyack, NY, United States | 85 | entry-level title; 1+ yrs exp |
@@ -429,7 +432,7 @@ Jump to: [Thu 10 (4)](#thursday-dec-10-4) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 4:39 AM | [Operations Consulting Junior Consultant](https://jobs.smartrecruiters.com/prosidianconsulting/744000165004404-operations-consulting-junior-consultant-) | Prosidian Consulting | Atlanta, GA, United States | 80 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 | 4:00 AM | [Strategic Business Analyst (HCM)](https://jobs.dayforcehcm.com/en-US/wenco/CANDIDATEPORTAL/jobs/3093) | Wenco | Richmond, BC, CA | 85 | 0-2 yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1614)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1617)
 
 <details><summary>Show</summary>
 
@@ -438,6 +441,9 @@ Jump to: [Thu 10 (4)](#thursday-dec-10-4) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | date only | [Software Engineer (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031491EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031747EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 7+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Platform and DevOps Engineer](https://haasf1team.bamboohr.com/careers/954) | Haasf1Team | Banbury, Oxfordshire | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| 3:51 AM | [Network Infrastructure Engineer](https://jobs.lever.co/jobgether/99d35b1f-d5ec-47ac-a9ba-b168af14cfa8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
+| 3:39 AM | [Engineer, GPU/MLOps](https://jobs.lever.co/jobgether/0a4151a2-c05d-4294-810a-420c7d34fa8e) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 2:16 AM | [Solutions Engineer](https://jobs.ashbyhq.com/hyperbolic/91a09b32-7d48-4dc0-b932-5770e3f201ee) | Hyperbolic | San Francisco, CA (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:25 AM | [#142710 - Workday Extend and Orchestrate Integration Developer](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017358936--142710-workday-extend-and-orchestrate-integration-developer) | Lifted Solutions | Texas City, TX, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:51 PM (seen) | [CNO Software Reverse Engineer C Assembly Debugging](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16880179-CNO--Software-Reverse-Engineer--C-Assembly-Debugging/) | Erias |  | 25 | rules: 10+ yrs exp; location unclear; needs: security clearance |
@@ -832,8 +838,5 @@ Jump to: [Thu 10 (4)](#thursday-dec-10-4) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 2:42 PM | [Junior Software Engineer](https://job-boards.greenhouse.io/grvty/jobs/4540874009) | GRVTY | Sterling, Virginia, United States +2 mo… | 85 | rules: entry-level title; 2+ yrs exp; needs: TS/SCI clearance |
 | 2:40 PM | [Technical Consultant I](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310272) | Michael Baker International | Harrisburg, PA, United States (hybrid) | 60 | rules: entry-level title; 15+ yrs exp; asks for 15+ years of experien… |
 | 2:39 PM | [Systems Engineer](https://job-boards.greenhouse.io/grvty/jobs/4540753009) | GRVTY | Sterling, Virginia, United States | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
-| 2:38 PM | [Test Engineer - PCB](https://job-boards.greenhouse.io/gokenamericallc/jobs/4541280009) | Gokenamericallc | Foster City, California | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 2:35 PM | [Junior Systems Engineer](https://job-boards.greenhouse.io/grvty/jobs/4540736009) | GRVTY | Sterling, Virginia, United States | 70 | rules: entry-level title; 4+ yrs exp; needs: TS/SCI clearance |
-| 2:34 PM | [Mid-level Full stack Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720092) | B0291521 07E0 416D A243 75569… | USA (remote) | 47 | rules: 5+ yrs exp; E-Verify; needs: Security Clearance |
 
 </details>
