@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Thu Dec 10, 2:22 PM CST from 15,868 company job boards and other sources.
+**8 jobs**, newest first. Updated Thu Dec 10, 4:01 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (1)](#thursday-dec-3-1)
+Coverage check: of 1,949 matching jobs that job sites and feeds listed this week, 729 (37%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2)
 
 ## Thursday, Dec 10 (1)
 
@@ -38,12 +40,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 |---|---|---|---|---:|---|
 | 2:55 PM | [Senior Security Engineer, OT Security Operations](https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006) | CoreWeave | Sunnyvale, CA | 70 | 3+ yrs exp; senior title; priority company |
 | 2:09 PM | [Senior Security Engineer](https://microsoft.eightfold.ai/careers/job/1970393557075199) | Microsoft | US (onsite) | 50 | 4+ yrs exp; senior title; OT network work in the text |
-
-## Thursday, Dec 3 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 3:19 PM | [SCADA Technician](https://jobs.workable.com/view/qpfXgUyVz2utJfBUJBUNiE/remote-scada-technician-in-united-states-at-terabase-energy) | Terabase Energy | Remote, US (remote) | 62 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
 
