@@ -1,17 +1,22 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Thu Dec 10, 4:14 PM CST from 15,868 company job boards and other sources.
+**46 jobs**, newest first. Updated Thu Dec 10, 4:59 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-6 repeat listings (same company and title in another place or on another source) are merged into one row.
+10 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (1)](#thursday-dec-3-1)
+Coverage check: of 985 matching jobs that job sites and feeds listed this week, 293 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (3)
+Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10)
+
+## Thursday, Dec 10 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:58 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/342833) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States; Austin, T… | 50 | senior title, years not stated |
+| 4:24 PM | [Systems Engineer](https://job-boards.greenhouse.io/aegworldwide/jobs/8937061002) | AEG | Los Angeles, CA | 55 | 2+ yrs exp; no future H-1B sponsorship; network work in the text |
+| 4:01 PM | [Network Tech- Onsite](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160065) | Community Health Systems | Powell, TN, United States | 60 | 2+ yrs exp; network work in the text |
 | 2:26 PM | [Network Tech](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173372) | Community Health Systems | Powell, TN, United States | 60 | 2+ yrs exp; network work in the text |
 | 2:11 PM | [IT Engineer - San Francisco](https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0) | Happyrobot | San Francisco (hybrid) | 50 | 3+ yrs exp; network work in the text |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | 3+ yrs exp |
@@ -81,18 +86,13 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Senior .NET Engineer (Full Stack)](https://indigobeam.zohorecruit.com/jobs/Careers/792375000009898001/Senior-NET-Engineer-Full-Stack) | Indigobeam |  (remote) | 47 | senior title, years not stated; location unclear |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | 3+ yrs exp; network work in the text |
 
-## Thursday, Dec 3 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 4:37 PM | [Network Administrator](https://jobs.workable.com/view/pZviy6tVcXqfv7h4ygamfK/network-administrator-in-green-bay-at-the-amerilux-family-of-companies) | The AmeriLux Family of Compan… | Green Bay, Wisconsin (onsite) | 70 |  |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:13 PM | [Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726882) | Ryan Consulting Group Inc | Syracuse, NY, United States | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 6:16 PM | [IT Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&ccId=19000101_000001&jobId=9205262159276_11&lang=en_US) | E5360E53 0E72 41C4 B1Bf 01F16… | Arlington, VA | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 3:19 PM | [Cloud Network Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022976) | ADT | Boca Raton, FL, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 3:11 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327940111_111&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 30 | rules: 5+ yrs exp; network work in the text; needs: Secret clearance |
