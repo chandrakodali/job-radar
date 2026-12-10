@@ -1,17 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**42 jobs**, newest first. Updated Thu Dec 10, 2:12 PM CST from 15,868 company job boards and other sources.
+**44 jobs**, newest first. Updated Thu Dec 10, 2:57 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (1)](#thursday-dec-3-1)
+Coverage check: of 975 matching jobs that job sites and feeds listed this week, 287 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (1)
+Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (1)](#thursday-dec-3-1)
+
+## Thursday, Dec 10 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:26 PM | [Network Tech](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173372) | Community Health Systems | Powell, TN, United States | 60 | 2+ yrs exp; network work in the text |
+| 2:11 PM | [IT Engineer - San Francisco](https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0) | Happyrobot | San Francisco (hybrid) | 50 | 3+ yrs exp; network work in the text |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | 3+ yrs exp |
 
 ## Wednesday, Dec 9 (14)
@@ -85,7 +89,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 |---|---|---|---|---:|---|
 | 4:37 PM | [Network Administrator](https://jobs.workable.com/view/pZviy6tVcXqfv7h4ygamfK/network-administrator-in-green-bay-at-the-amerilux-family-of-companies) | The AmeriLux Family of Compan… | Green Bay, Wisconsin (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -97,6 +101,8 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 1:36 PM | [Engineer, Network - IT Infrastructure - Full Time (On-site, Binghamto…](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17728) | Elfw Fa Us2 Oraclecloud Com | Binghamton, NY, United States | 25 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 12:57 PM | [Systems Administrator](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b) | Hadrian | Los Angeles, CA (onsite) | 35 | rules: 5+ yrs exp; network work in the text; needs: must be a U.S. ci… |
 | date only | [Network Engineer - Prime Contract](https://setofx.applytojob.com/apply/YPUoldidYh/Network-Engineer-Prime-Contract) | Set of X | Ft Meade; Hanover, MD | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
+| date only | [Network Engineer](https://morristechnology.bamboohr.com/careers/453) | Morristechnology | St. Louis, Missouri | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Senior Cisco Wireless Engineer](https://morristechnology.bamboohr.com/careers/454) | Morristechnology | St. Louis, Missouri | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:42 AM | [Network Engineer](https://jobs.gem.com/the-swift-group/am9icG9zdDpgDORFh8Q6SblW9fTewfiZ) | The Swift Group | Warrenton, VA (onsite) | 50 | rules: 10+ yrs exp; needs: active TS/SCI |
 | 9:33 AM | [Network Engineer Level 3](https://jobs.gem.com/the-swift-group/am9icG9zdDpRZyQp4ClWfj1yoTNzKlh8) | The Swift Group | Annapolis Junction, MD (onsite) | 50 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 7:55 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/hearst/jobs/4545588009) | Hearst | Dallas, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
