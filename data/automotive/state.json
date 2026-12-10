@@ -14757,8 +14757,8 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3134,
- "last_digest": "2026-12-09",
+ "found_cursor": 32,
+ "last_digest": "2026-12-10",
  "missed_companies": {},
  "missing_once": {
   "workday:@magna|wd3|Magna:R00264053": "2026-12-02",
@@ -98096,7 +98096,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 25,
+ "term_cursor": 35,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
