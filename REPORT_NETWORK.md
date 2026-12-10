@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**43 jobs**, newest first. Updated Thu Dec 10, 1:16 PM CST from 15,868 company job boards and other sources.
+**42 jobs**, newest first. Updated Thu Dec 10, 1:56 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (2)](#thursday-dec-3-2)
+Coverage check: of 975 matching jobs that job sites and feeds listed this week, 287 (29%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (1)](#thursday-dec-3-1)
 
 ## Thursday, Dec 10 (1)
 
@@ -79,14 +81,13 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Senior .NET Engineer (Full Stack)](https://indigobeam.zohorecruit.com/jobs/Careers/792375000009898001/Senior-NET-Engineer-Full-Stack) | Indigobeam |  (remote) | 47 | senior title, years not stated; location unclear |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | 3+ yrs exp; network work in the text |
 
-## Thursday, Dec 3 (2)
+## Thursday, Dec 3 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:37 PM | [Network Administrator](https://jobs.workable.com/view/pZviy6tVcXqfv7h4ygamfK/network-administrator-in-green-bay-at-the-amerilux-family-of-companies) | The AmeriLux Family of Compan… | Green Bay, Wisconsin (onsite) | 70 |  |
-| 1:51 PM | [Data Center Engineer](https://iex.io/careers/apply?gh_jid=8439434) | Iex | Secaucus, NJ | 60 | 1+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
@@ -94,6 +95,8 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 |---|---|---|---|---:|---|
 | 6:16 PM | [IT Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&ccId=19000101_000001&jobId=9205262159276_11&lang=en_US) | E5360E53 0E72 41C4 B1Bf 01F16… | Arlington, VA | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 3:11 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327940111_111&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 30 | rules: 5+ yrs exp; network work in the text; needs: Secret clearance |
+| 1:37 PM | [Sr Engineer, Network - IT Infrastructure - Full Time (Sayre)](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22406) | Elfw Fa Us2 Oraclecloud Com | Sayre, PA, United States | 25 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
+| 1:36 PM | [Engineer, Network - IT Infrastructure - Full Time (On-site, Binghamto…](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17728) | Elfw Fa Us2 Oraclecloud Com | Binghamton, NY, United States | 25 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 12:57 PM | [Systems Administrator](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b) | Hadrian | Los Angeles, CA (onsite) | 35 | rules: 5+ yrs exp; network work in the text; needs: must be a U.S. ci… |
 | date only | [Network Engineer - Prime Contract](https://setofx.applytojob.com/apply/YPUoldidYh/Network-Engineer-Prime-Contract) | Set of X | Ft Meade; Hanover, MD | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 9:42 AM | [Network Engineer](https://jobs.gem.com/the-swift-group/am9icG9zdDpgDORFh8Q6SblW9fTewfiZ) | The Swift Group | Warrenton, VA (onsite) | 50 | rules: 10+ yrs exp; needs: active TS/SCI |
@@ -101,6 +104,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 7:55 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/hearst/jobs/4545588009) | Hearst | Dallas, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:51 AM | [Network Infrastructure Engineer](https://jobs.lever.co/jobgether/99d35b1f-d5ec-47ac-a9ba-b168af14cfa8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
 | 11:00 PM | [Network Engineer](https://careers-dminc.icims.com/jobs/29427/network-engineer/job) | DMI | Newark, NJ, United States | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
+| 11:00 PM | [Telecom Network Engineer 3- Staffing](https://circetusa-kgpco.icims.com/jobs/4716/telecom-network-engineer-3--staffing/job) | Circet USA | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:01 PM | [Senior Network Infrastructure Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4611) | Akamai Technologies | United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 6:32 PM | [Systems Engineer (Solution Engineer, NAS)](https://jobs.keysight.com/jobs/62943?lang=en-us) | Keysight Technologies | Santa Clara, California | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 6:04 PM | [WAN & Backbone Senior Network Engineer](https://jobs.ashbyhq.com/TensorWave/b16e3691-95fa-4f92-8f68-1659556282a8) | TensorWave | Remote (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
