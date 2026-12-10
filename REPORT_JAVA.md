@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**79 jobs**, newest first. Updated Thu Dec 10, 10:28 AM CST from 15,823 company job boards.
+**77 jobs**, newest first. Updated Thu Dec 10, 10:44 AM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 60 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 6,457 matching jobs that job sites and feeds listed this week, 3,367 (52%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (23)](#tuesday-dec-8-23) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (11)](#thursday-dec-3-11)
+Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (23)](#tuesday-dec-8-23) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (9)](#thursday-dec-3-9)
 
 ## Thursday, Dec 10 (6)
 
@@ -113,7 +111,7 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 8:48 AM | [Platform Engineer - Access Management](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74889) | Ford Motor Company | United States (remote) | 42 | 3+ yrs exp; requires Java |
 | 8:26 AM (seen) | [(Contractor) Senior Pin Pad Developer (Java/EMV)](https://ats.rippling.com/sparq/jobs/b590bb4c-aa69-45c8-929d-349bb4184407) | Sparq | Atlanta, GA (hybrid) | 45 | senior title, years not stated |
 
-## Thursday, Dec 3 (11)
+## Thursday, Dec 3 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -126,8 +124,6 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [System Engineer - Linux, Shell Scripting, Perl / Python, Java](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125063EXTERNALENGLOBAL) | Quest Global | Waukesha, Wisconsin, United States | 75 | 1+ yrs exp |
 | date only | [Software Systems Engineer](https://hp.eightfold.ai/careers/job/45496383) | Hp | Spring, TX, US (onsite) | 60 | 2+ yrs exp; requires Java |
 | date only | [Java Developer – Identity & Access Management / Authentication](https://morganstanley.eightfold.ai/careers/job/549801315965) | Morganstanley | Alpharetta, GA, US (onsite) | 70 |  |
-| 10:43 AM | [Software Engineer - Mercado Pago](https://mercadolibre.eightfold.ai/careers/job/45892130) | Mercadolibre | CABA, CABA, AR (onsite) | 55 | requires Java |
-| 10:40 AM | [Software Engineer III](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5316099007) | Tracelinkinc | US - MA - Wilmington | 45 | 3+ yrs exp; senior title; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
