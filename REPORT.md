@@ -1,18 +1,23 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Thu Dec 10, 2:50 PM CST from 15,868 company job boards and other sources.
+**198 jobs**, newest first. Updated Thu Dec 10, 3:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-95 repeat listings (same company and title in another place or on another source) are merged into one row.
+90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (14)](#thursday-dec-3-14)
+Coverage check: of 4,689 matching jobs that job sites and feeds listed this week, 2,307 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (12)
+Jump to: [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (13)](#thursday-dec-3-13)
+
+## Thursday, Dec 10 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:58 PM | [Systems Engineer II - Azure Infrastructure SaaS (Remote USA)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8781b54c-a13e-4584-93c7-fc74cce40486&ccId=19000101_000001&jobId=9201879674607_95&lang=en_US) | 8781B54C A13E 4584 93C7 Fc74C… | Work From Home - USA, US | 50 | 4+ yrs exp; no future H-1B sponsorship |
+| 3:07 PM (seen) | [DevOps Engineer](https://ats.rippling.com/mdintegrations/jobs/af5713a1-8ae8-4a7f-aef9-7d97fee8aa28) | Mdintegrations | Remote (United States) (remote) | 47 |  |
+| 3:00 PM | [Senior Cloud Data Infrastructure Engineer (US Remote)](https://jobs.ashbyhq.com/clickhouse/9e205698-0e50-42e5-8783-a79a7ff7efaa) | ClickHouse | United States; Canada (remote) | 52 | senior title, years not stated |
+| 2:52 PM | [Data Observability Engineer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2628930) | Ejhp Fa Us6 Oraclecloud Com | Cleveland, OH, United States | 55 | 3+ yrs exp |
 | 2:01 PM | [Controls Engineer - Power Infrastructure](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b8cea52e-7a85-4fe6-988e-044d9f571450&ccId=19000101_000001&jobId=9206090055991_1&lang=en_US) | B8Cea52E 7A85 4Fe6 988E 044D9… | Richmond, VA | 65 |  |
 | 1:25 PM | [Senior Platform Engineering Consultant](https://ensono.com/company/careers/jobs-board/?gh_jid=4761359005) | Ensono | Remote - United States (remote) | 52 | senior title, years not stated |
 | 12:50 PM | [AI Platform Engineer](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22192) | Hdkk Fa Us6 Oraclecloud Com | Los Angeles, CA, United States (remote) | 67 | 2+ yrs exp |
@@ -24,6 +29,7 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | 9:07 AM (seen) | [IT SRE, Partner AI Tooling](https://app.careerpuck.com/job-board/blinkhealth/job/unC4RWCZ) | Blinkhealth | New York, NY, Pittsburgh, PA, San Franc… | 50 | repost |
 | 8:34 AM | [Senior Cloud & Application Security Engineer](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000612) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
 | 8:07 AM (seen) | [Backend Engineer 2 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/o676AfwD) | Nutanix |  | 50 | 2+ yrs exp; location unclear |
+| 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
 ## Wednesday, Dec 9 (48)
 
@@ -224,7 +230,7 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | 3:07 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | 3+ yrs exp |
 | 12:35 AM | [Software Engineer II, Data Infrastructure - AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305858) | Uber | Sunnyvale, CA, United States | 55 |  |
 
-## Thursday, Dec 3 (14)
+## Thursday, Dec 3 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -241,14 +247,14 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | 4:40 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/Slide/d0dd3236-0ebb-43ec-b383-c6ffecfbfc6e) | Slide | Remote - US (remote) | 57 | 3+ yrs exp |
 | 4:17 PM | [Senior Epic Platform Operations (Senior Product Services & Management…](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/188707) | Northwell Health | Lake Success, Nassau, United States | 60 | 3+ yrs exp; senior title |
 | 3:51 PM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165133249-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 53 | 4+ yrs exp |
-| 3:05 PM | [Software Engineer - DevOps Cloud](https://mercadolibre.eightfold.ai/careers/job/45896983) | Mercadolibre | CABA, CABA, AR (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (386)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (387)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:32 PM | [System Administrator (MDX000121) (A)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7d0583a-068e-4433-ae66-535fa5887aa1&ccId=19000101_000001&jobId=9202131908124_181&lang=en_US) | F7D0583A 068E 4433 Ae66 535Fa… | Lompoc, CA | 50 | rules: needs: Security Clearance |
 | 6:16 PM | [IT Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&ccId=19000101_000001&jobId=9205262159276_11&lang=en_US) | E5360E53 0E72 41C4 B1Bf 01F16… | Arlington, VA | 30 | rules: 5+ yrs exp; needs: security clearance |
 | 3:44 PM | [Learning Management System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4725105) | Library Systems & Services LLC | Aurora, CO, United States | 30 | rules: 5+ yrs exp; needs: security clearance |
 | 3:11 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327940111_111&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 30 | rules: 5+ yrs exp; needs: Secret clearance |
