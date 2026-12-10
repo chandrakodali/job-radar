@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**380 jobs**, newest first. Updated Thu Dec 10, 5:26 AM CST from 15,868 company job boards and other sources.
+**380 jobs**, newest first. Updated Thu Dec 10, 5:50 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 260 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,772 matching jobs that job sites and feeds listed this week, 1,354 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (69)](#thursday-dec-3-69)
 
@@ -428,7 +430,7 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 7:38 AM | [Software Engineer I, Fullstack (Disputes Platform)](https://jobs.lever.co/jobgether/0e67e841-a3a2-4151-a4e5-bdaae058332e) | Jobgether | US (remote) | 72 | entry-level title |
 | 7:25 AM | [Human Resources Consulting Junior Consultant](https://jobs.smartrecruiters.com/prosidianconsulting/744000165040289-human-resources-consulting-junior-consultant-) | Prosidian Consulting | Atlanta, GA, United States | 80 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1618)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1621)
 
 <details><summary>Show</summary>
 
@@ -438,6 +440,11 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | date only | [Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031747EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 7+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Platform and DevOps Engineer](https://haasf1team.bamboohr.com/careers/954) | Haasf1Team | Banbury, Oxfordshire | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| 5:53 AM | [Full Stack Platform Engineer](https://jobs.lever.co/jobgether/b0b322da-2f99-49f8-a68d-537801903271) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
+| 5:44 AM | [Salesforce Business Analyst us](https://jobs.lever.co/jobgether/503c96f5-5245-40a6-8065-353441adab86) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: Public Trust clearance |
+| 5:35 AM | [Associate Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017362380-associate-security-engineer) | Cityofnewyork | Brooklyn, NY, United States | 75 | rules: entry-level title; 4+ yrs exp; E-Verify; asks for 4+ years of … |
+| 5:26 AM | [Advanced Specialist, Security Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26808) | Pearson | London, United Kingdom; Durham, NC, Uni… (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:19 AM | [Field Application Scientist](https://jobs.lever.co/jobgether/e7b84970-341d-4dbf-9c27-dd57bb13254f) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:11 AM | [Technical Export Compliance Engineer](https://jobs.lever.co/jobgether/6bbd627a-b86e-44a6-b81b-144238619d14) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: ITAR |
 | 3:51 AM | [Network Infrastructure Engineer](https://jobs.lever.co/jobgether/99d35b1f-d5ec-47ac-a9ba-b168af14cfa8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
 | 3:39 AM | [Engineer, GPU/MLOps](https://jobs.lever.co/jobgether/0a4151a2-c05d-4294-810a-420c7d34fa8e) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
@@ -829,10 +836,5 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 3:39 PM | [Tier 1 IT Support Consultant](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4718002) | Interlink Cloud Advisors, Inc. | Mason, OH, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:36 PM | [Project Field Tech Engineer](https://efsp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1675) | Hoffman Construction | Boise, ID, United States; ID, United St… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:34 PM | [Solution Consultant (Supply Chain - Agentic Business Processes)](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5320814007) | Tracelinkinc | US - MA - Wilmington; US - Remote (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 3:05 PM | [Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717825) | CloudHQ LLC | Ashburn, VA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:59 PM | [Desktop Support Specialist](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20885) | Diebold Nixdorf | North Canton, OH, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 2:50 PM | [Quality Assurance and Delivery Analyst](https://eehb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3124) | Eehb Fa Us2 Oraclecloud Com | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:49 PM | [Embedded Software Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017324256-embedded-software-engineer) | Wabtec | West Melbourne, FL, United States +1 mo… (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:42 PM | [Junior Software Engineer](https://job-boards.greenhouse.io/grvty/jobs/4540874009) | GRVTY | Sterling, Virginia, United States +2 mo… | 85 | rules: entry-level title; 2+ yrs exp; needs: TS/SCI clearance |
 
 </details>
