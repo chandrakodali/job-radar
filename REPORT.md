@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**212 jobs**, newest first. Updated Thu Dec 10, 3:20 AM CST from 15,868 company job boards and other sources.
+**213 jobs**, newest first. Updated Thu Dec 10, 3:37 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (40)](#thursday-dec-3-40)
+Coverage check: of 4,407 matching jobs that job sites and feeds listed this week, 2,129 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (1)
+Jump to: [Thu 10 (2)](#thursday-dec-10-2) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (40)](#thursday-dec-3-40)
+
+## Thursday, Dec 10 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Monitoring Engineer](https://careers.quality-ai.com/job/Bangalore-Monitoring-Engineer-560045/62250344/) | Qualitest |  | 40 | 4+ yrs exp; location unclear |
+| date only | [Platform and DevOps Engineer](https://haasf1team.bamboohr.com/careers/954) | Haasf1Team | Banbury, Oxfordshire | 55 | 3+ yrs exp; location unclear |
 
 ## Wednesday, Dec 9 (48)
 
@@ -260,13 +263,14 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 6:50 AM | [Release Engineer](https://jobs.smartrecruiters.com/CieloProjects/744000165030399-release-engineer) | Cieloprojects | New York, NY, United States | 45 | 3+ yrs exp |
 | 4:07 AM (seen) | [SMPO Delivery Consultant (DevOps / SCM Modernization)](https://careers.ibm.com/careers/JobDetail?jobId=147668) | IBM | Detroit, United States (hybrid) | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (392)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (393)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031747EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America | 55 | rules: 4+ yrs exp; needs: must be a U.S. citizen |
+| 3:39 AM | [Engineer, GPU/MLOps](https://jobs.lever.co/jobgether/0a4151a2-c05d-4294-810a-420c7d34fa8e) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 10:49 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/vardaspace/jobs/8229079003) | Varda Space | El Segundo, California, United States | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
 | 10:01 PM | [Senior Network Infrastructure Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4611) | Akamai Technologies | United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 8:59 PM | [IT Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2c3905b-08fe-48ef-9aed-dbdd66765e73&ccId=19000101_000001&jobId=9202087625603_45&lang=en_US) | C2C3905B 08Fe 48Ef 9Aed Dbdd6… | Greenbelt, MD | 35 | rules: 10+ yrs exp; E-Verify; needs: Must be a US Citizen |
