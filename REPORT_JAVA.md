@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Thu Dec 10, 10:44 AM CST from 15,868 company job boards.
+**72 jobs**, newest first. Updated Thu Dec 10, 11:27 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-60 repeat listings (same company and title in another place or on another source) are merged into one row.
+59 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (23)](#tuesday-dec-8-23) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (9)](#thursday-dec-3-9)
+Coverage check: of 6,481 matching jobs that job sites and feeds listed this week, 3,387 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (6)
+Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (23)](#tuesday-dec-8-23) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (3)](#thursday-dec-3-3)
+
+## Thursday, Dec 10 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:27 AM (seen) | [Senior Java Engineer ID104903](https://agileengine.zohorecruit.com/jobs/Careers/248544000267192464/Senior-Java-Engineer-ID104903) | Agileengine | SAN JOSE PINULA, Guatemala | 40 | senior title, years not stated |
 | date only | [Software Engineer (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031491EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | 3+ yrs exp; requires Java |
 | date only | [Java Developer](https://careers.capgemini.com/job/Irving%2C-TX-Java-Developer-TX-75014/1465112133/) | Capgemini | Irving, TX, United States | 65 |  |
 | date only | [Software Development Engineer II, Data Nexus](https://www.amazon.jobs/en/jobs/10625825/software-development-engineer-ii-data-nexus) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
@@ -111,19 +114,13 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 8:48 AM | [Platform Engineer - Access Management](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74889) | Ford Motor Company | United States (remote) | 42 | 3+ yrs exp; requires Java |
 | 8:26 AM (seen) | [(Contractor) Senior Pin Pad Developer (Java/EMV)](https://ats.rippling.com/sparq/jobs/b590bb4c-aa69-45c8-929d-349bb4184407) | Sparq | Atlanta, GA (hybrid) | 45 | senior title, years not stated |
 
-## Thursday, Dec 3 (9)
+## Thursday, Dec 3 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 45 | requires Java |
 | 4:28 PM | [Software Engineer Web Java Pr](https://softtek.eightfold.ai/careers/job/893399088405) | Softtek | MX (onsite) | 65 | location unclear |
 | 3:19 PM | [Senior Software Engineer - Simulation Data Platform](https://jobs.lever.co/zoox/17553007-7510-462d-b51f-be00606f7265) | Zoox | Foster City, CA (hybrid) | 45 | senior title, years not stated; requires Java |
-| date only | [Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Developer-Java/3267) | Bravura Avature Net |  | 60 | location unclear |
-| date only | [Senior Developer Java](https://bravura.avature.net/en_US/careers/JobDetail/Senior-Developer-Java/3268) | Bravura Avature Net |  | 50 | senior title, years not stated; location unclear |
-| date only | [Full Stack Java Developer - Web](https://coventek.bamboohr.com/careers/714) | Coventek | Taylorsville, Utah | 60 | 4+ yrs exp |
-| date only | [System Engineer - Linux, Shell Scripting, Perl / Python, Java](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125063EXTERNALENGLOBAL) | Quest Global | Waukesha, Wisconsin, United States | 75 | 1+ yrs exp |
-| date only | [Software Systems Engineer](https://hp.eightfold.ai/careers/job/45496383) | Hp | Spring, TX, US (onsite) | 60 | 2+ yrs exp; requires Java |
-| date only | [Java Developer – Identity & Access Management / Authentication](https://morganstanley.eightfold.ai/careers/job/549801315965) | Morganstanley | Alpharetta, GA, US (onsite) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
