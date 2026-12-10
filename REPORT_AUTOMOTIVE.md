@@ -1,10 +1,10 @@
 # Auto Radar: latest matches
 
-Watching **15,960 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,904 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Wed Dec 09, 10:24 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Thu Dec 10, 04:44 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (15)
+## Posted in the last 24 hours (16)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -23,6 +23,7 @@ Last new match: **Wed Dec 09, 10:24 PM EST**. Score is 0–100 and uses no AI: t
 | 50 | [Engineer, Range Extender Calibration and Testing](https://job-boards.greenhouse.io/scoutmotors/jobs/5317444007) | Scout Motors | Charlotte, North Carolina, United States | Dec 09 | Simulink, MATLAB, Requirements engineering | UDS/diagnostics, Calibration (XCP/INCA/CANape), Powertrain/… | 8+ yrs |
 | 49 | [Power Electronics Engineering Specialist](https://eaton.eightfold.ai/careers/job/687240247212) | Eaton | Menomonee Falls, WI, US (onsite) | Dec 09 | Simulink, MATLAB | dSPACE, Motor control, Inverter/power electronics, Machine … | 5+ yrs (PhD path); PhD required |
 | 38 | [Simulation Engineer](https://ats.rippling.com/cintal/jobs/dc104239-9ff3-4bc1-aef3-da0f48623d6f) | Cintal | Chillicothe, IL (onsite) | Dec 09 |  | – | description not read |
+| 38 | [Senior Solutions Simulation Engineer](https://ats.rippling.com/mytra/jobs/86a83548-2c41-4b21-95a4-0ebb463e4022) | Mytra | Brisbane, CA (onsite) | Dec 10 |  | – | description not read |
 
 ## Found in the last 60 days, posted earlier (2071)
 
