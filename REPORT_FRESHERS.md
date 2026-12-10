@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**368 jobs**, newest first. Updated Thu Dec 10, 3:54 PM CST from 15,823 company job boards and other sources.
+**368 jobs**, newest first. Updated Thu Dec 10, 4:11 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-281 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,938 matching jobs that job sites and feeds listed this week, 1,407 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+280 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Thu 10 (39)](#thursday-dec-10-39) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (78)](#monday-dec-7-78) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (23)](#thursday-dec-3-23)
 
