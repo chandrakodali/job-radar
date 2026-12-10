@@ -1,19 +1,28 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Wed Dec 9, 6:48 PM CST from 15,868 company job boards and other sources.
+**49 jobs**, newest first. Updated Wed Dec 9, 7:59 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 7 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (1)](#wednesday-dec-2-1)
+Coverage check: of 898 matching jobs that job sites and feeds listed this week, 251 (27%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (13)
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (1)](#wednesday-dec-2-1)
+
+## Thursday, Dec 10 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | 3+ yrs exp |
+
+## Wednesday, Dec 9 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 10:36 PM | [DATA CENTER ENGINEER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681964) | XR Trading LLC | Chicago, IL, United States | 45 | no future H-1B sponsorship; network work in the text |
 | 8:45 PM | [Wi-Fi Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721410) | Summit Broadband | Orlando, FL, United States | 80 | 1+ yrs exp; E-Verify |
+| 6:36 PM | [IT Associate Engineer – Infrastructure Network](https://job-boards.greenhouse.io/lumosfiber/jobs/5507383008) | Lumos | High Point, North Carolina | 70 | entry-level title; 0-2 yrs exp; network work in the text |
 | 3:57 PM | [Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721876) | FiberLight LLC | Allen, TX, United States | 60 | 3+ yrs exp |
 | 3:22 PM | [Senior Network Engineer, Edge & Backbone](https://job-boards.greenhouse.io/lightningai/jobs/8230246003) | Lightningai | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:06 PM | [Senior Cloud Infrastructure Engineer](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) | CoreWeave | Dallas, TX / Bellevue, WA / Sunnyvale, … | 55 | 3+ yrs exp; senior title; priority company; network work in the text |
@@ -96,6 +105,7 @@ Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:32 PM | [Systems Engineer (Solution Engineer, NAS)](https://jobs.keysight.com/jobs/62943?lang=en-us) | Keysight Technologies | Santa Clara, California | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 6:04 PM | [WAN & Backbone Senior Network Engineer](https://jobs.ashbyhq.com/TensorWave/b16e3691-95fa-4f92-8f68-1659556282a8) | TensorWave | Remote (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:46 PM | [Senior Network Engineer, Network Architecture (Contract)](https://jobs.ashbyhq.com/Crusoe/bf236466-dee0-482d-bc28-0f8671227aa0) | Crusoe | San Francisco, CA - US (onsite) | 60 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | 2:38 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/nttdatausa/jobs/8979501002) | Nttdatausa | Manhattan, New York, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -184,7 +194,6 @@ Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 25 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; network… |
 | 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 60 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
 | 11:00 PM | [Network Engineer](https://careers-markon.icims.com/jobs/9020/network-engineer/job) | Markon | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
-| 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 45 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Integration & Cloud Infrastructure Engineer](https://ngc.eightfold.ai/careers/job/1340075674270) | Ngc | San Diego, CA, US; El Segundo, CA, US (onsite) | 43 | rules: 3+ yrs exp; network work in the text; needs: secret clearance |
 | 11:00 PM | [System Administrator](https://careers-e2.icims.com/jobs/6859/system-administrator/job) | E2 Consulting Engineers | Emeryville, CA, United States | 25 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; networ… |
