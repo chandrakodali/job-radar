@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**213 jobs**, newest first. Updated Thu Dec 10, 9:07 AM CST from 15,823 company job boards and other sources.
+**212 jobs**, newest first. Updated Thu Dec 10, 9:21 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,549 matching jobs that job sites and feeds listed this week, 2,217 (48%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (36)](#thursday-dec-3-36)
+Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (46)](#tuesday-dec-8-46) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (35)](#thursday-dec-3-35)
 
 ## Thursday, Dec 10 (7)
 
@@ -222,7 +220,7 @@ Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 3:07 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | 3+ yrs exp |
 | 12:35 AM | [Software Engineer II, Data Infrastructure - AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305858) | Uber | Sunnyvale, CA, United States | 55 |  |
 
-## Thursday, Dec 3 (36)
+## Thursday, Dec 3 (35)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -261,9 +259,8 @@ Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 10:09 AM | [Tier 2 Network Engineer, End User Support](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4707658) | 26F3B5C7 C503 49F8 9Cb4 B56B2… | PA, USA | 40 | 3+ yrs exp |
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated |
 | 9:34 AM | [Site Reliability Engineer (SRE)](https://softtek.eightfold.ai/careers/job/893399063015) | Softtek | Madrid, MD, ES (hybrid) | 70 |  |
-| 9:20 AM | [Cloud Infrastructure Platform Engineer](https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39) | 1Mind | Remote - US (remote) | 57 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (400)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (396)
 
 <details><summary>Show</summary>
 
@@ -646,12 +643,8 @@ Jump to: [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 10:10 AM | [DevSecOps Engineer - Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4622441) | 20687Ad0 2Fa2 4254 8387 3362E… | VA, USA (remote) | 42 | rules: 9+ yrs exp; needs: Public Trust clearance |
 | 9:44 AM | [Computer Systems Specialist / Junior Network Administrator](https://job-boards.greenhouse.io/agecareers/jobs/5500293008) | Agecareers | Columbus, OH | 70 | rules: entry-level title; 2+ yrs exp; needs: Secret clearance |
 | 9:35 AM | [Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917256092) | Mtsi Va | Dayton, OH, US (onsite) | 35 | rules: 6+ yrs exp; needs: Top Secret clearance |
-| 9:14 AM | [Cloud Network Engineer - Level 3](https://jobs.smartrecruiters.com/AshburnConsulting/744000165068384-cloud-network-engineer-level-3) | AshburnConsulting | Bluemont, VA, United States (remote) | 37 | rules: 6+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 9:11 AM | [Linux Systems Administrator](https://job-boards.greenhouse.io/assystinc/jobs/4532008009) | ASSYST | Washington D.C.(Remote) (remote) | 47 | rules: needs: security clearance |
-| 8:58 AM | [DevSecOps Engineer - SME](https://jobs.smartrecruiters.com/AshburnConsulting/744000165061374-devsecops-engineer-sme) | AshburnConsulting | Bluemont, VA, United States (remote) | 37 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
-| 8:54 AM | [Cloud Engineer SME](https://jobs.smartrecruiters.com/AshburnConsulting/744000165061546-cloud-engineer-sme) | AshburnConsulting | Bluemont, VA, United States (remote) | 37 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; needs… |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
-| 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 45 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
 | 11:00 PM | [Linux System Administrator III](https://careers-simventions.icims.com/jobs/1739/linux-system-administrator-iii/job) | SimVentions | Patuxent River, MD, United States | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret Clearance |
 | 11:00 PM | [Cloud Engineer](https://jobs.dayforcehcm.com/en-US/cna/CANDIDATEPORTAL/jobs/7630) | Cna | Arlington, VA, US | 45 | rules: 7+ yrs exp; needs: security clearance |
 | 11:00 PM | [Systems Administrator (Computer Operations Support Analyst)](https://careers-i2xisys.icims.com/jobs/16282/systems-administrator-%28computer-operations-support-analyst%29/job) | ISYS Technologies | Schriever AFB, CO, United States | 65 | rules: 1+ yrs exp; E-Verify; needs: Clearance Required |
