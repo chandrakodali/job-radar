@@ -12834,7 +12834,7 @@
   "workday:nidec|wd1|nidec": 120,
   "workday:nvidia|wd5|nvidiaexternalcareersite": 40,
   "workday:nxp||careers": 118,
-  "workday:oshkoshcorporation|wd5|oshkosh": 140,
+  "workday:oshkoshcorporation|wd5|oshkosh": 80,
   "workday:phinia|wd5|phinia_careers": 17,
   "workday:polaris|wd5|polarisjobs": 101,
   "workday:recar|wd108|slatecareers": 116,
@@ -14765,7 +14765,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3071,
+ "found_cursor": 110,
  "last_digest": "2026-12-10",
  "missed_companies": {},
  "missing_once": {
@@ -22312,7 +22312,7 @@
   "workday:nidec|wd1|nidec": "2026-12-05T18:36+00:00",
   "workday:nvidia|wd5|NVIDIAExternalCareerSite": "2026-12-08T10:40+00:00",
   "workday:nxp||careers": "2026-12-03T02:46+00:00",
-  "workday:oshkoshcorporation|wd5|Oshkosh": "2026-12-02T00:14+00:00",
+  "workday:oshkoshcorporation|wd5|Oshkosh": "2026-12-10T19:07+00:00",
   "workday:ourhrconnect|wd501|SCBlues": "2026-11-20T18:01+00:00",
   "workday:phinia|wd5|PHINIA_Careers": "2026-12-03T00:11+00:00",
   "workday:polaris|wd5|PolarisJobs": "2026-12-03T05:39+00:00",
@@ -98162,7 +98162,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 17,
+ "term_cursor": 27,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -98292,6 +98292,8 @@
   "workday:nvidia|wd5|NVIDIAExternalCareerSite:JR2030580": 1,
   "workday:nvidia|wd5|NVIDIAExternalCareerSite:JR2030675": 1,
   "workday:nvidia|wd5|NVIDIAExternalCareerSite:JR2030686": 1,
+  "workday:oshkoshcorporation|wd5|Oshkosh:R50362": 1,
+  "workday:oshkoshcorporation|wd5|Oshkosh:R52507": 1,
   "workday:polaris|wd5|PolarisJobs:R30565": 1,
   "workday:polaris|wd5|PolarisJobs:R30566": 1,
   "workday:polaris|wd5|PolarisJobs:R31080": 1,
