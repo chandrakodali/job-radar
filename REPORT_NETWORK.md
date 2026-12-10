@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Wed Dec 9, 10:59 PM CST from 15,823 company job boards and other sources.
+**48 jobs**, newest first. Updated Wed Dec 9, 11:21 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 7 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 913 matching jobs that job sites and feeds listed this week, 257 (28%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (1)](#wednesday-dec-2-1)
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7)
 
 ## Thursday, Dec 10 (1)
 
@@ -92,12 +90,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; network work in the text |
 | 8:37 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017215396-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
 | 2:00 AM | [CHG - I.T. - Network Security Engineer](https://jobs.dayforcehcm.com/en-US/dtlvgroup/Circa/jobs/22307) | Dtlvgroup | Las Vegas, NV, US | 60 | 3+ yrs exp |
-
-## Wednesday, Dec 2 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Systems Engineer](https://careers-kyocera.icims.com/jobs/3731/systems-engineer/job) | Kyocera Document Solutions Am… | Santa Rosa, CA, United States | 45 | 4+ yrs exp; network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
