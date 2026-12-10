@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**381 jobs**, newest first. Updated Thu Dec 10, 10:52 AM CST from 15,823 company job boards and other sources.
+**362 jobs**, newest first. Updated Thu Dec 10, 11:09 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-288 repeat listings (same company and title in another place or on another source) are merged into one row.
+287 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,881 matching jobs that job sites and feeds listed this week, 1,393 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (60)](#thursday-dec-3-60)
+Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (41)](#thursday-dec-3-41)
 
 ## Thursday, Dec 10 (14)
 
@@ -366,7 +364,7 @@ Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 3:25 AM | [Rotational Analyst, 2027 Leadership Development Program](https://jobs.lever.co/ion/0c3afe1b-2d76-40d3-bb66-3269dee1cecd) | ION Group | New York or Chicago (onsite) | 80 | entry-level title |
 | 1:17 AM | [Data Entry Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710282) | Cocoon House | Everett, WA, United States | 68 | entry-level title |
 
-## Thursday, Dec 3 (60)
+## Thursday, Dec 3 (41)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -411,25 +409,6 @@ Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 12:23 PM (seen) | [Associate Software Quality Engineer – Systems Verification](https://ats.rippling.com/pdwcareers/jobs/a1603aff-eb3f-464d-9134-11a3d57a5e95) | Pdwcareers | Huntsville, AL (onsite) | 65 | entry-level title |
 | 12:22 PM | [Associate - Data Center Operations](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26013404) | Egug Fa Us2 Oraclecloud Com | Phoenix, AZ, United States (onsite) | 80 | entry-level title |
 | 12:10 PM | [Associate Security Engineer](https://job-boards.greenhouse.io/surgerypartners/jobs/4531617009) | Surgerypartners | Brentwood, Tennessee, United States | 85 | entry-level title; 1+ yrs exp |
-| date only | [System Engineer - Linux, Shell Scripting, Perl / Python, Java](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125063EXTERNALENGLOBAL) | Quest Global | Waukesha, Wisconsin, United States | 75 | 1+ yrs exp |
-| date only | [Associate Automation Engineer](https://jobs.newellbrands.com/job/Atlanta-Associate-Automation-Engineer-Geor/1455538900/) | Newell Brands | Atlanta, Georgia, United States | 85 | entry-level title; 0-2 yrs exp |
-| date only | [Machine Learning Engineer](https://paypal.eightfold.ai/careers/job/274923791064) | PayPal | San Jose, CA, US (onsite) | 90 | 1+ yrs exp; entry level (from the text); repost |
-| date only | [Customer Support Specialist](https://intellipro.applytojob.com/apply/aKWPdhUGc0/Customer-Support-Specialist) | IntelliPro Group Inc. | San Francisco, CA | 85 | 1+ yrs exp; entry level (from the text) |
-| date only | [Support Specialist l Regional-Full Time (Caesars Atlantic City/CES)](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/92509) | Caesars Entertainment | Atlantic City, NJ, United States (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
-| date only | [Business Analyst I](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers/job/2356693) | Waste Management | Windsor, CT, United States (hybrid) | 80 | entry-level title |
-| date only | [Data Analyst](https://apply.workable.com/neurohire-dot-a-i/j/EFA503D5EE/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
-| date only | [DevOps Engineer](https://apply.workable.com/neurohire-dot-a-i/j/E9DF458526/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
-| date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10620330/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Canton, Mississippi, USA | 70 | 1+ yrs exp; no future H-1B sponsorship |
-| date only | [20246 - Operations Security Engineer I](https://hyundaiautoeveramerica.applytojob.com/apply/N4VU8aLjaS/20246-Operations-Security-Engineer-I) | Hyundai AutoEver America | Miami, FL | 85 | entry-level title; 1+ yrs exp |
-| date only | [Mobile Health Technician](https://bodyspec.applytojob.com/apply/ejDSfxzbZR/Mobile-Health-Technician) | BodySpec | Fremont/ East Bay, CA | 75 | entry level (from the text) |
-| date only | [Applied AI Engineer, Hardware Infrastructure - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399093850) | Nvidia | Santa Clara, CA, US (onsite) | 80 | entry-level title |
-| date only | [C++ Software Engineer, Chip Design Tools - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399093853) | Nvidia | Santa Clara, CA, US (onsite) | 80 | entry-level title |
-| date only | [AI and Quant DevTech Engineer - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399093857) | Nvidia | Santa Clara, CA, US; CA,US; New York, N… (remote) | 72 | entry-level title |
-| date only | [Hardware Security Engineer - Hyperscaler Security Hybrid/Remote](https://careers.cisco.com/global/en/job/CISCISGLOBAL2026304EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 85 | 1+ yrs exp; entry level (from the text) |
-| date only | [Customer Support and Fulfillment Specialist](https://apply.workable.com/optisigns-inc/j/35E18189A2/) | OptiSigns | Houston, United States | 85 | 0-2 yrs exp; entry level (from the text) |
-| date only | [Robotics Systems Engineer I, Robotics Delivery and Packaging Innovati…](https://www.amazon.jobs/en/jobs/10620510/robotics-systems-engineer-i-robotics-delivery-and-packaging-innovation-rdpi-tech-deployment) | Amazon.com Services LLC | Austin, Texas, USA | 85 | entry-level title; 1+ yrs exp |
-| date only | [Developer Technology Engineer, Compute Compression and Data Processin…](https://nvidia.eightfold.ai/careers/job/893399096562) | Nvidia | Santa Clara, CA, US (onsite) | 73 | entry-level title |
-| date only | [Software Engineer-Level 1-Emerging Technology](https://careers.cintas.com/job/Mason-Software-Engineer-Level-1-Emerging-Technology-OH-45040/1455560400/) | Cintas | Mason, OH, United States | 78 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1621)
 
