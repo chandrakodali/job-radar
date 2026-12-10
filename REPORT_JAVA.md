@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Thu Dec 10, 5:42 AM CST from 15,868 company job boards.
+**76 jobs**, newest first. Updated Thu Dec 10, 6:28 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 56 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,312 matching jobs that job sites and feeds listed this week, 3,271 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (12)](#thursday-dec-3-12)
 
@@ -124,12 +126,14 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 10:40 AM | [Software Engineer III](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5316099007) | Tracelinkinc | US - MA - Wilmington | 45 | 3+ yrs exp; senior title; requires Java |
 | 7:00 AM | [Senior Software Engineer - Corporate Systems](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/95150) | Macy's | Johns Creek, GA, United States | 40 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:22 AM | [Senior Software Engineer (Platform Engineering)](https://jobs.lever.co/jobgether/6a22861a-3aae-43e2-928a-b66846d4a211) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; requires Java; asks for 10+ years o… |
+| 5:49 AM | [Senior Software Back End Engineer](https://jobs.lever.co/jobgether/c6431465-5b4c-4948-82d5-b8940aa0fea9) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; needs: Must be a U.S.… |
 | 3:23 PM | [Senior Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4723707) | E10Ae3Ee E422 4938 B46B A81C4… | USA (remote) | 27 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 2:58 PM | [E-Commerce Software Engineer](https://ford.eightfold.ai/careers/job/563568454084665) | Ford | Dearborn, MI, US (hybrid) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 2:58 PM | [E-Commerce Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73092) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
@@ -144,7 +148,6 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 12:00 AM | [Business Applications Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17078) | Kgs | Fort Meade, MD, US | 30 | rules: 10+ yrs exp; requires Java; needs: security clearance |
 | 11:00 PM | [Senior Backend Software Engineer, Core Data Platform](https://careers-americas.icims.com/jobs/31134/senior-backend-software-engineer%2c-core-data-platform/job) | Atlassian | San Francisco, CA, United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Software Engineer](https://everwatch-everwatchsolutions.icims.com/jobs/4065/software-engineer/job) | Everwatch | Aurora, CO, United States; Annapolis Ju… (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: TS/SCI clearance |
-| 10:02 PM | [Senior Software Engineer](https://jobs.lever.co/jobgether/ebdcd65a-f4c4-424e-bb31-c53921291523) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:45 PM | [Software Engineer – CEM Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=385aef2c-8264-416b-b765-e721a66bcec6&ccId=19000101_000001&jobId=9206157737342_64&lang=en_US) | 385Aef2C 8264 416B B765 E721A… | Client Site - San Antonio, TX | 45 | rules: 3+ yrs exp; requires Java; needs: security clearance |
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://ford.eightfold.ai/careers/job/563568454323442) | Ford | US (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75285) | Ford Motor Company | United States (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
