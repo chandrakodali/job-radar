@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Thu Dec 10, 2:37 PM CST from 15,823 company job boards and other sources.
+**195 jobs**, newest first. Updated Thu Dec 10, 2:50 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,675 matching jobs that job sites and feeds listed this week, 2,295 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (14)](#thursday-dec-3-14)
 
@@ -245,7 +243,7 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | 3:51 PM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165133249-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 53 | 4+ yrs exp |
 | 3:05 PM | [Software Engineer - DevOps Cloud](https://mercadolibre.eightfold.ai/careers/job/45896983) | Mercadolibre | CABA, CABA, AR (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (388)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (386)
 
 <details><summary>Show</summary>
 
@@ -576,8 +574,8 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | date only | [Senior AI Tools Engineer, SRE Operations - GeForce NOW](https://nvidia.eightfold.ai/careers/job/893399116272) | Nvidia | CA,US; Santa Clara, CA, US (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 10:37 AM (seen) | [Network Engineer 1](https://unisityllc.catsone.com/careers/118468-General/jobs/16879062-Network-Engineer-1/) | Unisityllc |  | 40 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | 10:29 AM | [Telecommunications Network Engineer – Basic](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563649) | B0291521 07E0 416D A243 75569… | USA (remote) | 47 | rules: 3+ yrs exp; E-Verify; needs: security clearance |
-| 10:07 AM (seen) | [System Administrator](https://unisityllc.catsone.com/careers/118468-General/jobs/16879026-System-Administrator-L1/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
 | 10:07 AM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16879030-Network-Engineer-2/) | Unisityllc |  | 10 | rules: 5+ yrs exp; needs: security clearance |
+| 10:07 AM (seen) | [System Administrator](https://unisityllc.catsone.com/careers/118468-General/jobs/16879026-System-Administrator-L1/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
 | 9:41 AM | [Cloud Platform Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4733537006?gh_jid=4733537006) | Accenture | Fort Meade, MD | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: active TS/SCI |
 | 9:37 AM | [Senior Software Engineer - Platform and Reliability](https://jobs.lever.co/woven-by-toyota/f01f446a-d465-42e8-b495-084a57f91806) | Woven | Ann Arbor, MI (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:37 AM | [Senior DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710947) | 579F3Dbe 7362 4C54 9324 E9095… | USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
@@ -620,9 +618,7 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | 3:52 PM | [Senior DevOps Kubernetes Consultant](https://jobs.lever.co/thinkahead/62539b74-79a9-4bbf-8d30-e9792bfc94df) | AHEAD | United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 3:36 PM | [Network Engineer](https://jobs.workable.com/view/x2xBCo9xGrHBnRvbzDPTL3/hybrid-network-engineer-in-maryland-at-qode) | Qode | Maryland, Maryland (hybrid) | 55 | rules: needs: Security Clearance |
 | 3:03 PM | [Global Network Engineer III](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261233) | GM financial | Arlington, TX, United States (hybrid) | 35 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 2:36 PM | [Senior IT Systems Engineer](https://www.salesloft.com/company/careers?gh_jid=8411429) | Salesloft | United States, Remote (remote) | 57 | rules: 2+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
 | 2:25 PM | [Cloud Engineer (IMDS / MSM)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623747) | Citizant Inc | Montgomery, AL, United States | 33 | rules: 7+ yrs exp; needs: security clearance |
-| 2:19 PM | [Infrastructure Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810963) | JP Morgan Chase | Plano, TX, United States; Columbus, OH,… | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:15 PM | [Network Engineer 3](https://news.ycombinator.com/item?id=50751766) | UW Medicine IT Services | Seattle, WA | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:51 PM | [Linux Infrastructure Engineer](https://news.ycombinator.com/item?id=50750609) | ARiA | Madison, VA / Seattle, WA | 65 | rules: needs: clearance required |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/DB3FC9EE5B/) | qode.world | District of Columbia, District of Colum… | 30 | rules: 8+ yrs exp; needs: Security Clearance |
