@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Thu Dec 10, 4:27 PM CST from 15,823 company job boards.
+**75 jobs**, newest first. Updated Thu Dec 10, 4:43 PM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 6,687 matching jobs that job sites and feeds listed this week, 3,513 (52%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (2)](#thursday-dec-3-2)
+Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (1)](#thursday-dec-3-1)
 
 ## Thursday, Dec 10 (14)
 
@@ -119,14 +117,13 @@ Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (14)](#wednesday-dec-9-14)
 | 8:48 AM | [Platform Engineer - Access Management](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74889) | Ford Motor Company | United States (remote) | 42 | 3+ yrs exp; requires Java |
 | 8:26 AM (seen) | [(Contractor) Senior Pin Pad Developer (Java/EMV)](https://ats.rippling.com/sparq/jobs/b590bb4c-aa69-45c8-929d-349bb4184407) | Sparq | Atlanta, GA (hybrid) | 45 | senior title, years not stated |
 
-## Thursday, Dec 3 (2)
+## Thursday, Dec 3 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 45 | requires Java |
-| 4:28 PM | [Software Engineer Web Java Pr](https://softtek.eightfold.ai/careers/job/893399088405) | Softtek | MX (onsite) | 65 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (95)
 
 <details><summary>Show</summary>
 
@@ -226,7 +223,6 @@ Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (14)](#wednesday-dec-9-14)
 | 9:47 PM | [Senior Software Engineer, Partner Integrations](https://job-boards.greenhouse.io/boxinc/jobs/8306361) | Box | Redwood City, CA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 6:57 PM | [Senior Software Engineer](https://githubinc.jibeapply.com/jobs/8889?lang=en-us) | GitHub | United States | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 6:11 PM | [Senior Software Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017252) | American Express | New York, NY, United States (hybrid) | 45 | rules: entry-level title; 5+ yrs exp; senior title; requires Java; as… |
-| date only | [Full Stack Developer](https://citi.eightfold.ai/careers/job/859039177987) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
 
 </details>
