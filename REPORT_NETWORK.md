@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Thu Dec 10, 10:58 AM CST from 15,823 company job boards and other sources.
+**43 jobs**, newest first. Updated Thu Dec 10, 11:14 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 965 matching jobs that job sites and feeds listed this week, 281 (29%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (3)](#thursday-dec-3-3)
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (2)](#thursday-dec-3-2)
 
 ## Thursday, Dec 10 (1)
 
@@ -81,15 +79,14 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Senior .NET Engineer (Full Stack)](https://indigobeam.zohorecruit.com/jobs/Careers/792375000009898001/Senior-NET-Engineer-Full-Stack) | Indigobeam |  (remote) | 47 | senior title, years not stated; location unclear |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | 3+ yrs exp; network work in the text |
 
-## Thursday, Dec 3 (3)
+## Thursday, Dec 3 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:37 PM | [Network Administrator](https://jobs.workable.com/view/pZviy6tVcXqfv7h4ygamfK/network-administrator-in-green-bay-at-the-amerilux-family-of-companies) | The AmeriLux Family of Compan… | Green Bay, Wisconsin (onsite) | 70 |  |
 | 1:51 PM | [Data Center Engineer](https://iex.io/careers/apply?gh_jid=8439434) | Iex | Secaucus, NJ | 60 | 1+ yrs exp; network work in the text |
-| date only | [Network Infrastructure Engineer](https://applied.bamboohr.com/careers/533) | Applied | Woking, Surrey | 60 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
 
 <details><summary>Show</summary>
 
@@ -182,9 +179,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 1:24 PM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6278286004) | Two Six Technologies | Arlington, Virginia (onsite) | 40 | rules: 5+ yrs exp; senior title; E-Verify; network work in the text; … |
 | 12:20 PM | [Networking Engineer](https://job-boards.greenhouse.io/alarmcom/jobs/8916836002) | Alarm.com | Tysons, Virginia | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/DB3FC9EE5B/) | qode.world | District of Columbia, District of Colum… | 45 | rules: 8+ yrs exp; needs: Security Clearance |
-| 10:55 AM | [Network Administrator - Senior (SMDC)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5500402008) | Data Systems Analysts | Colorado Springs, CO | 60 | rules: senior title, years not stated; E-Verify; needs: security clea… |
-| 10:16 AM | [Network Engineer Senior Level](https://job-boards.greenhouse.io/eleviassociates/jobs/8223373003) | Eleviassociates | Fort Meade, MD | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
-| 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 25 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; network… |
 | 11:00 PM | [Network Engineer](https://careers-markon.icims.com/jobs/9020/network-engineer/job) | Markon | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
