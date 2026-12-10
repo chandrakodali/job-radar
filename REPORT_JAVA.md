@@ -1,18 +1,22 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Thu Dec 10, 2:44 AM CST from 15,868 company job boards.
+**76 jobs**, newest first. Updated Thu Dec 10, 3:30 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 57 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (12)](#thursday-dec-3-12)
+Coverage check: of 6,202 matching jobs that job sites and feeds listed this week, 3,195 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (1)
+Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (12)](#thursday-dec-3-12)
+
+## Thursday, Dec 10 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Engineer (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031491EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | 3+ yrs exp; requires Java |
+| 3:16 AM | [Software Engineer BackEnd Springboot Sr](https://softtek.eightfold.ai/careers/job/893399180352) | Softtek | Madrid, MD, ES (onsite) | 60 | senior title, years not stated |
+| 2:56 AM | [Software Engineer BackEnd Springboot Pr](https://softtek.eightfold.ai/careers/job/893399181604) | Softtek | Madrid, MD, ES (onsite) | 70 |  |
 
 ## Wednesday, Dec 9 (14)
 
