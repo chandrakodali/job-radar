@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**46 jobs**, newest first. Updated Thu Dec 10, 9:13 AM CST from 15,868 company job boards and other sources.
+**45 jobs**, newest first. Updated Thu Dec 10, 10:00 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (5)](#thursday-dec-3-5)
+Coverage check: of 965 matching jobs that job sites and feeds listed this week, 281 (29%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (4)](#thursday-dec-3-4)
 
 ## Thursday, Dec 10 (1)
 
@@ -79,7 +81,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Senior .NET Engineer (Full Stack)](https://indigobeam.zohorecruit.com/jobs/Careers/792375000009898001/Senior-NET-Engineer-Full-Stack) | Indigobeam |  (remote) | 47 | senior title, years not stated; location unclear |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | 3+ yrs exp; network work in the text |
 
-## Thursday, Dec 3 (5)
+## Thursday, Dec 3 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -87,14 +89,16 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 1:51 PM | [Data Center Engineer](https://iex.io/careers/apply?gh_jid=8439434) | Iex | Secaucus, NJ | 60 | 1+ yrs exp; network work in the text |
 | date only | [Network Infrastructure Engineer](https://applied.bamboohr.com/careers/533) | Applied | Woking, Surrey | 60 | location unclear |
 | 10:22 AM | [Network Administrator](https://imacorp.com/careers/openings/5274983007?gh_jid=5274983007) | Imafinancialgroup | Dallas, TX; Denver, CO; Overland Park, … | 48 | 4+ yrs exp |
-| 9:52 AM | [IT Senior Systems Engineer – Security and AI Automation](https://job-boards.greenhouse.io/numattechnologies/jobs/4760383005) | Numattechnologies | 60651 | 40 | senior title, years not stated; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:11 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327940111_111&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 30 | rules: 5+ yrs exp; network work in the text; needs: Secret clearance |
+| 9:42 AM | [Network Engineer](https://jobs.gem.com/the-swift-group/am9icG9zdDpgDORFh8Q6SblW9fTewfiZ) | The Swift Group | Warrenton, VA (onsite) | 50 | rules: 10+ yrs exp; needs: active TS/SCI |
+| 9:33 AM | [Network Engineer Level 3](https://jobs.gem.com/the-swift-group/am9icG9zdDpRZyQp4ClWfj1yoTNzKlh8) | The Swift Group | Annapolis Junction, MD (onsite) | 50 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 7:55 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/hearst/jobs/4545588009) | Hearst | Dallas, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:51 AM | [Network Infrastructure Engineer](https://jobs.lever.co/jobgether/99d35b1f-d5ec-47ac-a9ba-b168af14cfa8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
 | 11:00 PM | [Network Engineer](https://careers-dminc.icims.com/jobs/29427/network-engineer/job) | DMI | Newark, NJ, United States | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
@@ -180,8 +184,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/DB3FC9EE5B/) | qode.world | District of Columbia, District of Colum… | 45 | rules: 8+ yrs exp; needs: Security Clearance |
 | 10:55 AM | [Network Administrator - Senior (SMDC)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5500402008) | Data Systems Analysts | Colorado Springs, CO | 60 | rules: senior title, years not stated; E-Verify; needs: security clea… |
 | 10:16 AM | [Network Engineer Senior Level](https://job-boards.greenhouse.io/eleviassociates/jobs/8223373003) | Eleviassociates | Fort Meade, MD | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
-| 9:44 AM | [Computer Systems Specialist / Junior Network Administrator](https://job-boards.greenhouse.io/agecareers/jobs/5500293008) | Agecareers | Columbus, OH | 85 | rules: entry-level title; 2+ yrs exp; needs: Secret clearance |
-| 9:14 AM | [Cloud Network Engineer - Level 3](https://jobs.smartrecruiters.com/AshburnConsulting/744000165068384-cloud-network-engineer-level-3) | AshburnConsulting | Bluemont, VA, United States (remote) | 37 | rules: 6+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 25 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; network… |
 | 11:00 PM | [Network Engineer](https://careers-markon.icims.com/jobs/9020/network-engineer/job) | Markon | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
