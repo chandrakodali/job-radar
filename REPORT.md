@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**219 jobs**, newest first. Updated Wed Dec 9, 5:51 PM CST from 15,868 company job boards and other sources.
+**220 jobs**, newest first. Updated Wed Dec 9, 6:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 96 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (41)](#wednesday-dec-9-41) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (8)](#wednesday-dec-2-8)
+Coverage check: of 4,155 matching jobs that job sites and feeds listed this week, 1,992 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (41)
+Jump to: [Wed 9 (42)](#wednesday-dec-9-42) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (8)](#wednesday-dec-2-8)
+
+## Wednesday, Dec 9 (42)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:07 PM (seen) | [Cloud Engineer III](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26143010&lang=en) | State of Montana | Helena | 40 | senior title, years not stated |
 | 4:40 PM | [Senior Software Engineer (CI/CD Platform)](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8930101002) | Ifoodcarreiras | Remoto | 35 | senior title, years not stated; location unclear |
 | 4:39 PM | [Senior Site Reliability Engineer](https://boards.greenhouse.io/apptronik/jobs/6285693004?gh_jid=6285693004) | Apptronik | Sunnyvale, CA | 55 | senior title, years not stated |
 | 4:36 PM | [Platform Engineer](https://job-boards.greenhouse.io/drweng/jobs/8469580) | DRW | Chicago, London, New York City | 65 |  |
@@ -267,7 +270,7 @@ Jump to: [Wed 9 (41)](#wednesday-dec-9-41) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 6:36 PM | [Senior Infrastructure Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26016715) | Egug Fa Us2 Oraclecloud Com | Phoenix, AZ, United States (hybrid) | 55 | 3+ yrs exp; senior title; repost |
 | 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (401)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (403)
 
 <details><summary>Show</summary>
 
@@ -276,7 +279,11 @@ Jump to: [Wed 9 (41)](#wednesday-dec-9-41) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 8:59 PM | [IT Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2c3905b-08fe-48ef-9aed-dbdd66765e73&ccId=19000101_000001&jobId=9202087625603_45&lang=en_US) | C2C3905B 08Fe 48Ef 9Aed Dbdd6… | Greenbelt, MD | 35 | rules: 10+ yrs exp; E-Verify; needs: Must be a US Citizen |
 | 8:31 PM | [System Administrator III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b34725d2-d01c-4c1f-9509-138ac0d698d4&ccId=19000101_000001&jobId=9205292050520_46&lang=en_US) | B34725D2 D01C 4C1F 9509 138Ac… | West Des Moines, IA | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 8:14 PM | [Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae877bf9-e66d-4400-a6e8-8cfb2dc974a7&ccId=19000101_000001&jobId=9202584667673_71&lang=en_US) | Ae877Bf9 E66D 4400 A6E8 8Cfb2… | Bloomington, IL | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 5:44 PM | [Associate Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166325049-associate-observability-devops-engineer) | SAPITBusinessSysteme | Herndon, Virginia, United States (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; needs: Must be a US Citizen |
+| 6:07 PM | [Senior Application Security Engineer](https://www.coalitioninc.com/job-posting?gh_jid=4762248005) | Coalition | Any location, United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 6:04 PM | [WAN & Backbone Senior Network Engineer](https://jobs.ashbyhq.com/TensorWave/b16e3691-95fa-4f92-8f68-1659556282a8) | TensorWave | Las Vegas, Nevada (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 5:56 PM | [Senior Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166325409-senior-observability-devops-engineer) | SAPITBusinessSysteme | Newtown Square, Pennsylvania, United St… (hybrid) | 50 | rules: 7+ yrs exp; senior title; needs: Must be a US Citizen |
+| 5:49 PM | [Associate Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166325049-associate-observability-devops-engineer) | SAPITBusinessSysteme | Herndon, Virginia, United States (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; needs: Must be a US Citizen |
+| 5:46 PM | [Senior Network Engineer, Network Architecture (Contract)](https://jobs.ashbyhq.com/Crusoe/bf236466-dee0-482d-bc28-0f8671227aa0) | Crusoe | San Francisco, CA - US (onsite) | 45 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | 5:12 PM | [Senior ML Data Platform Engineer / $165K-$175K + Hybrid + Equity / AI…](https://jobs.smartrecruiters.com/PhillyTechCo/744000166322597-senior-ml-data-platform-engineer-165k-175k-hybrid-equity-ai-powered-outage-intelligence-saas-startup) | PhillyTechCo | King of Prussia, PA, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:34 PM | [Senior IT Systems Engineer - IAM](https://jobs.ashbyhq.com/Lambda/dbc33fe9-3461-4ab1-897f-6d01abbb5f5e) | Lambda | San Francisco Office (Fremont St); San … (hybrid) | 45 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | 4:30 PM | [Senior IT Client Platform Engineer](https://jobs.ashbyhq.com/Lambda/7bd06812-2f1e-4438-985d-6101d17ca6f3) | Lambda | San Jose Office (First St); San Francis… (hybrid) | 60 | rules: 7+ yrs exp; senior title; priority company; asks for 7+ years … |
@@ -660,8 +667,6 @@ Jump to: [Wed 9 (41)](#wednesday-dec-9-41) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 8:02 PM | [DevSecOps Engineer](https://jobs.ashbyhq.com/northwoodspace/bf5f2418-3f14-4b89-8e2b-e286371f10f2) | Northwood Space | Torrance, CA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 7:00 PM | [Fleet Reliability Engineer](https://jobs.ashbyhq.com/applied/144b24d2-49b6-4dc7-8e39-996d02c69c5b) | Applied Intuition | Sunnyvale (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 30 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
-| 5:47 PM | [Senior Site Reliability Engineer](https://job-boards.greenhouse.io/pingidentity/jobs/8950766002) | Ping Identity | USA - Remote (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 5:41 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/hadrian-automation/e8c6948b-7047-4aa2-95bd-268b08bf3626) | Hadrian | Los Angeles, CA; San Francisco Bay Area… (onsite) | 50 | rules: 8+ yrs exp; needs: must be a U.S. citizen |
 | 5:28 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4733490006&board=coreweave&gh_jid=4733490006) | CoreWeave | Sunnyvale, CA | 40 | rules: 7+ yrs exp; senior title; priority company; asks for 7+ years … |
 | 2:11 PM | [PAMS Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624149) | Citizant Inc | Montgomery, AL, United States | 33 | rules: 7+ yrs exp; needs: security clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 15 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -671,8 +676,6 @@ Jump to: [Wed 9 (41)](#wednesday-dec-9-41) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 7:00 AM | [People Technology Learning and System Administrator](https://jobs.dayforcehcm.com/en-US/sanitarium/CANDIDATEPORTAL/jobs/2662) | Sanitarium | Berkeley Vale, NSW, AU | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 12:00 AM | [Sr. System Administrator](https://jobs.dayforcehcm.com/en-US/brs/EISCANDIDATEPORTAL/jobs/34853) | Brs | Fort Meade, MD, US | 28 | rules: senior title, years not stated; needs: Secret Clearance |
 | 11:00 PM | [Information Technology - Cloud & AI Platform Engineer](https://jobs.dayforcehcm.com/en-US/baltimoreravens/CANDIDATEPORTAL/jobs/2590) | Baltimoreravens | Owings Mills, MD, US | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 7:38 AM | [Software Infrastructure Engineer - 1162](https://jobs.eu.lever.co/quantinuum/60f7de4e-4c99-4ba4-902f-003a318160a8) | Quantinuum | US Broomfield, CO (onsite) | 35 | rules: 5+ yrs exp; needs: must be a U.S. Person |
-| 6:52 PM | [Sr IT Identity System Administrator](https://job-boards.greenhouse.io/thetradedesk/jobs/5312390007) | The Trade Desk | New York | 15 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 
 </details>
 
