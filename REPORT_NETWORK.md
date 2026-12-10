@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**48 jobs**, newest first. Updated Wed Dec 9, 5:44 PM CST from 15,868 company job boards and other sources.
+**47 jobs**, newest first. Updated Wed Dec 9, 6:32 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-8 repeat listings (same company and title in another place or on another source) are merged into one row.
+7 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (2)](#wednesday-dec-2-2)
+Coverage check: of 898 matching jobs that job sites and feeds listed this week, 251 (27%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (1)](#wednesday-dec-2-1)
 
 ## Wednesday, Dec 9 (13)
 
@@ -84,12 +86,11 @@ Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [
 | 8:37 AM | [Network Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017215396-network-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 65 | 3+ yrs exp; repost |
 | 2:00 AM | [CHG - I.T. - Network Security Engineer](https://jobs.dayforcehcm.com/en-US/dtlvgroup/Circa/jobs/22307) | Dtlvgroup | Las Vegas, NV, US | 60 | 3+ yrs exp |
 
-## Wednesday, Dec 2 (2)
+## Wednesday, Dec 2 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Systems Engineer](https://careers-kyocera.icims.com/jobs/3731/systems-engineer/job) | Kyocera Document Solutions Am… | Santa Rosa, CA, United States | 45 | 4+ yrs exp; network work in the text |
-| 6:15 PM | [IT System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704838) | Gifthealth Inc | Mesa, AZ, United States +1 more (remote) | 42 | 3+ yrs exp; network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
@@ -97,6 +98,8 @@ Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:04 PM | [WAN & Backbone Senior Network Engineer](https://jobs.ashbyhq.com/TensorWave/b16e3691-95fa-4f92-8f68-1659556282a8) | TensorWave | Remote (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 5:46 PM | [Senior Network Engineer, Network Architecture (Contract)](https://jobs.ashbyhq.com/Crusoe/bf236466-dee0-482d-bc28-0f8671227aa0) | Crusoe | San Francisco, CA - US (onsite) | 60 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | 2:38 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/nttdatausa/jobs/8979501002) | Nttdatausa | Manhattan, New York, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:20 PM | [Network & Systems Administrator (Level III)](https://jobs.workable.com/view/4z3b7KzasZWaDVLhDSXb6C/network-%26-systems-administrator-(level-iii)-in-thornton-at-miller-international-inc.) | Miller International Inc. | Thornton, Colorado (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 11:40 AM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/astranis/jobs/4734821006) | Astranis | San Francisco | 30 | rules: 6+ yrs exp; senior title; network work in the text; needs: mus… |
@@ -184,8 +187,6 @@ Jump to: [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (8)](#tuesday-dec-8-8) · [
 | 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 60 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
 | 11:00 PM | [Network Engineer](https://careers-markon.icims.com/jobs/9020/network-engineer/job) | Markon | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 6:33 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/trace3/jobs/8439989) | Trace3 | Colorado Springs, CO | 45 | rules: 8+ yrs exp; senior title; needs: Secret Clearance |
-| 5:28 PM | [Senior Engineer, Backbone Network](https://coreweave.com/careers/job?4733490006&board=coreweave&gh_jid=4733490006) | CoreWeave | Sunnyvale, CA | 40 | rules: 7+ yrs exp; senior title; priority company; network work in th… |
-| 5:19 PM | [Systems Administrator](https://mtsi-va.eightfold.ai/careers/job/1133917242864) | Mtsi Va | Crane, IN, US (onsite) | 35 | rules: 5+ yrs exp; network work in the text; needs: active secret |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Integration & Cloud Infrastructure Engineer](https://ngc.eightfold.ai/careers/job/1340075674270) | Ngc | San Diego, CA, US; El Segundo, CA, US (onsite) | 43 | rules: 3+ yrs exp; network work in the text; needs: secret clearance |
 | 11:00 PM | [System Administrator](https://careers-e2.icims.com/jobs/6859/system-administrator/job) | E2 Consulting Engineers | Emeryville, CA, United States | 25 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; networ… |
