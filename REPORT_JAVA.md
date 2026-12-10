@@ -1,17 +1,22 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**75 jobs**, newest first. Updated Thu Dec 10, 4:43 PM CST from 15,868 company job boards.
+**78 jobs**, newest first. Updated Thu Dec 10, 5:28 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-70 repeat listings (same company and title in another place or on another source) are merged into one row.
+86 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (1)](#thursday-dec-3-1)
+Coverage check: of 6,711 matching jobs that job sites and feeds listed this week, 3,532 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (14)
+Jump to: [Thu 10 (17)](#thursday-dec-10-17) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (1)](#thursday-dec-3-1)
+
+## Thursday, Dec 10 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:10 PM | [Application Software Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) | Oracle | United States | 55 | entry-level title; requires Java |
+| 4:46 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353592) | Oracle | Austin, TX, United States | 40 | requires Java |
+| 4:11 PM | [Software Engineer II, Foundry Agents - CoreAI](https://microsoft.eightfold.ai/careers/job/1970393556863227) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 60 | 2+ yrs exp; requires Java |
 | 3:56 PM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353585) | Oracle | Austin, TX, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 3:50 PM | [Software Engineer](https://jobs.ashbyhq.com/chartahealth/2b4de7d2-69f9-43ce-98f0-72faef377d0d) | Charta Health | San Francisco; New York City (onsite) | 65 | 0-2 yrs exp; requires Java |
 | 2:55 PM | [Java Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210762715) | JP Morgan Chase | Seattle, WA, United States | 60 | 3+ yrs exp; senior title |
@@ -123,7 +128,7 @@ Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (14)](#wednesday-dec-9-14)
 |---|---|---|---|---:|---|
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 45 | requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (95)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
 
 <details><summary>Show</summary>
 
@@ -138,6 +143,7 @@ Jump to: [Thu 10 (14)](#thursday-dec-10-14) · [Wed 9 (14)](#wednesday-dec-9-14)
 | 12:39 PM | [Full Stack (JAVA) Developer- Bilingual (Korean/ English)](https://jobs.smartrecruiters.com/WJCompany/744000166514360-full-stack-java-developer-bilingual-korean-english-) | Woongjin | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:37 AM | [Senior Software Engineer, Platform](https://job-boards.greenhouse.io/metropolis/jobs/8036133003) | Metropolis | Seattle, Washington, United States +1 m… | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | date only | [Senior Full Stack Software Engineer](https://apply.workable.com/scitec/j/EA93F98E77/) | SciTec | Dayton, Ohio, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; needs: security clear… |
+| date only | [Senior Java Software Engineer](https://citi.eightfold.ai/careers/job/859039429877) | Citi | Mississauga, ON, CA (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:08 AM | [Senior Software Engineer, Core Trade](https://jobs.ashbyhq.com/drivewealth/f694dca7-390b-4ba5-8af1-1ae9654783e4) | DriveWealth | Chicago, IL (hybrid) | 30 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; requires… |
 | 8:32 AM | [Senior Backend Engineer (Remote)](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4546085009) | Fanatics | Dallas, TX, United States; Los Angeles,… | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 6:22 AM | [Senior Software Engineer (Platform Engineering)](https://jobs.lever.co/jobgether/6a22861a-3aae-43e2-928a-b66846d4a211) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; requires Java; asks for 10+ years o… |
