@@ -1,19 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Thu Dec 10, 7:52 AM CST from 15,868 company job boards and other sources.
+**211 jobs**, newest first. Updated Thu Dec 10, 8:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (2)](#thursday-dec-10-2) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (37)](#thursday-dec-3-37)
+Coverage check: of 4,536 matching jobs that job sites and feeds listed this week, 2,206 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (2)
+Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (37)](#thursday-dec-3-37)
+
+## Thursday, Dec 10 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Monitoring Engineer](https://careers.quality-ai.com/job/Bangalore-Monitoring-Engineer-560045/62250344/) | Qualitest |  | 40 | 4+ yrs exp; location unclear |
 | date only | [Platform and DevOps Engineer](https://haasf1team.bamboohr.com/careers/954) | Haasf1Team | Banbury, Oxfordshire | 55 | 3+ yrs exp; location unclear |
+| 8:07 AM (seen) | [Backend Engineer 2 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/o676AfwD) | Nutanix |  | 50 | 2+ yrs exp; location unclear |
 
 ## Wednesday, Dec 9 (48)
 
@@ -258,13 +261,15 @@ Jump to: [Thu 10 (2)](#thursday-dec-10-2) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 9:20 AM | [Cloud Infrastructure Platform Engineer](https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39) | 1Mind | Remote - US (remote) | 57 | 3+ yrs exp |
 | 8:19 AM | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200697615/embedded-software-infrastructure-engineer) | Apple | United States of America | 65 | repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (395)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (397)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031747EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America | 55 | rules: 4+ yrs exp; needs: must be a U.S. citizen |
+| 7:55 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/hearst/jobs/4545588009) | Hearst | Dallas, TX, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 7:41 AM | [Deployment Engineer](https://job-boards.greenhouse.io/celonis/jobs/8231506003?gh_jid=8231506003) | Celonis | New York, US, New York +1 more | 30 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 6:22 AM | [Senior Software Engineer (Platform Engineering)](https://jobs.lever.co/jobgether/6a22861a-3aae-43e2-928a-b66846d4a211) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 5:53 AM | [Full Stack Platform Engineer](https://jobs.lever.co/jobgether/b0b322da-2f99-49f8-a68d-537801903271) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
 | 3:51 AM | [Network Infrastructure Engineer](https://jobs.lever.co/jobgether/99d35b1f-d5ec-47ac-a9ba-b168af14cfa8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
