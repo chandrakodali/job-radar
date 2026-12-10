@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**220 jobs**, newest first. Updated Wed Dec 9, 8:20 PM CST from 15,868 company job boards and other sources.
+**220 jobs**, newest first. Updated Wed Dec 9, 8:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-95 repeat listings (same company and title in another place or on another source) are merged into one row.
+101 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (46)](#thursday-dec-3-46) · [Wed 2 (3)](#wednesday-dec-2-3)
+Coverage check: of 4,222 matching jobs that job sites and feeds listed this week, 2,027 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 9 (47)
+Jump to: [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (25)](#monday-dec-7-25) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (45)](#thursday-dec-3-45) · [Wed 2 (3)](#wednesday-dec-2-3)
+
+## Wednesday, Dec 9 (48)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 8:07 PM (seen) | [Software Engineer 2 - AI MLOps - Kubernetes Platform](https://jobs.jobvite.com/nutanix/job/oEcbBfwm) | Nutanix |  | 40 | 3+ yrs exp |
+| 7:21 PM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353508) | Oracle | Nashville, TN, United States | 55 | 3+ yrs exp; senior title; repost |
 | 7:21 PM | [IT Systems Engineer](https://amperity.com/careers?gh_jid=8466522#openpositions) | Amperity | Seattle, WA | 50 |  |
 | 6:36 PM | [IT Associate Engineer – Infrastructure Network](https://job-boards.greenhouse.io/lumosfiber/jobs/5507383008) | Lumos | High Point, North Carolina | 85 | entry-level title; 0-2 yrs exp |
 | 6:07 PM (seen) | [Cloud Engineer III](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26143010&lang=en) | State of Montana | Helena | 40 | senior title, years not stated |
@@ -209,7 +212,7 @@ Jump to: [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 3:07 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | 3+ yrs exp |
 | 12:35 AM | [Software Engineer II, Data Infrastructure - AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305858) | Uber | Sunnyvale, CA, United States | 55 |  |
 
-## Thursday, Dec 3 (46)
+## Thursday, Dec 3 (45)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -226,7 +229,6 @@ Jump to: [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (47)](#tuesday-dec-8-47) ·
 | 4:17 PM | [Senior Epic Platform Operations (Senior Product Services & Management…](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/188707) | Northwell Health | Lake Success, Nassau, United States | 60 | 3+ yrs exp; senior title |
 | 3:51 PM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165133249-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 53 | 4+ yrs exp |
 | 3:05 PM | [Software Engineer - DevOps Cloud](https://mercadolibre.eightfold.ai/careers/job/45896983) | Mercadolibre | CABA, CABA, AR (onsite) | 70 |  |
-| 2:55 PM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350929) | Oracle | Nashville, TN, United States | 55 | 3+ yrs exp; senior title; repost |
 | 2:01 PM | [Cloud Security Engineer](https://jobs.ashbyhq.com/horizon3ai/2ee80b22-b450-48fb-b401-cd9cd7f28422) | Horizon3.ai | US, Remote (remote) | 57 | 3+ yrs exp |
 | 1:41 PM | [Senior Critical Environment Platform Engineer](https://microsoft.eightfold.ai/careers/job/1970393557114589) | Microsoft | Charlotte, NC, US (onsite) | 65 | 3+ yrs exp; senior title |
 | 1:35 PM | [Senior Cloud Systems Administrator](https://jobs.workable.com/view/71RPe1w48BTk7zesBunSvn/hybrid-senior-cloud-systems-administrator-in-portland-at-energy-trust-of-oregon) | Energy Trust of Oregon | Portland, Oregon (hybrid) | 65 | senior title, years not stated; E-Verify |
