@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Wed Dec 9, 5:40 PM CST from 15,868 company job boards.
+**73 jobs**, newest first. Updated Wed Dec 9, 6:28 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 55 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,833 matching jobs that job sites and feeds listed this week, 2,952 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 9 (11)](#wednesday-dec-9-11) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (15)](#monday-dec-7-15) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (9)](#friday-dec-4-9) · [Thu 3 (12)](#thursday-dec-3-12) · [Wed 2 (1)](#wednesday-dec-2-1)
 
@@ -121,7 +123,7 @@ Jump to: [Wed 9 (11)](#wednesday-dec-9-11) · [Tue 8 (22)](#tuesday-dec-8-22) ·
 |---|---|---|---|---:|---|
 | 7:01 PM | [1214 - AWS Java Developer](https://careers.gofasti.com/job-application/6278987004?gh_jid=6278987004) | Gofasti | Remote (remote) | 52 | 3+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
 
 <details><summary>Show</summary>
 
@@ -220,8 +222,7 @@ Jump to: [Wed 9 (11)](#wednesday-dec-9-11) · [Tue 8 (22)](#tuesday-dec-8-22) ·
 | 1:03 AM | [Sr Software Engineer](https://jobs.lever.co/jobgether/e36890ea-1dc3-4127-b051-094da0329047) | Jobgether | US (remote) | 27 | rules: 8+ yrs exp; senior title; requires Java; needs: Must be a U.S.… |
 | 11:00 PM | [Software Engineer](https://careers-softtechconsulting.icims.com/jobs/3461/software-engineer/job) | Soft Tech Consulting | Suitland, MD, United States | 25 | rules: 6+ yrs exp; staffing/consulting firm: verify it's real; requir… |
 | 6:24 PM | [Full Stack Developer](https://job-boards.greenhouse.io/trace3/jobs/8439954) | Trace3 | Colorado Springs, CO | 45 | rules: 4+ yrs exp; requires Java; needs: Secret Clearance |
-| 5:34 PM | [Senior Software Engineer - IAM](https://careers.roblox.com/jobs/8265850?gh_jid=8265850) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 11:30 AM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352476) | Oracle | United States | 25 | rules: 6+ yrs exp; senior title; requires Java; needs: security clear… |
+| 11:24 AM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352473) | Oracle | United States | 25 | rules: 6+ yrs exp; senior title; requires Java; needs: security clear… |
 | date only | [Software Engineer Level 3 or 4 (AHT)](https://ngc.eightfold.ai/careers/job/1340075670836) | Ngc | Aurora, CO, US (onsite) | 58 | rules: 1+ yrs exp; senior title; requires Java; needs: Secret clearan… |
 | 11:00 PM | [Senior Software Developer](https://careers-bcore.icims.com/jobs/3529/senior-software-developer/job) | Bcore | VA, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
