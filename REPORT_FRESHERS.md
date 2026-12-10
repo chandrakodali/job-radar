@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**393 jobs**, newest first. Updated Wed Dec 9, 10:52 PM CST from 15,823 company job boards and other sources.
+**385 jobs**, newest first. Updated Wed Dec 9, 11:10 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-263 repeat listings (same company and title in another place or on another source) are merged into one row.
+262 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,660 matching jobs that job sites and feeds listed this week, 1,312 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (80)](#monday-dec-7-80) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (75)](#thursday-dec-3-75) · [Wed 2 (12)](#wednesday-dec-2-12)
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (80)](#monday-dec-7-80) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (75)](#thursday-dec-3-75) · [Wed 2 (4)](#wednesday-dec-2-4)
 
 ## Thursday, Dec 10 (1)
 
@@ -431,7 +429,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (71)](#wednesday-dec-9-71) �
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
 | 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 2 (12)
+## Wednesday, Dec 2 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -439,14 +437,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (71)](#wednesday-dec-9-71) �
 | 11:29 PM (seen) | [Entry Level Software Developer 2027](https://careers.ibm.com/careers/JobDetail?jobId=145974) | IBM | San Jose, United States (hybrid) | 65 | entry-level title |
 | 11:28 PM | [Data Processing Specialist-Entry Level-HYBRID](https://jobs.workable.com/view/sPeLRBRXPr7vs6qxwttXjp/hybrid-data-processing-specialist-entry-level-hybrid-in-fort-worth-at-dln-consulting-group) | DLN Consulting Group | Fort Worth, Texas (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
 | 11:11 PM | [AI Data Quality Specialist-Entry Level-hybrid](https://jobs.workable.com/view/jhfjJLcY7z7dg15eNPhHQ6/hybrid-ai-data-quality-specialist-entry-level-hybrid-in-louisville-at-dln-consulting-group) | DLN Consulting Group | Louisville, Kentucky (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
-| 11:00 PM | [Application Engineer I - (Local/on-site/Hybrid)](https://jobs-selectmedicalcorp.icims.com/jobs/393484/application-engineer-i---%28local-on-site-hybrid%29/job) | Select Medical | Mechanicsburg, PA, United States | 70 | entry-level title; no future H-1B sponsorship |
-| 11:00 PM | [Low Voltage Integration Technician / Apprentice](https://careers-emcorgroup.icims.com/jobs/57833/low-voltage-integration-technician---apprentice/job) | EMCOR Group | Plain City, OH, United States | 75 | entry-level title |
-| 11:00 PM | [Data Maintenance Specialist](https://uscareers2-asm.icims.com/jobs/444966/data-maintenance-specialist/job) | Advantage Solutions | St. Louis, MO, United States | 75 | 0-2 yrs exp |
-| 11:00 PM | [Salesforce Tester (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16922) | Kgs | CO, US (remote) | 72 | 1+ yrs exp |
-| 11:00 PM | [HDS Support Analyst](https://careers-tierpoint.icims.com/jobs/3076/hds-support-analyst/job) | Tierpoint | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
-| 11:00 PM | [Direct Support Associate (Part time 28 hours)](https://careers-bancroft.icims.com/jobs/21697/direct-support-associate-%28part-time-28-hours%29/job) | Bancroft | Mullica Hill, NJ, United States | 85 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [Help Desk Agent](https://careers-sentinel.icims.com/jobs/5326/help-desk-agent/job) | Sentinel Technologies | Downers Grove, IL, United States (remote) | 67 | 1+ yrs exp; no future H-1B sponsorship |
-| 11:00 PM | [IST Tester / Test Automation Scripter](https://careers-cadmusgroup.icims.com/jobs/3593/ist-tester---test-automation-scripter%c2%a0/job) | Cadmus | United States | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1628)
 
