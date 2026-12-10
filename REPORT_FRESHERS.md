@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**376 jobs**, newest first. Updated Thu Dec 10, 9:56 AM CST from 15,823 company job boards and other sources.
+**376 jobs**, newest first. Updated Thu Dec 10, 10:12 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-248 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,837 matching jobs that job sites and feeds listed this week, 1,376 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+247 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Thu 10 (11)](#thursday-dec-10-11) · [Wed 9 (73)](#wednesday-dec-9-73) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (60)](#thursday-dec-3-60)
 
@@ -223,7 +221,7 @@ Jump to: [Thu 10 (11)](#thursday-dec-10-11) · [Wed 9 (73)](#wednesday-dec-9-73)
 | 12:41 PM | [Test Technician (Swing Shift)](https://jobs.gem.com/the-boring-company/am9icG9zdDpzVF_UPHvz0zTTPccelfSJ) | The Boring Company | Bastrop, TX (onsite) | 80 | 1+ yrs exp |
 | 12:41 PM | [Applications and Systems Engineer 1 - PDX SMOKE TEST](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015180) | Emerson Electric | St. Louis, MO, United States (hybrid) | 80 | entry-level title |
 | 12:33 PM | [Entry Level Business Application Specialist](https://jobs.smartrecruiters.com/Eurofins/744000165819082-entry-level-business-application-specialist) | Eurofins | Lancaster, PA, United States | 75 | entry-level title |
-| 12:16 PM | [Fleet Support Administrator (Dulles Airport)](https://jobs.smartrecruiters.com/SIXT/744000165816699-fleet-support-administrator-dulles-airport-) | Sixt | Dulles, VA, United States +2 more | 75 | 1+ yrs exp |
+| 12:16 PM | [Fleet Support Administrator (Dulles Airport)](https://jobs.smartrecruiters.com/SIXT/744000165816699-fleet-support-administrator-dulles-airport-) | Sixt | Dulles, VA, United States +1 more | 75 | 1+ yrs exp |
 | 12:00 PM | [Security Associate - Full Time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28056) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States (onsite) | 80 | entry-level title; repost |
 | 11:45 AM | [Data Entry Specialist I-AIDS Center-Greenwich Village-Mount Sinai Hos…](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044135) | Ejis Fa Us6 Oraclecloud Com | United States | 85 | entry-level title; 1+ yrs exp |
 | 11:45 AM | [Solutions Engineer](https://jobs.ashbyhq.com/Unwrap/67fd2590-b999-44bf-856e-0d548450d6a4) | Unwrap | Santa Barbara (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
