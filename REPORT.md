@@ -1,19 +1,23 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**210 jobs**, newest first. Updated Thu Dec 10, 8:20 AM CST from 15,868 company job boards and other sources.
+**212 jobs**, newest first. Updated Thu Dec 10, 8:37 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 100 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (36)](#thursday-dec-3-36)
+Coverage check: of 4,536 matching jobs that job sites and feeds listed this week, 2,206 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (3)
+Jump to: [Thu 10 (5)](#thursday-dec-10-5) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (36)](#thursday-dec-3-36)
+
+## Thursday, Dec 10 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:01 PM | [Controls Engineer - Power Infrastructure](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b8cea52e-7a85-4fe6-988e-044d9f571450&ccId=19000101_000001&jobId=9206090055991_1&lang=en_US) | B8Cea52E 7A85 4Fe6 988E 044D9… | Richmond, VA | 65 |  |
 | date only | [Monitoring Engineer](https://careers.quality-ai.com/job/Bangalore-Monitoring-Engineer-560045/62250344/) | Qualitest |  | 40 | 4+ yrs exp; location unclear |
 | date only | [Platform and DevOps Engineer](https://haasf1team.bamboohr.com/careers/954) | Haasf1Team | Banbury, Oxfordshire | 55 | 3+ yrs exp; location unclear |
+| 8:34 AM | [Senior Cloud & Application Security Engineer](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000612) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
 | 8:07 AM (seen) | [Backend Engineer 2 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/o676AfwD) | Nutanix |  | 50 | 2+ yrs exp; location unclear |
 
 ## Wednesday, Dec 9 (48)
@@ -258,13 +262,16 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 9:34 AM | [Site Reliability Engineer (SRE)](https://softtek.eightfold.ai/careers/job/893399063015) | Softtek | Madrid, MD, ES (hybrid) | 70 |  |
 | 9:20 AM | [Cloud Infrastructure Platform Engineer](https://jobs.ashbyhq.com/1mind/99e94ad1-30eb-4c16-9c90-4ec3c2e88b39) | 1Mind | Remote - US (remote) | 57 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (395)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (398)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031747EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America | 55 | rules: 4+ yrs exp; needs: must be a U.S. citizen |
+| date only | [Azure Infrastructure Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125439EXTERNALENGLOBAL) | Quest Global | Indianapolis, Indiana, United States | 45 | rules: 8+ yrs exp; needs: U.S. citizenship is required |
+| date only | [Senior SDM, Observability and Digital Thread Amazon Leo, D2D Software…](https://www.amazon.jobs/en/jobs/10625680/senior-sdm-observability-and-digital-thread-amazon-leo-d2d-software-amazon-leo-d2d-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 10+ yrs exp; senior title; needs: must be a U.S. citizen |
+| 8:07 AM | [Information Systems Engineer 3 (Commerce IT)](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33681) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 25 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 7:55 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/hearst/jobs/4545588009) | Hearst | Dallas, TX, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:41 AM | [Deployment Engineer](https://job-boards.greenhouse.io/celonis/jobs/8231506003?gh_jid=8231506003) | Celonis | New York, US, New York +1 more | 30 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 6:22 AM | [Senior Software Engineer (Platform Engineering)](https://jobs.lever.co/jobgether/6a22861a-3aae-43e2-928a-b66846d4a211) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
