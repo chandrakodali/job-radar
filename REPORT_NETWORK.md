@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Wed Dec 9, 9:58 PM CST from 15,823 company job boards and other sources.
+**49 jobs**, newest first. Updated Wed Dec 9, 10:14 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 7 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 913 matching jobs that job sites and feeds listed this week, 257 (28%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (7)](#thursday-dec-3-7) · [Wed 2 (1)](#wednesday-dec-2-1)
 
@@ -99,7 +97,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 |---|---|---|---|---:|---|
 | 11:00 PM | [Systems Engineer](https://careers-kyocera.icims.com/jobs/3731/systems-engineer/job) | Kyocera Document Solutions Am… | Santa Rosa, CA, United States | 45 | 4+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
@@ -195,6 +193,5 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 60 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
 | 11:00 PM | [Network Engineer](https://careers-markon.icims.com/jobs/9020/network-engineer/job) | Markon | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Software Integration & Cloud Infrastructure Engineer](https://ngc.eightfold.ai/careers/job/1340075674270) | Ngc | San Diego, CA, US; El Segundo, CA, US (onsite) | 43 | rules: 3+ yrs exp; network work in the text; needs: secret clearance |
 
 </details>
