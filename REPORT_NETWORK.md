@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Thu Dec 10, 3:13 PM CST from 15,868 company job boards and other sources.
+**44 jobs**, newest first. Updated Thu Dec 10, 3:58 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 985 matching jobs that job sites and feeds listed this week, 293 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (1)](#thursday-dec-3-1)
 
@@ -87,13 +89,14 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 |---|---|---|---|---:|---|
 | 4:37 PM | [Network Administrator](https://jobs.workable.com/view/pZviy6tVcXqfv7h4ygamfK/network-administrator-in-green-bay-at-the-amerilux-family-of-companies) | The AmeriLux Family of Compan… | Green Bay, Wisconsin (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:16 PM | [IT Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&ccId=19000101_000001&jobId=9205262159276_11&lang=en_US) | E5360E53 0E72 41C4 B1Bf 01F16… | Arlington, VA | 45 | rules: 5+ yrs exp; needs: security clearance |
+| 3:19 PM | [Cloud Network Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022976) | ADT | Boca Raton, FL, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 3:11 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327940111_111&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 30 | rules: 5+ yrs exp; network work in the text; needs: Secret clearance |
 | 1:37 PM | [Sr Engineer, Network - IT Infrastructure - Full Time (Sayre)](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22406) | Elfw Fa Us2 Oraclecloud Com | Sayre, PA, United States | 25 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
 | 1:36 PM | [Engineer, Network - IT Infrastructure - Full Time (On-site, Binghamto…](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17728) | Elfw Fa Us2 Oraclecloud Com | Binghamton, NY, United States | 25 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
@@ -101,6 +104,7 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Network Engineer - Prime Contract](https://setofx.applytojob.com/apply/YPUoldidYh/Network-Engineer-Prime-Contract) | Set of X | Ft Meade; Hanover, MD | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | date only | [Network Engineer](https://morristechnology.bamboohr.com/careers/453) | Morristechnology | St. Louis, Missouri | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Cisco Wireless Engineer](https://morristechnology.bamboohr.com/careers/454) | Morristechnology | St. Louis, Missouri | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| date only | [Network Administrator](https://morristechnology.bamboohr.com/careers/457) | Morristechnology | Shreveport, Louisiana | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:42 AM | [Network Engineer](https://jobs.gem.com/the-swift-group/am9icG9zdDpgDORFh8Q6SblW9fTewfiZ) | The Swift Group | Warrenton, VA (onsite) | 50 | rules: 10+ yrs exp; needs: active TS/SCI |
 | 9:33 AM | [Network Engineer Level 3](https://jobs.gem.com/the-swift-group/am9icG9zdDpRZyQp4ClWfj1yoTNzKlh8) | The Swift Group | Annapolis Junction, MD (onsite) | 50 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 7:55 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/hearst/jobs/4545588009) | Hearst | Dallas, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -182,10 +186,7 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 5:56 PM | [Network Engineer](https://jobs.ashbyhq.com/Elveo/3a3d773e-b5d5-46ee-8fc6-712666806c1f) | Elveo | Hybrid; Chantilly, VA; Lynk US Headquar… (hybrid) | 50 | rules: 5+ yrs exp; needs: ITAR |
 | 4:59 PM (seen) | [System Administrator - JobID-0358](https://idtus.pinpointhq.com/en/postings/1bd9cf79-891c-4ca5-9475-93a5dddf512d) | Innovative Defense Technologi… | Arlington, VA (onsite) | 35 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
 | 3:36 PM | [Network Engineer](https://jobs.workable.com/view/bjnc4PSJtgBiyf73er6pkd/hybrid-network-engineer-in-district-of-columbia-at-qode) | Qode | District of Columbia, District of Colum… (hybrid) | 70 | rules: needs: Security Clearance |
-| 3:03 PM | [Global Network Engineer III](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261233) | GM financial | Arlington, TX, United States (hybrid) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:15 PM | [Network Engineer 3](https://news.ycombinator.com/item?id=50751766) | UW Medicine IT Services | Seattle, WA | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| date only | [Network Engineer](https://apply.workable.com/qodeworld/j/DB3FC9EE5B/) | qode.world | District of Columbia, District of Colum… | 45 | rules: 8+ yrs exp; needs: Security Clearance |
-| 11:00 PM | [Network Engineer](https://careers-markon.icims.com/jobs/9020/network-engineer/job) | Markon | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
