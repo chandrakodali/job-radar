@@ -44,7 +44,7 @@ Learn More
 Status Documentation Pricing Serverless Enterprise Genmedia CLI Events Verify fal-Generated Content Report Content Gen Media Report 2026
 Trust & Safety Careers Blog Changelog Legal Your Privacy Choices Plugins MCP Learn Get in touch
 Image Models
-Seedream 5.0 GPT Image 2.6 FLUX 3 Image Nano Banana 2.1 Krea 3 Qwen Image 3 Explore Image Models
+Seedream 5.0 GPT Image 2.6 FLUX 3 Image Nano Banana 2.1 Nano Banana 3 Krea 3 Qwen Image 3 Explore Image Models
 Video Models
 AI Video Generator Seedance 2.5 API MiniMax H3 Max Kling 4.0 FLUX 3 Max HappyWan LTX 2.5 Explore video models PixVerse V6
 Labs

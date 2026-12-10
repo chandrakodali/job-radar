@@ -7,12 +7,11 @@ Thank You
 Hack Reactor’s success has always been driven by the incredible community behind it. To every student, graduate, instructor, hiring partner, and advocate who has been part of this journey, thank you.
 Your achievements helped shape one of the most recognized brands in technology education. Whether you’re developing software, leading teams, launching companies, or mentoring others, you remain an important part of the Hack Reactor story and the impact it continues to make today.
 Why We’re Evolving
-The technology landscape has changed dramatically. Organizations are navigating rapid advances in AI, cybersecurity, software development, cloud technologies, and digital transformation while facing growing skills gaps across their workforce.
-To meet these evolving needs, we have shifted our focus from consumer bootcamps to enterprise workforce development and technology training through the Galvanize brand.
-How Galvanize Helps
-Organizations
+The technology workforce has changed significantly in recent years. Organizations across every industry are navigating AI transformation, cybersecurity challenges, cloud adoption, and rapidly changing technology demands . At the same time, leaders are facing growing pressure to develop, retain, and future-proof their workforce.
+To meet these evolving needs, we have shifted our focus from consumer career-training programs to enterprise workforce development and technology training under the Galvanize brand.
+How Galvanize Helps Organizations
 Galvanize partners with enterprises, government agencies, and mission-driven organizations to build workforce capabilities that support measurable business outcomes.
-Our solutions include:
+OUR Solutions Include:
 AI & Emerging Technology Enablement
 Software Engineering Upskilling
 Cybersecurity Workforce Development
@@ -22,8 +21,8 @@ Workforce Reskilling Initiatives
 Custom Learning & Talent Transformation Solutions
 Built on the Foundation of Hack Reactor
 The same commitment to high-quality technical training, hands-on learning, and measurable outcomes that defined Hack Reactor continues through Galvanize today.
-Our mission remains clear:
-Empowering people and organizations with the skills needed to thrive in a rapidly changing technology landscape.
+Our mission remains unchanged:
+Empowering people and organizations with the skills needed to thrive in a rapidly changing technology landscape .
 Looking to Build the Workforce of the Future?
 Whether your organization is preparing for AI adoption, accelerating digital transformation, strengthening cybersecurity readiness, or addressing critical technology skills gaps, Galvanize can help.
 Contact Us

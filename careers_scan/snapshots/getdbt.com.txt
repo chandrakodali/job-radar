@@ -28,9 +28,8 @@ Global Alliance Lead, Capgemini
 Remote, California, United States, AMER
 Apply
 Remote, Colorado, United States, AMER
-Partner Sales Manager
-Remote, Japan, APAC
 Senior Partner Manager
+Partner Sales Manager
 Analytics Department
 Senior Product Analyst
 Oakland, California, United States, AMER
@@ -132,6 +131,7 @@ Resident Solution Architect
 Lead Technical Instructor
 Sales Department
 Account Executive, Commercial (Denver)
+Strategic Account Manager (Austin)
 Senior Sales Engineer, Enterprise
 Business Development Representative (Austin)
 Account Executive, Mid-Market (Austin)
@@ -142,8 +142,6 @@ Regional Director
 Remote, Illinois, United States, AMER
 Enterprise Account Executive
 Remote, Minnesota, United States, AMER
-Business Development Representative (Sydney)
-Sydney, New South Wales, Australia, APAC
 Business Development Representative (Denver)
 UKI Enterprise Sales AE
 Remote, United Kingdom, EMEA
@@ -163,6 +161,8 @@ Account Executive, Mid-Market (Denver)
 Account Executive, Mid-Market (Oakland)
 Account Executive, Commercial (Austin)
 Account Executive, Commercial (Oakland)
+Strategic Account Manager (Denver)
+Strategic Account Manager (Oakland)
 Lead, Competitive Intelligence Specialist
 Sales/Business Development Team
 Business Development Representative, German Speaking
@@ -172,6 +172,8 @@ IRL - Dublin (dbt)
 Business Development Rep, Enterprise, DACH
 Sales Development Representative, Enterprise
 Business Development Rep, Enterprise, German Speaking
+Business Development Rep, Commercial
+Sydney, New South Wales, Australia, APAC
 Sales Development Representative, Spanish Speaker
 Strategy & Operations Department
 Revenue Operations Manager

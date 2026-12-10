@@ -98,6 +98,8 @@ AI Engineer
 Software Development
 Analytics Intern - GTM
 GTM Operations
+Backend Software Engineer
+Software Development / Back-End Engineering
 CAE Engineer
 Research and Development / Mechanical Engineering
 Design Coordinator
@@ -144,8 +146,6 @@ Sales Development Representative
 Sales Development Intern
 Senior AI Engineer
 Data / Machine Learning
-Senior Backend Engineer
-Software Development / Back-End Engineering
 Senior Brand Designer
 Marketing
 Senior Cloud Engineer

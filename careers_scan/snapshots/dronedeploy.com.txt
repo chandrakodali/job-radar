@@ -5,6 +5,7 @@ Connect
 Pricing
 Log in
 English
+Login
 Book a demo
 Careers
 DroneDeploy roles can now be found at Procore.

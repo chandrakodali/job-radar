@@ -37,6 +37,7 @@ Say yes where you already work. Your jobs, candidates and history come with you.
 Book a demo How switching works
 Works with your tools and your agents
 Approve from Slack, keep your email and calendar, and connect the AI agents your team already uses through MCP.
+Book a demo See all integrations
 Slack Channel
 Gmail Email
 Outlook Email

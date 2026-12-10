@@ -1,3 +1,5 @@
+InsForge is winding down. The hosted service closes on March 31, 2027, so please move your app before then.
+Self-host InsForge
 Careers
 Open roles
 We're building the backend for AI. Join a small, senior team shipping the platform thousands of developers rely on.

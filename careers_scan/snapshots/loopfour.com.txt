@@ -1,7 +1,7 @@
 Backed by Combinator (W23)
-Deterministic AI agents
-for finance workflows
-Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and maintain it for you.
+Your finance workflows.
+Automated exactly your way.
+Loopfour turns the processes your team runs every month into governed, auditable automation.
 Build a workflow
 Deterministic AI agents, not black-box AI
 SOC 2 Type II certified · SOC 1 Type I certified

@@ -105,8 +105,6 @@ Chemist with Python Proficiency - AI Trainer
 python AI Engineer chemistry
 Biologist with Python Proficiency - AI Trainer
 Biology Python AI Agents
-Senior Product Data Scientist
-SQL Python
 Senior DevOps Engineer
 DevOps CI/CD Cloud Network Docker Kubernetes Infrastructure AWS Azure GCP
 Node.js TypeScript Python GCP LLM

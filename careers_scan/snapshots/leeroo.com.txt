@@ -5,11 +5,11 @@ Uniforge, our platform, connects to every system you operate, learns your busine
 Request a free audit Read the specification
 48 HOURS · READ-ONLY · FREE
 OUTCOMES · WHAT THE AGENTS DELIVER OPERATING
-17:12:51 A-04 · CROSS-SELL Cross-sell ARR added +$96K
-17:12:49 A-03 · CHURN SENTINEL Churn risk flagged 7 DAYS EARLY
-17:12:48 A-02 · DATA-QUALITY Records unified 18,304
-17:12:46 A-01 · BILLING-INTEGRITY Revenue recovered +$412K
-17:12:44 A-03 · CHURN SENTINEL Churn prevented 14 ACCTS
+14:00:36 A-04 · CROSS-SELL Cross-sell ARR added +$96K
+14:00:34 A-03 · CHURN SENTINEL Churn risk flagged 7 DAYS EARLY
+14:00:32 A-02 · DATA-QUALITY Records unified 18,304
+14:00:31 A-01 · BILLING-INTEGRITY Revenue recovered +$412K
+14:00:29 A-03 · CHURN SENTINEL Churn prevented 14 ACCTS
 AGENTS ACTING ON THE MODEL EVERY ROW: AN AGENT ACTING ON THE LIVING MODEL WATCH THE DEMO ↓
 DEPLOYMENT Your VPC. Or fully on-prem, air-gapped.
 BENCHMARK Nº1 open-source on OpenAI MLE-Bench. Nº1 on RelBench. Grand Master Trophy, IOAI 2026.

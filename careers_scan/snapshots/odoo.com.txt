@@ -1,36 +1,35 @@
 Want to have an impact while having fun ?
 Your next adventure starts below!
 Countries
-All Countries 195
+All Countries 193
 India 15
 Kenya 12
 United Arab Emirates 13
 Italy 4
 Australia 4
 Belgium 44
-Philippines 8
+Philippines 7
 Hong Kong 15
 Spain 9
 Germany 10
 France 5
 Brazil 8
-United States 21
+United States 20
 Luxembourg 3
 Indonesia 16
 Mexico 8
 Offices
-All Offices 21
-Odoo Inc. 19
+All Offices 20
+Odoo Inc. 18
 Odoo Inc. (Buffalo, NY) 2
 Departments
-All Departments 21
+All Departments 20
 Research & Development 1
 Human Resources 1
-Content & Learning 1
 Direct Sales 4
 Finance 1
-Direct Customer Success 3
 Partnership Recruitment 4
+Direct Customer Success 3
 Indirect Customer Success 2
 Indirect Sales 1
 Marketing 1
@@ -39,7 +38,7 @@ Business Support 1
 Job position
 Filters
 All Countries
-195
+193
 India
 Kenya
 United Arab Emirates
@@ -62,11 +61,10 @@ Odoo Inc. (Buffalo, NY)
 All Departments
 Research & Development
 Human Resources
-Content & Learning
 Direct Sales
 Finance
-Direct Customer Success
 Partnership Recruitment
+Direct Customer Success
 Indirect Customer Success
 Indirect Sales
 Marketing
@@ -88,26 +86,27 @@ open position
 Administration / Human Resources
 Odoo is looking for a Senior HR Business Partner to join our People team and partner closely with leaders across the business.
 This is a hybrid (4 days in office, 1 day work from home on Fridays) role in Brisbane, CA. To get the best candidate experience, please consider applying for a maximum of 3 applications within 12 months to ensure you are not duplicating efforts. Applicants must be authorized to work for any employer in the U.S. We are unable to sponsor or assume sponsorship responsibilities for employment visas at this time.
-Videographer and Content Producer
-Marketing / Content & Learning
 Account Executive, French
 Sales / Direct Sales
 Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations. Apply now!
-GTM Account Executive, North America
-Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
 Account Executive
+Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
+GTM Account Executive, North America
 Senior Accountant
 Administration / Finance
-Customer Care Associate (Indirect)
-Sales / Direct Customer Success
-Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
-Partner Account Executive, French
+Partner Account Executive, Dutch
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
 Customer Success Manager, Direct
-Partner Account Executive, Dutch
+Sales / Direct Customer Success
+Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
+Partner Account Executive, French
+Customer Care Associate (Indirect)
 Customer Success Manager, Indirect
 Sales / Indirect Customer Success
+Channel Account Manager
+Sales / Indirect Sales
+Collaborate with Odoo partners to sell and implement our software, pursue leads, and close deals. You'll become a multi-industry business management expert!
 Job Events
 Discover and discuss the open positions at Odoo.
 Next events
