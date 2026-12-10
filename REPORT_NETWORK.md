@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Thu Dec 10, 2:57 PM CST from 15,823 company job boards and other sources.
+**44 jobs**, newest first. Updated Thu Dec 10, 3:13 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 975 matching jobs that job sites and feeds listed this week, 287 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10) · [Thu 3 (1)](#thursday-dec-3-1)
 
@@ -175,10 +173,10 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Systems Engineer, Networking & Automation](https://paradromicsinc.applytojob.com/apply/4U7BgrjsOC/Systems-Engineer-Networking-Automation) | Paradromics, Inc. | Austin, TX | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 10:58 AM (seen) | [Network Engineer 1](https://unisityllc.catsone.com/careers/118468-General/jobs/16879062-Network-Engineer-1/) | Unisityllc |  | 55 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | 10:29 AM | [Telecommunications Network Engineer – Basic](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563649) | B0291521 07E0 416D A243 75569… | USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; needs: security clearance |
-| 9:55 AM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16879030-Network-Engineer-2/) | Unisityllc |  | 25 | rules: 5+ yrs exp; needs: security clearance |
 | 9:55 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 9:55 AM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16879030-Network-Engineer-2/) | Unisityllc |  | 25 | rules: 5+ yrs exp; needs: security clearance |
 | 9:01 AM | [Senior Advanced IT Network Site Reliability Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5291413007) | M9Solutions | Remote - No clearance required (remote) | 27 | rules: 6+ yrs exp; senior title; network work in the text; needs: U.S… |
-| 11:00 PM | [Network Specialist](https://careers-gotyto.icims.com/jobs/2494/network-specialist/job) | TALON | WY, United States +7 more | 45 | rules: 8+ yrs exp; needs: Secret Clearance |
+| 11:00 PM | [Network Specialist](https://careers-gotyto.icims.com/jobs/2494/network-specialist/job) | TALON | WY, United States +2 more | 45 | rules: 8+ yrs exp; needs: Secret Clearance |
 | 11:00 PM | [Network Engineer II](https://careers-scires.icims.com/jobs/12594/network-engineer-ii/job) | Scientific Research Corporati… | Huntsville, AL, United States | 40 | rules: 8+ yrs exp; needs: security clearance |
 | 11:00 PM | [Network Systems Administration Associate](https://jobs-bylight.icims.com/jobs/12569/network-systems-administration-associate/job) | By Light Professional IT Serv… | Fort Meade, MD, United States | 55 | rules: entry-level title; 3+ yrs exp; network work in the text; needs… |
 | 5:56 PM | [Network Engineer](https://jobs.ashbyhq.com/Elveo/3a3d773e-b5d5-46ee-8fc6-712666806c1f) | Elveo | Hybrid; Chantilly, VA; Lynk US Headquar… (hybrid) | 50 | rules: 5+ yrs exp; needs: ITAR |
