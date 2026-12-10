@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**75 jobs**, newest first. Updated Thu Dec 10, 7:26 AM CST from 15,823 company job boards.
+**75 jobs**, newest first. Updated Thu Dec 10, 7:42 AM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 56 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 6,337 matching jobs that job sites and feeds listed this week, 3,292 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (14)](#monday-dec-7-14) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8) · [Thu 3 (11)](#thursday-dec-3-11)
 
@@ -125,7 +123,7 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 10:43 AM | [Software Engineer - Mercado Pago](https://mercadolibre.eightfold.ai/careers/job/45892130) | Mercadolibre | CABA, CABA, AR (onsite) | 55 | requires Java |
 | 10:40 AM | [Software Engineer III](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5316099007) | Tracelinkinc | US - MA - Wilmington | 45 | 3+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
 <details><summary>Show</summary>
 
@@ -221,7 +219,6 @@ Jump to: [Thu 10 (3)](#thursday-dec-10-3) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | 12:22 PM | [Senior Software Engineer (GCP)](https://job-boards.greenhouse.io/rise8/jobs/5316189007) | Rise8 | Remote (remote) | 22 | rules: 6+ yrs exp; senior title; location unclear; requires Java; nee… |
 | date only | [Full Stack Developer](https://citi.eightfold.ai/careers/job/859039177987) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; requires Java; asks for 6+ years of experience |
 | 10:05 AM | [Senior Software Engineer](https://careers.empowerpharmacy.com/jobs/?gh_jid=4531679009) | Empowerpharmacy | US Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 7:28 AM | [Senior Software Engineer - Middle Office Technology](https://job-boards.greenhouse.io/worldquant/jobs/4733021006) | WorldQuant | Chicago OR New York OR Old Greenwich | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 11:00 PM | [Software Engineer](https://careers-softtechconsulting.icims.com/jobs/3461/software-engineer/job) | Soft Tech Consulting | Suitland, MD, United States | 25 | rules: 6+ yrs exp; staffing/consulting firm: verify it's real; requir… |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
 
