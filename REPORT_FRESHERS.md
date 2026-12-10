@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**382 jobs**, newest first. Updated Thu Dec 10, 12:07 AM CST from 15,868 company job boards and other sources.
+**381 jobs**, newest first. Updated Thu Dec 10, 12:51 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 263 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (80)](#monday-dec-7-80) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (75)](#thursday-dec-3-75)
+Coverage check: of 3,669 matching jobs that job sites and feeds listed this week, 1,313 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (1)
+Jump to: [Thu 10 (2)](#thursday-dec-10-2) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (66)](#tuesday-dec-8-66) · [Mon 7 (79)](#monday-dec-7-79) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (74)](#thursday-dec-3-74)
+
+## Thursday, Dec 10 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Test Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=54e1b7f0-547d-444b-870d-ceed2867231e&ccId=19000101_000001&jobId=9201659442296_3&lang=en_US) | 54E1B7F0 547D 444B 870D Ceed2… | Austin, TX | 75 | entry level (from the text) |
+| 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 
 ## Wednesday, Dec 9 (72)
 
@@ -162,7 +165,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US +1 more | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (80)
+## Monday, Dec 7 (79)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -174,7 +177,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 11:00 PM | [HelpDesk Support Tech, Information Services](https://careers-heywood.icims.com/jobs/4336/helpdesk-support-tech%2c-information-services/job) | Heywood Hospital | Gardner, MA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 8:24 PM | [ISG Software Engineer 1](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) | Dell Technologies | Hopkinton, MA, United States (onsite) | 80 | entry-level title |
 | 8:06 PM | [IT Helpdesk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716001) | COGENT BANK | Lake Mary, FL, United States | 75 | 1+ yrs exp |
-| 6:31 PM | [Associate Application Security Engineer - Mid-Atlantic region (Remote…](https://boards.greenhouse.io/guidepointsecurity/jobs/6282580004?gh_jid=6282580004) | GuidePoint Security | Remote (remote) | 67 | entry-level title; location unclear |
 | 5:57 PM | [Game Developer](https://jobs.ashbyhq.com/machinacognita/731cc93c-855f-4063-8aaa-ac25d3a0d12d) | Machina Cognita Technologies | Carlsbad (onsite) | 80 | 1+ yrs exp |
 | 5:44 PM | [Associate Software Engineer](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) | Dhigroupinc | Denver, CO; Des Moines, IA; Field | 75 | entry-level title |
 | 5:29 PM | [Administrative Support Team Associate, Culver City Center - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830275) | Macy's | Culver City, CA, United States | 85 | entry-level title; 1+ yrs exp |
@@ -350,7 +352,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 3:25 AM | [Rotational Analyst, 2027 Leadership Development Program](https://jobs.lever.co/ion/0c3afe1b-2d76-40d3-bb66-3269dee1cecd) | ION Group | New York or Chicago (onsite) | 80 | entry-level title |
 | 1:17 AM | [Data Entry Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710282) | Cocoon House | Everett, WA, United States | 68 | entry-level title |
 
-## Thursday, Dec 3 (75)
+## Thursday, Dec 3 (74)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -428,14 +430,14 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 4:00 AM | [Strategic Business Analyst (HCM)](https://jobs.dayforcehcm.com/en-US/wenco/CANDIDATEPORTAL/jobs/3093) | Wenco | Richmond, BC, CA | 85 | 0-2 yrs exp; entry level (from the text) |
 | 2:00 AM | [Quality Assurance - Associate QA Engineer](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/42444) | Chromalloy | San Diego, CA, US | 85 | entry-level title; 0-2 yrs exp |
 | 1:21 AM | [Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f7c21a8-5f60-4ebd-adb3-783060e195ad&ccId=19000101_000001&jobId=9203217888906_14&lang=en_US) | 0F7C21A8 5F60 4Ebd Adb3 78306… | Post Falls, ID | 80 | 1+ yrs exp; E-Verify |
-| 12:13 AM | [Customer Data Analyst](https://jobs.ashbyhq.com/PAR%20Technology/a3805a12-50f5-464f-b036-0ab4d34d81fd) | PAR Tech | Remote - Illinois; Remote - Colorado; R… (remote) | 72 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1625)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1621)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031747EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 7+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:51 PM (seen) | [CNO Software Reverse Engineer C Assembly Debugging](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16880179-CNO--Software-Reverse-Engineer--C-Assembly-Debugging/) | Erias |  | 25 | rules: 10+ yrs exp; location unclear; needs: security clearance |
 | 10:51 PM | [Security Operations Engineer](https://job-boards.greenhouse.io/vardaspace/jobs/8229084003) | Varda Space | El Segundo, California, United States | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
@@ -835,6 +837,5 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (72)](#wednesday-dec-9-72) �
 | 2:34 PM | [Mid-level Full stack Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720092) | B0291521 07E0 416D A243 75569… | USA (remote) | 47 | rules: 5+ yrs exp; E-Verify; needs: Security Clearance |
 | 2:30 PM | [TCL Quality Assurance Specialist (Remote NC)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=11234a05-dd20-44aa-9b1f-ca7bb9f6eba3&ccId=19000101_000001&jobId=9201266239151_134&lang=en_US) | 11234A05 Dd20 44Aa 9B1F Ca7Bb… | Remote, NC | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:20 PM (seen) | [Salesforce Developer](https://tpl.catsone.com/careers/13305-General/jobs/16879856-Salesforce-Developer/) | Tpl |  | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 2:18 PM | [IT Analyst](https://job-boards.greenhouse.io/octus/jobs/5318575007) | Octus | New York, New York, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
