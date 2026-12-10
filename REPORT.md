@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Thu Dec 10, 2:21 PM CST from 15,868 company job boards and other sources.
+**195 jobs**, newest first. Updated Thu Dec 10, 2:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (13)](#thursday-dec-3-13)
+Coverage check: of 4,675 matching jobs that job sites and feeds listed this week, 2,295 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (14)](#thursday-dec-3-14)
 
 ## Thursday, Dec 10 (12)
 
@@ -224,7 +226,7 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | 3:07 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | 3+ yrs exp |
 | 12:35 AM | [Software Engineer II, Data Infrastructure - AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305858) | Uber | Sunnyvale, CA, United States | 55 |  |
 
-## Thursday, Dec 3 (13)
+## Thursday, Dec 3 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -238,6 +240,7 @@ Jump to: [Thu 10 (12)](#thursday-dec-10-12) · [Wed 9 (48)](#wednesday-dec-9-48)
 | 6:05 PM | [Cloud Engineer I](https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460) | Trace3 | Denver, CO | 85 | entry-level title; 1+ yrs exp |
 | 5:34 PM | [Senior Agent Platform Engineer - Apple Ads](https://jobs.apple.com/en-us/details/200697480/senior-agent-platform-engineer-apple-ads) | Apple | United States of America | 55 | senior title, years not stated |
 | 5:01 PM | [Senior Software Engineer II - Data Infrastructure, Data Governance an…](https://instacart.careers/job/?gh_jid=8444149) | Instacart | United States - Remote (remote) | 52 | 4+ yrs exp; senior title |
+| 4:40 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/Slide/d0dd3236-0ebb-43ec-b383-c6ffecfbfc6e) | Slide | Remote - US (remote) | 57 | 3+ yrs exp |
 | 4:17 PM | [Senior Epic Platform Operations (Senior Product Services & Management…](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/188707) | Northwell Health | Lake Success, Nassau, United States | 60 | 3+ yrs exp; senior title |
 | 3:51 PM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000165133249-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 53 | 4+ yrs exp |
 | 3:05 PM | [Software Engineer - DevOps Cloud](https://mercadolibre.eightfold.ai/careers/job/45896983) | Mercadolibre | CABA, CABA, AR (onsite) | 70 |  |
