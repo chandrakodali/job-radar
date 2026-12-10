@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Thu Dec 10, 12:19 PM CST from 15,868 company job boards and other sources.
+**9 jobs**, newest first. Updated Thu Dec 10, 2:00 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,919 matching jobs that job sites and feeds listed this week, 711 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2) · [Thu 3 (1)](#thursday-dec-3-1)
 
@@ -45,12 +47,14 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 |---|---|---|---|---:|---|
 | 3:19 PM | [SCADA Technician](https://jobs.workable.com/view/qpfXgUyVz2utJfBUJBUNiE/remote-scada-technician-in-united-states-at-terabase-energy) | Terabase Energy | Remote, US (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:00 PM (seen) | [EngineerCyber and Industrial Control System Administrator](https://chenegamios.catsone.com/careers/102818-Chronos-Operations/jobs/16880628-EngineerCyber-and-Industrial-Control-System-Administrator/) | Chenegamios |  | 35 | rules: 5+ yrs exp; E-Verify; needs: Secret Clearance |
+| 12:57 PM | [Systems Administrator](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b) | Hadrian | Los Angeles, CA (onsite) | 35 | rules: 5+ yrs exp; OT network work in the text; needs: must be a U.S.… |
 | 7:59 AM | [Electrical Controls & SCADA Engineer](https://cbhm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2439) | Cbhm Fa Us2 Oraclecloud Com | ORANGEBURG, SC, United States (hybrid) | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:12 AM | [Industrial Security Specialist PROF- Kwajalein Atoll - 3901](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=24e7d80d-26d8-4462-8cde-9f67f19162b6&ccId=2745295041_4470&jobId=9201928189928_2&lang=en_US) | 24E7D80D 26D8 4462 8Cde 9F67F… | Huntsville, AL; Huntsville, AL | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | 5:34 PM | [IT/OT Specialist](https://jobs.gem.com/butcher-power-products/am9icG9zdDrMIpUR13ARh1mMkEVl8GBB) | Butcher Power Products | 410 West Rd, Houston Texas 77038 (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -66,6 +70,5 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 | 11:32 AM | [Sr. OT Security Engineer](https://cbdt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/43311) | Cbdt Fa Us2 Oraclecloud Com | Columbus, OH, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [SCADA Patch Validation Lab Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125186EXTERNALENGLOBAL) | Quest Global | Schenectady, New York, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:34 AM | [Digital Power Controls Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4628499) | 4D265716 84A9 4C4E 85D8 1382F… | USA | 30 | rules: 10+ yrs exp; OT network work in the text; asks for 10+ years o… |
-| 9:56 AM | [Senior Engineer, Operational Technology](https://eaton.eightfold.ai/careers/job/687240154930) | Eaton | Charlotte, NC, US; Beachwood, OH, US; J… (onsite) | 50 | rules: 5+ yrs exp; senior title; needs: must be a U.S. person |
 
 </details>
