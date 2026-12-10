@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**215 jobs**, newest first. Updated Thu Dec 10, 1:37 AM CST from 15,823 company job boards and other sources.
+**215 jobs**, newest first. Updated Thu Dec 10, 1:52 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 101 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,379 matching jobs that job sites and feeds listed this week, 2,107 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) · [Tue 8 (47)](#tuesday-dec-8-47) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (43)](#thursday-dec-3-43)
 
@@ -265,7 +263,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 2:20 AM | [SRE](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
 | 2:20 AM | [DevOps Engineer](https://news.ycombinator.com/item?id=50742494) | LINKIT | Utrecht, Hybrid (NL) | 60 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (393)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (392)
 
 <details><summary>Show</summary>
 
@@ -644,7 +642,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (48)](#wednesday-dec-9-48) �
 | 8:15 AM | [Sr. Microsoft O365 Cloud Engineer](https://jobs.lever.co/jobgether/5f670432-2e5f-492b-8cd3-a7ee64ab256b) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 8:12 AM | [Senior Cloud Automation Engineer](https://jobs.lever.co/jobgether/1f2a7b4c-2850-4827-a934-22edec78207d) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:58 AM | [Senior Infrastructure Engineer](https://job-boards.greenhouse.io/nimblerobotics/jobs/4531880009) | Nimble Robotics | San Francisco, CA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 1:25 AM | [Network Engineer](https://jobs.lever.co/jobgether/9f631ea1-3747-4762-84f6-b246a14d41c9) | Jobgether | US (remote) | 27 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/13621) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
 | 11:00 PM | [Palo Alto Network Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/16897) | Kgs | Arlington, VA, US; Washington, DC, US | 45 | rules: 3+ yrs exp; needs: requires U.S. citizenship |
 | 11:00 PM | [Linux System Administrator III](https://careers-simventions.icims.com/jobs/1739/linux-system-administrator-iii/job) | SimVentions | Patuxent River, MD, United States | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret Clearance |
