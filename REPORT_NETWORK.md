@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Fri Dec 11, 11:01 AM CST from 15,823 company job boards and other sources.
+**50 jobs**, newest first. Updated Fri Dec 11, 11:17 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 910 matching jobs that job sites and feeds listed this week, 296 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (8)](#friday-dec-4-8)
 
@@ -95,7 +93,7 @@ Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 1:06 PM | [Sr. Network Services Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200697255/sr-network-services-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 | 12:48 PM | [Network Engineer (AI & Infrastructure Automation)](https://jobs.workable.com/view/kQvbM3MKeVrYcsNV9Z6eEZ/hybrid-network-engineer-(ai-%26-infrastructure-automation)-in-sandy-at-simple-staffing) | Simple Staffing | Sandy, Utah (hybrid) | 65 | staffing/consulting firm: verify it's real |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
 
 <details><summary>Show</summary>
 
@@ -185,8 +183,6 @@ Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 4:01 PM | [Senior Network Engineer](https://jobs.ashbyhq.com/Crusoe/5d36a560-f2b1-4588-93d9-fa365794ab07) | Crusoe | Dallas, TX - US (onsite) | 60 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 1:27 PM | [Senior Unified Communications Engineer](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017256136-senior-unified-communications-engineer) | StanfordMedicineChildrensHeal… | PALO ALTO, CA, United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 1:10 PM | [Senior IT Systems Engineer](https://jobs.ashbyhq.com/david-ai/54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623) | David Ai | San Francisco (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
-| 11:07 AM | [Cloud Infrastructure Engineer II (Azure)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165297526-cloud-infrastructure-engineer-ii-azure-) | The Wonderful Company | Los Angeles, CA, United States | 25 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
-| date only | [Network Engineer, Level 3](https://independentsoftware.applytojob.com/apply/UIJutbj5Po/Network-Engineer-Level-3) | Independent Software | Annapolis Junction, MD | 45 | rules: 12+ yrs exp; senior title; needs: active TS |
 | date only | [Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10621416/network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Culpeper, Virginia, USA | 70 | rules: entry-level title; 3+ yrs exp; needs: Security Clearance |
 | date only | [Systems Engineer, Networking & Automation](https://paradromicsinc.applytojob.com/apply/4U7BgrjsOC/Systems-Engineer-Networking-Automation) | Paradromics, Inc. | Austin, TX | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 11:00 PM | [Network Engineer II](https://careers-scires.icims.com/jobs/12594/network-engineer-ii/job) | Scientific Research Corporati… | Huntsville, AL, United States | 40 | rules: 8+ yrs exp; needs: security clearance |
