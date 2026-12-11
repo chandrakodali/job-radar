@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**8 jobs**, newest first. Updated Fri Dec 11, 10:45 AM CST from 15,868 company job boards and other sources.
+**8 jobs**, newest first. Updated Fri Dec 11, 12:29 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,895 matching jobs that job sites and feeds listed this week, 758 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (2)](#friday-dec-4-2)
 
@@ -39,12 +41,13 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 | 2:55 PM | [Senior Security Engineer, OT Security Operations](https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006) | CoreWeave | Sunnyvale, CA | 70 | 3+ yrs exp; senior title; priority company |
 | 2:09 PM | [Senior Security Engineer](https://microsoft.eightfold.ai/careers/job/1970393557075199) | Microsoft | US (onsite) | 50 | 4+ yrs exp; senior title; OT network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (15)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Industrial Connectivity & SCADA Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125457EXTERNALENGLOBAL) | Quest Global | Columbus, Georgia, United States | 45 | rules: 5+ yrs exp; needs: U.S. citizenship is required |
 | 5:00 PM | [Senior Information Security Engineer](https://jobs.dayforcehcm.com/en-US/delrin/CANDIDATEPORTAL/jobs/535) | Delrin | US | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 | 2:00 PM (seen) | [EngineerCyber and Industrial Control System Administrator](https://chenegamios.catsone.com/careers/102818-Chronos-Operations/jobs/16880628-EngineerCyber-and-Industrial-Control-System-Administrator/) | Chenegamios |  | 35 | rules: 5+ yrs exp; E-Verify; needs: Secret Clearance |
 | 12:57 PM | [Systems Administrator](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b) | Hadrian | Los Angeles, CA (onsite) | 35 | rules: 5+ yrs exp; OT network work in the text; needs: must be a U.S.… |
@@ -55,11 +58,9 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 | date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075741606) | Ngc | Iuka, MS, US (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret clearance |
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
 | 7:53 AM | [Sr. Industrial Security Specialist](https://www.esri.com/careers/5317007007?gh_jid=5317007007) | Esri | Vienna, Virginia, United States | 45 | rules: 5+ yrs exp; senior title; needs: Security clearance |
-| 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; needs: Security Clear… |
 | 2:55 PM | [Senior Security Engineer, OT Incident Response](https://coreweave.com/careers/job?4734100006&board=coreweave&gh_jid=4734100006) | CoreWeave | Livingston, NJ / New York, NY / Sunnyva… | 55 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 1:18 PM | [Industrial Security Specialist](https://boards.greenhouse.io/morsecorp/jobs/8225759003?gh_jid=8225759003) | MORSE Corp | Cambridge, MA | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | 12:57 PM | [Manufacturing Security Specialist](https://ford.eightfold.ai/careers/job/563568454226897) | Ford | Dearborn, MI, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:57 PM | [Manufacturing Security Specialist](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74464) | Ford Motor Company | Dearborn, MI, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:32 AM | [Sr. OT Security Engineer](https://cbdt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/43311) | Cbdt Fa Us2 Oraclecloud Com | Columbus, OH, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
