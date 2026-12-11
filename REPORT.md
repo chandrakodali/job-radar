@@ -1,17 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Fri Dec 11, 9:23 AM CST from 15,868 company job boards and other sources.
+**194 jobs**, newest first. Updated Fri Dec 11, 9:37 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (28)](#friday-dec-4-28)
+Coverage check: of 4,673 matching jobs that job sites and feeds listed this week, 2,420 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 11 (6)
+Jump to: [Fri 11 (9)](#friday-dec-11-9) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (28)](#friday-dec-4-28)
+
+## Friday, Dec 11 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:36 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728072) | Entech Computer Services LLC | Bradenton, FL, United States | 55 | E-Verify |
+| 9:20 AM | [Windows Server Engineer - Infrastructure](https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005) | Chicago Trading Company | Chicago, Illinois, United States | 60 | 3+ yrs exp |
+| 9:09 AM | [Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/voleon/7349c67c-ddff-48a3-8731-07c158ae331d) | The Voleon Group | Remote, United States; New York City, N… (remote) | 57 | 3+ yrs exp |
 | 8:33 AM | [Systems & Network Administrator](https://jobs.ashbyhq.com/samet-corporation/adb3bfb8-95c1-4476-b432-71e19bb49ab4) | Samet Corporation | Samet Greensboro (onsite) | 55 | 3+ yrs exp; E-Verify |
 | 7:30 AM | [Platform Engineer - AI Driven Engineering](https://jobs.smartrecruiters.com/WellmarkInc/744000166655819-platform-engineer-ai-driven-engineering-) | Wellmark | Des Moines, IA, United States (hybrid) | 70 |  |
 | 6:52 AM | [Platform Operations Engineer - Remote US](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4732) | Akamai Technologies | United States (remote) | 72 | 2+ yrs exp |
@@ -239,7 +244,7 @@ Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) ·
 | date only | [Product Cybersecurity Engineer- Test, Release & Platform](https://apply.workable.com/toyota-tsusho-systems/j/28D3C8BD87/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
 | 9:54 AM | [Cloud Engineer - FedRAMP](https://jobs.ashbyhq.com/delinea/cf8b8ec6-7cf5-4d7b-8a1f-fe7b5b17be74) | Delinea | U.S. Remote (remote) | 57 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (384)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (387)
 
 <details><summary>Show</summary>
 
@@ -249,10 +254,13 @@ Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) ·
 | date only | [Senior Systems Administrator](https://apply.workable.com/thrive-7/j/88FA5C7D75/) | Thrive 7 | Foxborough, Massachusetts, United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Systems Administrator 3rd Shift](https://apply.workable.com/ignite-33/j/FF77354F8F/) | Ignite 33 | Memphis, Tennessee, United States | 45 | rules: 3+ yrs exp; needs: U.S. Citizenship Required |
 | date only | [DevOps Engineer](https://apply.workable.com/callminer/j/069701AAD8/) | Callminer | Waltham, Massachusetts, United States +… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Infrastructure Project Engineer](https://qualcomm.eightfold.ai/careers/job/446722546379) | Qualcomm | San Diego, CA, US (onsite) | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 9:36 AM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/Miratech1/744000166687917-site-reliability-engineer) | Miratech1 | United States, US, United States +1 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 9:14 AM | [Senior AI Network Systems Engineer](https://microsoft.eightfold.ai/careers/job/1970393556938118) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 9:09 AM | [Senior Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/voleon/06b71069-99ef-44d4-a890-b47584f35c0d) | The Voleon Group | Remote, United States; New York City, N… (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:29 AM | [Senior Space Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8232501003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 8:06 AM | [Senior Network Administrator (5908)](https://www.smxtech.com/careers/?gh_jid=8231983003) | Smxtech | Patuxent River, MD | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: T… |
 | 7:55 AM | [Sr. Data Platform Engineer](https://job-boards.greenhouse.io/bandwidth/jobs/8448132) | Bandwidth | Raleigh, NC | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 6:03 AM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/Miratech1/744000166640120-site-reliability-engineer) | Miratech1 | Canada, USA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:40 AM | [Site Reliability Engineering](https://jobs.smartrecruiters.com/Miratech1/744000166635706-site-reliability-engineering-) | Miratech1 | Canada, USA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:38 AM | [DevSecOps / Python Engineer](https://jobs.lever.co/jobgether/a06ae630-c974-41d2-ac96-ffed0c15f002) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust clearance |
 | 11:00 PM | [Senior Research Network Engineer](https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
