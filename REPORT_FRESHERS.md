@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**347 jobs**, newest first. Updated Fri Dec 11, 6:39 AM CST from 15,868 company job boards and other sources.
+**346 jobs**, newest first. Updated Fri Dec 11, 7:23 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 281 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (54)](#friday-dec-4-54)
+Coverage check: of 3,418 matching jobs that job sites and feeds listed this week, 1,170 (34%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (52)](#friday-dec-4-52)
 
 ## Friday, Dec 11 (5)
 
@@ -18,11 +20,12 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (50)](#thursday-dec-10-50) ·
 | 3:26 AM | [Administrative Support Team Associate, Galleria at Houston - Flex](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830825) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 
-## Thursday, Dec 10 (50)
+## Thursday, Dec 10 (51)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:58 PM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39884EXTERNALENUS) | Molson Coors Beverage Company | Plano, US-TX, United States | 75 | entry-level title |
+| 11:00 PM | [Application Analyst I](https://careers-cooperhealth.icims.com/jobs/90725/application-analyst-i/job) | Cooper University Health Care | Camden, NJ, United States | 90 | entry-level title; 0-2 yrs exp; likely H-1B cap-exempt (verify) |
 | 10:16 PM | [IT Support Desk Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4727214) | HEARTLAND BUSINESS SYSTEMS LLC | Madison, WI, United States (remote) | 77 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 | 10:06 PM | [Data Entry Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=9203222472153_178&lang=en_US) | 553B3B64 Bbe3 4Ed0 B7C0 Bdb1B… | Poulsbo, WA | 70 | entry-level title; no future H-1B sponsorship |
 | 7:54 PM | [Application Support Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720093) | First Rate Inc | Berwyn, PA, United States | 75 | 1+ yrs exp |
@@ -336,7 +339,7 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (50)](#thursday-dec-10-50) ·
 | 3:26 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829787) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:58 AM | [Help Desk Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79925424-92fe-42ae-ac9d-6c055f0a8336&ccId=19000101_000001&jobId=9201317967062_9&lang=en_US) | 79925424 92Fe 42Ae Ac9D 6C055… | Charlotte, NC | 70 | entry level (from the text); no future H-1B sponsorship |
 
-## Friday, Dec 4 (54)
+## Friday, Dec 4 (52)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -392,10 +395,8 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (50)](#thursday-dec-10-50) ·
 | 8:45 AM | [Business Developer](https://job-boards.eu.greenhouse.io/ebury/jobs/5059178101) | Ebury | Málaga | 70 | entry level (from the text); location unclear |
 | 8:10 AM | [Quality Assurance Specialist](https://jobs.smartrecruiters.com/LGCGroup/744000165248250-quality-assurance-specialist) | LGCGroup | Middleton, WI, United States | 85 | 1+ yrs exp; entry level (from the text); repost |
 | 8:07 AM | [Junior CNC Programmer](https://jobs.smartrecruiters.com/SmithsGroup2/744000165247721-junior-cnc-programmer) | Smiths Detection Group | Elmwood Park, NJ, United States | 85 | entry-level title; 1+ yrs exp |
-| 6:58 AM | [Rehab Tech/Admin Specialist - Lakeview Part time 32 hrs week](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165234514-rehab-tech-admin-specialist-lakeview-part-time-32-hrs-week) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
-| 6:44 AM | [Rotational Analyst, 2027 Leadership Development Program, Chicago](https://jobs.lever.co/ion/ab52a1a4-0523-43fc-8b56-d4bad6a83ea8) | ION Group | Chicago (onsite) | 80 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1564)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1562)
 
 <details><summary>Show</summary>
 
@@ -408,6 +409,9 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (50)](#thursday-dec-10-50) ·
 | date only | [Cybersecurity Engineer, AI Expert](https://apply.workable.com/weekday-1/j/77774D6A1A/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Development Engineer, Data Center Life Cycle (DCLC)](https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc) | Amazon Data Services, Inc. | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Automation Engineer](https://micron.eightfold.ai/careers/job/46037245) | Micron | GJ,IN (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 7:21 AM | [Salesforce Business Analyst](https://job-boards.greenhouse.io/formativgroup/jobs/4546998009) | Formativgroup | Remote/United States - Full-Time (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
+| 7:00 AM | [Business Analyst](https://boards.greenhouse.io/accenturefederalservices/jobs/4735729006?gh_jid=4735729006) | Accenture | Springfield, VA | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
+| 6:52 AM | [Platform Operations Engineer - Remote US](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4732) | Akamai Technologies | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:03 AM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/Miratech1/744000166640120-site-reliability-engineer) | Miratech1 | Canada, USA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:42 AM | [Data Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389931-data-analyst) | Cityofnewyork | East Elmhurst, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:41 AM | [Financial Database Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017389856-financial-database-developer) | Cityofnewyork | Queens, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -798,8 +802,5 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (50)](#thursday-dec-10-50) ·
 | 12:27 PM | [AI Evaluation and Data Quality Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73969) | Ford Motor Company | Redford, MI, United States (hybrid) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 12:22 PM | [Quality Assurance Coordinator](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/432817) | Ekcm Fa Us6 Oraclecloud Com | Indianapolis, IN, United States (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:20 PM | [Founding Data & Analytics Engineer](https://jobs.ashbyhq.com/aboon/38d9a85f-fdac-4991-8797-086f58701e1c) | Aboon | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:20 PM (seen) | [Community Support Specialist - Youth](https://compasshealthnetwork.pinpointhq.com/en/postings/7d3f377a-fa57-4107-86da-1c75f4adc89b) | Compasshealthnetwork | Salem +6 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 12:18 PM | [Systems Engineer P2](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12136) | Ebfr Fa Us2 Oraclecloud Com | Houston, TX, United States; Clear Lake … | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| 12:17 PM | [SAP S/4 HANA QM/PM/PP IT Consultant](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000166292519-sap-s-4-hana-qm-pm-pp-it-consultant) | ContinentalGroupSectorContiTe… | Fairlawn, Ohio, United States (hybrid) | 45 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 
 </details>
