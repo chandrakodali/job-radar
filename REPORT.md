@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Thu Dec 10, 8:37 PM CST from 15,823 company job boards and other sources.
+**194 jobs**, newest first. Updated Thu Dec 10, 8:53 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,399 matching jobs that job sites and feeds listed this week, 2,244 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (24)](#thursday-dec-10-24) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (2)](#thursday-dec-3-2)
 
@@ -244,7 +242,7 @@ Jump to: [Thu 10 (24)](#thursday-dec-10-24) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 11:00 PM | [Intermediate Azure Software Developer](https://careers-quest.icims.com/jobs/13731/intermediate-azure-software-developer/job) | Quest Software | Remote, NS, Canada; Nationwide, Canada | 60 | 3+ yrs exp; repost |
 | 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57927) | Corpay | Beaverton, OR, US | 60 | 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (384)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (383)
 
 <details><summary>Show</summary>
 
@@ -624,7 +622,6 @@ Jump to: [Thu 10 (24)](#thursday-dec-10-24) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 4:10 PM | [DevOps Engineer (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647858) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:08 PM | [Senior Azure Application Developer (Cloud-Native) - Hybrid](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647733) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 2:25 PM | [Cloud Engineer (IMDS / MSM)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623747) | Citizant Inc | Montgomery, AL, United States | 33 | rules: 7+ yrs exp; needs: security clearance |
-| date only | [Senior Cloud Software Engineer, DGXC Data Services](https://nvidia.eightfold.ai/careers/job/893391032332) | Nvidia | Santa Clara, CA, US; US (remote) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Mainframe Site Reliability Engineer / Observability SME](https://apply.workable.com/wavestrong/j/6E11E16B19/) | Wavestrong | Johnston, Rhode Island, United States | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:11 PM | [PAMS Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624149) | Citizant Inc | Montgomery, AL, United States | 33 | rules: 7+ yrs exp; needs: security clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 15 | rules: 5+ yrs exp; asks for 5+ years of experience |
