@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**192 jobs**, newest first. Updated Fri Dec 11, 1:37 PM CST from 15,823 company job boards and other sources.
+**192 jobs**, newest first. Updated Fri Dec 11, 1:54 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 77 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,781 matching jobs that job sites and feeds listed this week, 2,489 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (13)](#friday-dec-4-13)
 
@@ -242,7 +240,7 @@ Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (27)](#thursday-dec-10-27) 
 | 2:53 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/ThinkingMachines/998becdd-611f-44e5-a36d-bbfc13328ed9) | ThinkingMachines | San Francisco; New York (onsite) | 70 |  |
 | 2:24 PM | [Senior AI Platform Engineer](https://jobs.ashbyhq.com/maintainx/73ac20a1-a834-4988-b4e8-6f02b854d0ce) | Maintainx | San Francisco; United States (hybrid) | 60 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (367)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (365)
 
 <details><summary>Show</summary>
 
@@ -591,8 +589,6 @@ Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (27)](#thursday-dec-10-27) 
 | 2:48 PM | [Cloud Security Analyst (USA Based)](https://jobs.smartrecruiters.com/CanadianBankNoteCompany/744000165326706-cloud-security-analyst-usa-based-) | Canadian Bank Note | Danville, VA, United States (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 2:07 PM (seen) | [System Administrator](https://careers.bitwise.tech/careers/101033-General/jobs/16879172-System-Administrator/) | Bitwise |  | 10 | rules: 9+ yrs exp; location unclear; needs: SCI clearance |
 | 1:47 PM | [PeopleSoft Systems Administrator](https://jobs.smartrecruiters.com/SOSi1/3743990017256766-peoplesoft-systems-administrator) | SOSi | Charleston, SC, United States | 30 | rules: 8+ yrs exp; needs: Secret clearance |
-| 1:10 PM | [Senior IT Systems Engineer](https://jobs.ashbyhq.com/david-ai/54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623) | David Ai | San Francisco (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Reliability Engineer](https://jobs.exxonmobil.com/ExxonMobil/job/Port-Allen-Reliability-Engineer-LA-70767/1456063100/) | ExxonMobil | Port Allen, LA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10621416/network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Culpeper, Virginia, USA | 70 | rules: entry-level title; 3+ yrs exp; needs: Security Clearance |
 | date only | [Information Security Engineer – Global Security Infrastructure](https://micron.eightfold.ai/careers/job/45345111) | Micron | Boise, ID, US (onsite) | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Amazon Dedicated Cloud Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10621544/amazon-dedicated-cloud-engineer-adc2s) | Amazon Development Center U.S… | Arlington, Virginia, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
