@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**197 jobs**, newest first. Updated Fri Dec 11, 4:07 PM CST from 15,823 company job boards and other sources.
+**197 jobs**, newest first. Updated Fri Dec 11, 4:23 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-82 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,816 matching jobs that job sites and feeds listed this week, 2,516 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+81 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Fri 11 (34)](#friday-dec-11-34) · [Thu 10 (28)](#thursday-dec-10-28) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (8)](#friday-dec-4-8)
 
@@ -18,7 +16,7 @@ Jump to: [Fri 11 (34)](#friday-dec-11-34) · [Thu 10 (28)](#thursday-dec-10-28) 
 | 3:29 PM | [Security Engineer, Infrastructure](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) | Coinbase | Remote - USA (remote) | 77 | 2+ yrs exp; E-Verify |
 | 3:26 PM | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049) | DigitalOcean | Seattle +4 more | 95 | entry-level title; 0-2 yrs exp; priority company |
 | 3:18 PM | [Infrastructure Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121048) | Howmet Aerospace | Wichita Falls, TX, United States (onsite) | 70 |  |
-| 3:13 PM | [Software Engineer III - Python & Java, AWS, Terraform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709) | JP Morgan Chase | Chicago, IL, United States +1 more | 60 | 3+ yrs exp; senior title |
+| 3:13 PM | [Software Engineer III - Python & Java, AWS, Terraform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 | 2:18 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/ed988f79-8f3f-494b-88d5-b493d3f418a3) | Bland AI | San Francisco | 75 | 1+ yrs exp; repost |
 | 1:56 PM | [Software Engineer: DevOps/Automation Engineer](https://jobs.apple.com/en-us/details/200698779/software-engineer-devops-automation-engineer) | Apple | United States of America | 65 |  |
 | 1:02 PM | [Platform Engineer](https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435) | Ello | San Francisco, CA | 75 | 2+ yrs exp |
