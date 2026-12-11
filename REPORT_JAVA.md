@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**79 jobs**, newest first. Updated Fri Dec 11, 2:14 AM CST from 15,868 company job boards.
+**80 jobs**, newest first. Updated Fri Dec 11, 2:59 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (1)](#friday-dec-11-1) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8)
+Coverage check: of 6,274 matching jobs that job sites and feeds listed this week, 3,410 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 11 (1)
+Jump to: [Fri 11 (2)](#friday-dec-11-2) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8)
+
+## Friday, Dec 11 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Development Engineer](https://dth.avature.net/en_US/careers/JobDetail/Software-Development-Engineer/27842) | Delta Global Technology Hub |  | 45 | location unclear; requires Java |
 | 1:36 AM | [Software Engineer II - Supply Chain](https://jobs.lever.co/jobgether/37433a5a-5e95-4a9f-b4d9-fcd8603b1808) | Jobgether | US (remote) | 37 | 3+ yrs exp; requires Java |
 
 ## Thursday, Dec 10 (19)
