@@ -1,14 +1,16 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**192 jobs**, newest first. Updated Fri Dec 11, 1:23 PM CST from 15,868 company job boards and other sources.
+**192 jobs**, newest first. Updated Fri Dec 11, 1:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 77 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (23)](#friday-dec-11-23) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (14)](#friday-dec-4-14)
+Coverage check: of 4,781 matching jobs that job sites and feeds listed this week, 2,489 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 11 (23)
+Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (13)](#friday-dec-4-13)
+
+## Friday, Dec 11 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -25,6 +27,7 @@ Jump to: [Fri 11 (23)](#friday-dec-11-23) · [Thu 10 (27)](#thursday-dec-10-27) 
 | date only | [Platform Engineer II](https://jobs.mcdonalds.com/job/Chicago-Platform-Engineer-II-IL-60607/1457947000/) | McDonald's | Chicago, IL, United States | 55 | 4+ yrs exp |
 | date only | [Cloud Infrastructure Engineer](https://apply.workable.com/planetart/j/539019225B/) | PlanetArt | Calabasas, California, United States | 60 | 3+ yrs exp |
 | date only | [Senior Platform Engineer](https://apply.workable.com/talentpluto/j/40162092F4/) | Talentpluto | United States (remote) | 52 | 3+ yrs exp; senior title; staffing/consulting firm: verify it's real |
+| date only | [Site Reliability Operations Analyst, Ass](https://careers.pge.com/job/Fairfield-Site-Reliability-Operations-Analyst%2C-Ass-CA-94533/1458040700/) | PG&E | Fairfield, CA, United States | 65 |  |
 | 10:24 AM | [DevOps Engineer](https://jobs.apple.com/en-us/details/200698665/devops-engineer) | Apple | United States of America | 65 |  |
 | 10:10 AM | [Infrastructure Test Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/215371) | Ebxr Fa Us2 Oraclecloud Com | Dallas, TX, United States; Tampa, FL, U… | 60 | entry-level title; senior title, years not stated |
 | 9:20 AM | [Windows Server Engineer - Infrastructure](https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005) | Chicago Trading Company | Chicago, Illinois, United States | 60 | 3+ yrs exp |
@@ -221,7 +224,7 @@ Jump to: [Fri 11 (23)](#friday-dec-11-23) · [Thu 10 (27)](#thursday-dec-10-27) 
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (14)
+## Friday, Dec 4 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -238,7 +241,6 @@ Jump to: [Fri 11 (23)](#friday-dec-11-23) · [Thu 10 (27)](#thursday-dec-10-27) 
 | 3:05 PM | [Systems Engineer, Fleet Infrastructure](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) | Baseten | San Francisco; Remote; Toronto; New Yor… (hybrid) | 70 |  |
 | 2:53 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/ThinkingMachines/998becdd-611f-44e5-a36d-bbfc13328ed9) | ThinkingMachines | San Francisco; New York (onsite) | 70 |  |
 | 2:24 PM | [Senior AI Platform Engineer](https://jobs.ashbyhq.com/maintainx/73ac20a1-a834-4988-b4e8-6f02b854d0ce) | Maintainx | San Francisco; United States (hybrid) | 60 | senior title, years not stated |
-| 1:27 PM | [Site Reliability Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790857) | JP Morgan Chase | Tampa, FL, United States | 70 | 2+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (367)
 
