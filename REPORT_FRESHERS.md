@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**368 jobs**, newest first. Updated Thu Dec 10, 10:54 PM CST from 15,823 company job boards and other sources.
+**356 jobs**, newest first. Updated Thu Dec 10, 11:13 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-282 repeat listings (same company and title in another place or on another source) are merged into one row.
+281 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,312 matching jobs that job sites and feeds listed this week, 1,144 (34%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (13)](#thursday-dec-3-13)
+Jump to: [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (1)](#thursday-dec-3-1)
 
 ## Thursday, Dec 10 (50)
 
@@ -400,23 +398,11 @@ Jump to: [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 3:25 AM | [Rotational Analyst, 2027 Leadership Development Program](https://jobs.lever.co/ion/0c3afe1b-2d76-40d3-bb66-3269dee1cecd) | ION Group | New York or Chicago (onsite) | 80 | entry-level title |
 | 1:17 AM | [Data Entry Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710282) | Cocoon House | Everett, WA, United States | 68 | entry-level title |
 
-## Thursday, Dec 3 (13)
+## Thursday, Dec 3 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:41 PM | [Digital Media & Web Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710201) | Klamath Tribal Health & Famil… | Klamath Falls, OR, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 11:00 PM | [Helpdesk Technician I](https://jobs.dayforcehcm.com/en-US/aui/CANDIDATEPORTAL/jobs/2411) | Aui | GREEN BANK, WV, US | 70 | entry-level title; no future H-1B sponsorship |
-| 11:00 PM | [Traveler Support Center Specialist](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57915) | Corpay | Wichita, KS, US | 75 | 1+ yrs exp |
-| 11:00 PM | [Project Support Specialist I](https://careers-consoreng.icims.com/jobs/7299/project-support-specialist-i/job) | Consor | Miami, FL, United States | 75 | entry-level title |
-| 11:00 PM | [Support Services Associate](https://careers-cooperhealth.icims.com/jobs/89966/support-services-associate/job) | Cooper University Health Care | Camden, NJ, United States | 80 | entry-level title; likely H-1B cap-exempt (verify); repost |
-| 11:00 PM | [IT Desktop Support Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1383) | Gmppu | Concord, NC, US | 75 | entry-level title |
-| 11:00 PM | [Behavior Support Specialist](https://careers-bancroft.icims.com/jobs/21437/behavior-support-specialist/job) | Bancroft | Mount Laurel, NJ, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 11:00 PM | [Automation Specialist I](https://careers-primecontrols.icims.com/jobs/2695/automation-specialist-i/job) | Prime Controls | Rayville, LA, United States | 80 | entry-level title; E-Verify |
-| 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57927) | Corpay | Beaverton, OR, US | 85 | 1+ yrs exp; entry level (from the text); repost |
-| 11:00 PM | [Service Technician and Programmer](https://careers-controlsystems.icims.com/jobs/3242/service-technician-and-programmer/job) | Control Systems, Inc | Indianapolis, IN, United States | 75 | 1+ yrs exp |
-| 11:00 PM | [Home Community Support Associate Millcreek of Collins; Jones County](https://facilityjobs-acadiahealthcare.icims.com/jobs/111745/home-community-support-associate-millcreek-of-collins--jones-county/job) | Acadia Healthcare | Collins, MS, United States | 75 | entry-level title |
-| 11:00 PM | [IT Support Specialist I](https://careers-primehealthcare.icims.com/jobs/294447/it-support-specialist-i/job) | Prime Healthcare | Harlingen, TX, United States | 75 | entry-level title |
-| 11:00 PM | [Career Developer - Opportunity Accelerator](https://jobs.dayforcehcm.com/en-US/gesmv/CANDIDATEPORTAL/jobs/19765) | Gesmv | Dayton, OH, US | 78 | 1+ yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1571)
 
