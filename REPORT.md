@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Fri Dec 11, 11:37 AM CST from 15,823 company job boards and other sources.
+**194 jobs**, newest first. Updated Fri Dec 11, 11:53 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 77 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,731 matching jobs that job sites and feeds listed this week, 2,453 (51%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 11 (18)](#friday-dec-11-18) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (20)](#friday-dec-4-20)
+Jump to: [Fri 11 (18)](#friday-dec-11-18) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (19)](#friday-dec-4-19)
 
 ## Friday, Dec 11 (18)
 
@@ -220,7 +218,7 @@ Jump to: [Fri 11 (18)](#friday-dec-11-18) · [Thu 10 (27)](#thursday-dec-10-27) 
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (20)
+## Friday, Dec 4 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -243,7 +241,6 @@ Jump to: [Fri 11 (18)](#friday-dec-11-18) · [Thu 10 (27)](#thursday-dec-10-27) 
 | 12:48 PM | [Network Engineer (AI & Infrastructure Automation)](https://jobs.workable.com/view/kQvbM3MKeVrYcsNV9Z6eEZ/hybrid-network-engineer-(ai-%26-infrastructure-automation)-in-sandy-at-simple-staffing) | Simple Staffing | Sandy, Utah (hybrid) | 65 | staffing/consulting firm: verify it's real |
 | 12:28 PM | [Linux Systems Engineer](https://jobs.workable.com/view/27qv9ebLuVow7Ne45kLHUs/hybrid-linux-systems-engineer-in-sandy-at-simple-staffing) | Simple Staffing | Sandy, Utah (hybrid) | 50 | staffing/consulting firm: verify it's real |
 | 12:10 PM | [Application Security Engineer](https://jobs.lever.co/rainfocus/97539106-2573-4778-9eaf-0e0951f182b5) | RainFocus | Any State (remote) | 57 | 3+ yrs exp |
-| 11:50 AM | [Research Platform Engineer, Phoenix](https://job-boards.greenhouse.io/turing/jobs/6276383004) | Turing | United States | 65 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (373)
 
