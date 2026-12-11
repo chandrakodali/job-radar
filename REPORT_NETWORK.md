@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**46 jobs**, newest first. Updated Thu Dec 10, 5:15 PM CST from 15,868 company job boards and other sources.
+**46 jobs**, newest first. Updated Thu Dec 10, 5:58 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-10 repeat listings (same company and title in another place or on another source) are merged into one row.
+11 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 985 matching jobs that job sites and feeds listed this week, 293 (29%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10)
 
@@ -84,7 +86,7 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) �
 | date only | [Senior .NET Engineer (Full Stack)](https://indigobeam.zohorecruit.com/jobs/Careers/792375000009898001/Senior-NET-Engineer-Full-Stack) | Indigobeam |  (remote) | 47 | senior title, years not stated; location unclear |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -92,6 +94,7 @@ Jump to: [Thu 10 (6)](#thursday-dec-10-6) · [Wed 9 (14)](#wednesday-dec-9-14) �
 |---|---|---|---|---:|---|
 | 10:13 PM | [Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726882) | Ryan Consulting Group Inc | Syracuse, NY, United States | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 6:16 PM | [IT Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&ccId=19000101_000001&jobId=9205262159276_11&lang=en_US) | E5360E53 0E72 41C4 B1Bf 01F16… | Arlington, VA | 45 | rules: 5+ yrs exp; needs: security clearance |
+| 5:05 PM | [Network Engineer](https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238) | Coinbase | Remote - USA (remote) | 47 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | 3:19 PM | [Cloud Network Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022976) | ADT | Boca Raton, FL, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 3:11 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327940111_111&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 30 | rules: 5+ yrs exp; network work in the text; needs: Secret clearance |
 | 1:37 PM | [Sr Engineer, Network - IT Infrastructure - Full Time (Sayre)](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22406) | Elfw Fa Us2 Oraclecloud Com | Sayre, PA, United States | 25 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
