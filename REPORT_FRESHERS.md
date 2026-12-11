@@ -1,12 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**345 jobs**, newest first. Updated Fri Dec 11, 3:39 AM CST from 15,868 company job boards and other sources.
+**347 jobs**, newest first. Updated Fri Dec 11, 4:23 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-279 repeat listings (same company and title in another place or on another source) are merged into one row.
+281 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (54)](#friday-dec-4-54)
+Coverage check: of 3,370 matching jobs that job sites and feeds listed this week, 1,157 (34%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (54)](#friday-dec-4-54)
+
+## Friday, Dec 11 (4)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 3:26 AM | [Merchandising Support Associate - SKIMS, Part Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830791) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States +22 more | 75 | entry-level title |
+| 3:26 AM | [Seasonal Receiving Support Associate, Part Time - Newport Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830888) | Ebwh Fa Us2 Oraclecloud Com | Newport Beach, CA, United States +3 more | 75 | entry-level title |
+| 3:26 AM | [Administrative Support Team Associate, Galleria at Houston - Flex](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830825) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
+| 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 
 ## Thursday, Dec 10 (51)
 
@@ -296,7 +307,7 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 5:00 AM | [Overnight Support Specialist - Kensington Campus (Thursday - Monday, …](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16296) | Pplco | Lancaster, CA, US; Lancaster, CA, US; L… | 85 | entry-level title; 1+ yrs exp; repost |
 | 12:00 AM | [Automation Technician](https://jobs.dayforcehcm.com/en-US/pregis/CANDIDATEPORTAL/jobs/36454) | Pregis | Elgin, IL, US | 75 | 1+ yrs exp |
 
-## Sunday, Dec 6 (16)
+## Sunday, Dec 6 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -309,10 +320,8 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | date only | [SONiC Software Engineer - Python](https://nvidia.eightfold.ai/careers/job/893399123288) | Nvidia | Ra'anana, Center District, IL (onsite) | 80 | 0-2 yrs exp |
 | date only | [Design Application Engineer (2027 New College Grad)](https://globalfoundries.eightfold.ai/careers/job/563980770506009) | Globalfoundries | Santa Clara, CA, US (onsite) | 80 | entry-level title |
 | date only | [Systems Engineer (2027 New College Graduate)](https://globalfoundries.eightfold.ai/careers/job/563980770505808) | Globalfoundries | Richardson, TX, US (onsite) | 73 | entry-level title |
-| 3:29 AM | [Merchandising Support Associate - SKIMS, Part Time - Century City](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830065) | Ebwh Fa Us2 Oraclecloud Com | Los Angeles, CA, United States +21 more | 75 | entry-level title |
 | 3:29 AM | [Vendor Stock Support Associate, Short Hills - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830004) | Macy's | Short Hills, NJ, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:29 AM | [Seasonal Administrative Support Associate, Part Time - Orlando](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829961) | Ebwh Fa Us2 Oraclecloud Com | Orlando, FL, United States +3 more | 85 | entry-level title; 1+ yrs exp |
-| 3:29 AM | [Seasonal Receiving Support Associate, Part Time - Roosevelt Field](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829935) | Ebwh Fa Us2 Oraclecloud Com | Garden City, NY, United States +2 more | 75 | entry-level title |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Menlo Park](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829938) | Macy's | Edison, NJ, United States | 75 | entry-level title |
 | 3:28 AM | [Administrative Support Team Associate, Northlake Mall - NC - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829909) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:28 AM | [Administrative Support Team Associate, Palisades Center - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829878) | Macy's | West Nyack, NY, United States | 85 | entry-level title; 1+ yrs exp |
@@ -388,7 +397,7 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 6:58 AM | [Rehab Tech/Admin Specialist - Lakeview Part time 32 hrs week](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165234514-rehab-tech-admin-specialist-lakeview-part-time-32-hrs-week) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
 | 6:44 AM | [Rotational Analyst, 2027 Leadership Development Program, Chicago](https://jobs.lever.co/ion/ab52a1a4-0523-43fc-8b56-d4bad6a83ea8) | ION Group | Chicago (onsite) | 80 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1567)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1565)
 
 <details><summary>Show</summary>
 
@@ -401,6 +410,7 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | date only | [Cybersecurity Engineer, AI Expert](https://apply.workable.com/weekday-1/j/77774D6A1A/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Development Engineer, Data Center Life Cycle (DCLC)](https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc) | Amazon Data Services, Inc. | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:53 AM | [Machine Learning Signal Processing Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=00a315c7-e5f5-4392-94c9-185170c8222a&ccId=19000101_000001&jobId=9205254082465_37&lang=en_US) | 00A315C7 E5F5 4392 94C9 18517… | Berkeley, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 3:25 AM | [Supplier QA Eng - P3](https://bostonscientific.eightfold.ai/careers/job/563602814117000) | Boston Scientific | US (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:38 AM | [DevSecOps / Python Engineer](https://jobs.lever.co/jobgether/a06ae630-c974-41d2-ac96-ffed0c15f002) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust clearance |
 | 1:52 AM | [MarTech Solutions Consultant](https://jobs.lever.co/jobgether/64fb55e6-fbdd-4cba-aad8-90153a6a1b4f) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:25 AM | [Data Scientist](https://jobs.ashbyhq.com/rainfallhealth/626a71bd-749d-4d40-b1c6-b21779d3dd28) | Rainfallhealth | San Francisco (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -793,6 +803,5 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 12:00 PM | [Salesforce Administrator](https://jobs.dayforcehcm.com/en-US/navex/JobOpenings/jobs/8366) | Navex | Lake Oswego, OR, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:55 AM | [Data Scientist - Revenue Analytics](https://prizepicks.com/position?gh_jid=8226840003) | Prizepicks | Atlanta, GA preferred, Remote; Remote (remote) | 67 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 11:48 AM | [Associate Consultant - Core](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350076) | Oracle | United States | 55 | rules: entry-level title; 5+ yrs exp; needs: security clearance |
-| 11:42 AM | [Cybersecurity Business Operations Analyst](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/23146) | Southern Company | Atlanta, GA, United States; Birmingham,… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 
 </details>
