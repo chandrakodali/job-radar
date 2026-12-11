@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Fri Dec 11, 11:23 AM CST from 15,823 company job boards and other sources.
+**340 jobs**, newest first. Updated Fri Dec 11, 11:41 AM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 286 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,502 matching jobs that job sites and feeds listed this week, 1,193 (34%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (73)](#wednesday-dec-9-73) · [Tue 8 (64)](#tuesday-dec-8-64) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (32)](#friday-dec-4-32)
+Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (73)](#wednesday-dec-9-73) · [Tue 8 (64)](#tuesday-dec-8-64) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (31)](#friday-dec-4-31)
 
 ## Friday, Dec 11 (24)
 
@@ -354,7 +352,7 @@ Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (51)](#thursday-dec-10-51) 
 | 3:26 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829787) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:58 AM | [Help Desk Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79925424-92fe-42ae-ac9d-6c055f0a8336&ccId=19000101_000001&jobId=9201317967062_9&lang=en_US) | 79925424 92Fe 42Ae Ac9D 6C055… | Charlotte, NC | 70 | entry level (from the text); no future H-1B sponsorship |
 
-## Friday, Dec 4 (32)
+## Friday, Dec 4 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -389,9 +387,8 @@ Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (51)](#thursday-dec-10-51) 
 | 12:42 PM | [Data Developer](https://jobs.lever.co/glsllc/29f103bb-e60d-44dc-905d-d08b64b931a0) | Global Lending Services | Greenville, South Carolina (hybrid) | 85 | entry level (from the text); E-Verify |
 | 12:29 PM | [Cyber Security Risk Analyst  (2027 EDGE Program)](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214488) | DTCC | Jersey City, NJ, United States; Tampa, … | 70 | entry level (from the text); no future H-1B sponsorship |
 | 12:22 PM | [Test Technician - R&D](https://jobs.smartrecruiters.com/StaubliGroup/744000165307500-test-technician-r-d) | StaubliGroup | Duncan, , United States | 75 | entry level (from the text) |
-| 11:40 AM | [Systems Consultant](https://jobs.lever.co/casino-cash-trac/61c48966-2359-40fe-a9e5-e2c80da746c5) | CCT | Tulsa (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1566)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1560)
 
 <details><summary>Show</summary>
 
@@ -612,8 +609,8 @@ Jump to: [Fri 11 (24)](#friday-dec-11-24) · [Thu 10 (51)](#thursday-dec-10-51) 
 | 11:12 AM | [Alliance Development and Integration Specialist](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/15016) | Ebqb Fa Us2 Oraclecloud Com | Atlanta, GA, United States; Chicago, IL… | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:05 AM | [Recreation Programmer](https://boards.greenhouse.io/cityoffortworth/jobs/8231644003?gh_jid=8231644003) | Cityoffortworth | Park & Recreation | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:05 AM | [Front End Developer](https://job-boards.greenhouse.io/coreone/jobs/8977228002) | Coreone | McLean, VA | 45 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
-| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032956EXTERNALENGLOBAL) | Cisco | Atlanta, Georgia, United States of Amer… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Leader, Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023435EXTERNALENGLOBAL) | Cisco | Phoenix, Arizona, United States of Amer… | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
+| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032956EXTERNALENGLOBAL) | Cisco | Atlanta, Georgia, United States of Amer… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10626366/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Jeffersonville, Ohio, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | date only | [Software Engineer (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031491EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Systems Engineer](https://ngc.eightfold.ai/careers/job/1340075815451) | Ngc | Orlando, FL, US +1 more (onsite) | 80 | rules: 2+ yrs exp; needs: Secret clearance |
