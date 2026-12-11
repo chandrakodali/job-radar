@@ -117,7 +117,7 @@ Cash Flow Portal CRM Digital business cards Integrations Landing page forms Auto
 AI Underwriting
 CRE underwriting guide Real estate underwriting AI parsing Underwriting model
 Property management
-Bookkeeping Bank sync Quickbooks integration Reports Owner portal Maintenance Applications & eSign Tenant screening CRM Rent collection Tenant portal Communication
+Bookkeeping Bank sync QuickBooks integration Reports Owner portal Maintenance Applications & eSign Tenant screening CRM Rent collection Tenant portal Communication
 Fund admin
 Fund administration Institutional fund administration SPVs Fund admin services Integrated CPA services
 Banking

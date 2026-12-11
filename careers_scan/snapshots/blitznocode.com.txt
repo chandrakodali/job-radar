@@ -1,22 +1,33 @@
 Backed by Y Combinator · Public beta
-The AI-native backend.
-Idea in, API out.
-Model reality as it is, in graphs. Your agents compose typed JSON queries programmatically. No SQL, no joins, no ORMs.
+Idea in, app out.
+Build it from the agent you already use. Screens, data, sign-in, permissions, and workflows, hosted.
 Start Building → Book a demo
-✓ Multi-kind entities ✓ BQL · typed JSON queries ✓ Bidirectional relationships ✓ Built-in search ✓ Rich content types ✓ Agent sandboxes
+✓ Works with Claude Code, Codex, Antigravity ✓ Sign-in for your users ✓ Permissions per user ✓ Workflows that run on their own ✓ Hosted, nothing to deploy ✓ Free to start
+// try with your favourite agent
+Connect from Claude, Codex, or Antigravity
+Paste one prompt into your agent, or add the remote HTTP MCP server yourself.
+One prompt, any agent
+Paste into Claude, Codex, Antigravity, or Cursor.
+Set up BlitzGraph for me. Read https://blitzgraph.com/llms.txt, then add the remote HTTP MCP server https://blitzgraph.com/mcp to this client and start the OAuth sign-in, where I approve one Space. If you cannot add it yourself, guide me. Once connected, call docs.overview and spaces.list, then ask what I want to build.
+Add the MCP server:
+claude mcp add --transport http blitzgraph https://blitzgraph.com/mcp
+Then authenticate in Claude Code:
+/mcp
+codex mcp add blitzgraph --url https://blitzgraph.com/mcp
+Then sign in:
+codex mcp login blitzgraph
+agy mcp add blitzgraph https://blitzgraph.com/mcp
+Remote HTTP MCP URL
+https://blitzgraph.com/mcp
+Claude Desktop
+Connectors → Add custom connector → paste URL → Sign in
+Codex Desktop
+Settings → MCP servers → Add server (Streamable HTTP) → Save & sign in
+Sign in once in your browser with OAuth and select a Space. Works with remote HTTP MCP clients supporting OAuth client metadata discovery.
 // try it now
 Live data, no account needed.
 Loading playground...
-Queries, hooks, validations, computed fields. All included. Build your own backend for free →
-// try with your favourite agent
-Connect from Claude or Codex
-Add BlitzGraph as a remote MCP server and start from the same live backend.
-Claude Code
-Add the MCP server:
-claude mcp add --transport http blitzgraph https://blitzgraph.com/mcp
-Codex
-codex mcp add blitzgraph --url https://blitzgraph.com/mcp
-Auth runs automatically. You sign in once in your browser; after that your agent can use the tools.
+Queries, hooks, validations, computed fields. All included. Build your own app for free →
 // what makes it different
 Model reality,
 not tables.
@@ -37,7 +48,9 @@ Native BM25 engine with typeahead, prefix, exact, and all-stems modes. No Elasti
 Smart transactions
 Mutations are topologically sorted and validated on the final result, not line by line. Business rules check the end state of the whole transaction, so complex multi-entity operations just work. All or nothing, always consistent.
 Business logic in the database
-Validations, computed fields, transforms, and effects, all defined in the schema. Your business rules live where the data lives, not scattered across middleware and app code.
+Validations, computed fields, hooks, durable workflows, sandboxed actions, and shared @functions/* modules live alongside the data instead of scattered middleware.
+Encrypted Vault
+Secrets stay write-only under 256-bit ChaCha20-Poly1305 KEK/DEK envelope encryption (quantum-resistant symmetric at rest). Env queries return metadata only, action output masks secret values automatically, and namespace DEKs rewrap without rewriting stored secrets.
 // bql · blitz query language
 The query language
 agents actually write correctly.
@@ -114,18 +127,22 @@ Only in BlitzGraph
 Multi-kind composition (User + Admin in one entity)
 Bidirectional arcs with O(1) reverse lookup
 Agent sandboxes (isolated subspaces)
+Hosted portals with built-in auth + MCP
 Data model
 Graph + document + relational in one engine
 Nested graph reads in one query ($expand)
 Referential integrity (onDelete, cardinality)
-Built-in full-text search (BM25)
+Built-in BM25 search inside graph traversals
 Content type validation (EMAIL, URL, DATE…)
 Files as native values (not a separate service)
+Realtime / live queries
 Developer experience
 Agent-composable queries (no SQL strings)
 Business logic in the schema (hooks, validations)
 Smart transactions (topological, atomic)
+Durable workflows, actions & shared TS library
+Encrypted secrets Vault (write-only, metadata-only reads)
 Where others win today
-Realtime / live queries
 Years in production
 Large community & ecosystem
+✓ Supported · ~ Partial · ✕ Not supported

@@ -5,12 +5,12 @@ Uniforge, our platform, connects to every system you operate, learns your busine
 Request a free audit Read the specification
 48 HOURS · READ-ONLY · FREE
 OUTCOMES · WHAT THE AGENTS DELIVER OPERATING
-14:00:36 A-04 · CROSS-SELL Cross-sell ARR added +$96K
-14:00:34 A-03 · CHURN SENTINEL Churn risk flagged 7 DAYS EARLY
-14:00:32 A-02 · DATA-QUALITY Records unified 18,304
-14:00:31 A-01 · BILLING-INTEGRITY Revenue recovered +$412K
-14:00:29 A-03 · CHURN SENTINEL Churn prevented 14 ACCTS
-AGENTS ACTING ON THE MODEL EVERY ROW: AN AGENT ACTING ON THE LIVING MODEL WATCH THE DEMO ↓
+17:14:56 A-04 · CROSS-SELL Cross-sell ARR added +$96K
+17:14:54 A-03 · CHURN SENTINEL Churn risk flagged 7 DAYS EARLY
+17:14:52 A-02 · DATA-QUALITY Records unified 18,304
+17:14:51 A-01 · BILLING-INTEGRITY Revenue recovered +$412K
+17:14:49 A-03 · CHURN SENTINEL Churn prevented 14 ACCTS
+AGENTS ACTING ON THE MODEL EVERY ROW: AN AGENT ACTING ON THE LIVING MODEL
 DEPLOYMENT Your VPC. Or fully on-prem, air-gapped.
 BENCHMARK Nº1 open-source on OpenAI MLE-Bench. Nº1 on RelBench. Grand Master Trophy, IOAI 2026.
 TEAM Meta AI, LinkedIn AI, EPFL alumni.
@@ -32,8 +32,6 @@ THE SPECIALIST CHAIN, PRODUCTIZED
 02 Learn Records resolve into entities, entities into relationships, documents into rules. A living model of how the business actually works. CONFIDENCE-SCORED
 03 Find Agents scan the model for value: revenue hiding in accounts, risk building in usage, waste sitting in operations. Every finding priced and ranked. QUANTIFIED IN $
 04 Act . Agents execute: reconcile the invoice, flag the account, brief the owner, with approvals where you want them and an audit log of everything. HUMAN-APPROVED, LOGGED
-UNIFORGE · WALKTHROUGH OPERATING
-Your browser does not support the video tag.
 03 · SOVEREIGNTY
 Own the AI's knowledge and reasoning .
 Leeroo turns your systems, workflows, and institutional knowledge into a private intelligence layer inside your infrastructure. We build the engine end to end, so nothing in the stack is a black box. You choose how far inside your walls it runs.

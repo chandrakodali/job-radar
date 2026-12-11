@@ -42,13 +42,12 @@ Submit your resume and tell us what you're looking for. We'll keep your informat
 LATEST BLOGS
 Find Out What's Happening At Improving
 Want to learn what it's like to work for Improving? Discover some of our blogs that showcase the company culture.
+How to Detect Model Drift Before Your Business Does
+A drifting model never throws an error. See how data drift, feature skew, and concept drift fail silently and how model drift detection catches each one.
+What Microsoft Ignite Taught Me About Running AI Agents in the Real World
+Microsoft Ignite 2026 added tools to govern and identify AI agents. Bill Curry explains what they mean for teams moving pilots into real business processes.
 How Intelligent Document Processing Decides What to Trust
 What is intelligent document processing worth if nobody trusts the output? Learn five architecture principles that cut page review and keep errors visible.
-Observability
-Amazon OpenSearch Service vs ClickHouse for Agentic Workloads
-A benchmark of self-managed ClickHouse and Amazon OpenSearch Service’s new columnar engine on speed, storage, setup, and operations.
-When Enterprise LLM Fine-Tuning Is Worth the Investment
-Learn when LLM fine-tuning is worth it for enterprise teams, how LoRA and QLoRA compare, and the checks.
 FAQS
 Popular Questions About Working at Improving
 Still have questions about working at Improving? Below, we answer some of the most common inquiries we receive. If you still can't find what you’re looking for, feel free to reach out using the form below and our team will be happy to help.

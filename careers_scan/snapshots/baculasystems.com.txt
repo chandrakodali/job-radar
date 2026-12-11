@@ -138,9 +138,9 @@ Bacula is a Swiss based enterprise backup and restore software company that offe
 Why not be part of this dynamic organization that provides you an optimal place to demonstrate your skills and learn new ones as Bacula meets the ever-evolving demands of our customers.
 Positions currently open:
 You may also be interested in:
-bare metal restore
-oracle backup and recovery
-acronis competitors
+backup proxmox vm
+bare metal recovery
+druva competitors
 Trademark Guidelines
 Legal Notice
 Sitemap

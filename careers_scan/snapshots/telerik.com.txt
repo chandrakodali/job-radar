@@ -93,6 +93,9 @@ Functions: Sales, Professional Services, Customer Success, Marketing, G&A Functi
 See Open Positions @ Japan
 From our Company & Community Blog
 Blog
+December 10, 2026
+Preparing for the Post-Quantum Era: Building Cryptographic Resilience Across Modern Data Platforms
+Paul Conover
 September 18, 2026
 Why the Domo Acquisition Made Sense for Progress
 Jeremy Segal
@@ -102,8 +105,6 @@ John Ainsworth
 June 03, 2026
 Technovation 2026 at Progress
 Padmini Das
-April 21, 2026
-Our 2025 Corporate Social Responsibility Report
 Explore More
 More About Progress
 Facebook

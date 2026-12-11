@@ -14,84 +14,75 @@ Dec 8
 # ai
 # career
 # watercooler
-135 reactions
-160 comments
+150 reactions
+207 comments
 3 min read
-The Third Cup: Our Stories, So Far
-Late-night retrospective of guest posts
-xulingfeng
-for The Third Cup
-Dec 9
-# programming
-# writing
-88 reactions
-46 comments
-12 min read
 How I Keep Going After Rejection | Coffee with Debbie #3
 Debbie O'Brien
+Dec 9
 # devrel
 # motivation
 # podcast
-5 reactions
+13 reactions
 1 comment
 10 min read
-A fake technical test tried to steal my environment variables. npm install was enough
-Wendel Assis Silva
-Dec 10
-# security
-# node
+We drew Silicon Valley so every lit window is an open engineering job
+Prep Room
+Dec 11
+# showdev
+# webdev
 # javascript
-Counter-offers: what six months of a saved resignation actually costs
+Add Comment
+5 min read
+Solving a real AI coding interview question: a logging pipeline with handlers
+Mark Qian
+# interview
+# python
+Stop writing competitive salary in your job ads
 Osama Qotb
 # hiring
-# recruitment
-# negotiation
-Add Comment
-1 min read
-The Freelancer Who Uses AI Quietly vs the One Who Shouts About It
-FARHAN HABIB FARAZ
-# freelancing
-# personalbranding
-6 min read
-Why "Never Settle" Used to Sound Like a Joke—Until I Realized What It Actually Meant
-Sumit Mishra
-# mindset
-# productivity
-# developers
+# recruiting
 2 min read
-Offline Qwen GGUF + sherpa-onnx: Building a Zero-Cloud Call Assistant Under 400ms
-devs
-# localfirst
-How to become a forward deployed engineer: what public job descriptions ask for
-Runbook
-# llm
+I Lost 5,000 Followers: Building a Fault-Tolerant Digital Identity
+Sumit Mishra
+# architecture
+# writing
+6 reactions
+8 min read
+Microsoft AI Engineer Interview Process
+Kevin Liu
 # softwareengineering
-My Commit History Knows What I Won't Say.
-AheadKit
-# story
-# beginners
-1 reaction
-5 min read
-CISSP Exam Review and Tips
-Dr. Htun Aung Kyaw
-# certification
-# cybersecurity
-# cissp
-What to put on a portfolio page when you have no portfolio
-Abhishek ab
-# showdev
-# portfolio
-2 comments
-25 days, 0 orders: what an autonomous agent learned running a real shop
-Riley
-How to run a virtual murder mystery for a remote team (60-minute run-sheet)
-Atelier10e
-# remote
-# teambuilding
+JD;DR™ (Job Description; Didn’t Read)
+Druhin Dhavala
+# whoishiring
+I modelled an €80K Berlin offer line by line. Germany takes 39.9% — and it still out-saves tax-free Dubai.
+Nick Rio
+# personalfinance
+# money
+Building a Zero-Upload, Client-Side ATS Resume Keyword Matcher in TypeScript
+Omni Tools
+I Stopped Rehearsing My Conference Talk by Feel and Started Reading It Back Like a Pull Request
+Haipeng W
+# speaking
+# productivity
+Parakeet AI pricing: what it costs after the 10 free sessions
+Kirill Isachenko
+Indian Engineers in Japan: 5,680 in Information and Communications, 343 Student-to-Work Approvals in 2025
+Ky Shepard
+# japan
+# india
+# programming
 4 min read
-AI Can Write Code Now. So, What Exactly Is Left for Developers?
-Mridu Dixit
-# softwaredevelopment
+Your Pipeline Is a List, Not a Feeling: Six Conversations, Three Asks, Five Touches
+Plainwork Studio
+# freelance
+# marketing
+# startup
+9 min read
+I Finished My Degree
+Angel R. Davila
+Dec 10
+# education
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -101,21 +92,21 @@ The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in t
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
-The Software Engineering Job Market, 2027 to 2031: What the Data Says
-Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
-The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
+The Software Engineering Job Market, 2027 to 2031: What the Data Says
+The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
+Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 Don't Be a Proxy Between Me and Your AI
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-The 2026 Software Engineer Job Market in 6 Numbers
 What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+The 2026 Software Engineer Job Market in 6 Numbers
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
 My AI-assisted coding interview was a lesson in reading unfamiliar code
-DevOps / SRE Interview Master Guide
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 Are Frontend Developers Cooked? Is Frontend design safe?
 Company career page scraper: every open job from any company, by name or domain
 We're a place where coders share, stay up-to-date and grow their careers.

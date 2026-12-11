@@ -40,7 +40,6 @@ Notetaker
 Grids
 Chat
 Connectors
-Proprietary Data
 Investment Banking
 Consulting
 Private Equity & Credit

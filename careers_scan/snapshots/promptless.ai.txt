@@ -28,4 +28,4 @@ Bonus: Experience building LLM agents or contributions to open-source AI project
 Compensation: $140k–$200k base + 0.40%–2.00% equity, depending on candidate level.
 Interested? Reach out at founders@promptless.ai .
 Start here
-Quickstart Connect your first integrations and start updating docs. Set up Slack Connect Slack so conversations can become documentation updates. Configuration reference Understand the settings in promptless.yaml. Promptless for Agent Instructions Keep the instructions your coding agents use up to date.
+Quickstart Connect your first integrations and start updating docs. Set up Slack Connect Slack so conversations can become documentation updates. Configuration reference Understand the settings in promptless.yaml. Promptless Instruction Governance Keep the instructions your coding agents use up to date.

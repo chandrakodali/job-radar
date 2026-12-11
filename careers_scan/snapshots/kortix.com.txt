@@ -57,5 +57,5 @@ Or write to Marko directly:
 X @markokraemer
 LinkedIn linkedin.com/in/markokraemer
 Own your company’s AI. Start today, in our cloud or yours.
-Start for free
+Sign up
 Open source · SOC 2 Type I · SAML SSO and SCIM · Any model, your keys

@@ -9,12 +9,9 @@ Own the infrastructure Pally runs on: message delivery, agent workers, schedulin
 Founding DevOps Engineer
 Own how Pally ships and stays up: cloud infrastructure, CI/CD, observability, on-call, and security, for a small team that deploys every day.
 Growth
-Community Lead, New York
-New York, NY · Full-time, in person
-Own Pally’s community in New York: an event every week, a big Pally party every month, and the sponsors behind them.
-Community Lead, San Francisco
-San Francisco, CA · Full-time, in person
-Own Pally’s community in our home city: an event every week, a big Pally party every month, and the sponsors behind them.
+City Ambassador
+Your city, anywhere · Part-time, in person
+Run Pally in your city: host events, close sponsors, and get people texting Pally. You’re paid for each event, each sponsor, and each sign-up.
 Student Ambassador
 Your campus, US or UK · Part-time, in person
 Own Pally on your campus for a $750 stipend each semester: fun, free events with a Pally budget and merch, partner clubs, and cash bonuses for referrals.

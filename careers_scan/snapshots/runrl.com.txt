@@ -3,4 +3,4 @@ We discover aligned model architectures, and run them faster than anyone in the 
 Our real-time preference models generalize across small molecule drug design,
 legal drafting, and scalable oversight research.
 Get in touch via email .
-Made in San Francisco | Promontory
+Made in San Francisco | Promontory | Blog

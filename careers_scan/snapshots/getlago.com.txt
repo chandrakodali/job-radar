@@ -19,7 +19,7 @@ Engineering Product Finance Operations
 Industry solutions
 AI Enterprise Finance IoT
 Developers
-API reference Changelog Community Documentation Build with AI agents
+API reference Changelog Community Documentation Build with AI agents For AI agents
 Company
 Resources
 Launch weeks The monetization academy Billing glossary Blog Knowledge base Stripe fee calculator

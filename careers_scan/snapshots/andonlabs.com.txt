@@ -1,11 +1,12 @@
 Join the lab
 We are hiring exceptional engineers and scientists.
-5 open roles
-Research/Engineering: AI safety and evals San Francisco · $120k–$230k
-Junior AI safety researcher San Francisco · $120k–$230k
-Software/Entrepreneurial: Scaling SAOs San Francisco · $120k–$230k
+6 open roles
+Evals, benchmarks, AI safety San Francisco · $120k–$230k
+Software engineer, infrastructure San Francisco · $120k–$230k
 Design engineer San Francisco · $120k–$230k
-Member of operations staff San Francisco · $100k–$160k
+Agent behavior analyst San Francisco · $120k–$180k
+Member of operations staff San Francisco · $120k–$180k
+Software/Entrepreneurial: Scaling SAOs San Francisco · $120k–$230k
 Our worldview
 Almost no one has priced in what is about to happen. Even startups that say they believe
 in transformative AI don’t act that way.
@@ -38,25 +39,28 @@ The whole economy
 SAOs everywhere in society
 Open roles
 Things move fast, which makes specifying the exact responsibilities of roles hard. Below are
-the five areas of work we are currently most interested in.
+the six areas of work we are currently most interested in.
 San Francisco
-Research/Engineering: AI safety and evals
+Evals, benchmarks, AI safety
 $120k–$230k salary
 $300k–$900k equity
 We don’t believe model alignment will be guaranteed as capabilities increase. Nor will humans be able to stay in the loop and keep up with every step an agent takes.
-Your role would be to design and run evals that probe AI behavior in real-world deployments: figuring out what to measure, interpreting results, and having the research taste to know what experiment to run next. You’d also help implement control protocols to keep our SAOs safe.
+You will carry out safety research on Andon’s autonomous deployments, and help design and build our public benchmarks: figuring out what to measure, interpreting results, and having the research taste to know what experiment to run next.
 Apply
-Junior AI safety researcher
-We’re hiring junior safety researchers to become experts at understanding why our agents take the actions they do.
-Your day to day will involve reading and analyzing the traces of our real world deployments, creating and testing hypotheses for what’s driving agent behavior, and using this insight to inform how we should build our monitoring and control protocols.
-Software/Entrepreneurial: Scaling SAOs
-What should be our next SAO? A farm? An AI lab? Or maybe a chip fab?
-AI safety can’t be solved in the lab. We need our SAOs to be everywhere in society. You would have the role of 20 startup founders, at once. Concretely, this means identifying interesting ventures, building agentic systems with integrations to the real world, and deploying our agents.
+Software engineer, infrastructure
+You will build Andon’s infrastructure, which allows us to deploy and monitor hundreds of autonomous organizations in the real world.
+This is an infrastructure-heavy role. You have a strong sense for architectural trade-offs: what keeps a system extendable, which decisions cause lock-in, and how each choice will affect performance.
 Design engineer
 What should the interface between humans and autonomous organizations look like?
 As a Design Engineer, you answer this question by owning the user experience of Pion. You obsess over design and craft, and take ideas all the way from design to implementation. You’re also comfortable building features in our backend. Our tech stack is a SvelteKit frontend, with a Python backend and Postgres database.
+Agent behavior analyst
+$120k–$180k salary
+You will analyze the behavior of our autonomous deployments and help us understand why our agents make the decisions they make.
+Your day to day is reading and analyzing the traces of our real-world deployments, forming and testing hypotheses for what’s driving agent behavior, and using this insight to inform how we build our monitoring and control protocols.
 Member of operations staff
-$100k–$160k salary
 $200k–$600k equity
 We’re hiring a member of our operations staff to make sure Andon runs smoothly day to day. You will be responsible for ensuring contracts get sent and signed, customers are billed, expenses are paid, keeping the office well-stocked, and more.
 A large part of your daily work will involve working with and managing AI agents responsible for carrying out tasks at Andon, setting direction, and helping them when they get stuck.
+Software/Entrepreneurial: Scaling SAOs
+What should be our next SAO? A farm? An AI lab? Or maybe a chip fab?
+AI safety can’t be solved in the lab. We need our SAOs to be everywhere in society. You would have the role of 20 startup founders, at once. Concretely, this means identifying interesting ventures, building agentic systems with integrations to the real world, and deploying our agents.

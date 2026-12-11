@@ -34,12 +34,9 @@ E-Book
 Retention Calculator
 More
 About Us
-Monthly Plans
-Custom Development
 Help Center
 Webinars
 Partner
-Per Diem's Guides
 Newsroom
 Releases
 Download App
@@ -116,10 +113,10 @@ We use remote work to hire strong people, move faster, and give the team more fl
 Open positions
 We are growing and looking for people who want to help build the next generation of restaurant software.
 Current open roles:
-QA Engineer
+Senior Product Manager, E-commerce
 Full-Time, Fully Remote
-We're hiring a QA Engineer to help us ship reliable, high-quality software as we scale our AI Operating System for merchants.
-View QA Engineer role
+Own the launch and growth of a new merchant app, from discovery and commerce integrations to marketplace launch and adoption. Requires 6+ years of product management experience in e-commerce.
+View Senior Product Manager, E-commerce role
 Product Manager
 We’re hiring a Product Manager to join our growing product team.
 View Product Manager role

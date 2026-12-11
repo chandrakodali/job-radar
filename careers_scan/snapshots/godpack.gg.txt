@@ -11,5 +11,4 @@ Tap an image to put it on the pack. You can also drop or paste images anywhere.
 Chase items
 Live pulls
 Featured packs
-Leaderboard
 1 pack

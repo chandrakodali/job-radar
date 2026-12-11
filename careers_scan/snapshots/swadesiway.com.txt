@@ -6,9 +6,6 @@ Add Item
 This product has multiple variants. The options may be chosen on the product page
 1 kg
 Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg quantity
-Organic Elaichi Banana (Semi Ripe) 11pcs/kg
-₹ 240.00
-Organic Elaichi Banana (Semi Ripe) 11pcs/kg quantity
 Organic Red Dragon Fruit (2-3 pcs/kg)
 Price range: ₹180.00 through ₹1,050.00
 1 pc (300-400g)
@@ -111,14 +108,12 @@ Organic Brinjal - Small quantity
 Organic Broccoli
 Price range: ₹160.00 through ₹300.00
 Organic Broccoli quantity
-Organic Red Carrot
-Organic Red Carrot quantity
 Organic Celery
 Price range: ₹90.00 through ₹250.00
 750 g
 Organic Celery quantity
 Organic Green Peas – Matar
-Price range: ₹150.00 through ₹280.00
+Price range: ₹135.00 through ₹250.00
 Organic Green Peas - Matar quantity
 Organic Green Lettuce
 Price range: ₹80.00 through ₹150.00
@@ -153,23 +148,20 @@ Light Brown Sesame Seeds quantity
 Bajra Whole
 Price range: ₹60.00 through ₹110.00
 Bajra Whole quantity
-Chingrihuli Red Rice
-Price range: ₹85.00 through ₹160.00
-Chingrihuli Red Rice quantity
 Kalabhat Black Rice
 Price range: ₹145.00 through ₹275.00
 Kalabhat Black Rice quantity
 Kalonji
 Price range: ₹60.00 through ₹115.00
 Kalonji quantity
+Out of stock
+Chingrihuli Red Rice
+Price range: ₹85.00 through ₹160.00
 Slow Chakki Aata
 Stone Ground Khapli Whole Wheat Flour
 Price range: ₹180.00 through ₹850.00
 5 kg
 Stone Ground Khapli Whole Wheat Flour quantity
-Stone Ground Lokwan Whole Wheat Flour
-Price range: ₹90.00 through ₹425.00
-Stone Ground Lokwan Whole Wheat Flour quantity
 Stone Ground Sonamoti Whole Wheat Flour
 Price range: ₹145.00 through ₹690.00
 Stone Ground Sonamoti Whole Wheat Flour quantity
@@ -202,7 +194,8 @@ Barley Flour quantity
 Rice Flour
 Price range: ₹60.00 through ₹100.00
 Rice Flour quantity
-Out of stock
+Stone Ground Lokwan Whole Wheat Flour
+Price range: ₹90.00 through ₹425.00
 Stone-Ground Bajra/Pearl Millet Flour | Cold-pressed
 Price range: ₹65.00 through ₹115.00
 Sprouted Bajra Flour | Cold-pressed
@@ -219,7 +212,6 @@ Unpolished Desi Moong Whole Green
 Price range: ₹110.00 through ₹210.00
 Unpolished Desi Moong Whole Green quantity
 Unpolished Desi Arhar Dal
-Price range: ₹135.00 through ₹250.00
 Unpolished Desi Arhar Dal quantity
 Unpolished Masoor Dal Dhuli – Red Split
 Price range: ₹105.00 through ₹190.00
@@ -349,8 +341,6 @@ Stone-Ground Turmeric Powder quantity
 Stone-Ground Cinnamon Powder (Dalchini)
 Price range: ₹55.00 through ₹100.00
 Stone-Ground Cinnamon Powder (Dalchini) quantity
-White Pepper Whole
-White Pepper Whole quantity
 Black Pepper Whole | Naturally Processed
 Price range: ₹80.00 through ₹145.00
 Black Pepper Whole | Naturally Processed quantity
@@ -375,6 +365,8 @@ Himalayan Forest Honey | Wild Honey
 Price range: ₹340.00 through ₹1,280.00
 Himalayan Forest Honey | Wild Honey quantity
 Unrefined Jaggery Powder
+Unrefined Jaggery Powder quantity
+White Pepper Whole
 Dry Fruits & Nuts
 Dry Fruits Pack
 Price range: ₹1,070.00 through ₹5,335.00
@@ -467,6 +459,9 @@ Combo Packs
 Bilona Desi Rathi Cow Ghee and Himalayan Forest Honey
 Price range: ₹1,470.00 through ₹2,822.00
 Bilona Desi Rathi Cow Ghee and Himalayan Forest Honey quantity
+Bilona Desi Rathi Cow Ghee and Jaggery
+Price range: ₹901.00 through ₹1,690.00
+Bilona Desi Rathi Cow Ghee and Jaggery quantity
 Himalayan Multi-floral Honey
 Price range: ₹504.00 through ₹970.00
 250g x 2
@@ -482,8 +477,6 @@ Wood-pressed Mustard Oil & Bilona Desi Rathi Cow Ghee quantity
 Price range: ₹1,230.00 through ₹2,328.00
 500 ml x 3
 2 Oil and Bilona Desi Rathi Cow Ghee quantity
-Bilona Desi Rathi Cow Ghee and Jaggery
-Price range: ₹901.00 through ₹1,690.00
 Uncategorized
 About Us
 Login

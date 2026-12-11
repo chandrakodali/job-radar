@@ -9,6 +9,7 @@ Founded 2025
 Website LinkedIn X / Twitter
 About Standout
 Standout is an AI talent-agent and hiring marketplace that builds AI agents representing both technology professionals and hiring companies to assess fit and arrange direct introductions. The service is free for candidates, while companies pay when they hire. Founded in 2025 and based in San Francisco, Standout is backed by Y Combinator and has launched products including a developer CLI and 'AI Wrapped' feature.
+Candidate support also includes guidance for self-apply opportunities, resume positioning, interview preparation, offer comparison, and optional voice calls with Standout's AI agent.
 Open positions ( 6 )
 Sales / Talent Scout (General Application)
 Full-time

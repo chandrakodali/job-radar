@@ -1,5 +1,5 @@
 Fulfillment para e-commerce com tecnologia própria, do picking à entrega
-Fulfillment para e-commerce com tecnologia própria: +10 CDs, 99,5% dos pedidos despachados em até 24h e redução de impostos. Fale com um especialista.
+Fulfillment para e-commerce com tecnologia própria: 10 centros de distribuição, 99,5% dos pedidos despachados no mesmo dia e até 60% menos impostos.
 E-commerce próprio
 Eficiência no processo de picking, velocidade de entrega, WhatsApp Tracking e tudo para encantar o cliente.
 Marketplace
@@ -33,8 +33,8 @@ Processo 100% otimizado por IA
 Seu negócio ganha
 Mais conversão via canais
 Centralizamos sua operação de site próprio, marketplaces, B2B e TikTok Shop.
-Até 65% menos impostos e mais velocidade de entrega
-12 centros de distribuição espalhados pelo Brasil — incluindo Extrema-MG e Serra-ES.
+Até 60% menos impostos e mais velocidade de entrega
+10 centros de distribuição espalhados pelo Brasil, incluindo Extrema-MG e Serra-ES.
 Até 40% em redução de frete
 Nossa torre de controle garante a melhor transportadora e o melhor frete para todas as regiões do país.
 Redução do time to market
@@ -71,9 +71,9 @@ de acuracidade
 de estoque
 99,5%
 de pedidos despachados
-em até 24h
-65%
-de redução de impostos
+no mesmo dia
+60%
+menos impostos
 com incentivos fiscais
 +1MM
 de pedidos entregues
@@ -125,15 +125,15 @@ Tire suas dúvidas sobre nossa logística inteligente e operação multicanal
 O que é a Estoca e quais serviços oferece?
 A Estoca é uma plataforma de logística inteligente especializada em fulfillment, com foco nos segmentos de beleza e wellness. Oferecemos orquestração logística end-to-end — armazenagem, gestão de pedidos, picking, packing personalizado e expedição — unificando site próprio, marketplaces, lojas físicas (B2B) e TikTok Shop numa única operação, com tecnologia própria (WMS, OMS, TMS) e um assistente de IA que otimiza o processo.
 Em quais regiões do Brasil a Estoca opera?
-Contamos com mais de 10 centros de distribuição estrategicamente localizados pelo Brasil, incluindo unidades em Cotia-SP, Vargem Grande Paulista-SP, Itapevi-SP, Extrema-MG, Serra-ES e Recife-PE, entre outras. Essa rede garante cobertura nacional com prazos de entrega reduzidos e, para pedidos integrados até 12h, despacho no mesmo dia (D0).
+Contamos com 10 centros de distribuição estrategicamente localizados pelo Brasil, incluindo unidades em Cotia-SP, Vargem Grande Paulista-SP, Itapevi-SP, Extrema-MG, Serra-ES e Recife-PE, entre outras. Essa rede garante cobertura nacional com prazos de entrega reduzidos e, para pedidos integrados até 12h, despacho no mesmo dia (D0).
 Como funciona o fulfillment da Estoca?
 Recebemos seus produtos, armazenamos com gestão de estoque em tempo real, processamos pedidos automaticamente e realizamos picking e packing personalizado — com papel de seda, cuidado no detalhe e foto/vídeo do pedido no momento do empacotamento. Depois, despachamos com o apoio da nossa torre de controle de transportadoras, que garante o melhor frete e as melhores janelas de coleta, e o cliente final acompanha tudo por rastreio personalizado e WhatsApp Tracking.
 Quais canais de venda e plataformas a Estoca integra?
 Centralizamos sua operação multicanal: e-commerce próprio, marketplaces, lojas físicas/B2B e TikTok Shop — sendo a primeira plataforma brasileira a se integrar com esse canal. Também temos integrações nativas com os principais ERPs e plataformas de vendas, como Shopify, VTEX, Bling, Olist, TOTVS e Omie.
 Qual o diferencial tecnológico da Estoca?
-Além do WMS, OMS e TMS próprios, temos um assistente de Inteligência Artificial que otimiza o processo logístico de ponta a ponta e apoia o atendimento, combinado com Account Managers dedicados. Isso se traduz em resultados como 98% de acuracidade de estoque, 99,5% dos pedidos despachados em até 24h, mais de 1 milhão de pedidos despachados por mês e mais de R$3 bilhões em GMV movimentado por ano.
+Além do WMS, OMS e TMS próprios, temos um assistente de Inteligência Artificial que otimiza o processo logístico de ponta a ponta e apoia o atendimento, combinado com Account Managers dedicados. Isso se traduz em resultados como 98% de acuracidade de estoque, 99,5% dos pedidos despachados no mesmo dia, mais de 1 milhão de pedidos despachados por mês e mais de R$3 bilhões em GMV movimentado por ano.
 A Estoca ajuda a reduzir custos, além da logística?
-Sim — nossos armazéns contam com incentivos fiscais que podem reduzir em até 65% os impostos (ICMS e DIFAL) da operação, e nosso hub de transportadoras negocia fretes consolidados, com redução de até 40% no prazo de entrega e até 30% no custo de frete.
+Sim — nossos armazéns contam com incentivos fiscais que garantem até 60% menos impostos (ICMS e DIFAL) na operação, e nosso hub de transportadoras negocia fretes consolidados, com redução de até 40% no prazo de entrega e até 30% no custo de frete.
 Como a Estoca melhora a experiência do cliente final?
 Personalização do pedido (embalagem, cartinhas, fragrância), foto e vídeo do pedido no empacotamento, notificações via WhatsApp Tracking e uma página de rastreio com a identidade visual da sua marca — tudo pensado para aumentar a confiança e a recompra.
 Como posso começar a usar os serviços da Estoca?

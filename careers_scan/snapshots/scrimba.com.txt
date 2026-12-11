@@ -1,5 +1,5 @@
-New in Learn Python: Part IV, Dictionaries & Data. Free Course!
-Start Part IV
+Machine Learning in Python
+New Course
 Dismiss
 Become a Better Dev
 We teach you the essential skills to succeed as a dev in the AI age.
@@ -9,12 +9,12 @@ Join 2 million learners from companies like
 Discover
 Started
 Completed
-Filter 74 results...
+Filter 75 results...
 Most Popular
 The Fullstack Developer Path
 Fullstack 20 modules Beginner Duration
 114.6 hrs
-Learn the entire stack from backend to frontend. Focused on hireable skills from the JavaScript ecosystem, including React, Node, Express, Next, TypeScript, and even AI engineering. A one-stop shop for breaking into tech.
+Learn the entire stack, from backend to frontend. Focused on hireable JavaScript skills like React, Node, Express, Next, TypeScript, and AI engineering. A one-stop shop for breaking into tech.
 Pro Hot
 Learn Agentic Coding
 AI 31 lessons Intermediate Duration
@@ -34,21 +34,21 @@ Learn the basics of JavaScript by solving 140+ interactive coding challenges. Al
 The Backend Developer Path
 Backend_ 12 modules Intermediate Duration
 40.1 hrs
-The comprehensive path to becoming a backend developer. Focused on in-demand skills from the JavaScript ecosystem, including Node, Express, and TypeScript, this path also explores databases, cybersecurity, DevOps, APIs, algorithms, and more.
+The comprehensive path to becoming a backend developer. Learn in-demand JavaScript skills like Node, Express, and TypeScript, plus databases, cybersecurity, DevOps, APIs, algorithms, and more.
 Pro Updated
 Learn AI Agents
 AI 32 lessons Intermediate Duration
 2.9 hrs
-Go beyond chatbots and learn how to build AI agents that reason, use tools, call APIs, and complete multi-step tasks. Create LLM-powered systems that plan, make decisions, and take meaningful action in real-world applications.
+Go beyond chatbots and build AI agents that reason, use tools, call APIs, and complete multi-step tasks. Create LLM-powered systems that plan, make decisions, and take action in real-world apps.
 Pro
 The Frontend Developer Path
 Frontend 13 modules Beginner Duration
 81.8 hrs
-Launch your career as a frontend developer with this immersive path. Created in collaboration with Mozilla MDN, ensuring that you'll learn the latest best practices for modern web development, and stand out from other job applicants.
+Launch your career as a frontend developer with this immersive path. Made with Mozilla MDN, so you learn the latest best practices for modern web development and stand out from other applicants.
 Learn HTML and CSS
 CSS 6 modules Beginner Duration
 6.4 hrs
-This course will teach you HTML and CSS through building and deploying five awesome projects. It is also fully interactive, with over 75 coding challenges. There are no prerequisites, so it is suitable for absolute beginners.
+Learn HTML and CSS by building and deploying five awesome projects, with over 75 interactive coding challenges. There are no prerequisites, so it's perfect for absolute beginners.
 The AI Engineer Path
 AI 9 modules Intermediate Duration
 13.2 hrs
@@ -60,11 +60,11 @@ Pro New
 Learn Cybersecurity
 Backend 4 modules Intermediate Duration
 5.1 hrs
-Learn the security mindset that separates professional developers from hobbyists. Through hands-on challenges, you'll learn to identify vulnerabilities, defend against common attacks, and build applications users can trust.
+Learn the security mindset that sets professional developers apart. Through hands-on challenges, you'll identify vulnerabilities, defend against common attacks, and build apps users can trust.
 Data Structures and Algorithms
 Algorithms 61 lessons Advanced Duration
 4.7 hrs
-Build a solid foundation in data structures and algorithms, the key to writing efficient code and acing technical interview challenges. You'll learn Big O, recursion, sorting, searching, and core data structures like stacks, queues, trees, and graphs, all with tons of challenges.
+Build a solid foundation in data structures and algorithms, the key to efficient code and technical interviews. Learn Big O, recursion, sorting, searching, stacks, queues, trees, and graphs, with tons of challenges.
 Learn Python
 Python 4 modules Beginner Duration
 6 hrs

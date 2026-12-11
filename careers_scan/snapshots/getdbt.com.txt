@@ -28,7 +28,6 @@ Global Alliance Lead, Capgemini
 Remote, California, United States, AMER
 Apply
 Remote, Colorado, United States, AMER
-Senior Partner Manager
 Partner Sales Manager
 Analytics Department
 Senior Product Analyst
@@ -56,7 +55,6 @@ Toronto, Ontario, Canada
 Software Engineer
 Senior Software Engineer
 Software Development Engineer in Test II
-Principal Software Engineer, AI Tooling & Adoption
 Staff Software Engineer, Full Stack
 Staff Software Engineer, Fusion Adapters
 Staff Software Engineer, Developer Productivity
@@ -92,6 +90,8 @@ Principal Software Engineer
 Remote, Arizona, United States, AMER
 Senior Staff Forward Deployed Engineer
 AI Technical Engineer
+Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin (dbt)
+Technical Program Manager, Reliability
 Finance Department
 Global Payroll Analyst
 GTM Finance Manager
@@ -165,8 +165,6 @@ Strategic Account Manager (Denver)
 Strategic Account Manager (Oakland)
 Lead, Competitive Intelligence Specialist
 Sales/Business Development Team
-Business Development Representative, German Speaking
-Dublin, Dublin, Ireland, EMEA
 Sales Development Representative, Italian and Spanish Speaker
 IRL - Dublin (dbt)
 Business Development Rep, Enterprise, DACH

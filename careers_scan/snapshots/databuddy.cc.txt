@@ -1,32 +1,11 @@
-Features
-Web analytics
-Product analytics
-Session replay
-Revenue
-Customer analytics
-Uptime monitoring
-Error tracking
-Web Vitals
-Feature flags
-Short links
-Databunny
-MCP server
-Resources
-Docs
-Blog
-Changelog
-Compare
-Pricing
-Sign in
-Work with us on privacy-first analytics
-We're a small, remote team building Databuddy. We're hiring a founding engineer and an SDR, and we still want to hear from sharp builders who care about privacy-first analytics.
-See open roles
-Small team
-Remote-first
-Real ownership
-Privacy-first
-Open roles
-Current openings. If one fits, apply directly.
+Backed by Y Combinator
+Help companies understand what changes across their business.
+Join a small remote team, work directly with the founders and own your work.
+See open roles Apply by email
+We're hiring for these roles.
+Our roles are remote and full time. Apply directly by email.
+Founding engineer Full-time · Remote
+Sales development representative Full-time · Remote
 Founding engineer
 Full-time · Remote
 Apply for founding engineer
@@ -63,26 +42,16 @@ Clear written and spoken English
 Excited about developer tools, analytics, or privacy tech
 Experience selling to founders, growth, or engineering buyers
 Prior work at an early-stage startup where you wore more than one hat
-Two ways to work with us
-Not the open role above? You can still join the ambassador program or pitch us directly.
-For builders who love the product
-Join the ambassador program
-If you're already using Databuddy and want to help grow it, the ambassador program comes with early access, a private channel, and a direct line to the team.
-Become an ambassador
-For roles we haven't posted
-Pitch us directly
-If you'd genuinely move the needle outside the open roles (analytics, distributed systems, developer tooling, design, DevRel) send a short note and links to things you've built.
-support@databuddy.cc
-How we work
-No perks page, no ping-pong table. Just the principles that actually shape the day-to-day.
-Remote, async by default
-The team is spread across timezones. Deep work beats standups. Write things down so the next person (or the next you) doesn't have to ask.
-Ship small, ship often
-Short branches, reviewed PRs against staging, straight to production. Big rewrites are a smell. If a change takes more than a week, it's probably wrong.
-One stack, one repo
-TypeScript everywhere, Bun, Turborepo, Next.js, Elysia, Drizzle, ClickHouse, Redis. You'll touch most of it within the first month.
-Privacy isn't negotiable
-Sustainable pace
-No crunch, no theatre. We want people who'll still be here in three years, not people who'll burn out in three months.
-Feedback is a gift
-We keep feedback direct, specific, and kind, and we review code hard because we trust each other. If something's broken, say it. If something's great, say that too.
+We work remotely and ship at a sustainable pace.
+Work across time zones
+We work remotely and asynchronously. We write things down so work can continue across time zones.
+Short branches and frequent releases
+We keep branches short and ship often. Pull requests go through rigorous code reviews.
+One TypeScript codebase
+We use Bun, Turborepo, Next.js, Elysia, Drizzle, ClickHouse and Redis in one TypeScript monorepo. You'll work across most of it in your first month.
+A sustainable pace
+We work at a sustainable pace without crunch. We give specific feedback directly and kindly.
+Your work may fit a role we haven't listed.
+We're also interested in people working in analytics, distributed systems, developer tooling, design and DevRel.
+Introduce yourself
+Send a short note to support@databuddy.cc with links to things you've built.

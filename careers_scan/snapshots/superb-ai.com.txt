@@ -11,7 +11,7 @@ AI Research Consultant
 채용 시 마감
 Business
 AI Consultant
-경력 4 ~ 7년
+경력 10년 이상
 정규직
 KR Office
 AI Solutions Engineer
@@ -25,8 +25,8 @@ Consulting PM
 Project Management
 경력 10 ~ 15년
 Forward Deployed Engineer
-경력 무관
 경력 5년 이상
+경력 무관
 Infrastructure Engineer
 Infra
 IR Lead
@@ -40,8 +40,6 @@ Machine Learning Engineer (Physical AI)
 Machine Learning Engineer (Physical AI, 전문연구요원)
 Machine Learning Engineer (전문연구요원)
 Project Manager (AI/Software)
-Proposal Consultant
-경력 5 ~ 10년
 Robotics Engineer
 경력 3년 이상
 Robotics Engineer (5+)
@@ -50,7 +48,6 @@ Visual Contents Designer
 Design
 경력 3 ~ 7년
 수행 PM (광주, 1년 계약직)
-경력 10년 이상
 계약직
 수행 PM (대구, 1년 계약직)
 수행 PM (대전, 1년 계약직)

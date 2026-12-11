@@ -2,12 +2,13 @@ Careers
 Join the team.
 We are hiring in San Francisco and Lausanne. If you're eager to work with a fast-moving team of engineers and scientists and make an impact in the world, we want to hear from you!
 Process Engineer Lausanne Full-time · On-site
-Photonics Engineer San Francisco / Lausanne Full-time · On-site
 Optical Test and Characterization Engineer Lausanne Full-time · On-site
 Photonics Device Physicist San Francisco / Lausanne Full-time · On-site
-Sr. Optical Systems Engineer San Francisco Full-time · On-site
 Sr. Electrical Engineer San Francisco Full-time · On-site
 Lead Network and Product Systems Engineer San Francisco Full-time · On-site
-Sr. Optomechanical Engineer San Francisco Full-time · On-site
 AI and Data Infrastructure Engineer San Francisco Full-time · On-site
+Mixed-Signal IC Design Engineer San Francisco Full-time · On-site
+Sr. Optical Systems Engineer San Francisco Full-time · On-site
+Optomechanical Packaging Engineer San Francisco Full-time · On-site
+Photonics Engineer San Francisco / Lausanne Full-time · On-site
 Don't see your role? Tell us what you would build.

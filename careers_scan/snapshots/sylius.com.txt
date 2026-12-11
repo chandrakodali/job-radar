@@ -39,10 +39,12 @@ Sylius
 Connect
 Docs
 Addons
-NEW
 Academy
 Certification
 Demo
+NEW
+Partner
+Portal
 Community
 Events
 Blog

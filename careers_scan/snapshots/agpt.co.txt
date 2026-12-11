@@ -328,7 +328,7 @@ Save 15% with annual billing. See plans and billing options
 A FEW GOOD QUESTIONS
 Get to know
 your new team.
-Explore the docs
+Explore the docs See how AutoGPT compares
 What is an AutoGPT Expert?
 An Expert is an AI specialist you can work with directly. Each has a role, instructions, skills, and workflows for a particular kind of work. Hire a ready-made expert or create your own, then give it the context and app access it needs.
 What does Otto do?

@@ -1,12 +1,14 @@
 Work at Lucebox.
 Building local AI hardware and an open source engine, YC-backed.
 Open roles
+Founding Inference Engineer
+Build the open source inference engine behind Lucebox.
+Milan, Italy · Hybrid
 Founding AI Researcher
 Research how models keep getting better after they ship.
 Milan, Italy · Hybrid · €70-120k + 1-2% equity
 General application
 Don't see your role? Tell us why you'd be great at Lucebox.
-Milan, Italy · Hybrid
 Bonus: a pull request to our open source engine counts in your favour, including one you sent before. It's optional.
 What you'd work on
 The engine
@@ -17,4 +19,4 @@ The platform
 Build a machine that improves itself. A Lucebox should get better the longer it runs, by itself, with nothing leaving the machine. You'd write the software that makes that happen, and everything around it.
 How we work
 In the open
-The engine is Apache 2.0 and has 70+ contributors. Every benchmark goes on the blog with its setup.
+The engine is Apache 2.0 and has 75+ contributors. Every benchmark goes on the blog with its setup.

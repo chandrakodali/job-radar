@@ -58,6 +58,7 @@ Yes, depending on the location - we can support and guide your relocation.
 Legora aOS
 Word Add-in
 Outlook Add-in
+Excel Add-in
 Editor
 Mobile app
 Tabular Review
@@ -81,6 +82,13 @@ In-house
 In-house SMB
 Public sector
 Private equity
+Careers
+Blog
+Engineering
+Legora for Good
+Press
+About
+Contact
 Certified
 GDPR
 AICPA SOC
@@ -91,15 +99,9 @@ Introducing Legora BAR
 November 2026
 October 2026
 September 2026
-Careers
-Blog
-Engineering
-Press
-About
-Contact
+Legal
 Security Policy
 LinkedIn
 Instagram
 Youtube
-Legal
 Social

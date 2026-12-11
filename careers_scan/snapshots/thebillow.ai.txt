@@ -8,6 +8,9 @@ Data Engineer San Francisco, CA / Remote · Full-time
 Sales
 Nothing open right now, but we expect to hire here soon.
 Operations
+How to apply
+Select a role above to open an email addressed to Joan with the position in the subject line. If you use webmail, you can email joan@thebillow.ai directly. Include the role title and where you’d like to work.
+A project you’ve worked on is a good way to introduce yourself. For instance, if you’ve built a data integration, tell us what the source data looked like, what could go wrong, and how the person using it knew the result was right. A few sentences are enough to give us context for a conversation.
 Don’t see your role?
 If you’d be good at something we haven’t posted, tell us what it is and what you’d do in the first month.
 Get in touch →
