@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**192 jobs**, newest first. Updated Fri Dec 11, 6:53 AM CST from 15,868 company job boards and other sources.
+**193 jobs**, newest first. Updated Fri Dec 11, 7:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (3)](#friday-dec-11-3) · [Thu 10 (25)](#thursday-dec-10-25) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (33)](#friday-dec-4-33)
+Coverage check: of 4,626 matching jobs that job sites and feeds listed this week, 2,390 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 11 (3)
+Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (25)](#thursday-dec-10-25) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (33)](#friday-dec-4-33)
+
+## Friday, Dec 11 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:52 AM | [Platform Operations Engineer - Remote US](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4732) | Akamai Technologies | United States (remote) | 72 | 2+ yrs exp |
 | 6:34 AM | [Software Technical Leader - Reliability Platforms SRE](https://mercadolibre.eightfold.ai/careers/job/44445345) | Mercadolibre | CABA, CABA, AR (onsite) | 70 |  |
 | 1:00 AM | [DevOps](https://news.ycombinator.com/item?id=50849597) | Ratehub Inc | Remote (US) (remote) | 57 | no future H-1B sponsorship |
 | 1:00 AM | [Site Reliability Engineer](https://news.ycombinator.com/item?id=50849597) | Ratehub Inc | Remote (US) (remote) | 57 | no future H-1B sponsorship |
