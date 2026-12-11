@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**192 jobs**, newest first. Updated Fri Dec 11, 2:53 AM CST from 15,868 company job boards and other sources.
+**190 jobs**, newest first. Updated Fri Dec 11, 3:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
+83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (25)](#thursday-dec-10-25) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (36)](#friday-dec-4-36)
+Coverage check: of 4,545 matching jobs that job sites and feeds listed this week, 2,340 (51%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (25)](#thursday-dec-10-25) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (34)](#friday-dec-4-34)
 
 ## Thursday, Dec 10 (25)
 
@@ -194,7 +196,7 @@ Jump to: [Thu 10 (25)](#thursday-dec-10-25) · [Wed 9 (47)](#wednesday-dec-9-47)
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (36)
+## Friday, Dec 4 (34)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -232,8 +234,6 @@ Jump to: [Thu 10 (25)](#thursday-dec-10-25) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 8:37 AM (seen) | [Senior AWS Cloud Engineer](https://ats.rippling.com/sparq/jobs/289a8ef2-54fb-46bb-9888-70c5b0f06bdb) | Sparq | United States (remote) | 37 | senior title, years not stated |
 | 7:07 AM (seen) | [Site Reliability Engineer](https://app.dover.com/apply/ixopay/9e44619b-92d0-4b6a-a9e9-c94eb6dca5fa) | Ixopay | United States (remote) | 47 |  |
 | 3:54 AM | [Infrastructure Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=beb9960c-acce-44eb-beb5-775ef89b3ee8&ccId=19000101_000001&jobId=9201639834805_825&lang=en_US) | Beb9960C Acce 44Eb Beb5 775Ef… | Faribault, MN | 60 | 3+ yrs exp |
-| 3:07 AM (seen) | [Senior Software Engineer - Terraform Search HashiCorp](https://careers.ibm.com/careers/JobDetail?jobId=146313) | IBM | Multiple Cities (hybrid) | 40 | senior title, years not stated |
-| 3:07 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (385)
 
