@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**371 jobs**, newest first. Updated Thu Dec 10, 6:57 PM CST from 15,823 company job boards and other sources.
+**371 jobs**, newest first. Updated Thu Dec 10, 7:13 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-283 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,225 matching jobs that job sites and feeds listed this week, 1,120 (34%) were already found on the employers' own boards; the rest are listed from those sources.
+282 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (18)](#thursday-dec-3-18)
 
@@ -244,7 +242,7 @@ Jump to: [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 3:25 PM | [Business Services Support Specialist](https://job-boards.greenhouse.io/oneazcreditunion/jobs/4539482009) | Oneazcreditunion | 2355 W Pinnacle Peak Rd, Phoenix, AZ 85… | 75 | 1+ yrs exp |
 | 3:07 PM | [Overnight Security Associate](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28169) | Efuq Fa Us6 Oraclecloud Com | Orlando, FL, United States (onsite) | 80 | entry-level title |
 | 2:56 PM | [Systems Support Specialist I](https://job-boards.greenhouse.io/northmarq/jobs/5504323008) | Northmarq | Minneapolis, Minnesota, United States | 80 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
-| 2:51 PM | [Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714141) | HEARTLAND BUSINESS SYSTEMS LLC | Plymouth, MN, United States +1 more (remote) | 67 | 1+ yrs exp; staffing/consulting firm: verify it's real |
+| 2:51 PM | [Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714141) | HEARTLAND BUSINESS SYSTEMS LLC | Plymouth, MN, United States (remote) | 67 | 1+ yrs exp; staffing/consulting firm: verify it's real |
 | 2:38 PM | [Test Center Administrator ( San Antonio, TX- Temporary)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26690) | Hccz Fa Em3 Oraclecloud Com | San Antonio, TX, United States (onsite) | 80 | 1+ yrs exp |
 | 2:29 PM | [Customer Support Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4662957) | True Fitness Technology Inc | Saint Charles, MO, United States | 70 | 1+ yrs exp; no future H-1B sponsorship |
 | 2:27 PM (seen) | [it technical support analyst open to new graduates](https://careersen-wonderbrands.icims.com/jobs/31448/it-technical-support-analyst-%28open-to-new-graduates%29/job) | Wonderbrands |  | 55 | entry-level title; location unclear |
