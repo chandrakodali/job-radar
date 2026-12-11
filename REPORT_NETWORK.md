@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Fri Dec 11, 1:01 PM CST from 15,823 company job boards and other sources.
+**48 jobs**, newest first. Updated Fri Dec 11, 1:17 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 921 matching jobs that job sites and feeds listed this week, 303 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (7)](#friday-dec-4-7)
+Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (6)](#friday-dec-4-6)
 
 ## Friday, Dec 11 (4)
 
@@ -82,7 +80,7 @@ Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 55 | senior title, years not stated |
 | 3:28 PM (seen) | [Sr. Network Engineer](https://ats.rippling.com/gloo-llc/jobs/b6913d39-7586-48c4-8528-42fa3e46909d) | Gloo Llc | Remote (United States) (remote) | 37 | senior title, years not stated |
 
-## Friday, Dec 4 (7)
+## Friday, Dec 4 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -92,7 +90,6 @@ Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 6:12 PM | [Network & Security Administrator – Korean/English Bilingual](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264636-network-security-administrator-korean-english-bilingual) | SBTGlobalInc | Holland, MI, United States | 50 | network work in the text |
 | 5:49 PM | [NOC Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87616543-c1d3-49c7-ada3-e98095b80e63&ccId=19000101_000001&jobId=9201424537565_1&lang=en_US) | 87616543 C1D3 49C7 Ada3 E9809… | Charlotte, NC; IA; KS; WV; NV; MA; Remo… | 75 | 0-2 yrs exp |
 | 5:47 PM | [Network & IT Infrastructure Administrator - Must Bilingual in Korean](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017263647-network-it-infrastructure-administrator-must-bilingual-in-korean) | SBTGlobalInc | Los Angeles, CA, United States | 45 | 3+ yrs exp; network work in the text |
-| 1:06 PM | [Sr. Network Services Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200697255/sr-network-services-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
