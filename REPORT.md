@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Fri Dec 11, 4:37 PM CST from 15,823 company job boards and other sources.
+**194 jobs**, newest first. Updated Fri Dec 11, 4:54 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 81 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,841 matching jobs that job sites and feeds listed this week, 2,532 (52%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 11 (34)](#friday-dec-11-34) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (7)](#friday-dec-4-7)
+Jump to: [Fri 11 (34)](#friday-dec-11-34) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (6)](#friday-dec-4-6)
 
 ## Friday, Dec 11 (34)
 
@@ -233,7 +231,7 @@ Jump to: [Fri 11 (34)](#friday-dec-11-34) · [Thu 10 (27)](#thursday-dec-10-27) 
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (7)
+## Friday, Dec 4 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -243,7 +241,6 @@ Jump to: [Fri 11 (34)](#friday-dec-11-34) · [Thu 10 (27)](#thursday-dec-10-27) 
 | 6:22 PM | [Project Engineer – Public Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702930) | WESTWOOD PROFESSIONAL SERVICE… | Dallas, TX, United States | 53 | 3+ yrs exp |
 | 5:59 PM | [Offensive Hardware Security Engineer, Platform Security](https://job-boards.greenhouse.io/anthropic/jobs/5501536008) | Anthropic | New York City, NY; San Francisco, CA; S… | 65 |  |
 | 5:47 PM | [Network & IT Infrastructure Administrator - Must Bilingual in Korean](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017263647-network-it-infrastructure-administrator-must-bilingual-in-korean) | SBTGlobalInc | Los Angeles, CA, United States | 60 | 3+ yrs exp |
-| 4:40 PM | [Systems Administrator II - Hybrid in Okemos, MI (SSA-2026-12)](https://jobs.lever.co/agatesoftware/c9a0be03-1b05-476b-86f8-9ee67fe553d6) | Agate Software | Okemos, MI (hybrid) | 45 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (362)
 
