@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Fri Dec 11, 5:53 AM CST from 15,868 company job boards and other sources.
+**191 jobs**, newest first. Updated Fri Dec 11, 6:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,614 matching jobs that job sites and feeds listed this week, 2,380 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 11 (2)](#friday-dec-11-2) · [Thu 10 (25)](#thursday-dec-10-25) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (33)](#friday-dec-4-33)
 
@@ -239,7 +241,7 @@ Jump to: [Fri 11 (2)](#friday-dec-11-2) · [Thu 10 (25)](#thursday-dec-10-25) ·
 | 8:37 AM (seen) | [Senior AWS Cloud Engineer](https://ats.rippling.com/sparq/jobs/289a8ef2-54fb-46bb-9888-70c5b0f06bdb) | Sparq | United States (remote) | 37 | senior title, years not stated |
 | 7:07 AM (seen) | [Site Reliability Engineer](https://app.dover.com/apply/ixopay/9e44619b-92d0-4b6a-a9e9-c94eb6dca5fa) | Ixopay | United States (remote) | 47 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (385)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (386)
 
 <details><summary>Show</summary>
 
@@ -248,6 +250,7 @@ Jump to: [Fri 11 (2)](#friday-dec-11-2) · [Thu 10 (25)](#thursday-dec-10-25) ·
 | date only | [Wafer Level Reliability Engineer](https://micron.eightfold.ai/careers/job/45979641) | Micron | Boise, ID, US (onsite) | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Senior Systems Administrator](https://apply.workable.com/thrive-7/j/88FA5C7D75/) | Thrive 7 | Foxborough, Massachusetts, United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Systems Administrator 3rd Shift](https://apply.workable.com/ignite-33/j/FF77354F8F/) | Ignite 33 | Memphis, Tennessee, United States | 45 | rules: 3+ yrs exp; needs: U.S. Citizenship Required |
+| 6:03 AM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/Miratech1/744000166640120-site-reliability-engineer) | Miratech1 | Canada, USA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:40 AM | [Site Reliability Engineering](https://jobs.smartrecruiters.com/Miratech1/744000166635706-site-reliability-engineering-) | Miratech1 | Canada, USA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:38 AM | [DevSecOps / Python Engineer](https://jobs.lever.co/jobgether/a06ae630-c974-41d2-ac96-ffed0c15f002) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust clearance |
 | 9:05 PM | [Senior Linux Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205258584577_43&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 30 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
