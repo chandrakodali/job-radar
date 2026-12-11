@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**338 jobs**, newest first. Updated Fri Dec 11, 2:23 PM CST from 15,823 company job boards and other sources.
+**337 jobs**, newest first. Updated Fri Dec 11, 2:41 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-285 repeat listings (same company and title in another place or on another source) are merged into one row.
+284 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,556 matching jobs that job sites and feeds listed this week, 1,213 (34%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 11 (37)](#friday-dec-11-37) · [Thu 10 (53)](#thursday-dec-10-53) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (20)](#friday-dec-4-20)
+Jump to: [Fri 11 (37)](#friday-dec-11-37) · [Thu 10 (53)](#thursday-dec-10-53) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (19)](#friday-dec-4-19)
 
 ## Friday, Dec 11 (37)
 
@@ -363,7 +361,7 @@ Jump to: [Fri 11 (37)](#friday-dec-11-37) · [Thu 10 (53)](#thursday-dec-10-53) 
 | 3:26 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829787) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:58 AM | [Help Desk Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79925424-92fe-42ae-ac9d-6c055f0a8336&ccId=19000101_000001&jobId=9201317967062_9&lang=en_US) | 79925424 92Fe 42Ae Ac9D 6C055… | Charlotte, NC | 70 | entry level (from the text); no future H-1B sponsorship |
 
-## Friday, Dec 4 (20)
+## Friday, Dec 4 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -386,9 +384,8 @@ Jump to: [Fri 11 (37)](#friday-dec-11-37) · [Thu 10 (53)](#thursday-dec-10-53) 
 | 3:24 PM | [Cyber Security Application Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215322) | DTCC | Tampa, FL, United States | 75 | entry-level title |
 | 3:21 PM (seen) | [Associate Application Developer IBM Tech & Red Hat - 2027](https://careers.ibm.com/careers/JobDetail?jobId=128806) | IBM | BATON ROUGE, United States (hybrid) | 65 | entry-level title |
 | 2:41 PM | [Print Support Specialist](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9208) | Cbha Fa Us2 Oraclecloud Com | Austin, TX, United States (onsite) | 80 | 1+ yrs exp |
-| 2:30 PM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/692391) | Elar Fa Us2 Oraclecloud Com | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1584)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1547)
 
 <details><summary>Show</summary>
 
