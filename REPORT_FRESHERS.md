@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**354 jobs**, newest first. Updated Fri Dec 11, 1:39 AM CST from 15,868 company job boards and other sources.
+**354 jobs**, newest first. Updated Fri Dec 11, 2:23 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 281 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,361 matching jobs that job sites and feeds listed this week, 1,157 (34%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (63)](#friday-dec-4-63)
 
@@ -397,7 +399,7 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Orlando](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829501) | Macy's | Orlando, FL, United States | 75 | entry-level title |
 | 3:25 AM | [Rotational Analyst, 2027 Leadership Development Program](https://jobs.lever.co/ion/0c3afe1b-2d76-40d3-bb66-3269dee1cecd) | ION Group | New York or Chicago (onsite) | 80 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1567)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1565)
 
 <details><summary>Show</summary>
 
@@ -406,7 +408,9 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | date only | [AI Security Engineer (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032659EXTERNALENGLOBAL) | Cisco | New York, New York, United States of Am… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [AI / ML (Computer Vision) Engineer](https://apply.workable.com/ignite-33/j/1B39DF7587/) | Ignite 33 | Ashburn, Virginia, United States | 60 | rules: 4+ yrs exp; needs: Must be a U.S. Citizen |
 | date only | [Data Center Installation Engineer](https://apply.workable.com/ignite-33/j/3FA60FA32F/) | Ignite 33 | Suitland, Maryland, United States | 60 | rules: 3+ yrs exp; needs: Public Trust clearance |
+| date only | [APPLICATION DEVELOPER](https://jobs.atos.net/job/Alpharetta-APPLICATION-DEVELOPER-GA-30004/1465356333/) | Atos | Alpharetta, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:53 AM | [Machine Learning Signal Processing Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=00a315c7-e5f5-4392-94c9-185170c8222a&ccId=19000101_000001&jobId=9205254082465_37&lang=en_US) | 00A315C7 E5F5 4392 94C9 18517… | Berkeley, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 1:52 AM | [MarTech Solutions Consultant](https://jobs.lever.co/jobgether/64fb55e6-fbdd-4cba-aad8-90153a6a1b4f) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:25 AM | [Data Scientist](https://jobs.ashbyhq.com/rainfallhealth/626a71bd-749d-4d40-b1c6-b21779d3dd28) | Rainfallhealth | San Francisco (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:09 AM | [Implementation Consultant](https://jobs.ashbyhq.com/wealthbox/6d287b13-e9b7-44e0-87a0-19eb36f14dbe) | Wealthbox | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:54 PM (seen) | [Technical Service Specialist (Cold Side)](https://jobs.jobvite.com/parts-town/job/oc5dBfwP) | Parts Town | 3 Locations +1 more | 35 | rules: 15+ yrs exp; E-Verify; asks for 15+ years of experience |
@@ -801,7 +805,5 @@ Jump to: [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 11:37 AM | [Solutions Consultant](https://jobs.ashbyhq.com/ivo-inc/b71dc5ad-1bd3-4337-baf1-fb21b472dfb7) | Ivo Inc | New York, NY (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:36 AM | [Solution Engineer](https://jobs.ashbyhq.com/snowflake/fe77a5fd-b18a-4da5-b725-94555fd9d44f) | Snowflake | US-NC-Remote; US-GA-Remote; US-FL-Remot… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:36 AM | [Software Engineer - Product Consumer (Hybrid)](https://job-boards.greenhouse.io/enova/jobs/8469643) | Enova | Chicago, IL | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:27 AM | [Software Engineer](https://jobs.ashbyhq.com/cowboyspace/7014b89b-8655-4a27-95a4-7a2300168abb) | Cowboy Space | San Carlos, CA or Kent, WA (onsite) | 65 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
-| 11:27 AM | [Flight Software Engineer](https://jobs.ashbyhq.com/cowboyspace/0599e3f2-5178-4135-bbeb-65a5ca70bef6) | Cowboy Space | Kent, Washington (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 
 </details>
