@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**80 jobs**, newest first. Updated Fri Dec 11, 7:13 AM CST from 15,868 company job boards.
+**81 jobs**, newest first. Updated Fri Dec 11, 7:58 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (2)](#friday-dec-11-2) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8)
+Coverage check: of 6,463 matching jobs that job sites and feeds listed this week, 3,522 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 11 (2)
+Jump to: [Fri 11 (3)](#friday-dec-11-3) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8)
+
+## Friday, Dec 11 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer](https://dth.avature.net/en_US/careers/JobDetail/Software-Development-Engineer/27842) | Delta Global Technology Hub |  | 45 | location unclear; requires Java |
+| 7:58 AM | [Software Engineer (Developer Relations, SI Integrations)](https://job-boards.greenhouse.io/bandwidth/jobs/8448193) | Bandwidth | Raleigh, NC | 60 | 2+ yrs exp; requires Java |
 | 1:36 AM | [Software Engineer II - Supply Chain](https://jobs.lever.co/jobgether/37433a5a-5e95-4a9f-b4d9-fcd8603b1808) | Jobgether | US (remote) | 37 | 3+ yrs exp; requires Java |
 
 ## Thursday, Dec 10 (19)
@@ -134,6 +137,7 @@ Jump to: [Fri 11 (2)](#friday-dec-11-2) · [Thu 10 (19)](#thursday-dec-10-19) ·
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Engineer – Senior (GCCS-J)](https://vivsofttechnologiesfa.applytojob.com/apply/5x6kr3hwK0/Software-Engineer-Senior-GCCSJ) | VivSoft Technologies | Fort Meade, MD | 30 | rules: 8+ yrs exp; senior title; requires Java; needs: TS/SCI clearan… |
 | 8:15 PM | [PIDS Software Programmer (Java/Oracle)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad333ea2-8bdb-4f34-a4b4-928a2644de1c&ccId=19000101_000001&jobId=9207648008992_34&lang=en_US) | Ad333Ea2 8Bdb 4F34 A4B4 928A2… | San Antonio, TX | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 4:15 PM | [Software Engineer - RMS](https://mark43.com/list-job/8474593?gh_jid=8474593) | Mark43 | Remote (remote) | 17 | rules: 6+ yrs exp; location unclear; no future H-1B sponsorship; requ… |
 | 4:10 PM | [Senior Software Engineer Full Stack - Java (Modernization)](https://jobs.ashbyhq.com/ad-hoc/6960bd7d-5555-4340-818b-4286beff21fa) | Ad Hoc | Remote (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
@@ -222,7 +226,6 @@ Jump to: [Fri 11 (2)](#friday-dec-11-2) · [Thu 10 (19)](#thursday-dec-10-19) ·
 | 11:55 AM | [Software Engineer III (Java/AWS) — Alternatives Technology](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210783165) | JP Morgan Chase | Jersey City, NJ, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Software Engineer, Level 3](https://independentsoftware.applytojob.com/apply/jwTYOpUKz5/Software-Engineer-Level-3) | Independent Software | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; needs: active TS |
 | 8:32 AM | [Backend Engineer](https://jobs.ashbyhq.com/lilt-corporate/cba620d3-a2dd-40f9-9e3b-239465162505) | Lilt Corporate | Washington D.C.; Boston, MA; Indianapol… (hybrid) | 65 | rules: 2+ yrs exp; requires Java; needs: requires US citizenship |
-| 7:26 AM | [API Engineer / Developer](https://job-boards.greenhouse.io/etelligentgroup/jobs/6280642004) | Etelligentgroup | Lanham, Maryland, United States (remote) | 42 | rules: 3+ yrs exp; requires Java; needs: Security Clearance |
 | 11:00 PM | [Software Developer I](https://careers-simventions.icims.com/jobs/1769/software-developer-i/job) | SimVentions | King George, VA, United States (remote) | 57 | rules: entry-level title; requires Java; needs: Secret Clearance |
 | 11:00 PM | [Full-Stack Developer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32440) | Asrcfh | Egg Harbor Township, NJ, US | 50 | rules: requires Java; needs: security clearance |
 | 11:00 PM | [Software Engineer I](https://jobs-bylight.icims.com/jobs/12637/software-engineer-i/job) | By Light Professional IT Serv… | Orlando, FL, United States | 70 | rules: entry-level title; 2+ yrs exp; requires Java; needs: Security … |
