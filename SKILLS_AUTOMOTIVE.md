@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1986 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **1987 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -14,7 +14,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | C | 657 jobs (33%) | 441 (22%) |
 | Controls/algorithms | 650 jobs (33%) | 312 (16%) |
 | CAN/CAN FD | 547 jobs (28%) | 289 (15%) |
-| Functional safety | 507 jobs (26%) | 215 (11%) |
+| Functional safety | 508 jobs (26%) | 216 (11%) |
 | Requirements engineering | 450 jobs (23%) | 147 (7%) |
 | MATLAB | 437 jobs (22%) | 241 (12%) |
 | Simulink | 364 jobs (18%) | 192 (10%) |
@@ -25,11 +25,11 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Jenkins/CI | 295 jobs (15%) | 130 (7%) |
 | Code reviews | 281 jobs (14%) | 49 (2%) |
 | ADAS | 268 jobs (13%) | 118 (6%) |
-| ISO 26262 | 265 jobs (13%) | 133 (7%) |
+| ISO 26262 | 266 jobs (13%) | 133 (7%) |
 | Software integration/build/release | 264 jobs (13%) | 112 (6%) |
 | ECU software | 263 jobs (13%) | 81 (4%) |
 | SIL testing | 218 jobs (11%) | 60 (3%) |
-| Model-based design | 153 jobs (8%) | 80 (4%) |
+| Model-based design | 154 jobs (8%) | 80 (4%) |
 | Vehicle dynamics/chassis | 147 jobs (7%) | 61 (3%) |
 | Simulation and modeling | 143 jobs (7%) | 30 (2%) |
 | SWC/RTE design | 140 jobs (7%) | 15 (1%) |
