@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**80 jobs**, newest first. Updated Fri Dec 11, 10:14 AM CST from 15,868 company job boards.
+**79 jobs**, newest first. Updated Fri Dec 11, 10:58 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-81 repeat listings (same company and title in another place or on another source) are merged into one row.
+76 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (20)](#thursday-dec-10-20) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (5)](#friday-dec-4-5)
+Coverage check: of 6,574 matching jobs that job sites and feeds listed this week, 3,586 (54%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (20)](#thursday-dec-10-20) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (4)](#friday-dec-4-4)
 
 ## Friday, Dec 11 (5)
 
@@ -118,7 +120,7 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (20)](#thursday-dec-10-20) ·
 |---|---|---|---|---:|---|
 | 8:07 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/ChartHop/bd27addb-5e0f-48a5-b93e-d903b4a8e76c) | ChartHop | Remote US (remote) | 37 | senior title, years not stated; requires Java |
 
-## Friday, Dec 4 (5)
+## Friday, Dec 4 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -126,9 +128,8 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (20)](#thursday-dec-10-20) ·
 | 2:02 PM | [Senior Software Engineer - Compute](https://careers.roblox.com/jobs/8447898?gh_jid=8447898) | Roblox | San Mateo, CA, United States | 45 | 4+ yrs exp; senior title; requires Java |
 | 12:11 PM | [Java Engineer II](https://jobs.ashbyhq.com/leantechniques/8289b496-1779-4599-b100-df0e447e08a8) | Lean TECHniques | Remote (remote) | 57 |  |
 | date only | [Java Developer - Officer](https://citi.eightfold.ai/careers/job/859037900660) | Citi | Mississauga, ON, CA (hybrid) | 80 | 2+ yrs exp |
-| 10:21 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/352859) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -136,6 +137,7 @@ Jump to: [Fri 11 (5)](#friday-dec-11-5) · [Thu 10 (20)](#thursday-dec-10-20) ·
 |---|---|---|---|---:|---|
 | date only | [Software Engineer – Senior (GCCS-J)](https://vivsofttechnologiesfa.applytojob.com/apply/5x6kr3hwK0/Software-Engineer-Senior-GCCSJ) | VivSoft Technologies | Fort Meade, MD | 30 | rules: 8+ yrs exp; senior title; requires Java; needs: TS/SCI clearan… |
 | date only | [Senior Java Technologist – Equities Cross-Asset OMS](https://citi.eightfold.ai/careers/job/859039303786) | Citi | Mississauga, ON, CA (hybrid) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
+| 10:49 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000166702710-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 8:54 AM | [Senior Software Engineer - AgentPass](https://www.hypr.com/open-positions?gh_jid=8981817002) | Hypr | Remote US (remote) | 27 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 8:02 AM | [Sr. Software Engineer (Messaging)](https://job-boards.greenhouse.io/bandwidth/jobs/8469669) | Bandwidth | Raleigh, NC | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 8:15 PM | [PIDS Software Programmer (Java/Oracle)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad333ea2-8bdb-4f34-a4b4-928a2644de1c&ccId=19000101_000001&jobId=9207648008992_34&lang=en_US) | Ad333Ea2 8Bdb 4F34 A4B4 928A2… | San Antonio, TX | 60 | rules: 3+ yrs exp; needs: Security Clearance |
