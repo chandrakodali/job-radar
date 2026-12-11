@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-09.
+Updated 2026-12-11.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28356
-- 2: 140299
-- 3: 396328
-- 4: 118649
+- 1: 28180
+- 2: 140367
+- 3: 396504
+- 4: 118672
 - 5: 38272
-- 9: 141808
+- 9: 141717
 
 ## By category
 
-- unknown: 141808
-- ats: 53288
+- unknown: 141717
+- ats: 53296
 - blocked: 3712
-- careers_page_unclear: 368358
-- doc: 1562
-- email: 68963
-- external_board: 9388
-- form: 98130
+- careers_page_unclear: 368526
+- doc: 1561
+- email: 68922
+- external_board: 9390
+- form: 98064
 - js_only: 620
-- no_careers_page: 55973
-- no_openings: 27970
+- no_careers_page: 55986
+- no_openings: 27978
 - robots_disallowed: 9642
 - unreachable: 24298
 
 ## By us
 
-- unknown: 141808
-- non_us: 48526
-- unknown: 374902
-- us: 298476
+- unknown: 141717
+- non_us: 48547
+- unknown: 374975
+- us: 298473
 
 ## By via
 
-- unknown: 141808
-- archive: 57279
-- live: 664625
+- unknown: 141717
+- archive: 57277
+- live: 664718
 
 ## Tier 1 sites
 
@@ -100,6 +100,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
 - & Septic Service in Kansas City (honey-wagonkc.com)
+- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -107,10 +108,8 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & volunteer opportunities (reusemn.org)
 - & with Ingonyama (ingonyama.com)
 - '58 Foundations & Waterproofing (58foundations.com)
-- (1SS&C) (1sourcesecurity.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
 - (973) 763-6611 (uniontool-mold.com)
-- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
 - - Katikies Hotels Greece (katikies.com)
@@ -243,6 +242,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
 - 3CX Phone System (3cxhost.com)
-- 3D Architectural Visualization (yantramstudio.com)
 - 3D International (3di-bahrain.com)
 - 3D Productions (3d-productions.net)
+- 3dEYE (3deye.ai)
+- 3Di Systems - 3Di Systems (3disystems.com)
