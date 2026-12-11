@@ -1,17 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Fri Dec 11, 9:18 AM CST from 15,868 company job boards and other sources.
+**51 jobs**, newest first. Updated Fri Dec 11, 10:01 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 11 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (1)](#friday-dec-11-1) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10)
+Coverage check: of 910 matching jobs that job sites and feeds listed this week, 296 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 11 (1)
+Jump to: [Fri 11 (3)](#friday-dec-11-3) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (10)](#friday-dec-4-10)
+
+## Friday, Dec 11 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:36 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728072) | Entech Computer Services LLC | Bradenton, FL, United States | 55 | E-Verify; network work in the text |
+| 9:34 AM | [Global NOC Analyst II](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261328) | GM financial | Arlington, TX, United States (hybrid) | 60 | 3+ yrs exp |
 | 8:33 AM | [Systems & Network Administrator](https://jobs.ashbyhq.com/samet-corporation/adb3bfb8-95c1-4476-b432-71e19bb49ab4) | Samet Corporation | Samet Greensboro (onsite) | 70 | 3+ yrs exp; E-Verify |
 
 ## Thursday, Dec 10 (8)
@@ -92,13 +96,14 @@ Jump to: [Fri 11 (1)](#friday-dec-11-1) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | date only | [Senior .NET Engineer (Full Stack)](https://indigobeam.zohorecruit.com/jobs/Careers/792375000009898001/Senior-NET-Engineer-Full-Stack) | Indigobeam |  (remote) | 47 | senior title, years not stated; location unclear |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Systems Administrator](https://apply.workable.com/thrive-7/j/88FA5C7D75/) | Thrive 7 | Foxborough, Massachusetts, United States (remote) | 27 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
+| 9:14 AM | [Senior AI Network Systems Engineer](https://microsoft.eightfold.ai/careers/job/1970393556938118) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 8:06 AM | [Senior Network Administrator (5908)](https://www.smxtech.com/careers/?gh_jid=8231983003) | Smxtech | Patuxent River, MD | 40 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: T… |
 | 5:06 AM | [Network Operation Engineer](https://jobs.lever.co/jobgether/f16278d5-bd45-4a80-aea7-a5897c399a59) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 11:00 PM | [Senior Research Network Engineer](https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job) | New York University | New York, NY, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -183,16 +188,11 @@ Jump to: [Fri 11 (1)](#friday-dec-11-1) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 1:10 PM | [Senior IT Systems Engineer](https://jobs.ashbyhq.com/david-ai/54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623) | David Ai | San Francisco (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 11:07 AM | [Cloud Infrastructure Engineer II (Azure)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165297526-cloud-infrastructure-engineer-ii-azure-) | The Wonderful Company | Los Angeles, CA, United States | 25 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
 | 11:02 AM | [IT Systems Administrator](https://job-boards.greenhouse.io/loftfederal/jobs/5502086008) | Loftfederal | Arvada, Colorado | 30 | rules: 5+ yrs exp; network work in the text; needs: TS/SCI clearance |
-| date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859039172643) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; network work in the text; asks for 6+ years of exp… |
 | date only | [Network Engineer, Level 3](https://independentsoftware.applytojob.com/apply/UIJutbj5Po/Network-Engineer-Level-3) | Independent Software | Annapolis Junction, MD | 45 | rules: 12+ yrs exp; senior title; needs: active TS |
 | date only | [Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10621416/network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Culpeper, Virginia, USA | 70 | rules: entry-level title; 3+ yrs exp; needs: Security Clearance |
 | date only | [Systems Engineer, Networking & Automation](https://paradromicsinc.applytojob.com/apply/4U7BgrjsOC/Systems-Engineer-Networking-Automation) | Paradromics, Inc. | Austin, TX | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 10:58 AM (seen) | [Network Engineer 1](https://unisityllc.catsone.com/careers/118468-General/jobs/16879062-Network-Engineer-1/) | Unisityllc |  | 55 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | 10:29 AM | [Telecommunications Network Engineer – Basic](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563649) | B0291521 07E0 416D A243 75569… | USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; needs: security clearance |
-| 9:55 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 9:55 AM (seen) | [Network Engineer 2](https://unisityllc.catsone.com/careers/118468-General/jobs/16879030-Network-Engineer-2/) | Unisityllc |  | 25 | rules: 5+ yrs exp; needs: security clearance |
-| 9:01 AM | [Senior Advanced IT Network Site Reliability Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5291413007) | M9Solutions | Remote - No clearance required (remote) | 27 | rules: 6+ yrs exp; senior title; network work in the text; needs: U.S… |
-| 11:00 PM | [Network Specialist](https://careers-gotyto.icims.com/jobs/2494/network-specialist/job) | TALON | WY, United States +2 more | 45 | rules: 8+ yrs exp; needs: Secret Clearance |
 | 11:00 PM | [Network Engineer II](https://careers-scires.icims.com/jobs/12594/network-engineer-ii/job) | Scientific Research Corporati… | Huntsville, AL, United States | 40 | rules: 8+ yrs exp; needs: security clearance |
 | 11:00 PM | [Network Systems Administration Associate](https://jobs-bylight.icims.com/jobs/12569/network-systems-administration-associate/job) | By Light Professional IT Serv… | Fort Meade, MD, United States | 55 | rules: entry-level title; 3+ yrs exp; network work in the text; needs… |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
