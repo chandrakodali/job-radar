@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Fri Dec 11, 3:07 PM CST from 15,823 company job boards and other sources.
+**194 jobs**, newest first. Updated Fri Dec 11, 3:23 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 77 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,805 matching jobs that job sites and feeds listed this week, 2,507 (52%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 11 (29)](#friday-dec-11-29) · [Thu 10 (28)](#thursday-dec-10-28) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (10)](#friday-dec-4-10)
+Jump to: [Fri 11 (29)](#friday-dec-11-29) · [Thu 10 (28)](#thursday-dec-10-28) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (9)](#friday-dec-4-9)
 
 ## Friday, Dec 11 (29)
 
@@ -230,7 +228,7 @@ Jump to: [Fri 11 (29)](#friday-dec-11-29) · [Thu 10 (28)](#thursday-dec-10-28) 
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (10)
+## Friday, Dec 4 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -243,9 +241,8 @@ Jump to: [Fri 11 (29)](#friday-dec-11-29) · [Thu 10 (28)](#thursday-dec-10-28) 
 | 4:40 PM | [Systems Administrator II - Hybrid in Okemos, MI (SSA-2026-12)](https://jobs.lever.co/agatesoftware/c9a0be03-1b05-476b-86f8-9ee67fe553d6) | Agate Software | Okemos, MI (hybrid) | 45 | 3+ yrs exp |
 | 4:24 PM | [Data Platform Engineer](https://jobs.workable.com/view/hVo2wD9Uo4rT6GT2xUvWEt/data-platform-engineer-in-san-antonio-at-grassroots-carbon) | Grassroots Carbon | San Antonio, Texas (onsite) | 75 | sponsors visas |
 | 4:07 PM | [Software Engineer III - Java / AI / Spark / SRE](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798563) | JP Morgan Chase | Chicago, IL, United States; Plano, TX, … | 60 | 3+ yrs exp; senior title |
-| 3:07 PM (seen) | [Backend Engineer 3 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/o476AfwB) | Nutanix |  | 40 | 3+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (367)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (362)
 
 <details><summary>Show</summary>
 
@@ -596,11 +593,6 @@ Jump to: [Fri 11 (29)](#friday-dec-11-29) · [Thu 10 (28)](#thursday-dec-10-28) 
 | 3:39 PM | [Data Engineer, ML Ops (Perception)](https://boards.greenhouse.io/pathrobotics/jobs/8973142002?gh_jid=8973142002) | Path Robotics | Columbus, OH | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:39 PM | [Senior vLLM Engineer / LLM Infrastructure Engineer](https://virtasant.teamtailor.com/jobs/8845257-senior-vllm-engineer-llm-infrastructure-engineer) | Virtasant | Austin, United States; Austin, United S… | 45 | rules: 13+ yrs exp; senior title; asks for 13+ years of experience |
 | 3:12 PM | [DevOps Engineer](https://news.ycombinator.com/item?id=50766939) | Braid Technologies | REMOTE (US only) (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 3:07 PM (seen) | [Backend Engineer 4 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/oZU0Afwd) | Nutanix |  | 25 | rules: 6+ yrs exp; location unclear; asks for 6+ years of experience |
-| 3:06 PM | [Airframe Build Engineer (Early Career)](https://jobs.ashbyhq.com/Astro-Mechanica/ae3bd675-ad9d-4980-a1f5-56c3f1a6448a) | Astro Mechanica | San Francisco | 60 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
-| 2:58 PM | [Senior Reliability Engineer](https://fa-emqh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7892) | Kent | United States | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 2:48 PM | [Cloud Security Analyst (USA Based)](https://jobs.smartrecruiters.com/CanadianBankNoteCompany/744000165326706-cloud-security-analyst-usa-based-) | Canadian Bank Note | Danville, VA, United States (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [Information Security Engineer – Global Security Infrastructure](https://micron.eightfold.ai/careers/job/45345111) | Micron | Boise, ID, US (onsite) | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Amazon Dedicated Cloud Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10621544/amazon-dedicated-cloud-engineer-adc2s) | Amazon Development Center U.S… | Arlington, Virginia, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | date only | [Senior AI Tools Engineer, SRE Operations - GeForce NOW](https://nvidia.eightfold.ai/careers/job/893399116272) | Nvidia | CA,US; Santa Clara, CA, US (remote) | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 11:00 PM | [AI/ML Ops Engineer](https://careers-ccs-medical.icims.com/jobs/4489/ai-ml-ops-engineer/job) | CCS | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
