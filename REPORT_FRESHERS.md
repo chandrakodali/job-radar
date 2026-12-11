@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**368 jobs**, newest first. Updated Thu Dec 10, 10:13 PM CST from 15,868 company job boards and other sources.
+**368 jobs**, newest first. Updated Thu Dec 10, 10:54 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 282 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,312 matching jobs that job sites and feeds listed this week, 1,144 (34%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75) · [Tue 8 (65)](#tuesday-dec-8-65) · [Mon 7 (77)](#monday-dec-7-77) · [Sun 6 (16)](#sunday-dec-6-16) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (65)](#friday-dec-4-65) · [Thu 3 (13)](#thursday-dec-3-13)
 
@@ -416,7 +418,7 @@ Jump to: [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 11:00 PM | [IT Support Specialist I](https://careers-primehealthcare.icims.com/jobs/294447/it-support-specialist-i/job) | Prime Healthcare | Harlingen, TX, United States | 75 | entry-level title |
 | 11:00 PM | [Career Developer - Opportunity Accelerator](https://jobs.dayforcehcm.com/en-US/gesmv/CANDIDATEPORTAL/jobs/19765) | Gesmv | Dayton, OH, US | 78 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1569)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1571)
 
 <details><summary>Show</summary>
 
@@ -424,7 +426,11 @@ Jump to: [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75)
 |---|---|---|---|---:|---|
 | date only | [AI Security Engineer (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032659EXTERNALENGLOBAL) | Cisco | New York, New York, United States of Am… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [AI / ML (Computer Vision) Engineer](https://apply.workable.com/ignite-33/j/1B39DF7587/) | Ignite 33 | Ashburn, Virginia, United States | 60 | rules: 4+ yrs exp; needs: Must be a U.S. Citizen |
+| date only | [Data Center Installation Engineer](https://apply.workable.com/ignite-33/j/3FA60FA32F/) | Ignite 33 | Suitland, Maryland, United States | 60 | rules: 3+ yrs exp; needs: Public Trust clearance |
+| 3:53 AM | [Machine Learning Signal Processing Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=00a315c7-e5f5-4392-94c9-185170c8222a&ccId=19000101_000001&jobId=9205254082465_37&lang=en_US) | 00A315C7 E5F5 4392 94C9 18517… | Berkeley, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 10:54 PM (seen) | [Technical Service Specialist (Cold Side)](https://jobs.jobvite.com/parts-town/job/oc5dBfwP) | Parts Town | 3 Locations +1 more | 35 | rules: 15+ yrs exp; E-Verify; asks for 15+ years of experience |
 | 10:41 PM | [Vendor Technical Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4727263) | Corelation Inc | San Diego, CA, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 10:15 PM | [Systems Engineer](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10008781) | Vanderbilt University | Nashville, TN, United States (hybrid) | 70 | rules: 4+ yrs exp; likely H-1B cap-exempt (verify); needs: security c… |
 | 10:13 PM | [Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726882) | Ryan Consulting Group Inc | Syracuse, NY, United States | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 10:06 PM | [Azure Application Developer (Cloud-Native) - Hybrid](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647733) | Citizant Inc | Washington, DC, United States | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 9:27 PM | [Business Data Analyst I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8720f224-b740-4129-895f-4c2f0dce1359&ccId=19000101_000001&jobId=9205272262194_32&lang=en_US) | 8720F224 B740 4129 895F 4C2F0… | Norwell, MA | 75 | rules: entry-level title; needs: must be a U.S. Person |
@@ -818,9 +824,5 @@ Jump to: [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (75)](#wednesday-dec-9-75)
 | 11:26 AM | [Gallery Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42122) | RH | Pittsburgh, PA, United States +3 more | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 11:21 AM (seen) | [GIS Specialist](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26142995&lang=en) | State of Montana | Helena | 35 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | 11:19 AM | [Software Engineer, Test & Automation](https://jobs.ashbyhq.com/cowboyspace/73b1537b-77ee-4c53-b699-255bf5c9f44f) | Cowboy Space | Kent, Washington (onsite) | 65 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
-| 11:18 AM | [Controls Software Engineer, Pointing & Tracking](https://jobs.ashbyhq.com/cowboyspace/c56cca8f-dc8e-4752-a804-f092e784e664) | Cowboy Space | San Carlos, California (onsite) | 65 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
-| 11:16 AM | [Founding Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/b188e3dd-8a02-4fcf-aa3a-13b04cdf19c9) | Clera | San Francisco (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 11:15 AM | [Solutions Engineer (Middle East)](https://jobs.ashbyhq.com/hebbia-ai/22618d56-c3a4-4d6d-bdd2-21a59ec16375) | Hebbia Ai | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:15 AM | [Founding Data Engineer](https://jobs.ashbyhq.com/Clera/650b1d8b-8aaf-4d27-a8bf-38c1bebac4fc) | Clera | San Francisco (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 
 </details>
