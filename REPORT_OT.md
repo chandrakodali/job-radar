@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**7 jobs**, newest first. Updated Fri Dec 11, 2:45 PM CST from 15,868 company job boards and other sources.
+**6 jobs**, newest first. Updated Fri Dec 11, 4:29 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1) · [Fri 4 (1)](#friday-dec-4-1)
+Coverage check: of 1,939 matching jobs that job sites and feeds listed this week, 786 (40%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1)
 
 ## Thursday, Dec 10 (1)
 
@@ -32,13 +34,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 |---|---|---|---|---:|---|
 | 11:57 AM | [Electrical Studies, SCADA & Protection Electrical Engineer - Intermed…](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100719) | WSP | Phoenix, AZ, United States | 75 | 1+ yrs exp |
 
-## Friday, Dec 4 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 2:55 PM | [Senior Security Engineer, OT Security Operations](https://coreweave.com/careers/job?4734103006&board=coreweave&gh_jid=4734103006) | CoreWeave | Sunnyvale, CA | 70 | 3+ yrs exp; senior title; priority company |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (12)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (11)
 
 <details><summary>Show</summary>
 
@@ -55,6 +51,5 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 | date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075741606) | Ngc | Iuka, MS, US (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret clearance |
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
 | 7:53 AM | [Sr. Industrial Security Specialist](https://www.esri.com/careers/5317007007?gh_jid=5317007007) | Esri | Vienna, Virginia, United States | 45 | rules: 5+ yrs exp; senior title; needs: Security clearance |
-| 2:55 PM | [Senior Security Engineer, OT Incident Response](https://coreweave.com/careers/job?4734100006&board=coreweave&gh_jid=4734100006) | CoreWeave | Livingston, NJ / New York, NY / Sunnyva… | 55 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 
 </details>
