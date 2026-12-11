@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**338 jobs**, newest first. Updated Fri Dec 11, 1:23 PM CST from 15,823 company job boards and other sources.
+**338 jobs**, newest first. Updated Fri Dec 11, 1:39 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 283 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,511 matching jobs that job sites and feeds listed this week, 1,193 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 11 (30)](#friday-dec-11-30) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (61)](#tuesday-dec-8-61) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (26)](#friday-dec-4-26)
 
@@ -388,7 +386,7 @@ Jump to: [Fri 11 (30)](#friday-dec-11-30) · [Thu 10 (52)](#thursday-dec-10-52) 
 | 1:48 PM | [Security Operations Center Operator I, Full-time, Nights](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318979-security-operations-center-operator-i-full-time-nights) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
 | 1:48 PM | [Security Operations Center Operator I, Full-time, Evenings](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318779-security-operations-center-operator-i-full-time-evenings) | Northwestern Medicine | Chicago, IL, United States | 75 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1583)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1561)
 
 <details><summary>Show</summary>
 
@@ -737,7 +735,7 @@ Jump to: [Fri 11 (30)](#friday-dec-11-30) · [Thu 10 (52)](#thursday-dec-10-52) 
 | 10:27 AM | [Mgr, Test Engineering](https://lamresearch.eightfold.ai/careers/job/1099557126285) | Lamresearch | Tualatin, OR, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:12 AM | [Information Security Analyst / Information Technology](https://egnx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25129) | Egnx Fa Us2 Oraclecloud Com | United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | 10:07 AM | [Application Engineer](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/35236) | Navy Federal | Vienna, VA, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:59 AM | [AI Data Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166482609-ai-data-engineer) | SAPITBusinessSysteme | Palo Alto, California, United States +1… (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 9:59 AM | [AI Data Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166482609-ai-data-engineer) | SAPITBusinessSysteme | Palo Alto, California, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:55 AM | [Business Analyst-Remote](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397631) | Mayo Clinic | Rochester, MN, United States | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
 | 9:53 AM | [Automation and Controls Technician](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4390565009) | Voyager Technologies | Penrose, CO | 75 | rules: 1+ yrs exp; needs: must be a U.S. citizen |
 | 9:51 AM | [Corporate Security Operations Center Officer](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178163) | Securitas | Redmond, WA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
