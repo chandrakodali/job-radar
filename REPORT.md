@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**197 jobs**, newest first. Updated Thu Dec 10, 6:23 PM CST from 15,868 company job boards and other sources.
+**195 jobs**, newest first. Updated Thu Dec 10, 6:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (6)](#thursday-dec-3-6)
+Coverage check: of 4,346 matching jobs that job sites and feeds listed this week, 2,210 (50%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (4)](#thursday-dec-3-4)
 
 ## Thursday, Dec 10 (23)
 
@@ -234,7 +236,7 @@ Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 3:07 AM (seen) | [Forward Deployed SRE (SRE-FDE)](https://app.careerpuck.com/job-board/truefoundry/job/OciNL6IZ) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | 3+ yrs exp |
 | 12:35 AM | [Software Engineer II, Data Infrastructure - AV Labs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305858) | Uber | Sunnyvale, CA, United States | 55 |  |
 
-## Thursday, Dec 3 (6)
+## Thursday, Dec 3 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -242,15 +244,14 @@ Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57927) | Corpay | Beaverton, OR, US | 60 | 1+ yrs exp; repost |
 | 8:08 PM | [Software Engineer (Distributed Systems & Reliability), Infrastructure…](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) | Apple | United States of America | 65 | repost |
 | 6:52 PM | [February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastruc…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357) | Oracle | Nashville, TN, United States | 60 |  |
-| 6:34 PM | [DevOps Engineer, G&A Solutions Engineering (GSE)](https://jobs.apple.com/en-us/details/200697414/devops-engineer-g-a-solutions-engineering-gse) | Apple | United States of America | 65 |  |
-| 6:32 PM | [Cloud Engineer II](https://job-boards.greenhouse.io/trace3/jobs/8444465?gh_jid=8444465) | Trace3 | Denver, CO | 55 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (383)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (382)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Wafer Level Reliability Engineer](https://micron.eightfold.ai/careers/job/45979641) | Micron | Boise, ID, US (onsite) | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 9:05 PM | [Senior Linux Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205258584577_43&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 30 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
 | 8:32 PM | [System Administrator (MDX000121) (A)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7d0583a-068e-4433-ae66-535fa5887aa1&ccId=19000101_000001&jobId=9202131908124_181&lang=en_US) | F7D0583A 068E 4433 Ae66 535Fa… | Lompoc, CA | 50 | rules: needs: Security Clearance |
 | 8:02 PM | [A/C System Configuration Management Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17b87f3e-11d6-434a-b3df-0d83d72f832b&ccId=19000101_000001&jobId=9201095712786_1&lang=en_US) | 17B87F3E 11D6 434A B3Df 0D83D… | Ypsilanti, MI | 50 | rules: adjacent title, little DevOps/cloud work in the text |
@@ -618,8 +619,6 @@ Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 11:00 PM | [Senior Solution Consultant, Cloud Platform Development and Integration](https://careers-americas.icims.com/jobs/29221/senior-solution-consultant%2c-cloud-platform-development-and-integration/job) | Atlassian | San Francisco, CA, United States; Austi… (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [AI/ML Ops Engineer](https://careers-ccs-medical.icims.com/jobs/4489/ai-ml-ops-engineer/job) | CCS | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:21 PM | [Senior Applied Reliability Engineer](https://jobs.ashbyhq.com/brinc/cbee2d54-123c-40b4-84a5-2e0d60b4831d) | BRINC Drones | Seattle, WA (onsite) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 6:37 PM (seen) | [Enterprise Cloud Engineer](https://beyondsof.catsone.com/careers/95259-General/jobs/14202002-Enterprise-Cloud-Engineer/) | Beyondsof |  | 60 | rules: 2+ yrs exp; needs: TS/SCI clearance |
-| 6:35 PM | [Cloud Engineer III](https://job-boards.greenhouse.io/trace3/jobs/8444548?gh_jid=8444548) | Trace3 | Denver, CO | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Mainframe Site Reliability Engineer / Observability SME](https://apply.workable.com/wavestrong/j/6E11E16B19/) | Wavestrong | Johnston, Rhode Island, United States +… | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:21 PM | [FMxC2 Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624456) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
 | 4:10 PM | [DevOps Engineer (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647858) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; needs: Security Clearance |
