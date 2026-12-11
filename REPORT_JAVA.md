@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Thu Dec 10, 7:45 PM CST from 15,868 company job boards.
+**77 jobs**, newest first. Updated Thu Dec 10, 8:27 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-80 repeat listings (same company and title in another place or on another source) are merged into one row.
+81 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 10 (17)](#thursday-dec-10-17) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8)
+Coverage check: of 6,050 matching jobs that job sites and feeds listed this week, 3,272 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 10 (17)
+Jump to: [Thu 10 (18)](#thursday-dec-10-18) · [Wed 9 (13)](#wednesday-dec-9-13) · [Tue 8 (22)](#tuesday-dec-8-22) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1) · [Fri 4 (8)](#friday-dec-4-8)
+
+## Thursday, Dec 10 (18)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:51 PM | [Software Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303177) | Uber | Sunnyvale, CA, United States; San Franc… | 50 | 2+ yrs exp; requires Java |
 | 5:10 PM | [Application Software Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) | Oracle | United States | 55 | entry-level title; requires Java |
 | 4:46 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353592) | Oracle | Austin, TX, United States | 40 | requires Java |
 | 4:11 PM | [Software Engineer II, Foundry Agents - CoreAI](https://microsoft.eightfold.ai/careers/job/1970393556863227) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 60 | 2+ yrs exp; requires Java |
@@ -30,12 +33,11 @@ Jump to: [Thu 10 (17)](#thursday-dec-10-17) · [Wed 9 (14)](#wednesday-dec-9-14)
 | 3:16 AM | [Software Engineer BackEnd Springboot Sr](https://softtek.eightfold.ai/careers/job/893399180352) | Softtek | Madrid, MD, ES (onsite) | 60 | senior title, years not stated |
 | 2:56 AM | [Software Engineer BackEnd Springboot Pr](https://softtek.eightfold.ai/careers/job/893399181604) | Softtek | Madrid, MD, ES (onsite) | 70 |  |
 
-## Wednesday, Dec 9 (14)
+## Wednesday, Dec 9 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/26098/senior-software-engineer/job) | Cotiviti | Remote, United States | 45 | 4+ yrs exp; senior title; requires Java |
-| 6:45 PM | [Software Engineer II - Graph Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305661) | Uber | Sunnyvale, CA, United States; San Franc… | 35 | 3+ yrs exp; requires Java |
 | 4:40 PM | [Senior Software Engineer (CI/CD Platform)](https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8930101002) | Ifoodcarreiras | Remoto | 35 | senior title, years not stated; location unclear; requires Java |
 | 3:43 PM | [Full Stack Software Engineer (Java / Spring Boot) - W2 Position](https://jobs.smartrecruiters.com/SyncreonConsulting/744000166315350-full-stack-software-engineer-java-spring-boot-w2-position-) | Syncreon Consulting | New York, NY, United States | 60 | staffing/consulting firm: verify it's real; repost |
 | 2:12 PM | [Software Engineer II - Java, React, AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796549) | JP Morgan Chase | Tampa, FL, United States | 55 | 4+ yrs exp |
