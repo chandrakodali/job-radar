@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **15,960 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,904 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Thu Dec 10, 10:53 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Fri Dec 11, 12:56 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (14)
 
@@ -23,9 +23,9 @@ Last new match: **Thu Dec 10, 10:53 PM EST**. Score is 0–100 and uses no AI: t
 | 55 | [Sr R&D Firmware Engineer](https://bostonscientific.eightfold.ai/careers/job/563602814115370) | Boston Scientific | Maple Grove, MN, US (onsite) | Dec 10 | C, C++, Controls/algorithms, Agile/Scrum/Jira | Device drivers/BSP, Microcontrollers | 6+ yrs; no visa sponsorship |
 | 38 | [Senior Solutions Simulation Engineer](https://ats.rippling.com/mytra/jobs/86a83548-2c41-4b21-95a4-0ebb463e4022) | Mytra | Brisbane, CA (onsite) | Dec 10 |  | – | description not read |
 
-## Found in the last 60 days, posted earlier (2073)
+## Found in the last 60 days, posted earlier (2074)
 
-Showing the 400 best of 2073; the rest are in the full history file.
+Showing the 400 best of 2074; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
