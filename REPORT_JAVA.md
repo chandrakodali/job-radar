@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**85 jobs**, newest first. Updated Fri Dec 11, 3:57 PM CST from 15,823 company job boards.
+**85 jobs**, newest first. Updated Fri Dec 11, 4:13 PM CST from 15,868 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-81 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 6,780 matching jobs that job sites and feeds listed this week, 3,698 (54%) were already found on the employers' own boards; the rest are listed from those sources.
+80 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1)
 
@@ -14,7 +12,7 @@ Jump to: [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 3:13 PM | [Software Engineer III - Python & Java, AWS, Terraform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709) | JP Morgan Chase | Chicago, IL, United States +3 more | 60 | 3+ yrs exp; senior title |
+| 3:13 PM | [Software Engineer III - Python & Java, AWS, Terraform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709) | JP Morgan Chase | Chicago, IL, United States +2 more | 60 | 3+ yrs exp; senior title |
 | 3:03 PM | [engineer II (Java)- ST; Seattle, WA](https://starbucks.eightfold.ai/careers/job/481082310995) | Starbucks | Seattle, WA, US (onsite) | 60 | 3+ yrs exp |
 | 2:52 PM | [Associate Software Engineer](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11390) | Fortive | Austin, TX, United States; Dallas, TX, … (hybrid) | 75 | entry-level title; 1+ yrs exp; requires Java |
 | 2:51 PM | [Software Engineer II](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305740) | Uber | Sunnyvale, CA, United States; San Franc… | 35 | 3+ yrs exp; requires Java |
