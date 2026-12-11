@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Fri Dec 11, 12:18 PM CST from 15,868 company job boards and other sources.
+**49 jobs**, newest first. Updated Fri Dec 11, 1:01 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (8)](#friday-dec-4-8)
+Coverage check: of 921 matching jobs that job sites and feeds listed this week, 303 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (7)](#friday-dec-4-7)
 
 ## Friday, Dec 11 (4)
 
@@ -80,7 +82,7 @@ Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 55 | senior title, years not stated |
 | 3:28 PM (seen) | [Sr. Network Engineer](https://ats.rippling.com/gloo-llc/jobs/b6913d39-7586-48c4-8528-42fa3e46909d) | Gloo Llc | Remote (United States) (remote) | 37 | senior title, years not stated |
 
-## Friday, Dec 4 (8)
+## Friday, Dec 4 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -91,15 +93,15 @@ Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 5:49 PM | [NOC Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87616543-c1d3-49c7-ada3-e98095b80e63&ccId=19000101_000001&jobId=9201424537565_1&lang=en_US) | 87616543 C1D3 49C7 Ada3 E9809… | Charlotte, NC; IA; KS; WV; NV; MA; Remo… | 75 | 0-2 yrs exp |
 | 5:47 PM | [Network & IT Infrastructure Administrator - Must Bilingual in Korean](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017263647-network-it-infrastructure-administrator-must-bilingual-in-korean) | SBTGlobalInc | Los Angeles, CA, United States | 45 | 3+ yrs exp; network work in the text |
 | 1:06 PM | [Sr. Network Services Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200697255/sr-network-services-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
-| 12:48 PM | [Network Engineer (AI & Infrastructure Automation)](https://jobs.workable.com/view/kQvbM3MKeVrYcsNV9Z6eEZ/hybrid-network-engineer-(ai-%26-infrastructure-automation)-in-sandy-at-simple-staffing) | Simple Staffing | Sandy, Utah (hybrid) | 65 | staffing/consulting firm: verify it's real |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 45 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
+| 12:27 PM | [Network Engineer (Platform)](https://jobs.ashbyhq.com/northwoodspace/1d6dacd1-7378-47e8-9122-b8ba19679beb) | Northwood Space | Torrance, CA | 65 | rules: needs: must be a U.S. citizen |
 | date only | [Senior Systems Administrator](https://apply.workable.com/thrive-7/j/88FA5C7D75/) | Thrive 7 | Foxborough, Massachusetts, United States (remote) | 27 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
 | 10:48 AM | [Sr Network Reliability Engineer](https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19948) | Resideo | Golden Valley, MN, United States; Louis… (hybrid) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:14 AM | [Senior AI Network Systems Engineer](https://microsoft.eightfold.ai/careers/job/1970393556938118) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
@@ -180,14 +182,12 @@ Jump to: [Fri 11 (4)](#friday-dec-11-4) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 11:08 PM | [Network Test Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4356300) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 23 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 | 8:15 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711967) | DWYER INSTRUMENTS, LLC | Westerville, OH, United States | 28 | rules: 10+ yrs exp; E-Verify; network work in the text; needs: ITAR |
 | 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 45 | rules: 4+ yrs exp; network work in the text; needs: Security Clearance |
-| 5:58 PM | [Network Engineer- CBP](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711676) | Sherpa 6 | SPRINGFIELD, VA, United States | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 5:25 PM | [Program IT Engineer](https://job-boards.greenhouse.io/castelioncorporation/jobs/4535513009) | Castelion | Torrance, CA | 50 | rules: network work in the text; needs: security clearance |
 | 4:01 PM | [Senior Network Engineer](https://jobs.ashbyhq.com/Crusoe/5d36a560-f2b1-4588-93d9-fa365794ab07) | Crusoe | Dallas, TX - US (onsite) | 60 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 1:27 PM | [Senior Unified Communications Engineer](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017256136-senior-unified-communications-engineer) | StanfordMedicineChildrensHeal… | PALO ALTO, CA, United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 1:10 PM | [Senior IT Systems Engineer](https://jobs.ashbyhq.com/david-ai/54e4f16a-87b0-4a8a-bbbc-8b3c7ddda623) | David Ai | San Francisco (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | date only | [Network Infrastructure Engineer I, Amazon Dedicated Cloud (NIDD)](https://www.amazon.jobs/en/jobs/10621416/network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Culpeper, Virginia, USA | 70 | rules: entry-level title; 3+ yrs exp; needs: Security Clearance |
 | date only | [Systems Engineer, Networking & Automation](https://paradromicsinc.applytojob.com/apply/4U7BgrjsOC/Systems-Engineer-Networking-Automation) | Paradromics, Inc. | Austin, TX | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
-| 11:00 PM | [Network Engineer II](https://careers-scires.icims.com/jobs/12594/network-engineer-ii/job) | Scientific Research Corporati… | Huntsville, AL, United States | 40 | rules: 8+ yrs exp; needs: security clearance |
 | 11:00 PM | [Network Systems Administration Associate](https://jobs-bylight.icims.com/jobs/12569/network-systems-administration-associate/job) | By Light Professional IT Serv… | Fort Meade, MD, United States | 55 | rules: entry-level title; 3+ yrs exp; network work in the text; needs… |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
