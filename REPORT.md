@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Fri Dec 11, 8:37 AM CST from 15,823 company job boards and other sources.
+**191 jobs**, newest first. Updated Fri Dec 11, 8:53 AM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
+83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,661 matching jobs that job sites and feeds listed this week, 2,410 (51%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (32)](#friday-dec-4-32)
+Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (28)](#friday-dec-4-28)
 
 ## Friday, Dec 11 (6)
 
@@ -208,7 +206,7 @@ Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) ·
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (32)
+## Friday, Dec 4 (28)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -240,12 +238,8 @@ Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) ·
 | date only | [Systems Development Engineer II, Managed Operations (MO); AWS Operati…](https://www.amazon.jobs/en/jobs/10621444/systems-development-engineer-ii-managed-operations-mo-aws-operations-management-awsom-team) | Amazon Development Center U.S… | Herndon, Virginia, USA | 55 | 3+ yrs exp |
 | date only | [Product Cybersecurity Engineer- Test, Release & Platform](https://apply.workable.com/toyota-tsusho-systems/j/28D3C8BD87/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
 | 9:54 AM | [Cloud Engineer - FedRAMP](https://jobs.ashbyhq.com/delinea/cf8b8ec6-7cf5-4d7b-8a1f-fe7b5b17be74) | Delinea | U.S. Remote (remote) | 57 | 3+ yrs exp |
-| 8:48 AM | [Platform Engineer - Access Management](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74889) | Ford Motor Company | United States (remote) | 57 | 3+ yrs exp |
-| 8:48 AM | [Platform Engineer - Access Management](https://ford.eightfold.ai/careers/job/563568454261643) | Ford | US (onsite) | 65 | 3+ yrs exp |
-| 8:48 AM | [Senior Site Reliability Engineer](https://www.fanduel.careers/open-positions?gh_jid=8446613) | Fanduel | Atlanta, Georgia, United States +1 more | 55 | senior title, years not stated |
-| 8:37 AM (seen) | [Senior AWS Cloud Engineer](https://ats.rippling.com/sparq/jobs/289a8ef2-54fb-46bb-9888-70c5b0f06bdb) | Sparq | United States (remote) | 37 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (390)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (387)
 
 <details><summary>Show</summary>
 
@@ -592,7 +586,7 @@ Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) ·
 | 11:29 AM | [Infrastructure Engineer - Delivery](https://jobs.ashbyhq.com/Distyl/276721f0-332e-4017-8298-9cd07b1de4d1) | Distyl | San Francisco; New York (hybrid) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:07 AM | [Cloud Infrastructure Engineer II (Azure)](https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165297526-cloud-infrastructure-engineer-ii-azure-) | The Wonderful Company | Los Angeles, CA, United States | 40 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:02 AM | [IT Systems Administrator](https://job-boards.greenhouse.io/loftfederal/jobs/5502086008) | Loftfederal | Arvada, Colorado | 30 | rules: 5+ yrs exp; needs: TS/SCI clearance |
-| date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859038830541) | Citi | Irving, TX, US (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| date only | [Low Latency Trading Infrastructure Engineer](https://citi.eightfold.ai/careers/job/859039172643) | Citi | Irving, TX, US (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [System Administrator](https://foxconnggroup.applytojob.com/apply/oeu3Ns0Iqy/System-Administrator) | Foxconn Industrial Internet | Houston, TX | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior Site Reliability Engineer](https://apply.workable.com/raydar/j/7677CBFE30/) | Raydar | New York, New York, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Network Engineer, Level 3](https://independentsoftware.applytojob.com/apply/UIJutbj5Po/Network-Engineer-Level-3) | Independent Software | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; needs: active TS |
@@ -616,9 +610,6 @@ Jump to: [Fri 11 (6)](#friday-dec-11-6) · [Thu 10 (27)](#thursday-dec-10-27) ·
 | 9:07 AM (seen) | [Sr Network Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16878828-Sr-Network-Engineer/) | Newgentechnologies |  | 15 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:06 AM | [Senior DevSecOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710760) | 579F3Dbe 7362 4C54 9324 E9095… | USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; needs: Security Clearance |
 | 9:01 AM | [Senior Advanced IT Network Site Reliability Engineer](https://job-boards.greenhouse.io/m9solutions/jobs/5291413007) | M9Solutions | Remote - No clearance required (remote) | 42 | rules: 6+ yrs exp; senior title; needs: U.S. citizenship is required |
-| 8:16 AM | [Observability / Performance Engineer](https://job-boards.greenhouse.io/etelligentgroup/jobs/6280668004) | Etelligentgroup | Lanham, Maryland, United States (remote) | 57 | rules: 3+ yrs exp; needs: Security Clearance |
-| 8:15 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 8:04 AM | [Reliability Engineer](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114413) | Arconic | Davenport, IA, United States; Alcoa, TN… (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 11:00 PM | [Systems Administrator III](https://careers-americansystems.icims.com/jobs/6247/systems-administrator-iii/job) | AMERICAN SYSTEMS | Air Force Academy, CO, United States | 45 | rules: 4+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
 | 11:00 PM | [Linux Systems Administrator - Senior](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32424) | Asrcfh | Aberdeen Proving Ground, MD, US | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret clearance |
 | 11:00 PM | [Cloud Engineer](https://careers-apogeeusa.icims.com/jobs/2509/cloud-engineer/job) | Apogee Engineering | Tampa, FL, United States | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
