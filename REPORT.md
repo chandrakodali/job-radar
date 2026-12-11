@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Thu Dec 10, 7:37 PM CST from 15,823 company job boards and other sources.
+**194 jobs**, newest first. Updated Thu Dec 10, 7:54 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,382 matching jobs that job sites and feeds listed this week, 2,232 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (45)](#tuesday-dec-8-45) · [Mon 7 (24)](#monday-dec-7-24) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (37)](#friday-dec-4-37) · [Thu 3 (3)](#thursday-dec-3-3)
 
@@ -244,7 +242,7 @@ Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 11:00 PM | [Production Support Engineer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57927) | Corpay | Beaverton, OR, US | 60 | 1+ yrs exp; repost |
 | 8:08 PM | [Software Engineer (Distributed Systems & Reliability), Infrastructure…](https://jobs.apple.com/en-us/details/200697834/software-engineer-distributed-systems-reliability-infrastructure-services) | Apple | United States of America | 65 | repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (385)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (384)
 
 <details><summary>Show</summary>
 
@@ -611,7 +609,6 @@ Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 8:04 AM | [Reliability Engineer](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114413) | Arconic | Davenport, IA, United States; Alcoa, TN… (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 7:47 AM | [Senior Machine Learning Platform Engineer](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5481046008) | Datavant2 | Remote - United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 5:14 AM | [DevOps/Ansible Engineer](https://jobs.lever.co/jobgether/af3bd4ed-6228-480d-9402-4ea60953bc53) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Secret clearance |
-| 1:11 AM | [Engineer II, Infrastructure](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618443) | Enchanted Rock Management LLC | Houston, TX, United States | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Systems Administrator III](https://careers-americansystems.icims.com/jobs/6247/systems-administrator-iii/job) | AMERICAN SYSTEMS | Air Force Academy, CO, United States | 45 | rules: 4+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
 | 11:00 PM | [Linux Systems Administrator - Senior](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32424) | Asrcfh | Aberdeen Proving Ground, MD, US | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret clearance |
 | 11:00 PM | [Cloud Engineer](https://careers-apogeeusa.icims.com/jobs/2509/cloud-engineer/job) | Apogee Engineering | Tampa, FL, United States | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
@@ -621,12 +618,12 @@ Jump to: [Thu 10 (23)](#thursday-dec-10-23) · [Wed 9 (47)](#wednesday-dec-9-47)
 | 11:00 PM | [Senior Solution Consultant, Cloud Platform Development and Integration](https://careers-americas.icims.com/jobs/29221/senior-solution-consultant%2c-cloud-platform-development-and-integration/job) | Atlassian | San Francisco, CA, United States; Austi… (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [AI/ML Ops Engineer](https://careers-ccs-medical.icims.com/jobs/4489/ai-ml-ops-engineer/job) | CCS | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:21 PM | [Senior Applied Reliability Engineer](https://jobs.ashbyhq.com/brinc/cbee2d54-123c-40b4-84a5-2e0d60b4831d) | BRINC Drones | Seattle, WA (onsite) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| date only | [Mainframe Site Reliability Engineer / Observability SME](https://apply.workable.com/wavestrong/j/6E11E16B19/) | Wavestrong | Johnston, Rhode Island, United States +… | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:21 PM | [FMxC2 Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624456) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
 | 4:10 PM | [DevOps Engineer (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647858) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:08 PM | [Senior Azure Application Developer (Cloud-Native) - Hybrid](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647733) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 2:25 PM | [Cloud Engineer (IMDS / MSM)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4623747) | Citizant Inc | Montgomery, AL, United States | 33 | rules: 7+ yrs exp; needs: security clearance |
 | date only | [Senior Cloud Software Engineer, DGXC Data Services](https://nvidia.eightfold.ai/careers/job/893391032332) | Nvidia | Santa Clara, CA, US; US (remote) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| date only | [Mainframe Site Reliability Engineer / Observability SME](https://apply.workable.com/wavestrong/j/6E11E16B19/) | Wavestrong | Johnston, Rhode Island, United States | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:11 PM | [PAMS Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624149) | Citizant Inc | Montgomery, AL, United States | 33 | rules: 7+ yrs exp; needs: security clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 15 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior AWS Engineer](https://careers.capgemini.com/job/New-York-Senior-AWS-Engineer/1462767533/) | Capgemini | New York, United States | 33 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
