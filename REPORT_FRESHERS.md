@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**332 jobs**, newest first. Updated Sat Dec 12, 8:16 AM CST from 15,868 company job boards and other sources.
+**332 jobs**, newest first. Updated Sat Dec 12, 8:53 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 286 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,301 matching jobs that job sites and feeds listed this week, 1,062 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (4)](#saturday-dec-5-4)
 
@@ -380,7 +382,7 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Security Field Service & Installation Technician](https://tggaccounting.bamboohr.com/careers/1148) | TGG Accounting | Clifton, New Jersey | 75 | entry level (from the text) |
 | date only | [Job Title: Embedded Software Engineer (Bachelor's Level, Early Career)](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level%2C-Early-Career%29-CO-80501/1437750000/) | Seagate Technology | CO 80501, United States | 63 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1541)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1542)
 
 <details><summary>Show</summary>
 
@@ -392,6 +394,7 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [IT Systems Administrator](https://apply.workable.com/cloudshare/j/3849B1D994/) | Cloudshare | Denver, Colorado, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, AI/ML, AWS Neuron, Model Inference](https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference) | Annapurna Labs (U.S.) Inc. | Cupertino, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [SAP MM Analyst](https://apply.workable.com/samsung-sds-america/j/51C2133D6B/) | Samsung Sds America | Austin, Texas, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [NVH CAE Technical Specialist](https://roush.applytojob.com/apply/A2wDwrdzsR/NVH-CAE-Technical-Specialist) | ROUSH | Livonia, MI | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 7:59 AM (seen) | [FullStack Application Developer](https://careers.bitwise.tech/careers/101033-General/jobs/16881067-FullStack-Application-Developer/) | Bitwise |  | 25 | rules: 12+ yrs exp; location unclear; needs: SCI clearance |
 | 5:32 AM | [Junior Engineer (Design)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413361-junior-engineer-design-) | Cityofnewyork | New York City, NY, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 12:00 AM | [Digital Web Developer](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/16274) | Hcog Fa Em2 Oraclecloud Com | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -785,6 +788,5 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [IT Consultant](https://jobs.entergy.com/job/Little-Rock-IT-Consultant-Arka/1457545900/) | Entergy | Little Rock, Arkansas, United States | 40 | rules: 6+ yrs exp; no future H-1B sponsorship; asks for 6+ years of e… |
 | date only | [Data Engineer](https://coventek.bamboohr.com/careers/717) | Coventek | Atlanta, Georgia | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10625700/data-center-technician) | Amazon Data Services, Inc. | Coyanosa, Texas, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
-| date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10625692/data-center-technician-night-role) | Amazon Data Services, Inc. | Coyanosa, Texas, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 
 </details>
