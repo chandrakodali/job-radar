@@ -1,12 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**192 jobs**, newest first. Updated Sat Dec 12, 12:53 AM CST from 15,868 company job boards and other sources.
+**193 jobs**, newest first. Updated Sat Dec 12, 1:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 82 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4)
+Coverage check: of 4,527 matching jobs that job sites and feeds listed this week, 2,449 (54%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4)
+
+## Saturday, Dec 12 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [IT Systems Administrator](https://apply.workable.com/cloudshare/j/3849B1D994/) | Cloudshare | Denver, Colorado, United States | 45 | 3+ yrs exp |
 
 ## Friday, Dec 11 (39)
 
@@ -235,7 +243,7 @@ Jump to: [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) 
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (357)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (356)
 
 <details><summary>Show</summary>
 
@@ -575,7 +583,6 @@ Jump to: [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) 
 | date only | [Software Development Engineer II, Leo Production Engineering Platforms](https://www.amazon.jobs/en/jobs/10620681/software-development-engineer-ii-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 40 | rules: 3+ yrs exp; needs: Export Control : This position requires |
 | 12:04 AM | [Senior DevOps Engineer (IL5 / FedRAMP High)](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 57 | rules: senior title, years not stated; E-Verify; needs: must be a U.S… |
 | 4:15 PM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/7a924016-8a7a-40d1-80b4-5c37c76142ad) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
-| date only | [Information Security Engineer – Atlassian Cloud](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032662EXTERNALENGLOBAL) | Cisco | Richfield, Ohio, United States of Ameri… | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Sr. Software Development Engineer, Leo Production Engineering Platfor…](https://www.amazon.jobs/en/jobs/10617881/sr-software-development-engineer-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; senior title; needs: ITAR |
 | date only | [Cloud Platform Engineer](https://globalfoundries.eightfold.ai/careers/job/563980771157398) | Globalfoundries | Malta, NY, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:08 PM | [IP Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4163822) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 23 | rules: 5+ yrs exp; needs: Secret Clearance |
