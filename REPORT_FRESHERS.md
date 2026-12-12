@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**332 jobs**, newest first. Updated Sat Dec 12, 9:27 AM CST from 15,868 company job boards and other sources.
+**333 jobs**, newest first. Updated Sat Dec 12, 10:23 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 286 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (4)](#saturday-dec-5-4)
+Coverage check: of 3,347 matching jobs that job sites and feeds listed this week, 1,082 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 12 (3)
+Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (4)](#saturday-dec-5-4)
+
+## Saturday, Dec 12 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/F057EE87ED/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
+| 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
@@ -393,6 +396,9 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Software Development Engineer, AI/ML, AWS Neuron, Model Inference](https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference) | Annapurna Labs (U.S.) Inc. | Cupertino, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [SAP MM Analyst](https://apply.workable.com/samsung-sds-america/j/51C2133D6B/) | Samsung Sds America | Austin, Texas, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [NVH CAE Technical Specialist](https://roush.applytojob.com/apply/A2wDwrdzsR/NVH-CAE-Technical-Specialist) | ROUSH | Livonia, MI | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 9:43 AM | [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8476924) | Twilio | Remote - US +1 more (remote) | 62 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
+| 9:38 AM | [Machine Learning Engineer L3](https://job-boards.greenhouse.io/twilio/jobs/8476926) | Twilio | Remote - US +1 more (remote) | 47 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
+| 9:27 AM | [Machine Learning Engineer L2](https://job-boards.greenhouse.io/twilio/jobs/8476922) | Twilio | Remote - US +1 more (remote) | 47 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | 7:59 AM (seen) | [FullStack Application Developer](https://careers.bitwise.tech/careers/101033-General/jobs/16881067-FullStack-Application-Developer/) | Bitwise |  | 25 | rules: 12+ yrs exp; location unclear; needs: SCI clearance |
 | 5:32 AM | [Junior Engineer (Design)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413361-junior-engineer-design-) | Cityofnewyork | New York City, NY, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 12:00 AM | [Digital Web Developer](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/16274) | Hcog Fa Em2 Oraclecloud Com | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -696,7 +702,6 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | 4:08 PM | [Technical Test Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726826) | B0291521 07E0 416D A243 75569… | Washington DC, USA | 65 | rules: 4+ yrs exp; E-Verify; needs: Security Clearance |
 | 3:58 PM | [Ground Software Engineer](https://job-boards.greenhouse.io/loftfederal/jobs/5508331008) | Loftfederal | Arvada, Colorado | 45 | rules: 7+ yrs exp; needs: TS clearance |
 | 3:54 PM (seen) | [HPC Software Integration Engineer Linux Python Bash](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16880671-HPC--Software-Integration-Engineer--Linux-Python-Bash/) | Erias |  | 25 | rules: 8+ yrs exp; location unclear; needs: security clearance |
-| 3:45 PM | [Software Engineer (L3)](https://job-boards.greenhouse.io/twilio/jobs/8470849) | Twilio | Remote - US +1 more (remote) | 47 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | 3:44 PM | [Procore Solutions Specialist](https://jobs.smartrecruiters.com/TurnerTownsend/744000166541259-procore-solutions-specialist) | Turner & Townsend | Boston, Massachusetts, United States +3… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:44 PM | [Site Reliability Engineer, Storage - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474268) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:40 PM | [Site Reliability Engineer - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474271) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -784,7 +789,5 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Software Engineer](https://jobs.netapp.com/job/San-Jose-Software-Engineer-CA-95128/1457506600/) | NetApp | San Jose, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Azure Infrastructure Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125439EXTERNALENGLOBAL) | Quest Global | Indianapolis, Indiana, United States | 45 | rules: 8+ yrs exp; needs: U.S. citizenship is required |
 | date only | [IT Consultant](https://jobs.entergy.com/job/Little-Rock-IT-Consultant-Arka/1457545900/) | Entergy | Little Rock, Arkansas, United States | 40 | rules: 6+ yrs exp; no future H-1B sponsorship; asks for 6+ years of e… |
-| date only | [Data Engineer](https://coventek.bamboohr.com/careers/717) | Coventek | Atlanta, Georgia | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10625700/data-center-technician) | Amazon Data Services, Inc. | Coyanosa, Texas, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 
 </details>
