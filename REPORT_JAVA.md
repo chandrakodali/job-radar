@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**86 jobs**, newest first. Updated Sat Dec 12, 11:14 AM CST from 15,868 company job boards.
+**86 jobs**, newest first. Updated Sat Dec 12, 11:59 AM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 82 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,630 matching jobs that job sites and feeds listed this week, 3,682 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2)
 
@@ -129,12 +131,13 @@ Jump to: [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (17)](#friday-dec-11-17) ·
 | 11:00 PM | [Associate Software Engineer](https://careers-cotiviti.icims.com/jobs/22412/associate-software-engineer/job) | Cotiviti | Remote, United States | 70 | entry-level title; 1+ yrs exp; requires Java; repost |
 | date only | [Software Developer](https://hp.eightfold.ai/careers/job/45845759) | Hp | Ness Ziona, Center District, IL (onsite) | 45 | 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:18 AM | [Senior Backend Engineer, Real-Time Data](https://jobs.ashbyhq.com/Clera/c3e16a68-4c4c-411b-87a7-6f2b897f04d4) | Clera | remote | 25 | rules: 8+ yrs exp; senior title; location unclear; requires Java; ask… |
 | date only | [Senior Full Stack Software Engineer](https://apply.workable.com/pavago/j/51C90D03C0/) | Pavago | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 6:50 PM | [Full Stack Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735935006?gh_jid=4735935006) | Accenture | Chantilly, VA; Herndon, VA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
 | 2:14 PM | [Senior Software Engineer](https://bostonscientific.eightfold.ai/careers/job/563602813632995) | Boston Scientific | Santa Clarita, CA, US (onsite) | 30 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; requires… |
