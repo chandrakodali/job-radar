@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Fri Dec 11, 6:04 PM CST from 15,868 company job boards and other sources.
+**47 jobs**, newest first. Updated Fri Dec 11, 7:02 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (7)](#friday-dec-11-7) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (4)](#friday-dec-4-4)
+Coverage check: of 816 matching jobs that job sites and feeds listed this week, 292 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 11 (7)](#friday-dec-11-7) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (2)](#sunday-dec-6-2) · [Fri 4 (2)](#friday-dec-4-2)
 
 ## Friday, Dec 11 (7)
 
@@ -83,16 +85,14 @@ Jump to: [Fri 11 (7)](#friday-dec-11-7) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 55 | senior title, years not stated |
 | 3:28 PM (seen) | [Sr. Network Engineer](https://ats.rippling.com/gloo-llc/jobs/b6913d39-7586-48c4-8528-42fa3e46909d) | Gloo Llc | Remote (United States) (remote) | 37 | senior title, years not stated |
 
-## Friday, Dec 4 (4)
+## Friday, Dec 4 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:08 PM | [Network Engineer (Associate)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4656490) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 63 | entry-level title; 3+ yrs exp |
 | 9:10 PM | [Network Engineer - Cisco 'SD-Access' - Contract (6 Months) - Onsite: …](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4512192) | Entisys Solutions Inc | Irvine, CA, United States | 63 | sponsors visas |
-| 6:16 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264756-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | 3+ yrs exp |
-| 6:12 PM | [Network & Security Administrator – Korean/English Bilingual](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264636-network-security-administrator-korean-english-bilingual) | SBTGlobalInc | Holland, MI, United States | 50 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
@@ -187,7 +187,6 @@ Jump to: [Fri 11 (7)](#friday-dec-11-7) · [Thu 10 (8)](#thursday-dec-10-8) · [
 | 11:08 PM | [IP Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4163822) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 38 | rules: 5+ yrs exp; needs: Secret Clearance |
 | 11:08 PM | [Network Test Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4356300) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 23 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 | 8:15 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711967) | DWYER INSTRUMENTS, LLC | Westerville, OH, United States | 28 | rules: 10+ yrs exp; E-Verify; network work in the text; needs: ITAR |
-| 5:25 PM | [Program IT Engineer](https://job-boards.greenhouse.io/castelioncorporation/jobs/4535513009) | Castelion | Torrance, CA | 50 | rules: network work in the text; needs: security clearance |
 | 1:08 PM | [Network Engineer](https://jobs.lever.co/spreetail/95ac0f10-b99c-4806-9c7f-80311f53bcc3) | Spreetail | Remote (remote) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
