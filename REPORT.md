@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Fri Dec 11, 8:37 PM CST from 15,823 company job boards and other sources.
+**194 jobs**, newest first. Updated Fri Dec 11, 8:53 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 82 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,437 matching jobs that job sites and feeds listed this week, 2,388 (53%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (2)](#friday-dec-4-2)
 
@@ -244,7 +242,7 @@ Jump to: [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) 
 | 9:39 PM | [JR Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699620) | Knight Federal Solutions Inc | Newport, RI, United States | 68 | entry-level title |
 | 9:27 PM | [DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699738) | Knight Federal Solutions Inc | Washington, DC, United States | 58 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (358)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (357)
 
 <details><summary>Show</summary>
 
@@ -592,7 +590,6 @@ Jump to: [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) 
 | 11:08 PM | [Network Engineer (Associate)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4656490) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 48 | rules: entry-level title; 3+ yrs exp; adjacent title, little DevOps/c… |
 | 9:10 PM | [Network Engineer - Cisco 'SD-Access' - Contract (6 Months) - Onsite: …](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4512192) | Entisys Solutions Inc | Irvine, CA, United States | 48 | rules: sponsors visas; adjacent title, little DevOps/cloud work in th… |
 | 8:15 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711967) | DWYER INSTRUMENTS, LLC | Westerville, OH, United States | 28 | rules: 10+ yrs exp; E-Verify; needs: ITAR |
-| 8:10 PM | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/akasa/2d6f4574-3960-476c-86ff-56386ca2bbf6) | Akasa | San Francisco, CA, USA; New York, NY, U… (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 33 | rules: 4+ yrs exp; needs: Security Clearance |
 | 4:21 PM | [FMxC2 Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4624456) | Citizant Inc | Montgomery, AL, United States | 38 | rules: 7+ yrs exp; needs: security clearance |
 | 4:10 PM | [DevOps Engineer (Hybrid)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647858) | Citizant Inc | Washington, DC, United States | 38 | rules: 5+ yrs exp; needs: Security Clearance |
