@@ -1,4 +1,4 @@
-Open Positions 4
+Open Positions 6
 Controls & Firmware Engineer
 Kyiv, Ukraine
 Apply
@@ -6,3 +6,5 @@ Senior Field Engineer
 Principal Engineer, Embedded Systems
 Palo Alto, USA
 Mechanical Engineer
+Mechanical Engineer (Prototyping & Field)
+Electronics / PCB Design Engineer

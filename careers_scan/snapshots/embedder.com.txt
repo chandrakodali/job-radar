@@ -105,4 +105,4 @@ You keep ownership of the source code, schematics, documents, and data you submi
 Meet Embedder, your team's
 autonomous firmware engineer
 Latest updates View all →
-Embedded Computing Design names Embedder a Best in Show winner in the Dev Tools, Software & OS category at electronica 2026 → Embedder Launches the Arduino UNO Q Build Challenge with Arduino and Qualcomm → Embedder Joins RISC-V International as a Strategic Member →
+Embedder Announces the 100 Builders Selected for the Arduino UNO Q Build Challenge → Embedded Computing Design names Embedder a Best in Show winner in the Dev Tools, Software & OS category at electronica 2026 → Embedder Launches the Arduino UNO Q Build Challenge with Arduino and Qualcomm →

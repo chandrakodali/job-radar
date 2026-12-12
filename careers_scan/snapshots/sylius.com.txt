@@ -26,6 +26,8 @@ Find a Partner
 Browse trusted Sylius partners and find the right team for your project
 Payment Partners
 Discover trusted payment providers, officially integrated and ready to use with Sylius
+Partner Portal
+Log in to your agency's space in the Sylius Partner Program: leads, resources and benefits
 Showcases
 Case Studies
 10000+ companies trusted us

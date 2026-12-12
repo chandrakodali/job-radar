@@ -55,13 +55,13 @@ We care deeply for our employees and provide paid time off to encourage their vo
 And much more such as Summer Fridays, a Calm subscription, and others!
 Our knowledge, shared
 Visit the blog Visit resource center
+December 11, 2026
+Dispatches from O'Reilly: The interfaces are arriving
+What agent interoperability standards change.
+Read article
 December 10, 2026
 No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?
 Welcome back to No Dumb Questions, a column where our least technical writer asks technical experts the simple, basic tech questions people are afraid to ask. In this installment, Parth Sareen, a member of technical staff at Ollama, teaches Phoebe the basics of local AI and why running models offline matters.
-Read article
 December 7, 2026
 AI won't replace project managers, but it is reshaping how work gets done
 Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.
-November 20, 2026
-Dispatches from O'Reilly: Inside a software factory
-Go from vibe coding to generating clean, maintainable code.

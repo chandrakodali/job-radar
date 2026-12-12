@@ -88,7 +88,7 @@ Browser automation
 2 Read billing table
 3 Post approved invoice
 Works with the stack you already have.
-Connect Workday, NetSuite, Sage Intacct, QuickBooks, Rillet, Salesforce, HubSpot, Stripe, Slack, Microsoft Teams, Box, Dropbox, DocuSign, Ironclad, Google Sheets, Excel, and the internal systems around them.
+Connect NetSuite, Sage Intacct, QuickBooks, Xero, Rillet, Salesforce, HubSpot, Attio, Stripe, Slack, Outlook, Box, Dropbox, DocuSign, PandaDoc, Google Sheets, and the internal systems around them.
 Native connectors where APIs are available
 Secure browser automation when a missing API would otherwise block the workflow
 Deterministic rules for decisions that need control and audit-ready routing

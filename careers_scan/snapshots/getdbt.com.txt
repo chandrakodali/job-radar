@@ -32,6 +32,8 @@ Partner Sales Manager
 Analytics Department
 Senior Product Analyst
 Oakland, California, United States, AMER
+Sr. Analytics Engineer - R&D
+PHL - Remote
 Business Intelligence Department
 Sr. Principal AI Systems Architect
 Principal Product Designer
@@ -74,7 +76,6 @@ Technical Program Manager, Security
 Senior Software Engineer, Orchestration
 Senior Staff Site Reliability Engineer
 Senior Software Development Engineer in Test
-Senior Program Manager
 Manager Software Engineering
 Remote, New York, United States, AMER
 Senior Software Engineer, Developer Experience
@@ -119,11 +120,11 @@ Staff Product Manager, AI & Developer Experience
 Senior Product Design Manager
 Senior Product Manager, Orchestration
 Senior Product Manager, Adapters
+Senior Program Manager
 Staff Product Manager, Databases
 Remote, Any, United States, AMER
 Staff Technical Writer
 Senior Product Designer
-Product Designer
 Staff Product Operations Manager
 Senior Product Operations Manager
 Professional Services Team
@@ -148,7 +149,6 @@ Remote, United Kingdom, EMEA
 Remote, Texas, United States, AMER
 Senior Solutions Architect
 Manager, Sales Engineering Specialists
-Principal Partner Solutions Architect (GSI)
 Senior Sales Compensation Analyst
 Sales Compensation Manager Systems and Analytics ( East Coast)
 Senior Value Engineer

@@ -1,3 +1,5 @@
+Web analytics Product analytics Session replay Revenue Customer analytics Uptime monitoring Error tracking Web Vitals Feature flags Short links Databunny MCP server
+Docs Blog Changelog Compare
 Backed by Y Combinator
 Help companies understand what changes across their business.
 Join a small remote team, work directly with the founders and own your work.

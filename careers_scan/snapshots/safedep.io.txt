@@ -15,13 +15,17 @@ Dark Reading
 CSO Online
 tl;dr sec
 The Hacker News
-A real attack, replayed
-Three real attacks, and the control that stopped each one
-Every install passes three controls, so an attack that gets past one is stopped by the next. Pick an attack to replay it.
-litellm 1.107.0 PyPI · 21 Oct 2026
-Held by the cooldown, then blocked everywhere once SafeDep confirmed it
+SafeDep Cloud
+Built to prevent real attacks
+Three real attacks, each stopped by a different control: a cooldown on new releases, threat intel and a sandbox. These are the screens your security team sees.
+Held by the cooldown on the day it was published.
 The payload never ran at Python start, and no credentials were stolen.
-SafeDep Cloud · 4 hosts · 3 stopped · 1 needs action Read the analysis
+Real SafeDep Cloud screens, demo company.
+Read the analysis
+Blocked at install by threat intel, each time it was asked for.
+The postinstall script never ran, so no npm tokens, .env files or wallets were stolen.
+Ran inside the sandbox, payload contained.
+The sandbox denied its reads of ~/.ssh and ~/.aws and its run of curl, 5 denials in all.
 Everything external
 Discover, protect and investigate
 Every package, extension, MCP server and skill your developers and AI agents bring in, on one platform.
@@ -68,12 +72,12 @@ Stream supply chain threat intel into your SOC
 The intel that protects SafeDep Cloud customers, human verified and on average 14 hours ahead of public advisories.
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
-Confirmed: 2026-12-04 Type: PyPI Indicator: pyparserdecode@3.3.3 Campaign: pyparserdecode Fake Telegram CVE
-Confirmed: 2026-12-07 Type: URL Indicator: hxxp://32.197.127[.]15:18739/full Campaign: HashiCorp/Fivetran: Terraform Provider CI Secret Theft
-Confirmed: 2026-12-09 Type: domain Indicator: simpol[.]info Campaign: GitHub Cheat & Crack ClickFix Infostealer
-Confirmed: 2026-12-04 Type: npm Indicator: env-nodejs@2.6.0 Campaign: Epsilon Axios Typosquat Campaign
-Confirmed: 2026-12-09 Type: IP Indicator: 93.152.211[.]32 Campaign: GitHub Cheat & Crack ClickFix Infostealer
-Download a free sample: ioc.csv, 1,944 indicators
+Confirmed: 2026-12-10 Type: PyPI Indicator: azio-perti@1.0.0 Campaign:
+Confirmed: 2026-12-12 Type: URL Indicator: hxxp://95.135.181[.]84:443/0x/cls Campaign: PolinRider
+Confirmed: 2026-12-11 Type: domain Indicator: swiper.my[.]id Campaign:
+Confirmed: 2026-12-12 Type: npm Indicator: chrome-tools@1.2.1 Campaign:
+Confirmed: 2026-12-12 Type: IP Indicator: 23.27.13[.]43 Campaign: PolinRider
+Download a free sample: ioc.csv, 2,100 indicators
 Open source
 Open source you can verify.
 A unified platform for your team.
@@ -85,7 +89,6 @@ Gryph The security layer for AI coding agents.
 xBom Discovers the AI models and SaaS services your code uses.
 Start with open source · free PMG · vet · Gryph · xBom
 For teams
-SafeDep Cloud
 Connects the open source enforcement points into one platform your team runs together.
 Inventory of AI tools and packages across machines, repositories, pipelines and agents
 Policy you set once and manage from the CLI or Git

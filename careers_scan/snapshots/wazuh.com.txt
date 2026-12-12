@@ -9,56 +9,55 @@ part of our team?
 If you would like to work on an open source project with a team of enthusiastic and dedicated professionals, Wazuh is the right place for you. Check out our open positions and join us in our mission to transform the cybersecurity world.
 Open roles
 Your search did not match any of our positions.
-View position
-Remote - Full-time
-Detection Engineer (Threat Research)
 Upcoming positions
-Sales Account Manager
+Technical Writer
 Working time
 Full-time
 Location
 Remote
 Department
-Sales Team
-Customer Success Manager
-Support Engineer
-Operations Team
-Support Team Lead
-QA Automation Engineer
-QA Team
-Wazuh Trainer
-Training Team
-Cloud Full-Stack Developer
-Cloud Team
-Education Program Coordinator
-Marketing Team
-Presales Engineer
-Cloud Ops Engineer
-Business Development Account Manager
-TAM Engineer – Proactive specialist
-Technical Account Manager Team
-DevOps Engineer
-DevOps Team
-Legal, Compliance & Collections Specialist
-Legal Team
-Community Manager Team Lead
-C++ Software Developer
-Agent Team
-Full-Stack Elixir Developer
-Cloud Apps Team
-Server Team
-Accounts Receivable Analyst
-Finance Team
-Cloud DevOps Engineer
-Digital Marketing Specialist
-Ambassador Program Coordinator
-Senior Software Engineer – Indexer
-Indexer Team
-TAM Engineer – Enterprise specialist
-Technical Writer
 Content Team
-Cloud Cost Optimization Specialist
 Full-Stack Developer
 Dashboard Team
+Cloud DevOps Engineer
+Cloud Team
+Ambassador Program Coordinator
+Marketing Team
+Customer Success Manager
+Sales Team
+Support Team Lead
+Operations Team
+C++ Software Developer
+Server Team
+TAM Engineer – Enterprise specialist
+Technical Account Manager Team
+Business Development Account Manager
+Wazuh Trainer
+Training Team
+TAM Engineer – Proactive specialist
+Cloud Cost Optimization Specialist
+DevOps Team
+Community Manager Team Lead
+Legal, Compliance & Collections Specialist
+Legal Team
+Digital Marketing Specialist
+Presales Engineer
+Detection Engineer (Threat Research)
+CTI Team
+Agent Team
+QA Automation Engineer
+QA Team
+Accounts Receivable Analyst
+Finance Team
+Senior Software Engineer – Indexer
+Indexer Team
+Education Program Coordinator
+Cloud Full-Stack Developer
+Full-Stack Elixir Developer
+Cloud Apps Team
+Support Engineer
+Sales Account Manager
+Cloud Ops Engineer
+DevOps Engineer
 Role
 Job type

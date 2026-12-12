@@ -3,11 +3,11 @@ Home
 Features
 All Features →
 Intelligence Training
-Train by author, tag, title, and full text
+Train by author, tag, title, full text & AI
 Ask AI & Daily Briefing
 AI-powered story analysis and daily summaries
 Listen
-Have any story read aloud
+Read stories aloud & play podcasts
 Web Feeds
 Follow any website, even without RSS
 Email Newsletters
@@ -19,10 +19,18 @@ Every story kept and searchable forever
 Saved Stories & Tags
 Save stories and organize with custom tags
 Native Apps
-First-class iOS & Android apps, not wrappers
+Native iOS, iPad, Mac & Android apps + mobile web
 Story Clustering
 Group duplicate stories across your feeds
 More Features
+Daily Briefing
+Discover & Describe
+Reorganize with AI
+Reddit & X Feeds
+MCP Server
+CLI Tool
+Integrations & API
+What Is RSS
 River of News
 Notifications
 Text View
@@ -31,8 +39,6 @@ Themes
 Keyboard Shortcuts
 IFTTT & Zapier
 Shared Stories
-MCP Server
-CLI Tool
 Compare
 vs Feedly
 vs Inoreader
@@ -53,14 +59,14 @@ Premium $36/yr
 Premium Archive $99/yr
 Full archive, Ask AI, daily briefing, 4,096 sites
 Premium Pro $29/mo
-5-min fetching, regex training, 10,000 sites
+5-15 min fetching, regex, 10 hrs/wk Listen, 10,000 sites
 FAQ
 Common questions about plans and billing
 A personal news reader that brings people together to talk about the world.
 What makes NewsBlur different
-Train stories by author, tag, title, and keyword. Thumbs up what you want to see, thumbs down what you don't. NewsBlur learns what matters to you.
-iOS & Android Apps
-First-class native apps built specifically for each platform. Full training, sharing, and offline reading on your phone and tablet.
+Train stories by author, tag, title, full text, regular expressions, or natural-language AI classifiers. Focus on what matters, hide what you don't want to see, and NewsBlur learns your taste.
+iOS, Mac, Android & Mobile Web
+First-class native apps for iPhone, iPad, macOS, and Android plus a rewritten mobile web reader — in 21 languages with RTL support, full training, and offline reading.
 Follow any website, even without RSS. NewsBlur generates a feed from any page, monitors it for changes, and delivers new content to you.
 Ask AI
 Ask questions about any story using Claude, GPT, Gemini, or Grok. Summarize, translate, analyze, or dig deeper into what you're reading.
@@ -68,8 +74,11 @@ Search across all your subscriptions and saved stories. Find anything you've eve
 Real-Time Updates
 Stories pushed as they publish with real-time notifications. Pro users get all feeds fetched every 5-15 minutes for breaking news.
 Every story archived and searchable forever. Feeds are back-filled for a complete history. Your reading archive grows with you.
-Daily Briefing
 An AI-generated summary of your top stories, delivered daily. Clusters related stories and highlights what you'd find most interesting.
+Listen & Podcasts
+Have any story read aloud with natural voices and follow-along highlighting, or play podcast episodes right inside NewsBlur.
+Describe & Reorganize
+Find new feeds by describing what you want to read in plain English with Describe Feeds, and tidy messy folders automatically with Reorganize with AI.
 The team
 Samuel Clay
 Founder
@@ -89,8 +98,10 @@ NewsBlur launched to the public and to favorable reviews. Premium accounts launc
 After entering Y Combinator, Samuel launched Blurblogs, the iPad and Android apps, and better intelligence training. Samuel and his dog Shiloh celebrated with champagne and biscuits.
 2013
 Google sunsets Reader and thousands of users flee the dying giant. NewsBlur becomes one of the top contenders for the successor to the RSS throne, offering sustainability and longevity by charging cash American dollar for premium accounts.
+2024–2026
+NewsBlur ships a native macOS app, rewritten mobile web reader, and 21 UI languages with RTL support alongside Ask AI, Daily Briefing, Listen, Story Clustering, natural-language classifiers, Web Feeds, Describe Feeds, Reorganize with AI, MCP server, and CLI.
 2026
-NewsBlur continues to evolve with AI-powered features, daily briefings, and intelligence training that gets smarter over time. Still independent, still open source, still built for readers who care about the news.
+Still independent, still open source, still built for readers who care about the news.
 Built with
 Server
 Django
@@ -100,16 +111,25 @@ MongoDB
 PostgreSQL
 Redis
 Node.js
+FastMCP
+Python CLI
 Client
 jQuery
 Backbone.js
 Underscore.js
+Swift (iOS/macOS)
+Kotlin (Android)
 View on GitHub
+Integrations
+Press
 Contact us
 A new sound of an old instrument.
 API
 iOS
+Mac
 Android
 GitHub
 Support
 The Blog
+Privacy
+Terms

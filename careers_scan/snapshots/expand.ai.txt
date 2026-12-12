@@ -12,7 +12,7 @@ We're building an exceptional, small team in San Francisco.
 Whether you build full-stack products, engineer GTM systems, work directly with customers, or train models, we want to hear from you.
 Tim, the founder, previously built Stellate, which was sold to Shopify. Before that he was the first engineer at Prisma, where he designed the ORM.
 If you want to push the frontier, write us at join@expand.ai .
-From the blog Expand Search is here. Read the post
+From the blog Can agents see the web? Introducing MDBench v2 Read the post
 Products
 Fetch >
 Iris >

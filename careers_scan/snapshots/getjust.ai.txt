@@ -99,34 +99,228 @@ Market a product that proves its own ROI to an audience of marketers
 Competitive salary and meaningful equity
 1 hr session: brainstorm a live demand gen case with us, plus culture fit
 Engineering
-Full Stack Software Engineer
-San Francisco, in person Full time
-$120K–$160K 0.10%–0.50% equity
-2+ years of experience U.S. applicants only
-Design, implement and QA large customer features end to end, from scoping new
-customer needs with product and design to shipping across our entire stack. Big,
-ambiguous problems with clear milestones and measurable outcomes.
-Own projects from initial scoping to production, and break ambiguity into
-milestones.
-Own quality across the full lifecycle: testing, launch and rollout.
-Partner with product and design on tradeoffs between feasibility and experience.
-What we look for
-2+ years of full-stack experience with strong backend skills.
-You’ve built platforms end to end with a focus on product requirements.
-A quick learner who thrives in a fast-paced, constantly evolving environment.
+Head of Engineering
+San Francisco, FiDi In office, 5 days a week
+$180K–$350K Equity
+10+ years of experience Full time
+You’ll lead engineering at JustAI and stay hands-on in the codebase. Expect to spend
+roughly
+70% of your time as an individual contributor and 30% managing the team .
+You’ll design and ship critical systems, set technical direction, and give engineers
+clear ownership of the work that matters most.
+You’ll work with the CEO, Product and GTM to turn company priorities into an
+engineering plan the team can execute. You’ll also work with the board on
+engineering progress, risks and investment decisions. We move fast, and you’ll make
+the calls on where a quick iteration is enough and where reliability, data
+correctness or customer trust warrants more time.
+Build and ship. Design systems, write production code, review critical
+changes, and work alongside engineers to solve the hardest technical problems.
+Lead the team. Set clear expectations, assign owners, coach engineers, and
+give direct feedback. Help people make decisions and step in when a project needs
+a reset or a blocker needs escalation.
+Drive projects from decision to delivery. Break priorities into milestones,
+surface dependencies early, and adjust scope or sequencing as you learn. Follow
+through after launch to see whether the work delivered the intended outcome.
+Align engineering with company priorities. Work with Product and GTM to
+weigh customer needs, product bets and platform investment. Explain the tradeoffs
+to leadership and the board in terms of customer impact, delivery risk and what
+the team can take on.
+Balance speed and quality. Decide when to ship a small, reversible change,
+when to invest in a durable solution, and how to address technical debt that’s
+slowing the team down.
+Requirements
+10+ years of professional software engineering experience.
+Experience directly managing an engineering team, including coaching engineers,
+giving performance feedback, and owning delivery across projects.
+Strong, current IC skills. You can design, build, debug and operate production
+systems yourself.
+A track record of directing people and projects in a fast-moving environment with
+shifting priorities.
+Experience working with Product and GTM leaders to prioritize engineering work,
+and the ability to communicate technical decisions and their business implications
+to the board.
+Sound judgment about speed, scope and quality in a high-growth environment.
+You’re based in San Francisco or willing to relocate, and you’ll be in the office
+5 days a week.
+You have been part of a growth stage company and helped scale it from 1 → 100.
+Compensation
+$180K to $350K salary, depending on experience and level.
+Senior/Staff Platform Engineer
+$150K–$300K Equity
+5+ years of experience Full time
+You’ll own the systems underneath JustAI: the multi-tenant backend, the
+infrastructure that sends email at scale, and the tooling our engineers ship with
+every day. You’ll lead the engineers who build and run it, and keep writing code
+yourself.
+Design and run our multi-tenant services: tenant isolation, rate limiting,
+queueing and worker orchestration.
+Own the public API and the MCP server customers build on.
+Run our infrastructure on AWS (ECS, RDS Postgres, Kinesis, Firehose, SES, Glue,
+S3) and Cloudflare Workers, all in Terraform.
+Own observability and incident response: dashboards, alerts, on-call and blameless
+postmortems.
+Keep the email send pipeline reliable: SES events, bounces, complaints, quiet
+hours, buffering and replay.
+Improve CI/CD, preview environments and internal tooling, including our AI coding
+workflows.
+Hire, manage and grow the platform team: set goals, run 1:1s and give direct
+feedback.
+Set engineering standards for design docs, code review, on-call and incident
+response, and review architecture across the team.
+Mentor engineers and interns.
+5+ years of professional experience in platform engineering, not counting
+internships.
+You have coached engineers as a tech lead, or driven a large scale ambiguous
+project.
+You’re based in San Francisco.
+You have instincts for building platform and infra against product and market
+requirements
+You can run with unstructured/limited requirements
+You’ll also bring
+Experience designing, shipping and operating backend services in production, and
+being on call for them.
+Strong distributed systems fundamentals: queues, idempotency, backpressure,
+consistency and failure modes at scale.
+Hands-on AWS and infrastructure as code, ideally Terraform.
+Experience making systems observable with metrics, logs, traces, alerts and SLOs.
+Depth in a backend language (Python, Go, TypeScript or Rust) and in SQL. You know
+Postgres well.
+Good judgment about when to build for scale and when to ship the simple thing.
+Nice to have
+ClickHouse or another OLAP store at high volume.
+Email or messaging infrastructure: SES, deliverability, or ESPs like Braze,
+Iterable, Klaviyo.
+Streaming (Kinesis, Kafka, Firehose) or workflow engines (Temporal, Step
+Functions).
+Cloudflare Workers or other edge compute.
+Production Rust.
+Early-engineer experience taking systems from zero to scale.
+$150K to $300K salary, depending on experience and level.
+Senior/Staff Data Engineer
+6+ years of experience Full time
+You’ll own data end to end at JustAI. That means getting customer data into the
+platform, making it usable by marketers and agents, building models that improve
+what each person receives, and measuring how much incremental revenue those
+decisions drive. Our larger customers have tens of millions of profiles each.
+This role combines hands-on data engineering with deep applied data science. You
+might trace an unexpected lift result back to an event-tracking issue, redesign the
+experiment, and ship the pipeline or model change yourself. You’ll also work
+directly with our agentic infrastructure so agents can use customer data to make
+decisions and we can measure the quality of their outputs.
+Data engineering. Build and operate the pipelines that ingest customer
+profiles and events into Postgres and ClickHouse on AWS. Own integrations and
+two-way sync with tools like Iterable, Braze, Klaviyo, Customer.io and customer
+warehouses, including data quality, backfills and replay.
+Data science and experimentation. Frame ambiguous product and customer
+questions as testable hypotheses. Design experiments and holdouts, investigate
+unexpected results, and quantify incremental impact on engagement, conversion and
+revenue.
+Machine learning. Build features and training datasets, then train, ship
+and monitor models for personalization and decision-making. Use offline evaluation
+and online experiments to determine when a heuristic, ranking model or contextual
+bandit works best.
+Data analytics. Use SQL to investigate customer behavior and campaign
+performance. Build the data models and metric definitions behind segmentation,
+reporting and revenue measurement.
+Agentic infrastructure. Work in the agent runtime to connect agents to
+customer context, features and model outputs. Trace how agents use those inputs
+and build evaluations for AI-generated copy and journeys.
+Technical leadership. Write design docs, review data and modeling
+decisions, and mentor engineers and interns.
+Hard requirements
+6+ years of professional software engineering experience, not counting
+You have held a senior or higher title in software or data engineering.
+You’re based in San Francisco or willing to relocate.
+Deep applied data science experience. You’ve designed experiments, analyzed
+noisy behavioral data, and made decisions under uncertainty. You can explain how
+you measured lift, what could bias the result, and what you’d do with an
+inconclusive readout.
+Production ML experience. You’ve shipped and monitored models that make
+real decisions, such as recommendation, ranking, personalization or bandits.
+Strong data engineering skills. You write production Python and advanced
+SQL, know Postgres well, and have built and operated high-volume pipelines and
+analytical data models. You’ve worked with an OLAP store such as ClickHouse,
+Snowflake, BigQuery or Druid.
+Hands-on analytical ability. You can go from raw events to a defensible
+answer, then turn recurring questions into metrics and datasets that others can
+use.
+Ability to work directly with agentic infrastructure. You can connect model
+and data outputs to agent workflows, debug how those workflows use context, and
+build evaluations for their behavior.
+Contextual bandits, reinforcement learning, causal inference or uplift modeling.
+Production experience with LLM evaluation, retrieval or fine-tuning.
+Marketing or customer data experience with ESPs, CDPs or reverse ETL.
+Streaming or orchestration experience with Kinesis, Kafka, Firehose, Temporal,
+Airflow or Dagster.
+Early-engineer experience taking data systems from zero to scale.
+Senior/Staff Full-Stack Product Engineer
+$150K–$250K Equity
+4+ years of experience Full time
+You’ll shape how marketers use JustAI to build an audience, create a campaign,
+launch it and understand what worked. We’re looking for an engineer with strong
+product judgment who can sit with a marketer, watch them work, and turn what they
+learn into a simpler product.
+You’ll work directly with end users, PMs and go-to-market teams to decide what to
+build and make the whole experience fit together. For example, if marketers can
+draft a campaign in AI chat but get stuck getting it ready to send, you’ll find
+where the workflow breaks down, decide what needs to change, and build it across the
+stack. You’ll own the feature in production and see whether it made the job easier.
+Work directly with end users. Run discovery and usability sessions with
+marketers. Watch how they build and launch real campaigns, test prototypes with
+them, and follow up after launch to see what’s working.
+Shape what we build. Partner with PMs to define the problem, choose what to
+build first, and agree on how to measure success. Bring a point of view on what to
+simplify, combine or remove.
+Make the product feel cohesive. Connect AI chat, segmentation, campaign
+editing, journey building and reporting so marketers can move through a workflow
+without losing context or repeating work.
+Work closely with GTM. Use what sales learns in demos and what customer
+success sees in onboarding and day-to-day use to identify recurring friction.
+Bring those teams into early reviews and help them roll out changes to customers.
+Build and own features end to end. Ship across React and TypeScript, APIs,
+data models and the platform underneath. Own performance, deploys, monitoring and
+reliability for what you build.
+Measure and iterate. Combine usage data with direct customer feedback to
+see whether changes make it easier to complete a task, get to a first launch or
+recover when something goes wrong.
+4+ years of professional software engineering experience, not counting
+You have held a senior or higher title in software or full stack engineering.
+Deep product judgment. You can take an ambiguous request, figure out what
+the user is trying to accomplish, and make clear tradeoffs about scope, workflow
+and UX. You can point to a time when what you learned changed what you shipped.
+Firsthand experience working with end users. You’ve led customer
+conversations, observed users doing real work, tested ideas with them, and used
+their feedback and product usage to improve what you built.
+Cross-functional product experience. You’ve worked directly with PMs and
+GTM teams to shape priorities, reconcile competing customer needs, and deliver a
+cohesive experience across features.
+Strong full-stack skills. You’ve shipped and maintained complex B2B SaaS
+products. You’re comfortable in TypeScript and React or a similar framework, and
+you’re strong in API design, data modeling, SQL and Postgres.
+Production ownership. You’ve owned features through rollout and operation,
+including performance, scaling, deploys and on-call.
+Marketing technology experience with ESPs, CDPs or marketing automation tools such
+as Braze, Iterable, Klaviyo or Customer.io.
+Experience building visual editors, workflow canvases, query builders or
+drag-and-drop email editors.
+Experience shipping LLM-powered product features such as chat, agents, streaming
+responses or evals.
+Experience building data-heavy interfaces with charts, large tables or real-time
+updates.
+Early-engineer or founding experience at a startup.
+$150K to $250K salary, depending on experience and level.
 The team
 Working at JustAI
 How we work
-Design, implement and QA large customer features end to end, from scoping new customer
-needs with product and design to shipping across our entire stack.
-View role
 You’ll own revenue from first outreach to signed contract, working directly with our CEO.
+View role
 Own top-of-funnel pipeline and the number of qualified meetings booked for our AEs.
-One room in San Francisco
-Every seat is in person and full time. We build shoulder to shoulder.
-Account Executive and Demand Generation: on site, 5 days a week, with up to 30% travel.
-You work with the CEO
-Every role works directly with Neha, on problems customers have today.
+You’ll lead engineering at JustAI and stay hands-on in the codebase.
+You’ll own the systems underneath JustAI: the multi-tenant backend, the infrastructure
+that sends email at scale, and the tooling our engineers ship with every day.
+You’ll own data end to end at JustAI.
+You’ll shape how marketers use JustAI to build an audience, create a campaign, launch it
+and understand what worked.
 The office in San Francisco
 Launch event at J.P. Morgan, October 28, 2026
 What you get
@@ -141,7 +335,9 @@ $150K–$350K Competitive base, commission and meaningful equity
 0.10%–0.50% equity
 $150K–$250K
 Meaningful equity
-$120K–$160K
+$180K–$350K Salary, depending on experience and level
+$150K–$300K Salary, depending on experience and level
+$150K–$250K Salary, depending on experience and level
 The company
 Strong backing
 Base10, Y Combinator and Peak XV back JustAI, with a $17.5M Series A led by Base10.
