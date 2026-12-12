@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**85 jobs**, newest first. Updated Fri Dec 11, 5:51 PM CST from 15,868 company job boards.
+**85 jobs**, newest first. Updated Fri Dec 11, 6:59 PM CST from 15,823 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 81 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,047 matching jobs that job sites and feeds listed this week, 3,342 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (2)](#sunday-dec-6-2) · [Sat 5 (1)](#saturday-dec-5-1)
 
@@ -128,12 +130,13 @@ Jump to: [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) 
 |---|---|---|---|---:|---|
 | 8:07 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/ChartHop/bd27addb-5e0f-48a5-b93e-d903b4a8e76c) | ChartHop | Remote US (remote) | 37 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:50 PM | [Full Stack Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735935006?gh_jid=4735935006) | Accenture | Chantilly, VA; Herndon, VA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
 | 2:14 PM | [Senior Software Engineer](https://bostonscientific.eightfold.ai/careers/job/563602813632995) | Boston Scientific | Santa Clarita, CA, US (onsite) | 30 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; requires… |
 | 1:05 PM | [Backend Engineer - Dallas, TX](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27198) | Photon | United States | 30 | rules: 10+ yrs exp; requires Java; asks for 10+ years of experience |
 | 1:01 PM | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5509010008?gh_jid=5509010008) | Block | Seattle, WA, United States of America +… (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
@@ -223,9 +226,6 @@ Jump to: [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) 
 | 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812517) | JP Morgan Chase | Palo Alto, CA, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Engineer / Back End Java Developer](https://careers-cayuseholdings.icims.com/jobs/5345/cloud-engineer---back-end-java-developer/job) | Cayuse Holdings | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | 8:00 AM | [Middle Full-Stack Engineer (React, Java)](https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Miratech | USA Only (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:11 PM | [Java Application Support Engineer – VPC Operations(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264586-java-application-support-engineer-vpc-operations-korean-bilingual-) | SBTGlobalInc | Savannah, GA, United States | 45 | rules: 5+ yrs exp; needs: Must be a U.S. citizen |
-| 6:04 PM | [Sr. Backend Java Developer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017264376-sr-backend-java-developer) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 5:55 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017263941-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
 
 </details>
