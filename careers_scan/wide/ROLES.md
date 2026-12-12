@@ -69,6 +69,7 @@ A site marked `us = unknown` did not show a US address.
 | 55 | [Kubernetes and Cloud Native Associate](https://opsworks.co/career) | OpsWorks Co. | ? | [Apply](https://opsworks.co/career) | Nov 15 | entry-level title; location unclear |
 | 55 | [Jr. DevOps Engineer](https://www.plutos.one/careers) | plutos ONE | ? | [✉ hr@plutos.one](mailto:hr@plutos.one?subject=Application%3A%20Jr.%20DevOps%20Engineer%20%E2%80%93%20plutos%20ONE) | Dec 07 | entry-level title; location unclear |
 | 55 | [Junior DevOps Engineer](https://prospectsport.ai/careers/) | Prospect | ? | [Apply form](https://airtable.com/appWsD9iv4ryhCeEu/paglocaw4lAMVIZHh/form) | Nov 15 | entry-level title; location unclear |
+| 55 | [Junior DevOps Engineer](https://quadrang.com/careers/) 🆕 | Quadrang Systems | ? | [Apply](https://quadrang.com/careers/) | Dec 12 | entry-level title; location unclear |
 | 55 | [Azure Developer Associate (AZ-204)](https://raybiztech.com/about-us/careers/current-openings) | Raybiztech | ? | [✉ careers@raybiztech.com](mailto:careers@raybiztech.com?subject=Application%3A%20Azure%20Developer%20Associate%20%28AZ-204%29%20%E2%80%93%20Raybiztech) | Nov 15 | entry-level title; location unclear |
 | 55 | [DevOps Engineer](https://exttech.net/job-devops-engineer.html) | Remote Engineering | ? | [✉ info@exttech.net](mailto:info@exttech.net?subject=Application%3A%20DevOps%20Engineer%20%E2%80%93%20Remote%20Engineering) | Nov 15 | 1+ yrs exp; location unclear |
 | 55 | [Telco Cloud Automation Engineer](https://simplex-services.com/career/telco-cloud-automation-engineer-ncom-playbook-development/) | Simplex Services | ? | [Apply](https://simplex-services.com/career/technical-project-management-sdm/) | Nov 15 | 2+ yrs exp; location unclear |
@@ -505,7 +506,6 @@ A site marked `us = unknown` did not show a US address.
 | 45 | [Windows Platform Engineer](http://hapi.foundation/careers) | hapi | ? | [✉ hello@hapi.foundation](mailto:hello@hapi.foundation?subject=Application%3A%20Windows%20Platform%20Engineer%20%E2%80%93%20hapi) | Nov 15 | location unclear |
 | 45 | [Cloud Security Analyst](https://www.hp7.io/pages/careers) | Harper Seven | ? | [✉ info@hp7.io](mailto:info@hp7.io?subject=Application%3A%20Cloud%20Security%20Analyst%20%E2%80%93%20Harper%20Seven) | Nov 15 | location unclear |
 | 45 | [DevOps Engineer](https://www.hashroot.com/careers) | HashRoot | ? | [Apply](https://www.hashroot.com/careers) | Nov 15 | location unclear |
-| 45 | [DevOps Engineer](https://e-hcg.com/en/company/careers) | HCG | ? | [✉ recruit@e-hcg.com](mailto:recruit@e-hcg.com?subject=Application%3A%20DevOps%20Engineer%20%E2%80%93%20HCG) | Nov 15 | location unclear |
 
 ## profiles/freshers
 
