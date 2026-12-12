@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**333 jobs**, newest first. Updated Sat Dec 12, 5:22 AM CST from 15,868 company job boards and other sources.
+**332 jobs**, newest first. Updated Sat Dec 12, 6:01 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 286 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (5)](#saturday-dec-5-5)
+Coverage check: of 3,292 matching jobs that job sites and feeds listed this week, 1,062 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (4)](#saturday-dec-5-4)
 
 ## Saturday, Dec 12 (3)
 
@@ -371,7 +373,7 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | 3:28 AM | [Administrative Support Team Associate, Northlake Mall - NC - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829909) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:28 AM | [Administrative Support Team Associate, Palisades Center - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829878) | Macy's | West Nyack, NY, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Saturday, Dec 5 (5)
+## Saturday, Dec 5 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -379,7 +381,6 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Loveland Shops …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829824) | Macy's | Loveland, CO, United States | 75 | entry-level title |
 | date only | [Security Field Service & Installation Technician](https://tggaccounting.bamboohr.com/careers/1148) | TGG Accounting | Clifton, New Jersey | 75 | entry level (from the text) |
 | date only | [Job Title: Embedded Software Engineer (Bachelor's Level, Early Career)](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Bachelor's-Level%2C-Early-Career%29-CO-80501/1437750000/) | Seagate Technology | CO 80501, United States | 63 | entry-level title |
-| 5:31 AM | [Quality Assurance Officer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017266816-quality-assurance-officer) | Cityofnewyork | Kingston, NY, United States | 75 | entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1541)
 
@@ -392,6 +393,7 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Digital Solutions and Platform Specialist](https://jobdetails.nestle.com/job/St_-Louis-Digital-Solutions-and-Platform-Specialist-MO-63102/1465667433/) | Nestle | St. Louis, MO, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [IT Systems Administrator](https://apply.workable.com/cloudshare/j/3849B1D994/) | Cloudshare | Denver, Colorado, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, AI/ML, AWS Neuron, Model Inference](https://www.amazon.jobs/en/jobs/10627458/software-development-engineer-ai-ml-aws-neuron-model-inference) | Annapurna Labs (U.S.) Inc. | Cupertino, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:32 AM | [Junior Engineer (Design)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017413361-junior-engineer-design-) | Cityofnewyork | New York City, NY, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 12:00 AM | [Digital Web Developer](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/16274) | Hcog Fa Em2 Oraclecloud Com | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:43 PM | [IT Support Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730194) | AGS | Oklahoma City, OK, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:25 PM | [QA Batch Record Reviewer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730159) | VIVEX BIOLOGICS INC | Miami, FL, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -786,6 +788,5 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10625692/data-center-technician-night-role) | Amazon Data Services, Inc. | Coyanosa, Texas, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | date only | [Software Dev Engineer, Universal Brand Catalog](https://www.amazon.jobs/en/jobs/10621557/software-dev-engineer-universal-brand-catalog) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Operations Data Analyst, Expert](https://careers.pge.com/job/Concord-Operations-Data-Analyst%2C-Expert-CA-94518/1457586700/) | PG&E | Concord, CA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| date only | [Digital Print Solutions Specialist](https://careers.aps.com/job/PHOENIX-Digital-Print-Solutions-Specialist-AZ-85034/1457594500/) | Arizona Public Service | PHOENIX, AZ, United States | 80 | rules: 2+ yrs exp; E-Verify; needs: ITAR |
 
 </details>
