@@ -18,18 +18,6 @@
   "core_remaining": 0,
   "pending": [
     {
-      "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/ct/greenwich",
-      "label": "Greenwich",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
-      "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/fl/lakewood-ranch",
-      "label": "Lakewood Ranch",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
       "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/fl/north-palm-beach",
       "label": "North Palm Beach",
       "count": 1,
