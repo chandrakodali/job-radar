@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Fri Dec 11, 6:53 PM CST from 15,868 company job boards and other sources.
+**194 jobs**, newest first. Updated Fri Dec 11, 7:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-81 repeat listings (same company and title in another place or on another source) are merged into one row.
+82 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 11 (38)](#friday-dec-11-38) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (3)](#friday-dec-4-3)
+Coverage check: of 4,399 matching jobs that job sites and feeds listed this week, 2,363 (53%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 11 (38)
+Jump to: [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11) · [Sat 5 (4)](#saturday-dec-5-4) · [Fri 4 (2)](#friday-dec-4-2)
+
+## Friday, Dec 11 (39)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:07 PM (seen) | [Backend Engineer 2 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/o876AfwF) | Nutanix |  | 50 | 2+ yrs exp; location unclear; repost |
 | 6:07 PM (seen) | [Senior Field Network Engineer, Cleared](https://ats.rippling.com/aalyria-careers/jobs/94e481bb-599a-4b40-97f3-d17e1934a975) | Aalyria | Hybrid (District of Columbia, US) (hybrid) | 30 | senior title, years not stated |
 | 6:02 PM | [ML Infrastructure Engineer, Data Pipeline (All Levels)](https://careers.rivian.com/jobs/35222?lang=en-us) | Rivian | Palo Alto, California | 65 |  |
 | 3:36 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728072) | Entech Computer Services LLC | Bradenton, FL, United States | 55 | E-Verify |
@@ -51,7 +54,7 @@ Jump to: [Fri 11 (38)](#friday-dec-11-38) · [Thu 10 (27)](#thursday-dec-10-27) 
 | 1:00 AM | [Technology Infrastructure Security and Compliance Specialist I](https://jobs.dayforcehcm.com/en-US/centauri/CANDIDATEPORTAL/jobs/8701) | Centauri |  (remote) | 77 | entry-level title; 2+ yrs exp; location unclear |
 | 1:00 AM | [Software Engineer II, Build Engineer](https://jobs.dayforcehcm.com/en-US/aui/CANDIDATEPORTAL/jobs/2483) | Aui | CHARLOTTESVILLE, VA, US; Socorro, NM, U… | 50 | 1+ yrs exp; no future H-1B sponsorship |
 
-## Thursday, Dec 10 (27)
+## Thursday, Dec 10 (26)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -80,7 +83,6 @@ Jump to: [Fri 11 (38)](#friday-dec-11-38) · [Thu 10 (27)](#thursday-dec-10-27) 
 | 9:08 AM | [Data Center Infrastructure Operations](https://jobs.ashbyhq.com/designworkstalent/bd79ec40-8107-4a0d-bd12-0d0986dd15d2) | Designworkstalent | Bellevue (hybrid) | 75 | 2+ yrs exp; staffing/consulting firm: verify it's real |
 | 9:07 AM (seen) | [IT SRE, Partner AI Tooling](https://app.careerpuck.com/job-board/blinkhealth/job/unC4RWCZ) | Blinkhealth | New York, NY, Pittsburgh, PA, San Franc… | 50 | repost |
 | 8:34 AM | [Senior Cloud & Application Security Engineer](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000612) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
-| 8:07 AM (seen) | [Backend Engineer 2 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/o676AfwD) | Nutanix |  | 50 | 2+ yrs exp; location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
 ## Wednesday, Dec 9 (46)
@@ -235,13 +237,12 @@ Jump to: [Fri 11 (38)](#friday-dec-11-38) · [Thu 10 (27)](#thursday-dec-10-27) 
 | date only | [Job Title: Specialist, IT DevOps](https://jobs.bmwgroup.com/job/Athens-Specialist%2C-IT-DevOps/1456322333/) | Rolls-Royce Motorcars |  | 48 | location unclear |
 | 5:38 AM | [CRITICAL INFRASTRUCTURE SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017267236-critical-infrastructure-specialist) | Cityofnewyork | Brooklyn, NY, United States | 70 | E-Verify |
 
-## Friday, Dec 4 (3)
+## Friday, Dec 4 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:39 PM | [JR Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699620) | Knight Federal Solutions Inc | Newport, RI, United States | 68 | entry-level title |
 | 9:27 PM | [DevOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699738) | Knight Federal Solutions Inc | Washington, DC, United States | 58 |  |
-| 7:06 PM | [Cloud Administrator (Bilingual – Korean)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017265396-cloud-administrator-bilingual-korean-) | SBTGlobalInc | Irvine, CA, United States | 65 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (359)
 
