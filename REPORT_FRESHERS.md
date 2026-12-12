@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**336 jobs**, newest first. Updated Fri Dec 11, 9:15 PM CST from 15,868 company job boards and other sources.
+**333 jobs**, newest first. Updated Fri Dec 11, 9:55 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 288 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7) · [Fri 4 (3)](#friday-dec-4-3)
+Coverage check: of 3,134 matching jobs that job sites and feeds listed this week, 1,004 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7)
 
 ## Saturday, Dec 12 (1)
 
@@ -381,15 +383,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) ·
 | 3:26 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829787) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:58 AM | [Help Desk Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=79925424-92fe-42ae-ac9d-6c055f0a8336&ccId=19000101_000001&jobId=9201317967062_9&lang=en_US) | 79925424 92Fe 42Ae Ac9D 6C055… | Charlotte, NC | 70 | entry level (from the text); no future H-1B sponsorship |
 
-## Friday, Dec 4 (3)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 9:43 PM | [IT Systems Specialist I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4711585) | Meade District Hospital | Meade, KS, United States | 68 | entry-level title |
-| 9:39 PM | [JR Platform Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699620) | Knight Federal Solutions Inc | Newport, RI, United States | 68 | entry-level title |
-| 9:32 PM | [Data Scientist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a670083c-06c1-4384-81c6-516aa161864a&ccId=19000101_000001&jobId=9201221291508_9&lang=en_US) | A670083C 06C1 4384 81C6 516Aa… | Pleasant Grove, UT | 85 | 1+ yrs exp; entry level (from the text) |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1546)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1544)
 
 <details><summary>Show</summary>
 
@@ -560,6 +554,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Field Application Engineer, Onboard & Testing](https://careers.safran-dsi.com/job/Norcross-Field-Application-Engineer%2C-Onboard-&-Testing-GA-30071/1458099000/) | Safran | Norcross, GA, United States | 60 | rules: 3+ yrs exp; needs: ITAR |
 | date only | [Security Systems Technician – Installation](https://hayselectricalservices.applytojob.com/apply/xJ1X67hQnq/Security-Systems-Technician-Installation) | Hays Electrical Services | TX +1 more | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Systems Reliability Test Engineer - Robotics](https://sigmadesign.applytojob.com/apply/gyZ5oh5nl2/Systems-Reliability-Test-Engineer-Robotics) | Sigma Design | Redmond, WA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Machine Learning Compiler Engineer](https://qualcomm.eightfold.ai/careers/job/446722651191) | Qualcomm | Boxborough, MA, US (onsite) | 58 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:58 AM | [Spacecraft Integration Engineer](https://jobs.ashbyhq.com/turion-space/953b6f5b-1258-439a-9918-03f0afcc64ca) | Turion Space | Irvine, CA (onsite) | 50 | rules: 5+ yrs exp; needs: TS/SCI clearance |
 | 10:53 AM | [Performance Tester ( GCP)](https://jobs.smartrecruiters.com/Endava/744000166704799-performance-tester-gcp-) | Endava | Remote, , United States (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 10:52 AM | [Tech Specialist](https://jobs.smartrecruiters.com/AccorCorpo/744000166704569-tech-specialist) | Accor | Key Biscayne, FL, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -794,6 +789,5 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Computer Support Technician 1/2- Roy Utah](https://ngc.eightfold.ai/careers/job/1340075790287) | Ngc | Roy, UT, US (onsite) | 80 | rules: entry-level title; needs: security clearance |
 | date only | [Leader, Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023435EXTERNALENGLOBAL) | Cisco | Phoenix, Arizona, United States of Amer… | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | date only | [AI Application Security Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2024999EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| date only | [Software Engineering Technical Leader, Nexus Switches](https://careers.cisco.com/global/en/job/CISCISGLOBAL2002711EXTERNALENGLOBAL) | Cisco | Milpitas, California, United States of … | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 
 </details>
