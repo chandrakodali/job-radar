@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**333 jobs**, newest first. Updated Fri Dec 11, 11:13 PM CST from 15,868 company job boards and other sources.
+**333 jobs**, newest first. Updated Sat Dec 12, 12:02 AM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 288 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,186 matching jobs that job sites and feeds listed this week, 1,022 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (14)](#sunday-dec-6-14) · [Sat 5 (7)](#saturday-dec-5-7)
 
@@ -390,6 +392,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Site Logistics and Data Analyst Specialist](https://nvidia.eightfold.ai/careers/job/893399248649) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Onboarding Technical Specialist, AVP](https://morganstanley.eightfold.ai/careers/job/549801710179) | Morganstanley | Calgary, AB, CA; Alpharetta, GA, US; Sa… (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Digital Solutions and Platform Specialist](https://jobdetails.nestle.com/job/St_-Louis-Digital-Solutions-and-Platform-Specialist-MO-63102/1465667433/) | Nestle | St. Louis, MO, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:00 AM | [Digital Web Developer](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/16274) | Hcog Fa Em2 Oraclecloud Com | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:43 PM | [IT Support Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730194) | AGS | Oklahoma City, OK, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:25 PM | [QA Batch Record Reviewer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730159) | VIVEX BIOLOGICS INC | Miami, FL, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:34 PM | [O&M Curam Database Admin](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7a280027-c82b-44a3-bec4-29a4d361f2ea&ccId=19000101_000001&jobId=9201271584646_31&lang=en_US) | 7A280027 C82B 44A3 Bec4 29A4D… | Durham, NC | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
@@ -786,6 +789,5 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Digital Print Solutions Specialist](https://careers.aps.com/job/PHOENIX-Digital-Print-Solutions-Specialist-AZ-85034/1457594500/) | Arizona Public Service | PHOENIX, AZ, United States | 80 | rules: 2+ yrs exp; E-Verify; needs: ITAR |
 | date only | [Network Engineer - Prime Contract](https://setofx.applytojob.com/apply/YPUoldidYh/Network-Engineer-Prime-Contract) | Set of X | Ft Meade; Hanover, MD | 45 | rules: 12+ yrs exp; needs: TS/SCI clearance |
 | date only | [Computer Support Technician 1/2- Roy Utah](https://ngc.eightfold.ai/careers/job/1340075790287) | Ngc | Roy, UT, US (onsite) | 80 | rules: entry-level title; needs: security clearance |
-| date only | [Leader, Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023435EXTERNALENGLOBAL) | Cisco | Phoenix, Arizona, United States of Amer… | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 
 </details>
