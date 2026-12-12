@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**330 jobs**, newest first. Updated Sat Dec 12, 5:23 PM CST from 15,823 company job boards and other sources.
+**328 jobs**, newest first. Updated Sat Dec 12, 5:39 PM CST from 15,868 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-285 repeat listings (same company and title in another place or on another source) are merged into one row.
+283 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,460 matching jobs that job sites and feeds listed this week, 1,122 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (2)](#saturday-dec-5-2)
+Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (13)](#sunday-dec-6-13)
 
 ## Saturday, Dec 12 (4)
 
@@ -73,7 +71,7 @@ Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) ·
 | 5:00 AM | [Overnight Support Specialist - Turning Point (Sunday-Thursday, 11:00p…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16361) | Pplco | Santa Monica, CA, US; Santa Monica, CA,… | 75 | 1+ yrs exp |
 | 4:31 AM | [Data Center Technician](https://microsoft.eightfold.ai/careers/job/1970393557134996) | Microsoft | Schiphol, NH, NL +1 more (onsite) | 80 | entry level (from the text); repost |
 | 3:26 AM | [Merchandising Support Associate - SKIMS, Part Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830791) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States +22 more | 75 | entry-level title |
-| 3:26 AM | [Seasonal Receiving Support Associate, Part Time - Newport Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830888) | Ebwh Fa Us2 Oraclecloud Com | Newport Beach, CA, United States +2 more | 75 | entry-level title |
+| 3:26 AM | [Seasonal Receiving Support Associate, Part Time - Newport Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830888) | Ebwh Fa Us2 Oraclecloud Com | Newport Beach, CA, United States +1 more | 75 | entry-level title |
 | 3:26 AM | [Administrative Support Team Associate, Galleria at Houston - Flex](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830825) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 | 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
@@ -368,17 +366,10 @@ Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Design Application Engineer (2027 New College Grad)](https://globalfoundries.eightfold.ai/careers/job/563980770506009) | Globalfoundries | Santa Clara, CA, US (onsite) | 80 | entry-level title |
 | date only | [Systems Engineer (2027 New College Graduate)](https://globalfoundries.eightfold.ai/careers/job/563980770505808) | Globalfoundries | Richardson, TX, US (onsite) | 73 | entry-level title |
 | 3:29 AM | [Vendor Stock Support Associate, Short Hills - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830004) | Macy's | Short Hills, NJ, United States | 85 | entry-level title; 1+ yrs exp |
-| 3:29 AM | [Seasonal Administrative Support Associate, Part Time - Orlando](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829961) | Ebwh Fa Us2 Oraclecloud Com | Orlando, FL, United States +3 more | 85 | entry-level title; 1+ yrs exp |
+| 3:29 AM | [Seasonal Administrative Support Associate, Part Time - Orlando](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_829961) | Ebwh Fa Us2 Oraclecloud Com | Orlando, FL, United States +2 more | 85 | entry-level title; 1+ yrs exp |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Menlo Park](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829938) | Macy's | Edison, NJ, United States | 75 | entry-level title |
 | 3:28 AM | [Administrative Support Team Associate, Northlake Mall - NC - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829909) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:28 AM | [Administrative Support Team Associate, Palisades Center - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829878) | Macy's | West Nyack, NY, United States | 85 | entry-level title; 1+ yrs exp |
-
-## Saturday, Dec 5 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Manhasset](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829847) | Macy's | Manhasset, NY, United States | 75 | entry-level title; repost |
-| 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Loveland Shops …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_829824) | Macy's | Loveland, CO, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1544)
 
