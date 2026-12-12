@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**330 jobs**, newest first. Updated Sat Dec 12, 11:39 AM CST from 15,868 company job boards and other sources.
+**330 jobs**, newest first. Updated Sat Dec 12, 12:23 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 285 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,400 matching jobs that job sites and feeds listed this week, 1,102 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (52)](#thursday-dec-10-52) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (13)](#sunday-dec-6-13) · [Sat 5 (2)](#saturday-dec-5-2)
 
@@ -384,6 +386,7 @@ Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) ·
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:26 AM | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/276e2cd0-c637-4cb4-b217-2cd6b50c80ec) | Clera | New York City +1 more (onsite) | 50 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 11:19 AM | [Core Systems Engineer](https://jobs.ashbyhq.com/Clera/14493c48-cfb5-400b-aa89-5e8a4c04b0fa) | Clera | remote | 40 | rules: 8+ yrs exp; location unclear; asks for 8+ years of experience |
 | 11:07 AM | [Full-Stack Software Engineer, Design](https://jobs.ashbyhq.com/Clera/e448ecc8-4d62-42f8-88fe-11f4a8702a1b) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 11:06 AM | [Machine Learning Engineer (Mid-Level)](https://jobs.ashbyhq.com/Clera/aa773d67-cf31-45ee-abe2-0e9edd56df9a) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -783,6 +786,5 @@ Jump to: [Sat 12 (4)](#saturday-dec-12-4) · [Fri 11 (54)](#friday-dec-11-54) ·
 | date only | [Site Reliability Engineer - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031747EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 7+ yrs exp; needs: must be a U.S. citizen |
 | date only | [AI Language Specialist / Danish L2 Expertise](https://apply.workable.com/volga-partners/j/CC86FC742A/) | Volga Partners | Utah, United States +13 more (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10626512/software-development-engineer) | Amazon.com Services LLC | New York, New York, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
