@@ -8,25 +8,25 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1063 jobs (53%) | 763 (38%) |
-| C++ | 908 jobs (45%) | 603 (30%) |
-| Python | 773 jobs (39%) | 477 (24%) |
-| C | 662 jobs (33%) | 443 (22%) |
+| Embedded software | 1062 jobs (53%) | 763 (38%) |
+| C++ | 908 jobs (45%) | 604 (30%) |
+| Python | 773 jobs (39%) | 478 (24%) |
+| C | 662 jobs (33%) | 444 (22%) |
 | Controls/algorithms | 653 jobs (33%) | 314 (16%) |
 | CAN/CAN FD | 557 jobs (28%) | 293 (15%) |
-| Functional safety | 515 jobs (26%) | 219 (11%) |
+| Functional safety | 514 jobs (26%) | 219 (11%) |
 | Requirements engineering | 453 jobs (23%) | 149 (7%) |
-| MATLAB | 442 jobs (22%) | 245 (12%) |
-| Simulink | 368 jobs (18%) | 195 (10%) |
+| MATLAB | 443 jobs (22%) | 246 (12%) |
+| Simulink | 369 jobs (18%) | 196 (10%) |
 | Requirements-based testing | 351 jobs (18%) | 53 (3%) |
 | Automotive software | 333 jobs (17%) | 121 (6%) |
 | Git | 326 jobs (16%) | 187 (9%) |
 | Agile/Scrum/Jira | 318 jobs (16%) | 145 (7%) |
 | Jenkins/CI | 300 jobs (15%) | 133 (7%) |
 | Code reviews | 285 jobs (14%) | 48 (2%) |
-| ISO 26262 | 271 jobs (14%) | 135 (7%) |
 | ADAS | 270 jobs (14%) | 120 (6%) |
-| Software integration/build/release | 268 jobs (13%) | 112 (6%) |
+| ISO 26262 | 270 jobs (14%) | 135 (7%) |
+| Software integration/build/release | 269 jobs (13%) | 112 (6%) |
 | ECU software | 262 jobs (13%) | 81 (4%) |
 | SIL testing | 218 jobs (11%) | 61 (3%) |
 | Model-based design | 156 jobs (8%) | 80 (4%) |
@@ -41,11 +41,11 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | HIL testing | 507 jobs (25%) | 175 (9%) |
-| Hardware design (FPGA/PCB/analog) | 421 jobs (21%) | 236 (12%) |
+| Hardware design (FPGA/PCB/analog) | 422 jobs (21%) | 237 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 379 jobs (19%) | 231 (12%) |
 | RTOS | 375 jobs (19%) | 239 (12%) |
 | Test automation scripting | 330 jobs (16%) | 131 (7%) |
-| Microcontrollers | 329 jobs (16%) | 177 (9%) |
+| Microcontrollers | 328 jobs (16%) | 177 (9%) |
 | Device drivers/BSP | 313 jobs (16%) | 195 (10%) |
 | Vehicle/bench testing | 300 jobs (15%) | 85 (4%) |
 | Multicore/concurrency | 229 jobs (11%) | 114 (6%) |

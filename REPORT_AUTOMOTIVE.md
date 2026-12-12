@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **15,904 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,960 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Sat Dec 12, 04:01 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Sat Dec 12, 10:08 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (23)
 
@@ -439,7 +439,7 @@ Showing the 400 best of 2086; the rest are in the full history file.
 | 74 | [Software Engineer, AV Platform MCU](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Software-Engineer--AV-Platform-MCU_JR-202622947-2) | General Motors | Milford, Michigan, United States of Ame… (onsite) | Nov 01 | AUTOSAR Classic, ISO 26262, MIL testing, Functional safety, ADAS, IBM DOORS/DNG, C, Embed… | BSW/MCAL configuration, Device drivers/BSP, Cybersecurity (… | 2+ yrs; no visa sponsorship |
 | 74 | [Technical Specialist, Functional Safety Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5281792007) | ALTEN Technology USA | Southfield, Michigan | Nov 02 | ISO 26262, Functional safety, ASPICE, Requirements engineering, Embedded software, Automo… | SOTIF (ISO 21448) | 8+ yrs |
 
-## Hidden from alerts: clearance/citizenship or rejected by the AI check (1230 in the last 60 days)
+## Hidden from alerts: clearance/citizenship or rejected by the AI check (1231 in the last 60 days)
 
 Jobs that need a security clearance, US citizenship or ITAR status, jobs asking for 10+ years of experience, jobs whose text names none of the resume's tools, and jobs the AI check of the full description against the resume judged a different kind of job. The reason is in the Notes column. Listed so nothing is dropped silently.
 
