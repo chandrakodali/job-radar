@@ -1,15 +1,14 @@
 # Auto Radar: latest matches
 
-Watching **15,904 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **15,960 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Sat Dec 12, 10:08 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (2)
+## Posted in the last 24 hours (1)
 
-| Score | Role | Company | Location | Posted | Has | Missing | Notes |
-|---:|---|---|---|---|---|---|---|
-| 60 | [Staff Electrical Modeling & Integration Engineer](https://job-boards.greenhouse.io/archer56/jobs/8216757003) | Archer Aviation | San Jose, California, United States | Dec 11 | Simulink, MATLAB, Simulation and modeling | Aerospace/industrial safety (DO-178C/IEC 61508), Inverter/p… | 6+ yrs (MS path); stretch: senior-level title |
-| 36 | [Staff Firmware Engineer](https://ats.rippling.com/door/jobs/6bbbfb47-2d6f-437a-b12b-d5d1ef8ed4f5) | DOOR | Remote (United States) (remote) | Dec 12 |  | – | description not read; stretch: senior-level title |
+| Score | Role | Company | Location | Posted | Notes |
+|---:|---|---|---|---|---|
+| 36 | [Staff Firmware Engineer](https://ats.rippling.com/door/jobs/6bbbfb47-2d6f-437a-b12b-d5d1ef8ed4f5) | DOOR | Remote (United States) (remote) | Dec 12 | description not read; stretch: senior-level title |
 
 ## Found in the last 60 days, posted earlier (2107)
 
