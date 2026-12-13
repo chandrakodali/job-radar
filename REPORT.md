@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**190 jobs**, newest first. Updated Sun Dec 13, 1:23 PM CST from 15,868 company job boards and other sources.
+**190 jobs**, newest first. Updated Sun Dec 13, 1:37 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 81 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,814 matching jobs that job sites and feeds listed this week, 2,763 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (8)](#sunday-dec-6-8)
 
@@ -238,12 +240,13 @@ Jump to: [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [
 | 3:07 PM (seen) | [Sr. Network Engineer](https://ats.rippling.com/gloo-llc/jobs/b6913d39-7586-48c4-8528-42fa3e46909d) | Gloo Llc | Remote (United States) (remote) | 22 | senior title, years not stated |
 | 3:07 PM (seen) | [IT Operations Engineer (Azure)](https://ats.rippling.com/sdl/jobs/1c8c2f26-041f-4028-9757-d18027642983) | Sdl | Remote (United States) (remote) | 32 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (354)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (355)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:12 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c) | Apex | Los Angeles | 45 | rules: 8+ yrs exp; senior title; needs: Must be a US Citizen |
 | date only | [Senior Robot Deployment Engineer, Deployment Service & Support](https://www.amazon.jobs/en/jobs/10627487/senior-robot-deployment-engineer-deployment-service-support) | Amazon.com Services LLC | Wilmington, Massachusetts, USA | 45 | rules: 3+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
 | date only | [Senior Linux Engineer](https://apply.workable.com/samsung-sds-america/j/5EAD7A5999/) | Samsung Sds America | Plano, Texas, United States | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Azure Engineer](https://spacedynamicslaboratory.applytojob.com/apply/0Puvii8O2e/Azure-Engineer) | Space Dynamics Laboratory | North Logan, UT | 45 | rules: 5+ yrs exp; needs: security clearance |
