@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**192 jobs**, newest first. Updated Sat Dec 12, 11:53 PM CST from 15,868 company job boards and other sources.
+**191 jobs**, newest first. Updated Sun Dec 13, 12:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 81 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (11)](#sunday-dec-6-11)
+Coverage check: of 4,531 matching jobs that job sites and feeds listed this week, 2,562 (56%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (10)](#sunday-dec-6-10)
 
 ## Saturday, Dec 12 (3)
 
@@ -219,7 +221,7 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) ·
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
 | 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
 
-## Sunday, Dec 6 (11)
+## Sunday, Dec 6 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -233,9 +235,8 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) ·
 | 3:07 PM (seen) | [IT Operations Engineer (Azure)](https://ats.rippling.com/sdl/jobs/1c8c2f26-041f-4028-9757-d18027642983) | Sdl | Remote (United States) (remote) | 32 |  |
 | date only | [24531 - Junior Deployment Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24531-Junior-Deployment-Engineer/62119144/) | Qualitest |  | 55 | entry-level title; location unclear |
 | 9:54 AM | [Infrastructure Engineer II - MDS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811649) | JP Morgan Chase | Jersey City, NJ, United States | 55 | 3+ yrs exp |
-| 12:04 AM | [Senior DevOps Engineer, EMEA](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (357)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (356)
 
 <details><summary>Show</summary>
 
@@ -577,7 +578,6 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) ·
 | date only | [Software Development Engineer, Leo Production Engineering Platfroms](https://www.amazon.jobs/en/jobs/10620682/software-development-engineer-leo-production-engineering-platfroms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 45 | rules: 3+ yrs exp; needs: Export Control : This position requires |
 | date only | [Software Development Engineer II, Leo Production Engineering Platform](https://www.amazon.jobs/en/jobs/10620684/software-development-engineer-ii-leo-production-engineering-platform) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 55 | rules: 3+ yrs exp; needs: Export Control : This position requires |
 | date only | [Software Development Engineer II, Leo Production Engineering Platforms](https://www.amazon.jobs/en/jobs/10620681/software-development-engineer-ii-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 40 | rules: 3+ yrs exp; needs: Export Control : This position requires |
-| 12:04 AM | [Senior DevOps Engineer (IL5 / FedRAMP High)](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 57 | rules: senior title, years not stated; E-Verify; needs: must be a U.S… |
 | 11:08 PM | [IP Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4163822) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 23 | rules: 5+ yrs exp; needs: Secret Clearance |
 | 11:08 PM | [Cyber Security Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4563146) | CompQsoft, Inc. | San Diego, CA, United States | 53 | rules: 2+ yrs exp; needs: security clearance |
 | 11:08 PM | [Network Engineer (Associate)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4656490) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 48 | rules: entry-level title; 3+ yrs exp; adjacent title, little DevOps/c… |
