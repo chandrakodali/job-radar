@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**325 jobs**, newest first. Updated Sun Dec 13, 1:11 PM CST from 15,868 company job boards and other sources.
+**325 jobs**, newest first. Updated Sun Dec 13, 1:54 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 256 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,370 matching jobs that job sites and feeds listed this week, 1,142 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (53)](#friday-dec-11-53) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (5)](#sunday-dec-6-5)
 
@@ -373,7 +375,7 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 11:00 PM | [Shipping - Quality Assurance Clerk I](https://jobs.dayforcehcm.com/en-US/gildan/CANDIDATEPORTAL/jobs/960) | Gildan | Rural Hall, NC, US | 75 | entry-level title |
 | 11:00 PM | [Surgical Coder - PHYS](https://careers-piedmont.icims.com/jobs/35388/surgical-coder---phys/job) | Piedmont Healthcare Inc. | Atlanta, GA, United States (remote) | 72 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1542)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1543)
 
 <details><summary>Show</summary>
 
@@ -384,6 +386,7 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | date only | [Database Administrator (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032101EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | date only | [Security Engineer (Remote) 2032162](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032162EXTERNALENGLOBAL) | Cisco | Chicago, Illinois, United States of Ame… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Developer IT - Clarity PPM](https://careers.united.com/us/en/job/UAIUADUSWHQ00027112EXTERNALENUS) | United Airlines | Chicago, Illinois, United States of Ame… | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; needs: ITAR |
+| date only | [Technical Procurement Specialist - New Product Development](https://clopay.bamboohr.com/careers/573) | Clopay | Mason, Ohio | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:50 AM | [Azure DevOps  AI Infrastructure Engineer](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002) | Axogen | Tampa, Florida, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:51 AM | [Cyber IAM Analyst](https://amdocs.eightfold.ai/careers/job/563431015418534) | Amdocs | Ra'anana, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 7:21 PM | [Legal Support Specialist](https://jobs.smartrecruiters.com/Dominos/744000166809218-legal-support-specialist) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -778,6 +781,5 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 11:12 AM | [Alliance Development and Integration Specialist](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/15016) | Ebqb Fa Us2 Oraclecloud Com | Atlanta, GA, United States; Chicago, IL… | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:05 AM | [Recreation Programmer](https://boards.greenhouse.io/cityoffortworth/jobs/8231644003?gh_jid=8231644003) | Cityoffortworth | Park & Recreation | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:05 AM | [Front End Developer](https://job-boards.greenhouse.io/coreone/jobs/8977228002) | Coreone | McLean, VA | 45 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
-| date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10626366/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Jeffersonville, Ohio, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 
 </details>
