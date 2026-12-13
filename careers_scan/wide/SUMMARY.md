@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-12.
+Updated 2026-12-13.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28556
-- 2: 142198
-- 3: 401219
-- 4: 119401
-- 5: 38729
+- 1: 28370
+- 2: 142248
+- 3: 401323
+- 4: 119411
+- 5: 38751
 - 9: 133609
 
 ## By category
 
 - unknown: 133609
-- ats: 53871
-- blocked: 3808
-- careers_page_unclear: 372932
-- doc: 1569
-- email: 69713
-- external_board: 9513
-- form: 99472
+- ats: 53874
+- blocked: 3811
+- careers_page_unclear: 373030
+- doc: 1568
+- email: 69662
+- external_board: 9514
+- form: 99388
 - js_only: 620
-- no_careers_page: 56017
-- no_openings: 28287
-- robots_disallowed: 9692
-- unreachable: 24609
+- no_careers_page: 56023
+- no_openings: 28293
+- robots_disallowed: 9695
+- unreachable: 24625
 
 ## By us
 
 - unknown: 133609
-- non_us: 49141
-- unknown: 378995
-- us: 301967
+- non_us: 49148
+- unknown: 379028
+- us: 301927
 
 ## By via
 
 - unknown: 133609
-- archive: 57826
-- live: 672277
+- archive: 57766
+- live: 672337
 
 ## Tier 1 sites
 
@@ -84,7 +84,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - %sitename% (virtualecholab.com)
 - %sitename% (vrstgamer.com)
 - %sitename% (yourlocalinsightjournal.com)
-- & College Promise (stanly.edu)
 - & Grow With Us (alotsolutions.com)
 - & Grow With Us (cureayurvedic.com)
 - & Grow Your Future (logix-solutions.net)
@@ -100,7 +99,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
 - & Septic Service in Kansas City (honey-wagonkc.com)
-- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -110,6 +108,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - '58 Foundations & Waterproofing (58foundations.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
 - (973) 763-6611 (uniontool-mold.com)
+- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
 - - Katikies Hotels Greece (katikies.com)
@@ -246,3 +245,4 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
+- 3DII Industrial Imaging (3dii.net)
