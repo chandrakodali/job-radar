@@ -14640,11 +14640,6 @@
    "n": 3,
    "since": "2026-11-11"
   },
-  "workday:michelinhr|wd3|Michelin": {
-   "err": "invalid JSON",
-   "n": 1,
-   "since": "2026-12-12"
-  },
   "workday:milestone|wd1|Milestone_External": {
    "disabled_until": "2026-11-21",
    "err": "HTTP 422",
@@ -14838,7 +14833,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3068,
+ "found_cursor": 107,
  "last_digest": "2026-12-12",
  "missed_companies": {},
  "missing_once": {
@@ -22377,7 +22372,7 @@
   "workday:littelfuse|wd1|Littelfuse-Careers": "2026-12-07T03:36+00:00",
   "workday:marvell|wd1|MarvellCareers": "2026-12-09T12:13+00:00",
   "workday:methode|wd5|methode": "2026-12-07T09:37+00:00",
-  "workday:michelinhr|wd3|Michelin": "2026-12-01T09:07+00:00",
+  "workday:michelinhr|wd3|Michelin": "2026-12-13T00:12+00:00",
   "workday:moog|wd5|moog_external_career_site": "2026-12-10T09:59+00:00",
   "workday:nebraskablue|wd1|BCBSNE": "2026-11-20T18:01+00:00",
   "workday:nidec|wd1|nidec": "2026-12-05T18:36+00:00",
@@ -98685,7 +98680,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 41,
+ "term_cursor": 3,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -98794,7 +98789,7 @@
   "workday:marvell|wd1|MarvellCareers:2605504": 1,
   "workday:methode|wd5|methode:R27556": 3,
   "workday:methode|wd5|methode:R27645": 1,
-  "workday:michelinhr|wd3|Michelin:R-2026040515": 2,
+  "workday:michelinhr|wd3|Michelin:R-2026040515": 3,
   "workday:moog|wd5|moog_external_career_site:R-26-20339": 1,
   "workday:moog|wd5|moog_external_career_site:R-26-21070": 1,
   "workday:moog|wd5|moog_external_career_site:R-26-21071": 1,
