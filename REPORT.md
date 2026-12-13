@@ -1,12 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**190 jobs**, newest first. Updated Sun Dec 13, 10:54 AM CST from 15,868 company job boards and other sources.
+**190 jobs**, newest first. Updated Sun Dec 13, 11:07 AM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 81 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (9)](#sunday-dec-6-9)
+Coverage check: of 4,769 matching jobs that job sites and feeds listed this week, 2,729 (57%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (8)](#sunday-dec-6-8)
+
+## Sunday, Dec 13 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 10:50 AM | [Azure DevOps  AI Infrastructure Engineer](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002) | Axogen | Tampa, Florida, United States | 60 | 3+ yrs exp |
 
 ## Saturday, Dec 12 (3)
 
@@ -219,7 +227,7 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) ·
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
 | 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
 
-## Sunday, Dec 6 (9)
+## Sunday, Dec 6 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -231,7 +239,6 @@ Jump to: [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) ·
 | 3:07 PM (seen) | [Technical Support Specialist - Linux POS Systems](https://ats.rippling.com/combase-usa/jobs/0375e7f1-1176-49d2-b3db-b70f7b90741f) | Combase Usa | North Las Vegas, NV (onsite) | 40 |  |
 | 3:07 PM (seen) | [Sr. Network Engineer](https://ats.rippling.com/gloo-llc/jobs/b6913d39-7586-48c4-8528-42fa3e46909d) | Gloo Llc | Remote (United States) (remote) | 22 | senior title, years not stated |
 | 3:07 PM (seen) | [IT Operations Engineer (Azure)](https://ats.rippling.com/sdl/jobs/1c8c2f26-041f-4028-9757-d18027642983) | Sdl | Remote (United States) (remote) | 32 |  |
-| date only | [24531 - Junior Deployment Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24531-Junior-Deployment-Engineer/62119144/) | Qualitest |  | 55 | entry-level title; location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (356)
 
