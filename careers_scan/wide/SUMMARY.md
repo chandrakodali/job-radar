@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28370
-- 2: 142248
-- 3: 401323
-- 4: 119411
-- 5: 38751
-- 9: 133609
+- 1: 28475
+- 2: 142799
+- 3: 403207
+- 4: 119621
+- 5: 38839
+- 9: 130771
 
 ## By category
 
-- unknown: 133609
-- ats: 53874
-- blocked: 3811
-- careers_page_unclear: 373030
-- doc: 1568
-- email: 69662
-- external_board: 9514
-- form: 99388
+- unknown: 130771
+- ats: 54034
+- blocked: 3820
+- careers_page_unclear: 374719
+- doc: 1577
+- email: 69940
+- external_board: 9547
+- form: 99757
 - js_only: 620
-- no_careers_page: 56023
-- no_openings: 28293
-- robots_disallowed: 9695
-- unreachable: 24625
+- no_careers_page: 56040
+- no_openings: 28488
+- robots_disallowed: 9728
+- unreachable: 24671
 
 ## By us
 
-- unknown: 133609
-- non_us: 49148
-- unknown: 379028
-- us: 301927
+- unknown: 130771
+- non_us: 49329
+- unknown: 380345
+- us: 303267
 
 ## By via
 
-- unknown: 133609
-- archive: 57766
-- live: 672337
+- unknown: 130771
+- archive: 57934
+- live: 675007
 
 ## Tier 1 sites
 
@@ -125,6 +125,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - .:Concept Team (theconceptteam.com)
 - .Guide (job.guide)
 - .JUWI.com (juwi.com)
+- / Internships (idahoschoolpsych.org)
 - / ТОО "AtyrauEnergoTechService" (aets-llp.com)
 - /careers/IrisCX./ (iriscx.com)
 - 01 Synergy (01synergy.com)
@@ -245,4 +246,3 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
-- 3DII Industrial Imaging (3dii.net)
