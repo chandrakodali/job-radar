@@ -12846,7 +12846,7 @@
   "workday:borgwarner|wd5|borgwarner_careers": 20,
   "workday:brunswick|wd1|search": 160,
   "workday:carrier|wd5|jobs": 40,
-  "workday:cat|wd5|caterpillarcareers": 80,
+  "workday:cat|wd5|caterpillarcareers": 20,
   "workday:dtna|wd5|dtna_external": 57,
   "workday:geaerospace|wd5|ge_externalsite": 89,
   "workday:generalmotors|wd5|careers_gm": 363,
@@ -14840,7 +14840,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3098,
+ "found_cursor": 137,
  "last_digest": "2026-12-13",
  "missed_companies": {},
  "missing_once": {
@@ -22299,7 +22299,7 @@
   "workday:capitalone|wd12|Capital_One": "2026-11-20T20:40+00:00",
   "workday:caresource|wd1|caresource": "2026-11-20T18:01+00:00",
   "workday:carrier|wd5|jobs": "2026-12-07T09:37+00:00",
-  "workday:cat|wd5|caterpillarcareers": "2026-12-05T11:12+00:00",
+  "workday:cat|wd5|caterpillarcareers": "2026-12-13T21:09+00:00",
   "workday:cdk|wd1|CDK": "2026-11-20T18:01+00:00",
   "workday:centricsoftware|wd501|Centric": "2026-11-20T18:01+00:00",
   "workday:ceritypartners|wd12|ceritypartnerscareers": "2026-11-20T20:40+00:00",
@@ -98716,7 +98716,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 9,
+ "term_cursor": 19,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -98780,6 +98780,7 @@
   "workday:cat|wd5|caterpillarcareers:R0000407966": 1,
   "workday:cat|wd5|caterpillarcareers:R0000407987": 1,
   "workday:cat|wd5|caterpillarcareers:R0000408385": 1,
+  "workday:cat|wd5|caterpillarcareers:R0000409403": 1,
   "workday:dtna|wd5|dtna_external:DT-20482": 2,
   "workday:dtna|wd5|dtna_external:DT-20679": 2,
   "workday:dtna|wd5|dtna_external:DT-20814": 2,
