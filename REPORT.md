@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**186 jobs**, newest first. Updated Sun Dec 13, 5:37 PM CST from 15,823 company job boards and other sources.
+**186 jobs**, newest first. Updated Sun Dec 13, 5:53 PM CST from 15,868 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,888 matching jobs that job sites and feeds listed this week, 2,812 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (4)](#sunday-dec-6-4)
 
@@ -236,7 +234,7 @@ Jump to: [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [
 | 11:00 PM | [Application Security Engineer I](https://careers-uwmcareers.icims.com/jobs/16009/application-security-engineer-i/job) | United Wholesale Mortgage | Pontiac, MI, United States | 80 | entry-level title; 2+ yrs exp; no future H-1B sponsorship |
 | 9:42 PM | [Site Reliability Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805277) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (336)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (333)
 
 <details><summary>Show</summary>
 
@@ -569,9 +567,6 @@ Jump to: [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [
 | 11:00 PM | [Cloud Engineer / Back End Java Developer](https://careers-cayuseholdings.icims.com/jobs/5345/cloud-engineer---back-end-java-developer/job) | Cayuse Holdings | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Senior Systems Administrator](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32547) | Asrcfh | Huntsville, AL, US | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret clearance |
 | 11:00 PM | [Systems Administrator III](https://careers-uwmcareers.icims.com/jobs/16651/systems-administrator-iii/job) | United Wholesale Mortgage | Pontiac, MI, United States | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ad… |
-| date only | [Software Development Engineer, Leo Production Engineering Platfroms](https://www.amazon.jobs/en/jobs/10620682/software-development-engineer-leo-production-engineering-platfroms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 45 | rules: 3+ yrs exp; needs: Export Control : This position requires |
-| date only | [Software Development Engineer II, Leo Production Engineering Platform](https://www.amazon.jobs/en/jobs/10620684/software-development-engineer-ii-leo-production-engineering-platform) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 55 | rules: 3+ yrs exp; needs: Export Control : This position requires |
-| date only | [Software Development Engineer II, Leo Production Engineering Platforms](https://www.amazon.jobs/en/jobs/10620681/software-development-engineer-ii-leo-production-engineering-platforms) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 40 | rules: 3+ yrs exp; needs: Export Control : This position requires |
 | 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 33 | rules: 4+ yrs exp; needs: Security Clearance |
 | date only | [Senior AWS Engineer](https://careers.capgemini.com/job/New-York-Senior-AWS-Engineer/1462767533/) | Capgemini | New York, United States | 33 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 12:14 PM | [Sr. Infrastructure Engineer (OpenShift / VMware)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5490140008) | Data Systems Analysts | Fort Gordon, GA | 35 | rules: 7+ yrs exp; senior title; E-Verify; needs: Top Secret clearance |
