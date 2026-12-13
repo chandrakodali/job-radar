@@ -6,109 +6,97 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
-Developers debate ownership versus grunt work
-Maame Afua A. P. Fordjour
-Dec 8
+The Cognitive Reallocation Hypothesis: When Machines Learn to Think With Us
+Don Johnson
+Dec 12
 # discuss
 # ai
+# programming
 # career
-# watercooler
-169 reactions
-242 comments
-3 min read
-Losing a Hackathon Is Cheap: Study the Winners
-Analyzing top projects after a loss
-Daniel Nwaneri
-Dec 11
-# hackathon
-# devjournal
-42 reactions
-19 comments
-4 min read
-What 246 coding tutorials on YouTube taught me about teaching
-Khurram Shahid
-Dec 12
-# learning
-# flutter
-# beginners
-2 comments
-My Kid Couldn't Start Homework. So I Debugged It Like a Failing Service
-Hidayat Sudarman
-# productivity
-# mentalhealth
+2 reactions
 Add Comment
-A job description that cannot describe the first 90 days is a wish
-Osama Qotb
-# leadership
-# management
+10 min read
+What building a payments app taught me about the moment someone gets paid
+Wallace Aboiyar
+Dec 13
+# webdev
+# startup
+1 comment
+5 min read
+What every job posting for foreign workers should tell you (notes from building ILHAJOB)
+jonghanan574-commits
 2 min read
-Indonesia Has a High School Major That Teaches Teenagers to Run Networks. Here's What They Actually Learn
-# networking
-# linux
-Never Seen This Design Prompt? These 15 Blocks Already Solve It
-Jash Ambaliya
+I labeled 270,000 job posts: the tech stacks 8,500 companies are hiring for (December 2026)
+Japan Data
+# python
+# datascience
+The Score That Follows You
+Chaesang Jung
+# management
+# leadership
+# hr
+4 min read
+From Frontend to Full-Stack: What Actually Changed
+FlorinAndreas
+# typescript
+# aws
+1 reaction
+3 comments
+3 min read
+Reading notes on Essential Java: an honest map of Java
+q134134134 q134134134
+# java
+# books
+93 min read
+One Year After eJPT: What This Journey Taught Me
+AraizCorp
+# cybersecurity
+# pentesting
+# certification
+7 min read
+Antes de automatizar: como mapear a tarefa manual que mais custa horas
+Anderson Domingos
+# automation
+# architecture
+# productivity
+The Changelog of a Friendship
+AheadKit
+# beginners
+6 min read
+Design a URL Shortener: High-Level Design (HLD) Interview Guide
+GrowAsEngineers
 # systemdesign
 # interview
-# programming
-5 min read
-Resume Tables: Can ATS Read Text Inside a Table?
-Muhammad Ali Mughal
-# resume
-# jobsearch
-8 min read
-Peer Feedback Due Before the Holidays? 12 Mac Tricks for Writing It From Your Teammate's Actual PRs (2026)
-E Daugherty
-# macos
-# git
-1 reaction
-How I'd price freelance work from scratch (with a worked example)
-Nomenzo
-# freelance
-# business
-How old are the jobs on company career pages? 644,000 open postings, measured
-Fetchloom
-# jobs
-# datascience
-# api
-5 comments
-Running the RFP Process for Your Customer Accounts: An Engineering Approach
-Said Olano
-# java
-# architecture
-How to put a team capstone on your resume using one SQL query
-Larbi Sahli
-# database
-# sql
-# tutorial
-Senior Developer to Product Builder: Ten Steps, Shown on One Developer
-Marian Kamenistak
-# product
-# softwareengineering
-17 min read
-I Couldn't Beat My Fear of Public Speaking, So I Built Talks Around It
-# publicspeaking
-# communication
-16 min read
+52 min read
+Design a Rate Limiter (Token Bucket): Low-Level Design (LLD) Interview Guide
+Design a Parking Lot System: Low-Level Design (LLD) Interview Guide
+51 min read
+Your Workflow Works for You. It Fails for Everyone Else: The 5-Question Handoff Test
+Stratum Praxis
+# workflow
+Will AI Replace Android Developers?
+Mayank Kumar
+# android
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
-Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 Want to make DEV your full-time job? We're hiring a Community Manager!
+Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
-Salesforce SMTS Interview Experience (Offer Accepted)
 A Simple Guide to Passing the Claude Certified Developer Exam
-CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
+CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
+Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Don't Be a Proxy Between Me and Your AI
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
 My Capital One Interview experience. - Full-stack staff engineer.
+Salesforce SMTS Interview Experience (Offer Accepted)
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The 2026 Software Engineer Job Market in 6 Numbers
 The Ever Changing Profession of Software Engineering

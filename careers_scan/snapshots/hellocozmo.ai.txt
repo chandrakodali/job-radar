@@ -1,35 +1,65 @@
-Platform
-How it works APE · the engine Security
-Solutions
-For carriers For TPAs For restoration
-More
-Company Book a demo →
-For restoration contractors
-Never miss a job again.
-When a property owner calls at 2am with a water or fire loss, Cozmo picks up, books the crew and starts the file, then hands the carrier paperwork it can pay on. One workflow answers the call, dispatches the crew, signs the work authorization and files the FNOL.
-✓ Every inbound call answered live, so no job goes to the company that picked up first.
-✓ Crews dispatched and work authorizations signed on the spot, by text.
-✓ Direct dispatch into Encircle, Dash, Albiware and ServiceTitan.
-✓ Built for multi-location restoration operators, from the first call to the carrier filing.
-Hear it answer a call
-See how it works
-Field intake · 2:14 AM Rec
-0:02 Call answered Water from an upstairs bathroom
-0:19 Crew dispatched Mike H., 12 mi away, ETA 45 min
-0:33 Authorization signed By text, one-tap ✓ Filed
-Missed calls, day or night
-90 sec
-From call to dispatch
-What Cozmo runs
-The whole intake loop, from call to FNOL.
-Answer every call
-Picks up live on every inbound, qualifies the loss and writes a structured record in the homeowner's words.
-Dispatch & authorize
-Checks tech availability, dispatches the right crew and texts the work authorization for one-tap signing.
-File the FNOL
-Files the first notice of loss with the carrier the same night and tracks the claim through to payment.
-"Cleaner intake helps the restorer book the job and helps the carrier close the file. Cozmo works both sides of the same claim."
-Drop your number, Cozmo calls you back.
-Ask it anything a homeowner with a 2am water loss would, and judge for yourself whether it sounds like a person.
+Products
+Cozmo Intake Cozmo Dispatch Cozmo Sketch Cozmo Estimation
+Businesses
+TPAs and Managed Repair Programs (MRPs) Restoration Networks Plumbing
+Customers
+Customer stories
+Company
+About Us Industry Insights Company Updates Partner With Us Product Tutorials Book a demo
+Restoration Networks
+Give your customers the same answer at every location.
+Losses across your network are answered to one standard and sent to the right office, and you can see what is happening at each location.
+Book a demo
+Comes in
+Calls to any location
+National line
+Email
+TPA assignments
+Intake Dispatch Sketch Estimation
+Goes out
+Job in DASH
+Right location notified
+Crew confirmed
+Network view for corporate
+What Cozmo does for a restoration network.
+Every location asks the same questions in the same order, with room for local details such as service areas and on-call lists.
+Cozmo Intake
+Losses that come in through a national line or a program are routed by territory and by that program's rules.
+Cozmo Dispatch
+Corporate sees calls, jobs and response times for every location, and each owner sees their own.
+Locations can add sketch and estimation agents when they are ready, on the same job record.
+Cozmo Sketch
+A rollout that moves one location at a time.
+Corporate and a first group of offices set the intake standard together.
+Every office goes live on its own schedule, within about a week, and pays for the jobs Cozmo handles there.
+Sketch and estimation agents are added location by location.
+For one office or a few locations
+A single franchise or an independent contractor gets the same agents with a simpler setup. Calls are answered at any hour and the on-call tech is confirmed before the customer hangs up.
+See Cozmo Intake
+Questions
+Does every location need the same job system?
+Each location can stay on the system it uses today. Cozmo works inside it.
+Can a location keep its own on-call list?
+Yes. Each office sets its own list, hours and service area.
+How long does a new location take?
+Most offices are live within a week. The first days are setup and testing, then the agent takes calls for a few hours a day before it goes to 24/7.
+Hear Cozmo answer as your company.
+Enter your website and your phone number, and an agent set up for your company will call you.
+An agent set up from your own website
+It asks what a coordinator would ask on a new loss
+Nothing to install or set up on your side
 Get a call from Cozmo
-For carriers
+Fill in two fields and Cozmo calls you.
+By selecting Call me now you agree that Cozmo AI may call this number with an AI agent. Calls are recorded.
+Or book a demo with the team.
+Related products
+Front office
+Answer every call, email and assignment and create the job.
+Get the right crew or contractor confirmed.
+See Cozmo Dispatch
+Field and estimating
+Scan a property into a 2D and 3D sketch on site.
+See Cozmo Sketch
+Cozmo Estimation
+Draft line items for your estimator to review.
+See Cozmo Estimation

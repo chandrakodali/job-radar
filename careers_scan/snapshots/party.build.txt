@@ -1,81 +1,79 @@
 Backed by Y Combinator
-Build in the open. Together.
-Products used to be built one meeting at a time. Now your whole team builds in one place, alongside fleets of agents. Your whole team now builds products in one place, alongside fleets of agents.
-$100 in free credits
-No card required
-Any harness, any model
-Example conversation: Priya (Product Manager) asks Research: People are dropping out of setup. Where are they getting stuck? Research: The invite step blocks setup. Customers want to try the product before bringing in their team. Priya (Product Manager): Can we get a small fix out this week? Amara (Engineering Lead): Let them skip invites and explore first. Tomás (Backend Engineer): Keep invites easy to find after setup. Engineer: I’ll make invites optional, keep them in the sidebar, and share a preview for the team. The team discusses the Preview. Amara clicked Open PR.
+The multiplayer build space for teams and agents
+Your whole team can steer what agents build and decide what ships, without waiting on handoffs.
+Start Building For Free
+Isolated sandboxes Granular permissions Human approvals
 Loved by thousands of builders at top companies
 The shift
-Less coordinating the work. More moving it forward.
+Writing code is no longer the bottleneck
+Ticket handoffs, status updates, and review queues are what slow releases down. Run parallel sessions on one board so your whole team sees what is moving and what needs a call.
 Shared context
-Stay close to the work.
-Keep the spec, decisions, and live Preview in one thread. Leave feedback while agents work.
-Human checkpoints
-Choose your checkpoints.
-Let Flows carry work between agents. Your team decides where to step in.
-Cost visibility
-Keep costs in view.
-Start with an estimate, set a project budget, and follow spend as it happens.
+Keep everyone in one shared thread
+Specs, Figma frames, live Previews, and decisions stay together so PMs, designers, and engineers steer the live product instead of relaying screenshots and tickets.
+Autopilot & Decisions
+Let Party drive the session
+On Autopilot, the Party agent keeps work moving from one step to the next. When a decision needs your team, Party brings you back into the thread.
+Live cost visibility
+Track spend and budgets live
+See cost estimates before starting a session, set project budgets, and follow spend live as agents work across lanes.
 One build, start to finish
-From a rough idea to deployed
-Follow one onboarding improvement through Plan, Build, and Review. People make the calls; agents carry the work forward.
+From customer signal to shipped
+Follow one onboarding fix from Plan to Ship. Customize your Flow to choose which steps run on Autopilot and where your team makes the call.
 Plan
 Turn the conversation into a spec
-Shape the request together. The Product agent clarifies the details and turns your decisions into acceptance criteria.
+Bring customer notes, Figma links, and product goals into one thread. The Product agent turns your team’s calls into clear acceptance criteria.
 Shared decisions
-Engineering Lead Amara
-Signups stall at the provider step. Can we simplify it?
 Product Manager Priya
-Choose a default model. Move API keys into settings.
+Teams drop off at setup. Can we make it one step?
+Design Lead Mei-Lin
+Here’s the Figma frame. Let’s keep keys in Settings.
 Product Agent
-One setup screen. Four acceptance criteria. Spec ready.
+Spec ready. I added four acceptance criteria.
 Your checkpoint
 Finalize the spec
 Build
-Watch the change take shape
-Agents plan and build in milestones. Try the live Preview and leave feedback as the change takes shape.
-Live feedback
-Architect Agent
-Three milestones. Start by collapsing the provider step.
+Steer the live product together
+Leave feedback right on the live Preview. Engineers can guide implementation in Party, their terminal, Cursor, Claude Code, or Codex.
+Live Preview & IDE
 Engineer Agent
-First milestone in Preview: setup is now one screen.
-Much better. Let’s make the copy less technical.
-Try the Preview. Open the PR.
+The default model is live in Preview.
+Designer Agent
+I matched the spacing to Figma.
+Can we make the launch button full width?
+Review the live Preview and open the PR
 Review
-Check the work against the promise
-Product checks the spec; an Auditor reviews the code. Agents fix the issues and re-check the work. Your team makes the final call.
-Checks & fixes
-All four acceptance criteria are met.
+Verify every criterion before you merge
+Product verifies every acceptance criterion and Auditor checks the code. Only the final release call lands in your Decision queue.
+Checks & decisions
+All four criteria passed in Preview.
 Auditor Agent
-Error states fixed and re-reviewed. Checks green. PR ready.
-I’ve checked the Preview. Let’s ship it.
-Approve the PR. Ship the change.
-Your team, your Flow. Choose the agents and checkpoints that fit your work. Plan, Build, and Review are guidelines, not rails.
+I checked the error fix. Ready to merge.
+Engineering Lead Amara
+The diff looks good. Let’s ship it.
+Approve the PR to merge
+Ship One-step setup merged
 The platform
-Built for your team.
-Ready for your agents.
-Your conversations, your tools, your boundaries. One foundation for everything you build together.
-Connected conversations
-Keep the conversation moving.
-Start from Slack or Teams. Replies and results stay connected to the Party session, where your team already talks.
-Shared oversight
-Know where you’re needed.
-Follow parallel sessions in one place. See which work needs your input and where to make the next decision.
-Agent flexibility
-The right stack for every agent.
-Choose a harness and model for each agent. Use managed access or bring your team’s own credentials and API keys to any supported harness.
+Works with your tools and every coding agent
+Connect your team’s existing apps, pick the right harness for each role, and keep every session inside clear boundaries.
+Connected workspace
+Work where your team already talks
+Start a session in Slack or Teams and follow along in the same thread. Connect Linear, Figma, Notion, and more.
+Decisions & mobile
+Unblock work from anywhere
+Get a notification when a session needs you. Review the options, pick one, or send a voice note from your phone.
+Agent stack & IDE
+Choose a harness and model for each agent
+Run agents with Party credits or your own keys. Guide the work in Cursor, Claude Code, or Codex, and mix in agents running OpenCode or Grok Build.
 Environments & isolation
-Your agents. Your boundaries.
-Environments define the runtime and boundaries for each session. Tenant-level sandboxing adds another layer of isolation around your team’s work.
-Enterprise: ask about self-hosting, network policies, and local models through OpenCode.
+Scoped Environments and tenant isolation
+Environments define the runtime and access boundaries for each session, with tenant-level sandboxing around your team’s work. We do not use your code or session content to train foundation models.
+Enterprise: ask about self-hosting, network policies, BAA support, and local models through OpenCode.
 Pricing
-Start free.
-Grow at your pace.
-One plan for your whole team. No per-seat fees.
+Team pricing with no per-seat fees
+Bring your whole team.
 Monthly pricing in USD
 Free
-A place to try your first ideas.
+For trying Party on a real request, with your own keys or Party credits.
 $0 / month
 For your whole team
 Try Free
@@ -83,7 +81,7 @@ $100 in credits, one time
 2 concurrent active sessions
 Discord support
 Starter
-For everyday builds and side projects.
+For small teams shipping weekly.
 $20 / month
 Get Started With Starter
 $20 in credits each month
@@ -91,7 +89,7 @@ $20 in credits each month
 4 concurrent active sessions
 Email support
 Pro
-For teams building in parallel.
+For product teams running parallel sessions.
 $200 / month
 Get Started With Pro
 $400 in credits each month
@@ -99,21 +97,31 @@ $400 in credits each month
 10 concurrent active sessions
 Priority email and Slack support
 Enterprise
-For organizations with custom deployment and support needs.
+For organizations needing custom deployment, governance, and dedicated support.
 Managed or self-hosted deployment
 OpenCode with local models
 Business associate agreement (BAA) support
 24/7 support from a dedicated forward-deployed engineer
 Custom pricing
 Contact Sales
+Keys, credits, card verification, and session limits
 Bring your own keys
-Use your team’s credentials or API keys with any supported harness, including AWS Bedrock through Claude Code, and OpenRouter or Fireworks through OpenCode.
-Credits fund usage
-Free credits are granted once; Starter and Pro include credits each month. Add funds in Billing when you need more.
+Use your own credentials or API keys free, with no card required, across Cursor, Claude Code, OpenAI Codex, OpenCode, and Grok Build, including AWS Bedrock, Azure Foundry, OpenRouter, and Fireworks.
+Credits & card check
+Party-managed providers require a quick $0 card verification with no charge. Free credits are granted once; Starter and Pro include credits each month plus a one-time bonus.
 Concurrent sessions
-Your plan sets how many sessions can be active at once. Extra turns wait in line and start when a session frees up. Credits are separate from this limit.
-Your Next Product
-Bring the idea.
-Build it with your team.
-Start with a real request on the Free plan.
-Start Building For Free
+Your plan sets how many sessions run at once. Extra turns wait in line and start as soon as a slot opens. Credits are separate from session limits.
+Common questions
+Answers before you start
+Does Party work on existing codebases, or only new projects?
+Both. Connect your GitHub repositories to ship features, fix bugs, and review changes on existing production code, or spin up a new project from a rough idea.
+How is Party different from solo coding tools like Cursor or Claude Code?
+Solo coding tools speed up one person writing code. Party gives PMs, designers, and engineers one shared workspace with live Previews, Autopilot, and a Decision queue, and runs Cursor, Claude Code, OpenAI Codex, OpenCode, and Grok Build underneath.
+Do I need a credit card to start?
+No card is required if you bring your own model keys. If you want to use Party-managed providers and unlock the $100 Free credit allocation, we run a quick $0 card verification check with no charge.
+Do you train foundation models on our code or conversations?
+Can engineers still use their own IDE, and does Party work on mobile?
+Yes. Engineers can work in Party, their terminal, Cursor, Claude Code, or Codex. The Mac app lets you open the sandbox in Cursor or connect over SSH. Your team can review Previews, send voice notes, and answer decisions across Web, Mac, iOS, and Android.
+Get started
+Try Party on your next feature
+Start with your own keys free, or unlock $100 in Party credits on the Free plan.

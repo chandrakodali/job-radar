@@ -1,5 +1,10 @@
+Contact Us
+Get in touch with the team at Ligo Biosciences.
+Research
+For research inquiries, benchmark questions, or collaborations,
+reach out to our research team at
+[email protected] .
 Join Us
 If you are an engineer, data scientist, researcher, or wet-lab
 biologist interested in the impact of frontier AI on biology, we
 would like to hear from you at
-[email protected] .

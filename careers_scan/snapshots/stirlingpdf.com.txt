@@ -46,18 +46,18 @@ GitHub Read the code, report issues and follow each release.
 Discord Ask questions and talk with the team and community.
 X Product news and release notes as they ship.
 LinkedIn Company news and open roles.
-Product Release Sep 25, 2025
-Introducing Stirling V2
-A lot has changed since Anthony launched our first product on GitHub two years ago.
-Executive Hire Mar 1, 2025
-On joining Stirling PDF as CEO
-When I met Anthony Stirling, I knew right away that I wanted to work with him.
-Product Release Jan 13, 2025
-PDF Redaction is now open source
-We're pleased to share that Stirling PDF’s Redaction Tool is officially open source as of version 0.17.0!
-Strategy Sep 16, 2024
-What’s Next for Stirling PDF: Going Open Core
-Stirling PDF has come a long way since our first release 18 months ago.
+Product Release Dec 11, 2026
+The Team plan is $1 per user, and you can buy it in the app
+Stirling's Team plan is $1 per user per month, billed monthly or yearly, with team administration, unified billing and 2,500 automation credits a month for the team. On Stirling Cloud, upgrade from inside the app.
+Product Release Nov 19, 2026
+Edit text right in the viewer, and check a PDF for accessibility
+Stirling PDF 3.4 moves the Text Editor into the viewer and adds a tool that checks a PDF against PDF/UA-1 and PDF/UA-2.
+Product Release Oct 15, 2026
+A new Page Editor, and tools that work on password-protected PDFs
+In Stirling PDF 3.2, a redesigned Page Editor replaces the Multi-tool, and you can view a password-protected PDF and use common tools on it.
+Product Release Oct 5, 2026
+Stirling Sign is out of alpha, and Office Convert arrives in beta
+Stirling PDF 3.1 takes Stirling Sign out of alpha and opens a beta of Office Convert, our own engine for converting between PDF and office formats. The Text Editor also learns tables and scanned pages.
 Career
 Current Job Openings
 Full Stack Developer Remote / Full-Time Engineering
