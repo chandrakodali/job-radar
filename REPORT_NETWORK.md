@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Sun Dec 13, 9:17 PM CST from 16,194 company job boards and other sources.
+**46 jobs**, newest first. Updated Sun Dec 13, 10:02 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (7)](#friday-dec-11-7) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (1)](#sunday-dec-6-1)
+Coverage check: of 820 matching jobs that job sites and feeds listed this week, 416 (50%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6) · [Sun 6 (1)](#sunday-dec-6-1)
 
 ## Saturday, Dec 12 (1)
 
@@ -14,7 +16,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (7)](#friday-dec-11-7) · [
 |---|---|---|---|---:|---|
 | date only | [IT Systems Administrator](https://apply.workable.com/cloudshare/j/3849B1D994/) | Cloudshare | Denver, Colorado, United States | 45 | 3+ yrs exp; network work in the text |
 
-## Friday, Dec 11 (7)
+## Friday, Dec 11 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -22,6 +24,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (7)](#friday-dec-11-7) · [
 | 3:54 PM | [Open Talent Network: Senior Network/Security Engineer](https://jobs.ashbyhq.com/ad-hoc/c6517371-96e5-4e6f-bfb8-79a5f92124fc) | Ad Hoc | Remote (remote) | 37 | senior title, years not stated; network work in the text |
 | 3:36 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728072) | Entech Computer Services LLC | Bradenton, FL, United States | 55 | E-Verify; network work in the text |
 | date only | [Network Administrator](https://apply.workable.com/softheon/j/7E50EC2B7D/) | Softheon | New York, United States +3 more (remote) | 67 | 2+ yrs exp; no future H-1B sponsorship |
+| date only | [Network Operations Technician II](https://unitedcommunications.bamboohr.com/careers/169) | Unitedcommunications | Chapel Hill, Tennessee | 33 | network work in the text |
 | 10:21 AM | [Network Developer- Kansas City Hub](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348973) | Oracle | United States | 55 | 3+ yrs exp |
 | 9:34 AM | [Global NOC Analyst II](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261328) | GM financial | Arlington, TX, United States (hybrid) | 60 | 3+ yrs exp |
 | 8:33 AM | [Systems & Network Administrator](https://jobs.ashbyhq.com/samet-corporation/adb3bfb8-95c1-4476-b432-71e19bb49ab4) | Samet Corporation | Samet Greensboro (onsite) | 70 | 3+ yrs exp; E-Verify |
@@ -88,7 +91,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (7)](#friday-dec-11-7) · [
 |---|---|---|---|---:|---|
 | 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (86)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (88)
 
 <details><summary>Show</summary>
 
@@ -146,6 +149,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (7)](#friday-dec-11-7) · [
 | date only | [Senior 5G Core Network & Security Engineer](https://rpigroup.applytojob.com/apply/svOjswVWhx/Senior-5G-Core-Network-Security-Engineer) | RPI Group Inc | San Diego, CA | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: sec… |
 | date only | [Senior Network Infrastructure Engineer](https://apply.workable.com/charger-logistics-inc/j/463FE3A2C2/) | Charger Logistics Inc | United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [SME Network Engineer - Dell Servers](https://apply.workable.com/gritter-francona/j/236A8CAFF1/) | Gritter Francona | Washington, District of Columbia, Unite… | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
 | 8:25 AM | [Telecommunications Network Analyst I-59024-001](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044493) | Ejis Fa Us6 Oraclecloud Com | United States | 50 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 7:07 AM | [Network Engineer](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/6954) | Black Box | United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [Senior DevOps Network Engineer](https://careers-scires.icims.com/jobs/12825/senior-devops-network-engineer/job) | Scientific Research Corporati… | North Charleston, SC, United States | 45 | rules: 10+ yrs exp; senior title; needs: SECURITY CLEARANCE |
@@ -180,5 +184,6 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (7)](#friday-dec-11-7) · [
 | 8:24 AM | [Senior Engineer, Network Security](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359021) | Lifepoint Health | TN, United States (remote) | 22 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 
 </details>
