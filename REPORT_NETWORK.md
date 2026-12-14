@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Mon Dec 14, 3:54 PM CST from 16,149 company job boards and other sources.
+**49 jobs**, newest first. Updated Mon Dec 14, 4:17 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-16 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 924 matching jobs that job sites and feeds listed this week, 486 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+15 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Mon 14 (7)](#monday-dec-14-7) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (2)](#monday-dec-7-2)
 
@@ -86,8 +84,8 @@ Jump to: [Mon 14 (7)](#monday-dec-14-7) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 6:52 PM | [Network Engineer, Vehicle Communications](https://www.saildrone.com/careers/available-jobs?gh_jid=4543414009) | Saildroneinc | Alameda, California, United States | 75 | 2+ yrs exp |
 | 6:07 PM | [Network Operations Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ea0d6dd-d104-4b54-b37d-58026df56940&ccId=19000101_000001&jobId=9201899794388_60&lang=en_US) | 2Ea0D6Dd D104 4B54 B37D 58026… | Marietta, GA | 75 | 1+ yrs exp |
 | 2:22 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/chicagotrading/jobs/4761492005) | Chicago Trading Company | Chicago, Illinois, United States | 55 | senior title, years not stated |
-| 12:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 55 | repost |
 | 12:25 PM (seen) | [Network Administrator II (WAN)](https://ats.rippling.com/dlsengineering/jobs/2c987b6f-cc51-43e6-b8ec-19a0b51345c0) | DLS Engineering Associates, I… | San Antonio, TX (onsite) | 50 |  |
+| 12:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 55 | repost |
 | date only | [Senior Network Engineer -Zero Trust](https://lentechinc.applytojob.com/apply/EsfGi8j0f2/Senior-Network-Engineer-Zero-Trust) | Lentech Inc. | Linthicum, MD | 55 | senior title, years not stated |
 | 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States | 75 | 2+ yrs exp |
 | 12:00 AM | [Network Operations Specialist](https://jobs.dayforcehcm.com/en-US/arium/CANDIDATEPORTAL/jobs/444) | Arium | Florida, FL, US; Pennsylvania, PA, US; … (remote) | 72 | 2+ yrs exp |
@@ -99,7 +97,7 @@ Jump to: [Mon 14 (7)](#monday-dec-14-7) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 85 | entry-level title; 2+ yrs exp |
 | 5:57 PM | [COMPUTER AND NETWORK TECHNICIAN (IT II)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4364753) | Hocking Valley Community Hosp… | Logan, OH, United States | 70 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (95)
 
 <details><summary>Show</summary>
 
@@ -199,7 +197,6 @@ Jump to: [Mon 14 (7)](#monday-dec-14-7) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 11:00 PM | [Network & Infrastructure Engineering (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17056) | Kgs | Washington, DC, US (remote) | 27 | rules: 10+ yrs exp; network work in the text; needs: Public Trust cle… |
 | 10:00 PM | [Network Configuration/Performance Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201327973447_51&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Huntsville, AL | 45 | rules: 3+ yrs exp; network work in the text; needs: Top Secret Cleara… |
 | 8:00 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7184) | Black Box | LOS ANGELES, CA, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
-| 3:20 PM | [Network Security Engineer](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12100) | Ebfr Fa Us2 Oraclecloud Com | Houston, TX, United States | 40 | rules: 5+ yrs exp; needs: Must be a U.S Citizen |
 | 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 
 </details>
