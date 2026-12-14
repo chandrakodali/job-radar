@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**329 jobs**, newest first. Updated Mon Dec 14, 12:42 AM CST from 16,194 company job boards and other sources.
+**329 jobs**, newest first. Updated Mon Dec 14, 1:24 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 257 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,138 matching jobs that job sites and feeds listed this week, 1,104 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (75)](#monday-dec-7-75)
 
@@ -372,7 +374,7 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 7:47 AM | [Junior Software Developer](https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer) | Interco | St. Louis, MO, United States | 70 | entry-level title; no future H-1B sponsorship |
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693990) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1519)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1521)
 
 <details><summary>Show</summary>
 
@@ -384,6 +386,11 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | date only | [Expert GIS Database Administrator](https://geoowl.applytojob.com/apply/Uw8gfeje3X/Expert-GIS-Database-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Expert GIS Integrations Engineer](https://geoowl.applytojob.com/apply/Rk3VIhoIiK/Expert-GIS-Integrations-Engineer) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| 1:29 AM | [Machine Learning Engineer](https://jobs.lever.co/jobgether/b49ff0a4-548b-4e0c-83b4-d18b3328a573) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 1:08 AM | [Systems Engineer](https://jobs.lever.co/jobgether/f1103d24-8bee-43f4-b305-4fe79d89e752) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 1:08 AM | [Founding Security Engineer](https://jobs.ashbyhq.com/k-ID/18aceb43-6f96-41b0-a14f-b1be59966445) | k-ID | United States; Singapore (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| 1:04 AM | [Physical Security Systems Administrator](https://jobs.lever.co/jobgether/2a0c26d8-506a-4a21-937e-bad984f57c88) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 12:43 AM | [Solutions Engineer](https://jobs.lever.co/jobgether/d335c67b-156a-4570-8783-9b8c534f5453) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:25 AM | [Applied AI Engineer](https://jobs.lever.co/jobgether/357ac218-484a-4589-9add-3b145b39f136) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:24 PM | [Associate OT Security Analyst (US)](https://job-boards.greenhouse.io/dragos/jobs/5502454008) | Dragos | United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Electroneurodiagnostic-EEG-Technology Specialist](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429522) | Eohh Fa Us2 Oraclecloud Com | Houston, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -773,10 +780,5 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 12:49 PM | [Quality Assurance Specialist, Concrete Batch Plant Operations](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100886) | WSP | Las Vegas, NV, United States; Reno, NV,… | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 12:47 PM | [AFSIM Software Engineer, Forward Deployed](https://jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a) | Worldscape Technology | Redmond, Washington (onsite) | 80 | rules: 2+ yrs exp; needs: Active Secret |
 | 12:43 PM | [Security Engineer](https://jobs.ashbyhq.com/latitude-global/39d4d147-0f1b-4c39-b1d3-47df0997f1b2) | Latitude Global | United States (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 12:39 PM | [Full Stack (JAVA) Developer- Bilingual (Korean/ English)](https://jobs.smartrecruiters.com/WJCompany/744000166514360-full-stack-java-developer-bilingual-korean-english-) | Woongjin | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:33 PM | [C++ Software Engineer (5905) (Centennial, CO) (Able to obtain Secret)](https://www.smxtech.com/careers/?gh_jid=8229771003) | Smxtech | Centennial, CO | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: Secret Clearance |
-| 12:33 PM | [SOX IT Analyst](https://jobs.ashbyhq.com/hims-and-hers/d0cf0b20-bfcd-48a4-8138-4053f91820a4) | Hims And Hers | US - Remote (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 12:31 PM | [System Integration Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278433) | Vertiv | Westerville, OH, United States; United … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 12:16 PM | [Smart Factory Data Engineer](https://ralliant.eightfold.ai/careers/job/1133917383011) | Tektronix | Fairport, NY, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
