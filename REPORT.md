@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**184 jobs**, newest first. Updated Mon Dec 14, 11:07 AM CST from 16,149 company job boards and other sources.
+**184 jobs**, newest first. Updated Mon Dec 14, 11:24 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 86 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,650 matching jobs that job sites and feeds listed this week, 2,763 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (12)](#monday-dec-14-12) · [Sun 13 (2)](#sunday-dec-13-2) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (43)](#tuesday-dec-8-43) · [Mon 7 (16)](#monday-dec-7-16)
 
@@ -234,7 +232,7 @@ Jump to: [Mon 14 (12)](#monday-dec-14-12) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | 12:17 PM | [(1)Senior Platform Engineer • United States • Full time](https://news.ycombinator.com/item?id=50798459) | Coder |  | 50 | senior title, years not stated; location unclear |
 | 12:02 PM | [Site Design Engineer - Water Infrastructure](https://jobs.smartrecruiters.com/Ramboll3/744000165813719-site-design-engineer-water-infrastructure) | Ramboll | New York, New York, , United States +3 … | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (346)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (342)
 
 <details><summary>Show</summary>
 
@@ -571,9 +569,6 @@ Jump to: [Mon 14 (12)](#monday-dec-14-12) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | date only | [DevOps Integration Engineer](https://ctcgroup.applytojob.com/apply/x91xBlH4Xm/DevOps-Integration-Engineer) | CTC Group | Fort Meade, MD | 65 | rules: needs: TS/SCI clearance |
 | date only | [FAC Storage Engineer](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12300) | UCSF | San Francisco, CA, United States | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Cloud Data Engineer](https://p3it.bamboohr.com/careers/57) | P3It | Reston, Virginia | 30 | rules: 9+ yrs exp; needs: security clearance |
-| 10:54 AM | [Order Management System Administrator](https://job-boards.greenhouse.io/hudl/jobs/8444974) | Hudl | Lincoln, NE, United States; Omaha, NE, … | 50 | rules: adjacent title, little DevOps/cloud work in the text |
-| 10:50 AM | [Senior Systems Engineer – Kubernetes/OpenShift / Onsite – Jacksonvill…](https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/54622) | CSX | Jacksonville, FL, United States (onsite) | 45 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
-| 10:39 AM | [Senior Platform Engineer (FedD299)](https://job-boards.greenhouse.io/defenseunicorns/jobs/5318587007) | Defense Unicorns | Colorado Springs (remote) | 52 | rules: senior title, years not stated; needs: REQUIRES U.S. CITIZENSH… |
 | 6:36 AM | [Senior System Administrator](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3103) | Ehjd Fa Em2 Oraclecloud Com | United States | 13 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -585,7 +580,6 @@ Jump to: [Mon 14 (12)](#monday-dec-14-12) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | 12:14 PM | [Sr. Infrastructure Engineer (OpenShift / VMware)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5490140008) | Data Systems Analysts | Fort Gordon, GA | 35 | rules: 7+ yrs exp; senior title; E-Verify; needs: Top Secret clearance |
 | 7:38 AM | [Software Infrastructure Engineer - 1162](https://jobs.eu.lever.co/quantinuum/60f7de4e-4c99-4ba4-902f-003a318160a8) | Quantinuum | US Broomfield, CO (onsite) | 35 | rules: 5+ yrs exp; needs: must be a U.S. Person |
 | 6:52 PM | [Sr IT Identity System Administrator](https://job-boards.greenhouse.io/thetradedesk/jobs/5312390007) | The Trade Desk | New York | 15 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 2:00 AM | [Production Engineer NPI](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/41958) | Chromalloy | San Antonio, TX, US | 35 | rules: adjacent title, little DevOps/cloud work in the text |
 
 </details>
 
