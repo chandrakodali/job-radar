@@ -1,14 +1,16 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**83 jobs**, newest first. Updated Mon Dec 14, 3:54 PM CST from 16,194 company job boards and other sources.
+**83 jobs**, newest first. Updated Mon Dec 14, 4:31 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-95 repeat listings (same company and title in another place or on another source) are merged into one row.
+94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (13)](#monday-dec-14-13) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (4)](#monday-dec-7-4)
+Coverage check: of 7,103 matching jobs that job sites and feeds listed this week, 4,270 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 14 (13)
+Jump to: [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (3)](#monday-dec-7-3)
+
+## Monday, Dec 14 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -22,6 +24,7 @@ Jump to: [Mon 14 (13)](#monday-dec-14-13) · [Sat 12 (2)](#saturday-dec-12-2) ·
 | date only | [Full Stack Developer](https://apply.workable.com/weekday-1/j/564E23B321/) | Weekday AI | United States (remote) | 47 | requires Java |
 | date only | [Java Applications Development](https://citi.eightfold.ai/careers/job/859037944001) | Citi | SG (hybrid) | 60 | 3+ yrs exp; location unclear |
 | date only | [Senior Software Engineer- Backend Java](https://paypal.eightfold.ai/careers/job/274923988960) | PayPal | Scottsdale, AZ, US (onsite) | 65 | 3+ yrs exp; senior title |
+| date only | [Software Engineer](https://paypal.eightfold.ai/careers/job/274923311654) | PayPal | Scottsdale, AZ, US (onsite) | 50 | 3+ yrs exp; requires Java |
 | 10:50 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/345457) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 9:21 AM | [Software Engineer III (Java/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242) | JP Morgan Chase | New York, NY, United States +2 more | 60 | 3+ yrs exp; senior title |
 | 9:16 AM | [Full Stack Software Engineer III - React/Typescript/Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
@@ -117,21 +120,21 @@ Jump to: [Mon 14 (13)](#monday-dec-14-13) · [Sat 12 (2)](#saturday-dec-12-2) ·
 | 7:29 AM | [SR Software Engineer - Data](https://mercadolibre.eightfold.ai/careers/job/45034256) | Mercadolibre | BR (onsite) | 40 | senior title, years not stated; location unclear; requires Java |
 | 7:01 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84749) | BNY | Jersey City, NJ, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 
-## Monday, Dec 7 (4)
+## Monday, Dec 7 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 10:49 PM | [Software Engineer - Java/ Go, RestAPI - GNST](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016942) | American Express | Phoenix, AZ, United States +1 more (hybrid) | 70 |  |
 | 7:35 PM | [Software Engineer II, Minecraft](https://microsoft.eightfold.ai/careers/job/1970393557021741) | Microsoft | Redmond, WA, US (onsite) | 60 | 2+ yrs exp; requires Java |
 | 6:31 PM | [App Maint Engineer Web Java Jr](https://softtek.eightfold.ai/careers/job/893399091321) | Softtek | MX (hybrid) | 75 | entry-level title; location unclear |
-| 4:07 PM | [Identity Software Engineer](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/233929) | Hilton Worldwide | Memphis, TN, United States; Dallas, TX,… (remote) | 47 | requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:41 PM | [Software Engineer II - Engineering](https://job-boards.greenhouse.io/kapitus/jobs/4552013009) | Kapitus | Virginia - Remote, Arlington, VA, Maryl… (hybrid) | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 3:32 PM (seen) | [Temporary Software Developer](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=993701&lang=en) | UT Southwestern Medical Center | Texas-Dallas-2330 Inwood | 15 | rules: 10+ yrs exp; requires Java; asks for 10+ years of experience |
 | 3:09 PM | [Senior Full-Stack Engineer](https://jobs.smartrecruiters.com/PublicStorage/744000167036729-senior-full-stack-engineer) | PublicStorage | Frisco, TX, United States | 25 | rules: 7+ yrs exp; senior title; no future H-1B sponsorship; requires… |
 | 11:35 AM | [Full Stack Data Engineer](https://ford.eightfold.ai/careers/job/563568454261869) | Ford | Dearborn, MI, US +1 more (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
