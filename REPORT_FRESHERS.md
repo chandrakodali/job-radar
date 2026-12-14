@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**331 jobs**, newest first. Updated Mon Dec 14, 10:28 AM CST from 16,149 company job boards and other sources.
+**330 jobs**, newest first. Updated Mon Dec 14, 10:46 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 255 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,247 matching jobs that job sites and feeds listed this week, 1,143 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 14 (13)](#monday-dec-14-13) · [Sun 13 (9)](#sunday-dec-13-9) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (53)](#friday-dec-11-53) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (65)](#monday-dec-7-65)
+Jump to: [Mon 14 (13)](#monday-dec-14-13) · [Sun 13 (9)](#sunday-dec-13-9) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (53)](#friday-dec-11-53) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (64)](#monday-dec-7-64)
 
 ## Monday, Dec 14 (13)
 
@@ -311,7 +309,7 @@ Jump to: [Mon 14 (13)](#monday-dec-14-13) · [Sun 13 (9)](#sunday-dec-13-9) · [
 | 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (65)
+## Monday, Dec 7 (64)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -379,7 +377,6 @@ Jump to: [Mon 14 (13)](#monday-dec-14-13) · [Sun 13 (9)](#sunday-dec-13-9) · [
 | date only | [#Engineer, Full-Stack Platform Development](https://qualcomm.eightfold.ai/careers/job/446722333246) | Qualcomm | San Diego, CA, US (onsite) | 73 | entry level (from the text) |
 | date only | [Functional Test Engineer](https://plexus.eightfold.ai/careers/job/1099557484436) | Plexus | Neenah, WI, US (onsite) | 73 | 1+ yrs exp |
 | date only | [IT Support Specialist](https://scottyscontractingstone.bamboohr.com/careers/383) | Scottyscontractingstone | Bowling Green, Kentucky | 60 | entry level (from the text) |
-| 10:28 AM | [Production Test Technician](https://job-boards.greenhouse.io/astronicscorporation/jobs/4532561009) | Astronics | Orlando, Florida, United States | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1546)
 
