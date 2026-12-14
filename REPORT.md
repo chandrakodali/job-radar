@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**187 jobs**, newest first. Updated Mon Dec 14, 1:07 PM CST from 16,149 company job boards and other sources.
+**187 jobs**, newest first. Updated Mon Dec 14, 1:24 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,660 matching jobs that job sites and feeds listed this week, 2,771 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (20)](#monday-dec-14-20) · [Sun 13 (2)](#sunday-dec-13-2) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (28)](#thursday-dec-10-28) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (41)](#tuesday-dec-8-41) · [Mon 7 (12)](#monday-dec-7-12)
 
@@ -237,7 +235,7 @@ Jump to: [Mon 14 (20)](#monday-dec-14-20) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | 2:40 PM | [Senior Security Engineer - Infrastructure Security](https://boards.greenhouse.io/faire/jobs/8974238002?gh_jid=8974238002) | Faire | San Francisco, CA | 55 | senior title, years not stated |
 | 1:39 PM | [Sr. iOS Software Engineer - Infrastructure Team](https://jobs.smartrecruiters.com/LinkedIn3/744000165829650-sr-ios-software-engineer-infrastructure-team) | LinkedIn | Mountain View, CA, United States (hybrid) | 85 | 2+ yrs exp; senior title; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (350)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (346)
 
 <details><summary>Show</summary>
 
@@ -575,16 +573,12 @@ Jump to: [Mon 14 (20)](#monday-dec-14-20) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | 1:19 PM | [Senior Software Engineer (Data Infrastructure)](https://jobs.ashbyhq.com/amplitude/8ae9a49d-36b2-470a-be85-17ec15ef35c3) | Amplitude | San Francisco (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:16 PM | [Sr. AI Platform Engineer](https://job-boards.greenhouse.io/engine/jobs/8223985003) | Engine | Remote - US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:14 PM | [Condition Monitoring Engineer or Vibration/Technical Specialist](https://jobs.smartrecruiters.com/SmithsGroup2/744000165825094-condition-monitoring-engineer-or-vibration-technical-specialist) | Smiths Detection Group | Sweeny, TX, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 12:48 PM | [Sr. DevOps Engineer](https://jobs.ashbyhq.com/buspatrol/cefe7843-4d5a-4332-91ec-d2c30978e2f1) | Buspatrol | TX - Austin (hybrid) | 45 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 12:35 PM | [HFC RF Network Engineer](https://job-boards.greenhouse.io/olsson/jobs/5504105008) | Olsson | North Kansas City, MO; Overland Park, KS (remote) | 20 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:33 PM | [Senior Linux Engineer, Privileged Access](https://weworkremotely.com/remote-jobs/keeper-security-senior-linux-engineer-privileged-access?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 42 | rules: senior title, years not stated; E-Verify; adjacent title, litt… |
-| date only | [AWS Cloud Security Engineer](https://digitalglobalconnectors.bamboohr.com/careers/102) | Digitalglobalconnectors | McLean, Virginia | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [Senior Linux Cluster Security Engineer](https://nvidia.eightfold.ai/careers/job/893399144541) | Nvidia | Santa Clara, CA, US; CA,US (remote) | 22 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [DevOps Integration Engineer](https://ctcgroup.applytojob.com/apply/x91xBlH4Xm/DevOps-Integration-Engineer) | CTC Group | Fort Meade, MD | 65 | rules: needs: TS/SCI clearance |
+| date only | [AWS Cloud Security Engineer](https://digitalglobalconnectors.bamboohr.com/careers/103) | Digitalglobalconnectors | McLean, Virginia | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [FAC Storage Engineer](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12300) | UCSF | San Francisco, CA, United States | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Cloud Data Engineer](https://p3it.bamboohr.com/careers/57) | P3It | Reston, Virginia | 30 | rules: 9+ yrs exp; needs: security clearance |
 | 6:36 AM | [Senior System Administrator](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3103) | Ehjd Fa Em2 Oraclecloud Com | United States | 13 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Engineer / Back End Java Developer](https://careers-cayuseholdings.icims.com/jobs/5345/cloud-engineer---back-end-java-developer/job) | Cayuse Holdings | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Senior Systems Administrator](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32547) | Asrcfh | Huntsville, AL, US | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret clearance |
 | 11:00 PM | [Systems Administrator III](https://careers-uwmcareers.icims.com/jobs/16651/systems-administrator-iii/job) | United Wholesale Mortgage | Pontiac, MI, United States | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ad… |
