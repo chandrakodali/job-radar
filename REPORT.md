@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**186 jobs**, newest first. Updated Mon Dec 14, 7:56 AM CST from 16,194 company job boards and other sources.
+**185 jobs**, newest first. Updated Mon Dec 14, 8:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 85 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (22)](#monday-dec-7-22)
+Coverage check: of 4,593 matching jobs that job sites and feeds listed this week, 2,730 (59%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (22)](#monday-dec-7-22)
 
 ## Monday, Dec 14 (3)
 
@@ -106,7 +108,7 @@ Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 7:25 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/adapty-io/dbdc261c-3e00-4bff-bcc2-efea4d706edd) | Adapty Io | Remote; Remote (Georgia); Remote (Cypru… (remote) | 40 | senior title, years not stated |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (47)
+## Wednesday, Dec 9 (46)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -152,7 +154,6 @@ Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 9:33 AM | [Senior Application Security Engineer](https://news.ycombinator.com/item?id=50823862) | Turquoise | Remote (US only) (remote) | 52 | senior title, years not stated |
 | 9:32 AM | [Field Network Engineer](https://careers.nebius.com/?gh_jid=5072917101) | Nebius | New Jersey, United States | 45 | 3+ yrs exp |
 | 9:30 AM | [Site Reliability Engineer (SRE)](https://jobs.ashbyhq.com/allwyn-corp/b9286d6f-bb64-4631-8c44-dd3dd07ef29d) | Allwyn Corp | Allwyn US- Remote (remote) | 57 | 3+ yrs exp |
-| 8:39 AM | [Site Reliability Engineer](https://job-boards.greenhouse.io/picoquantitativetrading/jobs/4734752006) | Pico | AMRS | 60 | location unclear |
 | 7:31 AM | [Cloud Engineer III](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26951) | Pearson | Durham, NC, United States (remote) | 52 | senior title, years not stated |
 | 5:39 AM | [DevOps Deployment Specialist](https://jobs.lever.co/jobgether/af76c3db-a018-4f31-953b-ab79df5a6923) | Jobgether | US (remote) | 72 | 2+ yrs exp |
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
@@ -241,10 +242,12 @@ Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 30 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| 7:58 AM | [Senior Infrastructure & Platform Engineer](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166952993-senior-infrastructure-platform-engineer) | ApexCleanEnergy | Charlottesville, VA, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 7:00 AM | [Senior AI Engineer II - Forward Deployment Engineer - Enterprise AI P…](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26014650) | Egug Fa Us2 Oraclecloud Com | Sunnyvale, CA, United States; New York,… (hybrid) | 25 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:42 AM | [Senior Network Infrastructure Engineer](https://jobs.lever.co/jobgether/6556fec5-974d-4ab4-83bb-395ff1ffeece) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 5:38 AM | [System Administrator](https://jobs.lever.co/jobgether/2adb77dd-6193-4297-aa4c-f9f42079ee21) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:25 AM | [Senior Platform Engineer](https://jobs.lever.co/jobgether/f712c83f-1f5c-4090-8074-555ce4aecfa2) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 11:00 PM | [Cloud DevSecOps Engineer - Senior](https://hotjobs-teksynap.icims.com/jobs/11910/cloud-devsecops-engineer---senior/job) | UNAVAILABLE | Washington, DC, United States | 45 | rules: 10+ yrs exp; senior title; needs: SECURITY CLEARANCE |
 | 1:12 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c) | Apex | Los Angeles | 45 | rules: 8+ yrs exp; senior title; needs: Must be a US Citizen |
 | 11:00 PM | [Senior Network & Cloud Security Engineer](https://careers-dminc.icims.com/jobs/29497/senior-network-%26-cloud-security-engineer/job) | DMI | Crownsville, MD, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Senior Robot Deployment Engineer, Deployment Service & Support](https://www.amazon.jobs/en/jobs/10627487/senior-robot-deployment-engineer-deployment-service-support) | Amazon.com Services LLC | Wilmington, Massachusetts, USA | 45 | rules: 3+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
@@ -568,9 +571,7 @@ Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 9:40 AM | [Integration Build Engineer](https://boards.greenhouse.io/vast/jobs/4731819006?gh_jid=4731819006) | VAST | Long Beach, California, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 9:33 AM | [Hardware Infrastructure Engineer III](https://job-boards.greenhouse.io/clear/jobs/8337153) | CLEAR | New York, NY, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 8:20 AM | [Satellite Systems Operations Engineer](https://jobs.ashbyhq.com/Elveo/1ed69594-4478-46bf-a4b6-6e7de56bbae9) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
-| 8:04 AM | [Jira/Confluence System Administrator](https://jobs.lever.co/agile-defense/2754e493-b283-4bb7-af97-8badc21a15dd) | Agile Defense | Huntsville, AL (onsite) | 50 | rules: 3+ yrs exp; needs: Security Clearance |
 | 6:36 AM | [Senior System Administrator](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3103) | Ehjd Fa Em2 Oraclecloud Com | United States | 13 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 11:00 PM | [Application Security Engineer](https://careers-dminc.icims.com/jobs/29328/application-security-engineer/job) | DMI | Remote, United States | 65 | rules: needs: security clearance |
 | 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Engineer / Back End Java Developer](https://careers-cayuseholdings.icims.com/jobs/5345/cloud-engineer---back-end-java-developer/job) | Cayuse Holdings | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
