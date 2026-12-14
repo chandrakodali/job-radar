@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**329 jobs**, newest first. Updated Mon Dec 14, 1:48 AM CST from 16,194 company job boards and other sources.
+**329 jobs**, newest first. Updated Mon Dec 14, 2:24 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 257 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,138 matching jobs that job sites and feeds listed this week, 1,104 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (75)](#monday-dec-7-75)
 
@@ -384,6 +386,8 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | date only | [Expert GIS Database Administrator](https://geoowl.applytojob.com/apply/Uw8gfeje3X/Expert-GIS-Database-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Expert GIS Integrations Engineer](https://geoowl.applytojob.com/apply/Rk3VIhoIiK/Expert-GIS-Integrations-Engineer) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| date only | [Game Developer, AI Expert](https://apply.workable.com/weekday-1/j/BC901516A7/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Software Engineer, AI Expert](https://apply.workable.com/weekday-1/j/06CE642BF0/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:29 AM | [Machine Learning Engineer](https://jobs.lever.co/jobgether/b49ff0a4-548b-4e0c-83b4-d18b3328a573) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:08 AM | [Systems Engineer](https://jobs.lever.co/jobgether/f1103d24-8bee-43f4-b305-4fe79d89e752) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:08 AM | [Founding Security Engineer](https://jobs.ashbyhq.com/k-ID/18aceb43-6f96-41b0-a14f-b1be59966445) | k-ID | United States; Singapore (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
@@ -776,7 +780,5 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 12:57 PM | [Systems Administrator](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b) | Hadrian | Los Angeles, CA (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 | 12:50 PM | [AI Platform Engineer](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22192) | Hdkk Fa Us6 Oraclecloud Com | Los Angeles, CA, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:49 PM | [Quality Assurance Specialist, Concrete Batch Plant Operations](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100886) | WSP | Las Vegas, NV, United States; Reno, NV,… | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| 12:47 PM | [AFSIM Software Engineer, Forward Deployed](https://jobs.lever.co/worldscape-technology/a4c4b6e4-daf6-4123-97c1-0e877a2c0b7a) | Worldscape Technology | Redmond, Washington (onsite) | 80 | rules: 2+ yrs exp; needs: Active Secret |
-| 12:43 PM | [Security Engineer](https://jobs.ashbyhq.com/latitude-global/39d4d147-0f1b-4c39-b1d3-47df0997f1b2) | Latitude Global | United States (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 
 </details>
