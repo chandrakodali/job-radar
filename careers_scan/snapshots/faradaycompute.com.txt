@@ -1,6 +1,5 @@
 Platform
 Use cases
-Solutions
 Company
 Research
 For Developers

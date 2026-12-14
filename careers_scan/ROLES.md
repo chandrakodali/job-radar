@@ -1,10 +1,10 @@
 # Cloud, DevOps, SRE, platform and infrastructure roles (no job board)
 
-Updated 2026-12-13 05:27 UTC. **94 open roles** at 76 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
+Updated 2026-12-14 04:41 UTC. **93 open roles** at 75 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
 
 **Apply:** the ✉ link opens an email to the company's hiring address with the subject filled in; attach your résumé. Scores and notes use the radar's rules (config.yaml): higher is a better early-career fit; "location unclear" means the page didn't say, so check it. 🆕 = first seen in the last 2 days.
 
-## US or location not stated (94)
+## US or location not stated (93)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-13 05:27 UTC. **94 open roles** at 76 companies that post jobs o
 | 50 | [DevOps Engineer](https://www.versionstory.com/company/careers) | Version Story Compare | New York | [✉ careers@versionstory.com](mailto:careers@versionstory.com?subject=Application%3A%20DevOps%20Engineer%20%E2%80%93%20Version%20Story%20Compare) | Nov 11 |  |
 | 47 | [Platform Engineer](https://anchore.com/wp-content/uploads/2026/10/Platform-Engineer-Job-Description-v.09_2026-1.pdf) | Anchore | Remote US | [✉ hr@anchore.com](mailto:hr@anchore.com?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20Anchore) | Nov 11 |  |
 | 47 | [Site Reliability Engineer (SRE) ( Engineering )](https://www.iopipe.com/jobs/) | IOpipe | Remote (US Only) | [Careers page](https://www.iopipe.com/jobs/) | Nov 11 |  |
-| 45 | [Software engineer, infrastructure](https://andonlabs.com/join) 🆕 | Andon Labs | ? | [Job post](https://andonlabs.notion.site/8d451e560a9583cda18f01877e2c94f6?pvs=105) | Dec 11 | location unclear |
+| 45 | [Software engineer, infrastructure](https://andonlabs.com/join) | Andon Labs | ? | [Job post](https://andonlabs.notion.site/8d451e560a9583cda18f01877e2c94f6?pvs=105) | Dec 11 | location unclear |
 | 45 | [DevOps Engineer](https://www.anjuna.io/careers) | Anjuna | ? | [Careers page](https://www.anjuna.io/careers) | Nov 11 | location unclear |
 | 45 | [DevOps Engineer (WordPress & Hosting)](https://brainstormforce.com/join/) | Brainstorm Force | ? | [Careers page](https://brainstormforce.com/join/) | Nov 11 | location unclear |
 | 45 | [Infrastructure Engineer](https://browser-use.com/careers) | Browser Use | ? | [✉ apply@browser-use.com](mailto:apply@browser-use.com?subject=Application%3A%20Infrastructure%20Engineer%20%E2%80%93%20Browser%20Use) | Nov 11 | location unclear |
@@ -59,13 +59,12 @@ Updated 2026-12-13 05:27 UTC. **94 open roles** at 76 companies that post jobs o
 | 42 | [Software Engineer, Infrastructure](https://orchid.ai/careers/software-engineer-infrastructure) | Orchid | Remote | [✉ work@orchid.ai](mailto:work@orchid.ai?subject=Application%3A%20Software%20Engineer%2C%20Infrastructure%20%E2%80%93%20Orchid) | Nov 11 | location unclear |
 | 42 | [DevOps Engineer](https://www.outsourcingdev.com/careers/) | OutsourcingDev | Remote | [Careers page](https://www.outsourcingdev.com/careers/) | Nov 11 | location unclear |
 | 42 | [Agent Infrastructure Engineer](https://pydantic.dev/jobs/agent-infrastructure-engineer) | Pydantic | Fully remote | [✉ careers@pydantic.dev](mailto:careers@pydantic.dev?subject=Application%3A%20Agent%20Infrastructure%20Engineer%20%E2%80%93%20Pydantic) | Nov 11 | location unclear |
+| 42 | [Cloud DevOps Engineer](https://wazuh.com/job/cloud-devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-devops-engineer/) | Nov 11 | location unclear |
 | 42 | [Cloud Ops Engineer](https://wazuh.com/job/cloud-ops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-ops-engineer/) | Nov 11 | location unclear |
 | 42 | [Cloud Full-Stack Developer](https://wazuh.com/job/full-stack-developer-cloud/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/full-stack-developer-cloud/) | Nov 11 | location unclear |
-| 42 | [Cloud DevOps Engineer](https://wazuh.com/job/cloud-devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-devops-engineer/) | Nov 11 | location unclear |
 | 40 | [Senior DevOps Engineer](https://broadleafcommerce.com/senior-devops-engineer/) | Broadleaf Commerce | ? | [✉ careers@broadleafcommerce.com](mailto:careers@broadleafcommerce.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20Broadleaf%20Commerce) | Nov 13 | 3+ yrs exp; senior title; location unclear |
 | 40 | [Senior Backend / ML Ops Engineer](https://www.drafted.ai/learn/careers/senior-backend-ml-ops-engineer) | Drafted | In person | [Careers page](https://www.drafted.ai/learn/careers/senior-backend-ml-ops-engineer) | Nov 13 | senior title, years not stated |
 | 40 | [Network Systems Engineer](https://efference.ai/careers/wireless-networking-engineer/) | Efference | On-site | [✉ team@efference.ai](mailto:team@efference.ai?subject=Application%3A%20Network%20Systems%20Engineer%20%E2%80%93%20Efference) | Nov 11 |  |
-| 40 | [Senior DevSecOps Engineer](https://employmenthero.com/jobs/) 🆕 | Employment Hero | On-site | [Careers page](https://employmenthero.com/jobs/) | Dec 12 | senior title, years not stated; location unclear |
 | 40 | [Senior Software Engineer, Infrastructure](https://lightsprint.ai/careers/senior-software-engineer) | LightSprint | ? | [✉ founders@lightsprint.ai](mailto:founders@lightsprint.ai?subject=Application%3A%20Senior%20Software%20Engineer%2C%20Infrastructure%20%E2%80%93%20LightSprint) | Nov 13 | senior title, years not stated |
 | 40 | [Senior Software Engineer (Backend & Infrastructure)](https://ndea.com/jobs/senior-software-engineer-backend-infrastructure) | Ndea | ? | [✉ future@ndea.com](mailto:future@ndea.com?subject=Application%3A%20Senior%20Software%20Engineer%20%28Backend%20%26%20Infrastructure%29%20%E2%80%93%20Ndea) | Nov 21 | senior title, years not stated |
 | 40 | [Founding DevOps Engineer](https://pally.com/careers/1006) | Pally | ? | [Careers page](https://pally.com/careers/1006) | Nov 11 | 4+ yrs exp; location unclear |
@@ -78,7 +77,7 @@ Updated 2026-12-13 05:27 UTC. **94 open roles** at 76 companies that post jobs o
 | 35 | [Senior DevOps Engineer](https://coredge.io/career) | Coredge | ? | [Careers page](https://coredge.io/career) | Nov 13 | senior title, years not stated; location unclear |
 | 35 | [Senior Site Reliability Engineer](https://www.getdbt.com/about-us/careers) | dbt Labs | ? | [Apply form](https://docs.google.com/forms/d/e/1FAIpQLScqDOsEJFKOvlpC8-XYHkKxq6nXV_gXhrGy1F_HAVQJCd_KBA/viewform) | Nov 13 | senior title, years not stated; location unclear |
 | 35 | [Senior DevOps Engineer](https://kake.co/jobs/senior-devops-engineer-d9b34def4fa0) | Kake | ? | [Careers page](https://kake.co/jobs/senior-devops-engineer-d9b34def4fa0) | Nov 13 | senior title, years not stated; location unclear |
-| 35 | [Senior Database Reliability Engineer](https://www.mailerlite.com/jobs/senior-dbre) 🆕 | MailerLite | ? | [Apply](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer/c/new) | Dec 11 | senior title, years not stated; location unclear |
+| 35 | [Senior Database Reliability Engineer](https://www.mailerlite.com/jobs/senior-dbre) | MailerLite | ? | [Apply](https://mailerlite.recruitee.com/o/senior-database-reliability-engineer/c/new) | Dec 11 | senior title, years not stated; location unclear |
 | 35 | [Senior Software Engineer, molab Infrastructure](https://marimo.io/careers) | marimo | ? | [Careers page](https://marimo.io/careers) | Nov 13 | senior title, years not stated; location unclear |
 | 35 | [Senior Platform Security Engineer](https://muzz.com/us/en/careers/) | Muzz | ? | [✉ careers@muzz.com](mailto:careers@muzz.com?subject=Application%3A%20Senior%20Platform%20Security%20Engineer%20%E2%80%93%20Muzz) | Nov 26 | senior title, years not stated; location unclear |
 | 35 | [Senior Platform Engineer](https://omnistrate.com/careers) | Omnistrate | ? | [✉ careers@omnistrate.com](mailto:careers@omnistrate.com?subject=Application%3A%20Senior%20Platform%20Engineer%20%E2%80%93%20Omnistrate) | Nov 29 | senior title, years not stated; location unclear |
@@ -128,7 +127,7 @@ Updated 2026-12-13 05:27 UTC. **94 open roles** at 76 companies that post jobs o
 | 27 | [Senior Cloud Engineer](https://careers.tractian.com/jobs/am9icG9zdDouKyx3EhjyHyhlgfKqczDb) | Tractian | Remote | [Careers page](https://careers.tractian.com/jobs/am9icG9zdDouKyx3EhjyHyhlgfKqczDb) | Nov 13 | 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 25 | [Senior Infrastructure Engineer](https://www.zabbix.com/career/senior_infrastructure_engineer) | Zabbix | ? | [✉ hr@zabbix.com](mailto:hr@zabbix.com?subject=Application%3A%20Senior%20Infrastructure%20Engineer%20%E2%80%93%20Zabbix) | Nov 13 | 5+ yrs exp; senior title; location unclear; asks for 5+ yea… |
 | 22 | [Platform Engineer](https://moderne.ai/careers/platform-engineer) | Moderne | Remote | [✉ careers@moderne.io](mailto:careers@moderne.io?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20Moderne) | Nov 11 | 10+ yrs exp; location unclear; asks for 10+ years of experi… |
-| 22 | [Cloud Cost Optimization Specialist](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
 | 22 | [DevOps Engineer](https://wazuh.com/job/devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/devops-engineer/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
+| 22 | [Cloud Cost Optimization Specialist](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
 
 Full data: [data/roles.csv](data/roles.csv).

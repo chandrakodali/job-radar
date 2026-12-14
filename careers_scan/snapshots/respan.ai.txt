@@ -1,6 +1,10 @@
-Join the Span-03 waitlist
+Talk to us Join Span-03 waitlist Get API key
 How we work
-We are a small team and every person has outsized impact. We ship every week, talk to customers constantly and own what we ship.
-We work 7 days a week and most of the team live together in hacker houses in Alameda. We are only looking for people who are excited about that level of intensity.
+We are a small team. Research, engineering, design and go-to-market work side by side, and each person owns a problem end to end.
+Researchers train the models. Engineers and forward deployed engineers put them into production with customers. Sales and growth bring them to the teams that need them.
+We publish what we build: models, weights and benchmarks, with the methods behind them.
+Our headquarters are in the SF Bay Area.
 Open roles
 Every open role, its description and its application are on our Y Combinator page . If no role fits, write to careers@respan.ai . We hire exceptional people first.
+About Contact
+Join the Span-03 waitlist

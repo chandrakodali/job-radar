@@ -10,16 +10,15 @@ Accept
 Necessary
 Always Active
 Name
+wpl_user_preference
 Domain
+origamitherapeutics.com
 Purpose
 Expiry
-Type
-wpl_user_preference
-origamitherapeutics.com
 1 year
+Type
 HTTP
 Marketing
 Analytics
 Preferences
 Unclassified
-Do you really wish to opt-out?

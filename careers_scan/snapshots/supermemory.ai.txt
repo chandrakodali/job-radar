@@ -1,8 +1,6 @@
-Status
-Superintelligence requires supermemory
-supermemory is a frontier lab building memory and continual learning systems for agents.
-We build the best, fastest, and most affordable way for agents to turn raw context into long-horizon knowledge for personalization and self-improvement.
-Start building for free Talk to sales
+Superintelligence requires supermemory .
+Supermemory is a frontier lab building memory and continual learning systems for agents.
+Start building Talk to sales
 Used in production by the world's best agents
 Alfi
 shapes.inc
@@ -17,16 +15,16 @@ The best short and long-term memory for your agent.
 Memory that learns like the human brain
 We train a model that reasons over existing information and builds a comprehensive understanding of the entity. Knowledge builds on top of each other, and stale information gets forgotten over time.
 Batteries included, but fully composable
-supermemory comes with retrieval, extractors for all data types, connectors to bring data in, and all the configuration you would need to tune your memory. Think of it as a framework, not a drop-in solution.
-Permissioning and scoping built-in
-supermemory is the only memory system with deep permissioning and scoping built-in. You can query your memories, deterministically scoped just like SQL.
+Supermemory comes with retrieval, extractors for all data types, connectors to bring data in, and all the configuration you would need to tune your memory. Think of it as a framework, not a drop-in solution.
+Permissioning and
+scoping built-in
+Supermemory is the only memory system with deep permissioning and scoping built-in. You can query your memories, deterministically scoped just like SQL, with hard boundaries between your users.
 What people build with supermemory
 Agent memory
-supermemory is used by popular consumer-facing agents to power memory and learning at scale for all their users.
-Especially good for
-Personal agents
-Knowledge agents
-Coding agents
+Supermemory is used by popular consumer-facing agents to power memory and learning at scale for all their users.
+Personal
+Knowledge
+Coding
 Knowledge index
 Sync data from everywhere into one index your product can search.
 SuperRAG in the docs ↗
@@ -44,9 +42,30 @@ Claude
 ChatGPT
 OpenClaw
 Hermes
-supermemory leads across benchmarks
+Especially good for
+Personal agents
+Knowledge agents
+Coding agents
+Supermemory leads across benchmarks
 The combination of our model and database achieves state-of-the-art results across benchmarks.
-Watch the announcement supermemory is now the state of the art in agent memory.
+Watch the announcement Supermemory is now the state of the art in agent memory.
+Supermemory is the cheapest way to do agent memory at scale.
+Cost Monthly bill after a year · lower is better
+Supermemory is the cheapest way to do agent memory at scale. Here is what it costs to turn 20M tokens of new text a month, about 18,000 documents, into searchable memory, once a year of it is stored.
+Whole monthly bill for one common configuration of each design. Model calls and embeddings are measured; database costs are estimates from list prices on November 17, 2026, one node with no standby. Engineering time is not counted.
+Cost: Monthly bill after a year · lower is better
+Measure
+System
+Result
+Monthly bill after a year · lower is better
+supermemory, Nothing to run
+$100
+Graph memory, Neo4j knowledge graph, embeddings, gpt-5-mini
+$404
+Agent-managed memory, Claude Sonnet 5.5 keeps its own memory files
+$415
+Build it yourself, Postgres with pgvector, embeddings, gpt-5-mini
+$896
 Tokens per question
 62% fewer tokens per question at 9,988 files
 Tokens saved per question N = 220 TRIALS · LOG SCALE
@@ -80,29 +99,23 @@ Right past fix retrieved Table 5
 Cost per task
 $0.58 Mem0 $0.62 · no memory $0.79
 Read the third-party paper
-supermemory is the cheapest way to do agent memory at scale.
 Here is what it costs to turn 20M tokens of new text a month, about 18,000 documents, into searchable memory, once a year of it is stored.
 Monthly bill after a year
 supermemory Nothing to run
-$100
 Graph memory Neo4j knowledge graph, embeddings, gpt-5-mini
-$404
 Agent-managed memory Claude Sonnet 5.5 keeps its own memory files
-$415
 Build it yourself Postgres with pgvector, embeddings, gpt-5-mini
-$896
-Whole monthly bill for one common configuration of each design. Model calls and embeddings are measured; database costs are estimates from list prices on November 17, 2026, one node with no standby. Engineering time is not counted.
 The world's best agents use supermemory.
-supermemory let us scale usage without losing the thread of every conversation. Max Peters Founder, Adapta
+Supermemory let us scale usage without losing the thread of every conversation.
+Max Peters Founder, Adapta
 100,000+ companies use Adapta every day
+Supermemory's support, when we went viral, was unlike anything we've ever experienced.
+Nizar Abi Zaher Co-Founder, Keiki Keiki
 <200ms recall, as promised
 25,000+ Orchid users
 2.5M memories created
-Supermemory's support, when we went viral, was unlike anything we've ever experienced. Nizar Abi Zaher Co-Founder, Keiki Keiki
 Moved from RAG
 We just ditched RAG completely and went memory only through supermemory.
-40s → 12s average response time
-40–50% fewer tokens
 Armin Daryabegi Founder, Chatarmin
 Moved from memory files
 Tried almost everything — structured memory files, qmd etc. The only thing that works reliably is supermemory.
@@ -110,25 +123,50 @@ Harshil Mathur Founder, Razorpay
 Moved from Mem0
 Mem0 was not great. Glad to have found Supermemory.
 Zaid Mukaddam Founder, Scira
+Supermemory let us scale usage without losing the thread of every conversation. Max Peters Founder, Adapta
+Supermemory's support, when we went viral, was unlike anything we've ever experienced. Nizar Abi Zaher Co-Founder, Keiki Keiki
+40s → 12s average response time
+40–50% fewer tokens
+“Supermemory let us scale usage without losing the thread of every conversation.”
+“Supermemory's support, when we went viral, was unlike anything we've ever experienced.”
+“We just ditched RAG completely and went memory only through supermemory.”
+“Tried almost everything — structured memory files, qmd etc. The only thing that works reliably is supermemory.”
+“Mem0 was not great. Glad to have found Supermemory.”
+Nizar Abi Zaher Co-Founder, Keiki
+Chatarmin
+Max Peters, Founder, Adapta
+companies use Adapta every day
+100,000+
+Moved from
+Mem0
+Nizar Abi Zaher, Co-Founder, Keiki
+recall, as promised
+<200ms
+Orchid users
+25,000+
+memories created
+2.5M
+RAG
+average response time
+40s → 12s
+fewer tokens
+40–50%
+memory files
+Supermemory let us scale usage without losing the thread of every conversation. 100,000+ companies use Adapta every day Max Peters Founder, Adapta
+Supermemory's support, when we went viral, was unlike anything we've ever experienced. <200ms recall, as promised 25,000+ Orchid users 2.5M memories created Nizar Abi Zaher Co-Founder, Keiki Keiki
 Runs in your data center, your VPC, or on your laptop. Even air-gapped.
-We build all the critical infrastructure ourselves. Which means we can deploy it wherever your data lives.
-001 In your data center Plan an on-prem rollout
-002 In your VPC Scope a VPC deployment
-003 On your laptop Start locally
-supermemory is SOC 2 certified, HIPAA compliant and GDPR aligned. We will sign your contracts and DPA, and deploy air-gapped where the data cannot leave at all.
+We build every critical piece ourselves, so supermemory deploys wherever your data lives.
+In your data center Plan an on-prem rollout
+In your VPC Scope a VPC deployment
+On your laptop Start locally
+Supermemory is SOC 2 certified, HIPAA compliant and GDPR aligned. We will sign your contracts and DPA, and deploy air-gapped where the data cannot leave at all.
 Trust center Self-hosting in the docs
 Writing
 Engineering notes, reports and launches from the team. We’re a small team in San Francisco. See open roles .
+See all writing
 December 8, 2026 Don’t Judge a Benchmark by its Cover: We Found 51 Defects in BEAM
 December 6, 2026 We built a memory plugin for Antigravity (sharp recall, light on tokens)
 November 25, 2026 We cracked open ChatGPT's memory and built a plugin that makes it insane
-See all writing
-Intelligence without memory is just randomness.
-supermemory gives your agent long-term memory of every user. Paste one prompt into your coding agent and it wires memory into your project.
-Start building Talk to sales
-Open in
-Grok
-Free to start, with $5 of credits every month. Pricing · Quickstart
 YOUR PRIVACY
 Keep it essential, or choose what you’re comfortable sharing. The site works either way.
 Essential

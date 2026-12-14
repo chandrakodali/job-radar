@@ -17,7 +17,3 @@ Bias for Action
 You'd rather ship something real and iterate than polish a plan. Done teaches you more than discussed.
 Self-Driven
 You don't need someone watching to do great work. Most of our team is remote. You manage your own time and own your outcomes.
-See it running in your environment.
-We'll help you get Robusta installed on your cluster and walk through a live incident.
-Try now
-Prefer to tell us about your setup first?

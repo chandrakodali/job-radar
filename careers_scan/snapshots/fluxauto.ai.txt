@@ -32,12 +32,9 @@ The best insights come from being in the warehouse, not in a meeting room. We ta
 Raise the bar
 We hold the work to a high standard because our machines operate in real environments around real people. Good enough isn't good enough. If something can be more reliable, safer, or faster - we make it so.
 Open positions
-14 roles open now
+12 roles open now
 We hire for skill, drive, and fit — not pedigree. Pick a role to read the full description, then apply right here.
 AI & Robotics
-AI Research Engineer
-Develop new algorithms and methods for training general-purpose robot foundation models.
-Bengaluru, India Full-time
 Deep Learning & Perception Engineer
 Build deep learning perception for robotics: object detection, tracking and segmentation on image and point cloud data.
 Bengaluru, India Full-time Exp: 2 years
@@ -49,6 +46,7 @@ Develop and validate control algorithms for autonomy levels 3 and 4, from archit
 Bengaluru, India Full-time Exp: 4+ years
 Mapping & Localization Engineer
 Build the maps and localization that let our retrofitted industrial vehicles know exactly where they are, in warehouses and yards.
+Bengaluru, India Full-time
 Simulation Engineer
 Build the simulation environments that let us test and validate autonomy before it reaches a real vehicle.
 Hardware & Embedded
@@ -59,9 +57,6 @@ PCB Assembly & Electronics Technician
 Hands-on PCB assembly, BGA rework, harness and crimping, and basic hardware troubleshooting for prototype and product development.
 Mechanical Engineer
 Design and build the mechanical systems that retrofit autonomy kits onto industrial vehicles, from concept to field deployment.
-Software
-Full-Stack Engineer – Fleet Dashboard
-Build the fleet dashboard that lets customers monitor, manage and get insight from their autonomous vehicles.
 Field Operations
 Robotics Deployment & Validation Engineer – Field Operations
 Validate and verify robotic systems with the Embedded Hardware and Product Design teams, from test design to on-site deployment.
@@ -74,9 +69,6 @@ Plan, coordinate and track projects across teams, and help them work in Scrum.
 Human Resource Executive
 Support talent acquisition and talent management, from sourcing and onboarding to engagement and HR policy.
 Bengaluru, India Full-time Exp: 1 year
-Don't see your role? Choose “General / Other” in the form below, or email careers@fluxauto.ai .
+Don't see your role? Email careers@fluxauto.ai and our team will get back to you.
 Application received
 Thanks for applying. Someone from our team will review your application and get back to you within 5 business days.
-Apply now
-Join Us in our Mission
-Prefer to reach out directly? Email us at careers@fluxauto.ai
