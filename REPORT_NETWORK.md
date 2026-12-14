@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Mon Dec 14, 12:55 PM CST from 16,149 company job boards and other sources.
+**45 jobs**, newest first. Updated Mon Dec 14, 1:13 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 908 matching jobs that job sites and feeds listed this week, 477 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (3)](#monday-dec-7-3)
 
@@ -95,7 +93,7 @@ Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 5:57 PM | [COMPUTER AND NETWORK TECHNICIAN (IT II)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4364753) | Hocking Valley Community Hosp… | Logan, OH, United States | 70 | 2+ yrs exp |
 | 2:27 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7179) | Black Box | RICHARDSON, TX, United States | 85 | entry-level title; 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (95)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
@@ -193,8 +191,6 @@ Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 8:00 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7184) | Black Box | LOS ANGELES, CA, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 7:34 PM | [Senior IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706532) | Trak Tecom Corporation | Tampa, FL, United States | 30 | rules: 7+ yrs exp; senior title; network work in the text; needs: sec… |
 | 3:20 PM | [Network Security Engineer](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12100) | Ebfr Fa Us2 Oraclecloud Com | Houston, TX, United States | 40 | rules: 5+ yrs exp; needs: Must be a U.S Citizen |
-| 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 
 </details>
