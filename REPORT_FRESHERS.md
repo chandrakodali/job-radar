@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**307 jobs**, newest first. Updated Mon Dec 14, 5:30 PM CST from 16,149 company job boards and other sources.
+**306 jobs**, newest first. Updated Mon Dec 14, 5:48 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-216 repeat listings (same company and title in another place or on another source) are merged into one row.
+206 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,460 matching jobs that job sites and feeds listed this week, 1,284 (37%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 14 (49)](#monday-dec-14-49) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (10)](#monday-dec-7-10)
+Jump to: [Mon 14 (49)](#monday-dec-14-49) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (72)](#wednesday-dec-9-72) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (9)](#monday-dec-7-9)
 
 ## Monday, Dec 14 (49)
 
@@ -227,7 +225,7 @@ Jump to: [Mon 14 (49)](#monday-dec-14-49) · [Sun 13 (12)](#sunday-dec-13-12) ·
 | 3:35 PM | [Quality Assurance Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27823) | Conduent | Erlanger, KY, United States (onsite) | 80 | entry-level title |
 | 3:34 PM | [IT Support Technician (Healthcare)](https://abacustechnology.com/about/careers/current-vacancies/?gh_jid=8230029003) | Abacus | Columbus, Ohio, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 3:27 PM | [Coder I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721654) | CIBOLA GENERAL HOSPITAL CORPO… | Grants, NM, United States | 85 | entry-level title; 1+ yrs exp |
-| 3:19 PM | [Seasonal Customer Support Associate, Part Time - Fashion Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/95459) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States +33 more | 75 | entry-level title; repost |
+| 3:19 PM | [Seasonal Customer Support Associate, Part Time - Fashion Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/95459) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States +32 more | 75 | entry-level title; repost |
 | 3:17 PM | [Associate Consultant](https://jobs.lever.co/beghouconsulting/3aba057a-436b-470e-8591-10603ba94503) | Beghou Consulting | Emeryville +1 more (hybrid) | 75 | entry-level title; staffing/consulting firm: verify it's real |
 | 2:56 PM | [Application Engineer I - Chillers](https://job-boards.greenhouse.io/lgelectronics/jobs/5505893008) | LG Electronics | Alpharetta, GA | 75 | entry-level title |
 | 2:41 PM | [Associate Software Engineer - AWS Platform](https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009) | Ncinoinc | US - North Carolina - HQ | 75 | entry-level title |
@@ -342,7 +340,7 @@ Jump to: [Mon 14 (49)](#monday-dec-14-49) · [Sun 13 (12)](#sunday-dec-13-12) ·
 | 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (10)
+## Monday, Dec 7 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -355,7 +353,6 @@ Jump to: [Mon 14 (49)](#monday-dec-14-49) · [Sun 13 (12)](#sunday-dec-13-12) ·
 | 8:24 PM | [ISG Software Engineer 1](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297772) | Dell Technologies | Hopkinton, MA, United States (onsite) | 80 | entry-level title |
 | 8:06 PM | [IT Helpdesk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4716001) | COGENT BANK | Lake Mary, FL, United States | 75 | 1+ yrs exp |
 | 5:57 PM | [Game Developer](https://jobs.ashbyhq.com/machinacognita/731cc93c-855f-4063-8aaa-ac25d3a0d12d) | Machina Cognita Technologies | Carlsbad (onsite) | 80 | 1+ yrs exp |
-| 5:44 PM | [Associate Software Engineer](https://job-boards.greenhouse.io/dhigroupinc/jobs/8227807003) | Dhigroupinc | Denver, CO; Des Moines, IA; Field | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1518)
 
