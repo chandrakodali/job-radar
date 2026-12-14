@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**330 jobs**, newest first. Updated Sun Dec 13, 11:42 PM CST from 16,194 company job boards and other sources.
+**329 jobs**, newest first. Updated Mon Dec 14, 12:24 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-258 repeat listings (same company and title in another place or on another source) are merged into one row.
+257 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (76)](#monday-dec-7-76)
+Coverage check: of 3,098 matching jobs that job sites and feeds listed this week, 1,084 (34%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (75)](#monday-dec-7-75)
 
 ## Sunday, Dec 13 (8)
 
@@ -289,10 +291,10 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 3:26 AM | [Administrative Support Team Associate, Easton - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830357) | Macy's | Columbus, OH, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Quality Assurance Analyst I](https://jobs.dayforcehcm.com/en-US/texasfarm/CANDIDATEPORTAL/jobs/1599) | Texas Farm Bureau Casualty In… | Waco, TX, US | 75 | entry-level title |
 | 12:24 AM | [Software Engineer I - AV Labs - Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305890) | Uber | Sunnyvale, CA, United States | 75 | entry-level title |
-| 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US +1 more | 75 | 1+ yrs exp |
+| 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (76)
+## Monday, Dec 7 (75)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -371,7 +373,6 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 8:55 AM | [Associate Consultant, Air](https://jobs.smartrecruiters.com/Ramboll3/744000165773170-associate-consultant-air) | Ramboll | Dublin, Ohio, , United States | 85 | entry-level title; 0-2 yrs exp |
 | 7:47 AM | [Junior Software Developer](https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer) | Interco | St. Louis, MO, United States | 70 | entry-level title; no future H-1B sponsorship |
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693990) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
-| 12:00 AM | [Automation Technician](https://jobs.dayforcehcm.com/en-US/pregis/CANDIDATEPORTAL/jobs/36454) | Pregis | Elgin, IL, US | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1519)
 
@@ -385,6 +386,7 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | date only | [Expert GIS Database Administrator](https://geoowl.applytojob.com/apply/Uw8gfeje3X/Expert-GIS-Database-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Expert GIS Integrations Engineer](https://geoowl.applytojob.com/apply/Rk3VIhoIiK/Expert-GIS-Integrations-Engineer) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| 12:25 AM | [Applied AI Engineer](https://jobs.lever.co/jobgether/357ac218-484a-4589-9add-3b145b39f136) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:24 PM | [Associate OT Security Analyst (US)](https://job-boards.greenhouse.io/dragos/jobs/5502454008) | Dragos | United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Electroneurodiagnostic-EEG-Technology Specialist](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429522) | Eohh Fa Us2 Oraclecloud Com | Houston, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:17 PM | [Data Engineer](https://job-boards.greenhouse.io/bpcs/jobs/8484198) | Blueprint Technologies | Washington, DC Metro Area (DMV) +1 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -778,6 +780,5 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 12:33 PM | [SOX IT Analyst](https://jobs.ashbyhq.com/hims-and-hers/d0cf0b20-bfcd-48a4-8138-4053f91820a4) | Hims And Hers | US - Remote (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:31 PM | [System Integration Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278433) | Vertiv | Westerville, OH, United States; United … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:16 PM | [Smart Factory Data Engineer](https://ralliant.eightfold.ai/careers/job/1133917383011) | Tektronix | Fairport, NY, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:16 PM | [Smart Factory Data Engineer](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11533) | Ralliant | Fairport, NY, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
