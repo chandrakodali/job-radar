@@ -1,19 +1,24 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**46 jobs**, newest first. Updated Mon Dec 14, 3:12 PM CST from 16,194 company job boards and other sources.
+**49 jobs**, newest first. Updated Mon Dec 14, 3:54 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (2)](#monday-dec-7-2)
+Coverage check: of 924 matching jobs that job sites and feeds listed this week, 486 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 14 (4)
+Jump to: [Mon 14 (7)](#monday-dec-14-7) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (2)](#monday-dec-7-2)
+
+## Monday, Dec 14 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:48 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732525) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
 | 4:24 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731381) | Knight Federal Solutions Inc | Virginia Beach, VA, United States | 60 | 4+ yrs exp |
+| 3:38 PM | [Network Engineer 2 (Commerce IT)](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33812) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 50 | 3+ yrs exp |
+| 3:37 PM | [Network Engineer](https://jobs.ashbyhq.com/ReflexRobotics/a339dd2b-3fae-4406-aa57-bbf143c91989) | Reflex Robotics | NYC / SF (onsite) | 70 |  |
+| 3:07 PM | [Network Administrator](https://jobs.smartrecruiters.com/PublicStorage/744000167035810-network-administrator) | PublicStorage | Frisco, TX, United States | 55 | 3+ yrs exp; no future H-1B sponsorship |
 | 1:22 PM | [Network Engineer, Vanderbilt University San Francisco (VUSF)](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009253) | Vanderbilt University | San Francisco, CA, United States (onsite) | 70 | 3+ yrs exp; likely H-1B cap-exempt (verify) |
 | 10:37 AM | [Senior Cloud Network Engineer](https://jobs.workable.com/view/x16ueM6mTZjuzuePZfsejz/senior-cloud-network-engineer-in-bulverde-at-futurex) | Futurex | Bulverde, Texas (onsite) | 60 | senior title, years not stated |
 
@@ -94,16 +99,18 @@ Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 85 | entry-level title; 2+ yrs exp |
 | 5:57 PM | [COMPUTER AND NETWORK TECHNICIAN (IT II)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4364753) | Hocking Valley Community Hosp… | Logan, OH, United States | 70 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:38 PM | [Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201852341590_1&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Colorado Springs, CO | 75 | rules: 2+ yrs exp; needs: Secret clearance |
+| 3:49 PM | [Senior Network Security Engineer](https://jobs.ashbyhq.com/onebrief/e615e258-e64d-4021-a3e2-6a802bad3607) | Onebrief | United States / Remote (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 2:20 PM | [Physical Security Systems Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351574) | Oracle | Nashville, TN, United States; United St… | 25 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 12:54 PM | [Enterprise Network Engineer](https://jobs.ashbyhq.com/Elveo/4958bbc0-f849-4700-8fc0-df66de17c4d0) | Elveo | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: ITAR |
 | 11:51 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/sphinxdefense/jobs/5510275008) | Sphinxdefense | Remote +1 more (remote) | 42 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
+| date only | [Senior Systems Engineer](https://careers.belden.com/job/Senior-Systems-Engineer/1458536300/) | Belden | US | 30 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 10:41 AM | [Carrier Systems Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25352) | Fortinet | Atlanta, GA, United States (remote) | 27 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 | 10:12 AM | [Senior Network Engineer - Peering & Interconnection](https://jobs.ashbyhq.com/Vultr/2b4409db-22f7-4e13-955f-461681f50018) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:42 AM | [Senior Network Infrastructure Engineer](https://jobs.lever.co/jobgether/6556fec5-974d-4ab4-83bb-395ff1ffeece) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
