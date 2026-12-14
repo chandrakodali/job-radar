@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**8 jobs**, newest first. Updated Mon Dec 14, 1:19 PM CST from 16,194 company job boards and other sources.
+**8 jobs**, newest first. Updated Mon Dec 14, 3:00 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,904 matching jobs that job sites and feeds listed this week, 974 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2)
 
@@ -39,7 +41,7 @@ Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Th
 | 5:46 PM | [SCADA Engineer](https://jobs.workable.com/view/gywPRyoDjYCy2qBZymkoNf/remote-scada-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (remote) (remote) | 62 |  |
 | date only | [SCADA Engineer](https://apply.workable.com/terabase-energy/j/BDA9FF153A/) | Terabase | Berkeley, California, United States (remote) | 65 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (11)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (10)
 
 <details><summary>Show</summary>
 
@@ -54,7 +56,6 @@ Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Th
 | 7:59 AM | [Electrical Controls & SCADA Engineer](https://cbhm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2439) | Cbhm Fa Us2 Oraclecloud Com | ORANGEBURG, SC, United States (hybrid) | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:12 AM | [Industrial Security Specialist PROF- Kwajalein Atoll - 3901](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=24e7d80d-26d8-4462-8cde-9f67f19162b6&ccId=2745295041_4470&jobId=9201928189928_2&lang=en_US) | 24E7D80D 26D8 4462 8Cde 9F67F… | Huntsville, AL; Huntsville, AL | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | 5:34 PM | [IT/OT Specialist](https://jobs.gem.com/butcher-power-products/am9icG9zdDrMIpUR13ARh1mMkEVl8GBB) | Butcher Power Products | 410 West Rd, Houston Texas 77038 (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:21 PM | [CDL / Hourly Pay with OT / FREE Benefits (Operations Specialist)](https://job-boards.greenhouse.io/stackav/jobs/5317549007) | StackAV | New Stanton, PA (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; OT network work in the text; asks for 10+ years o… |
 
 </details>
