@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**187 jobs**, newest first. Updated Sun Dec 13, 8:53 PM CST from 15,868 company job boards and other sources.
+**187 jobs**, newest first. Updated Sun Dec 13, 9:07 PM CST from 15,823 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,392 matching jobs that job sites and feeds listed this week, 2,597 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (4)](#sunday-dec-6-4)
 
@@ -246,6 +248,7 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 30 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | 1:12 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c) | Apex | Los Angeles | 45 | rules: 8+ yrs exp; senior title; needs: Must be a US Citizen |
 | 11:00 PM | [Senior Network & Cloud Security Engineer](https://careers-dminc.icims.com/jobs/29497/senior-network-%26-cloud-security-engineer/job) | DMI | Crownsville, MD, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Senior Robot Deployment Engineer, Deployment Service & Support](https://www.amazon.jobs/en/jobs/10627487/senior-robot-deployment-engineer-deployment-service-support) | Amazon.com Services LLC | Wilmington, Massachusetts, USA | 45 | rules: 3+ yrs exp; senior title; adjacent title, little DevOps/cloud … |
@@ -575,7 +578,6 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 11:00 PM | [Senior Systems Administrator](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32547) | Asrcfh | Huntsville, AL, US | 30 | rules: 5+ yrs exp; senior title; needs: Top Secret clearance |
 | 11:00 PM | [Systems Administrator III](https://careers-uwmcareers.icims.com/jobs/16651/systems-administrator-iii/job) | United Wholesale Mortgage | Pontiac, MI, United States | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ad… |
 | 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 33 | rules: 4+ yrs exp; needs: Security Clearance |
-| date only | [Senior AWS Engineer](https://careers.capgemini.com/job/New-York-Senior-AWS-Engineer/1462767533/) | Capgemini | New York, United States | 33 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 12:14 PM | [Sr. Infrastructure Engineer (OpenShift / VMware)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5490140008) | Data Systems Analysts | Fort Gordon, GA | 35 | rules: 7+ yrs exp; senior title; E-Verify; needs: Top Secret clearance |
 | 7:38 AM | [Software Infrastructure Engineer - 1162](https://jobs.eu.lever.co/quantinuum/60f7de4e-4c99-4ba4-902f-003a318160a8) | Quantinuum | US Broomfield, CO (onsite) | 35 | rules: 5+ yrs exp; needs: must be a U.S. Person |
 | 6:52 PM | [Sr IT Identity System Administrator](https://job-boards.greenhouse.io/thetradedesk/jobs/5312390007) | The Trade Desk | New York | 15 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
