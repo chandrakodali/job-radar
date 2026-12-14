@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**85 jobs**, newest first. Updated Mon Dec 14, 8:17 AM CST from 16,149 company job boards.
+**85 jobs**, newest first. Updated Mon Dec 14, 8:34 AM CST from 16,194 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 79 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 6,761 matching jobs that job sites and feeds listed this week, 4,055 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (13)](#monday-dec-7-13)
 
@@ -130,7 +128,7 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sat 12 (2)](#saturday-dec-12-2) · [
 | date only | [Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032445EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 33 | 3+ yrs exp; requires Java |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 45 | 3+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -228,8 +226,6 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sat 12 (2)](#saturday-dec-12-2) · [
 | 10:46 AM | [Senior Software Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26090) | Pearson | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 10:42 AM | [Full Stack Software Developer (Job 1540)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5307059007) | Dlhcorporation | Fort Detrick, Maryland | 30 | rules: 5+ yrs exp; requires Java; needs: Secret Clearance |
 | 8:27 AM | [Java Full Stack Developer with AI](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/687460) | HEXAWARE | United States | 40 | rules: 8+ yrs exp; no future H-1B sponsorship; asks for 8+ years of e… |
-| 8:22 AM | [Software Engineer III](https://jobs.lever.co/agile-defense/0c06216a-c9f8-49c4-928d-6931cbbfd04e) | Agile Defense | Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812517) | JP Morgan Chase | Palo Alto, CA, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Engineer / Back End Java Developer](https://careers-cayuseholdings.icims.com/jobs/5345/cloud-engineer---back-end-java-developer/job) | Cayuse Holdings | Chantilly, VA, United States | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | 7:13 PM | [FULL STACK SOFTWARE DEVELOPER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9205702556348_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 18 | rules: 5+ yrs exp; requires Java; needs: Security Clearance |
 
