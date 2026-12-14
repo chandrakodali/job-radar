@@ -14984,8 +14984,8 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3050,
- "last_digest": "2026-12-13",
+ "found_cursor": 89,
+ "last_digest": "2026-12-14",
  "missed_companies": {},
  "missing_once": {
   "workday:borgwarner|wd5|BorgWarner_Careers:R2026-3885": "2026-11-28",
@@ -99017,7 +99017,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 33,
+ "term_cursor": 43,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
