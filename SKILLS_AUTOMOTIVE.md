@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **1999 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2000 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -13,7 +13,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Python | 773 jobs (39%) | 478 (24%) |
 | C | 662 jobs (33%) | 444 (22%) |
 | Controls/algorithms | 653 jobs (33%) | 314 (16%) |
-| CAN/CAN FD | 557 jobs (28%) | 293 (15%) |
+| CAN/CAN FD | 558 jobs (28%) | 293 (15%) |
 | Functional safety | 514 jobs (26%) | 219 (11%) |
 | Requirements engineering | 453 jobs (23%) | 149 (7%) |
 | MATLAB | 442 jobs (22%) | 246 (12%) |
@@ -40,17 +40,17 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| HIL testing | 507 jobs (25%) | 175 (9%) |
+| HIL testing | 508 jobs (25%) | 175 (9%) |
 | Hardware design (FPGA/PCB/analog) | 422 jobs (21%) | 237 (12%) |
-| Debugging hardware (Lauterbach/JTAG/scope) | 378 jobs (19%) | 230 (12%) |
+| Debugging hardware (Lauterbach/JTAG/scope) | 379 jobs (19%) | 230 (12%) |
 | RTOS | 375 jobs (19%) | 239 (12%) |
-| Test automation scripting | 330 jobs (17%) | 131 (7%) |
+| Test automation scripting | 330 jobs (16%) | 131 (7%) |
 | Microcontrollers | 328 jobs (16%) | 177 (9%) |
 | Device drivers/BSP | 313 jobs (16%) | 195 (10%) |
 | Vehicle/bench testing | 300 jobs (15%) | 85 (4%) |
 | Multicore/concurrency | 229 jobs (11%) | 114 (6%) |
 | Perception/computer vision | 229 jobs (11%) | 94 (5%) |
-| Vector CANoe/CANalyzer | 227 jobs (11%) | 121 (6%) |
+| Vector CANoe/CANalyzer | 228 jobs (11%) | 121 (6%) |
 | Powertrain/engine/transmission | 225 jobs (11%) | 109 (5%) |
 | Embedded Linux/kernel | 225 jobs (11%) | 145 (7%) |
 | Cybersecurity (ISO 21434) | 207 jobs (10%) | 75 (4%) |
