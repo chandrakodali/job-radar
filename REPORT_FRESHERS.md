@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**325 jobs**, newest first. Updated Sun Dec 13, 5:42 PM CST from 15,868 company job boards and other sources.
+**325 jobs**, newest first. Updated Sun Dec 13, 6:23 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 256 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,994 matching jobs that job sites and feeds listed this week, 1,044 (34%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (53)](#friday-dec-11-53) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (5)](#sunday-dec-6-5)
 
@@ -373,12 +375,13 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 11:00 PM | [Shipping - Quality Assurance Clerk I](https://jobs.dayforcehcm.com/en-US/gildan/CANDIDATEPORTAL/jobs/960) | Gildan | Rural Hall, NC, US | 75 | entry-level title |
 | 11:00 PM | [Surgical Coder - PHYS](https://careers-piedmont.icims.com/jobs/35388/surgical-coder---phys/job) | Piedmont Healthcare Inc. | Atlanta, GA, United States (remote) | 72 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1487)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1489)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [IT Functional Analyst - Laboratory Operations & Digital Solutions](https://appliedmaterials.eightfold.ai/careers/job/790320006071) | Appliedmaterials | Santa Clara, CA, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 PM | [Security Operations Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813713) | JP Morgan Chase | Seattle, WA, United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Developer - Information Technology](https://careers.united.com/us/en/job/UAIUADUSWHQ00027101EXTERNALENUS) | United Airlines | Chicago, Illinois, United States of Ame… | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: ITAR |
 | date only | [Data Scientist](https://globalfoundries.eightfold.ai/careers/job/563980771232649) | Globalfoundries | SG (onsite) | 60 | rules: 4+ yrs exp; location unclear; asks for 4+ years of experience |
@@ -390,6 +393,9 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | date only | [Embedded NPU Software Engineer](https://qualcomm.eightfold.ai/careers/job/446721046163) | Qualcomm | San Diego, CA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:50 AM | [Azure DevOps  AI Infrastructure Engineer](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002) | Axogen | Tampa, Florida, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:51 AM | [Cyber IAM Analyst](https://amdocs.eightfold.ai/careers/job/563431015418534) | Amdocs | Ra'anana, Center District, IL (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:00 PM | [Salesforce Application Developer](https://careers-steampunk.icims.com/jobs/10135/salesforce-application-developer/job) | Steampunk | McLean, VA, United States | 65 | rules: 4+ yrs exp; E-Verify; needs: security clearance |
+| 11:00 PM | [Test Engineer](https://careers-steampunk.icims.com/jobs/10168/test-engineer/job) | Steampunk | McLean, VA, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Security Clearance |
+| 11:00 PM | [Salesforce Functional Analyst](https://careers-steampunk.icims.com/jobs/10137/salesforce-functional-analyst/job) | Steampunk | McLean, VA, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | 7:21 PM | [Legal Support Specialist](https://jobs.smartrecruiters.com/Dominos/744000166809218-legal-support-specialist) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:26 AM | [Founding Backend Engineer](https://jobs.ashbyhq.com/Clera/276e2cd0-c637-4cb4-b217-2cd6b50c80ec) | Clera | New York City (onsite) | 50 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 11:19 AM | [Core Systems Engineer](https://jobs.ashbyhq.com/Clera/14493c48-cfb5-400b-aa89-5e8a4c04b0fa) | Clera | remote | 40 | rules: 8+ yrs exp; location unclear; asks for 8+ years of experience |
@@ -481,6 +487,7 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 1:50 PM | [IT Administrator - Springdale JCC](https://jobs.smartrecruiters.com/Equus/744000166730929-it-administrator-springdale-jcc) | Equus | Troutdale, OR, United States +3 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:50 PM | [Aircraft Exterior Lighting Systems Verification Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5324818007) | ALTEN Technology | Burlington, Vermont | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:47 PM | [QA Engineer (Software)](https://jobs.ashbyhq.com/vastai/ba5b5e92-730c-46ae-819d-df3cb4a140f9) | Vastai | Los Angeles (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 1:43 PM | [Founding Engineer – Computer Vision & Edge AI](https://job-boards.greenhouse.io/iterrasolutions/jobs/4535735009) | Iterrasolutions | Hatillo, Puerto Rico | 38 | rules: 6+ yrs exp; needs: security clearance |
 | 1:36 PM | [Associate Data Engineer - Obsidian](https://jobs.lever.co/protective/ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10) | Protective Life | New York Metropolitan Area (remote) | 52 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 1:35 PM | [Backend Product Engineer](https://jobs.ashbyhq.com/monaco/b488ba86-8011-4356-9a55-c3cdfec88175) | Monaco | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:32 PM | [IT Support Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae2c5346-2747-44d6-b968-58babd10cbb2&ccId=9201377195499_2&jobId=9201508989120_1&lang=en_US) | Ae2C5346 2747 44D6 B968 58Bab… | Lancaster, PA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -774,10 +781,5 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 11:36 AM | [Solutions Engineer (MS Power Platform)](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166504884-solutions-engineer-ms-power-platform-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:35 AM | [Software Engineer, AI Orchestration (OSS) - Bay Area](https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58) | Astronomer | Bay Area (hybrid) | 90 | rules: 2+ yrs exp; priority company; asks for 2+ years of experience |
 | 11:28 AM | [Order Support Administrator](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9262) | Cbha Fa Us2 Oraclecloud Com | Duluth, GA, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:27 AM | [Quality Assurance Officer](https://jobs.smartrecruiters.com/SGS/744000166503509-quality-assurance-officer) | Société Générale de Surveilla… | Anchorage, AK, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 11:23 AM | [Solution-Level Interface System Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4725610) | 506C87Cf D007 4858 Bd83 E63A8… | USA | 60 | rules: 3+ yrs exp; needs: security      clearance |
-| 11:23 AM | [Gen AI Developer Specialist](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/707267) | HEXAWARE | United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 11:21 AM | [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/3d601e4e-41f3-4d2c-b9cb-bd0306bc1a4b) | Clera | San Francisco (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
-| 11:20 AM | [Software Systems Engineer](https://job-boards.greenhouse.io/darkwolfsolutions/jobs/8231716003) | Dark Wolf Solutions | Hampton, VA | 45 | rules: 6+ yrs exp; needs: security clearance |
 
 </details>
