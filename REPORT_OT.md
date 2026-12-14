@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**6 jobs**, newest first. Updated Sun Dec 13, 8:46 PM CST from 15,868 company job boards and other sources.
+**6 jobs**, newest first. Updated Sun Dec 13, 10:30 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,733 matching jobs that job sites and feeds listed this week, 864 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (2)](#tuesday-dec-8-2) · [Mon 7 (1)](#monday-dec-7-1)
 
@@ -32,7 +34,7 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 |---|---|---|---|---:|---|
 | 11:57 AM | [Electrical Studies, SCADA & Protection Electrical Engineer - Intermed…](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100719) | WSP | Phoenix, AZ, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (11)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (12)
 
 <details><summary>Show</summary>
 
@@ -49,5 +51,6 @@ Jump to: [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · 
 | date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075741606) | Ngc | Iuka, MS, US (onsite) | 80 | rules: 0-2 yrs exp; needs: Secret clearance |
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
 | 7:53 AM | [Sr. Industrial Security Specialist](https://www.esri.com/careers/5317007007?gh_jid=5317007007) | Esri | Vienna, Virginia, United States | 45 | rules: 5+ yrs exp; senior title; needs: Security clearance |
+| 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; OT network work in the text; asks for 10+ years o… |
 
 </details>
