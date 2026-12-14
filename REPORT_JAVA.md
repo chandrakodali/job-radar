@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**85 jobs**, newest first. Updated Sun Dec 13, 10:58 PM CST from 16,149 company job boards.
+**84 jobs**, newest first. Updated Sun Dec 13, 11:20 PM CST from 16,194 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 79 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 6,365 matching jobs that job sites and feeds listed this week, 3,798 (59%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (13)](#monday-dec-7-13) · [Sun 6 (1)](#sunday-dec-6-1)
+Jump to: [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (13)](#monday-dec-7-13)
 
 ## Saturday, Dec 12 (2)
 
@@ -123,12 +121,6 @@ Jump to: [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (17)](#friday-dec-11-17) ·
 | date only | [Sr Software Engineer](https://paypal.eightfold.ai/careers/job/274923559068) | PayPal | San Jose, CA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 | date only | [Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032445EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 33 | 3+ yrs exp; requires Java |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 45 | 3+ yrs exp; senior title; requires Java |
-
-## Sunday, Dec 6 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Associate Software Engineer](https://careers-cotiviti.icims.com/jobs/22412/associate-software-engineer/job) | Cotiviti | Remote, United States | 70 | entry-level title; 1+ yrs exp; requires Java; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
