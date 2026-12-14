@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**188 jobs**, newest first. Updated Sun Dec 13, 10:25 PM CST from 16,194 company job boards and other sources.
+**188 jobs**, newest first. Updated Sun Dec 13, 10:37 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,427 matching jobs that job sites and feeds listed this week, 2,623 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (3)](#sunday-dec-6-3)
 
@@ -241,7 +243,7 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 40 | senior title, years not stated |
 | 11:00 PM | [Application Security Engineer I](https://careers-uwmcareers.icims.com/jobs/16009/application-security-engineer-i/job) | United Wholesale Mortgage | Pontiac, MI, United States | 80 | entry-level title; 2+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (339)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (338)
 
 <details><summary>Show</summary>
 
@@ -573,7 +575,6 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 8:20 AM | [Satellite Systems Operations Engineer](https://jobs.ashbyhq.com/Elveo/1ed69594-4478-46bf-a4b6-6e7de56bbae9) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 8:04 AM | [Jira/Confluence System Administrator](https://jobs.lever.co/agile-defense/2754e493-b283-4bb7-af97-8badc21a15dd) | Agile Defense | Huntsville, AL (onsite) | 50 | rules: 3+ yrs exp; needs: Security Clearance |
 | 6:36 AM | [Senior System Administrator](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3103) | Ehjd Fa Em2 Oraclecloud Com | United States | 13 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 4:13 AM | [Production Engineering Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713878) | Yusa Corporation | Washington Court House, OH, United Stat… | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Application Security Engineer](https://careers-dminc.icims.com/jobs/29328/application-security-engineer/job) | DMI | Remote, United States | 65 | rules: needs: security clearance |
 | 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
