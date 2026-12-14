@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Mon Dec 14, 1:28 PM CST from 16,149 company job boards and other sources.
+**318 jobs**, newest first. Updated Mon Dec 14, 1:45 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-241 repeat listings (same company and title in another place or on another source) are merged into one row.
+236 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,320 matching jobs that job sites and feeds listed this week, 1,191 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 14 (29)](#monday-dec-14-29) · [Sun 13 (10)](#sunday-dec-13-10) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (52)](#friday-dec-11-52) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (38)](#monday-dec-7-38)
+Jump to: [Mon 14 (29)](#monday-dec-14-29) · [Sun 13 (10)](#sunday-dec-13-10) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (52)](#friday-dec-11-52) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (36)](#monday-dec-7-36)
 
 ## Monday, Dec 14 (29)
 
@@ -327,7 +325,7 @@ Jump to: [Mon 14 (29)](#monday-dec-14-29) · [Sun 13 (10)](#sunday-dec-13-10) ·
 | 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (38)
+## Monday, Dec 7 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -367,8 +365,6 @@ Jump to: [Mon 14 (29)](#monday-dec-14-29) · [Sun 13 (10)](#sunday-dec-13-10) ·
 | 2:26 PM | [Full Stack Software Engineer](https://ford.eightfold.ai/careers/job/563568454013148) | Ford | Dearborn, MI, US (onsite) | 80 | 1+ yrs exp |
 | 2:26 PM | [Full Stack Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72609) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 80 | 1+ yrs exp |
 | 1:52 PM | [BIM Modeler / Junior Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017288936-bim-modeler-junior-engineer-korean-bilingual-) | SBTGlobalInc | Taylor, TX, United States | 70 | entry-level title; no future H-1B sponsorship; repost |
-| 1:40 PM | [Junior Software Engineer](https://jobs.ashbyhq.com/machinacognita/d1eb1bee-f888-4af2-8933-e4425ee6556d) | Machina Cognita Technologies | Carlsbad +1 more (onsite) | 90 | entry-level title; 0-2 yrs exp |
-| 1:39 PM | [Software Engineer I - Internal Tooling](https://job-boards.greenhouse.io/getbuilt/jobs/4761399005) | Built Technologies | Nashville, Tennessee, United States (onsite) | 90 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1556)
 
