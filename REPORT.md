@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**188 jobs**, newest first. Updated Sun Dec 13, 10:55 PM CST from 16,194 company job boards and other sources.
+**185 jobs**, newest first. Updated Sun Dec 13, 11:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23) · [Sun 6 (3)](#sunday-dec-6-3)
+Coverage check: of 4,446 matching jobs that job sites and feeds listed this week, 2,631 (59%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23)
 
 ## Monday, Dec 14 (1)
 
@@ -232,14 +234,6 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 8:54 AM | [IT Support & Cloud Operations Specialist (all genders)](https://bitmovin.com/careers/8974155002?gh_jid=8974155002) | Bitmovin | Klagenfurt am Wörthersee | 65 |  |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
 | 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
-
-## Sunday, Dec 6 (3)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [DevOps Application Developer](https://jobs.dayforcehcm.com/en-US/njr/CANDIDATEPORTAL/jobs/8692) | Njr | Wall, NJ, US | 60 | 3+ yrs exp |
-| 11:00 PM | [Senior Network Engineer](https://careers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 40 | senior title, years not stated |
-| 11:00 PM | [Application Security Engineer I](https://careers-uwmcareers.icims.com/jobs/16009/application-security-engineer-i/job) | United Wholesale Mortgage | Pontiac, MI, United States | 80 | entry-level title; 2+ yrs exp; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (338)
 
