@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Mon Dec 14, 12:28 PM CST from 16,149 company job boards and other sources.
+**317 jobs**, newest first. Updated Mon Dec 14, 12:46 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-242 repeat listings (same company and title in another place or on another source) are merged into one row.
+241 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,320 matching jobs that job sites and feeds listed this week, 1,191 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 14 (23)](#monday-dec-14-23) · [Sun 13 (10)](#sunday-dec-13-10) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (52)](#friday-dec-11-52) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (44)](#monday-dec-7-44)
+Jump to: [Mon 14 (23)](#monday-dec-14-23) · [Sun 13 (10)](#sunday-dec-13-10) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (52)](#friday-dec-11-52) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (41)](#monday-dec-7-41)
 
 ## Monday, Dec 14 (23)
 
@@ -196,7 +194,7 @@ Jump to: [Mon 14 (23)](#monday-dec-14-23) · [Sun 13 (10)](#sunday-dec-13-10) ·
 | 6:36 PM | [IT Associate Engineer – Infrastructure Network](https://job-boards.greenhouse.io/lumosfiber/jobs/5507383008) | Lumos | High Point, North Carolina | 85 | entry-level title; 0-2 yrs exp |
 | 5:51 PM (seen) | [Confluent Entry Level Software Engineer 2027 - Bellevue](https://careers.ibm.com/careers/JobDetail?jobId=148101) | IBM | Bellevue, United States (hybrid) | 65 | entry-level title |
 | 5:51 PM (seen) | [Technical Support Product Specialist (Voice)](https://intermedia.pinpointhq.com/en/postings/63fe943f-34bb-4563-b5ad-71f077507b38) | Intermedia | United States (remote) | 67 | 1+ yrs exp; entry level (from the text) |
-| 5:38 PM | [Operational Support Associate](https://jobs.smartrecruiters.com/SIXT/744000166324519-operational-support-associate) | Sixt | Austin, TX, United States +1 more | 75 | entry-level title |
+| 5:38 PM | [Operational Support Associate](https://jobs.smartrecruiters.com/SIXT/744000166324519-operational-support-associate) | Sixt | Austin, TX, United States | 75 | entry-level title |
 | 5:14 PM | [Platform Associate](https://jobs.smartrecruiters.com/PriviaHealth/744000166323139-platform-associate) | PriviaHealth | Remote, USA, United States (remote) | 82 | entry-level title; 1+ yrs exp |
 | 4:57 PM | [Application Analyst Associate (Epic ClinDoc or Inpatient Orders Certi…](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166321959-application-analyst-associate-epic-clindoc-or-inpatient-orders-certified-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 90 | entry-level title; 1+ yrs exp |
 | 4:33 PM | [Cloud Engineer](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166320729-cloud-engineer-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 80 | entry level (from the text) |
@@ -321,7 +319,7 @@ Jump to: [Mon 14 (23)](#monday-dec-14-23) · [Sun 13 (10)](#sunday-dec-13-10) ·
 | 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (44)
+## Monday, Dec 7 (41)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -366,9 +364,6 @@ Jump to: [Mon 14 (23)](#monday-dec-14-23) · [Sun 13 (10)](#sunday-dec-13-10) ·
 | 1:22 PM | [Purchasing Data Associate](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=323dbab0-8c0b-47a9-9a08-10c8d68785a0&ccId=19000101_000001&jobId=9201257146581_50&lang=en_US) | 323Dbab0 8C0B 47A9 9A08 10C8D… | Grand Forks, ND | 75 | entry-level title |
 | 1:09 PM | [R+D Reliability/Test Engineer - Entry level](https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136) | Formlabs | Somerville, MA | 68 | entry-level title |
 | 1:04 PM | [System Support Analyst I - (Windows/Linux/PACS)](https://jobs.smartrecruiters.com/Intelerad/744000165824509-system-support-analyst-i-windows-linux-pacs-) | Intelerad | Remote, UNITED STATES, United States (hybrid) | 80 | entry-level title |
-| 12:41 PM | [Test Technician (Swing Shift)](https://jobs.gem.com/the-boring-company/am9icG9zdDpzVF_UPHvz0zTTPccelfSJ) | The Boring Company | Bastrop, TX (onsite) | 80 | 1+ yrs exp |
-| 12:41 PM | [Applications and Systems Engineer 1 - PDX SMOKE TEST](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015180) | Emerson Electric | St. Louis, MO, United States (hybrid) | 80 | entry-level title |
-| 12:33 PM | [Entry Level Business Application Specialist](https://jobs.smartrecruiters.com/Eurofins/744000165819082-entry-level-business-application-specialist) | Eurofins | Lancaster, PA, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1533)
 
