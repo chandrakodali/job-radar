@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**313 jobs**, newest first. Updated Mon Dec 14, 3:28 PM CST from 16,149 company job boards and other sources.
+**311 jobs**, newest first. Updated Mon Dec 14, 3:46 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 215 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,398 matching jobs that job sites and feeds listed this week, 1,241 (36%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (13)](#sunday-dec-13-13) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (51)](#friday-dec-11-51) · [Thu 10 (49)](#thursday-dec-10-49) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (23)](#monday-dec-7-23)
+Jump to: [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (13)](#sunday-dec-13-13) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (51)](#friday-dec-11-51) · [Thu 10 (49)](#thursday-dec-10-49) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (21)](#monday-dec-7-21)
 
 ## Monday, Dec 14 (36)
 
@@ -335,7 +333,7 @@ Jump to: [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (13)](#sunday-dec-13-13) ·
 | 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (23)
+## Monday, Dec 7 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -360,8 +358,6 @@ Jump to: [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (13)](#sunday-dec-13-13) ·
 | 4:28 PM | [Enrollment Support Specialist](https://jobs.smartrecruiters.com/SOSi1/3743990017295456-enrollment-support-specialist) | SOSi | Multiple Locations, Nationwide, United … | 75 | 1+ yrs exp; repost |
 | 4:20 PM | [Junior System Administrator](https://jobs.gem.com/hopaero-com/am9icG9zdDoVa9MQF-gIvwuRtWEdxlmh) | Hopaero Com | HQ (onsite) | 90 | entry-level title; 1+ yrs exp |
 | 4:16 PM | [Part-Time IT Support Specialist](https://job-boards.greenhouse.io/axios/jobs/8458918) | Axios | Arlington, VA (remote) | 72 | entry level (from the text) |
-| 3:34 PM | [Software Engineer, Hyperscale CI and Testfleet Support](https://job-boards.greenhouse.io/purestorage/jobs/8442717) | Pure Storage | Santa Clara, California | 75 | entry level (from the text) |
-| 3:33 PM | [Jr. Security Admin (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017292686-jr-security-admin-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 75 | entry-level title; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1522)
 
