@@ -1,18 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**185 jobs**, newest first. Updated Mon Dec 14, 6:24 AM CST from 16,194 company job boards and other sources.
+**186 jobs**, newest first. Updated Mon Dec 14, 6:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
+85 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (23)](#monday-dec-7-23)
+Coverage check: of 4,552 matching jobs that job sites and feeds listed this week, 2,702 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 14 (1)
+Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (47)](#wednesday-dec-9-47) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (22)](#monday-dec-7-22)
+
+## Monday, Dec 14 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Software Engineer - Infrastructure](https://apply.workable.com/estimateone/j/D2AEAA0377/) | Estimateone | Richmond, Victoria, Australia | 55 | senior title, years not stated |
+| date only | [Senior DevOps Engineer](https://autodesk.eightfold.ai/careers/job/1443154319516) | Autodesk | NH,US; NH,US; MA,US; NY,US (remote) | 52 | senior title, years not stated |
+| 6:35 AM | [Software Engineer, Infrastructure (SF)](https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a) | General Medicine | San Francisco +1 more (hybrid) | 65 | 3+ yrs exp |
 
 ## Sunday, Dec 13 (1)
 
@@ -205,7 +209,7 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 6:45 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Bet3651/744000165971865-infrastructure-engineer) | bet365 | Denver, Colorado, United States (hybrid) | 70 |  |
 | 5:08 AM | [Application Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301016-application-security-engineer) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 
-## Monday, Dec 7 (23)
+## Monday, Dec 7 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -231,7 +235,6 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 10:28 AM | [Software Engineer, Infrastructure Security](https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d) | Notion | San Francisco, California; New York, Ne… (hybrid) | 70 |  |
 | 8:54 AM | [IT Support & Cloud Operations Specialist (all genders)](https://bitmovin.com/careers/8974155002?gh_jid=8974155002) | Bitmovin | Klagenfurt am Wörthersee | 65 |  |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 60 | 3+ yrs exp; senior title |
-| 6:35 AM | [Site Reliability Engineer (Remote - US, Eastern Time)](https://partnerize.com/company/jobs/?gh_jid=8226561003) | Partnerize | Remote - Philadelphia, PA (remote) | 62 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (341)
 
