@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**184 jobs**, newest first. Updated Mon Dec 14, 8:37 AM CST from 16,149 company job boards and other sources.
+**184 jobs**, newest first. Updated Mon Dec 14, 8:54 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 85 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,593 matching jobs that job sites and feeds listed this week, 2,730 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (39)](#friday-dec-11-39) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (21)](#monday-dec-7-21)
 
@@ -234,7 +232,7 @@ Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 10:28 AM | [Software Engineer, Infrastructure Security](https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d) | Notion | San Francisco, California; New York, Ne… (hybrid) | 70 |  |
 | 8:54 AM | [IT Support & Cloud Operations Specialist (all genders)](https://bitmovin.com/careers/8974155002?gh_jid=8974155002) | Bitmovin | Klagenfurt am Wörthersee | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (345)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (344)
 
 <details><summary>Show</summary>
 
@@ -572,7 +570,6 @@ Jump to: [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 9:49 AM | [Sr Systems Administrator](https://job-boards.greenhouse.io/eleviassociates/jobs/8226846003) | Eleviassociates | Annapolis Junction, MD | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | 9:40 AM | [Integration Build Engineer](https://boards.greenhouse.io/vast/jobs/4731819006?gh_jid=4731819006) | VAST | Long Beach, California, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 9:33 AM | [Hardware Infrastructure Engineer III](https://job-boards.greenhouse.io/clear/jobs/8337153) | CLEAR | New York, NY, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 8:20 AM | [Satellite Systems Operations Engineer](https://jobs.ashbyhq.com/Elveo/1ed69594-4478-46bf-a4b6-6e7de56bbae9) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 6:36 AM | [Senior System Administrator](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3103) | Ehjd Fa Em2 Oraclecloud Com | United States | 13 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
