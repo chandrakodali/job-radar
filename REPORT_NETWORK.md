@@ -1,18 +1,22 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Mon Dec 14, 1:13 PM CST from 16,194 company job boards and other sources.
+**47 jobs**, newest first. Updated Mon Dec 14, 1:56 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-15 repeat listings (same company and title in another place or on another source) are merged into one row.
+16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (3)](#monday-dec-7-3)
+Coverage check: of 908 matching jobs that job sites and feeds listed this week, 477 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 14 (2)
+Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (3)](#monday-dec-7-3)
+
+## Monday, Dec 14 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:48 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732525) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
 | 4:24 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731381) | Knight Federal Solutions Inc | Virginia Beach, VA, United States | 60 | 4+ yrs exp |
+| 1:22 PM | [Network Engineer, Vanderbilt University San Francisco (VUSF)](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009253) | Vanderbilt University | San Francisco, CA, United States (onsite) | 70 | 3+ yrs exp; likely H-1B cap-exempt (verify) |
 | 10:37 AM | [Senior Cloud Network Engineer](https://jobs.workable.com/view/x16ueM6mTZjuzuePZfsejz/senior-cloud-network-engineer-in-bulverde-at-futurex) | Futurex | Bulverde, Texas (onsite) | 60 | senior title, years not stated |
 
 ## Sunday, Dec 13 (1)
@@ -93,7 +97,7 @@ Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 5:57 PM | [COMPUTER AND NETWORK TECHNICIAN (IT II)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4364753) | Hocking Valley Community Hosp… | Logan, OH, United States | 70 | 2+ yrs exp |
 | 2:27 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7179) | Black Box | RICHARDSON, TX, United States | 85 | entry-level title; 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -107,6 +111,7 @@ Jump to: [Mon 14 (2)](#monday-dec-14-2) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 5:42 AM | [Senior Network Infrastructure Engineer](https://jobs.lever.co/jobgether/6556fec5-974d-4ab4-83bb-395ff1ffeece) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 1:08 AM | [Systems Engineer](https://jobs.lever.co/jobgether/f1103d24-8bee-43f4-b305-4fe79d89e752) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 1:04 AM | [Physical Security Systems Administrator](https://jobs.lever.co/jobgether/2a0c26d8-506a-4a21-937e-bad984f57c88) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
+| 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; network work in the text; needs: Security Clearance |
 | 11:00 PM | [Telecommunications Engineer Senior](https://careers-allnativegroup.icims.com/jobs/11135/telecommunications-engineer-senior/job) | All Native Group | Washington, DC, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 1:12 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c) | Apex | Los Angeles | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Mus… |
 | 11:00 PM | [Senior Network & Cloud Security Engineer](https://careers-dminc.icims.com/jobs/29497/senior-network-%26-cloud-security-engineer/job) | DMI | Crownsville, MD, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
