@@ -1,12 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**45 jobs**, newest first. Updated Mon Dec 14, 8:19 AM CST from 16,194 company job boards and other sources.
+**46 jobs**, newest first. Updated Mon Dec 14, 8:40 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6)
+Coverage check: of 874 matching jobs that job sites and feeds listed this week, 455 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (6)](#monday-dec-7-6)
+
+## Sunday, Dec 13 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 11:00 PM | [Cisco Network Engineer](https://careers-alliedconsultants.icims.com/jobs/9348/cisco-network-engineer/job) | Allied Consultants, Inc. | Austin, TX, United States | 60 | staffing/consulting firm: verify it's real |
 
 ## Saturday, Dec 12 (1)
 
@@ -83,7 +91,7 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [
 | date only | [Senior Load Balancer Engineer - ETS](https://morganstanley.eightfold.ai/careers/job/549798615561) | Morganstanley | HK (onsite) | 55 | senior title, years not stated; location unclear |
 | date only | [Network Specialist- Logistics Operations III](https://appliedmaterials.eightfold.ai/careers/job/790319900406) | Appliedmaterials | Austin, TX, US (onsite) | 73 | 2+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
@@ -176,7 +184,6 @@ Jump to: [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [
 | 7:34 PM | [Senior IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706532) | Trak Tecom Corporation | Tampa, FL, United States | 30 | rules: 7+ yrs exp; senior title; network work in the text; needs: sec… |
 | 3:20 PM | [Network Security Engineer](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/12100) | Ebfr Fa Us2 Oraclecloud Com | Houston, TX, United States | 40 | rules: 5+ yrs exp; needs: Must be a U.S Citizen |
 | date only | [Ovation System Administrator](https://careers.westinghousenuclear.com/job/Cranberry-Township-Ovation-System-Administrator-PA-16066/1456440300/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
-| 8:24 AM | [Senior Engineer, Network Security](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/359021) | Lifepoint Health | TN, United States (remote) | 22 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | 11:00 PM | [Network Engineer - Platform Services](https://careers-lewisbrisbois.icims.com/jobs/20618/network-engineer---platform-services/job) | Lewis Brisbois | Washington, DC, United States +4 more | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://uscareers-nyu.icims.com/jobs/18503/senior-network-engineer/job) | New York University | New York, NY, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
