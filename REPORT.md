@@ -1,19 +1,23 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**186 jobs**, newest first. Updated Mon Dec 14, 12:54 PM CST from 16,194 company job boards and other sources.
+**187 jobs**, newest first. Updated Mon Dec 14, 1:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (18)](#monday-dec-14-18) · [Sun 13 (2)](#sunday-dec-13-2) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (28)](#thursday-dec-10-28) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (41)](#tuesday-dec-8-41) · [Mon 7 (13)](#monday-dec-7-13)
+Coverage check: of 4,660 matching jobs that job sites and feeds listed this week, 2,771 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 14 (18)
+Jump to: [Mon 14 (20)](#monday-dec-14-20) · [Sun 13 (2)](#sunday-dec-13-2) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (28)](#thursday-dec-10-28) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (41)](#tuesday-dec-8-41) · [Mon 7 (12)](#monday-dec-7-12)
+
+## Monday, Dec 14 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:52 PM | [IT Infrastructure Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d82e3db9-52eb-4596-91d7-6bde73ce34fa&ccId=19000101_000001&jobId=9201603537559_10&lang=en_US) | D82E3Db9 52Eb 4596 91D7 6Bde7… | Oconomowoc, WI | 65 |  |
 | 3:55 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&ccId=19000101_000001&jobId=9202092478075_13&lang=en_US) | B156E713 5801 4C36 Bb62 A62F3… | Cincinnati, OH | 45 | no future H-1B sponsorship |
+| 1:07 PM (seen) | [Site Reliability Engineer - Graduate (Video and Edge, Global Engineer…](https://lifeattiktok.com/search/7673612865722599733) | TikTok | Seattle, Washington, United States of A… | 60 | entry-level title |
+| 12:59 PM | [Site Reliability Engineering](https://job-boards.greenhouse.io/geotab/jobs/5509295008) | Geotab | Atlanta, Georgia - USA | 65 | 3+ yrs exp; E-Verify |
 | 12:36 PM | [Cloud Engineer - Public Sector, Operations](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOExperiencedCareers/job/15065) | Ebqb Fa Us2 Oraclecloud Com | Grand Rapids, MI, United States; Orland… | 55 | 3+ yrs exp |
 | 12:25 PM | [CAD Software Engineer, Silicon Design Infrastructure](https://jobs.apple.com/en-us/details/200699588/cad-software-engineer-silicon-design-infrastructure) | Apple | United States of America | 65 |  |
 | 11:34 AM | [Senior Site Reliability Engineer](https://jobs.ashbyhq.com/encord/4a170d89-a286-45b9-af0c-6891a3c2c35b) | Encord | San Francisco; New York (onsite) | 60 | senior title, years not stated |
@@ -216,7 +220,7 @@ Jump to: [Mon 14 (18)](#monday-dec-14-18) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | 6:45 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Bet3651/744000165971865-infrastructure-engineer) | bet365 | Denver, Colorado, United States (hybrid) | 70 |  |
 | 5:08 AM | [Application Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301016-application-security-engineer) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 
-## Monday, Dec 7 (13)
+## Monday, Dec 7 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -232,16 +236,18 @@ Jump to: [Mon 14 (18)](#monday-dec-14-18) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | 2:55 PM | [DevOps Engineer](https://jobs.ashbyhq.com/Pelico/1216eed7-3f95-4dba-afe5-b1e60f8269a2) | Pelico | US: Miami, Austin, or Boston (hybrid) | 70 |  |
 | 2:40 PM | [Senior Security Engineer - Infrastructure Security](https://boards.greenhouse.io/faire/jobs/8974238002?gh_jid=8974238002) | Faire | San Francisco, CA | 55 | senior title, years not stated |
 | 1:39 PM | [Sr. iOS Software Engineer - Infrastructure Team](https://jobs.smartrecruiters.com/LinkedIn3/744000165829650-sr-ios-software-engineer-infrastructure-team) | LinkedIn | Mountain View, CA, United States (hybrid) | 85 | 2+ yrs exp; senior title; E-Verify |
-| 1:03 PM | [Software Development Engineer II, Infrastructure](https://job-boards.greenhouse.io/clear/jobs/8381598) | CLEAR | New York, New York, United States | 60 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (345)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (350)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:38 PM | [Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201852341590_1&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Colorado Springs, CO | 60 | rules: 2+ yrs exp; needs: Secret clearance |
 | 6:16 PM | [Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732040) | CompQsoft, Inc. | Colorado Springs, CO, United States | 30 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:24 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731381) | Knight Federal Solutions Inc | Virginia Beach, VA, United States | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 12:54 PM | [Enterprise Network Engineer](https://jobs.ashbyhq.com/Elveo/4958bbc0-f849-4700-8fc0-df66de17c4d0) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
+| 12:52 PM | [AWS Engineer / DevOps & Cloud Infrastructure](https://jobs.ashbyhq.com/Elveo/8290371b-7c78-4e12-ae79-5d72d720028e) | Elveo | Remote (remote) | 52 | rules: 4+ yrs exp; location unclear; needs: ITAR |
 | 12:35 PM | [DevSecOps Kubernetes Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4700503006?gh_jid=4700503006) | Accenture | Boston, MA | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: active TS/SCI |
 | 12:00 PM | [Infrastructure Systems Engineer III or Sr - Storage & Data Protection](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004798) | Berkshire Hathaway Energy | Des Moines, IA, United States; Richmond… (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:51 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/sphinxdefense/jobs/5510275008) | Sphinxdefense | Remote +1 more (remote) | 27 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
@@ -256,6 +262,7 @@ Jump to: [Mon 14 (18)](#monday-dec-14-18) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 30 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | date only | [Reliability Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125548EXTERNALENGLOBAL) | Quest Global | Columbus, Georgia, United States | 30 | rules: 5+ yrs exp; needs: U.S. citizenship is required |
 | date only | [Senior Security Engineer - Cloud & Security Operations](https://apply.workable.com/anvilogic-inc/j/FD26A77A1B/) | Anvilogic Inc | United States (remote) | 42 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| date only | [Full stack-Backend cloud developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-stack-Backend-cloud-developer-NY-10001/1466062433/) | Capgemini | New York, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:59 AM | [IAM Senior Engineer Public Key Infrastructure (PKI)](https://jobs.lever.co/jobgether/dae39bae-afeb-4890-8a8d-52fec4464b1b) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 10:20 AM | [IT Systems Administrator - Treasure Island](https://jobs.smartrecruiters.com/Equus/744000166991924--it-systems-administrator-treasure-island) | Equus | San Francisco, CA, United States | 60 | rules: 1+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:16 AM | [DevOps Engineer](https://jobs.smartrecruiters.com/SOSi1/3743990017425836-devops-engineer) | SOSi | Remote, Remote, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -270,6 +277,7 @@ Jump to: [Mon 14 (18)](#monday-dec-14-18) · [Sun 13 (2)](#sunday-dec-13-2) · [
 | 5:42 AM | [Senior Network Infrastructure Engineer](https://jobs.lever.co/jobgether/6556fec5-974d-4ab4-83bb-395ff1ffeece) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 5:38 AM | [System Administrator](https://jobs.lever.co/jobgether/2adb77dd-6193-4297-aa4c-f9f42079ee21) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:25 AM | [Senior Platform Engineer](https://jobs.lever.co/jobgether/f712c83f-1f5c-4090-8074-555ce4aecfa2) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; needs: Security Clearance |
 | 11:00 PM | [Cloud DevSecOps Engineer - Senior](https://hotjobs-teksynap.icims.com/jobs/11910/cloud-devsecops-engineer---senior/job) | UNAVAILABLE | Washington, DC, United States | 45 | rules: 10+ yrs exp; senior title; needs: SECURITY CLEARANCE |
 | 11:00 PM | [Cisco Network Engineer](https://careers-alliedconsultants.icims.com/jobs/9348/cisco-network-engineer/job) | Allied Consultants, Inc. | Austin, TX, United States | 45 | rules: staffing/consulting firm: verify it's real; adjacent title, li… |
 | 11:00 PM | [Linux Systems Administrator](https://everwatch-everwatchsolutions.icims.com/jobs/3521/linux-systems-administrator/job) | Everwatch | Annapolis Junction, MD, United States; … | 30 | rules: 7+ yrs exp; needs: TS/SCI clearance |
