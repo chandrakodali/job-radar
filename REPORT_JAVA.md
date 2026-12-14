@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**86 jobs**, newest first. Updated Mon Dec 14, 9:49 AM CST from 16,194 company job boards.
+**86 jobs**, newest first. Updated Mon Dec 14, 10:31 AM CST from 16,149 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,857 matching jobs that job sites and feeds listed this week, 4,118 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (16)](#friday-dec-11-16) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (12)](#monday-dec-7-12)
 
@@ -135,6 +137,7 @@ Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sat 12 (2)](#saturday-dec-12-2) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/oEzdBfwL) | Visionist | Columbia, MD, United States; Laurel, MD… | 30 | rules: 6+ yrs exp; requires Java; needs: security clearance |
 | 8:39 AM | [Sr Backend Software Developer, Data Catalog](https://virtasant.teamtailor.com/jobs/8884017-sr-backend-software-developer-data-catalog) | Virtasant | Austin, United States | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 6:29 AM | [Senior Backend Software Engineer - Data Catalog](https://virtasant.teamtailor.com/jobs/8882422-senior-backend-software-engineer-data-catalog) | Virtasant | Austin, United States | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 5:32 AM | [Senior Software Developer (Full Stack)](https://jobs.lever.co/jobgether/2cc5befc-99bd-4e6e-a7e5-9081dd63355d) | Jobgether | US (remote) | 27 | rules: 6+ yrs exp; senior title; requires Java; needs: Public Trust c… |
@@ -207,7 +210,6 @@ Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sat 12 (2)](#saturday-dec-12-2) · [
 | date only | [AVP Senior Java Developer](https://citi.eightfold.ai/careers/job/859038506747) | Citi | Mississauga, ON, CA (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Java Full Stack Developer](https://careers.capgemini.com/job/Dallas%2C-TX-Java-Full-Stack-Developer-TX-75201/1464429633/) | Capgemini | Dallas, TX, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Senior Cloud Software Developer](https://hp.eightfold.ai/careers/job/45867196) | Hp | Vancouver, WA, US; Palo Alto, CA, US (onsite) | 30 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
-| date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/oxccBfwg) | Visionist | Columbia, MD, United States; Laurel, MD… | 30 | rules: 6+ yrs exp; requires Java; needs: security clearance |
 | 10:10 AM | [Senior Application Software Engineer](https://job-boards.greenhouse.io/appian/jobs/8463436) | Appian | McLean, Virginia | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:54 AM | [Applications Software Engineer - Industrial Automation](https://jobs.smartrecruiters.com/Eurofins/744000166013289-applications-software-engineer-industrial-automation-) | Eurofins | Houston, TX, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 9:25 AM | [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353158) | Oracle | United States | 25 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
