@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**86 jobs**, newest first. Updated Mon Dec 14, 9:31 AM CST from 16,149 company job boards.
+**86 jobs**, newest first. Updated Mon Dec 14, 9:49 AM CST from 16,194 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 6,832 matching jobs that job sites and feeds listed this week, 4,095 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (16)](#friday-dec-11-16) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (12)](#monday-dec-7-12)
 
@@ -131,7 +129,7 @@ Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sat 12 (2)](#saturday-dec-12-2) · [
 | date only | [Sr Software Engineer](https://paypal.eightfold.ai/careers/job/274923559068) | PayPal | San Jose, CA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 | date only | [Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032445EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 33 | 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
@@ -224,7 +222,6 @@ Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sat 12 (2)](#saturday-dec-12-2) · [
 | 2:01 PM | [Junior Software Engineer – Special Operations Mission Systems](https://www.ds2.com/jobs/?gh_jid=4535099009) | Ds2Llc | Niceville, Florida, United States | 60 | rules: entry-level title; requires Java; needs: must be a U.S. Citizen |
 | 12:38 PM | [Full Stack Application Developer](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2628221) | Sherwin-Williams | Cleveland, OH, United States | 40 | rules: 3+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
 | 12:10 PM | [Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000165815629-full-stack-java-engineer) | Miratech1 | US, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Senior Security Data Platform Engineer](https://citi.eightfold.ai/careers/job/859039172557) | Citi | Irving, TX, US (hybrid) | 35 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | date only | [Sr Software Engineer](https://paypal.eightfold.ai/careers/job/274923558952) | PayPal | Austin, TX, US; New York, NY, US (onsite) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Senior Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032696EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 18 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 10:46 AM | [Senior Software Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26090) | Pearson | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
