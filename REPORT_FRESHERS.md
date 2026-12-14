@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**329 jobs**, newest first. Updated Mon Dec 14, 5:44 AM CST from 16,194 company job boards and other sources.
+**329 jobs**, newest first. Updated Mon Dec 14, 6:24 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 256 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,197 matching jobs that job sites and feeds listed this week, 1,124 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (75)](#monday-dec-7-75)
 
@@ -372,7 +374,7 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 7:47 AM | [Junior Software Developer](https://jobs.smartrecruiters.com/Interco/744000165755740-junior-software-developer) | Interco | St. Louis, MO, United States | 70 | entry-level title; no future H-1B sponsorship |
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693990) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1518)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1519)
 
 <details><summary>Show</summary>
 
@@ -386,6 +388,10 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
 | date only | [Game Developer, AI Expert](https://apply.workable.com/weekday-1/j/BC901516A7/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Engineer, AI Expert](https://apply.workable.com/weekday-1/j/06CE642BF0/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:19 AM | [Technical Support Specialist](https://jobs.lever.co/jobgether/e852336b-f0ed-4abe-8474-840ccdb81119) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
+| 6:07 AM | [Security Engineer](https://jobs.ashbyhq.com/general-medicine/a860a66f-54f8-451e-97c2-3c3643e4f8fa) | General Medicine | San Francisco (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 6:06 AM | [AI Mobile Developer](https://jobs.ashbyhq.com/salmon-group/3ecfda38-c308-44a1-b348-50976d6f746e) | Salmon Group | Georgia +1 more (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:38 AM | [System Administrator](https://jobs.lever.co/jobgether/2adb77dd-6193-4297-aa4c-f9f42079ee21) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:58 AM | [IT Security Analyst – GRC](https://jobs.lever.co/jobgether/8e6ef52d-7fc8-4c1c-9e42-23555b61f701) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:06 AM | [IT Technology Services Specialist (multiple positions available)](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166911960-it-technology-services-specialist-multiple-positions-available-) | SAPITBusinessSysteme | Newtown Square, PA, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:29 AM | [Machine Learning Engineer](https://jobs.lever.co/jobgether/b49ff0a4-548b-4e0c-83b4-d18b3328a573) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -774,9 +780,5 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 1:51 PM (seen) | [Desktop Support  Engineer - Charlestown MA Office Hybrid](https://bluemantis.pinpointhq.com/en/postings/5d47f95c-4402-4579-8218-accd56e5f437) | Bluemantis | Hybrid (hybrid) | 30 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 1:36 PM | [Software Engineer, Platform](https://jobs.ashbyhq.com/people-culture-talent/8dff7a42-31dc-4c4a-86d6-bcd477ff730f) | People Culture Talent | San Francisco, CA (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 1:34 PM | [Robotics Solutions Engineer](https://jobs.ashbyhq.com/graymatter-robotics/3a6a2fed-b942-489e-b3da-c3b7be102565) | GrayMatter Robotics | Los Angeles - HQ (onsite) | 65 | rules: 3+ yrs exp; needs: ITAR |
-| 1:07 PM | [Software Engineer, ML (MLOps)](https://boards.greenhouse.io/apptronik/jobs/6288624004?gh_jid=6288624004) | Apptronik | Sunnyvale, CA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 1:02 PM | [Data Migration Analyst](https://job-boards.greenhouse.io/m9solutions/jobs/5323155007) | M9Solutions | Washington, DC - Public Trust clearance… | 75 | rules: 1+ yrs exp; needs: Public Trust clearance |
-| 1:02 PM | [Applications Tester](https://job-boards.greenhouse.io/m9solutions/jobs/5323159007) | M9Solutions | Washington, DC - Public Trust clearance… | 75 | rules: 1+ yrs exp; needs: Public Trust clearance |
-| 12:57 PM | [Systems Administrator](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b) | Hadrian | Los Angeles, CA (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 
 </details>
