@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**325 jobs**, newest first. Updated Sun Dec 13, 7:40 PM CST from 15,868 company job boards and other sources.
+**325 jobs**, newest first. Updated Sun Dec 13, 8:23 PM CST from 15,823 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 256 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,037 matching jobs that job sites and feeds listed this week, 1,064 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (53)](#friday-dec-11-53) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (59)](#tuesday-dec-8-59) · [Mon 7 (75)](#monday-dec-7-75) · [Sun 6 (5)](#sunday-dec-6-5)
 
@@ -380,6 +382,7 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [IT Functional Analyst - Laboratory Operations & Digital Solutions](https://appliedmaterials.eightfold.ai/careers/job/790320006071) | Appliedmaterials | Santa Clara, CA, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:17 PM | [Data Engineer](https://job-boards.greenhouse.io/bpcs/jobs/8484198) | Blueprint Technologies | Washington, DC Metro Area (DMV) +1 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:00 PM | [Security Operations Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813713) | JP Morgan Chase | Seattle, WA, United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Developer - Information Technology](https://careers.united.com/us/en/job/UAIUADUSWHQ00027101EXTERNALENUS) | United Airlines | Chicago, Illinois, United States of Ame… | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: ITAR |
 | date only | [Data Scientist](https://globalfoundries.eightfold.ai/careers/job/563980771232649) | Globalfoundries | SG (onsite) | 60 | rules: 4+ yrs exp; location unclear; asks for 4+ years of experience |
@@ -778,6 +781,5 @@ Jump to: [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 11:38 AM | [Data Platform Engineer (Copy)](https://jobs.gem.com/the-swift-group/am9icG9zdDpTdsxYrZd6JdtQ_4F5cREH) | The Swift Group | Herndon, VA (onsite) | 50 | rules: 8+ yrs exp; needs: security clearance |
 | 11:36 AM | [Solutions Engineer (MS Power Platform)](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166504884-solutions-engineer-ms-power-platform-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:35 AM | [Software Engineer, AI Orchestration (OSS) - Bay Area](https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58) | Astronomer | Bay Area (hybrid) | 90 | rules: 2+ yrs exp; priority company; asks for 2+ years of experience |
-| 11:28 AM | [Order Support Administrator](https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9262) | Cbha Fa Us2 Oraclecloud Com | Duluth, GA, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
