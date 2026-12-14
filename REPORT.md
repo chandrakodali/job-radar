@@ -1,26 +1,30 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**183 jobs**, newest first. Updated Mon Dec 14, 9:24 AM CST from 16,194 company job boards and other sources.
+**185 jobs**, newest first. Updated Mon Dec 14, 9:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 85 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (38)](#friday-dec-11-38) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (20)](#monday-dec-7-20)
+Coverage check: of 4,599 matching jobs that job sites and feeds listed this week, 2,735 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 14 (4)
+Jump to: [Mon 14 (5)](#monday-dec-14-5) · [Sun 13 (2)](#sunday-dec-13-2) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (38)](#friday-dec-11-38) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (46)](#wednesday-dec-9-46) · [Tue 8 (44)](#tuesday-dec-8-44) · [Mon 7 (20)](#monday-dec-7-20)
+
+## Monday, Dec 14 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Software Engineer - Infrastructure](https://apply.workable.com/estimateone/j/D2AEAA0377/) | Estimateone | Richmond, Victoria, Australia | 55 | senior title, years not stated |
 | date only | [Senior DevOps Engineer](https://autodesk.eightfold.ai/careers/job/1443154319516) | Autodesk | NH,US; NH,US; MA,US; NY,US (remote) | 52 | senior title, years not stated |
+| 9:14 AM | [Senior Applied Scientist - CoreAI Foundry Observability](https://microsoft.eightfold.ai/careers/job/1970393557132608) | Microsoft | Redmond, WA, US (onsite) | 65 | 4+ yrs exp; senior title |
 | 9:00 AM | [Power Platform DevOps Engineer](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6285236004) | Marinomanagementllc | Westport, CT | 65 |  |
 | 6:35 AM | [Software Engineer, Infrastructure (SF)](https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a) | General Medicine | San Francisco +1 more (hybrid) | 65 | 3+ yrs exp |
 
-## Sunday, Dec 13 (1)
+## Sunday, Dec 13 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Workflow, Continuous Integration & DevOps Developer](https://careers-lynker.icims.com/jobs/1959/workflow%2c-continuous-integration-%26-devops-developer/job) | Lynker | College Park, MD, United States (remote) | 67 | E-Verify |
 | 10:50 AM | [Azure DevOps  AI Infrastructure Engineer](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002) | Axogen | Tampa, Florida, United States | 60 | 3+ yrs exp |
 
 ## Saturday, Dec 12 (3)
@@ -231,13 +235,15 @@ Jump to: [Mon 14 (4)](#monday-dec-14-4) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | 10:44 AM | [Procurement Operations Business Partner, Compute Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5503155008) | Anthropic | San Francisco, CA; Seattle, WA | 65 |  |
 | 10:28 AM | [Software Engineer, Infrastructure Security](https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d) | Notion | San Francisco, California; New York, Ne… (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (344)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (346)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 30 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| 9:36 AM | [Forward Deployed Infrastructure Engineer - Remote](https://jobs.ashbyhq.com/onebrief/69fc0327-0add-4d08-bd78-a8d93b558f8c) | Onebrief | Hybrid; Orlando, Florida; Colorado Spri… (hybrid) | 65 | rules: 4+ yrs exp; needs: Top Secret clearance |
+| 9:18 AM | [Reliability Engineering Tech](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121150) | Howmet Aerospace | Hampton, VA, United States (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
 | 8:18 AM | [Software Engineer II - Cloud Operations](https://job-boards.greenhouse.io/appian/jobs/8476867) | Appian | McLean, Virginia | 70 | rules: 1+ yrs exp; needs: Must be a US Person |
 | 8:16 AM | [Senior Software Engineer - Cloud Operations](https://job-boards.greenhouse.io/appian/jobs/8476860) | Appian | McLean, Virginia | 60 | rules: 3+ yrs exp; senior title; needs: Must be a US Person |
 | 7:58 AM | [Senior Infrastructure & Platform Engineer](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166952993-senior-infrastructure-platform-engineer) | ApexCleanEnergy | Charlottesville, VA, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
