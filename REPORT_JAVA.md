@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**85 jobs**, newest first. Updated Mon Dec 14, 5:21 AM CST from 16,194 company job boards.
+**85 jobs**, newest first. Updated Mon Dec 14, 5:58 AM CST from 16,149 company job boards.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 79 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,711 matching jobs that job sites and feeds listed this week, 4,009 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (17)](#friday-dec-11-17) · [Thu 10 (19)](#thursday-dec-10-19) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (13)](#monday-dec-7-13)
 
@@ -128,12 +130,13 @@ Jump to: [Mon 14 (1)](#monday-dec-14-1) · [Sat 12 (2)](#saturday-dec-12-2) · [
 | date only | [Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032445EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 33 | 3+ yrs exp; requires Java |
 | 8:36 AM | [Cloud Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803142) | JP Morgan Chase | Columbus, OH, United States | 45 | 3+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:32 AM | [Senior Software Developer (Full Stack)](https://jobs.lever.co/jobgether/2cc5befc-99bd-4e6e-a7e5-9081dd63355d) | Jobgether | US (remote) | 27 | rules: 6+ yrs exp; senior title; requires Java; needs: Public Trust c… |
 | date only | [Java Full Stack Developer-(Angular, Spring boot)](https://globalfoundries.eightfold.ai/careers/job/563980771172993) | Globalfoundries | SG (onsite) | 45 | rules: 6+ yrs exp; location unclear; asks for 6+ years of experience |
 | 11:18 AM | [Senior Backend Engineer, Real-Time Data](https://jobs.ashbyhq.com/Clera/c3e16a68-4c4c-411b-87a7-6f2b897f04d4) | Clera | remote | 25 | rules: 8+ yrs exp; senior title; location unclear; requires Java; ask… |
 | date only | [Senior Full Stack Software Engineer](https://apply.workable.com/pavago/j/51C90D03C0/) | Pavago | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
