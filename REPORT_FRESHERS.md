@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**335 jobs**, newest first. Updated Sun Dec 13, 10:44 PM CST from 16,194 company job boards and other sources.
+**330 jobs**, newest first. Updated Sun Dec 13, 11:24 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 258 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (76)](#monday-dec-7-76) · [Sun 6 (5)](#sunday-dec-6-5)
+Coverage check: of 3,089 matching jobs that job sites and feeds listed this week, 1,084 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (54)](#friday-dec-11-54) · [Thu 10 (51)](#thursday-dec-10-51) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (76)](#monday-dec-7-76)
 
 ## Sunday, Dec 13 (8)
 
@@ -373,17 +375,7 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/693990) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 12:00 AM | [Automation Technician](https://jobs.dayforcehcm.com/en-US/pregis/CANDIDATEPORTAL/jobs/36454) | Pregis | Elgin, IL, US | 75 | 1+ yrs exp |
 
-## Sunday, Dec 6 (5)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [IT Helpdesk Support Specialist I](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/87918) | Asburyauto | Sandy Springs, GA, US | 75 | entry-level title |
-| 11:00 PM | [Associate Software Engineer](https://careers-cotiviti.icims.com/jobs/22412/associate-software-engineer/job) | Cotiviti | Remote, United States | 85 | entry-level title; 1+ yrs exp; repost |
-| 11:00 PM | [Graduate Engineer](https://careers-parkhill.icims.com/jobs/3275/graduate-engineer/job) | Parkhill | Austin, TX, United States | 75 | entry-level title |
-| 11:00 PM | [Shipping - Quality Assurance Clerk I](https://jobs.dayforcehcm.com/en-US/gildan/CANDIDATEPORTAL/jobs/960) | Gildan | Rural Hall, NC, US | 75 | entry-level title |
-| 11:00 PM | [Surgical Coder - PHYS](https://careers-piedmont.icims.com/jobs/35388/surgical-coder---phys/job) | Piedmont Healthcare Inc. | Atlanta, GA, United States (remote) | 72 | 1+ yrs exp |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1520)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1519)
 
 <details><summary>Show</summary>
 
@@ -395,6 +387,8 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | date only | [Expert GIS Database Administrator](https://geoowl.applytojob.com/apply/Uw8gfeje3X/Expert-GIS-Database-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Expert GIS Integrations Engineer](https://geoowl.applytojob.com/apply/Rk3VIhoIiK/Expert-GIS-Integrations-Engineer) | Geo Owl | Fort Bragg, NC | 45 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Geospatial Systems Administrator](https://geoowl.applytojob.com/apply/NVi89l2L7g/Geospatial-Systems-Administrator) | Geo Owl | Fort Bragg, NC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| 11:24 PM | [Associate OT Security Analyst (US)](https://job-boards.greenhouse.io/dragos/jobs/5502454008) | Dragos | United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
+| 11:00 PM | [Electroneurodiagnostic-EEG-Technology Specialist](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429522) | Eohh Fa Us2 Oraclecloud Com | Houston, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:17 PM | [Data Engineer](https://job-boards.greenhouse.io/bpcs/jobs/8484198) | Blueprint Technologies | Washington, DC Metro Area (DMV) +1 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:00 PM | [Security Operations Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813713) | JP Morgan Chase | Seattle, WA, United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Developer - Information Technology](https://careers.united.com/us/en/job/UAIUADUSWHQ00027101EXTERNALENUS) | United Airlines | Chicago, Illinois, United States of Ame… | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: ITAR |
@@ -787,7 +781,5 @@ Jump to: [Sun 13 (8)](#sunday-dec-13-8) · [Sat 12 (7)](#saturday-dec-12-7) · [
 | 12:31 PM | [System Integration Engineer](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20278433) | Vertiv | Westerville, OH, United States; United … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:16 PM | [Smart Factory Data Engineer](https://ralliant.eightfold.ai/careers/job/1133917383011) | Tektronix | Fairport, NY, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:16 PM | [Smart Factory Data Engineer](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11533) | Ralliant | Fairport, NY, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:10 PM | [Systems Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5323376007) | ALTEN Technology | Westminster, Colorado | 75 | rules: 2+ yrs exp; needs: Must be US Persons |
-| 11:58 AM | [Data Engineer, Measurement](https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6286039004) | Mrbeastyoutube | New York, New York | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
