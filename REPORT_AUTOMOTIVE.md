@@ -1,6 +1,6 @@
 # Auto Radar: latest matches
 
-Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Mon Dec 14, 04:57 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
@@ -10,9 +10,9 @@ Last new match: **Mon Dec 14, 04:57 AM EST**. Score is 0–100 and uses no AI: t
 |---:|---|---|---|---|---|---|---|
 | 54 | [Sr. Electrical Test Engineer, Drive Unit (2nd/3rd Shift)](https://careers.rivian.com/jobs/39189?lang=en-us) | Rivian | Normal, Illinois | Dec 14 | CAN/CAN FD | HIL testing, Automotive Ethernet/SOME-IP, Vector CANoe/CANa… | 2+ yrs |
 
-## Found in the last 60 days, posted earlier (2108)
+## Found in the last 60 days, posted earlier (2107)
 
-Showing the 400 best of 2108; the rest are in the full history file.
+Showing the 400 best of 2107; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Showing the 400 best of 2108; the rest are in the full history file.
 | 87 | [ADAS/AD Algorithm Developer](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Troy-MI---USA/ADAS-AD-Algorithm-Developer_J000706407) | Aptiv | Troy, MI - USA | Nov 17 | Simulink, Stateflow, ASPICE, ADAS, MATLAB, Vehicle dynamics/chassis, Agile/Scrum/Jira | SOTIF (ISO 21448) | 2+ yrs |
 | 87 | [Senior Controls Engineer, Body and Access Systems](https://lucidmotors.com/careers/search/5321156007?gh_jid=5321156007) | Lucid Motors | Phoenix, AZ | Dec 08 | Simulink, Stateflow, Model-based design, ISO 26262, MATLAB, Functional safety, C, ECU sof… | State estimation (Kalman) | 4+ yrs |
 | 86 | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9200931715942_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | Sep 16 | ISO 26262, Functional safety, Embedded software, C, CAN/CAN FD, Automotive software, Cont… | – | 2+ yrs; open 89 days |
-| 86 | [ADAS Surround View Camera Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71436) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 01 | Simulink, Stateflow, Model-based design, ISO 26262, ADAS, MIL testing, SIL testing, Funct… | HIL testing, Powertrain/engine/transmission, Perception/com… | 3+ yrs; open 73 days |
+| 86 | [ADAS Surround View Camera Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71436) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 01 | Simulink, Stateflow, Model-based design, ISO 26262, ADAS, MIL testing, SIL testing, Funct… | HIL testing, Powertrain/engine/transmission, Perception/com… | 3+ yrs; open 74 days |
 | 86 | [Functional Safety Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72288) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 16 | Functional safety, Model-based design, ISO 26262, EPS/steering, Steer-by-wire, Requiremen… | Powertrain/engine/transmission, Brakes | 2+ yrs |
 | 86 | [Sr Embedded Automotive Software Engineer/CONTRACT](https://careers.leggett.com/job/Detroit-Sr-Embedded-Automotive-Software-EngineerCONTRACT-MI-48201/1412489200/) | Leggett & Platt | Detroit, MI, United States | Oct 19 | Model-based design, AUTOSAR Classic, ISO 26262, MISRA C, ASPICE, Automotive software, C, … | UDS/diagnostics, LIN | 5+ yrs; contract |
 | 86 | [Engine Control System Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72782) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 19 | Simulink, Stateflow, Embedded Coder, Model-based design, ISO 26262, MIL testing, SIL test… | HIL testing, UDS/diagnostics, Calibration (XCP/INCA/CANape)… | 1+ yrs |
@@ -403,7 +403,7 @@ Showing the 400 best of 2108; the rest are in the full history file.
 | 74 | [Senior GNC Engineer](https://jobs.lever.co/espace/2b9dad10-b491-470e-8949-71ebccabc986) | E-Space | Saratoga, CA; Arlington, TX (onsite) | Aug 13 | Simulink, SIL testing, Functional safety, MATLAB, C, C++, Controls/algorithms, Git, Simul… | HIL testing, Perception/computer vision, State estimation (… | 2+ yrs (PhD path); open 122 days |
 | 74 | [Embedded Software Engineer - AI Focus](https://careers.itw.com/global/en/job/ITWITWUSJR9697EXTERNALENUS) | Illinois Tool Works | Appleton, Wisconsin, United States of A… | Aug 25 | C, Embedded software, C++, Unit testing, Jenkins/CI, Controls/algorithms, Code reviews, A… | Hardware design (FPGA/PCB/analog), Motor control, Microcont… | 4+ yrs; open 110 days |
 | 74 | [Embedded Software Engineer](https://ats.rippling.com/proper-voltage/jobs/e9df3a0d-1ddb-4b32-882d-75bfd87ee4e3) | Proper Voltage | Carlsbad, CA (onsite) | Aug 31 | Functional safety, C, CAN/CAN FD, Embedded software, ISO 26262, MISRA C, Unit testing, Re… | Hardware design (FPGA/PCB/analog), Microcontrollers, Debugg… | 2+ yrs; open 104 days; no visa sponsorship |
-| 74 | [Validation Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5228607007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Sep 03 | ISO 26262, Requirements engineering, Automotive software, IBM DOORS/DNG | – | open 101 days |
+| 74 | [Validation Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5228607007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Sep 03 | ISO 26262, Requirements engineering, Automotive software, IBM DOORS/DNG | – | open 102 days |
 | 74 | [Avionics System Test Engineer](https://boards.greenhouse.io/vast/jobs/4712537006?gh_jid=4712537006) | VAST | Long Beach, California, United States | Sep 10 | Functional safety, Embedded software, C++, Requirements-based testing, Jenkins/CI, Contro… | HIL testing, Test automation scripting, Debugging hardware … | 5+ yrs; open 94 days |
 | 74 | [Sr. Embedded Software Engineer,  Robotics Platform](https://jobs.ashbyhq.com/serverobotics/0b9f3986-9ae6-4361-85b5-2e1edc6e10e2) | Serve Robotics | USA (remote); British Columbia (remote)… (remote) | Sep 25 | Functional safety, Embedded software, SWC/RTE design, C++, Code reviews | Embedded Linux/kernel, Multicore/concurrency | 5+ yrs; open 79 days |
 | 74 | [Associate Electrical Engineer - PLY](https://jobs.dayforcehcm.com/en-US/jtekt/candidateportal/jobs/20894) | JTEKT | Plymouth, MI, US | Sep 29 | Simulink, ISO 26262, Functional safety, Model-based design, EPS/steering, MATLAB, MIL tes… | Vector CANoe/CANalyzer, Calibration (XCP/INCA/CANape), Powe… | 0+ yrs; entry-level title; open 76 days |
@@ -417,7 +417,7 @@ Showing the 400 best of 2108; the rest are in the full history file.
 | 74 | [Flight Software Verification Engineer](https://jobs.ashbyhq.com/reliable-robotics/287211ad-0dfe-4770-8e27-efe450583c0b) | Reliable Robotics | Remote; Seattle, WA; San Diego, CA; Mou… (remote) | Oct 22 | Functional safety, Embedded software, C++, Unit testing, Requirements-based testing, Cont… | – | 5+ yrs |
 | 74 | [Senior System Software Engineer, Replay and Simulation](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--Replay-and-Simulation_JR2027122) | NVIDIA | US, CA, Santa Clara | Oct 29 | AUTOSAR Classic, ISO 26262, ASPICE, C, CAN/CAN FD, C++, SWC/RTE design, Python | Automotive Ethernet/SOME-IP, RTOS, Perception/computer visi… | 5+ yrs |
 
-## Hidden from alerts: clearance/citizenship or rejected by the AI check (1232 in the last 60 days)
+## Hidden from alerts: clearance/citizenship or rejected by the AI check (1234 in the last 60 days)
 
 Jobs that need a security clearance, US citizenship or ITAR status, jobs asking for 10+ years of experience, jobs whose text names none of the resume's tools, and jobs the AI check of the full description against the resume judged a different kind of job. The reason is in the Notes column. Listed so nothing is dropped silently.
 
