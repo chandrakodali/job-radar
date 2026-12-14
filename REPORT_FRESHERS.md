@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**316 jobs**, newest first. Updated Mon Dec 14, 2:30 PM CST from 16,149 company job boards and other sources.
+**315 jobs**, newest first. Updated Mon Dec 14, 2:49 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-223 repeat listings (same company and title in another place or on another source) are merged into one row.
+218 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,390 matching jobs that job sites and feeds listed this week, 1,241 (36%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 14 (33)](#monday-dec-14-33) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (51)](#friday-dec-11-51) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (29)](#monday-dec-7-29)
+Jump to: [Mon 14 (33)](#monday-dec-14-33) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (51)](#friday-dec-11-51) · [Thu 10 (50)](#thursday-dec-10-50) · [Wed 9 (74)](#wednesday-dec-9-74) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (28)](#monday-dec-7-28)
 
 ## Monday, Dec 14 (33)
 
@@ -332,7 +330,7 @@ Jump to: [Mon 14 (33)](#monday-dec-14-33) · [Sun 13 (12)](#sunday-dec-13-12) ·
 | 12:00 AM | [Data Center Facility Technician](https://jobs.dayforcehcm.com/en-US/edc/candidateportaledc/jobs/982) | Edc | Kansas City, MO, US | 75 | 1+ yrs exp |
 | 12:00 AM | [IT Service Desk Specialist I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34894) | Brs | Wright-Patterson Air Force Base, OH, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 7 (29)
+## Monday, Dec 7 (28)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -364,7 +362,6 @@ Jump to: [Mon 14 (33)](#monday-dec-14-33) · [Sun 13 (12)](#sunday-dec-13-12) ·
 | 3:07 PM | [Overnight Security Associate](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28169) | Efuq Fa Us6 Oraclecloud Com | Orlando, FL, United States (onsite) | 80 | entry-level title |
 | 2:56 PM | [Systems Support Specialist I](https://job-boards.greenhouse.io/northmarq/jobs/5504323008) | Northmarq | Minneapolis, Minnesota, United States | 80 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
 | 2:51 PM | [Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4714141) | HEARTLAND BUSINESS SYSTEMS LLC | Plymouth, MN, United States (remote) | 67 | 1+ yrs exp; staffing/consulting firm: verify it's real |
-| 2:38 PM | [Test Center Administrator ( San Antonio, TX- Temporary)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26690) | Hccz Fa Em3 Oraclecloud Com | San Antonio, TX, United States (onsite) | 80 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1533)
 
