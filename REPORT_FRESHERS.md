@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**315 jobs**, newest first. Updated Mon Dec 14, 9:46 PM CST from 16,194 company job boards and other sources.
+**317 jobs**, newest first. Updated Mon Dec 14, 10:28 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-210 repeat listings (same company and title in another place or on another source) are merged into one row.
+211 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (6)](#monday-dec-7-6)
+Coverage check: of 3,124 matching jobs that job sites and feeds listed this week, 1,213 (38%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (60)](#tuesday-dec-8-60) · [Mon 7 (6)](#monday-dec-7-6)
 
 ## Tuesday, Dec 15 (1)
 
@@ -14,7 +16,7 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (60)](#monday-dec-14-60) · 
 |---|---|---|---|---:|---|
 | date only | [Software Engineer](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/) | Super Micro Computer | San Jose, California, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 
-## Monday, Dec 14 (60)
+## Monday, Dec 14 (62)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -65,6 +67,8 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (60)](#monday-dec-14-60) · 
 | date only | [Engineering Operations Technician, Data Center Operations Engineering](https://www.amazon.jobs/en/jobs/10628971/engineering-operations-technician-data-center-operations-engineering) | Amazon Data Services, Inc. | Fairless Hills, Pennsylvania, USA | 63 | 1+ yrs exp; no future H-1B sponsorship |
 | date only | [#Software Engineer - Modem](https://qualcomm.eightfold.ai/careers/job/446722548751) | Qualcomm | San Diego, CA, US (onsite) | 73 | entry level (from the text) |
 | date only | [Data Scientist](https://paypal.eightfold.ai/careers/job/274923957943) | PayPal | Chicago, IL, US; San Jose, CA, US (onsite) | 83 | 1+ yrs exp; entry level (from the text) |
+| date only | [Junior AI-Native Software Engineer](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/) | Capgemini | New York, United States | 68 | entry-level title |
+| date only | [Junior AI-Native Business Analyst](https://careers.capgemini.com/job/New-York-Junior-AI-Native-Business-Analyst/1466053433/) | Capgemini | New York, United States | 68 | entry-level title |
 | 10:57 AM | [Device Support Analyst](https://ertr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/118800) | INTEGRIS Health | OK, United States (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 | 10:53 AM | [Junior Engineer, Remediation Systems O&M](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009345) | Stantec | Sacramento, CA, United States; Rosevill… (hybrid) | 90 | entry-level title; 1+ yrs exp |
 | 10:20 AM | [IT Systems Administrator - Treasure Island](https://jobs.smartrecruiters.com/Equus/744000166991924--it-systems-administrator-treasure-island) | Equus | San Francisco, CA, United States | 85 | 1+ yrs exp; entry level (from the text); repost |
@@ -368,7 +372,7 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (60)](#monday-dec-14-60) · 
 | 11:00 PM | [Entry Client Solutions Specialist](https://careers-uwmcareers.icims.com/jobs/14573/entry-client-solutions-specialist/job) | United Wholesale Mortgage | Pontiac, MI, United States | 70 | entry-level title; no future H-1B sponsorship |
 | 11:00 PM | [HelpDesk Support Tech, Information Services](https://careers-heywood.icims.com/jobs/4336/helpdesk-support-tech%2c-information-services/job) | Heywood Hospital | Gardner, MA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1507)
 
 <details><summary>Show</summary>
 
@@ -378,6 +382,8 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (60)](#monday-dec-14-60) · 
 | date only | [Data Center Operations Technician, Data Center Operations](https://www.amazon.jobs/en/jobs/10629017/data-center-operations-technician-data-center-operations) | Amazon Data Services, Inc. | Umatilla, Oregon, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:21 AM | [Data Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2645b8ca-2593-4dd4-b66d-219366406667&ccId=19000101_000001&jobId=9204701941029_53&lang=en_US) | 2645B8Ca 2593 4Dd4 B66D 21936… | Denver, CO | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:35 PM | [Technical Security Admin Specialist - DOE](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b96f3265-27c0-490f-bb0f-2ca582fe7251&ccId=19000101_000001&jobId=9200611364479_160&lang=en_US) | B96F3265 27C0 490F Bb0F 2Ca58… | Germantown, MD | 45 | rules: 5+ yrs exp; needs: Security Clearance |
+| 10:32 PM | [Machine Learning Engineer](https://jobs.lever.co/jobgether/8cae6ceb-38fd-4893-9b9b-10cad97128f7) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 10:25 PM | [Mulesoft Developer](https://jobs.lever.co/jobgether/9dfe3ba4-3f13-4674-bc5c-50f765661f1a) | Jobgether | US (remote) | 42 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | 10:00 PM | [Lab Coder](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b3bc545f-6177-4880-8881-2ac6904aec6b&ccId=19000101_000001&jobId=9201855812981_146&lang=en_US) | B3Bc545F 6177 4880 8881 2Ac69… |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 9:46 PM | [Software Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733374) | Blitt and Gaines, P.C. | Vernon Hills, IL, United States | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 9:38 PM | [Technical Specialist- Junior](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7a280027-c82b-44a3-bec4-29a4d361f2ea&ccId=19000101_000001&jobId=9201271705379_3&lang=en_US) | 7A280027 C82B 44A3 Bec4 29A4D… | Remote, US | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
@@ -654,7 +660,6 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (60)](#monday-dec-14-60) · 
 | 6:06 AM | [AI Mobile Developer](https://jobs.ashbyhq.com/salmon-group/3ecfda38-c308-44a1-b348-50976d6f746e) | Salmon Group | Georgia (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:38 AM | [System Administrator](https://jobs.lever.co/jobgether/2adb77dd-6193-4297-aa4c-f9f42079ee21) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:58 AM | [IT Security Analyst – GRC](https://jobs.lever.co/jobgether/8e6ef52d-7fc8-4c1c-9e42-23555b61f701) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 1:29 AM | [Machine Learning Engineer](https://jobs.lever.co/jobgether/b49ff0a4-548b-4e0c-83b4-d18b3328a573) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:08 AM | [Systems Engineer](https://jobs.lever.co/jobgether/f1103d24-8bee-43f4-b305-4fe79d89e752) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:08 AM | [Founding Security Engineer](https://jobs.ashbyhq.com/k-ID/18aceb43-6f96-41b0-a14f-b1be59966445) | k-ID | United States; Singapore (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:04 AM | [Physical Security Systems Administrator](https://jobs.lever.co/jobgether/2a0c26d8-506a-4a21-937e-bad984f57c88) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -773,6 +778,5 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (60)](#monday-dec-14-60) · 
 | 3:41 PM | [Technology Controls Analyst](https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288) | Coinbase | Remote - USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 3:41 PM | [CNC PROGRAMMER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728097) | Addman Engineering | Glen Burnie, MD, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:35 PM | [Health Systems Engineer - Rochester Practice](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397235) | Mayo Clinic | Rochester, MN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:31 PM | [ServiceNow Platform Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5509233008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
 
 </details>
