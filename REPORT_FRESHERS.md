@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**308 jobs**, newest first. Updated Tue Dec 15, 3:13 AM CST from 16,194 company job boards and other sources.
+**307 jobs**, newest first. Updated Tue Dec 15, 3:54 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 214 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (56)](#tuesday-dec-8-56)
+Coverage check: of 3,266 matching jobs that job sites and feeds listed this week, 1,299 (39%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (55)](#tuesday-dec-8-55)
 
 ## Tuesday, Dec 15 (3)
 
@@ -295,7 +297,7 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
 | 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
-## Tuesday, Dec 8 (56)
+## Tuesday, Dec 8 (55)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -354,9 +356,8 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 8:26 AM | [LIMS/LIS Software Engineer](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/76137) | Hdox Fa Us6 Oraclecloud Com | Marlborough, MA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 7:24 AM | [AI Deployment Analyst](https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11) | Silna Health | NYC | 75 | entry level (from the text) |
 | 5:02 AM | [Business Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300866-business-analyst) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 3:26 AM | [Administrative Support Team Associate, Easton - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830357) | Macy's | Columbus, OH, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1504)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1506)
 
 <details><summary>Show</summary>
 
@@ -367,6 +368,8 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · 
 | date only | [System Development Engineer, Infrastructure Reliability Engineering](https://www.amazon.jobs/en/jobs/10629146/system-development-engineer-infrastructure-reliability-engineering) | Amazon.com Services LLC | Arlington, Virginia, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [GTM Support Specialist](https://autodesk.eightfold.ai/careers/job/1443155051072) | Autodesk | Barcelona, CT, ES; Barcelona, CT, ES (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [JAVA - FHIR Developer](https://coventek.bamboohr.com/careers/721) | Coventek | Salt Lake City, Utah, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Cybersecurity GRC Risk Analyst](https://coventek.bamboohr.com/careers/722) | Coventek | DesMoines, Iowa, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 3:03 AM | [Data Analyst](https://jobs.smartrecruiters.com/JSHeldLLC/744000167109068-data-analyst) | J.S. Held | Fairview Heights, IL, United States (hybrid) | 50 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 2:21 AM | [Data Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2645b8ca-2593-4dd4-b66d-219366406667&ccId=19000101_000001&jobId=9204701941029_53&lang=en_US) | 2645B8Ca 2593 4Dd4 B66D 21936… | Denver, CO | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:28 AM (seen) | [Software Engineer - SWE](https://app.dover.com/apply/conduit/e0729d9c-de9f-455b-a58d-9c850742c4ed) | Conduit | San Francisco, CA (hybrid) | 40 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 12:05 AM | [Azure Cloud Engineer](https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -760,7 +763,5 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 4:23 PM (seen) | [Technical Support Technician / Part-Time / Spectrum Catering Concessi…](https://careers-ovg.icims.com/jobs/41548/technical-support-technician-%7c-part-time-%7c-spectrum-catering-concessions/job) | Oak View Group |  | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:23 PM (seen) | [RF Test Technician- MMIC Full-Time Carlsbad,             California](https://jobs.jobvite.com/mini-circuits-review/job/oaxwAfwx) | Mini-Circuits | Carlsbad, California | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:23 PM (seen) | [Network Engineer (Gov't Tech)](https://jobs.jobvite.com/sikichcareers/job/oSkdBfwK) | Sikich | Washington, District Of Columbia | 30 | rules: 7+ yrs exp; needs: Must be a United States Citizen |
-| 4:23 PM (seen) | [BI Platform Administrator 3472](https://geniusroad.catsone.com/careers/41437-General/jobs/16881029-BI-Platform-Administrator-3472/) | Geniusroad |  | 30 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 4:23 PM (seen) | [Data Engineer / BI Developer](https://jobs.jobvite.com/xceleratesolutions/job/oxpdBfwu) | Xceleratesolutions | Remote , Remote, United States | 30 | rules: 5+ yrs exp; needs: Secret Clearance |
 
 </details>
