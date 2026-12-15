@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**323 jobs**, newest first. Updated Tue Dec 15, 12:54 PM CST from 16,149 company job boards and other sources.
+**319 jobs**, newest first. Updated Tue Dec 15, 1:12 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 198 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,479 matching jobs that job sites and feeds listed this week, 1,429 (41%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (31)](#tuesday-dec-8-31)
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (27)](#tuesday-dec-8-27)
 
 ## Wednesday, Dec 16 (1)
 
@@ -342,7 +340,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
 | 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
-## Tuesday, Dec 8 (31)
+## Tuesday, Dec 8 (27)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -373,12 +371,8 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 | 2:11 PM | [Security Specialist - Level I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e4ab09a-211a-461f-9d28-42e5fb23644d&ccId=19000101_000001&jobId=9201166737687_147&lang=en_US) | 0E4Ab09A 211A 461F 9D28 42E5F… | Plantation, FL +1 more | 75 | entry-level title |
 | 2:02 PM | [Modem Software Engineer](https://ericsson.eightfold.ai/careers/job/563121777731547) | Ericsson | Boise, ID, US; Santa Clara, CA, US (onsite) | 75 | 0-2 yrs exp; no future H-1B sponsorship |
 | 1:24 PM | [Lab Support Technician](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/75888) | Hdox Fa Us6 Oraclecloud Com | Westfield, IN, United States | 75 | entry level (from the text); repost |
-| 1:08 PM | [Junior SDET, Trading Platform](https://job-boards.greenhouse.io/topsteptrader/jobs/8228651003) | Topsteptrader | United States (remote) | 82 | entry-level title; 0-2 yrs exp |
-| 1:08 PM | [Jr Cyber Security Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eac49f24-652e-43a1-b2e9-5c0a30cfdc4a&ccId=19000101_000001&jobId=9201302676096_4&lang=en_US) | Eac49F24 652E 43A1 B2E9 5C0A3… | Dallas, TX | 85 | entry-level title; 1+ yrs exp |
-| 1:00 PM | [CAE Engineer  - Early Career Program, Advanced EV](https://ford.eightfold.ai/careers/job/563568454116602) | Ford | Long Beach, CA, US (onsite) | 80 | entry-level title |
-| 1:00 PM | [CAE Engineer  - Early Career Program, Advanced EV](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73523) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 80 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1522)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1516)
 
 <details><summary>Show</summary>
 
