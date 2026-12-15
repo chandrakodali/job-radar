@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**82 jobs**, newest first. Updated Tue Dec 15, 1:49 AM CST from 16,194 company job boards and other sources.
+**82 jobs**, newest first. Updated Tue Dec 15, 2:31 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-83 repeat listings (same company and title in another place or on another source) are merged into one row.
+84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21)
+Coverage check: of 6,725 matching jobs that job sites and feeds listed this week, 4,162 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (1)
+Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (20)](#tuesday-dec-8-20)
+
+## Tuesday, Dec 15 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:31 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144062) | IBM | Tempe, United States +1 more (hybrid) | 50 |  |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
 ## Monday, Dec 14 (15)
@@ -99,7 +102,7 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (15)](#monday-dec-14-15) · 
 | 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
 | 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
-## Tuesday, Dec 8 (21)
+## Tuesday, Dec 8 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -112,7 +115,6 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (15)](#monday-dec-14-15) · 
 | 2:00 PM | [Sr Software Engineer - Delivery Matching](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302459) | Uber | San Francisco, CA, United States; Sunny… | 40 | 3+ yrs exp; senior title; requires Java |
 | 1:24 PM | [Java Full Stack Engineer - Professional](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/715912) | HEXAWARE | United States | 65 | repost |
 | 12:51 PM | [Software Engineer](https://www.fanduel.careers/open-positions?gh_jid=8430228) | Fanduel | Atlanta, Georgia, United States | 50 | requires Java |
-| 12:32 PM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143717) | IBM | Plano, United States (hybrid) | 50 |  |
 | 12:30 PM | [Software Development Engineer – Apps, Enterprise Technology Services](https://jobs.apple.com/en-us/details/200697800/software-development-engineer-apps-enterprise-technology-services) | Apple | United States of America | 50 | requires Java |
 | 11:34 AM | [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017535) | American Express | TX, United States (remote) | 37 | 4+ yrs exp; requires Java |
 | date only | [Software Engineer](https://apply.workable.com/pavago/j/4BCDA6E3D9/) | Pavago | United States (remote) | 47 | requires Java |
