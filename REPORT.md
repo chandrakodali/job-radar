@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**187 jobs**, newest first. Updated Tue Dec 15, 2:07 PM CST from 16,149 company job boards and other sources.
+**187 jobs**, newest first. Updated Tue Dec 15, 2:24 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,395 matching jobs that job sites and feeds listed this week, 2,649 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (38)](#monday-dec-14-38) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (12)](#tuesday-dec-8-12)
 
@@ -237,7 +235,7 @@ Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (38)](#monday-dec-14-38) �
 | 3:46 PM | [Cloud Engineer I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=08f195f0-beb6-4255-a019-dbc8691ab8e8&ccId=9200570872864_2&jobId=9201110960168_13&lang=en_US) | 08F195F0 Beb6 4255 A019 Dbc86… | USA - Virtual, US | 80 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
 | 2:37 PM (seen) | [Senior GTM Systems Administrator](https://ats.rippling.com/anaconda/jobs/f33911d7-57db-481a-bd96-81696a799d97) | Anaconda | Remote (United States) (remote) | 22 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (353)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (350)
 
 <details><summary>Show</summary>
 
@@ -573,9 +571,6 @@ Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (38)](#monday-dec-14-38) �
 | 2:44 PM | [Site Reliability Engineer, Infrastructure & Security](https://job-boards.greenhouse.io/scaleai/jobs/4761821005) | Scale AI | Washington, DC | 65 | rules: needs: secret clearance |
 | 2:22 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/chicagotrading/jobs/4761492005) | Chicago Trading Company | Chicago, Illinois, United States | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | 2:10 PM | [HPC Network Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/5072921101) | IMC Trading | Chicago, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 1:40 PM | [Backbone Network Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/5072893101) | IMC Trading | Chicago, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Forward Deployment Engineer – Cisco Smart Cameras](https://careers.cisco.com/global/en/job/CISCISGLOBAL2029992EXTERNALENGLOBAL) | Cisco | San Francisco, California, United State… | 40 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| date only | [Senior Cloud Software Developer](https://hp.eightfold.ai/careers/job/45867196) | Hp | Vancouver, WA, US; Palo Alto, CA, US (onsite) | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Technical Product Owner 4 - SCM & DevSecOps](https://jobs.ulalaunch.com/job/Centennial-Technical-Product-Owner-4-SCM-&-DevSecOps-CO-80112/1456930500/) | United Launch Alliance | Centennial, CO, United States | 70 | rules: E-Verify; needs: Security Clearance |
 | date only | [Quality & Reliability Engineer, Annapurna Labs](https://www.amazon.jobs/en/jobs/10623892/quality-reliability-engineer-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Austin, Texas, USA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Infrastructure Engineer - AI, Automation, Observability and Mo…](https://nvidia.eightfold.ai/careers/job/893397627140) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
