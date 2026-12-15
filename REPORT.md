@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Tue Dec 15, 11:07 AM CST from 16,149 company job boards and other sources.
+**191 jobs**, newest first. Updated Tue Dec 15, 11:24 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,355 matching jobs that job sites and feeds listed this week, 2,622 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (11)](#tuesday-dec-15-11) · [Mon 14 (38)](#monday-dec-14-38) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (27)](#tuesday-dec-8-27)
 
@@ -241,7 +239,7 @@ Jump to: [Tue 15 (11)](#tuesday-dec-15-11) · [Mon 14 (38)](#monday-dec-14-38) �
 | 11:50 AM | [DevOps Engineer](https://job-boards.greenhouse.io/minitab/jobs/8225823003) | Minitab | State College, Pennsylvania, United Sta… | 65 |  |
 | 11:37 AM (seen) | [Network Administrator II (WAN)](https://ats.rippling.com/dlsengineering/jobs/2c987b6f-cc51-43e6-b8ec-19a0b51345c0) | DLS Engineering Associates, I… | San Antonio, TX (onsite) | 35 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (349)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (348)
 
 <details><summary>Show</summary>
 
@@ -568,7 +566,6 @@ Jump to: [Tue 15 (11)](#tuesday-dec-15-11) · [Mon 14 (38)](#monday-dec-14-38) �
 | 11:22 AM | [Data Platform Engineer Senior](https://job-boards.greenhouse.io/pathward/jobs/6276068004) | Pathward | Remote (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 11:21 AM | [Senior Cloud Engineer](https://job-boards.greenhouse.io/goldenpetbrands/jobs/4758406005) | Golden Pet Brands | United States | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:16 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8) | Pivotal Health | Remote - US; Williamsburg, NY; Santa Mo… (remote) | 37 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
-| date only | [Sr PGD Reliability Engineer - High Voltage](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Sr-PGD-Reliability-Engineer-High-Voltage-FL-33410/1456830600/) | NextEra Energy | Palm Beach Gardens, FL, United States | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | date only | [Site Reliability Engineer](https://niyamit.bamboohr.com/careers/458) | Niyamit | Fairfax, Virginia, United States | 60 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Site Reliability Engineer](https://autodesk.eightfold.ai/careers/job/1443154899966) | Autodesk | GA,US; GA,US (remote) | 42 | rules: 5+ yrs exp; needs: requires U.S. citizenship |
 | date only | [Senior SDM, Test Infrastructure & Automation, Amazon Leo, D2D Software](https://www.amazon.jobs/en/jobs/10623698/senior-sdm-test-infrastructure-automation-amazon-leo-d2d-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 10+ yrs exp; senior title; needs: must be a U.S. citizen |
