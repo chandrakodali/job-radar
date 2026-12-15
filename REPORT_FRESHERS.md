@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**323 jobs**, newest first. Updated Tue Dec 15, 1:56 PM CST from 16,149 company job boards and other sources.
+**321 jobs**, newest first. Updated Tue Dec 15, 2:13 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-192 repeat listings (same company and title in another place or on another source) are merged into one row.
+191 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,479 matching jobs that job sites and feeds listed this week, 1,429 (41%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (45)](#tuesday-dec-15-45) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (26)](#tuesday-dec-8-26)
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (45)](#tuesday-dec-15-45) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (24)](#tuesday-dec-8-24)
 
 ## Wednesday, Dec 16 (1)
 
@@ -347,7 +345,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (45)](#tuesday-dec-15-45) 
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
 | 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
-## Tuesday, Dec 8 (26)
+## Tuesday, Dec 8 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -375,8 +373,6 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (45)](#tuesday-dec-15-45) 
 | 3:31 PM | [Data Engineer (1042) - Data Enablement - DataSF, Office of City Admin…](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017326045-data-engineer-1042-data-enablement-datasf-office-of-city-administrator) | City and County of San Franci… | San Francisco, CA, United States (hybrid) | 75 | 1+ yrs exp; no future H-1B sponsorship; repost |
 | 2:58 PM | [Data Analytics Engineer](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) | Coinbase | Remote - USA (remote) | 87 | 1+ yrs exp; entry level (from the text); E-Verify |
 | 2:42 PM | [Contractor Support Associate](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbf86a2e-a0da-4774-8d63-e2091fa84032&ccId=19000101_000001&jobId=9203496566824_6&lang=en_US) | Cbf86A2E A0Da 4774 8D63 E2091… | Coraopolis, PA | 75 | entry-level title |
-| 2:11 PM | [Security Specialist - Level I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0e4ab09a-211a-461f-9d28-42e5fb23644d&ccId=19000101_000001&jobId=9201166737687_147&lang=en_US) | 0E4Ab09A 211A 461F 9D28 42E5F… | Plantation, FL +1 more | 75 | entry-level title |
-| 2:02 PM | [Modem Software Engineer](https://ericsson.eightfold.ai/careers/job/563121777731547) | Ericsson | Boise, ID, US; Santa Clara, CA, US (onsite) | 75 | 0-2 yrs exp; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1554)
 
