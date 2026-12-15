@@ -1,3 +1,31 @@
+Part one of two: the dataLayer, the consent defaults and the tracking helper.
+Split from _analytics_tags.html so that layouts/application.html can put a
+an `analytics-page-context` block between them — a page's content group has to
+be queued after the dataLayer exists but before the container loads, and
+Selmer 1.11.7 does not let a child template override a block declared inside
+an included file, only one declared in the layout it extends. (The block tag
+is deliberately not written out here: Selmer's validator reads tags inside
+comments too, and would count it as an orphan.)
+Every tag on this application, in the one order that works. The Astro Worker
+serving the rest of www.suiteness.com does exactly the same thing in
+web/src/components/Analytics.astro; the two are one contract and have to stay
+in step. See doc/analytics.md.
+1. Consent Mode v2 defaults, queued before the container, because a tag that
+fires before it hears a default treats the visit as fully consented — the
+exact failure the mode exists to prevent.
+2. This page's dataLayer context, so GA4's automatic page_view carries the
+content group and whatever stay context the controller knew. Pushed after
+the container it would lose the race with the container's own load trigger
+on roughly half of real page loads.
+3. The GTM container. GA4, Google Ads and every other destination are
+configured inside it, never here.
+4. PostHog, and identify for a signed-in guest.
+What this replaced: a self-hosted 2022 build of Segment's analytics.js, with
+GA, GA4, GTM and AdWords wired up as Segment destinations, plus a global
+`sa(type, name, data)` that fanned out to it and to PostHog. Segment is gone.
+Part two of two: the tags themselves. See _analytics_head.html, which must
+have run first — this file assumes window.dataLayer and window.suiteness.track
+already exist, and that the page's own context has already been pushed.
 Suiteness Careers
 We are not just a travel company. We are travelers ourselves.
 We’re glad that you’re thinking about a career with Suiteness! We are a fast-growing travel startup with an online suite booking platform. Our mission to increase the number of vacations that people take by making them better, more affordable and easier to plan. Suiteness is headquartered in Oakland, CA. More about Suiteness .

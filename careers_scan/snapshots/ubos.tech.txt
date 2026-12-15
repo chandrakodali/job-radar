@@ -71,67 +71,65 @@ Introducing Bard Gemini: The Revolutionary AI-Powered App by Google
 Are you ready to experience the future of AI technology? Look no...
 Featured Templates
 View More
-Data Analysis
-Pharmacy Admin Panel
-254
-2272
-FREE
-Install
-AI Agents
-AI Voice Assistant (Voice-Text-Voice)
-176
-2089
-AI Assistants
-AI Chatbot Starter Kit v0.1
-141
-1202
 Customer service
 Multi-language AI Translator
-139
-1247
-Customer Relationship Management (CRM)
-190
-1789
-AI Image Generation
-Image Generation with Stable Diffusion
-117
-1205
+141
+1572
+FREE
+Install
+Google Auth
+Unified Authorization Template
+183
+847
+AI Assistants
+AI-Powered Essay Outline Generator
+120
+2626
+Image to text with Claude 3
+156
+2020
+AI Chatbot Starter Kit v0.1
+1671
+AI Agents
+AI Voice Assistant (Voice-Text-Voice)
+184
+3094
 Featured MCP Servers
-Transcription Tools
-by MushroomFleet
-An MCP server providing intelligent transcript processing capabilities, featuring natural formatting, contextual repair, and smart summarization powered by Deep Thinking LLMs.
-🔗 3
-⭐ 9
-⚖️ MIT License
-MCP Python Demo
-by chenchen0611
-这是一个基于 MCP (Model Context Protocol) 的项目，集成了智谱 AI 和腾讯地图 API，提供了天气查询、地理编码和网络搜索等功能。
-🔗 0
+Cross-System Agent Communication Server
+by mkc909
+MCP server that enables communication and coordination between different Roo modes/roles across multiple systems
+🔗 1
 ⭐ 2
 ⚖️ Apache 2.0
-MCP Agent
-by jameshung2015
-public server for mcp
-🔗 1
-⭐ 0
-Monad MCP Server
-by lispking
+YARR Media Stack
+by jmagar
+model context protocol ARR server
+🔗 2
+Zonos TTS Integration
+by PhialsBasement
+MCP server that allows Claude to have a voice.
+🔗 5
 ⭐ 7
-⚖️ Apache License 2.0
-CnosDB Server
-by cnosdb
-An MCP server for CnosDB.
-Marvel MCP Server
-by DanWahlin
-MCP server hosted using Azure Functions
-⭐ 1
-Australian Bureau of Statistics (ABS)
-by seansoreilly
-MCP server for Australian Bureau of Statistics
-⭐ 3
-MCP Jupiter
-by dcSpark
-🔗 4
+Browserbase Server
+by lingxingchi
+Allow LLMs to control a browser with Browserbase and Stagehand
+🔗 0
+⭐ 0
+FruGPT
+by mehdi89
+ClickUp MCP Server
+by Nazruden
+A Model Context Protocol server implementation for ClickUp integration, enabling AI assistants to interact with ClickUp workspaces.
+⚖️ MIT License
+MCP OI-Wiki
+by ShwStone
+🌟 Wiki of OI / ICPC for LLMs. （面向大模型的某大型游戏线上攻略，内含炫酷算术魔法）
+⭐ 19
+Minecraft Docker MCP
+by rgbkrk
+Model Context Protocol for Minecraft Server Management
+🔗 3
+⭐ 4
 Sign up for our newsletter
 Stay up to date with the roadmap progress, announcements and exclusive discounts feel free to sign up with your email.
 Sign In

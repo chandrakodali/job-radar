@@ -395,7 +395,7 @@ Evidence-based answers
 > Ask Nedi now
 Engineering Insights & Product Updates
 Deep dives into monitoring, infrastructure, and what's new in Netdata.
-Nov 2026
+Dec 2026
 How Netdata's AI Finds the Root Cause in …
 TL;DR
 Netdata does root cause analysis …
@@ -655,7 +655,7 @@ Respectful Culture
 No toxic talent. No office politics. Engineering-led decisions. Assume positive intent. Adults treating adults with respect.
 Meaningful Impact
 Code used by millions. Enterprise customers worldwide. Solve real infrastructure problems. See your work matter immediately.
-November 20, 2026
+December 14, 2026
 How Netdata's AI Finds the Root Cause in Millions of Metrics
 Netdata's ML finds incident windows without alerts and gives AI the few hundred metrics that matter. Tested on 50 production incidents: 99.78% accurate.
 October 13, 2026

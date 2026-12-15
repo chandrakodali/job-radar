@@ -1,29 +1,16 @@
-Built by people who’ve seen the problem up close.
-We spent years inside the biggest platforms in B2B sales and watched reps lose half their day to searching before a single conversation started. upcell is our fix.
-We know exactly where the time goes.
-Before a rep makes a single call, they’re searching — scanning profiles, bouncing between tools, manually figuring out who’s worth reaching out to. Hours disappear before a conversation starts. We built upcell because we’d seen that problem too many times to ignore it. The work your team does before they sell shouldn’t take half their day. With upcell, it doesn’t.
-1/2
-of every selling day goes to searching.
-upcell gives that time back — not by making the search faster, but by making it disappear.
-A bootstrapped team of B2B veterans. No investors, no fluff.
-We’re three founders who’ve built, scaled, and sold in this space — and now we’re doing it leaner, faster, and with total control. We’re obsessed with one thing: helping revenue teams spend less time finding the right people and more time selling to them.
+The people behind the data.
 Mark Bedard
-Founder & Chief Executive Officer
-[ Read about me ]
+Founder & CEO
+Mark leads product strategy and go-to-market at upcell. He was previously VP of Sales at Cognism and led API and Enrichment sales at ZoomInfo.
 Justin Sweeney
-Founder & Chief Technology Officer
-Bank Phrom
-Creative Director
-Mark leads upcell as Co-Founder and CEO, where he’s responsible for product strategy, go-to-market, and building the company he always wished existed when he was in sales.
-Before founding upcell, Mark led sales for ZoomInfo’s API and Enrichment products during their breakout years, then held leadership roles at DemandMatrix (acquired by Demandbase) and Cognism. He’s spent his entire career helping sales teams move faster with better data—and saw firsthand how bloated tech stacks were slowing them down.
-At upcell, Mark is focused on building with urgency and clarity. No sales fluff. No broken promises. Just smarter ways to help revenue teams cut through noise and connect with buyers that matter.
-Justin is the technical mind behind upcell. As Co-Founder and CTO, he’s responsible for the engine under the hood—leading product development and building the data infrastructure that powers real-time enrichment at scale.
-Before upcell, Justin was a senior engineering leader at ZoomInfo, where he helped architect the systems behind its explosive growth. He built and led teams across search, enrichment, and data infrastructure—helping scale the platform through a major merger and IPO.
-Today, he’s focused on solving go-to-market problems that most teams don’t even realize are fixable. From surfacing mobile numbers in real time to keeping data flows clean and efficient, Justin’s building the tools that modern RevOps teams actually need—and none of the fluff they don’t.
-Bank leads brand and marketing at upcell, where he’s responsible for turning strategy into storytelling—and making sure the brand feels as sharp as the product.
-With a background across both agency and in-house roles, Bank brings a hybrid mindset to creative: fast-moving, thoughtful, and built to scale. He previously worked alongside Mark and Justin at ZoomInfo, where he helped shape the brand through its merger with DiscoverOrg and the run-up to IPO.
-At upcell, Bank is focused on surfacing what the B2B world often buries—the real problems with sales data, the cost of overcomplicated stacks, and the clarity that comes with doing less, better. He’s here to tell that story—and to help revenue teams finally see what they’ve been missing.
-We built the tool we always wished existed.
-Your best reps shouldn’t spend half their day doing research. upcell removes that friction — define your ICP once, open an account, and the right contacts are already there. No searching. No bouncing between tools. Just a faster path to the conversation.
-Help us build what comes next.
-Whether you’re technical, creative, or somewhere in between—we’re always interested in connecting with thoughtful people who believe in leaner, faster, more focused tools. Drop us a line at [email protected] .
+Founder & CTO
+Justin leads product and data infrastructure at upcell. He was previously a senior engineering leader at ZoomInfo, where he helped scale the platform through a major merger and IPO.
+Built by
+data people.
+W e ’ v e s p e n t o u r c a r e e r s h e l p i n g b u i l d t h e d a t a c o m p a n i e s y o u a l r e a d y k n o w . E v e r y w h e r e w e w e n t , w e r a n i n t o t h e s a m e p r o b l e m : t h e r i g h t p e r s o n , t h e w r o n g n u m b e r .
+R e p s d i a l e d n u m b e r s t h a t r a n g a f a m i l y m e m b e r , a s t r a n g e r o r a d i s c o n n e c t e d l i n e . T e a m s p a i d f o r r e c o r d s t h a t n e v e r c o n n e c t e d . W e g o t t i r e d o f h e a r i n g a b o u t i t .
+S o w e b u i l t u p c e l l o n a p r o p r i e t a r y v a l i d a t i o n a n d v e r i f i c a t i o n e n g i n e . E v e r y m o b i l e p a s s e s t h r o u g h i t b e f o r e i t r e a c h e s y o u , c o n f i r m i n g t h e n u m b e r b e l o n g s t o t h e p e r s o n y o u a s k e d f o r , n o t a r e l a t i v e , a f o r m e r o w n e r o r a l i n e t h a t ’ s g o n e d e a d . I f w e c a n ’ t c o n f i r m i t , w e d o n ’ t r e t u r n i t , a n d y o u d o n ’ t p a y f o r i t .
+W e d o n ’ t p u b l i s h a c c u r a c y r a t e s o r d a t a b a s e c o u n t s . E v e r y o n e d o e s , a n d n o b o d y b e l i e v e s t h e m . D a t a w a t e r f a l l s t e s t p r o v i d e r s s i d e b y s i d e , a n d t h e y c a l l u p c e l l f i r s t . T h e p r o o f i s i n t h e p l a c e m e n t .
+Chosen by the platforms
+that test data for a living.
+There’s nothing left to wonder about. These platforms did the testing and chose to rely on upcell.

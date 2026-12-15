@@ -9,55 +9,56 @@ part of our team?
 If you would like to work on an open source project with a team of enthusiastic and dedicated professionals, Wazuh is the right place for you. Check out our open positions and join us in our mission to transform the cybersecurity world.
 Open roles
 Your search did not match any of our positions.
+View position
+Remote - Full-time
+Technical Writer
 Upcoming positions
-DevOps Engineer
+Support Engineer
 Working time
 Full-time
 Location
 Remote
 Department
-DevOps Team
+Operations Team
 Full-Stack Elixir Developer
 Cloud Apps Team
-Ambassador Program Coordinator
-Marketing Team
 C++ Software Developer
 Server Team
-TAM Engineer – Enterprise specialist
-Technical Account Manager Team
-Sales Account Manager
-Sales Team
-Community Manager Team Lead
-Operations Team
-TAM Engineer – Proactive specialist
-Wazuh Trainer
-Training Team
-Cloud Cost Optimization Specialist
-Presales Engineer
-QA Automation Engineer
-QA Team
-Customer Success Manager
-Business Development Account Manager
-Education Program Coordinator
-Accounts Receivable Analyst
-Finance Team
-Agent Team
-Digital Marketing Specialist
-Detection Engineer (Threat Research)
-CTI Team
-Senior Software Engineer – Indexer
-Indexer Team
-Legal, Compliance & Collections Specialist
-Legal Team
-Cloud DevOps Engineer
-Cloud Team
-Cloud Ops Engineer
 Full-Stack Developer
 Dashboard Team
-Technical Writer
-Content Team
-Support Engineer
+Ambassador Program Coordinator
+Marketing Team
+Cloud Ops Engineer
+Cloud Team
+Accounts Receivable Analyst
+Finance Team
+QA Automation Engineer
+QA Team
+Cloud Cost Optimization Specialist
+DevOps Team
 Support Team Lead
+Business Development Account Manager
+Sales Team
+Wazuh Trainer
+Training Team
+Senior Software Engineer – Indexer
+Indexer Team
+Community Manager Team Lead
+Detection Engineer (Threat Research)
+CTI Team
 Cloud Full-Stack Developer
+TAM Engineer – Proactive specialist
+Technical Account Manager Team
+Presales Engineer
+DevOps Engineer
+Customer Success Manager
+TAM Engineer – Enterprise specialist
+Digital Marketing Specialist
+Education Program Coordinator
+Legal, Compliance & Collections Specialist
+Legal Team
+Agent Team
+Cloud DevOps Engineer
+Sales Account Manager
 Role
 Job type

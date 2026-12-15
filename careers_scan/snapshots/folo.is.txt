@@ -2,52 +2,49 @@ Folo is the AI RSS Reader
 The AI that reads the internet for you,
 cutting through noise to surface the knowledge you actually care about.
 OpenAI News
-27.7K
-The OpenAI blog.
+65K
+The OpenAI blog
 openai.com
-Anthropic News
-998
-Latest news from Anthropic.
-anthropic.com
-The GitHub Blog
-24.8K
-Updates, ideas, and inspiration from GitHub to help developers build and design software.
-github.blog
-Nature
-24.5K
-Read the latest research articles from Nature.
-nature.com
-The Verge
-Breaking news, reviews, and features about how technology changes the world.
-theverge.com
-NASA Astronomy Picture of the Day
-29.3K
-The daily image and story from the universe around us.
-apod.nasa.gov
-Last Week in AI
-30.4K
-Weekly text and audio summaries of the most important AI stories.
-lastweekin.ai
-Ahead of AI
-27.3K
-Machine learning and AI research for readers who want to stay ahead.
-magazine.sebastianraschka.com
-TED Talks Daily
-25.8K
-Thought-provoking ideas in audio, delivered every day.
-ted.com
-The Daily
-23.6K
-The biggest stories of our time, told by New York Times journalists.
-nytimes.com
-3Blue1Brown
-24.9K
-Visual explanations in math, physics, and computer science.
+3Blue1Brown - YouTube
+62.3K
+My name is Grant Sanderson. Videos here cover a variety of topics in math, or adjacent fields l…
 youtube.com
-Bluesky
-24.1K
-The official Bluesky account and product updates.
+NASA Astronomy Picture of the Day
+66.7K
+science.nasa.gov
+Magnum Photos
+Magnum is a community of thought, a shared human quality, a curiosity about what is going on in…
+magnumphotos.com
+Twitter @OpenAI
+64K
+OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We…
+x.com
+Trending repositories on GitHub today · Git…
+64.8K
+Trending repositories on GitHub today · GitHub
+github.com
+Pavel Durov - Telegram Channel
+61.5K
+Founder/CEO/Owner of Telegram.Founder of TON/Gram.Half-part troll.
+t.me
+Trump’s Truth - Latest Posts
+Archive of Donald Trump's TRUTH Social posts
+trumpstruth.org
+Mark Zuckerberg (@zuck) on Threads
+61.1K
+Mostly superintelligence and MMA takes
+threads.com
+Bluesky (@bsky.app) — Bluesky
+60.9K
+official Bluesky account (check username👆) Bugs, feature requests, feedback: support@bsky.app
 bsky.app
+Ahead of AI
+63.8K
+I write Ahead of AI to help you keep up with machine learning research. I focus on large langua…
+magazine.sebastianraschka.com
+The GitHub Blog
+Updates, ideas, and inspiration from GitHub to help developers build and design software.
+blog.github.com
 Trusted by teams at
 Alibaba
 ByteDance
@@ -84,9 +81,7 @@ Try on Web
 Browse supported websites.
 Xiaohongshu
 xiaohongshu.com
-x.com
 Telegram
-t.me
 YouTube
 bilibili
 bilibili.com
@@ -97,21 +92,25 @@ xiaoyuzhoufm.com
 pixiv
 pixiv.net
 GitHub
-github.com
 SSPAI
 sspai.com
 Jike
 m.okjike.com
 NASA
+apod.nasa.gov
+Nature
+nature.com
 Zhihu
 zhihu.com
 36Kr
 36kr.com
 Juejin
 juejin.cn
+Bluesky
 Threads
 threads.net
 The New York Times
+nytimes.com
 Reuters
 reuters.com
 Bloomberg
@@ -125,6 +124,7 @@ docs.rsshub.app
 Vibe Read
 Let AI read it all. Keep only the signal.
 Anthropic
+anthropic.com
 Building effective agents for production teams
 Anthropic Research
 Agent systems guide

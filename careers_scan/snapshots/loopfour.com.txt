@@ -1,7 +1,7 @@
 Backed by Combinator (W23)
 Deterministic AI agents
 for finance workflows
-Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. We build it, run it and maintain it for you.
+Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. Build it yourself, or have our team build it for you.
 Build a workflow
 Deterministic AI agents, not black-box AI
 SOC 2 Type II certified · SOC 1 Type I certified
@@ -17,7 +17,7 @@ An agent that generates its own steps at runtime, or a script one operator wrote
 Doing nothing
 Your control environment stays exactly as thin as it is today, while your team keeps burning days on report pulls, reconciliations, and copy-paste between systems.
 Deterministic AI agents for finance.
-A Loopfour agent runs one finance workflow end to end on the tools you already use. It reads the inputs, applies your rules, writes to your systems and routes exceptions to an owner. It runs only the steps you approved and logs every one. Deterministic means the same input gets the same approved steps on every run. Our finance engineers build, run and maintain each agent for you. See which workflows to start with in our guide to finance workflow automation .
+A Loopfour agent runs one finance workflow end to end on the tools you already use. It reads the inputs, applies your rules, writes to your systems and routes exceptions to an owner. It runs only the steps you approved and logs every one. Deterministic means the same input gets the same approved steps on every run. Build it yourself in Studio, or have our finance engineers build it for you. See which workflows to start with in our guide to finance workflow automation .
 Runs the workflow end to end
 Starts on a signed contract, a payment or an email, and carries the work across your ERP, CRM and bank until it posts.
 Runs only approved steps
@@ -98,7 +98,7 @@ Communication
 Spreadsheets
 Contracts & Docs
 Workflow Engine
-Your controls stay yours. We carry the maintenance.
+Your controls stay yours. On Done for you, we carry the maintenance.
 Loopfour sits between the systems you already trust and turns repeatable finance work into governed workflows that you and your auditors can inspect.
 Permissions, approvals, impact analysis, and a full audit trail: see how governance works.
 A SOC 2 report is the result of an examination performed under AICPA attestation standards (opens in a new tab) , and the AICPA publishes an overview of the SOC suite (opens in a new tab) .
@@ -107,8 +107,8 @@ No rip-and-replace
 Keep the ERP, CRM, payment processor, document tools, and approval process your team already uses.
 No key-person risk
 Workflows live in a managed platform with version history, not in one analyst’s local script or private prompt chain.
-No maintenance burden
-When an upstream tool changes or repeated exceptions show a rule needs to change, Loopfour handles the update with your approval. The result is self-improving agents: every improvement is a change you approved, saved as a new version.
+Done for you includes maintenance
+On Done for you, Loopfour makes the change with your approval when an upstream tool changes or repeated exceptions show a rule needs to change. The result is self-improving agents: every improvement is a change you approved, saved as a new version.
 Gated by design
 No workflow goes live without the approvals your controls require, and exceptions wait for the right owner before anything posts.
 Bring the finance workflow you have to defend at audit. We will map the automation path.
@@ -117,11 +117,11 @@ Live walkthrough on your actual tools Scoped implementation plan included No sal
 Fast workflow scoping
 Bring the workflow with the most exposure.
 Built by finance engineers
-Custom implementation and maintenance on your stack.
+Custom implementation; on Done for you, maintenance too.
 Audit-ready execution
 Deterministic runs, exception gates, and retained evidence.
-You name the workflow. Loopfour builds it, runs it, and keeps it running.
-A screen-share or Loom is enough. Our finance engineers deploy against your existing stack, including tools with no API, then maintain the workflow as your systems change.
+Build the workflow yourself or have our team build it. Loopfour runs it.
+A screen-share or Loom is enough. On Done for you, our finance engineers build against your existing stack, including tools with no API, and maintain the workflow as your systems change.
 Walk us through the month-end pull, credit-memo back-and-forth, AR inbox, or any other process you sign off on at close. You do not build anything.
 When a contract is signed, extract billing terms, match the CRM account, generate the invoice, and route anything uncertain to the controller.
 Parsed into trigger, extraction, validation, exception, and sync steps
@@ -197,7 +197,7 @@ No. A Loopfour agent runs programmatic, deterministic steps that you approved. A
 It runs a whole workflow end to end across your systems, from the trigger to the final post, and routes exceptions to the right owner with the context attached. What it does at each step is fixed in advance and logged.
 No. Loopfour automates the work between your existing tools. If everything already lives in your ERP, you may not need a separate billing system at all.
 Where API calls are metered, expensive, or unavailable, Loopfour can connect through secure browser automation instead.
-Loopfour does. We build, monitor, and maintain the workflows. When repeated exceptions show that a rule needs to change, we flag it and update the workflow with your approval.
+On Standard, your team maintains its workflows in Studio. On Done for you, our finance engineers maintain the workflows they built. A rule change always goes through your approval before it runs.
 A simple workflow can deploy in a couple of days; complex, multi-system workflows typically take a few weeks. We start with one high-exposure workflow and a fast win.
 Yes. Every run is logged with an execution tree, approvals, and a record of who did what, so an auditor can see what ran, who approved it, and what was written to your systems. Logs are filterable by workflow, date, amount, and entity.
 Yes. Workflows are deployed per environment today, and we set up the structure that fits your organization, entities, clients, and approval model.

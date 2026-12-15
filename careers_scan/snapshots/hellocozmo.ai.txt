@@ -1,9 +1,7 @@
 Products
 Cozmo Intake Cozmo Dispatch Cozmo Sketch Cozmo Estimation
 Businesses
-TPAs and Managed Repair Programs (MRPs) Restoration Networks Plumbing
-Customers
-Customer stories
+TPAs and Managed Repair Programs (MRPs) Restoration Networks Plumbing Customers
 Company
 About Us Industry Insights Company Updates Partner With Us Product Tutorials Book a demo
 Restoration Networks
@@ -57,7 +55,7 @@ Front office
 Answer every call, email and assignment and create the job.
 Get the right crew or contractor confirmed.
 See Cozmo Dispatch
-Field and estimating
+Sketch and estimation
 Scan a property into a 2D and 3D sketch on site.
 See Cozmo Sketch
 Cozmo Estimation

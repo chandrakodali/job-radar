@@ -5,13 +5,12 @@ JustAI is a full-stack agentic marketing platform. We are hiring the founding te
 person owns a part of the product or the business.
 In person, full time
 San Francisco, Financial District
-Every current role carries equity
 View open roles
 Open roles
 Go-to-market
 Account Executive, Enterprise
 San Francisco, FiDi On site, 5 days a week
-$150K–$350K 0.10%–0.50% equity
+$150K–$350K Base plus commission
 3–5 years of experience Up to 30% travel
 View role Hide role
 About JustAI
@@ -46,7 +45,7 @@ Why JustAI
 Join an early sales team with real ownership over how we grow revenue
 Sell a product that proves its own ROI
 Work directly with a founder who led growth at Twitter and Pinterest
-Competitive base, commission and meaningful equity
+Competitive base and commission
 Our culture and how we work
 We’re a sports team. We play to win, together.
 Outcomes over activity. We own results and hold each other accountable
@@ -66,7 +65,7 @@ Reference checks
 Apply for this role
 Marketing
 Senior Demand Generation Manager
-$150K–$250K Meaningful equity
+$150K–$250K Salary
 We sell to marketers, so our own marketing has to be great. You’ll own demand
 generation at JustAI: making sure every CMO and VP of Marketing at a tech-forward
 consumer brand knows us, and turning that attention into meetings for our sales
@@ -96,12 +95,12 @@ Are hungry, scrappy and quick to adapt when the plan changes
 Are up for up to 30% travel for conferences and events
 Own a core growth channel with real budget and impact on revenue
 Market a product that proves its own ROI to an audience of marketers
-Competitive salary and meaningful equity
+Competitive salary
 1 hr session: brainstorm a live demand gen case with us, plus culture fit
 Engineering
 Head of Engineering
 San Francisco, FiDi In office, 5 days a week
-$180K–$350K Equity
+$180K–$350K Salary
 10+ years of experience Full time
 You’ll lead engineering at JustAI and stay hands-on in the codebase. Expect to spend
 roughly
@@ -146,7 +145,7 @@ You have been part of a growth stage company and helped scale it from 1 → 100.
 Compensation
 $180K to $350K salary, depending on experience and level.
 Senior/Staff Platform Engineer
-$150K–$300K Equity
+$150K–$300K Salary
 5+ years of experience Full time
 You’ll own the systems underneath JustAI: the multi-tenant backend, the
 infrastructure that sends email at scale, and the tooling our engineers ship with
@@ -254,7 +253,6 @@ Streaming or orchestration experience with Kinesis, Kafka, Firehose, Temporal,
 Airflow or Dagster.
 Early-engineer experience taking data systems from zero to scale.
 Senior/Staff Full-Stack Product Engineer
-$150K–$250K Equity
 4+ years of experience Full time
 You’ll shape how marketers use JustAI to build an audience, create a campaign,
 launch it and understand what worked. We’re looking for an engineer with strong
@@ -324,17 +322,12 @@ and understand what worked.
 The office in San Francisco
 Launch event at J.P. Morgan, October 28, 2026
 What you get
-Meaningful early equity
-You’re building the company, so you should own part of it. Every current role carries
-equity.
-Pay and equity by role
+Pay ranges for every open role, set by experience and level.
+Pay by role
 Role
 Pay
-Equity
-$150K–$350K Competitive base, commission and meaningful equity
-0.10%–0.50% equity
+$150K–$350K Competitive base and commission
 $150K–$250K
-Meaningful equity
 $180K–$350K Salary, depending on experience and level
 $150K–$300K Salary, depending on experience and level
 $150K–$250K Salary, depending on experience and level

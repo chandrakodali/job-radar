@@ -6,77 +6,72 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-I Scored the GitHub Profiles of 147 Famous Developers — Average: 52/100
-Shashwat Srivastava
-Dec 14
-# showdev
-# github
-# career
-# webdev
-1 reaction
-2 comments
-2 min read
-We Built a Job Search That Reads 82,000 Company Careers Pages
-Faheen Ahamed
-# jobs
-# remote
-Add Comment
-6 min read
-Indian Engineers in Japan: Score Your HSP Points Before You Sign — 70 Means PR in 3 Years, 80 in 1
-Ky Shepard
-# japan
-# visa
-# india
-3 min read
-Your cover letter's first line is losing you interviews
-faasss
-# jobsearch
-# productivity
-Freelance Platforms Are Quietly Ranking AI Users Higher
-FARHAN HABIB FARAZ
+When Your Best FDE Resigns, What Exactly Walks Out the Door?
+Debashish Ghosal
+Dec 15
+# discuss
 # ai
-# freelancing
-# futureofwork
+# career
+# softwareengineering
+13 reactions
+2 comments
 5 min read
-Five questions to ask any AI vendor
-sridharmakineni
-Dec 13
-# azure
+Side projects with a full-time job: I reread a 2021 list of tips, and AI changed most of them
+Luis Lerones
+# productivity
+# sideprojects
+Add Comment
+Junior dev jobs ask for AI tools more often than for experience. Good.
+Conn Ho
 # beginners
-4 min read
-Go to Rust in a Weekend: What Actually Transfers
-Baqer
-# rust
-# go
-# learning
-JavaScript to TypeScript in a Weekend: A Transfer Map
-# typescript
-# javascript
-The Press-Kit Headshot: What Organizers and Editors Need From Your Photo
-Andrew Engee
-# speaking
-5 Frontend Interview Questions Where the Obvious Answer Is a Red Flag
-Anaya Kapoor
-# interview
-# react
-5 reactions
-Programar es un arte: qué pierdes cuando dejas que la IA piense y escriba por ti
-Cristian Maximo
+6 min read
+How to pass CCDV-P: my 937 study plan
+Abdullah Moazzam
+# claude
+# certification
+3 min read
+Trente articles, sept règles de livraison
+Amine Affif
+# webdev
 # programming
-10 min read
-Checklist técnico: 5 sinais de que um processo manual já pede automação
-Anderson Domingos
-# automation
-# architecture
-Python to Go: A Transfer Map for Experienced Developers
+1 reaction
+2 min read
+Invoice Numbering & Net-30 Reminders: A Simple System Freelancers Miss
+Brian Lee
+Your impact is not pull requests or tickets
+Jack Marchant
+Engineers, Think About Your Future Portfolio: Mine Is a House You Can Walk Into
+Rabin Adhikari
+# showdev
+# threejs
+8 min read
+Recruiter e-mail or apply form? A decision tree for Belgium and France
+Raphaël sellami
+# jobsearch
+# belgium
+# france
+Is a Data Analytics Certificate Enough to Get a Job? What to Add Before You Apply
+Practon
+# dataanalytics
+# learning
+SQL Practice for Data Analysts: A 4-Week Plan That Goes Beyond Watching Tutorials
+# sql
+How to pass CCAR-F (CCA-F): my 932 study plan
+4 min read
+Measure your distractions for a week, then change one rule
+Kobe Cuppens
+for TimeUno
+# focus
+# workflow
+How to check if a company sponsors H-1B, using public Department of Labor data
+Xingji Yan
+# opensource
 # python
+# datascience
+From Free Certifications to Real Projects: My Self-Taught AI Journey
+S.YOGESHWARAN
+# studentdev
 1 comment
-Using AI in a coding interview is not cheating. Breaking the rule is.
-Anand Chapla
-Your Minimum Month: The One Number Every Freelance Quote Has to Clear
-Stratum Praxis
-# freelance
-# money
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -85,23 +80,23 @@ Want to make DEV your full-time job? We're hiring a Community Manager!
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
-A Simple Guide to Passing the Claude Certified Developer Exam
+Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
-Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
+My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
 People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
+The 2026 Software Engineer Job Market in 6 Numbers
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
+A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
-My Capital One Interview experience. - Full-stack staff engineer.
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 Salesforce SMTS Interview Experience (Offer Accepted)
-The 2026 Software Engineer Job Market in 6 Numbers
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-My AI-assisted coding interview was a lesson in reading unfamiliar code
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in

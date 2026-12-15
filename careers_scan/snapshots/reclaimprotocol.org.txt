@@ -55,18 +55,22 @@ Add Reclaim at the point you need more evidence: a difficult eligibility criteri
 Choose a source and the information to retrieve.
 Let your user authorize the connection.
 Verify returned proofs on your backend and apply your rules.
-Developer documentation
-CREATE A VERIFICATION REQUEST Node.js · server
-import { ReclaimProofRequest } from '@reclaimprotocol/js-sdk';
-const reclaimProofRequest = await ReclaimProofRequest.init(
-process.env.RECLAIMPROTOCOL_APP_ID,
-process.env.RECLAIMPROTOCOL_APP_SECRET,
-'ff4d7afe-4b78-4795-9429-d20df2deaad7' // Example. Replace with provider ID
-const exportedProofRequestJsonString = reclaimProofRequest.toJsonString();
-Use your application credentials on the server. Replace the sample provider ID with your configured source.
-View the complete integration guide ↗
+Start building
+CREATE A VERIFICATION REQUEST curl · server
+curl -sS -X POST https://build.reclaimprotocol.org/verifications/ai-sessions \
+-H "Authorization: Bearer $RECLAIM_ORG_SECRET" \
+-H 'Content-Type: application/json' \
+-d @- <<'JSON' | jq
+"prompt": "Verify user's username from GitHub's profile page.",
+"dataPoints": [
+"name": "githubUsername",
+"description": "The username shown on the user's GitHub profile page"
+"isEmailVerificationAllowed": false
+JSON
+Describe the claim and the data points to return. Here, githubUsername comes from the user’s GitHub profile page. Run it on your server with your org secret, then send the returned verificationUrl to your user.
+Get your org secret in Builder ↗
 Building for AI agents?
-Use Reclaim when a workflow needs source evidence with a user’s authorization. Explore the verification letters API and MCP instructions.
+Use Reclaim when a workflow needs source evidence with a user’s authorization. Connect your agent to Builder over MCP to import providers and set up the integration.
 Agent instructions
 BUILT FOR YOUR REVIEW PROCESS
 Evidence you can examine.

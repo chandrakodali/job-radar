@@ -122,6 +122,58 @@ Para escalar
 $2,490
 Empieza a operar tu negocio con PoloTab
 o escríbenos por WhatsApp o escríbenos por WhatsApp
+¿De dónde es la empresa?
+Mexicana, fundada en 2022 en la Ciudad de México.
+PoloTab es una empresa mexicana fundada en 2022 en la Ciudad de México y respaldada por Y Combinator. Hacemos el punto de venta para restaurantes, cafeterías y otros negocios de comida en México.
+Hoy más de 1,200 negocios en más de 70 ciudades de México operan con PoloTab. Tenemos oficina en la CDMX y presencia en Monterrey, y atendemos a todo el país.
+¿Puedo usar el equipo que ya tengo?
+Tus impresoras y tu cajón de dinero, sí. El resto lo pone PoloTab.
+PoloTab funciona en su propio equipo: el PoloPOS, la PoloMini y la PoloKDS. No se instala en tablets, computadoras ni en otros puntos de venta.
+Lo que sí puedes seguir usando son tus impresoras térmicas y tu cajón de dinero, que se conecta a la impresora. Antes de arrancar, el equipo de onboarding revisa que funcionen con PoloTab. Desde tu celular o tu computadora entras al portal para ver tus ventas.
+Más detalles sobre nuestro hardware
+¿Con qué impresoras funciona el hardware de PoloTab?
+Con todas las térmicas USB o de red.
+PoloTab funciona con todas las impresoras térmicas que se conectan por USB o por cable de red (Ethernet). Por USB va una sola, conectada al PoloPOS; las demás, como la de cocina o la de barra, van por red. Si solo usas PoloMini, la impresora tiene que ser de red. No imprime por Bluetooth ni con impresoras marca Star.
+Puedes imprimir tickets y comandas de barra y cocina en una misma impresora o usar varias. Si ya tienes impresoras, puedes seguir usándolas: onboarding las revisa antes de arrancar. Si necesitas nuevas, te las cotizamos.
+¿Cuánto tiempo toma en que me llegue el equipo a la dirección solicitada?
+8 a 12 días hábiles.
+El envío del equipo de PoloTab es rápido y seguro. Una vez realizada la compra, el tiempo de entrega varía entre 8 y 12 días hábiles, dependiendo de tu ubicación en México. Además, recibirás un seguimiento detallado para que siempre sepas cuándo llegará tu pedido.
+¿Cuánto tiempo toma implementar PoloTab en mi restaurante o cafetería?
+Menos de 15 minutos desde que conectas el equipo.
+Tu local queda operando en menos de 15 minutos desde que conectas el equipo. La implementación es remota y sin costo: el equipo de onboarding te acompaña para dejarlo listo, sin técnicos en tu local.
+El cobro con tarjeta, que lleva un alta con documentos, y la conexión con Uber Eats, Rappi y DiDi Food se activan aparte.
+¿Cuánto tiempo toma capacitar a mi equipo para usar PoloTab?
+Menos de 30 minutos para la mayoría de tu equipo.
+La mayoría de tu personal aprende a usar PoloTab en menos de 30 minutos. La capacitación es remota y va incluida en tu plan.
+Después tienes guías y videos en la Academia de PoloTab, dentro del portal, y soporte diario por chat para cualquier duda. Con los permisos de cada rol decides qué puede hacer cada empleado, por ejemplo quién puede anular una orden.
+¿PoloTab sigue funcionando si se va el internet?
+Sí, sigues vendiendo. El cobro con tarjeta sí necesita internet.
+Sin internet sigues tomando pedidos, cobrando en efectivo y mandando comandas a cocina y a barra: las impresoras y la pantalla de cocina siguen funcionando por la red interna de PoloTab. El cobro con tarjeta sí necesita internet, porque el banco tiene que autorizarlo.
+Si falla el internet del local, puedes seguir cobrando con tarjeta en tu PoloMini por datos móviles. Para hacerlo necesitas una SIM activa con datos y cobertura. Cualquier cliente de PoloMini puede solicitarla.
+Cuando vuelve la conexión, todo se sincroniza solo: ventas, inventario y reportes. Las facturas que te pidan se timbran en cuanto regresa el internet, porque así lo pide el SAT.
+¿Puedo gestionar múltiples sucursales desde una sola cuenta en PoloTab?
+Sí, todas desde un solo portal.
+Con PoloTab administras todas tus sucursales desde un solo portal: el menú se comparte entre ellas, ves los reportes de cada una o de todas juntas y mueves inventario entre sucursales y bodegas con transferencias.
+El servicio se contrata por sucursal, así que cada local tiene su plan y su equipo.
+¿Cómo se actualiza PoloTab y qué pasa si hay cambios en el sistema?
+De manera remota.
+Las actualizaciones de PoloTab son automáticas, sin interrupciones y gratuitas. No necesitas instalar nada ni preocuparte por configuraciones complicadas. Cada actualización trae mejoras y nuevos productos para hacer tu operación y gerencia aún más eficiente.
+¿Qué tipo de soporte técnico ofrece PoloTab y en qué horarios está disponible?
+Por chat, todos los días, incluido en tu plan.
+Nuestro equipo de soporte te atiende por chat todos los días, de manera remota, para ayudarte en lo que necesites. Está incluido en tu plan.
+Si el cliente desea soporte de manera presencial, fuera de una falla del servicio, pueden considerarse viáticos según la ubicación y el alcance del servicio solicitado.
+¿Puedo gestionar inventario y costos de insumos con PoloTab?
+Sí, con el módulo de Inventarios.
+Cada venta descuenta los insumos de su receta, por tamaño y por modificador, y ves el costo y el margen de cada producto. En Stock ves qué insumos están debajo de tu mínimo, y con el conteo físico ves faltantes y sobrantes.
+Armas tus órdenes de compra, también para varios proveedores a la vez, recibes la mercancía con la factura XML del proveedor y registras tus mermas con su razón. Inventarios usa 2 tokens de tu plan.
+¿PoloTab me ayuda a reducir errores en la toma de pedidos?
+Sí: la comanda llega sola a cocina, sin volver a escribirla.
+La orden que tomas en la caja o en la PoloMini llega directo a cocina y a barra, impresa o en la pantalla de cocina, con sus modificadores, así que nadie la vuelve a escribir.
+Las comandas viajan por la red interna de PoloTab, así que siguen llegando aunque se vaya el internet. Y como el cobro sale de la misma cuenta, el monto no se teclea a mano.
+¿PoloTab me permite ver reportes de ventas en tiempo real desde mi celular?
+Sí, desde tu celular o tu computadora.
+Entras al portal desde tu celular o tu computadora y ves tus ventas al día: por producto, por empleado, por canal y por sucursal, comparadas con el periodo anterior. Los reportes se descargan en CSV para abrirlos en Excel.
+Para ver los datos al momento, tu local necesita internet: así la información sube a la nube. Si se va, todo se sincroniza al volver la conexión.
 El mejor con diferencia
 Un sistema único,
 para clientes sin igual

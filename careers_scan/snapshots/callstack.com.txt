@@ -62,3 +62,6 @@ Join us
 Build products and tools with us
 We build React and React Native products and open-source tools. Join us to work with AI agents and take responsibility for the technical decisions and quality of what we ship.
 See open positions
+ASK AI
+Get to know Callstack.
+Choose an AI tool for a short brief on how we use AI to deliver software. See how that works in practice on our React and React Native projects.

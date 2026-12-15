@@ -29,6 +29,7 @@ Remote, California, United States, AMER
 Apply
 Remote, Colorado, United States, AMER
 Partner Sales Manager
+Remote, New York, United States, AMER
 Analytics Department
 Senior Product Analyst
 Oakland, California, United States, AMER
@@ -47,9 +48,10 @@ USA - New York (dbt)
 Manager, Account Management
 Customer Support Department
 Senior Escalations Manager
+Escalation Manager
+Bengaluru, Karnataka, India, APAC
 Engineering Department
 Staff Site Reliability Engineer
-Bengaluru, Karnataka, India, APAC
 Principal Software Engineer, Data Lakes
 Remote, Germany, EMEA
 Staff Software Engineer
@@ -62,8 +64,6 @@ Staff Software Engineer, Fusion Adapters
 Staff Software Engineer, Developer Productivity
 Staff Software Engineer, Infrastructure
 Senior Software Engineer, Developer Productivity
-Manager, Software Engineering
-Remote, India, APAC
 Staff Software Engineer, dbt core
 Bangalore, India
 Senior Software Engineer, Metadata
@@ -77,7 +77,6 @@ Senior Software Engineer, Orchestration
 Senior Staff Site Reliability Engineer
 Senior Software Development Engineer in Test
 Manager Software Engineering
-Remote, New York, United States, AMER
 Senior Software Engineer, Developer Experience
 Novi Sad, South Bačka, Serbia, EMEA
 Senior Site Reliability Engineer
@@ -98,18 +97,13 @@ Global Payroll Analyst
 GTM Finance Manager
 Revenue Technical Accounting Senior Manager
 IT & Sec Department
-Manager Security Engineer, Operations
 GRC Staff Engineer
-Remote, Massachusetts, United States, AMER
 Legal Department
 Senior Commercial Counsel
 USA - Philadelphia (dbt)
 Marketing Department
 Marketing Strategy Insights Lead
 Enterprise Demand Generation Lead, North America
-Enterprise Growth Marketing Lead, EMEA
-London, England, United Kingdom
-Dublin, Dublin, Ireland
 Staff Web Designer ( Hybrid)
 Staff Web Designer (Hybrid)
 Senior Web Growth & Analytics Manager (Hrbrid)
@@ -127,6 +121,7 @@ Staff Technical Writer
 Senior Product Designer
 Staff Product Operations Manager
 Senior Product Operations Manager
+Staff Product Manager, Hybrid Deployment
 Professional Services Team
 Resident Solution Architect
 Lead Technical Instructor
@@ -136,7 +131,6 @@ Strategic Account Manager (Austin)
 Senior Sales Engineer, Enterprise
 Business Development Representative (Austin)
 Account Executive, Mid-Market (Austin)
-Account Manager (Austin)
 Senior Solutions Architect, Enterprise
 Remote, Washington, United States, AMER
 Regional Director
@@ -144,6 +138,7 @@ Remote, Illinois, United States, AMER
 Enterprise Account Executive
 Remote, Minnesota, United States, AMER
 Business Development Representative (Denver)
+Remote, Massachusetts, United States, AMER
 UKI Enterprise Sales AE
 Remote, United Kingdom, EMEA
 Remote, Texas, United States, AMER
@@ -153,14 +148,12 @@ Senior Sales Compensation Analyst
 Sales Compensation Manager Systems and Analytics ( East Coast)
 Senior Value Engineer
 Senior Pricing Enablement Manager
-Account Manager (Denver)
-Account Manager (Oakland)
-Oakland, California, United States; Oakland, California, United States, AMER
 Manager, Technical Enablement
 Account Executive, Mid-Market (Denver)
 Account Executive, Mid-Market (Oakland)
 Account Executive, Commercial (Austin)
 Account Executive, Commercial (Oakland)
+Oakland, California, United States; Oakland, California, United States, AMER
 Strategic Account Manager (Denver)
 Strategic Account Manager (Oakland)
 Lead, Competitive Intelligence Specialist
@@ -168,7 +161,7 @@ Sales/Business Development Team
 Sales Development Representative, Italian and Spanish Speaker
 IRL - Dublin (dbt)
 Business Development Rep, Enterprise, DACH
-Sales Development Representative, Enterprise
+London, England, United Kingdom
 Business Development Rep, Enterprise, German Speaking
 Business Development Rep, Commercial
 Sydney, New South Wales, Australia, APAC

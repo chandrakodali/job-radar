@@ -8,7 +8,7 @@ By role
 Distributors Decorators Networks
 By organization
 Corporate merchandise Branded stores All segments
-Platform — 3.5% commission Compare everything Pricing questions
+Platform: 3.5% commission Compare everything Pricing questions
 All products
 All categories All brands
 Apparel
@@ -20,9 +20,9 @@ Drinkware Home & lifestyle Tech & electronics Print products Trade show & signag
 Log in Start free
 Branded merch. On demand.
 Branded stores and bulk orders from one platform, built for scale. Wholesale prices, no inventory.
-Start free — no credit card Book a demo
+Start free, no credit card Book a demo
 Trusted by 500+ distributors
-4.3 /5 on G2 · 25 reviews
+4.3 /5 on G2
 We launched a healthcare client store last month and within just over a week, sales were seeing a boost. The turnaround time and quality have been excellent and the automation frees me to focus on new opportunities.
 John Sease · Account Executive, The Vernon Company
 I’ve been doing web stores and e-commerce for three, four years now. Your platform is the easiest and best platform that I have used.
@@ -39,7 +39,7 @@ The platform
 Built to do the work for you.
 Turbo Store
 A live store in ten seconds.
-Stores go live in seconds, so any team, school or company can have its own — no setup project, no waiting.
+Stores go live in seconds, so any team, school or company can have its own. No setup project, no waiting.
 Learn more →
 Order Builder
 On-demand for bulk orders.
@@ -49,14 +49,14 @@ Any logo, decoration-ready.
 Upload a PNG, get production-ready artwork. No digitizing bill.
 MCP New
 Skip the UI entirely.
-Run the business from ChatGPT, Claude, Gemini or Grok — every action exposed as a tool.
+Run the business from ChatGPT, Claude, Gemini or Grok. Every action exposed as a tool.
 See all features →
 How it works
 On demand, end to end.
 Source at wholesale
 Pick from 8,000+ decorated products across 190+ brands at live cost of goods, with no minimums.
 Sell it either way
-Place a bulk order or launch a branded store — the same catalog and artwork, both on one platform.
+Place a bulk order or launch a branded store: the same catalog and artwork, both on one platform.
 Artwork and production run themselves
 Logos are digitized automatically and every order routes to the right decorator, produced on demand and shipped to the buyer.
 You get paid
@@ -64,7 +64,7 @@ Under the Launch plan, Brikl is Merchant of Record. We handle sales tax, chargeb
 See how it works →
 Customer Story
 220 account executives. One platform. Zero email-based order intake.
-The Vernon Company — PPAI #28, one of the oldest distributors in the industry, migrated its on-demand program to Brikl and rolled it out to 220+ Sales Reps.
+The Vernon Company, PPAI #28, one of the oldest distributors in the industry, migrated its on-demand program to Brikl and rolled it out to 220+ Sales Reps.
 “We launched a healthcare client store last month and within just over a week, sales were seeing a boost. The turnaround time and quality have been excellent and the automation frees me to focus on new opportunities.”
 Read the Vernon case study → See all case studies →
 Who it’s for
@@ -84,7 +84,7 @@ Branded gear, produced on demand.
 See all segments →
 Integrations
 Works with the supply chain you already know.
-Automated fulfillment through 12 partners — Taylor OnDemand, Printful Enterprise, Fulfill Engine, Koozie Group, Vantage, Rupt, and more.
+Automated fulfillment through 12 partners: Taylor OnDemand, Printful Enterprise, Fulfill Engine, Koozie Group, Vantage, Rupt, and more.
 See all partners →
 3.5% commission. Nothing else.
 Zero setup fees
@@ -99,19 +99,19 @@ Frequently Asked Questions
 What is Brikl?
 Brikl is the on-demand platform that promotional product distributors run their branded merch on. One login for sourcing, bulk orders, on-demand storefronts, artwork and payment. Source 8,000+ decorated products at wholesale, place bulk orders or launch stores in ten seconds with Turbo Store, and let production and shipping run automatically, with no inventory and no minimums.
 What does Brikl cost?
-Nothing upfront — no platform setup fee, no monthly subscription, no per-seat charge. Brikl takes a 3.5% commission on each transaction. Full details on the pricing page.
+Nothing upfront: no platform setup fee, no monthly subscription, no per-seat charge. Brikl takes a 3.5% commission on each transaction. Full details on the pricing page.
 Can I place bulk orders without building a store?
-Yes. Brikl's Order Builder takes bulk orders directly — per-size grids and order sheets on per-unit pricing, with decoration set at the item level and live margin. You don't need to launch a store first.
+Yes. Brikl's Order Builder takes bulk orders directly: per-size grids and order sheets on per-unit pricing, with decoration set at the item level and live margin. You don't need to launch a store first.
 Do I need to hold inventory?
 No. Every product on Brikl is produced on demand. When an end customer places an order, it routes automatically to a decorator for production and direct shipping. You never touch inventory, never manage stock levels, never deal with leftover product.
 What happens when a customer places an order?
-Everything after checkout runs without you. Brikl captures the payment, turns the logo into production-ready artwork, and routes the order to the right fulfillment partner automatically. The item is decorated and shipped straight to your customer, and you get a tracking number and a net payout — no emails, no POs, no handoffs to chase.
+Everything after checkout runs without you. Brikl captures the payment, turns the logo into production-ready artwork, and routes the order to the right fulfillment partner automatically. The item is decorated and shipped straight to your customer, and you get a tracking number and a net payout. No emails, no POs, no handoffs to chase.
 Who handles payments, sales tax, and chargebacks?
 For stores on the Launch Plan, Brikl acts as the Merchant of Record. We collect payments, calculate and remit sales tax across all U.S. states, and assume chargeback risk. You receive a single net payout, with no invoices to reconcile.
 For stores on the Enterprise Plan, you remain the Merchant of Record and are responsible for collecting payments and managing sales tax compliance.
 See the Pricing page for full details.
 How fast can I get a store live for a client?
-A branded store can go live the same day — and with Turbo Store, a stocked, correctly priced store takes about ten seconds. Production turnaround is typically 7–10 business days from order to delivery, depending on the fulfillment partner and decoration method.
+A branded store can go live the same day, and with Turbo Store, a stocked, correctly priced store takes about ten seconds. Production turnaround is typically 7–10 business days from order to delivery, depending on the fulfillment partner and decoration method.
 Can I keep my existing storefront?
 Yes. Build your catalogs on Brikl and run the storefront on Base44, Framer, Lovable, Shopify, Squarespace or Webflow. Linking takes a click inside the platform; products, stock and orders keep syncing with Brikl.
 More questions? Read the full FAQ →

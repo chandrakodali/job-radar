@@ -1,0 +1,12 @@
+Open roles
+Work at a Startup
+For Infrastructure or Voice, apply under Founding Engineer and mention the role in your note.
+Founding Engineer
+Build the APIs, SDKs and dashboard developers use to give agents phone numbers.
+Apply
+Founding Infrastructure Engineer
+Scale call routing and trace dropped messages across carrier networks.
+Founding Voice Engineer
+Make voice agents respond faster and handle interruptions on live calls.
+Founding GTM Engineer
+Test which launches, partnerships and search campaigns bring in paying customers.

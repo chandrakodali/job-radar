@@ -1,5 +1,4 @@
-Quantum computers may threaten today’s digital security.
-Be ready before they do.
+AI is moving fast. Quantum is coming. Your security has to be ready.
 Algorand brings post-quantum security to the digital economy, protecting assets, transactions, identities, and data with crypto-agile security already running in production.
 Talk to our team
 PQ in production since 2022

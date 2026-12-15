@@ -1,7 +1,6 @@
 Blog
 Contact Us
 Podplane Kubernetes PaaS
-Podmin container platform
 Netsy etcd alternative
 Nstance next-gen auto-scaler
 Truster OIDC & RBAC

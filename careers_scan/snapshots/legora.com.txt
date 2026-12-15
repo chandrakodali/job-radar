@@ -71,6 +71,7 @@ Skills
 Intake
 Integrations
 Fact Intelligence
+Atlas
 M&A
 Litigation
 Banking

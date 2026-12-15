@@ -6,9 +6,6 @@ Alignment is an unsolved problem with enormous stakes. We think that interpretab
 We build RL environments for open-ended interpretability tasks. These environments teach agents how to do cutting-edge research, not how to reward-hack.
 You've already used LLMs trained on our environments. Help us train the next generation.
 Open Roles
-Member of Technical Staff: Alignment
-Member of Technical Staff: Generalist - Supercompute
-Member of Technical Staff: Training & RL Research
 Contact
 Questions? Email us at
 info@dmodel.ai

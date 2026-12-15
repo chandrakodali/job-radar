@@ -131,6 +131,7 @@ Crash reporting
 Resources
 Blog
 Koin Website
+Koin Skills
 Documentation
 Youtube
 Company

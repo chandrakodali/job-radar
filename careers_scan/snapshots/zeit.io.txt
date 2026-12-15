@@ -1,98 +1,100 @@
-Index
-2FA AI Accounting CRM Controlling CreditNotes DMS DPA DataPrivacy E-Invoice E-Rechnung EN16931 Factur-X GDPR HR Integrations Newsletter Offers Professional liability insurance Recruiting Scheinselbststaendigkeit Security SickNotes Supplier contracts Teams Teamwork TimeRecording VacationManagement XRechnung ZUGFeRD
+All articles
+Topics
+E-invoicing 21 ZUGFeRD 17 XRechnung 13 Time tracking 17 Accounting 36 Controlling 5 Self-billing 6 Security 5
+Subscribe to the newsletter
+Once or twice a month: new features, important changes and reading on time tracking and e-invoicing.
+Try ZEIT.IO for free
+Time tracking, invoicing and e-invoicing in one tool. 30 days of trial, no credit card needed.
+Start for free
 Blog - Latest articles on time tracking & e-invoices
-Discover exciting articles and current updates on time tracking, e-invoicing, controlling, and HR. Dive into our blog!
+For agencies, consultancies and freelancers: guides and background on time tracking, e-invoicing, self-billing and project controlling – and what is changing in ZEIT.IO right now.
 Subscribe to new articles in your feed reader: RSS feed , Atom feed or JSON Feed .
 129 articles found
 Open items list: who owes what, and since when
 ZEIT.IO shows open items for outgoing and incoming invoices: ageing buckets, a balance per customer and supplier, a payment preview for 7, 14 and 30 days, a CSV for your tax advisor – and the list for any past cut-off date, such as 31 December.
 Accounting Controlling
-Robert Reiz | December 10, 2026 - 09:42 UTC
+December 10, 2026 · 7 min read
 Automatic payment reminders – plus 70+ more updates
 November in ZEIT.IO: invoices now chase themselves, files are stored in up to three locations, expenses support multiple VAT rates, and your tax advisor gets ready-made DATEV bookings. Plus more than 70 other updates.
 Newsletter
-Robert Reiz | December 06, 2026 - 19:31 UTC
+December 06, 2026 · 11 min read
 Timesheet PDF export straight from your time records
 Timesheet PDF export in ZEIT.IO: every filtered time record in the formats you know from invoices, built in the background and delivered by email link – without rates or amounts, in your organisation's language.
 Accounting TimeRecording
-Robert Reiz | December 06, 2026 - 09:14 UTC
+December 06, 2026 · 6 min read
 API now rejects unknown parameters with error 422
 The ZEIT.IO API rejects POST and PATCH requests with unknown fields and names them in the response. Contracts can now be fully configured via the API, and a page after the last one of a list answers with 404.
 Integrations Security
-Robert Reiz | December 06, 2026 - 07:37 UTC
+December 06, 2026 · 7 min read
 Expenses with multiple VAT rates: one receipt, one expense
 New in ZEIT.IO: every expense has lines with their own tax rate, quantity and comment. Credit notes and invoices take over each line as a line of their own, and existing expenses stay the same to the cent.
 Accounting CreditNotes
-Robert Reiz | December 04, 2026 - 07:20 UTC
+December 04, 2026 · 6 min read
 Merge expense reports: one credit note, not 15
 New in ZEIT.IO: freelancers merge their expense drafts before submitting, agencies merge pending submissions before approving. Expenses, comments and totals all end up in the oldest submission.
-Robert Reiz | December 02, 2026 - 09:04 UTC
+December 02, 2026 · 5 min read
 Resilient file storage: up to three locations
 If a data centre goes down, ZEIT.IO switches over automatically – invoices, receipts and timesheets stay available. With the audit-proof archive, invoices sit in three locations with two providers, all in Germany.
 DataPrivacy Security
-Robert Reiz | December 01, 2026 - 11:50 UTC
+December 01, 2026 · 7 min read
 Self-billing invoices for suppliers, no invoice to check
 New in ZEIT.IO: create credit notes to suppliers from scratch, e.g. for commissions or bonuses. Edit lines freely, finalize as an EN 16931 e-invoice – suppliers on ZEIT.IO receive it directly in their account.
 Accounting CreditNotes E-Invoice EN16931 ZUGFeRD
-Robert Reiz | December 01, 2026 - 08:12 UTC
+December 01, 2026 · 6 min read
 DATEV export: bookings, not retyped invoices
 ZEIT.IO exports incoming and outgoing invoices as a DATEV booking batch for SKR03 and SKR04. Together with DATEV Upload Mail your tax advisor gets document and booking – no retyping, no double export.
 Accounting Integrations
-Robert Reiz | December 01, 2026 - 07:34 UTC
 Invoice to the USA: tax category O, not AE
 Invoice to the USA or Hong Kong: ZEIT.IO sets tax category O instead of AE for company customers in 29 countries without VAT. Each organisation can edit the country list, and the e-invoice carries the exemption reason VATEX-EU-O.
 E-Invoice EN16931 XRechnung ZUGFeRD
-Robert Reiz | November 27, 2026 - 06:44 UTC
+November 27, 2026 · 6 min read
 One credit note per supplier contract on a timesheet
 New in ZEIT.IO: a timesheet with time from employees and external experts gets one credit note per supplier contract. Time from employment contracts is left out, and contracts without the credit memo procedure are skipped and named.
-Robert Reiz | November 24, 2026 - 10:46 UTC
+November 24, 2026 · 6 min read
 Four-eyes approval for incoming invoices
 Whoever uploads an incoming invoice now picks the approvers right away – ZEIT.IO sends the request by email. Separate permissions for capturing and approving turn this into an enforced four-eyes principle, recorded in the audit log.
 Accounting E-Invoice EN16931 XRechnung ZUGFeRD
-Robert Reiz | November 22, 2026 - 06:47 UTC
+November 22, 2026 · 7 min read
 Project budget without expenses: keep the fixed price clean
 Expenses you only pass on to the client no longer have to inflate the total budget. One checkbox takes the expenses budget and booked expenses out of the total – the separate expenses bar stays, and existing projects don't change.
-Robert Reiz | November 19, 2026 - 10:07 UTC
+November 19, 2026 · 6 min read
 Free e-invoice validator for ZUGFeRD and XRechnung
 The free ZEIT.IO e-invoice validator reads ZUGFeRD and XRechnung, lists errors with their location and deletes the file after the report. The new page also explains, with sources, what applies to issuing e-invoices in Germany from 1 January 2027.
-Robert Reiz | November 17, 2026 - 20:06 UTC
+November 17, 2026 · 9 min read
 Upload a signed timesheet without counting hours twice
 Freelancers now attach the signed timesheet right when they submit. Organisations assign booked time records afterwards – even to approved timesheets, with an exact check of duration and amount.
 CreditNotes TimeRecording
-Robert Reiz | November 13, 2026 - 09:52 UTC
+November 13, 2026 · 6 min read
 VIES VAT number check: no waiting, no gaps
 ZEIT.IO re-checks every day the VAT IDs that VIES couldn't check when you saved. If one doesn't exist, the freelancer or the organisation's admins get an email – and so do clients with a running supplier contract.
 Accounting Controlling E-Invoice EN16931
-Robert Reiz | November 12, 2026 - 09:34 UTC
+November 12, 2026 · 7 min read
 Automatic payment reminders for unpaid invoices
 Automatic payment reminders in ZEIT.IO: reminders go out on the days you choose, with the invoice attached as an e-invoice – ZUGFeRD (EN 16931) by default, XRechnung on request. Dunning stops once the invoice is paid.
 EN16931 XRechnung ZUGFeRD
-Robert Reiz | November 11, 2026 - 06:54 UTC
+November 11, 2026 · 7 min read
 SEPA direct debit in your e-invoices – now with the right data
 ZEIT.IO fixes SEPA direct debit in e-invoices: your customer's IBAN instead of your own, plus creditor ID and mandate reference in new fields. Your customer's accounting can match every debit to the right invoice.
-Robert Reiz | November 10, 2026 - 08:16 UTC
+November 10, 2026 · 5 min read
 Two letters that decide whether your e-invoice gets paid
 ZEIT.IO completes VAT IDs with the correct country prefix across forms, API and imports, and rejects mismatches. Your own EU VAT ID is also checked against the EU's VIES service, so e-invoices no longer bounce over a missing prefix.
-Robert Reiz | November 09, 2026 - 09:15 UTC
+November 09, 2026 · 6 min read
 Cancellation invoices that every accounting system understands
 ZEIT.IO now issues organisation cancellations as type 381 with a reference to the original invoice. PDF and XML show the same positive amounts. For existing customers: check any TypeCode rules; earlier cancellations stay as they are.
 Accounting EN16931 XRechnung ZUGFeRD
-Robert Reiz | November 08, 2026 - 11:09 UTC
+November 08, 2026 · 4 min read
 One credit note a month instead of ten – plus 70+ more updates
 October in ZEIT.IO: suppliers can get just one credit note per project and month, motor vehicle experts invoice CombiPlus damage cases, and articles, API keys and supplier contracts have gained a lot.
-Robert Reiz | November 03, 2026 - 08:31 UTC
+November 03, 2026 · 9 min read
 One credit note a month instead of ten
 New in ZEIT.IO: one credit note per supplier, project and month instead of one per timesheet. A closing day closes the month, open time and expenses are submitted automatically, with an email reminder beforehand.
 Accounting CreditNotes EN16931 TimeRecording ZUGFeRD
-Robert Reiz | October 29, 2026 - 12:20 UTC
+October 29, 2026 · 6 min read
 The hours come from the timesheet. Everything else now comes from your catalogue.
 ZEIT.IO articles: set up flat rates, licences and products once with price and unit, restrict them to customers and add them to new invoices automatically. Your CRM or shop can now manage the catalogue through the REST API.
 Accounting E-Invoice XRechnung ZUGFeRD
-Robert Reiz | October 27, 2026 - 08:35 UTC
+October 27, 2026 · 6 min read
 PHP and Node.js vulnerabilities: ZEIT.IO is not affected
 Critical flaws in PHP and Node.js? ZEIT.IO is not affected: neither runs on our servers. On top of that, we check for vulnerabilities every week and install security updates automatically.
 Security
-Robert Reiz | October 22, 2026 - 09:47 UTC
-One key. Visible once.
-ZEIT.IO now stores API keys only as a hash and encrypted. You see a new key exactly once, and the list shows only its last four characters. Your existing integrations keep running without any change.
-Robert Reiz | October 22, 2026 - 05:47 UTC
+October 22, 2026 · 4 min read

@@ -11,3 +11,4 @@ typescript nextjs redis react vue svelte
 Software Engineer - TypeScript
 Build our TypeScript SDKs and developer tools
 typescript nodejs redis npm openapi
+New: Upstash has a remote MCP server , connect your coding agent to your account

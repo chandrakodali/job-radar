@@ -1,71 +1,71 @@
-Introducing
-Quantcept — institutional-grade AI research for Wall Street professionals. Built for the desk, delivered in your terminal. Explore Quantcept → Quantcept — AI research for Wall Street. Explore →
-Openings
-Three roles, one small team.
-Each role is an unpaid, remote internship of 1–6 months, working directly with the founders. Apply takes you to a short form with the role already selected.
-01 Quant research Hiring
+Launch price until 31 December : 85 % off every plan. See what you would pay
+Three roles, one small team
+Pick one to see the work, and a screen of the terminal it belongs to.
 Quant Researcher
-Research quantitative strategies, build factor models and analyse market microstructure — inside the quant lab desks use, not in a notebook nobody else can run.
-You will work in
-AI Quant Lab
-Backtesting
-Alpha Arena
-Surface Analytics
-What you will do
+Research strategies, build factor models and study how markets really trade, inside the quant lab our customers use rather than in a notebook nobody else can run.
+What you would do
 Research signals and factor models in the AI Quant Lab
-Backtest strategies against history and put them head to head in Alpha Arena
+Test strategies against history, and against each other in Alpha Arena
 Study market microstructure and the volatility surface
 What we look for
-Statistics or maths background
-Python proficiency
-Interest in financial markets
-Type
-Internship
-Duration
-1–6 months
-Location
-Remote
-Stipend
-None, unpaid
-Apply for this role
-02 Engineering Hiring
+A background in statistics or maths
+Good Python
+An interest in markets
+You would work in AI Quant Lab, Backtesting, Alpha Arena and Surface Analytics . Apply for Quant Researcher
 QA Engineer
-Design test strategies, write automated tests and keep the terminal dependable across platforms — the screens a desk keeps open while the market is moving.
-Markets
-AI Chat
-Equity Research
-Portfolio
-Design test plans for the terminal’s screens, from markets to agentic research
-Write automated tests that catch regressions before a release
-Reproduce, isolate and track bugs through to the fix
-Testing methodologies
-Automation experience
-Attention to detail
-03 R&D Hiring
+Plan how the terminal is tested, write the tests that run by themselves, and keep it dependable on every system: these are screens people keep open while the market is moving.
+Plan tests for the terminal’s screens, from markets to agents
+Write automated tests that catch a fault before a release does
+Reproduce bugs, isolate them, and follow them through to the fix
+You know how testing is done
+You have automated some of it
+An eye for detail
+You would work in Markets, AI Chat, Equity Research and Portfolio . Apply for QA Engineer
 Research Intern
-Deep R&D at the intersection of AI and financial systems — first-principles questions that do not yet have clear answers.
-Agent Config
-Global Data
-Node Editor
-Stress-test economic models and the assumptions under them
-Study how AI reasons about markets — and where it goes wrong
-Probe the limits of our data pipelines and write up what you find
-Curiosity-driven mindset
-Background in finance, economics, CS or maths
-Comfortable with ambiguity and open-ended problems
-Why Fincept
-Why intern here.
-Shipped, not sandboxed
-Your work ships in the terminal desks actually run.
-Founder mentorship
-You work directly with the founders, with no layer between.
-Public proof
-Most work lands in the private edition; open-source contributions stay on GitHub under your name.
-Certificate and reference
-A completion certificate and a reference letter written from what you shipped.
-Apply for an internship.
-Open application
-No role that fits? Apply anyway.
-Read what we are building, then send an open application and tell us which parts of the terminal you would work on.
+Work where AI meets finance, on questions that do not have clear answers yet.
+Push economic models, and the assumptions under them, until they break
+Study how AI reasons about markets, and where it goes wrong
+Find the limits of our data, and write up what you find
+You follow your curiosity
+A background in finance, economics, computing or maths
+You are comfortable with open questions
+You would work in AI Chat, Agent Config, Global Data and Node Editor . Apply for Research Intern
+What you get, and what you do not
+You get
+Work that is used. What you build ships in the terminal, not in a sandbox.
+The founders, directly, with nobody in between.
+Something to show. Anything you contribute to open source stays on GitHub under your name.
+A certificate, and a reference written from what you shipped.
+You do not get
+Pay. These are unpaid internships, for the experience. There is no stipend.
+An office. All three roles are remote.
+Everything in public. Most of the work is in the private product, so you can describe it, not publish it.
+Who you work with
+Tilak Patel CEO & CTO
+Aviral Deep CMO
+Read about them
+From a form to a reference
+You apply
+Three short steps, about the work and about you.
+We read it
+If it looks like a match, we write to you by email.
+You build
+One to six months, remote, in the product itself.
+You leave with proof
+A certificate, and a reference that names what you shipped.
+Apply
+Unpaid, for the experience, with no stipend. Nothing is sent until the last step. Here is what we do with your details .
+Before you apply
+Something else? Write to us .
+Do I have to be a student?
+No. The form asks whether you are a student or working, so that we know how to plan with you.
+How long is it, and when does it start?
+One to six months. You name the day you can start in the form.
+Do I need a CV?
+It helps, but it is optional. A link to something you made says just as much.
+What if none of the three fits me?
+Choose “Open application” in the form, and tick the parts of the terminal you would work on.
+What happens to my details?
+None of these is you?
+Apply anyway, and tell us which part of the terminal you would work on.
 Send an open application What we are building
-Get the Terminal Meet the team

@@ -1,31 +1,38 @@
 careers
 Build the systems companies depend on.
-Join a lean, senior team in New York, on site with clients, doing the data work for the largest PE-owned companies.
+Join our team in New York. Work on site with the people who will use what you build, from the first interview through rollout.
 View open roles
 join us
-O p e n r o l e s @ P r o S i g h t s
+O p e n r o l e s a t P r o S i g h t s
 Engineering
-AI Forward Deployed Engineer
-Full-time
-New York, NY
-Senior Full-Stack Engineer
-Senior Data & Solutions Architect
-Senior Technical Lead, Cloud & Integrations
+AI Forward Deployed Engineer Full-time · New York, NY
+Work alongside a portfolio company's staff to turn a manual process into software they can run themselves.
+Watch operators work and choose a problem to solve together.
+Build a prototype using the company's own data.
+Connect it to existing systems and help the team take over.
+View full role ›
+Senior Full-Stack Engineer Full-time · New York, NY
+Build the software our engineers reuse across client engagements, from review screens to services that move data between systems.
+Identify common needs with engineers working on site.
+Build shared review queues, approval flows and audit trails.
+Test new components in live deployments and monitor reliability.
 Delivery
-AI Forward Deployed Strategist
-Origination
-Head of Growth & Origination
-How we work
-C l o s e t o t h e p r o b l e m . A c c o u n t a b l e t o t h e r e s u l t .
+AI Forward Deployed Strategist Full-time · New York, NY
+Work on site with operators to pick a costly bottleneck, then partner with an engineer to fix it and measure the result.
+Trace the workflow and identify where work stalls.
+Agree on a target and a way to measure it with management.
+Track adoption and resolve gaps in ownership or policy.
+Life at ProSights
+H o w w e w o r k
 01.
-Get close to the business.
-S i t w i t h o p e r a t o r s a n d e x e c u t i v e s . L e a r n h o w t h e b u s i n e s s r e a l l y r u n s .
+Learn the business
+S i t w i t h o p e r a t o r s a n d w a t c h h o w a d e c i s i o n g e t s m a d e .
 02.
-Make it real
+Test an idea
 03.
 Put it to work
 04.
-Scale what works
-G e t t o w o r k i n g s o f t w a r e i n 4 8 h o u r s — n o t a n o t h e r s l i d e d e c k .
-P u t p r o d u c t i o n s o f t w a r e o n r e a l d a t a i n r o u g h l y f o u r w e e k s .
-C a r r y w h a t w o r k s a c r o s s t h e p o r t f o l i o s o e v e r y e n g a g e m e n t s t a r t s a h e a d .
+Expand what works
+U s e a r e a l r e c o r d t o s h o w t h e t e a m w h a t w o u l d c h a n g e .
+C o n n e c t t h e n e w p r o c e s s t o t h e s y s t e m s e m p l o y e e s u s e e v e r y d a y .
+C h e c k a d o p t i o n a n d r e s u l t s b e f o r e t a k i n g t h e p r o c e s s t o a n o t h e r t e a m .
