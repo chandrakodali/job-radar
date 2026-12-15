@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**82 jobs**, newest first. Updated Mon Dec 14, 7:49 PM CST from 16,194 company job boards and other sources.
+**82 jobs**, newest first. Updated Mon Dec 14, 8:32 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 88 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,492 matching jobs that job sites and feeds listed this week, 4,016 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (21)](#tuesday-dec-8-21) · [Mon 7 (1)](#monday-dec-7-1)
 
@@ -125,7 +127,7 @@ Jump to: [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) ·
 |---|---|---|---|---:|---|
 | 10:49 PM | [Software Engineer - Java/ Go, RestAPI - GNST](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016942) | American Express | Phoenix, AZ, United States +1 more (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
@@ -221,7 +223,6 @@ Jump to: [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) ·
 | 9:25 AM | [Senior Application Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353158) | Oracle | United States | 25 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 11:00 PM | [Senior Java Developer](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/57994) | Corpay | US | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:28 PM | [Sr Software Engineer, Core Services](https://boards.greenhouse.io/blacksky/jobs/8930128002?gh_jid=8930128002) | BlackSky | Seattle, WA; Remote, USA (remote) | 27 | rules: 6+ yrs exp; senior title; requires Java; needs: must be a U.S.… |
-| 7:11 PM | [JAVA Developer](https://jobs.lever.co/jobgether/772201d5-cc9b-4567-947e-b5026144fc28) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Senior Software Engineer, Tokenomics](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032696EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 18 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 
 </details>
