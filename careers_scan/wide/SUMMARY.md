@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-13.
+Updated 2026-12-15.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28475
-- 2: 142799
-- 3: 403207
-- 4: 119621
-- 5: 38839
+- 1: 28306
+- 2: 142850
+- 3: 403304
+- 4: 119639
+- 5: 38842
 - 9: 130771
 
 ## By category
 
 - unknown: 130771
-- ats: 54034
+- ats: 54038
 - blocked: 3820
-- careers_page_unclear: 374719
-- doc: 1577
-- email: 69940
-- external_board: 9547
-- form: 99757
+- careers_page_unclear: 374808
+- doc: 1576
+- email: 69909
+- external_board: 9548
+- form: 99671
 - js_only: 620
-- no_careers_page: 56040
-- no_openings: 28488
-- robots_disallowed: 9728
-- unreachable: 24671
+- no_careers_page: 56053
+- no_openings: 28496
+- robots_disallowed: 9729
+- unreachable: 24673
 
 ## By us
 
 - unknown: 130771
-- non_us: 49329
-- unknown: 380345
-- us: 303267
+- non_us: 49344
+- unknown: 380343
+- us: 303254
 
 ## By via
 
 - unknown: 130771
-- archive: 57934
-- live: 675007
+- archive: 58167
+- live: 674774
 
 ## Tier 1 sites
 
@@ -84,6 +84,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - %sitename% (virtualecholab.com)
 - %sitename% (vrstgamer.com)
 - %sitename% (yourlocalinsightjournal.com)
+- & College Promise (stanly.edu)
 - & Grow With Us (alotsolutions.com)
 - & Grow With Us (cureayurvedic.com)
 - & Grow Your Future (logix-solutions.net)
@@ -95,6 +96,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
+- & Opportunities in Germany (holzerscientific.com)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Recruitment Opportunities (elmex.net)
@@ -111,6 +113,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
+- - Career with Clarity (mindsproutcareer.com)
 - - Katikies Hotels Greece (katikies.com)
 - - Top Shelf Electric - (topshelfelectric.com)
 - -CUSTOMER VALUE- (rtizen.com)
@@ -118,7 +121,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - . in Tech, Consulting & Digital. (datamatics.com)
 - . KB-12 (kb-12.com)
 - ... And We Were Heard (andwewereheard.org)
-- .:. Algo Brainz .:. (nvdatla.com)
 - .:: RnD4U ::. Ideas become reality (rnd4u.com)
 - .::. PowerWeb IT (powerwebit.com)
 - .::WELCOME TO TANA SYSTEMS::. (tanasystems.com)
@@ -144,7 +146,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 10gminds Digital marketing in vizag (10gminds.com)
 - 10Lines (10linesrobots.com)
 - 10multiply (10multiply.com)
-- 10Pie (10pie.com)
 - 10th Judicial Circuit Court (flcourts.org)
 - 10X Interactive (10xinteractive.com)
 - 10xDS (10xds.com)
@@ -242,7 +243,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
 - 3CX Phone System (3cxhost.com)
+- 3D Architectural Visualization (yantramstudio.com)
 - 3D International (3di-bahrain.com)
 - 3D Productions (3d-productions.net)
-- 3dEYE (3deye.ai)
-- 3Di Systems - 3Di Systems (3disystems.com)
