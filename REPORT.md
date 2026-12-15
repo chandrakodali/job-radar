@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Tue Dec 15, 8:24 AM CST from 16,194 company job boards and other sources.
+**193 jobs**, newest first. Updated Tue Dec 15, 8:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (37)](#tuesday-dec-8-37)
+Coverage check: of 4,305 matching jobs that job sites and feeds listed this week, 2,595 (60%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (36)](#tuesday-dec-8-36)
 
 ## Tuesday, Dec 15 (5)
 
@@ -200,7 +202,7 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
 | 12:00 AM | [Building Automation Specialist, Networked Infrastructure System Suppo…](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9931) | Htseng | Houston, TX, US | 65 |  |
 
-## Tuesday, Dec 8 (37)
+## Tuesday, Dec 8 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -240,15 +242,19 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 10:14 AM | [Infrastructure Engineer I](https://boards.greenhouse.io/relativity/jobs/8975125002?gh_jid=8975125002) | Relativity Space | Stennis Space Center, Mississippi, Unit… | 75 | entry-level title |
 | 9:56 AM | [L3 SRE](https://virtasant.teamtailor.com/jobs/8856492-l3-sre) | Virtasant | Austin, United States | 65 |  |
 | 9:36 AM | [IT Operations Engineer (f/m/d)](https://screeningeagle.jobs.personio.de/job/2926382) | Screeningeagle Jobs Personio … | Pittsburgh | 50 |  |
-| 8:32 AM | [Internal Platform Engineer](https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30) | Exa | San Francisco / New York | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (349)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (354)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:02 PM | [CAD Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&ccId=19000101_000001&jobId=9201327721987_7&lang=en_US) | 83Dc9318 3388 4A8D A7F8 86616… | Rockville, MD | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Sr. Quality & Reliability Engineer, Annapurna Labs](https://www.amazon.jobs/en/jobs/10629325/sr-quality-reliability-engineer-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Austin, Texas, USA | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| 8:25 AM | [Cloud Security Engineer – Vulnerability Management (5910)](https://www.smxtech.com/careers/?gh_jid=8234601003) | Smxtech | United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
+| 8:18 AM | [Windows System Administrator (Remote Opportunity)](https://vetsez.breezy.hr/p/333a816e1f4901-windows-system-administrator-remote-opportunity) | VetsEZ | Atlanta, GA | 45 | rules: no future H-1B sponsorship; needs: Public Trust clearance |
+| 8:00 AM | [Energy and Reliability Engineer](https://eaton.eightfold.ai/careers/job/687240740063) | Eaton | Syracuse, NY, US; Highland, IL, US; TIM… (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:53 AM | [Cloud Engineer II](https://job-boards.greenhouse.io/devtechnology/jobs/8986029002) | Dev Technology Group | Hybrid (hybrid) | 45 | rules: 5+ yrs exp; needs: public trust clearance |
 | 6:39 AM | [Network Engineer](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167206869-network-engineer-) | City of Philadelphia | Philadelphia, PA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
