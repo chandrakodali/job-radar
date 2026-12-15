@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Tue Dec 15, 6:24 AM CST from 16,194 company job boards and other sources.
+**195 jobs**, newest first. Updated Tue Dec 15, 6:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,264 matching jobs that job sites and feeds listed this week, 2,570 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (38)](#tuesday-dec-8-38)
 
@@ -249,6 +251,7 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:39 AM | [Network Engineer](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167206869-network-engineer-) | City of Philadelphia | Philadelphia, PA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 4:57 AM | [FinOps Associate](https://jobs.ashbyhq.com/pragmatike/40bb6d3e-3638-41ba-802d-bb4b9d864b1c) | Pragmatike | San Francisco (remote) | 57 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
 | 12:05 AM | [Azure Cloud Engineer](https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -583,7 +586,6 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 7:44 AM | [Senior Cloud and Systems Integration Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917330343) | Mtsi Va | Lorton, VA, US (onsite) | 50 | rules: 15+ yrs exp; senior title; needs: TS/SCI clearance |
 | 6:59 AM | [Production Engineer](https://jobs.lever.co/erg/d2038a6a-b2d5-4c4a-97f2-27e4bf262dc3) | Eastern Research Group | Indian Head, MD (onsite) | 50 | rules: 4+ yrs exp; needs: security clearance |
 | 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 6:06 AM | [Network Engineer](https://ericsson.eightfold.ai/careers/job/563121777679983) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Reliability Engineer, Rotating Equipment](https://jobs.dayforcehcm.com/en-US/calumet/CANDIDATEPORTAL/jobs/8803) | Calumet | Shreveport, LA, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Information Technology Supervisor, Infrastructure and Systems Enginee…](https://careers-hackensackmeridianhealth.icims.com/jobs/190664/information-technology-supervisor%2c-infrastructure-and-systems-engineering/job) | Hackensack Meridian Health | Iselin, NJ, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
