@@ -1,18 +1,22 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Tue Dec 15, 1:15 PM CST from 16,194 company job boards and other sources.
+**54 jobs**, newest first. Updated Tue Dec 15, 2:00 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (7)](#tuesday-dec-15-7) · [Mon 14 (9)](#monday-dec-14-9) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (3)](#tuesday-dec-8-3)
+Coverage check: of 903 matching jobs that job sites and feeds listed this week, 511 (56%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (7)
+Jump to: [Tue 15 (9)](#tuesday-dec-15-9) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (3)](#tuesday-dec-8-3)
+
+## Tuesday, Dec 15 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:09 PM | [Sr Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200698628/sr-network-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 | 12:53 PM | [Network Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66633) | Ford Motor Company | Allen Park, MI, United States (hybrid) | 65 | 3+ yrs exp |
+| 12:53 PM | [Network Engineer](https://ford.eightfold.ai/careers/job/563568453346572) | Ford | Allen Park, MI, US (onsite) | 65 | 3+ yrs exp |
 | 11:49 AM | [Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200684650/network-engineer-infrastructure-services) | Apple | United States of America | 65 |  |
 | 11:10 AM | [Connectivity Engineer 2](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12907) | Hologic | United States | 55 | 2+ yrs exp; network work in the text |
 | 10:03 AM | [Sr. Network Analyst](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429744) | Eohh Fa Us2 Oraclecloud Com | Houston, TX, United States | 70 | 2+ yrs exp; senior title |
@@ -20,11 +24,12 @@ Jump to: [Tue 15 (7)](#tuesday-dec-15-7) · [Mon 14 (9)](#monday-dec-14-9) · [S
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 65 |  |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 85 | entry-level title; 2+ yrs exp |
 
-## Monday, Dec 14 (9)
+## Monday, Dec 14 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Network Technician](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17300) | Kgs | Durham, NC, US | 65 |  |
+| 11:00 PM | [LAN/WAN Engineer](https://careers-pgworks.icims.com/jobs/2259/lan-wan-engineer/job) | Philadelphia Gas Works | Philadelphia, PA, United States | 60 | 3+ yrs exp |
 | 7:48 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732525) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
 | 4:24 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731381) | Knight Federal Solutions Inc | Virginia Beach, VA, United States | 60 | 4+ yrs exp |
 | 3:38 PM | [Network Engineer 2 (Commerce IT)](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33812) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 50 | 3+ yrs exp |
@@ -99,13 +104,17 @@ Jump to: [Tue 15 (7)](#tuesday-dec-15-7) · [Mon 14 (9)](#monday-dec-14-9) · [S
 | 6:07 PM | [Network Operations Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ea0d6dd-d104-4b54-b37d-58026df56940&ccId=19000101_000001&jobId=9201899794388_60&lang=en_US) | 2Ea0D6Dd D104 4B54 B37D 58026… | Marietta, GA | 75 | 1+ yrs exp |
 | 2:22 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/chicagotrading/jobs/4761492005) | Chicago Trading Company | Chicago, Illinois, United States | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:53 PM | [System Administrator I - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 40 | rules: entry-level title; 5+ yrs exp; network work in the text; needs… |
+| 7:44 PM | [Network Engineer - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469755) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 45 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
 | 4:05 PM | [Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734515) | Ryan Consulting Group Inc | Owego, NY, United States +1 more | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
+| 2:00 PM (seen) | [Network Security Engineer II Remote](https://nssfed.catsone.com/careers/1396-General/jobs/16881725-Network-Security-Engineer-II-Remote/) | Nssfed |  | 25 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
+| 12:52 PM | [Infrastructure Engineer III - Network Engineering](https://hcal.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2398) | Subaru | Camden, NJ, United States | 50 | rules: 6+ yrs exp; senior title; E-Verify; asks for 6+ years of exper… |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer I](https://tapengineering.applytojob.com/apply/TpbIJsrhkK/Network-Engineer-I) | TAP Engineering | Annapolis Junction, MD | 55 | rules: entry-level title; 7+ yrs exp; needs: TS/SCI clearance |
 | date only | [Systems Administrator I](https://tapengineering.applytojob.com/apply/Zqlc7EpMgQ/Systems-Administrator-I) | TAP Engineering | Annapolis Junction, MD | 40 | rules: entry-level title; 8+ yrs exp; network work in the text; needs… |
