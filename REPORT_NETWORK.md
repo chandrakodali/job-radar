@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Mon Dec 14, 10:55 PM CST from 16,149 company job boards and other sources.
+**48 jobs**, newest first. Updated Mon Dec 14, 11:13 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 822 matching jobs that job sites and feeds listed this week, 469 (57%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8) · [Mon 7 (1)](#monday-dec-7-1)
+Jump to: [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (8)](#tuesday-dec-8-8)
 
 ## Monday, Dec 14 (8)
 
@@ -92,12 +90,6 @@ Jump to: [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sa
 | date only | [Senior Network Engineer -Zero Trust](https://lentechinc.applytojob.com/apply/EsfGi8j0f2/Senior-Network-Engineer-Zero-Trust) | Lentech Inc. | Linthicum, MD | 55 | senior title, years not stated |
 | 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States | 75 | 2+ yrs exp |
 | 12:00 AM | [Network Operations Specialist](https://jobs.dayforcehcm.com/en-US/arium/CANDIDATEPORTAL/jobs/444) | Arium | Florida, FL, US; Pennsylvania, PA, US; … (remote) | 72 | 2+ yrs exp |
-
-## Monday, Dec 7 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 85 | entry-level title; 2+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (95)
 
