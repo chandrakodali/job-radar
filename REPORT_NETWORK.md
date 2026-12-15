@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 15, 8:18 AM CST from 16,194 company job boards and other sources.
+**47 jobs**, newest first. Updated Tue Dec 15, 9:00 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 871 matching jobs that job sites and feeds listed this week, 495 (56%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (6)](#tuesday-dec-8-6)
 
@@ -95,7 +97,7 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (8)](#monday-dec-14-8) · [S
 | 12:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 55 | repost |
 | date only | [Senior Network Engineer -Zero Trust](https://lentechinc.applytojob.com/apply/EsfGi8j0f2/Senior-Network-Engineer-Zero-Trust) | Lentech Inc. | Linthicum, MD | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -189,8 +191,6 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (8)](#monday-dec-14-8) · [S
 | date only | [Sr. Systems Engineer / Cloud Administrator](https://ngc.eightfold.ai/careers/job/1340070439904) | Ngc | US (onsite) | 35 | rules: 6+ yrs exp; senior title; network work in the text; needs: CLE… |
 | date only | [Senior Network Security Engineer](https://hp.eightfold.ai/careers/job/44485225) | Hp | Spring, TX, US; Austin, TX, US (onsite) | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:32 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/goodsservices/jobs/8227798003) | Goodsservices | Mexico-Hybrid, US-Hybrid (hybrid) | 50 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
-| 8:55 AM | [System Administrator Level III](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589167) | Daca5984 27Fe 4268 9245 25C20… | USA (remote) | 27 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
-| 8:31 AM | [Network Engineer 3 (Commerce IT)](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32722) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:00 AM | [Senior Systems Engineer](https://jobs.dayforcehcm.com/en-US/eci/candidateportal/jobs/965) | Eci | Dallas, TX, US; Chicago, IL, US | 30 | rules: 6+ yrs exp; senior title; network work in the text; asks for 6… |
 | 11:00 PM | [Network/Software Engineer](https://careers-stellantsystems.icims.com/jobs/2487/network-software-engineer/job) | Stellant Systems | Torrance, CA, United States | 30 | rules: 6+ yrs exp; network work in the text; needs: secret clearance |
 | 11:00 PM | [Network Security Engineer](https://careers-dminc.icims.com/jobs/29394/network-security-engineer/job) | DMI | Baltimore, MD, United States | 45 | rules: 8+ yrs exp; needs: Must be a U.S. Citizen |
