@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Tue Dec 15, 9:07 AM CST from 16,149 company job boards and other sources.
+**195 jobs**, newest first. Updated Tue Dec 15, 9:24 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,309 matching jobs that job sites and feeds listed this week, 2,598 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (6)](#tuesday-dec-15-6) · [Mon 14 (38)](#monday-dec-14-38) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (36)](#tuesday-dec-8-36)
 
@@ -245,7 +243,7 @@ Jump to: [Tue 15 (6)](#tuesday-dec-15-6) · [Mon 14 (38)](#monday-dec-14-38) · 
 | 9:56 AM | [L3 SRE](https://virtasant.teamtailor.com/jobs/8856492-l3-sre) | Virtasant | Austin, United States | 65 |  |
 | 9:36 AM | [IT Operations Engineer (f/m/d)](https://screeningeagle.jobs.personio.de/job/2926382) | Screeningeagle Jobs Personio … | Pittsburgh | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (351)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (347)
 
 <details><summary>Show</summary>
 
@@ -581,10 +579,6 @@ Jump to: [Tue 15 (6)](#tuesday-dec-15-6) · [Mon 14 (38)](#monday-dec-14-38) · 
 | 9:38 AM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352524) | Oracle | Nashville, TN, United States | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:32 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/goodsservices/jobs/8227798003) | Goodsservices | Mexico-Hybrid, US-Hybrid (hybrid) | 35 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 9:21 AM | [Senior Site Reliability Engineer (SRE)](https://jobs.ashbyhq.com/Tabs/67bdf965-fb8b-4cbd-b852-50e453dfe10d) | Tabs | New York City, NY (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 8:59 AM | [System Administrator](https://job-boards.greenhouse.io/strivehealth/jobs/4734689006) | Strivehealth | United States | 25 | rules: 6+ yrs exp; no future H-1B sponsorship; asks for 6+ years of e… |
-| 8:58 AM | [Reliability Engineer](https://job-boards.greenhouse.io/bevicareers/jobs/4540420009) | Bevi | Boston | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 8:55 AM | [System Administrator Level III](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4589167) | Daca5984 27Fe 4268 9245 25C20… | USA (remote) | 27 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
-| 8:51 AM | [Sr Reliability Engineer](https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19945) | ADI Global Distribution | Charlotte, NC, United States (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:00 AM | [Reliability Engineer, Rotating Equipment](https://jobs.dayforcehcm.com/en-US/calumet/CANDIDATEPORTAL/jobs/8803) | Calumet | Shreveport, LA, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Information Technology Supervisor, Infrastructure and Systems Enginee…](https://careers-hackensackmeridianhealth.icims.com/jobs/190664/information-technology-supervisor%2c-infrastructure-and-systems-engineering/job) | Hackensack Meridian Health | Iselin, NJ, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
