@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**307 jobs**, newest first. Updated Tue Dec 15, 4:12 AM CST from 16,194 company job boards and other sources.
+**308 jobs**, newest first. Updated Tue Dec 15, 4:55 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 214 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (55)](#tuesday-dec-8-55)
+Coverage check: of 3,266 matching jobs that job sites and feeds listed this week, 1,299 (39%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (3)
+Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (55)](#tuesday-dec-8-55)
+
+## Tuesday, Dec 15 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Engineer](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/) | Super Micro Computer | San Jose, California, United States | 85 | 0-2 yrs exp; entry level (from the text) |
+| 4:57 AM | [FinOps Associate](https://jobs.ashbyhq.com/pragmatike/40bb6d3e-3638-41ba-802d-bb4b9d864b1c) | Pragmatike | San Francisco (remote) | 72 | entry-level title |
 | 12:39 AM | [Administrative Support Associate](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/199062) | Northwell Health | Lake Success, Nassau, United States +5 … | 85 | entry-level title; 0-2 yrs exp; repost |
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 
@@ -355,7 +358,7 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 7:24 AM | [AI Deployment Analyst](https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11) | Silna Health | NYC | 75 | entry level (from the text) |
 | 5:02 AM | [Business Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300866-business-analyst) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1506)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
 
 <details><summary>Show</summary>
 
@@ -367,6 +370,8 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · 
 | date only | [GTM Support Specialist](https://autodesk.eightfold.ai/careers/job/1443155051072) | Autodesk | Barcelona, CT, ES; Barcelona, CT, ES (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [JAVA - FHIR Developer](https://coventek.bamboohr.com/careers/721) | Coventek | Salt Lake City, Utah, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Cybersecurity GRC Risk Analyst](https://coventek.bamboohr.com/careers/722) | Coventek | DesMoines, Iowa, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 4:55 AM (seen) | [Platform Operation Specialist, Trust & Safety](https://lifeattiktok.com/search/7719464497761831221) | TikTok | San Jose, California, United States of … | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 4:38 AM | [API Engineer](https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e) | Supabase | Remote, AMER (remote) | 47 | rules: 5+ yrs exp; location unclear; priority company; asks for 5+ ye… |
 | 3:03 AM | [Data Analyst](https://jobs.smartrecruiters.com/JSHeldLLC/744000167109068-data-analyst) | J.S. Held | Fairview Heights, IL, United States (hybrid) | 50 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 2:21 AM | [Data Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2645b8ca-2593-4dd4-b66d-219366406667&ccId=19000101_000001&jobId=9204701941029_53&lang=en_US) | 2645B8Ca 2593 4Dd4 B66D 21936… | Denver, CO | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:28 AM (seen) | [Software Engineer - SWE](https://app.dover.com/apply/conduit/e0729d9c-de9f-455b-a58d-9c850742c4ed) | Conduit | San Francisco, CA (hybrid) | 40 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
@@ -759,7 +764,5 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 4:49 PM | [Lab ServiceNow Integration Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7755548e-7665-4c05-8fec-aec728992b42&ccId=19000101_000001&jobId=9201540199773_4&lang=en_US) | 7755548E 7665 4C05 8Fec Aec72… | McLean, VA | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 4:32 PM | [Magnetic Sensing System Engineer](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019857) | Texas Instruments | Dallas, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:23 PM (seen) | [Technical Support Technician / Part-Time / Spectrum Catering Concessi…](https://careers-ovg.icims.com/jobs/41548/technical-support-technician-%7c-part-time-%7c-spectrum-catering-concessions/job) | Oak View Group |  | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:23 PM (seen) | [RF Test Technician- MMIC Full-Time Carlsbad,             California](https://jobs.jobvite.com/mini-circuits-review/job/oaxwAfwx) | Mini-Circuits | Carlsbad, California | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:23 PM (seen) | [Network Engineer (Gov't Tech)](https://jobs.jobvite.com/sikichcareers/job/oSkdBfwK) | Sikich | Washington, District Of Columbia | 30 | rules: 7+ yrs exp; needs: Must be a United States Citizen |
 
 </details>
