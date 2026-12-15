@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Tue Dec 15, 6:54 AM CST from 16,194 company job boards and other sources.
+**194 jobs**, newest first. Updated Tue Dec 15, 7:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,268 matching jobs that job sites and feeds listed this week, 2,573 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (37)](#tuesday-dec-8-37)
 
@@ -242,12 +244,13 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 9:36 AM | [IT Operations Engineer (f/m/d)](https://screeningeagle.jobs.personio.de/job/2926382) | Screeningeagle Jobs Personio … | Pittsburgh | 50 |  |
 | 8:32 AM | [Internal Platform Engineer](https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30) | Exa | San Francisco / New York | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (352)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (351)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:39 AM | [Network Engineer](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167206869-network-engineer-) | City of Philadelphia | Philadelphia, PA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 4:57 AM | [FinOps Associate](https://jobs.ashbyhq.com/pragmatike/40bb6d3e-3638-41ba-802d-bb4b9d864b1c) | Pragmatike | San Francisco (remote) | 57 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
@@ -581,8 +584,6 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 8:08 AM | [Site Reliability Engineer (IC3)](https://jobs.lever.co/jobgether/ec55da77-4705-468d-b6c9-4608e4e840db) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:00 AM | [Senior Network Reliability Engineer](https://fiber.google.com/careers/job/?gh_jid=6270147004) | Googlefiber | Remote (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:44 AM | [Senior Cloud and Systems Integration Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917330343) | Mtsi Va | Lorton, VA, US (onsite) | 50 | rules: 15+ yrs exp; senior title; needs: TS/SCI clearance |
-| 6:59 AM | [Production Engineer](https://jobs.lever.co/erg/d2038a6a-b2d5-4c4a-97f2-27e4bf262dc3) | Eastern Research Group | Indian Head, MD (onsite) | 50 | rules: 4+ yrs exp; needs: security clearance |
-| 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 12:00 AM | [Reliability Engineer, Rotating Equipment](https://jobs.dayforcehcm.com/en-US/calumet/CANDIDATEPORTAL/jobs/8803) | Calumet | Shreveport, LA, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Information Technology Supervisor, Infrastructure and Systems Enginee…](https://careers-hackensackmeridianhealth.icims.com/jobs/190664/information-technology-supervisor%2c-infrastructure-and-systems-engineering/job) | Hackensack Meridian Health | Iselin, NJ, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
