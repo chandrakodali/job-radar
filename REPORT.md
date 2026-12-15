@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**193 jobs**, newest first. Updated Tue Dec 15, 12:37 PM CST from 16,149 company job boards and other sources.
+**188 jobs**, newest first. Updated Tue Dec 15, 12:54 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-77 repeat listings (same company and title in another place or on another source) are merged into one row.
+76 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,359 matching jobs that job sites and feeds listed this week, 2,625 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (38)](#monday-dec-14-38) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (22)](#tuesday-dec-8-22)
+Jump to: [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (38)](#monday-dec-14-38) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (17)](#tuesday-dec-8-17)
 
 ## Tuesday, Dec 15 (18)
 
@@ -216,7 +214,7 @@ Jump to: [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (38)](#monday-dec-14-38) �
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
 | 12:00 AM | [Building Automation Specialist, Networked Infrastructure System Suppo…](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9931) | Htseng | Houston, TX, US | 65 |  |
 
-## Tuesday, Dec 8 (22)
+## Tuesday, Dec 8 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -237,13 +235,8 @@ Jump to: [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (38)](#monday-dec-14-38) �
 | 1:25 PM | [Software Engineer, ML Data Infrastructure](https://jobs.ashbyhq.com/generalist/cf400821-47b3-48a5-b128-a3d27f10b614) | Generalist | San Francisco Bay Area (San Mateo) (onsite) | 70 |  |
 | 1:14 PM | [Sr Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073) | Okta | Washington D.C. | 60 | 4+ yrs exp; senior title |
 | 1:07 PM (seen) | [Cloud Onboarding Engineer](https://ats.rippling.com/conceptplus/jobs/50e6d4ff-a9a3-4557-9d5b-6c70f98157e8) | Concept Plus | Reston, VA (onsite) | 55 | repost |
-| 12:53 PM | [Data infrastructure and devops experience (terraform, CI/CD, etc.)](https://news.ycombinator.com/item?id=50812696) | DataSF | Hybrid (in San Francisco) | 65 |  |
-| 12:46 PM | [Software Engineer, Simulation Infrastructure](https://jobs.ashbyhq.com/generalist/ada3a2c2-69f6-4e9e-a787-5ec9d9afb233) | Generalist | San Francisco Bay Area (San Mateo) (onsite) | 70 |  |
-| 12:37 PM (seen) | [DevOps Engineer](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16829906-DevOps-Engineer/) | Newgentechnologies |  | 45 | 3+ yrs exp |
-| 12:37 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 40 |  |
-| 12:37 PM (seen) | [IT Operations Engineer - Onsite Mt Laurel NJ 2nd Shift.](https://bluemantis.pinpointhq.com/en/postings/2258ef11-9597-4444-a39e-4f20b531e4d9) | Bluemantis | Onsite (onsite) | 40 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (351)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (349)
 
 <details><summary>Show</summary>
 
@@ -385,7 +378,6 @@ Jump to: [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (38)](#monday-dec-14-38) �
 | 12:27 PM | [Network Engineer (Platform)](https://jobs.ashbyhq.com/northwoodspace/1d6dacd1-7378-47e8-9122-b8ba19679beb) | Northwood Space | Torrance, CA | 50 | rules: needs: must be a U.S. citizen |
 | 12:23 PM | [Infrastructure Engineer, Edge/Onprem (Platform)](https://jobs.ashbyhq.com/northwoodspace/fb30ca50-20f9-4d2c-bb99-6687eaf519ed) | Northwood Space | Washington D.C. (onsite) | 65 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 11:02 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/35c8f12e-2a4b-4c91-b1e2-4fc1d5ac0c86) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
-| date only | [Systems Administrator](https://apply.workable.com/saalex/j/F569FBC2ED/) | Saalex | Patuxent River, Maryland, United States… | 30 | rules: 7+ yrs exp; needs: Security Clearance |
 | date only | [Senior Reliability Engineer, DGX Cloud](https://nvidia.eightfold.ai/careers/job/893399247116) | Nvidia | Santa Clara, CA, US; US (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Wafer Level Reliability Engineer](https://micron.eightfold.ai/careers/job/45979641) | Micron | Boise, ID, US (onsite) | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Senior Systems Administrator](https://apply.workable.com/thrive-7/j/88FA5C7D75/) | Thrive 7 | Foxborough, Massachusetts, United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
@@ -396,6 +388,7 @@ Jump to: [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (38)](#monday-dec-14-38) �
 | date only | [Expert Digital Reliability Engineer](https://jobdetails.nestle.com/job/St_-Louis-Expert-Digital-Reliability-Engineer-MO-63102/1465623333/) | Nestle | St. Louis, MO, United States | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Windows Systems Engineer, Region Services Corporate Infrastructure (V…](https://www.amazon.jobs/en/jobs/10627167/windows-systems-engineer-region-services-corporate-infrastructure-vector-team) | Amazon Development Center U.S… | Jessup, Maryland, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | date only | [Senior Platform Software Engineer – AI/ML & GPU Infrastructure](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028133EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [Systems Administrator](https://apply.workable.com/saalex/j/F569FBC2ED/) | Saalex | Patuxent River, Maryland, United States | 30 | rules: 7+ yrs exp; needs: Security Clearance |
 | date only | [Observability & Network Latency Engineer  - C13 - IRVING](https://citi.eightfold.ai/careers/job/859039428278) | Citi | Irving, TX, US; Jacksonville, FL, US; T… (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Production Engineer](https://cintel.bamboohr.com/careers/603) | Cintel | Huntsville, Alabama | 30 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | date only | [Network Engineer Subject Matter Expert (SME)](https://apply.workable.com/ignite-33/j/8790CC7054/) | Ignite 33 | Suitland, Maryland, United States | 30 | rules: 12+ yrs exp; needs: must be U.S. citizen |
@@ -573,8 +566,6 @@ Jump to: [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (38)](#monday-dec-14-38) �
 | 12:51 PM | [Senior Spacecraft Build Reliability Engineer, Hardware](https://job-boards.greenhouse.io/vardaspace/jobs/8228700003) | Varda Space | El Segundo, California, United States | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: ITAR |
 | 12:43 PM | [Structural Engineer, Data Center Infrastructure](https://job-boards.greenhouse.io/anthropic/jobs/5499889008) | Anthropic | Remote-Friendly (Travel Required), Unit… (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:32 PM | [Senior Program Engineer, IT Services & Cloud Operations](https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Keeper Security | Remote, US (Anywhere in the World) (remote) | 57 | rules: senior title, years not stated; E-Verify; needs: security clea… |
-| 12:30 PM | [Senior Engineer I, DevOps](https://jobs.ashbyhq.com/persona.ai/543158fc-6557-4ad7-b275-fb694816d9f7) | Persona AI | Houston, TX | 55 | rules: entry-level title; 5+ yrs exp; senior title; asks for 5+ years… |
-| date only | [Site Reliability Engineer](https://autodesk.eightfold.ai/careers/job/1443154899966) | Autodesk | GA,US; GA,US (remote) | 42 | rules: 5+ yrs exp; needs: requires U.S. citizenship |
 | date only | [Senior SDM, Test Infrastructure & Automation, Amazon Leo, D2D Software](https://www.amazon.jobs/en/jobs/10623698/senior-sdm-test-infrastructure-automation-amazon-leo-d2d-software) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 45 | rules: 10+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [Technical Leader - AIOps & Agentic Platform](https://careers.cisco.com/global/en/job/CISCISGLOBAL2022568EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Cloud DevOps Engineer](https://apply.workable.com/appgate/j/E2DDDD4B91/) | Appgate | United States (remote) | 57 | rules: 4+ yrs exp; needs: secret clearance |
