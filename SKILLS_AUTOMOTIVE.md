@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2004 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2005 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -9,10 +9,10 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | Embedded software | 1068 jobs (53%) | 768 (38%) |
-| C++ | 911 jobs (45%) | 606 (30%) |
-| Python | 777 jobs (39%) | 480 (24%) |
+| C++ | 912 jobs (45%) | 607 (30%) |
+| Python | 778 jobs (39%) | 481 (24%) |
 | C | 667 jobs (33%) | 445 (22%) |
-| Controls/algorithms | 655 jobs (33%) | 315 (16%) |
+| Controls/algorithms | 656 jobs (33%) | 316 (16%) |
 | CAN/CAN FD | 561 jobs (28%) | 294 (15%) |
 | Functional safety | 511 jobs (25%) | 215 (11%) |
 | Requirements engineering | 453 jobs (23%) | 147 (7%) |
@@ -22,7 +22,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Automotive software | 332 jobs (17%) | 119 (6%) |
 | Git | 331 jobs (17%) | 190 (9%) |
 | Agile/Scrum/Jira | 317 jobs (16%) | 143 (7%) |
-| Jenkins/CI | 301 jobs (15%) | 133 (7%) |
+| Jenkins/CI | 302 jobs (15%) | 134 (7%) |
 | Code reviews | 287 jobs (14%) | 48 (2%) |
 | ISO 26262 | 271 jobs (14%) | 135 (7%) |
 | Software integration/build/release | 270 jobs (13%) | 111 (6%) |
