@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**200 jobs**, newest first. Updated Tue Dec 15, 5:07 PM CST from 16,149 company job boards and other sources.
+**200 jobs**, newest first. Updated Tue Dec 15, 5:24 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 79 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,443 matching jobs that job sites and feeds listed this week, 2,678 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (9)](#tuesday-dec-8-9)
 
@@ -250,7 +248,7 @@ Jump to: [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) �
 | 6:40 PM | [DevSecOps Customer Care Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215303) | DTCC | Dallas, TX, United States; Tampa, FL, U… | 75 | entry-level title |
 | 6:34 PM | [Site Reliability Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c6080aa-b301-48ff-b408-c79a84ddeadf&ccId=19000101_000001&jobId=9206087045641_3&lang=en_US) | 4C6080Aa B301 48Ff B408 C79A8… | Remote | 55 | 4+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (351)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (349)
 
 <details><summary>Show</summary>
 
@@ -582,7 +580,6 @@ Jump to: [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) �
 | 11:00 PM | [Senior Windows Systems Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17122) | Kgs | Washington, DC, US (remote) | 27 | rules: 6+ yrs exp; senior title; needs: Public Trust clearance |
 | 10:43 PM | [DevSecOps / Protein Metrics](https://jobs.lever.co/jobgether/70210c6c-93a1-42d7-979e-717645bd6f3e) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 10:42 PM | [Cloud Engineer](https://jobs.lever.co/jobgether/130a0c05-a5ab-4110-98d4-dcad3025a7d4) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: ITAR |
-| 10:26 PM | [Senior DevOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=9203222290318_70&lang=en_US) | 553B3B64 Bbe3 4Ed0 B7C0 Bdb1B… | Revelation Pharma Corp LLC -REMOTE, US | 40 | rules: 6+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 10:09 PM | [Senior Network Engineer](https://jobs.lever.co/jobgether/2b4dd035-eef5-44d0-be60-10bb30fe7242) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:06 PM | [Senior DevSecOps Engineer](https://jobs.lever.co/jobgether/b4cfd5e8-8967-4d88-9c89-94c99ebc8db8) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75285) | Ford Motor Company | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -592,7 +589,6 @@ Jump to: [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) �
 | 7:45 PM | [IT Ops Engineer](https://jobs.ashbyhq.com/42dot/837b9747-01b0-43d3-bf57-b1bb91412701) | 42dot | Sunnyvale, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:12 PM | [Senior DevOps Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205239994497_1&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 38 | rules: 14+ yrs exp; senior title; needs: TS/SCI clearance |
 | 6:49 PM | [Data/Cloud Software Engineer](https://job-boards.greenhouse.io/mill/jobs/4761939005) | Mill | San Bruno, California | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 5:00 PM | [Cloud DevOps Engineer](https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | AppGate Cybersecurity, Inc. | USA Only (remote) | 62 | rules: needs: secret clearance |
 | date only | [Senior Infrastructure Engineer - AI, Automation, Observability and Mo…](https://nvidia.eightfold.ai/careers/job/893397627140) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | date only | [Reliability Engineer (Systems)](https://ngc.eightfold.ai/careers/job/1340075630734) | Ngc | Melbourne, FL, US (onsite) | 58 | rules: 2+ yrs exp; needs: Top Secret clearance |
 | date only | [Systems Administrator 2 (FST - 157)](https://jobs.jobvite.com/sagecor/job/o3acBfwK) | SageCor Solutions | Annapolis Junction, Maryland, United St… | 18 | rules: 10+ yrs exp; needs: Active TS/SCI |
