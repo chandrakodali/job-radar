@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**82 jobs**, newest first. Updated Tue Dec 15, 7:47 AM CST from 16,194 company job boards and other sources.
+**82 jobs**, newest first. Updated Tue Dec 15, 8:30 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-81 repeat listings (same company and title in another place or on another source) are merged into one row.
+80 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (17)](#tuesday-dec-8-17)
+Coverage check: of 6,949 matching jobs that job sites and feeds listed this week, 4,298 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (5)
+Jump to: [Tue 15 (6)](#tuesday-dec-15-6) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (16)](#tuesday-dec-8-16)
+
+## Tuesday, Dec 15 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [JAVA - FHIR Developer](https://coventek.bamboohr.com/careers/721) | Coventek | Salt Lake City, Utah, United States | 60 | 3+ yrs exp |
+| 7:48 AM | [Full-Stack Java/Python React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795634) | JP Morgan Chase | Jersey City, NJ, United States | 60 | 3+ yrs exp; senior title |
 | 7:10 AM | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobs.lever.co/jobgether/8c2b543b-d6ed-4e39-9497-9296343f81f8) | Jobgether | US (remote) | 57 | 3+ yrs exp |
 | 2:31 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144062) | IBM | Tempe, United States +1 more (hybrid) | 50 |  |
 | 1:33 AM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557138108) | Microsoft | CZ +1 more (onsite) | 40 | senior title, years not stated; location unclear; requires Java |
@@ -103,7 +106,7 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (15)](#monday-dec-14-15) · 
 | 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
 | 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
-## Tuesday, Dec 8 (17)
+## Tuesday, Dec 8 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -123,14 +126,14 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (15)](#monday-dec-14-15) · 
 | date only | [Full Stack Developer](https://lexical.bamboohr.com/careers/89) | Lexical Intelligence | Bethesda, Maryland | 38 | 4+ yrs exp; requires Java |
 | 9:34 AM | [Graduate - Software Engineer (Java/Linux)](https://amdocs.eightfold.ai/careers/job/563431015331019) | Amdocs | Brampton, ON, CA (hybrid) | 90 | entry-level title; 0-2 yrs exp |
 | 9:19 AM | [ATM Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4717811) | Caf8D8F9 Fb8E 4B37 8C79 16A37… | USA | 45 | 3+ yrs exp; requires Java |
-| 8:00 AM | [Software Engineer II](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26675) | Pearson | Bloomington, MN, United States (remote) | 37 | 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:38 AM | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000167232899-senior-full-stack-java-engineer-cx-domain-) | Miratech1 | Atlanta, GA, United States +6 more (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 10:19 PM | [Senior Backend Software Engineer - Data Catalog](https://jobs.lever.co/jobgether/92892b1f-0775-4515-b35b-785397225473) | Jobgether | US (remote) | 27 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 5:02 PM | [Senior Software Engineer I - Java - GNST](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018027) | American Express | Phoenix, AZ, United States (hybrid) | 60 | rules: entry-level title; 10+ yrs exp; senior title; asks for 10+ yea… |
 | 3:41 PM | [Software Engineer II - Engineering](https://job-boards.greenhouse.io/kapitus/jobs/4552013009) | Kapitus | Virginia - Remote, Arlington, VA, Maryl… (hybrid) | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
