@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Tue Dec 15, 10:56 AM CST from 16,149 company job boards and other sources.
+**308 jobs**, newest first. Updated Tue Dec 15, 11:13 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-206 repeat listings (same company and title in another place or on another source) are merged into one row.
+197 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,403 matching jobs that job sites and feeds listed this week, 1,383 (40%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (64)](#monday-dec-14-64) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (45)](#tuesday-dec-8-45)
+Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (64)](#monday-dec-14-64) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (33)](#tuesday-dec-8-33)
 
 ## Tuesday, Dec 15 (23)
 
@@ -295,7 +293,7 @@ Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (64)](#monday-dec-14-64) �
 | date only | [Integration Specialist Lab Engineer I, Final Integration](https://www.amazon.jobs/en/jobs/10625113/integration-specialist-lab-engineer-i-final-integration) | Amazon Kuiper Manufacturing E… | Kirkland, Washington, USA | 75 | entry-level title |
 | date only | [Controls Integration Engineer, One MHS / Systems Integration and Flow](https://www.amazon.jobs/en/jobs/10625121/controls-integration-engineer-one-mhs-systems-integration-and-flow) | Amazon.com Services LLC | Atlanta, Georgia, USA | 75 | entry level (from the text) |
 | date only | [SAP Developer-Level 1](https://careers.cintas.com/job/Mason-SAP-Developer-Level-1-OH-45040/1457125600/) | Cintas | Mason, OH, United States | 68 | entry-level title |
-| date only | [(USA) Security Systems Analyst](https://morrisonexpress.bamboohr.com/careers/1469) | Morrisonexpress | Elk Grove Village, Illinois +1 more | 63 | 1+ yrs exp |
+| date only | [(USA) Security Systems Analyst](https://morrisonexpress.bamboohr.com/careers/1469) | Morrisonexpress | Elk Grove Village, Illinois | 63 | 1+ yrs exp |
 | 10:47 AM | [IT & Cybersecurity Business Process Administrator](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4541043009) | Voyager Technologies | Remote - United States (remote) | 72 | entry level (from the text) |
 | 10:37 AM | [Associate Engineer, Software Development](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757) | Sinclair | Seattle, WA, United States (hybrid) | 80 | entry-level title |
 | 10:31 AM | [IT Technician-Property Systems](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160163) | Marriott International | Phoenix, AZ, United States | 75 | 1+ yrs exp |
@@ -320,7 +318,7 @@ Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (64)](#monday-dec-14-64) �
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
 | 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
-## Tuesday, Dec 8 (45)
+## Tuesday, Dec 8 (33)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -357,18 +355,6 @@ Jump to: [Tue 15 (23)](#tuesday-dec-15-23) · [Mon 14 (64)](#monday-dec-14-64) �
 | 1:00 PM | [CAE Engineer  - Early Career Program, Advanced EV](https://ford.eightfold.ai/careers/job/563568454116602) | Ford | Long Beach, CA, US (onsite) | 80 | entry-level title |
 | 1:00 PM | [CAE Engineer  - Early Career Program, Advanced EV](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73523) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 80 | entry-level title |
 | 11:17 AM | [Field Data Collection Specialist](https://job-boards.greenhouse.io/cartesiansystems/jobs/4540797009) | Cartesian Systems | Cambridge, MA | 85 | 1+ yrs exp; entry level (from the text) |
-| 11:02 AM | [QA Analyst - Sportsbook](https://hardrockdigital.recruitee.com/o/qa-analyst-sportsbook-2) | Hard Rock Digital | United States, Florida, United States (remote) | 82 | 1+ yrs exp; entry level (from the text) |
-| date only | [System Development Engineer, Robotics Delivery & Packaging Innovation…](https://www.amazon.jobs/en/jobs/10622795/system-development-engineer-robotics-delivery-packaging-innovation-rdpi-rdpi-hardware-solutions) | Amazon.com Services LLC | Westborough, Massachusetts, USA | 75 | 1+ yrs exp |
-| date only | [Associate AI Engineer](https://www.careers.zurich.com/job/Singapore-Associate-AI-Engineer/1379497757/) | Zurich Insurance |  | 80 | entry-level title; 1+ yrs exp; location unclear |
-| date only | [Linux Application Support Engineer](https://intellipro.applytojob.com/apply/awD90Ow02J/Linux-Application-Support-Engineer) | IntelliPro Group Inc. | Nashville, NC | 75 | entry level (from the text) |
-| date only | [Network Install Technician, AWS DC Operations Infra Delivery - VAR](https://www.amazon.jobs/en/jobs/10611866/network-install-technician-aws-dc-operations-infra-delivery-var) | Amazon Data Services, Inc. | Jeffersonville, Ohio, USA | 70 | 1+ yrs exp; no future H-1B sponsorship |
-| date only | [General Assistant (QA-Department)](https://foxconnqedge.applytojob.com/apply/Jnc6umHGel/General-Assistant-QADepartment) | Foxconn | Houston, TX | 85 | 1+ yrs exp; entry level (from the text) |
-| date only | [Securities & Derivatives Associate Analyst Hybrid](https://citi.eightfold.ai/careers/job/859039366284) | Citi | Tampa, FL, US (hybrid) | 90 | entry-level title; 0-2 yrs exp |
-| date only | [Security Team Specialist I - CONTINUOUS](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260002G2&lang=en) | Commonwealth of Massachusetts | Massachusetts-Boston +1 more | 85 | entry-level title; 1+ yrs exp |
-| date only | [Analyst Programmer](https://intellipro.applytojob.com/apply/MDAyapMlWr/Analyst-Programmer) | IntelliPro Group Inc. | Nashville, NC | 75 | entry level (from the text) |
-| date only | [Associate Data Scientist](https://jobs.nexteraenergy.com/job/Plantation-Associate-Data-Scientist-FL-33317/1456892200/) | NextEra Energy | Plantation, FL, United States | 75 | entry-level title |
-| date only | [Associate System Integration and Test Engineer 1](https://jobs.paccar.com/job/Mount-Vernon-Associate-System-Integration-and-Test-Engineer-1-WA-98273-9671/1464444233/) | Paccar | Mount Vernon, WA, United States | 85 | entry-level title; 0-2 yrs exp |
-| 10:56 AM | [Support Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/346388) | Eeho Fa Us2 Oraclecloud Com | United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1517)
 
