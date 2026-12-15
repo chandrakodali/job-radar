@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Tue Dec 15, 2:18 PM CST from 16,194 company job boards and other sources.
+**54 jobs**, newest first. Updated Tue Dec 15, 3:00 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (9)](#tuesday-dec-15-9) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (3)](#tuesday-dec-8-3)
+Coverage check: of 903 matching jobs that job sites and feeds listed this week, 511 (56%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (9)
+Jump to: [Tue 15 (10)](#tuesday-dec-15-10) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (2)](#tuesday-dec-8-2)
+
+## Tuesday, Dec 15 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:14 PM | [Systems Engineer, Datacenter Networking](https://jobs.ashbyhq.com/Etched/b3df12eb-21b0-4111-8c2b-983747fed89e) | Etched | San Jose (onsite) | 60 | E-Verify; network work in the text |
 | 1:09 PM | [Sr Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200698628/sr-network-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 | 12:53 PM | [Network Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66633) | Ford Motor Company | Allen Park, MI, United States (hybrid) | 65 | 3+ yrs exp |
 | 12:53 PM | [Network Engineer](https://ford.eightfold.ai/careers/job/563568453346572) | Ford | Allen Park, MI, US (onsite) | 65 | 3+ yrs exp |
@@ -94,13 +97,12 @@ Jump to: [Tue 15 (9)](#tuesday-dec-15-9) · [Mon 14 (10)](#monday-dec-14-10) · 
 | 9:32 AM | [Field Network Engineer](https://careers.nebius.com/?gh_jid=5072917101) | Nebius | New Jersey, United States | 60 | 3+ yrs exp |
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 70 |  |
 
-## Tuesday, Dec 8 (3)
+## Tuesday, Dec 8 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:52 PM | [Network Engineer, Vehicle Communications](https://www.saildrone.com/careers/available-jobs?gh_jid=4543414009) | Saildroneinc | Alameda, California, United States | 75 | 2+ yrs exp |
 | 6:07 PM | [Network Operations Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ea0d6dd-d104-4b54-b37d-58026df56940&ccId=19000101_000001&jobId=9201899794388_60&lang=en_US) | 2Ea0D6Dd D104 4B54 B37D 58026… | Marietta, GA | 75 | 1+ yrs exp |
-| 2:22 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/chicagotrading/jobs/4761492005) | Chicago Trading Company | Chicago, Illinois, United States | 55 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
