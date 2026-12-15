@@ -1,17 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Tue Dec 15, 11:24 AM CST from 16,194 company job boards and other sources.
+**194 jobs**, newest first. Updated Tue Dec 15, 11:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (11)](#tuesday-dec-15-11) · [Mon 14 (38)](#monday-dec-14-38) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (27)](#tuesday-dec-8-27)
+Coverage check: of 4,355 matching jobs that job sites and feeds listed this week, 2,622 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (11)
+Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (38)](#monday-dec-14-38) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (27)](#tuesday-dec-8-27)
+
+## Tuesday, Dec 15 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:29 AM | [Deployment Platform Engineer](https://jobs.ashbyhq.com/genesis/b0852329-0862-4a02-85d1-e1806282b246) | Genesis AI | San Carlos, CA (onsite) | 70 |  |
+| 11:28 AM | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/7fd72e6e-1c0d-45f5-ba63-fb9320d34981) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas; repost |
+| 11:26 AM | [Data Infrastructure Engineer (Query Engine)](https://jobs.ashbyhq.com/Clera/cf0f38fc-756a-4bce-822d-2e259b1d729c) | Clera | San Mateo (onsite) | 70 | 4+ yrs exp; sponsors visas |
 | date only | [Sr Application Security Engineer](https://apply.workable.com/toyota-tsusho-systems/j/9D0CE66B8B/) | Toyota Tsusho Systems | Plano, Texas, United States | 55 | senior title, years not stated |
 | date only | [System Development Engineer, Infrastructure Reliability Engineering](https://www.amazon.jobs/en/jobs/10629146/system-development-engineer-infrastructure-reliability-engineering) | Amazon.com Services LLC | Arlington, Virginia, USA | 60 | 3+ yrs exp |
 | 10:37 AM (seen) | [Azure DevOps Engineer](https://ats.rippling.com/cloud-synapps-inc/jobs/a8c4894d-a9ae-49a8-8304-5713dfe94e06) | Cloud SynApps | Vienna, VA (onsite) | 55 |  |
@@ -239,7 +244,7 @@ Jump to: [Tue 15 (11)](#tuesday-dec-15-11) · [Mon 14 (38)](#monday-dec-14-38) �
 | 11:50 AM | [DevOps Engineer](https://job-boards.greenhouse.io/minitab/jobs/8225823003) | Minitab | State College, Pennsylvania, United Sta… | 65 |  |
 | 11:37 AM (seen) | [Network Administrator II (WAN)](https://ats.rippling.com/dlsengineering/jobs/2c987b6f-cc51-43e6-b8ec-19a0b51345c0) | DLS Engineering Associates, I… | San Antonio, TX (onsite) | 35 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (348)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (351)
 
 <details><summary>Show</summary>
 
@@ -254,6 +259,9 @@ Jump to: [Tue 15 (11)](#tuesday-dec-15-11) · [Mon 14 (38)](#monday-dec-14-38) �
 | date only | [Senior Reliability Engineer](https://jobs.halliburton.com/job/Senior-Reliability-Engineer-TX/1458756100/) | Halliburton | TX, United States | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | date only | [DevSecOps Engineer (AWS, Kubernetes)](https://apply.workable.com/opendatajobs/j/AF674F1323/) | Opendatajobs | Washington, District of Columbia, Unite… | 65 | rules: needs: requires United States citizenship |
 | date only | [Senior DevSecOps Engineer - Security Remediation & Platform Security](https://careers.quality-ai.com/job/Buenos-Aires-Senior-DevSecOps-Engineer-Security-Remediation-&-Platform-Security-C1057AAE/62375844/) | Qualitest |  | 40 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
+| date only | [Network Engineer I](https://tapengineering.applytojob.com/apply/TpbIJsrhkK/Network-Engineer-I) | TAP Engineering | Annapolis Junction, MD | 40 | rules: entry-level title; 7+ yrs exp; needs: TS/SCI clearance |
+| date only | [Systems Administrator I](https://tapengineering.applytojob.com/apply/Zqlc7EpMgQ/Systems-Administrator-I) | TAP Engineering | Annapolis Junction, MD | 40 | rules: entry-level title; 8+ yrs exp; needs: TS/SCI clearance |
+| date only | [Systems Administrator III - HPC System Support](https://tapengineering.applytojob.com/apply/t6gLDpmkbm/Systems-Administrator-III-HPC-System-Support) | TAP Engineering | Annapolis Junction, MD | 30 | rules: 15+ yrs exp; senior title; needs: TS/SCI clearance |
 | 10:56 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8487851?gh_jid=8487851) | Roblox | Ashburn, Virginia, United States | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 10:28 AM | [Junior Cloud Administrator](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006) | Accenture | Hill AFB, UT | 75 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; nee… |
 | 10:10 AM | [SAP NS2 DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000167256539-sap-ns2-devops-engineer) | SAPITBusinessSysteme | Herndon, Virginia, United States (hybrid) | 65 | rules: no future H-1B sponsorship; needs: Must be a U.S. citizen |
