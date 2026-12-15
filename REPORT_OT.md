@@ -1,15 +1,18 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Tue Dec 15, 3:19 PM CST from 16,194 company job boards and other sources.
+**10 jobs**, newest first. Updated Tue Dec 15, 5:02 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (1)](#tuesday-dec-8-1)
+Coverage check: of 1,939 matching jobs that job sites and feeds listed this week, 1,055 (54%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (1)
+Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (1)](#tuesday-dec-8-1)
+
+## Tuesday, Dec 15 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:07 PM | [Operational Technology / Industrial Control System Security Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4734719006?gh_jid=4734719006) | Accenture | Bethesda, MD | 55 | no future H-1B sponsorship |
 | 12:04 PM | [Sr. Controls Engineer](https://kraftheinz.eightfold.ai/careers/job/1970324837662061) | Kraftheinz | VA,US (onsite) | 50 | 3+ yrs exp; senior title; OT network work in the text |
 
 ## Monday, Dec 14 (3)
@@ -45,12 +48,13 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (3)](#monday-dec-14-3) · [S
 |---|---|---|---|---:|---|
 | 5:46 PM | [SCADA Engineer](https://jobs.workable.com/view/gywPRyoDjYCy2qBZymkoNf/remote-scada-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (remote) (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (12)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (13)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:47 PM | [Senior SCADA & OT Engineer](https://job-boards.greenhouse.io/ninedotholdingsinc/jobs/4764902005) | Ninedotholdingsinc | Brooklyn, NY | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075910987) | Ngc | San Diego, CA, US +2 more (onsite) | 50 | rules: 6+ yrs exp; needs: security clearance |
 | 9:20 AM | [Sr Network Security Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017453056-sr-network-security-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 | 9:35 PM | [Process Control Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbce9f8a-eda6-490c-a9d2-d5eb40c08080&ccId=19000101_000001&jobId=9202083408398_31&lang=en_US) | Bbce9F8A Eda6 490C A9D2 D5Eb4… |  | 25 | rules: 5+ yrs exp; location unclear; OT network work in the text; ask… |
