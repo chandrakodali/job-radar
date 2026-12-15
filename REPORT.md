@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Tue Dec 15, 6:37 AM CST from 16,149 company job boards and other sources.
+**194 jobs**, newest first. Updated Tue Dec 15, 6:54 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,264 matching jobs that job sites and feeds listed this week, 2,570 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (38)](#tuesday-dec-8-38)
+Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (37)](#tuesday-dec-8-37)
 
 ## Tuesday, Dec 15 (5)
 
@@ -202,7 +200,7 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
 | 12:00 AM | [Building Automation Specialist, Networked Infrastructure System Suppo…](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9931) | Htseng | Houston, TX, US | 65 |  |
 
-## Tuesday, Dec 8 (38)
+## Tuesday, Dec 8 (37)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -243,7 +241,6 @@ Jump to: [Tue 15 (5)](#tuesday-dec-15-5) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 9:56 AM | [L3 SRE](https://virtasant.teamtailor.com/jobs/8856492-l3-sre) | Virtasant | Austin, United States | 65 |  |
 | 9:36 AM | [IT Operations Engineer (f/m/d)](https://screeningeagle.jobs.personio.de/job/2926382) | Screeningeagle Jobs Personio … | Pittsburgh | 50 |  |
 | 8:32 AM | [Internal Platform Engineer](https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30) | Exa | San Francisco / New York | 60 | 4+ yrs exp |
-| 6:45 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Bet3651/744000165971865-infrastructure-engineer) | bet365 | Denver, Colorado, United States (hybrid) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (352)
 
