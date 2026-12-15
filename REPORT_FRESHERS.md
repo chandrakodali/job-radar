@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**307 jobs**, newest first. Updated Tue Dec 15, 5:13 AM CST from 16,194 company job boards and other sources.
+**307 jobs**, newest first. Updated Tue Dec 15, 5:54 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 214 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,325 matching jobs that job sites and feeds listed this week, 1,342 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (54)](#tuesday-dec-8-54)
 
@@ -355,7 +357,7 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 8:26 AM | [LIMS/LIS Software Engineer](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/76137) | Hdox Fa Us6 Oraclecloud Com | Marlborough, MA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 7:24 AM | [AI Deployment Analyst](https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11) | Silna Health | NYC | 75 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1508)
 
 <details><summary>Show</summary>
 
@@ -367,6 +369,10 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · 
 | date only | [GTM Support Specialist](https://autodesk.eightfold.ai/careers/job/1443155051072) | Autodesk | Barcelona, CT, ES; Barcelona, CT, ES (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [JAVA - FHIR Developer](https://coventek.bamboohr.com/careers/721) | Coventek | Salt Lake City, Utah, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Cybersecurity GRC Risk Analyst](https://coventek.bamboohr.com/careers/722) | Coventek | DesMoines, Iowa, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:50 AM | [Instructional designer / content developer](https://jobs.lever.co/jobgether/1bc78f66-aa14-4363-8870-a6b640360a6f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:34 AM | [Data Engineering Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448146-data-engineering-developer) | Cityofnewyork | Queens, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 5:32 AM | [Infrastructure Procurement Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448046-infrastructure-procurement-analyst) | Cityofnewyork | Queens, NY, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:16 AM | [Associate, Data Analyst & BI](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83523) | BNY | New York, NY, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 4:55 AM (seen) | [Platform Operation Specialist, Trust & Safety](https://lifeattiktok.com/search/7719464497761831221) | TikTok | San Jose, California, United States of … | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:38 AM | [API Engineer](https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e) | Supabase | Remote, AMER (remote) | 47 | rules: 5+ yrs exp; location unclear; priority company; asks for 5+ ye… |
 | 3:03 AM | [Data Analyst](https://jobs.smartrecruiters.com/JSHeldLLC/744000167109068-data-analyst) | J.S. Held | Fairview Heights, IL, United States (hybrid) | 50 | rules: 10+ yrs exp; asks for 10+ years of experience |
@@ -757,9 +763,5 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 5:51 PM | [Software Engineer, Benefit Platform](https://jobs.ashbyhq.com/grow-therapy/880f535d-064c-4957-854b-5fde93ba9fd3) | Grow Therapy | New York City (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:34 PM | [Automation Controls Engineer (F3)](https://jobs.ashbyhq.com/hadrian-automation/40187548-b1f6-444b-a339-c69ff8f10bec) | Hadrian | Mesa, AZ (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 | 5:23 PM | [Security Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201332794968_1&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Chantilly, VA | 45 | rules: 10+ yrs exp; needs: Secret clearance |
-| 5:07 PM | [Hardware Systems Integration Engineer](https://jobs.ashbyhq.com/base-power/55bd1f2b-9a56-4db0-8867-137f0a8ca5ad) | Base Power | Austin, TX (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:49 PM | [Lab ServiceNow Integration Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7755548e-7665-4c05-8fec-aec728992b42&ccId=19000101_000001&jobId=9201540199773_4&lang=en_US) | 7755548E 7665 4C05 8Fec Aec72… | McLean, VA | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 4:32 PM | [Magnetic Sensing System Engineer](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019857) | Texas Instruments | Dallas, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:23 PM (seen) | [Technical Support Technician / Part-Time / Spectrum Catering Concessi…](https://careers-ovg.icims.com/jobs/41548/technical-support-technician-%7c-part-time-%7c-spectrum-catering-concessions/job) | Oak View Group |  | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
