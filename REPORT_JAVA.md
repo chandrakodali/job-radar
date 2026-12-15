@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**83 jobs**, newest first. Updated Tue Dec 15, 9:30 AM CST from 16,149 company job boards and other sources.
+**82 jobs**, newest first. Updated Tue Dec 15, 9:47 AM CST from 16,194 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 86 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 7,016 matching jobs that job sites and feeds listed this week, 4,329 (61%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (9)](#tuesday-dec-15-9) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (15)](#tuesday-dec-8-15)
+Jump to: [Tue 15 (9)](#tuesday-dec-15-9) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (14)](#tuesday-dec-8-14)
 
 ## Tuesday, Dec 15 (9)
 
@@ -108,7 +106,7 @@ Jump to: [Tue 15 (9)](#tuesday-dec-15-9) · [Mon 14 (14)](#monday-dec-14-14) · 
 | 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
 | 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
-## Tuesday, Dec 8 (15)
+## Tuesday, Dec 8 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -126,7 +124,6 @@ Jump to: [Tue 15 (9)](#tuesday-dec-15-9) · [Mon 14 (14)](#monday-dec-14-14) · 
 | date only | [Backend Java Developer](https://citi.eightfold.ai/careers/job/859039178231) | Citi | Irving, TX, US (hybrid) | 80 | 2+ yrs exp |
 | date only | [Software Engineer](https://careers.acuityinc.com/job/Washington-Software-Engineer-MO-63090/1457028600/) | Acuity | Washington, MO, US | 50 | E-Verify; no future H-1B sponsorship; requires Java |
 | date only | [Full Stack Developer](https://lexical.bamboohr.com/careers/89) | Lexical Intelligence | Bethesda, Maryland | 38 | 4+ yrs exp; requires Java |
-| 9:34 AM | [Graduate - Software Engineer (Java/Linux)](https://amdocs.eightfold.ai/careers/job/563431015331019) | Amdocs | Brampton, ON, CA (hybrid) | 90 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
