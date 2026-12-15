@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Tue Dec 15, 4:55 AM CST from 16,194 company job boards and other sources.
+**195 jobs**, newest first. Updated Tue Dec 15, 5:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,260 matching jobs that job sites and feeds listed this week, 2,567 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (39)](#tuesday-dec-8-39)
 
@@ -243,12 +245,13 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 6:45 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Bet3651/744000165971865-infrastructure-engineer) | bet365 | Denver, Colorado, United States (hybrid) | 70 |  |
 | 5:08 AM | [Application Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301016-application-security-engineer) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (352)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (353)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:57 AM | [FinOps Associate](https://jobs.ashbyhq.com/pragmatike/40bb6d3e-3638-41ba-802d-bb4b9d864b1c) | Pragmatike | San Francisco (remote) | 57 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
 | 12:05 AM | [Azure Cloud Engineer](https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:42 PM | [Senior Google Cloud Data Engineer / Data Mapping Specialist](https://jobs.lever.co/jobgether/6782d56e-9f95-43e3-8f84-adc63c780842) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 7:46 PM | [Senior Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8235035003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
