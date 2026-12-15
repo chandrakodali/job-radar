@@ -1,18 +1,23 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 15, 9:17 AM CST from 16,194 company job boards and other sources.
+**50 jobs**, newest first. Updated Tue Dec 15, 10:00 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (6)](#tuesday-dec-8-6)
+Coverage check: of 871 matching jobs that job sites and feeds listed this week, 495 (56%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (1)
+Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (6)](#tuesday-dec-8-6)
+
+## Tuesday, Dec 15 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:03 AM | [Sr. Network Analyst](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429744) | Eohh Fa Us2 Oraclecloud Com | Houston, TX, United States | 70 | 2+ yrs exp; senior title |
+| 9:25 AM | [Network Associate](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000167246599-network-associate) | Wabash Valley Power Alliance | Indianapolis, IN, United States (hybrid) | 75 | entry-level title; 1+ yrs exp; network work in the text |
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 65 |  |
+| 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 85 | entry-level title; 2+ yrs exp |
 
 ## Monday, Dec 14 (8)
 
@@ -95,13 +100,16 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (8)](#monday-dec-14-8) · [S
 | 12:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 55 | repost |
 | date only | [Senior Network Engineer -Zero Trust](https://lentechinc.applytojob.com/apply/EsfGi8j0f2/Senior-Network-Engineer-Zero-Trust) | Lentech Inc. | Linthicum, MD | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:05 PM | [Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734515) | Ryan Consulting Group Inc | Owego, NY, United States +1 more | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 9:28 AM | [Cloud Systems Administrator 2](https://jobs.gem.com/the-swift-group/am9icG9zdDrBEqQPeZ1YpCXyqyj0z0H5) | The Swift Group | Annapolis Junction, MD; Hanover, MD (onsite) | 30 | rules: 7+ yrs exp; network work in the text; needs: Security Clearance |
+| 9:20 AM | [Sr Network Security Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017453056-sr-network-security-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:39 AM | [Network Engineer](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167206869-network-engineer-) | City of Philadelphia | Philadelphia, PA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:28 AM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06736) | Black Box | United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 6:38 PM | [Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201852341590_1&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Colorado Springs, CO | 75 | rules: 2+ yrs exp; needs: Secret clearance |
@@ -141,7 +149,6 @@ Jump to: [Tue 15 (1)](#tuesday-dec-15-1) · [Mon 14 (8)](#monday-dec-14-8) · [S
 | 11:00 PM | [Firewall Engineer](https://careers-cayuseholdings.icims.com/jobs/5446/firewall-engineer/job) | Cayuse Holdings | Arlington, VA, United States | 45 | rules: 7+ yrs exp; needs: security clearance |
 | 11:00 PM | [Systems Engineer, Senior](https://everwatch-everwatchsolutions.icims.com/jobs/4198/systems-engineer%2c-senior/job) | Everwatch | Annapolis Junction, MD, United States | 30 | rules: 14+ yrs exp; senior title; network work in the text; needs: TS… |
 | 11:00 PM | [Network Analyst](https://careers-abacustech.icims.com/jobs/9408/network-analyst/job) | Abacus Technology | Montgomery, AL, United States | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
-| 10:13 PM | [Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4726882) | Ryan Consulting Group Inc | Syracuse, NY, United States | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 7:46 PM | [Software Engineer, Network (Platform)](https://jobs.ashbyhq.com/northwoodspace/4e95e2ce-ec1f-4de5-8a53-56e70bca487c) | Northwood Space | Washington D.C. (onsite) | 50 | rules: 3+ yrs exp; network work in the text; needs: must be a U.S. ci… |
 | 7:29 PM | [Senior Systems Administrator](https://jobs.workable.com/view/eCquyND7wraxRdfvYstrEW/remote-senior-systems-administrator-in-foxborough-at-thrive) | Thrive | Foxborough, Massachusetts (remote) (remote) | 27 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
 | 6:16 PM | [IT Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&ccId=19000101_000001&jobId=9205262159276_11&lang=en_US) | E5360E53 0E72 41C4 B1Bf 01F16… | Arlington, VA | 45 | rules: 5+ yrs exp; needs: security clearance |
