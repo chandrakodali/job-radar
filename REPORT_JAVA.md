@@ -1,19 +1,22 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**83 jobs**, newest first. Updated Tue Dec 15, 3:47 AM CST from 16,194 company job boards and other sources.
+**83 jobs**, newest first. Updated Tue Dec 15, 4:30 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-84 repeat listings (same company and title in another place or on another source) are merged into one row.
+85 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (20)](#tuesday-dec-8-20)
+Coverage check: of 6,813 matching jobs that job sites and feeds listed this week, 4,213 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (3)
+Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (19)](#tuesday-dec-8-19)
+
+## Tuesday, Dec 15 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [JAVA - FHIR Developer](https://coventek.bamboohr.com/careers/721) | Coventek | Salt Lake City, Utah, United States | 60 | 3+ yrs exp |
 | 2:31 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144062) | IBM | Tempe, United States +1 more (hybrid) | 50 |  |
+| 1:33 AM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557138108) | Microsoft | CZ +1 more (onsite) | 40 | senior title, years not stated; location unclear; requires Java |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
 ## Monday, Dec 14 (15)
@@ -101,7 +104,7 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (15)](#monday-dec-14-15) · 
 | 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
 | 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
-## Tuesday, Dec 8 (20)
+## Tuesday, Dec 8 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -109,7 +112,6 @@ Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (15)](#monday-dec-14-15) · 
 | 10:32 PM | [IRS CAS-Senior Software Developer/Engineer CBS-O&M](https://jobs.lever.co/jobgether/761272d2-cb7a-4e4c-a669-68d8206a589d) | Jobgether | US (remote) | 37 | senior title, years not stated; requires Java |
 | 5:01 PM | [Senior Software Engineer, Systems Infrastructure, Public Key Infra](https://jobs.smartrecruiters.com/LinkedIn3/744000166077550-senior-software-engineer-systems-infrastructure-public-key-infra) | LinkedIn | Mountain View, CA, United States | 65 | 2+ yrs exp; senior title; E-Verify; requires Java; repost |
 | 4:20 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557026831) | Microsoft | MX +1 more (onsite) | 50 | location unclear; requires Java |
-| 4:10 PM | [Senior Software Engineer - Data](https://microsoft.eightfold.ai/careers/job/1970393556998407) | Microsoft | Redmond, WA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 | 2:52 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/353368) | Eeho Fa Us2 Oraclecloud Com | Austin, TX, United States | 50 | 2+ yrs exp; requires Java |
 | 2:00 PM | [Sr Software Engineer - Delivery Matching](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302459) | Uber | San Francisco, CA, United States; Sunny… | 40 | 3+ yrs exp; senior title; requires Java |
 | 1:24 PM | [Java Full Stack Engineer - Professional](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/715912) | HEXAWARE | United States | 65 | repost |
