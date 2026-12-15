@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**308 jobs**, newest first. Updated Tue Dec 15, 4:55 AM CST from 16,149 company job boards and other sources.
+**307 jobs**, newest first. Updated Tue Dec 15, 5:13 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 214 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,266 matching jobs that job sites and feeds listed this week, 1,299 (39%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (55)](#tuesday-dec-8-55)
+Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (54)](#tuesday-dec-8-54)
 
 ## Tuesday, Dec 15 (4)
 
@@ -298,7 +296,7 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
 | 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
-## Tuesday, Dec 8 (55)
+## Tuesday, Dec 8 (54)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -356,7 +354,6 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (61)](#monday-dec-14-61) · 
 | 8:51 AM (seen) | [Federal Cyber Security Apprentices (Rocket Center, WV)](https://careers.ibm.com/careers/JobDetail?jobId=140614) | IBM | Rocket Center, United States | 60 | entry-level title |
 | 8:26 AM | [LIMS/LIS Software Engineer](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/76137) | Hdox Fa Us6 Oraclecloud Com | Marlborough, MA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 7:24 AM | [AI Deployment Analyst](https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11) | Silna Health | NYC | 75 | entry level (from the text) |
-| 5:02 AM | [Business Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017300866-business-analyst) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
 
