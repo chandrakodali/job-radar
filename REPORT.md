@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**193 jobs**, newest first. Updated Tue Dec 15, 12:54 AM CST from 16,194 company job boards and other sources.
+**193 jobs**, newest first. Updated Tue Dec 15, 1:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 83 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,169 matching jobs that job sites and feeds listed this week, 2,517 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (39)](#tuesday-dec-8-39)
 
@@ -241,7 +243,7 @@ Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 6:45 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Bet3651/744000165971865-infrastructure-engineer) | bet365 | Denver, Colorado, United States (hybrid) | 70 |  |
 | 5:08 AM | [Application Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301016-application-security-engineer) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (353)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (352)
 
 <details><summary>Show</summary>
 
@@ -582,7 +584,6 @@ Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 6:57 AM | [Network Administrator](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172879) | Community Health Systems | Corsicana, TX, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:06 AM | [Network Engineer](https://ericsson.eightfold.ai/careers/job/563121777679983) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:56 AM | [Identity Management Systems Administrator, Tier II](https://jobs.lever.co/jobgether/b9124b2b-02ac-4cca-8ebc-44d2261c4fd8) | Jobgether | US (remote) | 37 | rules: 3+ yrs exp; needs: security clearance |
-| 1:08 AM | [AI/ML Ops Engineer](https://jobs.lever.co/jobgether/b914dcad-9027-454c-80ae-d80b1f155319) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Reliability Engineer, Rotating Equipment](https://jobs.dayforcehcm.com/en-US/calumet/CANDIDATEPORTAL/jobs/8803) | Calumet | Shreveport, LA, US | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Information Technology Supervisor, Infrastructure and Systems Enginee…](https://careers-hackensackmeridianhealth.icims.com/jobs/190664/information-technology-supervisor%2c-infrastructure-and-systems-engineering/job) | Hackensack Meridian Health | Iselin, NJ, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [NOC Engineer I](https://jobs.dayforcehcm.com/en-US/lumos/CANDIDATEPORTAL/jobs/9795) | Lumos | Kansas City, MO, US; Columbia, SC, US | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
