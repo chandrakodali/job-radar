@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Mon Dec 14, 11:37 PM CST from 16,149 company job boards and other sources.
+**193 jobs**, newest first. Updated Mon Dec 14, 11:54 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-89 repeat listings (same company and title in another place or on another source) are merged into one row.
+83 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,161 matching jobs that job sites and feeds listed this week, 2,511 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (39)](#tuesday-dec-8-39) · [Mon 7 (1)](#monday-dec-7-1)
+Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (27)](#thursday-dec-10-27) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (39)](#tuesday-dec-8-39)
 
 ## Tuesday, Dec 15 (2)
 
@@ -242,12 +240,6 @@ Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (37)](#monday-dec-14-37) · 
 | 8:32 AM | [Internal Platform Engineer](https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30) | Exa | San Francisco / New York | 60 | 4+ yrs exp |
 | 6:45 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Bet3651/744000165971865-infrastructure-engineer) | bet365 | Denver, Colorado, United States (hybrid) | 70 |  |
 | 5:08 AM | [Application Security Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017301016-application-security-engineer) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
-
-## Monday, Dec 7 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:37 PM (seen) | [SRE II Enterprise Tech Support (Virtualization & Networking)](https://jobs.jobvite.com/nutanix/job/obzYAfw2) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (352)
 
