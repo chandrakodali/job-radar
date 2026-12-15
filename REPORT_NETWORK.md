@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Tue Dec 15, 10:59 AM CST from 16,149 company job boards and other sources.
+**49 jobs**, newest first. Updated Tue Dec 15, 11:16 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 886 matching jobs that job sites and feeds listed this week, 503 (56%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (6)](#tuesday-dec-8-6)
+Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (8)](#monday-dec-14-8) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (5)](#tuesday-dec-8-5)
 
 ## Tuesday, Dec 15 (4)
 
@@ -89,7 +87,7 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (8)](#monday-dec-14-8) · [S
 | 9:32 AM | [Field Network Engineer](https://careers.nebius.com/?gh_jid=5072917101) | Nebius | New Jersey, United States | 60 | 3+ yrs exp |
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 70 |  |
 
-## Tuesday, Dec 8 (6)
+## Tuesday, Dec 8 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -98,9 +96,8 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (8)](#monday-dec-14-8) · [S
 | 2:22 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/chicagotrading/jobs/4761492005) | Chicago Trading Company | Chicago, Illinois, United States | 55 | senior title, years not stated |
 | 12:25 PM (seen) | [Network Administrator II (WAN)](https://ats.rippling.com/dlsengineering/jobs/2c987b6f-cc51-43e6-b8ec-19a0b51345c0) | DLS Engineering Associates, I… | San Antonio, TX (onsite) | 50 |  |
 | 12:25 PM (seen) | [IT Operations Network Engineer -  Onsite Mt. Laurel NJ  - 1st Shift.](https://bluemantis.pinpointhq.com/en/postings/9956acbb-f1b8-42ef-80a2-0d41e08e0a53) | Bluemantis | Onsite (onsite) | 55 | repost |
-| date only | [Senior Network Engineer -Zero Trust](https://lentechinc.applytojob.com/apply/EsfGi8j0f2/Senior-Network-Engineer-Zero-Trust) | Lentech Inc. | Linthicum, MD | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
@@ -195,7 +192,6 @@ Jump to: [Tue 15 (4)](#tuesday-dec-15-4) · [Mon 14 (8)](#monday-dec-14-8) · [S
 | 1:40 PM | [Backbone Network Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/5072893101) | IMC Trading | Chicago, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Network Security Engineer](https://hp.eightfold.ai/careers/job/44485225) | Hp | Spring, TX, US; Austin, TX, US (onsite) | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:00 AM | [Senior Systems Engineer](https://jobs.dayforcehcm.com/en-US/eci/candidateportal/jobs/965) | Eci | Dallas, TX, US; Chicago, IL, US | 30 | rules: 6+ yrs exp; senior title; network work in the text; asks for 6… |
-| 11:00 PM | [Network/Software Engineer](https://careers-stellantsystems.icims.com/jobs/2487/network-software-engineer/job) | Stellant Systems | Torrance, CA, United States | 30 | rules: 6+ yrs exp; network work in the text; needs: secret clearance |
 | 11:00 PM | [Network Security Engineer](https://careers-dminc.icims.com/jobs/29394/network-security-engineer/job) | DMI | Baltimore, MD, United States | 45 | rules: 8+ yrs exp; needs: Must be a U.S. Citizen |
 | 11:00 PM | [Endpoint & Device Systems Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17048) | Kgs | Washington, DC, US (remote) | 42 | rules: 4+ yrs exp; network work in the text; needs: Public Trust clea… |
 | 11:00 PM | [Network & Infrastructure Engineering (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17056) | Kgs | Washington, DC, US (remote) | 27 | rules: 10+ yrs exp; network work in the text; needs: Public Trust cle… |
