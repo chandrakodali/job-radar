@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**316 jobs**, newest first. Updated Tue Dec 15, 11:58 AM CST from 16,149 company job boards and other sources.
+**316 jobs**, newest first. Updated Tue Dec 15, 12:17 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-196 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,470 matching jobs that job sites and feeds listed this week, 1,428 (41%) were already found on the employers' own boards; the rest are listed from those sources.
+191 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Tue 15 (33)](#tuesday-dec-15-33) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (50)](#friday-dec-11-50) · [Thu 10 (48)](#thursday-dec-10-48) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (32)](#tuesday-dec-8-32)
 
@@ -165,7 +163,7 @@ Jump to: [Tue 15 (33)](#tuesday-dec-15-33) · [Mon 14 (63)](#monday-dec-14-63) �
 | 2:54 PM | [Member Support Specialist](https://jobs.lever.co/lyrahealth/a12dc5e4-fa6c-49c4-901b-085ea684d9b3) | Lyrahealth | United States (remote) | 72 | 1+ yrs exp |
 | 2:52 PM | [Associate Software Engineer](https://fortive.eightfold.ai/careers/job/893399068916) | Fortive | Austin, TX, US; Dallas, TX, US +1 more (hybrid) | 90 | entry-level title; 1+ yrs exp |
 | 2:23 PM (seen) | [Customer Support Specialist](https://gloryglobal.pinpointhq.com/en/postings/8326ef0f-9a1c-4e01-afcf-629ccc993829) | Gloryglobal | United States/Carrollton, TX (hybrid) | 65 | 1+ yrs exp |
-| 2:23 PM | [Associate Consultant, Impact Assessment/Biodiversity/Ecology](https://jobs.smartrecruiters.com/Ramboll3/744000166735369-associate-consultant-impact-assessment-biodiversity-ecology) | Ramboll | Los Angeles, California, , United State… (remote) | 82 | entry-level title; 0-2 yrs exp; repost |
+| 2:23 PM | [Associate Consultant, Impact Assessment/Biodiversity/Ecology](https://jobs.smartrecruiters.com/Ramboll3/744000166735369-associate-consultant-impact-assessment-biodiversity-ecology) | Ramboll | Los Angeles, California, , United States (remote) | 82 | entry-level title; 0-2 yrs exp; repost |
 | 2:18 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/ed988f79-8f3f-494b-88d5-b493d3f418a3) | Bland AI | San Francisco | 75 | 1+ yrs exp; repost |
 | 1:47 PM | [Customer Support Specialist](https://jobs.ashbyhq.com/HighlightTA/ab72143a-1788-4e92-a80e-6a728550921a) | HighlightTA | Oklahoma (remote) | 72 | 1+ yrs exp |
 | 1:43 PM | [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304) | Veeva Systems | New York - New York City +2 more (hybrid) | 75 | entry-level title; no future H-1B sponsorship |
