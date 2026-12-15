@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**82 jobs**, newest first. Updated Tue Dec 15, 2:53 AM CST from 16,194 company job boards and other sources.
+**83 jobs**, newest first. Updated Tue Dec 15, 3:30 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (20)](#tuesday-dec-8-20)
+Coverage check: of 6,795 matching jobs that job sites and feeds listed this week, 4,198 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (2)
+Jump to: [Tue 15 (3)](#tuesday-dec-15-3) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (20)](#tuesday-dec-8-20)
+
+## Tuesday, Dec 15 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [JAVA - FHIR Developer](https://coventek.bamboohr.com/careers/721) | Coventek | Salt Lake City, Utah, United States | 60 | 3+ yrs exp |
 | 2:31 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144062) | IBM | Tempe, United States +1 more (hybrid) | 50 |  |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
