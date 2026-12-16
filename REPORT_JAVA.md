@@ -1,17 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**75 jobs**, newest first. Updated Tue Dec 15, 6:52 PM CST from 16,194 company job boards and other sources.
+**76 jobs**, newest first. Updated Tue Dec 15, 7:30 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-73 repeat listings (same company and title in another place or on another source) are merged into one row.
+74 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (15)](#friday-dec-11-15) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (2)](#tuesday-dec-8-2)
+Coverage check: of 6,476 matching jobs that job sites and feeds listed this week, 4,042 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (14)
+Jump to: [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (2)](#tuesday-dec-8-2)
+
+## Tuesday, Dec 15 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:24 PM | [Delivery Driver(08902) - 1348 suite 103 Java Lane](https://jobs.smartrecruiters.com/Dominos/744000167343448-delivery-driver-08902-1348-suite-103-java-lane) | Domino's | Burlington, NC, United States | 65 |  |
+| 6:43 PM | [Software Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305930) | Uber | San Francisco, CA, United States; Sunny… | 50 | 2+ yrs exp; requires Java |
 | 3:23 PM | [Backend Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8987543002) | Atoms | Mountain View, CA | 50 | requires Java |
 | 2:38 PM | [Software Engineer 2, Atlas Growth Partner Integrations](https://www.mongodb.com/careers/job/?gh_jid=8383896) | MongoDB | New York City | 55 | 1+ yrs exp; requires Java |
 | 11:17 AM | [Software Engineer](https://trinet.eightfold.ai/careers/job/44419046) | Trinet | Atlanta, GA, US +1 more (onsite) | 65 | 0-2 yrs exp; requires Java |
@@ -53,13 +57,12 @@ Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (14)](#monday-dec-14-14) �
 | 9:43 AM | [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8476924) | Twilio | Remote - US +1 more (remote) | 47 | 4+ yrs exp; E-Verify; requires Java |
 | 12:03 AM | [Senior Application Engineering, Supply Chain Management Autonomous Su…](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166782079-senior-application-engineering-supply-chain-management-autonomous-suite-palo-alto) | SAPITBusinessSysteme | Palo Alto, CA, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 
-## Friday, Dec 11 (15)
+## Friday, Dec 11 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:03 PM | [engineer II (Java)- ST; Seattle, WA](https://starbucks.eightfold.ai/careers/job/481082310995) | Starbucks | Seattle, WA, US (onsite) | 60 | 3+ yrs exp |
 | 2:52 PM | [Associate Software Engineer](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11390) | Fortive | Austin, TX, United States; Dallas, TX, … (hybrid) | 75 | entry-level title; 1+ yrs exp; requires Java |
-| 2:51 PM | [Software Engineer II](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305740) | Uber | Sunnyvale, CA, United States; San Franc… | 35 | 3+ yrs exp; requires Java |
 | 1:34 PM | [Software Engineer, Identity and Access Management](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) | Roblox | San Mateo, CA, United States | 60 | 1+ yrs exp; requires Java |
 | 1:07 PM | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008) | Block | Seattle, WA, United States of America +… (remote) | 42 | 3+ yrs exp; requires Java |
 | 11:21 AM | [Software Engineer III - Cloud Platform](https://ukg.eightfold.ai/careers/job/893399222942) | Ukg | Lowell, MA, US; Atlanta, GA, US; Alphar… (hybrid) | 55 | 4+ yrs exp; senior title; E-Verify; requires Java |
@@ -118,12 +121,14 @@ Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (14)](#monday-dec-14-14) �
 | 11:00 PM | [Senior Software Engineer](https://careers-americas.icims.com/jobs/31203/senior-software-engineer/job) | Atlassian | San Francisco, CA, United States (remote) | 42 | 4+ yrs exp; senior title; requires Java |
 | 10:32 PM | [IRS CAS-Senior Software Developer/Engineer CBS-O&M](https://jobs.lever.co/jobgether/761272d2-cb7a-4e4c-a669-68d8206a589d) | Jobgether | US (remote) | 37 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (81)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (82)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:06 AM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_73&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 8+ yrs exp; senior title; needs: TS/SCI clearance |
+| 12:13 AM | [Senior Software Engineer - Cryptography](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_41&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; needs: TS/SCI cleara… |
 | 9:18 PM | [Senior Cloud Application Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1659a4ca-7fe0-420f-b762-cde87860dd3b&ccId=19000101_000001&jobId=9201479878455_132&lang=en_US) | 1659A4Ca 7Fe0 420F B762 Cde87… | Washington D.C, DC | 30 | rules: 7+ yrs exp; senior title; requires Java; needs: DoD clearance |
 | 5:14 PM | [Senior Software Engineer, Matchmaking](https://careers.roblox.com/jobs/8443488?gh_jid=8443488) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 4:11 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017470206-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -204,6 +209,5 @@ Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (14)](#monday-dec-14-14) �
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75285) | Ford Motor Company | United States (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 7:53 PM | [Senior Software Engineer, Spend](https://jobs.ashbyhq.com/airwallex/fd520779-25ce-427e-9082-0856ea194624) | Airwallex | US - San Francisco (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 7:26 PM | [Software Engineer II](https://jobs.smartrecruiters.com/Dominos/744000166100881-software-engineer-ii) | Domino's | Ann Arbor, MI, United States | 25 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
-| 6:58 PM | [Senio Software Engineer](https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14) | Snowflake | US-CA-Menlo Park | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 
 </details>
