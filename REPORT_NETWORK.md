@@ -1,18 +1,22 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Wed Dec 16, 10:17 AM CST from 16,194 company job boards and other sources.
+**52 jobs**, newest first. Updated Wed Dec 16, 11:03 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-15 repeat listings (same company and title in another place or on another source) are merged into one row.
+17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (11)](#wednesday-dec-9-11)
+Coverage check: of 893 matching jobs that job sites and feeds listed this week, 530 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (1)
+Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (8)](#wednesday-dec-9-8)
+
+## Wednesday, Dec 16 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/9D68144750/) | Thrive 7 | United States (remote) | 42 | 3+ yrs exp; network work in the text |
+| 9:59 AM | [Network Tech - Onsite](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173802) | Community Health Systems | Powell, TN, United States; Knoxville, T… | 60 | 2+ yrs exp; network work in the text |
+| 8:46 AM | [Jr. Network Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004) | Two Six Technologies | Tysons, Virginia | 75 | entry-level title |
 
 ## Tuesday, Dec 15 (14)
 
@@ -73,7 +77,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 9:34 AM | [Global NOC Analyst II](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261328) | GM financial | Arlington, TX, United States (hybrid) | 60 | 3+ yrs exp |
 | 8:33 AM | [Systems & Network Administrator](https://jobs.ashbyhq.com/samet-corporation/adb3bfb8-95c1-4476-b432-71e19bb49ab4) | Samet Corporation | Samet Greensboro (onsite) | 70 | 3+ yrs exp; E-Verify |
 
-## Thursday, Dec 10 (8)
+## Thursday, Dec 10 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -82,11 +86,10 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 4:58 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/342833) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States; Austin, T… | 50 | senior title, years not stated |
 | 4:24 PM | [Systems Engineer](https://job-boards.greenhouse.io/aegworldwide/jobs/8937061002) | AEG | Los Angeles, CA | 55 | 2+ yrs exp; no future H-1B sponsorship; network work in the text |
 | 4:01 PM | [Network Tech- Onsite](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160065) | Community Health Systems | Powell, TN, United States | 60 | 2+ yrs exp; network work in the text |
-| 2:26 PM | [Network Tech](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173372) | Community Health Systems | Powell, TN, United States | 60 | 2+ yrs exp; network work in the text |
 | 2:11 PM | [IT Engineer - San Francisco](https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0) | Happyrobot | San Francisco (hybrid) | 50 | 3+ yrs exp; network work in the text |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | 3+ yrs exp |
 
-## Wednesday, Dec 9 (11)
+## Wednesday, Dec 9 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -98,11 +101,8 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 3:06 PM | [Senior Cloud Infrastructure Engineer](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) | CoreWeave | Dallas, TX / Bellevue, WA / Sunnyvale, … | 55 | 3+ yrs exp; senior title; priority company; network work in the text |
 | 1:35 PM | [Network Engineer](https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813) | Robinhood | Menlo Park, CA | 60 | 3+ yrs exp |
 | 11:24 AM | [Sr. Network Engineer](https://jobs.smartrecruiters.com/LinkedIn3/744000166285689-sr-network-engineer) | LinkedIn | Richardson, TX, United States (hybrid) | 65 | senior title, years not stated; E-Verify |
-| date only | [Network Deploy Technician, ID Deploy Optical Team](https://www.amazon.jobs/en/jobs/10624508/network-deploy-technician-id-deploy-optical-team) | Amazon Data Services, Inc. | Haymarket, Virginia, USA | 60 | 1+ yrs exp; network work in the text |
-| date only | [Network Technician](https://morristechnology.bamboohr.com/careers/451) | Morristechnology | Peoria, Illinois | 75 | 1+ yrs exp |
-| date only | [IT Systems Administrator - Internal Only](https://cityoflonetree.bamboohr.com/careers/96) | Cityoflonetree | Lone Tree, Colorado | 45 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
 
 <details><summary>Show</summary>
 
@@ -188,7 +188,6 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 12:20 PM | [Network & Systems Administrator (Level III)](https://jobs.workable.com/view/4z3b7KzasZWaDVLhDSXb6C/network-%26-systems-administrator-(level-iii)-in-thornton-at-miller-international-inc.) | Miller International Inc. | Thornton, Colorado (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 11:40 AM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/astranis/jobs/4734821006) | Astranis | San Francisco | 30 | rules: 6+ yrs exp; senior title; network work in the text; needs: mus… |
 | 11:05 AM | [Space Datacenter Networking Engineer](https://jobs.ashbyhq.com/cowboyspace/287b0b0a-1829-460b-9b2b-41185c92233d) | Cowboy Space | San Carlos, California (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
-| date only | [Senior 5G Core Network & Security Engineer](https://rpigroup.applytojob.com/apply/svOjswVWhx/Senior-5G-Core-Network-Security-Engineer) | RPI Group Inc | San Diego, CA | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: sec… |
 | date only | [Senior Network Infrastructure Engineer](https://apply.workable.com/charger-logistics-inc/j/463FE3A2C2/) | Charger Logistics Inc | United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [SME Network Engineer - Dell Servers](https://apply.workable.com/gritter-francona/j/236A8CAFF1/) | Gritter Francona | Washington, District of Columbia, Unite… | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
