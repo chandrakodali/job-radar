@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Tue Dec 15, 11:58 PM CST from 16,149 company job boards and other sources.
+**319 jobs**, newest first. Updated Wed Dec 16, 12:17 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 193 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,242 matching jobs that job sites and feeds listed this week, 1,382 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (71)](#wednesday-dec-9-71)
+Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (70)](#wednesday-dec-9-70)
 
 ## Wednesday, Dec 16 (2)
 
@@ -294,7 +292,7 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (71)
+## Wednesday, Dec 9 (70)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -368,7 +366,6 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 2:00 AM | [Associate AI Engineer](https://jobs.dayforcehcm.com/en-US/navex/JobOpenings/jobs/8363) | Navex | Houston, TX, US | 75 | entry-level title |
 | 2:00 AM | [TAssociate Help Desk Engineer](https://jobs.dayforcehcm.com/en-US/kestra/kestracareersite/jobs/9393) | Kestra | Tempe, AZ, US | 75 | 1+ yrs exp |
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
-| 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1522)
 
