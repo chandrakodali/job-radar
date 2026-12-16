@@ -1,14 +1,16 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**314 jobs**, newest first. Updated Wed Dec 16, 6:17 AM CST from 16,194 company job boards and other sources.
+**314 jobs**, newest first. Updated Wed Dec 16, 6:57 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-205 repeat listings (same company and title in another place or on another source) are merged into one row.
+206 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (48)](#friday-dec-11-48) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (59)](#wednesday-dec-9-59)
+Coverage check: of 3,408 matching jobs that job sites and feeds listed this week, 1,476 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (10)
+Jump to: [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (47)](#friday-dec-11-47) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (59)](#wednesday-dec-9-59)
+
+## Wednesday, Dec 16 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -16,6 +18,7 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | date only | [IT Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201272540801_275&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Fishers, IN | 75 | 1+ yrs exp |
 | date only | [FG Business Analyst (SAP)](https://micron.eightfold.ai/careers/job/46129775) | Micron | SG (onsite) | 75 | 1+ yrs exp; location unclear |
 | date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10630639/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Canton, Mississippi, USA | 70 | 1+ yrs exp; no future H-1B sponsorship; repost |
+| 6:09 AM | [Merchandising Support Associate - Mens, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831557) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States +1 more | 75 | entry-level title |
 | 5:11 AM | [Security Analyst](https://job-boards.eu.greenhouse.io/ebury/jobs/5078359101) | Ebury | Málaga | 70 | 1+ yrs exp; location unclear |
 | 3:30 AM | [Seasonal Receiving Support Associate, Part Time - South Coast Plaza](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831763) | Ebwh Fa Us2 Oraclecloud Com | Costa Mesa, CA, United States +3 more | 75 | entry-level title; repost |
 | 3:29 AM | [Receiving Support Associate, Part Time - Fashion Valley (TEMP)](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831694) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States +2 more | 75 | entry-level title |
@@ -194,7 +197,7 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (48)
+## Friday, Dec 11 (47)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -242,7 +245,6 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | 8:31 AM | [Software Engineer](https://jobs.smartrecruiters.com/Experian/744000166670489-software-engineer) | Experian | United States, UNITED STATES, United St… (hybrid) | 90 | 1+ yrs exp; entry level (from the text); repost |
 | 8:28 AM | [Implementation Specialist, Small Market Business](https://job-boards.greenhouse.io/bestpass/jobs/4734691006) | Bestpass | United States (Remote) (remote) | 82 | 1+ yrs exp; entry level (from the text) |
 | 5:00 AM | [Overnight Support Specialist - Turning Point (Sunday-Thursday, 11:00p…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16361) | Pplco | Santa Monica, CA, US; Santa Monica, CA,… | 75 | 1+ yrs exp |
-| 3:26 AM | [Merchandising Support Associate - SKIMS, Part Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830791) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States | 75 | entry-level title |
 | 3:26 AM | [Administrative Support Team Associate, Galleria at Houston - Flex](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830825) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 | 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
@@ -362,7 +364,7 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | 8:21 AM | [MEMS Test Technician](https://boards.greenhouse.io/aeyeinc/jobs/8969908002?gh_jid=8969908002) | Aeyeinc | https://www.aeye.ai/careers/ | 70 | 1+ yrs exp; location unclear |
 | 7:54 AM | [Junior Salesforce Platform Engineer](https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002) | OTR Solutions | Roswell, GA | 70 | entry-level title; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1529)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1527)
 
 <details><summary>Show</summary>
 
@@ -374,6 +376,9 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [SAC Test Analyst](https://careers.quality-ai.com/job/Bangalore-SAC-Test-Analyst-560045/62401544/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [System Qual Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319544031) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Integration Engineer](https://careers.quality-ai.com/job/Bucharest-Integration-Engineer/62413744/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 6:57 AM (seen) | [Firewall Cybersecurity Engineer](https://clearfocustechnologies.catsone.com/careers/33127-ClearFocus-Website/jobs/16823284-Firewall-Cybersecurity-Engineer/) | Clearfocustechnologies |  | 30 | rules: 14+ yrs exp; needs: Secret clearance |
+| 6:03 AM | [Real Time Support Analyst](https://slb.eightfold.ai/careers/job/563499734923841) | Slb | Duliajan, AS, IN (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:07 AM | [DESKTOP SUPPORT SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017476616-desktop-support-specialist) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:45 AM | [Expert Mainframe Systems Programmer – VSE](https://jobs.lever.co/jobgether/e2b76541-b545-48c2-927d-de2e12491d2a) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 2:04 AM | [Cyber Security Engineer](https://jobs.lever.co/jobgether/9d9a9c8d-6aae-4f60-9c41-f1e577a4a324) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -765,8 +770,5 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | 3:42 PM | [Business Application Developer Advanced - Workforce Reporting](https://ejko.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/14619) | Ejko Fa Us2 Oraclecloud Com | Detroit, MI, United States; Lansing, MI… | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:41 PM | [Drone Integration Engineer](https://jobs.ashbyhq.com/havocai/cf04c376-3f72-499b-a1c2-887f50af6954) | HavocAI | San Diego (hybrid) | 65 | rules: 3+ yrs exp; needs: security clearance |
 | 3:36 PM | [Production Support Engineer – Enterprise Cryptography Platforms](https://job-boards.greenhouse.io/neweratech/jobs/8979506002) | Neweratech | Remote (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
-| 3:32 PM | [Assembly & Test Technician](https://eaton.eightfold.ai/careers/job/687240809552) | Eaton | Orchard Park, NY, US (onsite) | 80 | rules: 2+ yrs exp; needs: must be U.S. persons |
-| 3:31 PM | [Software Engineer - Market Data](https://job-boards.greenhouse.io/clearstreet/jobs/8201325) | Clearstreet | New York, NY | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 3:28 PM (seen) | [Temporary Software Developer](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=993701&lang=en) | UT Southwestern Medical Center | Texas-Dallas-2330 Inwood | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
 
 </details>
