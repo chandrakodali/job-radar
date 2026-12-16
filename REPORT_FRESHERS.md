@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**319 jobs**, newest first. Updated Wed Dec 16, 12:17 AM CST from 16,194 company job boards and other sources.
+**319 jobs**, newest first. Updated Wed Dec 16, 12:57 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 193 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,253 matching jobs that job sites and feeds listed this week, 1,384 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (70)](#wednesday-dec-9-70)
 
@@ -377,6 +379,7 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 12:40 AM | [BI & Data Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733768) | Rand Technology LLC | Irvine, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 12:21 AM | [Machine Learning Operations Engineer](https://jobs.lever.co/jobgether/22a0eff6-c00a-4821-93d8-72c964c9b4eb) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:59 PM | [Salesforce Developer](https://jobs.lever.co/jobgether/516a7509-78a9-4fae-a0a4-bc26b076ab56) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust Clearance |
 | 11:37 PM | [Software Engineer - LIMS (Contract)](https://job-boards.greenhouse.io/cellanome/jobs/4736427006) | Cellanome | San Diego | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:12 PM | [Fleet Operations Data Analyst](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007) | ALTEN Technology | Foster City, California, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -772,6 +775,5 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 3:07 PM | [Network Administrator](https://jobs.smartrecruiters.com/PublicStorage/744000167035810-network-administrator) | PublicStorage | Frisco, TX, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
 | 2:58 PM | [Service Desk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732906) | B0E58511 A1Ab 4D43 B289 Bd734… | USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 2:56 PM | [Business System Analyst I](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5204) | Verisk | Woburn, MA, United States (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
-| 2:48 PM | [Technical Support Analyst (ICT)](https://job-boards.greenhouse.io/brunswickgroup/jobs/8920207002) | Brunswick Group | San Francisco, California, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
