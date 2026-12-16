@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Wed Dec 16, 1:25 PM CST from 16,194 company job boards and other sources.
+**196 jobs**, newest first. Updated Wed Dec 16, 1:37 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 61 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (23)](#wednesday-dec-9-23)
+Coverage check: of 4,029 matching jobs that job sites and feeds listed this week, 2,499 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (22)
+Jump to: [Wed 16 (24)](#wednesday-dec-16-24) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (23)](#wednesday-dec-9-23)
+
+## Wednesday, Dec 16 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:15 PM | [DevOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5327273007) | Scout Motors | Charlotte, North Carolina, United States | 60 | 4+ yrs exp |
 | 12:31 PM | [Hybrid Cloud Analyst](https://boards.greenhouse.io/tegnainc/jobs/5319170007?gh_jid=5319170007) | Tegnainc | Any TEGNA Station Location | 60 | 3+ yrs exp |
 | 12:29 PM | [ASE Observability Engineer](https://jobs.apple.com/en-us/details/200699911/ase-observability-engineer) | Apple | United States of America | 65 |  |
 | 11:37 AM (seen) | [Windows and Linux Systems Engineer (PACS Engineer)](https://careers.ibm.com/careers/JobDetail?jobId=149486) | IBM | Multiple Cities (hybrid) | 35 |  |
@@ -22,6 +25,7 @@ Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (44)](#tuesday-dec-15-44
 | date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/9D68144750/) | Thrive 7 | United States (remote) | 42 | 3+ yrs exp |
 | date only | [Sr Cloud Security Engineer](https://jobs.lincolnfinancial.com/job/Greensboro-Sr-Cloud-Security-Engineer-NC-27395/1459222000/) | Lincoln Financial | Greensboro, NC, United States | 65 | 4+ yrs exp; senior title; E-Verify |
 | date only | [Network Engineer](https://apply.workable.com/pavago/j/52C4B7CE16/) | Pavago | United States (remote) | 42 | 3+ yrs exp |
+| date only | [Software Engineer - AI Platform Engineering](https://careers.dominionenergy.com/job/RICHMOND-Software-Engineer-AI-Platform-Engineering-VA-23219/1459308500/) | Dominion Energy | CAYCE, SC, US, RICHMOND, VA, US | 60 | 3+ yrs exp |
 | 10:55 AM | [Cybersecurity Infrastructure Engineer - Weekend shift](https://microsoft.eightfold.ai/careers/job/1970393557138970) | Microsoft | US (onsite) | 65 | 4+ yrs exp |
 | 10:45 AM | [DevOps Track Sr.Engineer](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/719443) | HEXAWARE | United States | 55 | senior title, years not stated |
 | 10:37 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/215376) | Ebxr Fa Us2 Oraclecloud Com | TX, United States | 60 | entry-level title; senior title, years not stated; repost |
@@ -242,7 +246,7 @@ Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (44)](#tuesday-dec-15-44
 | 1:46 PM | [Senior Cloud Engineer](https://jobs.workable.com/view/cdam3GupPdKHt4WsLDpNU7/senior-cloud-engineer-in-alameda-at-zifo) | Zifo | Alameda, California (onsite) | 60 | senior title, years not stated |
 | 1:37 PM (seen) | [Cloud Engineer](https://ats.rippling.com/sperry-rail-inc/jobs/31e76cfe-5e9a-4c33-aade-08c325213dd2) | Sperry Rail | Shelton, CT (onsite) | 55 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (344)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (345)
 
 <details><summary>Show</summary>
 
@@ -257,6 +261,7 @@ Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (44)](#tuesday-dec-15-44
 | 12:42 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352987) | Oracle | Seattle, WA, United States; Santa Clara… | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:42 PM | [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352951) | Oracle | Nashville, TN, United States | 35 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 12:22 PM | [Application Support Engineer I](https://togetherwork.com/application/?gh_jid=8911634002) | Jackson River | Associations | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
+| 12:20 PM | [Azure Cloud DevOps Engineer](https://jobs.workable.com/view/fMnXNa1yvFQXMF8yXVX5ut/hybrid-azure-cloud-devops-engineer-in-alexandria-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Alexandria, Virginia (hybrid) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | 11:36 AM | [Production Support Engineer - Raleigh](https://careers.formlabs.com/job/8495411/apply/?gh_jid=8495411) | Formlabs | Raleigh, North Carolina +1 more | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032968EXTERNALENGLOBAL) | Cisco | Seattle, Washington, United States of A… | 40 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Linux/AWS Systems Administrator 3/4 - Polygraph](https://ngc.eightfold.ai/careers/job/1340073408425) | Ngc | Linthicum Heights, MD, US; Morrisville,… (onsite) | 70 | rules: needs: SCI clearance |
