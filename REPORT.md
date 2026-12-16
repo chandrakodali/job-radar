@@ -1,19 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Wed Dec 16, 8:24 AM CST from 16,194 company job boards and other sources.
+**196 jobs**, newest first. Updated Wed Dec 16, 8:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (41)](#wednesday-dec-9-41)
+Coverage check: of 3,929 matching jobs that job sites and feeds listed this week, 2,430 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (5)
+Jump to: [Wed 16 (6)](#wednesday-dec-16-6) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (41)](#wednesday-dec-9-41)
+
+## Wednesday, Dec 16 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
 | date only | [Bristol United Kingdom of Great Britain and Northern Ireland Genesys …](https://computershareams.avature.net/en_US/careers2/JobDetail/Bristol-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Genesys-Cloud-Developer/324) | Computershareams Avature Net |  | 60 | location unclear |
+| 8:20 AM | [Customer Reliability Engineer - Pipeline](https://jobs.smartrecruiters.com/SmithsGroup2/744000167442369-customer-reliability-engineer-pipeline-) | Smiths Detection Group | Pasadena, TX, United States | 80 | 2+ yrs exp; sponsors visas |
 | 5:07 AM | [Senior Software Engineer, AI SRE](https://jobs.gem.com/bigpanda/am9icG9zdDrPJzjVu5nLg7vnF0CdeAQJ) | Bigpanda | Remote - USA; United States (remote) | 57 | senior title, years not stated; E-Verify |
 | 3:07 AM (seen) | [Senior Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/o7jSAfwC) | Nutanix |  | 40 | 3+ yrs exp; senior title; location unclear |
 | 12:26 AM | [Site Reliability Engineer II](https://jobs.lever.co/jobgether/f6a9088f-314c-4606-8004-98388032f2c3) | Jobgether | US (remote) | 67 | 2+ yrs exp |
@@ -251,6 +254,7 @@ Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (44)](#tuesday-dec-15-44) 
 |---|---|---|---|---:|---|
 | 8:05 AM | [Senior Cloud & Infrastructure Security Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017479706-senior-cloud-infrastructure-security-engineer) | Harvard University | Cambridge, MA, United States (hybrid) | 50 | rules: 7+ yrs exp; senior title; no future H-1B sponsorship; likely H… |
 | 7:59 AM | [Senior IT Systems Engineer](https://jobs.lever.co/jobgether/fc5f1087-2c44-495e-8bd2-2cbdf0dd5c7d) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 7:46 AM | [Corporate Infrastructure Engineer lll](https://job-boards.greenhouse.io/doordashusa/jobs/8494049) | DoorDash | Austin, TX; Baltimore, MD; Chicago, IL;… | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:03 AM | [Network System Administrator](https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066) | Jobgether | US (remote) | 27 | rules: 6+ yrs exp; needs: security clearance |
 | 12:41 AM | [AWS Cloud Engineer - Python & CI/CD](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_109&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 65 | rules: needs: TS/SCI clearance |
 | 12:21 AM | [Senior Application Security Engineer](https://jobs.lever.co/jobgether/24cbe852-ce1c-4eff-a7d0-8870a5b55c83) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
@@ -571,7 +575,6 @@ Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (44)](#tuesday-dec-15-44) 
 | 9:12 AM | [Senior Site Reliability Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4706) | Akamai Technologies | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:04 AM | [Site Reliability Engineer - Kubernetes](https://job-boards.greenhouse.io/verisign/jobs/8215249003) | Verisign | Reston,Virginia,United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 9:01 AM | [IT Operations Engineer](https://bitwarden.com/careers/8227721003/?gh_jid=8227721003) | Bitwarden | Remote, U.S. (remote) | 42 | rules: no future H-1B sponsorship; adjacent title, little DevOps/clou… |
-| 8:28 AM | [Marine Corps Cloud Engineer](https://careers.akima.com/jobs/33302?lang=en-us) | Akima | Stafford, Virginia | 60 | rules: 4+ yrs exp; needs: Secret clearance |
 | 11:00 PM | [System Administrator](https://careers-e2.icims.com/jobs/7051/system-administrator/job) | E2 Consulting Engineers | United States | 25 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:00 PM | [Senior Cloud Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17100) | Kgs | Washington, DC, US (remote) | 42 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
 | 11:00 PM | [Senior Linux Systems Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17110) | Kgs | Washington, DC, US (remote) | 27 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
