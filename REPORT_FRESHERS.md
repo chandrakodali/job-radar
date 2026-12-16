@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Tue Dec 15, 11:13 PM CST from 16,194 company job boards and other sources.
+**320 jobs**, newest first. Updated Tue Dec 15, 11:58 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 193 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,242 matching jobs that job sites and feeds listed this week, 1,382 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (71)](#wednesday-dec-9-71)
 
@@ -368,7 +370,7 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
 | 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1519)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1522)
 
 <details><summary>Show</summary>
 
@@ -378,6 +380,8 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 12:40 AM | [BI & Data Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733768) | Rand Technology LLC | Irvine, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 11:59 PM | [Salesforce Developer](https://jobs.lever.co/jobgether/516a7509-78a9-4fae-a0a4-bc26b076ab56) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust Clearance |
+| 11:37 PM | [Software Engineer - LIMS (Contract)](https://job-boards.greenhouse.io/cellanome/jobs/4736427006) | Cellanome | San Diego | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:12 PM | [Fleet Operations Data Analyst](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5328211007) | ALTEN Technology | Foster City, California, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:29 PM | [AV Systems Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6f43c5d-5c29-4029-aa17-59693b50a642&ccId=9200392038849_2&jobId=9200598724252_9&lang=en_US) | D6F43C5D 5C29 4029 Aa17 59693… | Alexandria, VA; McLean, VA | 50 | rules: 5+ yrs exp; E-Verify; needs: Public Trust clearance |
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
@@ -772,7 +776,5 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 2:58 PM | [Service Desk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732906) | B0E58511 A1Ab 4D43 B289 Bd734… | USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 2:56 PM | [Business System Analyst I](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5204) | Verisk | Woburn, MA, United States (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 2:48 PM | [Technical Support Analyst (ICT)](https://job-boards.greenhouse.io/brunswickgroup/jobs/8920207002) | Brunswick Group | San Francisco, California, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:48 PM | [R&D RF/Microwave Microcircuit Test Engineer](https://jobs.keysight.com/jobs/61657?lang=en-us) | Keysight Technologies | Santa Rosa, California | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; needs: ITAR |
-| 2:45 PM | [Platform Engineer, Builder Experience](https://jobs.ashbyhq.com/oneapp/fbc0f334-5613-41fc-b5d7-87f2e5a20bee) | ONE Finance | United States (Remote) (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
