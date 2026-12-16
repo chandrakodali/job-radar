@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**316 jobs**, newest first. Updated Wed Dec 16, 4:18 AM CST from 16,194 company job boards and other sources.
+**316 jobs**, newest first. Updated Wed Dec 16, 4:58 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 203 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,331 matching jobs that job sites and feeds listed this week, 1,431 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (48)](#friday-dec-11-48) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (63)](#wednesday-dec-9-63)
 
@@ -399,6 +401,7 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 7:40 PM | [Service Desk Technician - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4470797) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 75 | rules: 2+ yrs exp; needs: security clearance |
 | 7:38 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/Harmonic/7a0ce18d-efe8-44b9-aa8b-26c34722d08e) | Harmonic | Palo Alto | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 7:32 PM | [Web Content Administrator/SharePoint Administrator - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469795) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 45 | rules: 10+ yrs exp; needs: TS/SCI clearance |
+| 7:28 PM | [Analyst, Business Analyst](https://jobs.newmont.com/us/en/job/NMCNMCUS45890EXTERNALENUS) | Newmont | Denver, Colorado, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 7:00 PM | [Software Engineer (Prime Spot)](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) | Coinbase | Remote - USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 6:53 PM | [Software Engineer, Data and AI](https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55) | Factory | San Francisco, CA | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 6:53 PM | [IT Help Desk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735695) | Omni Strategic Technologies I… | Wheeling, WV, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -769,6 +772,5 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 3:28 PM (seen) | [Temporary Software Developer](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=993701&lang=en) | UT Southwestern Medical Center | Texas-Dallas-2330 Inwood | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 3:28 PM (seen) | [OneStream IT Specialist](https://brainsworkgroup.catsone.com/careers/9549-General/jobs/16881428-OneStream-IT-Specialist/) | Brainsworkgroup |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:28 PM | [Software Engineer, Delivery / CD](https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2) | OpenAI | San Francisco; New York City; Seattle | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 3:22 PM | [Data Engineer](https://jobs.smartrecruiters.com/PublicStorage/744000167038560-data-engineer) | PublicStorage | Burbank, CA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
 
 </details>
