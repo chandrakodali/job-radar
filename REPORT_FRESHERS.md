@@ -1,20 +1,24 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**316 jobs**, newest first. Updated Wed Dec 16, 5:15 AM CST from 16,194 company job boards and other sources.
+**315 jobs**, newest first. Updated Wed Dec 16, 5:58 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-201 repeat listings (same company and title in another place or on another source) are merged into one row.
+205 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (48)](#friday-dec-11-48) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (63)](#wednesday-dec-9-63)
+Coverage check: of 3,397 matching jobs that job sites and feeds listed this week, 1,474 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (8)
+Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (48)](#friday-dec-11-48) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (60)](#wednesday-dec-9-60)
+
+## Wednesday, Dec 16 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:22 AM | [Safety Data Associate](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=90ee0c52-4563-4bbb-a44d-0a6cd6964c61&ccId=19000101_000001&jobId=9203197583818_1217&lang=en_US) | 90Ee0C52 4563 4Bbb A44D 0A6Cd… | BG | 80 | entry-level title; 1+ yrs exp; location unclear |
 | date only | [IT Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201272540801_275&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Fishers, IN | 75 | 1+ yrs exp |
 | date only | [FG Business Analyst (SAP)](https://micron.eightfold.ai/careers/job/46129775) | Micron | SG (onsite) | 75 | 1+ yrs exp; location unclear |
 | date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10630639/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Canton, Mississippi, USA | 70 | 1+ yrs exp; no future H-1B sponsorship; repost |
+| 5:11 AM | [Security Analyst](https://job-boards.eu.greenhouse.io/ebury/jobs/5078359101) | Ebury | Málaga | 70 | 1+ yrs exp; location unclear |
 | 3:30 AM | [Seasonal Receiving Support Associate, Part Time - South Coast Plaza](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831763) | Ebwh Fa Us2 Oraclecloud Com | Costa Mesa, CA, United States +3 more | 75 | entry-level title; repost |
 | 3:29 AM | [Receiving Support Associate, Part Time - Fashion Valley (TEMP)](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831694) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States +2 more | 75 | entry-level title |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Bay Plaza](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831734) | Macy's | Bronx, NY, United States | 75 | entry-level title |
@@ -296,7 +300,7 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (63)
+## Wednesday, Dec 9 (60)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -360,11 +364,8 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 8:21 AM | [MEMS Test Technician](https://boards.greenhouse.io/aeyeinc/jobs/8969908002?gh_jid=8969908002) | Aeyeinc | https://www.aeye.ai/careers/ | 70 | 1+ yrs exp; location unclear |
 | 7:54 AM | [Junior Salesforce Platform Engineer](https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002) | OTR Solutions | Roswell, GA | 70 | entry-level title; no future H-1B sponsorship |
 | 6:11 AM | [Client Onboarding Implementation Transfer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815106) | JP Morgan Chase | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
-| 5:24 AM | [Help Desk Associate, Bureau of Early Intervention](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333006-help-desk-associate-bureau-of-early-intervention) | Cityofnewyork | Long Island City, NY, United States | 75 | entry-level title; repost |
-| 5:21 AM (seen) | [Junior Rust Engineer (Virtualisation/Systems Engineering)](https://jobs.jobvite.com/nutanix/job/oSr5AfwI) | Nutanix |  | 65 | entry-level title; 1+ yrs exp; location unclear |
-| 5:21 AM (seen) | [Junior Software Engineer (Virtualisation/Systems Engineering)](https://jobs.jobvite.com/nutanix/job/oXr5AfwN) | Nutanix |  | 65 | entry-level title; 1+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1531)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1529)
 
 <details><summary>Show</summary>
 
@@ -375,6 +376,8 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [SAC Test Analyst](https://careers.quality-ai.com/job/Bangalore-SAC-Test-Analyst-560045/62401544/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
+| date only | [System Qual Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319544031) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:07 AM | [DESKTOP SUPPORT SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017476616-desktop-support-specialist) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:45 AM | [Expert Mainframe Systems Programmer – VSE](https://jobs.lever.co/jobgether/e2b76541-b545-48c2-927d-de2e12491d2a) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 2:04 AM | [Cyber Security Engineer](https://jobs.lever.co/jobgether/9d9a9c8d-6aae-4f60-9c41-f1e577a4a324) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:03 AM | [Network System Administrator](https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: security clearance |
@@ -768,7 +771,5 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 3:32 PM | [Assembly & Test Technician](https://eaton.eightfold.ai/careers/job/687240809552) | Eaton | Orchard Park, NY, US (onsite) | 80 | rules: 2+ yrs exp; needs: must be U.S. persons |
 | 3:31 PM | [Software Engineer - Market Data](https://job-boards.greenhouse.io/clearstreet/jobs/8201325) | Clearstreet | New York, NY | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 3:28 PM (seen) | [Temporary Software Developer](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=993701&lang=en) | UT Southwestern Medical Center | Texas-Dallas-2330 Inwood | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| 3:28 PM (seen) | [OneStream IT Specialist](https://brainsworkgroup.catsone.com/careers/9549-General/jobs/16881428-OneStream-IT-Specialist/) | Brainsworkgroup |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:28 PM | [Software Engineer, Delivery / CD](https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2) | OpenAI | San Francisco; New York City; Seattle | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 
 </details>
