@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Wed Dec 16, 2:07 PM CST from 16,149 company job boards and other sources.
+**193 jobs**, newest first. Updated Wed Dec 16, 2:24 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 61 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,035 matching jobs that job sites and feeds listed this week, 2,503 (62%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (24)](#wednesday-dec-16-24) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (21)](#wednesday-dec-9-21)
+Jump to: [Wed 16 (24)](#wednesday-dec-16-24) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (20)](#wednesday-dec-9-20)
 
 ## Wednesday, Dec 16 (24)
 
@@ -218,7 +216,7 @@ Jump to: [Wed 16 (24)](#wednesday-dec-16-24) · [Tue 15 (44)](#tuesday-dec-15-44
 | 7:25 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/adapty-io/dbdc261c-3e00-4bff-bcc2-efea4d706edd) | Adapty Io | Remote; Remote (Georgia); Remote (Cypru… (remote) | 40 | senior title, years not stated |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (21)
+## Wednesday, Dec 9 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -242,7 +240,6 @@ Jump to: [Wed 16 (24)](#wednesday-dec-16-24) · [Tue 15 (44)](#tuesday-dec-15-44
 | 3:00 PM | [Devops Engineer](https://ericsson.eightfold.ai/careers/job/563121777091189) | Ericsson | Plano, TX, US (onsite) | 65 | no future H-1B sponsorship |
 | 2:46 PM | [Software Engineer, Infrastructure & Security](https://jobs.ashbyhq.com/Harmonic/7c0179c7-561e-4301-81dd-f450db13bf54) | Harmonic | Palo Alto (onsite) | 65 | 3+ yrs exp |
 | 2:37 PM | [Trading Platform Operations Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210791975) | JP Morgan Chase | New York, NY, United States | 70 | entry-level title; 3+ yrs exp |
-| 2:19 PM | [Senior Specialist, Cloud Engineer - United States](https://jobs.workable.com/view/v3VhPpAh4KDrLWp7sC81jB/remote-senior-specialist%2C-cloud-engineer---united-states-in-united-states-at-prosci) | Prosci | Remote, US (remote) | 52 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (345)
 
