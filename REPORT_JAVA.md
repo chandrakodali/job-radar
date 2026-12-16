@@ -1,18 +1,19 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**75 jobs**, newest first. Updated Wed Dec 16, 4:48 PM CST from 16,194 company job boards and other sources.
+**75 jobs**, newest first. Updated Wed Dec 16, 5:30 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-85 repeat listings (same company and title in another place or on another source) are merged into one row.
+87 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15)
+Coverage check: of 7,135 matching jobs that job sites and feeds listed this week, 4,396 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (13)
+Jump to: [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15)
+
+## Wednesday, Dec 16 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 4:04 PM | [L4 - Software Engineer II - Industry & Apps](https://www.qualtrics.com/careers/us/en/job/8488738?gh_jid=8488738) | Qualtrics | Seattle, Washington,  United States | 45 | requires Java |
 | 2:05 PM | [Backend Engineer](https://jobs.workable.com/view/mbzP3L3H51NoVkpvKfTFVF/remote-backend-engineer-in-united-states-at-prointegrate) | Prointegrate | Remote, US (remote) | 47 | requires Java |
 | 1:22 PM | [Software Engineer 2](https://jobs.ashbyhq.com/nexxen/56236530-3905-42ac-b0e5-12ec9b5df41b) | Nexxen | Bellevue, WA | 55 | 2+ yrs exp; requires Java |
 | 1:17 PM | [Software Engineer 2 - Engineering Systems](https://microsoft.eightfold.ai/careers/job/1970393557139031) | Microsoft | Redmond, WA, US (onsite) | 60 | 2+ yrs exp; requires Java |
@@ -48,12 +49,13 @@ Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17
 | 1:33 AM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557138108) | Microsoft | CZ (onsite) | 40 | senior title, years not stated; location unclear; requires Java |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
-## Monday, Dec 14 (14)
+## Monday, Dec 14 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:26 PM | [Software Engineer](https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7) | Charta Health | San Francisco; New York City (onsite) | 65 | 0-2 yrs exp; requires Java; repost |
 | 2:59 PM | [Software Engineer III- Eng](https://ukg.eightfold.ai/careers/job/893398913725) | Ukg | Alpharetta, GA, US (hybrid) | 55 | 4+ yrs exp; senior title; E-Verify; requires Java |
+| 2:31 PM | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) | Robinhood | Menlo Park, CA +1 more | 38 | 3+ yrs exp; requires Java |
 | 2:13 PM | [Hiring - SRE Engineer - DevOps with .Net or Java and (Python)](https://jobs.workable.com/view/kZQPAg6vzs4y84dYudLBX5/hiring---sre-engineer---devops-with-.net-or-java-and-(python)-in-irving-at-stradit) | StradIT | Irving, Texas (onsite) | 70 |  |
 | 1:43 PM | [Senior Software Engineer - Java/Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806411) | JP Morgan Chase | Jersey City, NJ, United States; Wilming… | 55 | senior title, years not stated |
 | 12:40 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353882) | Oracle | Seattle, WA, United States +1 more | 50 | 2+ yrs exp; requires Java |
@@ -113,12 +115,13 @@ Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17
 | 3:16 AM | [Software Engineer BackEnd Springboot Sr](https://softtek.eightfold.ai/careers/job/893399180352) | Softtek | Madrid, MD, ES (onsite) | 60 | senior title, years not stated |
 | 2:56 AM | [Software Engineer BackEnd Springboot Pr](https://softtek.eightfold.ai/careers/job/893399181604) | Softtek | Madrid, MD, ES (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (77)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:20 PM | [Sr Software Engineer - FullStack  Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304082) | Uber | San Francisco, CA, United States; Sunny… | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 1:35 PM | [Software Engineer, Developer Experience](https://job-boards.greenhouse.io/nextinsurance66/jobs/8219677003) | Nextinsurance66 | Boston, MA | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 1:20 PM | [Senior Full Stack Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75194) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 1:20 PM | [Senior Full Stack Software Engineer](https://ford.eightfold.ai/careers/job/563568454307672) | Ford | Dearborn, MI, US (onsite) | 35 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
