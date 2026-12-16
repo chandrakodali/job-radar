@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28347
-- 2: 143111
-- 3: 404607
-- 4: 119753
-- 5: 38896
+- 1: 27683
+- 2: 143185
+- 3: 405166
+- 4: 119776
+- 5: 38904
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
-- ats: 54122
+- ats: 54125
 - blocked: 3828
-- careers_page_unclear: 376012
-- doc: 1581
-- email: 70050
-- external_board: 9568
-- form: 99827
+- careers_page_unclear: 376557
+- doc: 1577
+- email: 69857
+- external_board: 9569
+- form: 99434
 - js_only: 621
-- no_careers_page: 56063
-- no_openings: 28595
-- robots_disallowed: 9745
+- no_careers_page: 56082
+- no_openings: 28609
+- robots_disallowed: 9753
 - unreachable: 24702
 
 ## By us
 
 - unknown: 128998
-- non_us: 49406
-- unknown: 381082
-- us: 304226
+- non_us: 49429
+- unknown: 381187
+- us: 304098
 
 ## By via
 
 - unknown: 128998
-- archive: 58302
-- live: 676412
+- archive: 59042
+- live: 675672
 
 ## Tier 1 sites
 
@@ -113,7 +113,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
-- - Career with Clarity (mindsproutcareer.com)
 - - Katikies Hotels Greece (katikies.com)
 - - Top Shelf Electric - (topshelfelectric.com)
 - -CUSTOMER VALUE- (rtizen.com)
@@ -170,7 +169,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 1Plan (1plan.com)
 - 1st Choice Beauty Supply - Beauty One Stop (1stchoicebeauty.com)
 - 1st4connect (1st4connect.com)
-- 1stopVAT (1stopvat.com)
 - 1Trooper (1trooper.com)
 - 1Win APK (1winapk.com)
 - 1xBet (1xbetcasinoca.com)
@@ -179,7 +177,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 2 Sodas (2sodas.com)
 - 20/20 Engineering Inc. (2020engineer.com)
 - 20/20 Property Inspections (twenty20inspections.com)
-- 2002 - Bonta/Burnam - Lakeland Hearing Care (lakelandhearingcare.com)
 - 2020 Engineering (2020engineering.com)
 - 2021 Eight Legged Media (eightleggedmedia.com)
 - 2022cc (cambodiacurtain.com)
@@ -237,12 +234,15 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 360insights (360insights.com)
 - 360PropertySourcing (360propertysourcing.com)
 - 360Solved.com (360solved.com)
-- 361˚ Marketing (361degreesmarketing.com)
 - 39 AI (39-ai.com)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
-- 3CX Phone System (3cxhost.com)
-- 3D Architectural Visualization (yantramstudio.com)
 - 3D International (3di-bahrain.com)
 - 3D Productions (3d-productions.net)
+- 3dEYE (3deye.ai)
+- 3Di Systems - 3Di Systems (3disystems.com)
+- 3DII Industrial Imaging (3dii.net)
+- 3DMations™ (3dmations.com)
+- 3DUNIVERSUM (3duniversum.com)
+- 3DX Industries (3dxindustries.com)
