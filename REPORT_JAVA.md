@@ -1,20 +1,23 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Wed Dec 16, 2:18 AM CST from 16,194 company job boards and other sources.
+**76 jobs**, newest first. Updated Wed Dec 16, 3:01 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-75 repeat listings (same company and title in another place or on another source) are merged into one row.
+77 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12)
+Coverage check: of 6,685 matching jobs that job sites and feeds listed this week, 4,163 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (1)
+Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12)
+
+## Wednesday, Dec 16 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 45 | 3+ yrs exp; requires Java |
+| 3:01 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143989) | IBM | New York, United States +1 more (hybrid) | 50 |  |
 
-## Tuesday, Dec 15 (17)
+## Tuesday, Dec 15 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -32,7 +35,6 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (17)](#tuesday-dec-15-17) 
 | 9:17 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354065) | Oracle | Santa Clara, CA, United States +1 more | 40 | 4+ yrs exp; senior title; requires Java |
 | 7:48 AM | [Full-Stack Java/Python React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795634) | JP Morgan Chase | Jersey City, NJ, United States | 60 | 3+ yrs exp; senior title |
 | 7:10 AM | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobs.lever.co/jobgether/8c2b543b-d6ed-4e39-9497-9296343f81f8) | Jobgether | US (remote) | 57 | 3+ yrs exp |
-| 2:31 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=144062) | IBM | Tempe, United States (hybrid) | 50 |  |
 | 1:33 AM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557138108) | Microsoft | CZ (onsite) | 40 | senior title, years not stated; location unclear; requires Java |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
