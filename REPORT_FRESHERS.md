@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**318 jobs**, newest first. Updated Wed Dec 16, 9:40 AM CST from 16,149 company job boards and other sources.
+**316 jobs**, newest first. Updated Wed Dec 16, 9:57 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 220 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,474 matching jobs that job sites and feeds listed this week, 1,520 (43%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (19)](#wednesday-dec-16-19) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (47)](#friday-dec-11-47) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (55)](#wednesday-dec-9-55)
+Jump to: [Wed 16 (19)](#wednesday-dec-16-19) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (47)](#friday-dec-11-47) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (53)](#wednesday-dec-9-53)
 
 ## Wednesday, Dec 16 (19)
 
@@ -308,7 +306,7 @@ Jump to: [Wed 16 (19)](#wednesday-dec-16-19) · [Tue 15 (71)](#tuesday-dec-15-71
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (55)
+## Wednesday, Dec 9 (53)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -365,8 +363,6 @@ Jump to: [Wed 16 (19)](#wednesday-dec-16-19) · [Tue 15 (71)](#tuesday-dec-15-71
 | 10:21 AM (seen) | [amus technical service engineer i](https://careers-daifuku-america.icims.com/jobs/22033/amus-technical-service-engineer-i/job) | Daifuku |  | 55 | entry-level title; location unclear |
 | 10:14 AM | [IT Support Technician-Onsite, Full time, Days](https://ejid.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/21272) | Ejid Fa Us6 Oraclecloud Com | Lynchburg, VA, United States | 63 | 1+ yrs exp |
 | 10:03 AM | [Customer Support Associate](https://jobs.ashbyhq.com/Arbor/d21fcc44-68c8-4da8-8d0c-eaea62c902b8) | Arbor | Remote; Remote, near Austin; Remote, ne… (remote) | 72 | entry-level title |
-| 9:51 AM | [QA Operations Specialist](https://jobs.ashbyhq.com/terrestrialbio/0c9e4009-d85c-450e-b6ab-581924f4e136) | Terrestrialbio | Woburn, MA (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
-| 9:40 AM | [Software Developer](https://jobs.lever.co/glsllc/abbe3134-5e75-47f4-b3b8-58ab1cb2ce98) | Global Lending Services | Greenville, South Carolina (hybrid) | 85 | entry level (from the text); E-Verify |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1532)
 
