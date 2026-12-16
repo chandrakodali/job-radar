@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Wed Dec 16, 1:55 AM CST from 16,194 company job boards and other sources.
+**195 jobs**, newest first. Updated Wed Dec 16, 2:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 66 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,840 matching jobs that job sites and feeds listed this week, 2,370 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (44)](#wednesday-dec-9-44)
 
@@ -243,12 +245,13 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (44)](#tuesday-dec-15-44) 
 | 5:39 AM | [DevOps Deployment Specialist](https://jobs.lever.co/jobgether/af76c3db-a018-4f31-953b-ab79df5a6923) | Jobgether | US (remote) | 72 | 2+ yrs exp |
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (348)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (349)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:03 AM | [Network System Administrator](https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066) | Jobgether | US (remote) | 27 | rules: 6+ yrs exp; needs: security clearance |
 | 12:41 AM | [AWS Cloud Engineer - Python & CI/CD](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_109&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 65 | rules: needs: TS/SCI clearance |
 | 12:21 AM | [Senior Application Security Engineer](https://jobs.lever.co/jobgether/24cbe852-ce1c-4eff-a7d0-8870a5b55c83) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 12:20 AM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_73&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 12+ yrs exp; senior title; needs: TS/SCI clearance |
