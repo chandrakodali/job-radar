@@ -15023,7 +15023,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3023,
+ "found_cursor": 62,
  "last_digest": "2026-12-16",
  "missed_companies": {},
  "missing_once": {
@@ -15037,7 +15037,8 @@
   "workday:gentex|wd5|Gentex:REQ026361": "2026-12-11",
   "workday:recar|wd108|SLATEcareers:JR101200": "2026-12-09",
   "workday:recar|wd108|SLATEcareers:JR101654": "2026-12-09",
-  "workday:recar|wd108|SLATEcareers:JR101674": "2026-12-09"
+  "workday:recar|wd108|SLATEcareers:JR101674": "2026-12-09",
+  "workday:stoneridge|wd5|Careers:JR102390": "2026-12-16"
  },
  "read_at": {
   "adp:000c0490-cc55-4888-9ce3-84bc24843c60|19000101_000001": "2026-11-20T20:27+00:00",
@@ -22719,7 +22720,7 @@
   "workday:sensata|wd1|Sensata-Careers": "2026-12-14T01:29+00:00",
   "workday:spectrumhealth|wd5|CorewellHealthCareers": "2026-11-20T20:40+00:00",
   "workday:spgi|wd5|aM_Careers": "2026-11-20T20:40+00:00",
-  "workday:stoneridge|wd5|Careers": "2026-12-07T17:11+00:00",
+  "workday:stoneridge|wd5|Careers": "2026-12-16T20:47+00:00",
   "workday:terex|wd1|terexcareers": "2026-12-13T03:12+00:00",
   "workday:toyota|wd503|tmna": "2026-12-15T18:12+00:00",
   "workday:upbound|wd501|Acima": "2026-11-20T20:40+00:00",
@@ -85453,7 +85454,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 21,
+ "term_cursor": 31,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -85619,6 +85620,7 @@
   "workday:polaris|wd5|PolarisJobs:R31852": 1,
   "workday:polaris|wd5|PolarisJobs:R31982": 1,
   "workday:rockwellautomation|wd1|External_Rockwell_Automation:R26-8897": 1,
+  "workday:stoneridge|wd5|Careers:JR102870": 1,
   "workday:terex|wd1|terexcareers:REQ-15763": 1,
   "workday:toyota|wd503|tmna:10325070": 1,
   "workday:toyota|wd503|tmna:10334467": 1,
