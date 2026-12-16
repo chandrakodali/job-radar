@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**72 jobs**, newest first. Updated Wed Dec 16, 11:35 AM CST from 16,194 company job boards and other sources.
+**73 jobs**, newest first. Updated Wed Dec 16, 12:30 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-86 repeat listings (same company and title in another place or on another source) are merged into one row.
+87 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (7)](#wednesday-dec-16-7) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15) · [Wed 9 (4)](#wednesday-dec-9-4)
+Coverage check: of 6,958 matching jobs that job sites and feeds listed this week, 4,314 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (7)
+Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15) · [Wed 9 (4)](#wednesday-dec-9-4)
+
+## Wednesday, Dec 16 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:00 PM | [GBM - Public Dept-New York-Associate-Software Engineering](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191547) | Goldman Sachs | New York, NY, United States | 60 | entry-level title; requires Java |
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 45 | 3+ yrs exp; requires Java |
 | 10:30 AM | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Remote - Global (remote) | 37 | 4+ yrs exp; requires Java |
 | 9:45 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354147) | Oracle | Austin, TX, United States +1 more | 40 | 4+ yrs exp; senior title; requires Java |
@@ -115,12 +118,14 @@ Jump to: [Wed 16 (7)](#wednesday-dec-16-7) · [Tue 15 (16)](#tuesday-dec-15-16) 
 | 2:12 PM | [Software Engineer II - Java, React, AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796549) | JP Morgan Chase | Tampa, FL, United States | 55 | 4+ yrs exp |
 | 1:56 PM | [Software Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042) | Emerson Electric | Austin, TX, United States (hybrid) | 65 | 0-2 yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (77)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:35 PM | [Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Collaboration.Ai | Remote, US (Anywhere in the World) (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; needs: DoD clearance |
+| 11:41 AM | [Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84934) | BNY | New York, NY, United States; Pittsburgh… | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 10:17 AM | [Senior Software Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25407) | Fortinet | Sunnyvale, CA, United States (hybrid) | 30 | rules: 7+ yrs exp; senior title; no future H-1B sponsorship; requires… |
 | 9:53 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167464499-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 9:21 AM | [Full Stack Engineer](https://boards.greenhouse.io/capitaltg/jobs/5328544007?gh_jid=5328544007) | Capitaltg | Remote (US) (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: Public Trust clearance |
