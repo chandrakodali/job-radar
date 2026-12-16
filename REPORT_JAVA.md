@@ -1,17 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Wed Dec 16, 12:47 PM CST from 16,194 company job boards and other sources.
+**75 jobs**, newest first. Updated Wed Dec 16, 1:30 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 87 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15) · [Wed 9 (4)](#wednesday-dec-9-4)
+Coverage check: of 7,033 matching jobs that job sites and feeds listed this week, 4,341 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (8)
+Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15) · [Wed 9 (4)](#wednesday-dec-9-4)
+
+## Wednesday, Dec 16 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:22 PM | [Software Engineer 2](https://jobs.ashbyhq.com/nexxen/56236530-3905-42ac-b0e5-12ec9b5df41b) | Nexxen | Bellevue, WA | 55 | 2+ yrs exp; requires Java |
+| 1:17 PM | [Software Engineer 2 - Engineering Systems](https://microsoft.eightfold.ai/careers/job/1970393557139031) | Microsoft | Redmond, WA, US (onsite) | 60 | 2+ yrs exp; requires Java |
 | 12:00 PM | [GBM - Public Dept-New York-Associate-Software Engineering](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191547) | Goldman Sachs | New York, NY, United States | 60 | entry-level title; requires Java |
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 45 | 3+ yrs exp; requires Java |
 | 10:30 AM | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Remote - Global (remote) | 37 | 4+ yrs exp; requires Java |
@@ -116,14 +120,19 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (16)](#tuesday-dec-15-16) 
 | 2:12 PM | [Software Engineer II - Java, React, AI](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796549) | JP Morgan Chase | Tampa, FL, United States | 55 | 4+ yrs exp |
 | 1:56 PM | [Software Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042) | Emerson Electric | Austin, TX, United States (hybrid) | 65 | 0-2 yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (84)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:35 PM | [Software Engineer, Developer Experience](https://job-boards.greenhouse.io/nextinsurance66/jobs/8219677003) | Nextinsurance66 | Boston, MA | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
+| 1:20 PM | [Senior Full Stack Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75194) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
+| 12:59 PM | [Software Integration Engineer](https://job-boards.greenhouse.io/verifone/jobs/8236883003) | Verifone | Atlanta, Georgia, United States | 30 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
+| 12:40 PM | [Senior Software Engineer](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27766) | Photon | United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 12:35 PM | [Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Collaboration.Ai | Remote, US (Anywhere in the World) (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; needs: DoD clearance |
 | 11:41 AM | [Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84934) | BNY | New York, NY, United States; Pittsburgh… | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
+| date only | [Senior API Automation Engineer](https://careers.capgemini.com/job/Chicago%2C-IL-Senior-API-Automation-Engineer-IL-60290/1466998333/) | Capgemini | Chicago, IL, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 10:17 AM | [Senior Software Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25407) | Fortinet | Sunnyvale, CA, United States (hybrid) | 30 | rules: 7+ yrs exp; senior title; no future H-1B sponsorship; requires… |
 | 9:53 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167464499-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 9:21 AM | [Full Stack Engineer](https://boards.greenhouse.io/capitaltg/jobs/5328544007?gh_jid=5328544007) | Capitaltg | Remote (US) (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: Public Trust clearance |
