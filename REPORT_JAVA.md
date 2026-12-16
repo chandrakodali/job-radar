@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Wed Dec 16, 6:17 AM CST from 16,194 company job boards and other sources.
+**74 jobs**, newest first. Updated Wed Dec 16, 7:00 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 77 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12)
+Coverage check: of 6,842 matching jobs that job sites and feeds listed this week, 4,239 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (10)](#wednesday-dec-9-10)
 
 ## Wednesday, Dec 16 (2)
 
@@ -102,7 +104,7 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) 
 | 3:16 AM | [Software Engineer BackEnd Springboot Sr](https://softtek.eightfold.ai/careers/job/893399180352) | Softtek | Madrid, MD, ES (onsite) | 60 | senior title, years not stated |
 | 2:56 AM | [Software Engineer BackEnd Springboot Pr](https://softtek.eightfold.ai/careers/job/893399181604) | Softtek | Madrid, MD, ES (onsite) | 70 |  |
 
-## Wednesday, Dec 9 (12)
+## Wednesday, Dec 9 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -116,8 +118,6 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) 
 | date only | [Threat & Exposure Management Platform Engineer](https://citi.eightfold.ai/careers/job/859039446038) | Citi | Irving, TX, US (hybrid) | 48 | requires Java |
 | 10:24 AM | [Senior Software Engineer Fraud Prevention](https://mercadolibre.eightfold.ai/careers/job/45992238) | Mercadolibre | La Florida y Luisiana, Tucumán Province… (onsite) | 45 | senior title, years not stated; requires Java |
 | 9:19 AM | [DESARROLLADOR FULL STACK (JAVA + ANGULAR) - REMOTO LATAM](https://easyapplyrekluti.recruitee.com/o/desarrollador-full-stack-java-angular-remoto-latam) | Easyapplyrekluti | Córdoba, Córdoba, Argentina; Bogotá, Di… (remote) | 62 |  |
-| 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
-| 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (77)
 
