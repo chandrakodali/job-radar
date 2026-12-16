@@ -1,19 +1,22 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**318 jobs**, newest first. Updated Wed Dec 16, 1:25 AM CST from 16,194 company job boards and other sources.
+**319 jobs**, newest first. Updated Wed Dec 16, 1:58 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-193 repeat listings (same company and title in another place or on another source) are merged into one row.
+200 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (69)](#wednesday-dec-9-69)
+Coverage check: of 3,253 matching jobs that job sites and feeds listed this week, 1,384 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (2)
+Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (69)](#wednesday-dec-9-69)
+
+## Wednesday, Dec 16 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [IT Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201272540801_275&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Fishers, IN | 75 | 1+ yrs exp |
 | date only | [FG Business Analyst (SAP)](https://micron.eightfold.ai/careers/job/46129775) | Micron | SG (onsite) | 75 | 1+ yrs exp; location unclear |
+| date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10630639/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Canton, Mississippi, USA | 70 | 1+ yrs exp; no future H-1B sponsorship; repost |
 
 ## Tuesday, Dec 15 (70)
 
@@ -366,7 +369,7 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 2:00 AM | [Associate AI Engineer](https://jobs.dayforcehcm.com/en-US/navex/JobOpenings/jobs/8363) | Navex | Houston, TX, US | 75 | entry-level title |
 | 2:00 AM | [TAssociate Help Desk Engineer](https://jobs.dayforcehcm.com/en-US/kestra/kestracareersite/jobs/9393) | Kestra | Tempe, AZ, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1522)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1528)
 
 <details><summary>Show</summary>
 
@@ -375,6 +378,12 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | date only | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10630479/software-development-engineer) | Amazon.com Services LLC | Sunnyvale, California, USA +2 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
+| date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 2:04 AM | [Cyber Security Engineer](https://jobs.lever.co/jobgether/9d9a9c8d-6aae-4f60-9c41-f1e577a4a324) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 2:03 AM | [Network System Administrator](https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: security clearance |
+| 1:58 AM | [Physical Security Specialist](https://jobs.lever.co/jobgether/0914ec3e-273a-4a86-b429-f07495dce893) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; needs: security clearance |
+| 1:57 AM | [Appian Developer](https://jobs.lever.co/jobgether/a3e45443-6d57-4af7-962f-4c5d9b126779) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
+| 1:42 AM | [Software Engineer](https://jobs.lever.co/jobgether/a88913bf-938d-4c90-8c8a-32bf6c986a43) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Must be a U.S. citizen |
 | 12:40 AM | [BI & Data Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733768) | Rand Technology LLC | Irvine, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:21 AM | [Machine Learning Operations Engineer](https://jobs.lever.co/jobgether/22a0eff6-c00a-4821-93d8-72c964c9b4eb) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:59 PM | [Salesforce Developer](https://jobs.lever.co/jobgether/516a7509-78a9-4fae-a0a4-bc26b076ab56) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust Clearance |
@@ -766,11 +775,5 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 3:18 PM | [UI/UX Product Design Engineer](https://jobs.ashbyhq.com/union-tech/da3a533b-cb62-405a-9b93-83c765331140) | Union Tech | Dallas, TX (onsite) | 65 | rules: 3+ yrs exp; needs: DoD clearance |
 | 3:14 PM | [Data Security Administrator (Contract)](https://job-boards.greenhouse.io/colovore/jobs/4552062009) | Colovore | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:14 PM | [Oracle and SQL Server DBA](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114425) | Arconic | Davenport, IA, United States (onsite) | 50 | rules: 5+ yrs exp; needs: ITAR |
-| 3:13 PM | [Applied AI Engineer](https://jobs.ashbyhq.com/people-culture-talent/71533ecf-47a6-45c5-bde9-3dea79b19a7a) | People Culture Talent | San Francisco, CA (onsite) | 60 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
-| 3:13 PM | [CONTRACT SUPPORT SPECIALIST](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7009f437-62bb-4600-bce6-6a34d239270e&ccId=19000101_000001&jobId=9201078374939_1&lang=en_US) | 7009F437 62Bb 4600 Bce6 6A34D… | Miami, FL | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 3:10 PM | [Site Reliability Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4551918009) | Rothera | Chicago, IL, New York City, NY | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:07 PM | [Network Administrator](https://jobs.smartrecruiters.com/PublicStorage/744000167035810-network-administrator) | PublicStorage | Frisco, TX, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
-| 2:58 PM | [Service Desk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732906) | B0E58511 A1Ab 4D43 B289 Bd734… | USA (remote) | 62 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
-| 2:56 PM | [Business System Analyst I](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5204) | Verisk | Woburn, MA, United States (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
