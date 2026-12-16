@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**327 jobs**, newest first. Updated Tue Dec 15, 5:58 PM CST from 16,149 company job boards and other sources.
+**326 jobs**, newest first. Updated Tue Dec 15, 6:18 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 192 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,558 matching jobs that job sites and feeds listed this week, 1,475 (41%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (9)](#tuesday-dec-8-9)
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (71)](#wednesday-dec-9-71) · [Tue 8 (8)](#tuesday-dec-8-8)
 
 ## Wednesday, Dec 16 (1)
 
@@ -368,7 +366,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 1:00 AM | [Automation Technician I](https://jobs.dayforcehcm.com/en-US/select/CANDIDATEPORTAL/jobs/33981) | Select | Carlsbad, NM, US | 85 | entry-level title; 1+ yrs exp |
 | 12:05 AM | [Systems Support Technician I - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4471) | City of Oklahoma City | Oklahoma  City, OK, United States (onsite) | 80 | entry-level title |
 
-## Tuesday, Dec 8 (9)
+## Tuesday, Dec 8 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -380,7 +378,6 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 7:43 PM | [Data Infra Engineer, New Grad](https://job-boards.greenhouse.io/newsbreak/jobs/4735080006) | NewsBreak | Mountain View, California, United States | 75 | entry-level title |
 | 6:40 PM | [DevSecOps Customer Care Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215303) | DTCC | Dallas, TX, United States; Tampa, FL, U… | 75 | entry-level title |
 | 6:40 PM | [CYS Data Entry Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=221dc0ae-507e-4de7-8e26-45cf31e11ca3&ccId=19000101_000001&jobId=9201473484800_9&lang=en_US) | 221Dc0Ae 507E 4De7 8E26 45Cf3… | Philadelphia, PA | 73 | entry-level title; 1+ yrs exp |
-| 6:07 PM | [Network Operations Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ea0d6dd-d104-4b54-b37d-58026df56940&ccId=19000101_000001&jobId=9201899794388_60&lang=en_US) | 2Ea0D6Dd D104 4B54 B37D 58026… | Marietta, GA | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1541)
 
