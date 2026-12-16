@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Tue Dec 15, 8:47 PM CST from 16,194 company job boards and other sources.
+**77 jobs**, newest first. Updated Tue Dec 15, 9:30 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 74 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (2)](#tuesday-dec-8-2)
+Coverage check: of 6,555 matching jobs that job sites and feeds listed this week, 4,084 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 15 (16)
+Jump to: [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (2)](#tuesday-dec-8-2)
+
+## Tuesday, Dec 15 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:44 PM | [Data Platform Engineer](https://job-boards.greenhouse.io/layerhealth/jobs/5512248008) | Layer Health | Boston, Massachusetts, United States, N… | 45 | 3+ yrs exp; requires Java |
 | 7:24 PM | [Delivery Driver(08902) - 1348 suite 103 Java Lane](https://jobs.smartrecruiters.com/Dominos/744000167343448-delivery-driver-08902-1348-suite-103-java-lane) | Domino's | Burlington, NC, United States | 65 |  |
 | 6:43 PM | [Software Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305930) | Uber | San Francisco, CA, United States; Sunny… | 50 | 2+ yrs exp; requires Java |
 | 3:23 PM | [Backend Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8987543002) | Atoms | Mountain View, CA | 50 | requires Java |
@@ -119,7 +122,7 @@ Jump to: [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) �
 | 11:00 PM | [Senior Software Engineer](https://careers-americas.icims.com/jobs/31203/senior-software-engineer/job) | Atlassian | San Francisco, CA, United States (remote) | 42 | 4+ yrs exp; senior title; requires Java |
 | 10:32 PM | [IRS CAS-Senior Software Developer/Engineer CBS-O&M](https://jobs.lever.co/jobgether/761272d2-cb7a-4e4c-a669-68d8206a589d) | Jobgether | US (remote) | 37 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (80)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
 
 <details><summary>Show</summary>
 
@@ -203,7 +206,5 @@ Jump to: [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) �
 | 12:00 AM | [Business Applications Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17078) | Kgs | Fort Meade, MD, US | 30 | rules: 10+ yrs exp; requires Java; needs: security clearance |
 | 11:00 PM | [Senior Backend Software Engineer, Core Data Platform](https://careers-americas.icims.com/jobs/31134/senior-backend-software-engineer%2c-core-data-platform/job) | Atlassian | San Francisco, CA, United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Software Engineer](https://everwatch-everwatchsolutions.icims.com/jobs/4065/software-engineer/job) | Everwatch | Aurora, CO, United States; Annapolis Ju… (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: TS/SCI clearance |
-| 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://ford.eightfold.ai/careers/job/563568454323442) | Ford | US (onsite) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
-| 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75285) | Ford Motor Company | United States (remote) | 27 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 
 </details>
