@@ -1,21 +1,27 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**188 jobs**, newest first. Updated Wed Dec 16, 11:24 AM CST from 16,194 company job boards and other sources.
+**192 jobs**, newest first. Updated Wed Dec 16, 11:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (15)](#wednesday-dec-16-15) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (24)](#wednesday-dec-9-24)
+Coverage check: of 3,984 matching jobs that job sites and feeds listed this week, 2,466 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (15)
+Jump to: [Wed 16 (19)](#wednesday-dec-16-19) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (24)](#wednesday-dec-9-24)
+
+## Wednesday, Dec 16 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:37 AM (seen) | [Windows and Linux Systems Engineer (PACS Engineer)](https://careers.ibm.com/careers/JobDetail?jobId=149486) | IBM | Multiple Cities (hybrid) | 35 |  |
+| 11:23 AM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/87864472-2dc5-4255-a11f-b6299d2175e3) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; senior title; sponsors visas |
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
 | date only | [Bristol United Kingdom of Great Britain and Northern Ireland Genesys …](https://computershareams.avature.net/en_US/careers2/JobDetail/Bristol-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Genesys-Cloud-Developer/324) | Computershareams Avature Net |  | 60 | location unclear |
 | date only | [HPC Platform Engineer, Center for Quantum Computing](https://www.amazon.jobs/en/jobs/10630874/hpc-platform-engineer-center-for-quantum-computing) | Amazon Development Center U.S… | San Francisco, California, USA | 60 | 3+ yrs exp |
 | date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/9D68144750/) | Thrive 7 | United States (remote) | 42 | 3+ yrs exp |
+| date only | [Sr Cloud Security Engineer](https://jobs.lincolnfinancial.com/job/Greensboro-Sr-Cloud-Security-Engineer-NC-27395/1459222000/) | Lincoln Financial | Greensboro, NC, United States | 65 | 4+ yrs exp; senior title; E-Verify |
+| 10:55 AM | [Cybersecurity Infrastructure Engineer - Weekend shift](https://microsoft.eightfold.ai/careers/job/1970393557138970) | Microsoft | US (onsite) | 65 | 4+ yrs exp |
 | 10:45 AM | [DevOps Track Sr.Engineer](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/719443) | HEXAWARE | United States | 55 | senior title, years not stated |
 | 10:37 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/215376) | Ebxr Fa Us2 Oraclecloud Com | TX, United States | 60 | entry-level title; senior title, years not stated; repost |
 | 10:07 AM (seen) | [Senior Site Reliability Engineer](https://ats.rippling.com/steno-careers-page/jobs/f6241953-7692-4e6c-9e38-ad189556bdd8) | Steno Careers Page | Remote (United States) (remote) | 37 | senior title, years not stated |
@@ -236,13 +242,14 @@ Jump to: [Wed 16 (15)](#wednesday-dec-16-15) · [Tue 15 (44)](#tuesday-dec-15-44
 | 1:37 PM (seen) | [Cloud Engineer](https://ats.rippling.com/sperry-rail-inc/jobs/31e76cfe-5e9a-4c33-aade-08c325213dd2) | Sperry Rail | Shelton, CT (onsite) | 55 |  |
 | 12:04 PM | [Engineer, OT Infrastructure Americas](https://jobs.newmont.com/us/en/job/NMCNMCUS45216EXTERNALENUS) | Newmont | Denver, Colorado, United States (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (341)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (342)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:09 PM | [SYSTEM ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207651338357_58&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | US-REMOTE | 60 | rules: 2+ yrs exp; needs: Secret clearance |
+| 11:36 AM | [Production Support Engineer - Raleigh](https://careers.formlabs.com/job/8495411/apply/?gh_jid=8495411) | Formlabs | Raleigh, North Carolina +1 more | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032968EXTERNALENGLOBAL) | Cisco | Seattle, Washington, United States of A… | 40 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Linux/AWS Systems Administrator 3/4 - Polygraph](https://ngc.eightfold.ai/careers/job/1340073408425) | Ngc | Linthicum Heights, MD, US; Morrisville,… (onsite) | 70 | rules: needs: SCI clearance |
 | date only | [DevSecOps Engineer](https://apply.workable.com/node/j/0B7EBC2B15/) | Node.Digital | Herndon, Virginia, United States | 65 | rules: needs: security clearance |
