@@ -1,6 +1,7 @@
-New
-Keeping NATS secure with post-quantum cryptography
-Read the post
+Jan 15
+Running NATS in production?
+What changes Jan 15 What changes for public patches
+Read the announcement
 Build the future of
 connectivity
 At Synadia we are pioneering a new way for digital systems to connect

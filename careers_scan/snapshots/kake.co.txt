@@ -8,8 +8,10 @@ we encourage you to apply regardless as we've always got things cooking!
 Loading jobs…
 Enter the skill(s) that fit your interests and background
 AI helps our recruiting team assess and prioritize applications. Our team makes the final hiring decisions. How we use AI in recruiting
-Senior Software Engineer (Node/Angular)
+Director of Software Engineering
 Timezone: GMT-6
+AI Native Product React React Native Python Next.js
+Senior Software Engineer (Node/Angular)
 Node.js REST API MongoDB AI Claude Code Angular React GCP
 Microsoft Dynamics (Great Plains) Specialist
 Timezone: GMT-5

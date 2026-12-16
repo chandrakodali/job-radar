@@ -5,7 +5,7 @@ the real world.
 Most careers are built around waiting — for the right project, the right scale, the right moment when your work actually reaches people. Here, that moment is every week. The code you write runs on over a million machines. The decision you make on a Tuesday afternoon changes how developers across 175 countries build AI applications. You don't earn that leverage eventually. It's already there, from day one.
 See Open Roles
 Why it matters →
-130K+
+163K+
 GitHub
 Stars
 Top 60 open source of all time

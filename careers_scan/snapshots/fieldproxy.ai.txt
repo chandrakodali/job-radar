@@ -347,7 +347,7 @@ Yes. Fieldproxy's MCP server lets you ask Claude, ChatGPT or Copilot about due v
 Part of Fieldproxy's field service management software →
 Recurring revenue, without the recurring grind.
 30-minute demo on your contract base. We'll schedule a month of visits in seconds.
-Get Demo See pricing
+Get Demo See customer stories
 Also works from ChatGPT, Claude and Copilot in Teams
 Fieldproxy's MCP server lets your team run the day and change the software itself from the AI assistant they already use, with a confirm step before anything changes.
 Connect ChatGPT, Claude or Copilot

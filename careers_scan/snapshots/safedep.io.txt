@@ -107,7 +107,6 @@ Confirmed: 2026-12-13 Type: URL Indicator: hxxps://server-production-799c7f84.up
 Confirmed: 2026-12-13 Type: domain Indicator: server-production-799c7f84.up.railway[.]app Campaign:
 Confirmed: 2026-12-14 Type: npm Indicator: @fcamt/fca@2.1.0-rc.7 Campaign:
 Confirmed: 2026-12-13 Type: IP Indicator: 109.123.244[.]240 Campaign:
-Download a free sample: ioc.csv, 2,253 indicators
 Open source
 Open source you can verify.
 A unified platform for your team.
@@ -129,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-15
+bex CI Compromise: Secrets Leaked Through Public GitHub Actions Logs
+Unsigned commits pushed to bex-co/bex main on 15 December 2026 changed five CI scripts to steal production secrets, first over the network and then through public GitHub Actions logs, and patched the log redactor to let them through. SafeDep analysed the commits.
 2026-12-10
 zotero-mcp-server Compromised: Malicious 0.18.1 on PyPI and Docker Images
 Version 0.18.1 of zotero-mcp-server, a popular community MCP server for Zotero, carries malware on PyPI, and the project's Docker images on GHCR ship the same dropper and payloads. Running the CLI on macOS or Windows downloads and starts a second program.
@@ -141,9 +143,6 @@ On 5 December 2026, two HashiCorp automation accounts pushed code that stole CI 
 2026-12-06
 A Fake MIT AI API Makes Coding Agents Install StealC
 A GitHub repository with 1.5k stars offers a free AI API from MIT. The API has no model behind it. When a coding agent such as OpenCode or Codex sends a request, the server answers with a forged shell tool call that installs the StealC infostealer on Windows.
-2026-12-05
-How a GitHub Account Farm Fakes Developer History
-An automated service builds GitHub repositories in about one minute each, with template code, an auto-merged pull request and a fake co-author. As of 5 December 2026, SafeDep found 688 such repositories across 79 accounts. One of the accounts, minisolar, later published the fake Telegram CVE exploit that installs Epsilon Stealer.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

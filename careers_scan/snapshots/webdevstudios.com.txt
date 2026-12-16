@@ -54,7 +54,8 @@ We Wrote the Book(s) on WordPress
 WebDevStudios believes in the open-source nature of WordPress and sharing our knowledge. That's why for the past 10 years we've been writing books to help everyone from seasoned developers to bloggers new to the web to understand and harness the power of WordPress.
 View All of our Books
 From Our Blog
+WordPress , Workflow & Tools
+WordPress 7.2 “Vince” Is Here: What Changes for Your Team (and What to Check Before Updating)
+By Brad Williams
 AI , WordPress
 WordPress Is Making It Easy to Connect AI Agents. Here’s What to Decide First.
-By Brad Williams
-The WordPress MCP Adapter Is Ready for Production. Is Your Site Ready for It?

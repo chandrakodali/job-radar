@@ -8,9 +8,13 @@ Justin leads product and data infrastructure at upcell. He was previously a seni
 Built by
 data people.
 W e ’ v e s p e n t o u r c a r e e r s h e l p i n g b u i l d t h e d a t a c o m p a n i e s y o u a l r e a d y k n o w . E v e r y w h e r e w e w e n t , w e r a n i n t o t h e s a m e p r o b l e m : t h e r i g h t p e r s o n , t h e w r o n g n u m b e r .
+We’ve spent our careers helping build the data companies you already know. Everywhere we went, we ran into the same problem: the right person, the wrong number.
 R e p s d i a l e d n u m b e r s t h a t r a n g a f a m i l y m e m b e r , a s t r a n g e r o r a d i s c o n n e c t e d l i n e . T e a m s p a i d f o r r e c o r d s t h a t n e v e r c o n n e c t e d . W e g o t t i r e d o f h e a r i n g a b o u t i t .
+Reps dialed numbers that rang a family member, a stranger or a disconnected line. Teams paid for records that never connected. We got tired of hearing about it.
 S o w e b u i l t u p c e l l o n a p r o p r i e t a r y v a l i d a t i o n a n d v e r i f i c a t i o n e n g i n e . E v e r y m o b i l e p a s s e s t h r o u g h i t b e f o r e i t r e a c h e s y o u , c o n f i r m i n g t h e n u m b e r b e l o n g s t o t h e p e r s o n y o u a s k e d f o r , n o t a r e l a t i v e , a f o r m e r o w n e r o r a l i n e t h a t ’ s g o n e d e a d . I f w e c a n ’ t c o n f i r m i t , w e d o n ’ t r e t u r n i t , a n d y o u d o n ’ t p a y f o r i t .
+So we built upcell on a proprietary validation and verification engine. Every mobile passes through it before it reaches you, confirming the number belongs to the person you asked for, not a relative, a former owner or a line that’s gone dead. If we can’t confirm it, we don’t return it, and you don’t pay for it.
 W e d o n ’ t p u b l i s h a c c u r a c y r a t e s o r d a t a b a s e c o u n t s . E v e r y o n e d o e s , a n d n o b o d y b e l i e v e s t h e m . D a t a w a t e r f a l l s t e s t p r o v i d e r s s i d e b y s i d e , a n d t h e y c a l l u p c e l l f i r s t . T h e p r o o f i s i n t h e p l a c e m e n t .
+We don’t publish accuracy rates or database counts. Everyone does, and nobody believes them. Data waterfalls test providers side by side, and they call upcell first. The proof is in the placement.
 Chosen by the platforms
 that test data for a living.
 There’s nothing left to wonder about. These platforms did the testing and chose to rely on upcell.

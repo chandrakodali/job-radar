@@ -1,5 +1,5 @@
-Introducing Pulumi Delivery and Pulumi Agents : Agentic code to production, and back again.
-Read the blog
+Looking to replace HCP Terraform? We got you. Bring your state and your HCL to Pulumi, and we'll cover your costs until your contract ends.
+Talk to us
 Careers
 Pulumi is hiring
 Join us to build the platform that's redefining the way humans and agents work together to deliver cloud applications and infrastructure.

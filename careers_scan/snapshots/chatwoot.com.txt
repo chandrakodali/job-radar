@@ -2,7 +2,7 @@ Introducing voice calls
 The modern customer support tool for your business
 Your AI agent, channels and help center, together in one place. Easy to set up, and shaped around how your team works.
 Start your free trial Request a demo
-GitHub 37k stars
+GitHub 41k stars
 Rated on G2 4.5+ stars
 Trusted by 15,000+ businesses
 AI powered
@@ -88,7 +88,7 @@ Host it yourself and own your data
 Read the code, fork it and run it on your own infrastructure, or let us host it for you. Your conversations and customer data stay where you decide.
 Find us on GitHub Deployment guide
 Stars on GitHub
-37K
+41K
 Contributors
 400+
 Type II compliant

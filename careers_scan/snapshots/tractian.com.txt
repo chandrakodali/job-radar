@@ -72,7 +72,7 @@ The Observability Layer for the Physical World
 YC Root Access · Youtube
 Careers at tractian
 Job Openings
-100 result(s)
+102 result(s)
 Work Type
 Remote
 Hybrid
@@ -113,8 +113,9 @@ Mexico City, D.F.
 Sales / Enterprise
 Field Analyst
 Customer Success
-Firmware Quality Assurance Analyst
+Firmware Intern
 Research and Development / Firmware Engineering
+Firmware Quality Assurance Analyst
 Generative AI Engineering Intern
 GRC Engineer
 Hardware Engineer
@@ -131,6 +132,7 @@ Operations
 Mechanical Design Engineer
 Mid-Market Account Executive
 Product Design Intern
+Product / Product Design
 Product
 Product Designer
 Product Engineer
@@ -157,7 +159,6 @@ Senior Firmware Engineer
 Senior Frontend Software Engineer
 Software Development / Front-End Engineering
 Senior Product Designer
-Product / Product Design
 Senior Sales Recruiter
 Recruiting
 Software Engineer

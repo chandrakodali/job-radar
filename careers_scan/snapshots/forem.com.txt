@@ -6,72 +6,77 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-When Your Best FDE Resigns, What Exactly Walks Out the Door?
-Debashish Ghosal
+My Search History Knows When I Stopped Pretending
+AheadKit
 Dec 15
 # discuss
-# ai
 # career
-# softwareengineering
-13 reactions
-2 comments
-5 min read
-Side projects with a full-time job: I reread a 2021 list of tips, and AI changed most of them
-Luis Lerones
-# productivity
-# sideprojects
-Add Comment
-Junior dev jobs ask for AI tools more often than for experience. Good.
-Conn Ho
 # beginners
-6 min read
-How to pass CCDV-P: my 937 study plan
-Abdullah Moazzam
-# claude
-# certification
-3 min read
-Trente articles, sept règles de livraison
-Amine Affif
-# webdev
 # programming
-1 reaction
-2 min read
-Invoice Numbering & Net-30 Reminders: A Simple System Freelancers Miss
-Brian Lee
-Your impact is not pull requests or tickets
-Jack Marchant
-Engineers, Think About Your Future Portfolio: Mine Is a House You Can Walk Into
-Rabin Adhikari
-# showdev
-# threejs
-8 min read
-Recruiter e-mail or apply form? A decision tree for Belgium and France
-Raphaël sellami
-# jobsearch
-# belgium
-# france
-Is a Data Analytics Certificate Enough to Get a Job? What to Add Before You Apply
-Practon
-# dataanalytics
-# learning
-SQL Practice for Data Analysts: A 4-Week Plan That Goes Beyond Watching Tutorials
-# sql
-How to pass CCAR-F (CCA-F): my 932 study plan
+Add Comment
+6 min read
+Six Years of Roofing Taught Me to Distrust “It’s Just One Button”
+Bradley Matera
+# webdev
+7 min read
+An eSIM is not automatically cheaper than roaming: the arithmetic for a two-week trip
+Backpro
+# productivity
+# travel
+# tools
 4 min read
-Measure your distractions for a week, then change one rule
-Kobe Cuppens
-for TimeUno
-# focus
-# workflow
-How to check if a company sponsors H-1B, using public Department of Labor data
-Xingji Yan
-# opensource
-# python
-# datascience
-From Free Certifications to Real Projects: My Self-Taught AI Journey
-S.YOGESHWARAN
-# studentdev
+Structured interview scorecards: how to build a 1–5 rubric your hiring managers will actually use
+Infyva Team
+# hiring
+# management
+5 min read
+Rehearsing an English presentation with an LLM before a meeting: prompts that help, and where they stop
+Asa Zukhal
+# ai
+# learning
+Seasonal pay is a date problem as much as a rate problem
+Nick Rio
+2 min read
+Design Patterns: Builder Pattern
+Rohith V
+# java
+1 reaction
 1 comment
+3 min read
+Most ATS advice you've read is wrong. The systems don't "read" your resume like
+Pritam Avuthu
+# resume
+# ats
+# jobsearch
+LLM or plain code? What a fair AI engineering test should score
+Tusshar Pingle
+# llm
+2 reactions
+15 comments
+Field note: a break timer knows the time, not what your morning cost
+Pace
+# adhd
+# remote
+How I Got Into GSoC (and Stopped Being Scared of Jenkins)
+Vandit Singh
+# opensource
+# jenkins
+Senior and Staff Software Engineer Interview Preparation: A Complete Technical Guide for 2027
+Devrim Ozcay | ProdRescue
+# interview
+# systemdesign
+# softwareengineering
+17 min read
+A project update a client can read in thirty seconds
+Abhishek Shekhar
+# freelance
+1 min read
+The Prompt Engineer Job Description Is Wrong. Here Is the Real One
+FARHAN HABIB FARAZ
+# promptengineering
+# futureofwork
+How I Write Technical Specs That Are Easy for the Team to Understand and Build
+Alaa
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -92,11 +97,11 @@ The 2026 Software Engineer Job Market in 6 Numbers
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
-Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 Salesforce SMTS Interview Experience (Offer Accepted)
+Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
+Company career page scraper: every open job from any company, by name or domain
 I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in

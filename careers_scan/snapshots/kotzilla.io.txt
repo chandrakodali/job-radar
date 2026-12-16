@@ -133,7 +133,9 @@ Blog
 Koin Website
 Koin Skills
 Documentation
+llms.txt
 Youtube
+For AI agents
 Company
 About us
 European Solution

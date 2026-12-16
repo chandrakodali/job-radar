@@ -1,15 +1,27 @@
 Log in Book demo
 Launch Week · Winter '26 Five launches, Nov 30 to Dec 4. Win each day's arcade game to unlock it. Nov 30 to Dec 4. One game a day. Play
 Hiring
-Help us build open-source billing.
-We're building open-source, usage-based billing to serve the most complex use cases and empower teams to ship quickly.
-Trusted by the most innovative companies
-Open roles
-Join us to support teams in shipping product, not building billing.
+Build the monetization standard for AI.
+Meet the team building Lago in Paris and San Francisco.
+Meet your future teammates
+Meet Anass
+Forward-deployed engineer
+Turning customer challenges into code, integrations, and product features.
+Watch Anass's video
+4 min · English
+Meet Antoine
+Solutions engineer
+Implementing Lago, building tailored demos, and bringing customer needs to the product team.
+Watch Antoine's video
+5 min · French, with English subtitles
 Why the team loves Lago
-Selling an open-source product is a game-changer. Prospects often already know us, many have run Lago themselves, and conversations start from trust instead of a pitch. I love talking about a platform that people genuinely choose to use, not something we have to convince them to tolerate.
-— Charles Lahaye, Sales
-Lago solves complex billing.
+After 4.5 years, I keep learning more about building a mission-critical product that serves customers. There’s a strong culture of getting things done with quality and everyone takes ownership. When a team mate startups a project, you trust they’ll generate momentum and complete it. It’s an inspiring place to grow, learn and shape the direction of the product.
+— Michael Ponrajah, Founding Designer & PM
+Trusted by the most innovative companies
+Interested in building with us?
+We're growing our team in Paris and San Francisco, with opportunities starting in early 2027.
+Tell us why Lago interests you, where you'd like to work, and when you could start. Include links to projects you've worked on or examples of work you're proud of.
+talent@getlago.com · Referrals welcome.
 Get the latest news and updates — no hidden fees
 By signing up, you agree to Lago ' s Privacy and Terms.
 Product

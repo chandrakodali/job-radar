@@ -25,6 +25,8 @@ About Us
 Who we are, what drives us, and how we measure success
 Blog
 Guides, benchmarks, and use cases for AI builders
+Datasets
+Event datasets that don't exist anywhere else on the web
 Company
 Careers
 Explore roles with responsibility, growth, and real impact

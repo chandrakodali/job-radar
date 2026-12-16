@@ -21,14 +21,14 @@ Don’t worry, share your resume with us at [email protected] . We’ll consider
 Smarter Decisions Start Here
 December 3, 2026
 What RE+ 2026 revealed about solar and BESS operations in US
-AI , News , Article
+Article , AI , News
 November 13, 2026
 Case Study: Your battery is earning revenue. What is it spending to get there?
-AI , Predictive Analytics , BESS , Data
+Data , AI , Predictive Analytics , BESS
 November 3, 2026
 Reliable state-of-charge estimation for utility-scale BESS
-BESS , Technical Paper
+Technical Paper , BESS
 October 19, 2026
 Case Study: What vegetation and shading reveal about solar plant performance
-AI , Predictive Analytics , Faults , Data
+Data , AI , Predictive Analytics , Faults
 Explore Resources & Expert Insights

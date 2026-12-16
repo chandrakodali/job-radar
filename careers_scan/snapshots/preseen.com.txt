@@ -1,6 +1,105 @@
-See the future before it arrives.
-AI forecasting for decision makers.
+The backbone of every decision.
+AI forecasting for decision makers .
 Book a call Join the waitlist
+How Preseen works
+Start with a decision
+Tell us what you’re deciding, which options you’re weighing, and when you need to act.
+Read why every decision is a forecast
+Forecast what matters
+Preseen identifies the events that could change your decision. We use the latest evidence to forecast how likely each one is by a specific date.
+One report. Continuously updated.
+The forecasts come together in one report tailored to your team. As new evidence comes in, you see which odds changed, why, and what that means for your options.
+Our results on Metaculus
+1 st
+FutureEval
+of 164 bots
+Fall 2025
+1 st bot
+Metaculus Cup
+3rd of 1,283 overall
+Spring 2026
+Market Pulse
+of 112 overall
+Q2 2026
+All results and leaderboards Hide full results
+FutureEval Bot Tournament
+Metaculus ranks AI systems on how accurately they forecast the same set of events.
+Fall 2026 As of Dec 11 278 questions
+1st of 954
+Leaderboard
+Summer 2026 Final 326 questions
+3rd of 284
+Spring 2026 Final 297 questions
+2nd of 214
+Fall 2025 Final 377 questions
+1st of 164
+Preseen had the best bot performance in the Spring 2026 Metaculus Cup and finished ahead of professional superforecasters.
+Summer 2026 Final 58 questions
+5th bot 11th of 884 by score
+Spring 2026 Final 43 questions
+1st bot 3rd of 1,283 overall
+Metaculus Market Pulse
+Every two weeks, people and bots forecast market moves. In Q2 2026, Preseen became the first bot to win a human tournament on Metaculus.
+Q2 2026 Final 11 questions
+1st of 112
+Q1 2026 Final 12 questions
+1st bot 4th of 187 overall
+Kalshi live-market evaluation
+We tested our forecasts on Kalshi’s live markets with a $35 starting stake.
+All-time profit Past peak
+6th $35 → $1.94M
+Metaculus profiles Preseen Preseen-Atlas Preseen-Chestnut
+In the media
+Podcast
+Hard Fork
+Watch Venia Veselovsky on Hard Fork
+“This is the only segment that we’re going to do about predictions this year that isn’t about scams …”
+Casey Newton, introducing Preseen
+Jul 2026 Episode page
+Preseen’s bot recently beat all humans … to take first place.
+Scott Alexander Astral Codex Ten Read
+… the best public record in the field and a data engine nobody else has bothered to build.
+Aditya Agarwal South Park Commons Read
+Artificial intelligence now beats some of the best human forecasters Sep 2026
+For founders who want a deeper, forward-looking assessment of an idea … Idealab.ai's Advanced Search (Beta) also offers a paid report from Preseen.
+Idealab.ai press release Read
+AI forecasters are catching up to humans Sep 2026
+You guys really do remind me of Palantir in many ways.
+Rob Kelly, host Media and the Machine Listen
+Preseen partners with UChicago's Knowledge Lab to predict science and technology Sep 2026
+Who it’s for
+Investors
+Track inflation, rates, and energy prices before you revisit a position.
+Where will Brent crude close on the last trading day of the year?
+Will US core inflation be above 3% at the end of the year?
+When will the Fed next cut interest rates?
+Book a call
+Legal teams
+Estimate when a deal will close and which regulatory decisions could delay it.
+Will this acquisition close before its outside date?
+When will the competition regulator announce its decision?
+Will regulators clear the deal outright, require remedies, or block it?
+Policy teams
+If we pass this tutoring bill, how will it affect child literacy rates?
+How many schools could hire reading tutors by next fall?
+What share of third graders would read at grade level by 2030?
+What would that share be without the bill?
+Business leaders
+Decide where to expand, how much inventory to carry, and when to reroute a shipment.
+Will the shipping route reopen before our peak season?
+How much will demand in our region grow over the next year?
+Which of our three target markets will grow fastest?
+Government agencies
+Plan a budget or procurement around the likelihood of a vote, a delay, or a change in demand.
+Tradewinds Solutions Marketplace Assessed Awardable
+Will the appropriations bill pass before the fiscal year begins?
+How likely is the program to reach its next milestone on schedule?
+How much demand should the agency plan for next quarter?
+Founded by
+Venia Veselovsky
+Theo Summer
+Jordan Berman
+With a team from
 Featured questions
 Questions we are actively forecasting as new evidence arrives.
 Browse all featured questions
@@ -9,70 +108,7 @@ Updated
 Refreshes every 14 days
 28 median
 80% range 28 – 33
-The most decorated forecasting bot in the world
-Public tournaments and a live-market evaluation. Judged by what actually happens.
-Metaculus Cup
-The World Cup of forecasting. The best bot performance ever — ahead of professional superforecasters.
-1st bot · 3rd of 1,283 overall · Final Leaderboard →
-FutureEval Bot Tournament
-Metaculus' bot-only competition: AI forecasting systems only, no humans. 214 systems in spring, 164 in fall.
-Spring 2026 2nd · out of 214 · Final Leaderboard →
-Fall 2025 1st · out of 164 · Final Leaderboard →
-Metaculus Market Pulse
-Predict macro markets, biweekly. In 26Q2, the first bot ever to win a human tournament on Metaculus.
-26Q2 1st · 1st of 112 overall, humans included · Final Leaderboard →
-26Q1 1st bot · 4th of 187 overall · Final Leaderboard →
-Kalshi live-market evaluation
-We also used Kalshi's live markets as a real-money evaluation of our forecasts, starting from a $35 stake.
-6th · all-time profit rank · $35 → $1.94M · Past peak Leaderboard →
-Every forecast, public: Preseen-Atlas Preseen-Chestnut
-A selection, not an exhaustive list. Numbers refresh from each platform’s public page.
-In the media
-Podcast
-Watch Venia Veselovsky on Hard Fork
-Hard Fork
-Our CEO, Venia Veselovsky, on why AI is starting to beat humans at predicting the future.
-Jul 2026 Episode page
-Preseen’s bot recently beat all humans … to take first place.
-Scott Alexander Astral Codex Ten Read
-… the best public record in the field and a data engine nobody else has bothered to build.
-Aditya Agarwal South Park Commons Read
-Artificial intelligence now beats some of the best human forecasters Sep 2026
-AI forecasters are catching up to humans Sep 2026
-Preseen partners with UChicago's Knowledge Lab to predict science and technology Sep 2026
-Who it’s for
-Explore the questions behind your next decision.
-Understand the events that could change your market view. For macro and market-risk researchers .
-Will US core inflation be above 3% at the end of the year?
-Where will Brent crude close on the last trading day of the year?
-When will the Fed next cut interest rates?
-Assess what could happen, when it might resolve, and what stands in the way. For deal, merger-arbitrage, and legal-event researchers .
-Will this acquisition close before its outside date?
-When will the competition regulator announce its decision?
-Will regulators clear the deal outright, require remedies, or block it?
-Prepare for policy changes and examine the assumptions behind your outlook. For policy researchers and public-affairs teams .
-Will this bill pass the Senate before the session ends?
-When will the new export controls take effect?
-What tariff rate will apply to steel imports next year?
-Plan for changing demand, new markets, and operational disruption. For strategy, planning, and operations teams .
-How much will demand in our region grow over the next year?
-Which of our three target markets will grow fastest?
-Will the shipping route reopen before our peak season?
-Book a call
-The team
-Venia Veselovsky
-Theo Summer
-Jordan Berman
-Neal Audenaert
-Kerstin Kohout
-James Shinn
-James Evans
-Robert de Neufville
-Scott Eastman
-Geoff Odlum
-Mohamed Elrashid
-Michael Vella
-With a team from
-Swift Centre
 We're hiring
 Contact us
+Fall 2026 Live 286 questions
+1st of 1,031

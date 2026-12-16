@@ -13,11 +13,8 @@ Business Development
 Python Backend Engineer
 Remote
 Full Time
-Product
-Product Designer
-Boston, MA or New York, NY
-Customer Success Specialist
 Sales Engineer
+Boston, MA or New York, NY
 Solutions Engineer
 Contact Us
 Make synthetic data a reality
@@ -31,6 +28,7 @@ Sharing Data
 Teams
 Quality Assurance
 Database Architects
+Product
 The Synthetic Data Vault
 SDV Community
 SDV Enterprise

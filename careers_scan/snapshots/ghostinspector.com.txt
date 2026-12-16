@@ -39,9 +39,12 @@ Who we are
 Ghost Inspector is a small, focused team. That's a deliberate choice. It keeps us close to the customers we serve, honest about what we build, and invested in every interaction.
 James DeGreef Business Strategy
 Shardul Shah Product Expert
-Austin Blackley Customer Success
-Paige Scholes Marketing Manager
+Sharon Nakalema QA Lead
 Nik Gauvreau Technology Leader
+Paige Scholes Marketing Manager
+Success Kwagala Marketing Coordinator
+Austin Blackley Customer Success
+Ethan Wharton AI Developer
 Printed from https://ghostinspector.com/about/ on
 The chat couldn’t load here. Email us at help@ghostinspector.com or see other ways to get help .
 Start your free trial · no credit card

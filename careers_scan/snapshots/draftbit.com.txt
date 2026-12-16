@@ -38,12 +38,6 @@ Read the full review
 Adam Mitchell Designer at DotComs
 "The visual builder let me focus on features and UX, while the clean code export meant I wasn't locked in."
 Chinecherem Emmanuel
-"Whenever I ran into challenges, whether it was integrating APIs, refining UI/UX, or troubleshooting unexpected issues, the support I received was fast, clear, and practical."
-ferhat
-"The app that I have built with Draftbit is a 3d zombie apocalypse game. Draftbit was helpful because it made programming the game easier."
-Sebastian Rodriguez
-"I made a very complex app widget by AI, created within minutes with no catch, no hidden costs."
-Satyarth Shashwat UI Designer at HiBaggage
 Apps people have shipped
 These are a few of the apps built in Draftbit that you can download from the App Store today.
 StoryNest
@@ -53,20 +47,6 @@ Trident Mindset
 Mental toughness training created by Navy SEALs and neuroscientists.
 Montage
 Find and buy the styles you see on TV. It's in the App Store as WornWhere today.
-From an idea to the app stores
-Get a first version in minutes
-You describe the app in your own words, and an agent (Claude Code or OpenAI Codex) builds a first working version while you watch the preview.
-Change anything, by asking or by hand
-When you want a big change, you can ask the agent. When it's a small, precise one, it's often quicker to click the element in the preview and adjust it yourself, or drag a new component into place.
-Add the backend, the website, and the admin app
-Most apps need sign-in and stored data, so one project can hold the mobile app, its backend, a website, and a web app, all sharing one database.
-Send it to the App Store and Google Play
-You can publish to the web in one click, and send native iOS and Android builds to the stores from the same project. We've submitted apps to the App Store in under an hour, though Apple and Google run their own review after that.
-What it costs
-It's free to start, and the Free plan doesn't expire. You pay when you want to get value back out, which usually means publishing to the App Store or Google Play, connecting your own domain, or exporting the code. Paid plans start at $15 a month when you bring your own AI, and credits are optional, from $5 a month.
-See pricing
-Free $0 No time limit. Your own AI covers 20 agent runs a week, and you get 5,000 credits once to try it.
-Paid plans From $15 a month With your own AI. No weekly limit, plus app store publishing, your own domain, and code export.
 Questions and answers
 Do I have to buy AI credits?
 No. Most AI app builders make their money by selling you the AI through credits. In Draftbit you can sign in with the Claude or ChatGPT subscription you already pay for, on every plan, so the agent runs on that instead of on credits. We sell credits too, for anyone who'd rather not connect an account, but you don't have to buy them.
@@ -84,26 +64,3 @@ See your first version in minutes
 It's free to start, and you can build on the Claude or ChatGPT subscription you already have.
 Start building free
 Not sure Draftbit fits what you're building? Talk to us , and we'll tell you if it doesn't.
-Everything your app needs, in one project
-Build on the AI you already pay for
-You can sign in with your Claude or ChatGPT subscription on any plan, so you don't have to buy credits. We sell them too, if you'd rather not connect an account.
-Claude subscription
-ChatGPT subscription
-Or your own API key
-Click to edit, or drag and drop
-For a small change it's often quicker to do it yourself, so you can click any element and adjust its layout, colors, or text in a visual editor that works on your app's real code.
-Native iOS and Android
-All of the code that Draftbit produces for mobile apps is based on React Native and Expo, so one codebase covers both stores.
-A backend when you need one
-You can add sign-in, a database, and an API to the same project, or connect the backend you already have.
-A website and an admin app, too
-The marketing site and the web app your team uses can sit next to the mobile app, and because they share one database, the agent can work across all of them.
-Publish from the same place
-Builds go to the App Store and Google Play from the project. The web takes one click.
-Code that's yours
-It's ordinary code, and it belongs to you. When you want a copy, you can export it.
-Keep building from your phone
-Every app runs in its own cloud sandbox, so there's nothing to install and you can pick up where you left off from any browser, including the one on your phone.
-People, when AI isn't enough
-Draftbit Experts are our own designers and developers, and they can fix one stubborn bug or take over the whole build.
-Talk to us
