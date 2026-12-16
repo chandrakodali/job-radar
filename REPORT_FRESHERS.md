@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**315 jobs**, newest first. Updated Wed Dec 16, 5:58 AM CST from 16,149 company job boards and other sources.
+**314 jobs**, newest first. Updated Wed Dec 16, 6:17 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 205 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,397 matching jobs that job sites and feeds listed this week, 1,474 (43%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (48)](#friday-dec-11-48) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (60)](#wednesday-dec-9-60)
+Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (48)](#friday-dec-11-48) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (59)](#wednesday-dec-9-59)
 
 ## Wednesday, Dec 16 (10)
 
@@ -300,7 +298,7 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (60)
+## Wednesday, Dec 9 (59)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -363,7 +361,6 @@ Jump to: [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (70)](#tuesday-dec-15-70
 | 8:48 AM | [Game Technician 1 (Full-Time; Varied Shift)](https://epgr.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/7874) | Epgr Fa Us6 Oraclecloud Com | Cherokee, NC, United States (onsite) | 90 | entry-level title; 1+ yrs exp |
 | 8:21 AM | [MEMS Test Technician](https://boards.greenhouse.io/aeyeinc/jobs/8969908002?gh_jid=8969908002) | Aeyeinc | https://www.aeye.ai/careers/ | 70 | 1+ yrs exp; location unclear |
 | 7:54 AM | [Junior Salesforce Platform Engineer](https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002) | OTR Solutions | Roswell, GA | 70 | entry-level title; no future H-1B sponsorship |
-| 6:11 AM | [Client Onboarding Implementation Transfer Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815106) | JP Morgan Chase | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1529)
 
