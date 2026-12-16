@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**7 jobs**, newest first. Updated Wed Dec 16, 12:21 PM CST from 16,194 company job boards and other sources.
+**7 jobs**, newest first. Updated Wed Dec 16, 1:11 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,843 matching jobs that job sites and feeds listed this week, 1,063 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1)
 
@@ -33,12 +35,13 @@ Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [S
 |---|---|---|---|---:|---|
 | 12:00 PM (seen) | [OT Security Engineer 3465](https://geniusroad.catsone.com/careers/41437-General/jobs/16879596-OT-Security-Engineer-3465/) | Geniusroad |  | 45 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (13)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (14)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Sr. Network Engineer](https://jobs-nffinc.icims.com/jobs/3541/sr.-network-engineer/job) | NFF Inc | Washington, DC, United States | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 | 4:47 PM | [Senior SCADA & OT Engineer](https://job-boards.greenhouse.io/ninedotholdingsinc/jobs/4764902005) | Ninedotholdingsinc | Brooklyn, NY | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Industrial Security Analyst](https://ngc.eightfold.ai/careers/job/1340075910987) | Ngc | San Diego, CA, US +2 more (onsite) | 50 | rules: 6+ yrs exp; needs: security clearance |
 | 9:20 AM | [Sr Network Security Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017453056-sr-network-security-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
