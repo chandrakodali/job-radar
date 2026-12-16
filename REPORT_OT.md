@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**10 jobs**, newest first. Updated Tue Dec 15, 5:21 PM CST from 16,194 company job boards and other sources.
+**9 jobs**, newest first. Updated Tue Dec 15, 7:01 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2) · [Tue 8 (1)](#tuesday-dec-8-1)
+Coverage check: of 1,673 matching jobs that job sites and feeds listed this week, 968 (57%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (2)](#wednesday-dec-9-2)
 
 ## Tuesday, Dec 15 (2)
 
@@ -39,12 +41,6 @@ Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [S
 |---|---|---|---|---:|---|
 | 12:04 PM | [Engineer, OT Infrastructure Americas](https://jobs.newmont.com/us/en/job/NMCNMCUS45216EXTERNALENUS) | Newmont | Denver, Colorado, United States (hybrid) | 70 |  |
 | date only | [SCADA Programming Technician](https://careers.hfsinclair.com/job/Casper-SCADA-Programming-Technician-WY-82604/1457265900/) | HF Sinclair | Casper, WY, United States | 60 | 3+ yrs exp |
-
-## Tuesday, Dec 8 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 5:46 PM | [SCADA Engineer](https://jobs.workable.com/view/gywPRyoDjYCy2qBZymkoNf/remote-scada-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (remote) (remote) | 62 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (13)
 
