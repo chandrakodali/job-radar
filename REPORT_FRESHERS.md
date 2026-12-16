@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**316 jobs**, newest first. Updated Wed Dec 16, 4:58 AM CST from 16,149 company job boards and other sources.
+**316 jobs**, newest first. Updated Wed Dec 16, 5:15 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-203 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,331 matching jobs that job sites and feeds listed this week, 1,431 (42%) were already found on the employers' own boards; the rest are listed from those sources.
+201 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (48)](#friday-dec-11-48) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (63)](#wednesday-dec-9-63)
 
@@ -163,7 +161,7 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 8:00 AM | [Data Scientist (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811313) | JP Morgan Chase | Jersey City, NJ, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
-| 5:00 AM | [Support Specialist - Mollie Maison (Tuesday - Saturday, 7:00am - 3:30…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16375) | Pplco | Los Angeles, CA, US; Los Angeles, CA, U… | 75 | 1+ yrs exp |
+| 5:00 AM | [Support Specialist - Mollie Maison (Tuesday - Saturday, 7:00am - 3:30…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16375) | Pplco | Los Angeles, CA, US; Los Angeles, CA, US | 75 | 1+ yrs exp |
 
 ## Sunday, Dec 13 (12)
 
