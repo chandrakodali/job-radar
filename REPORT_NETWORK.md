@@ -1,12 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Wed Dec 16, 8:19 AM CST from 16,194 company job boards and other sources.
+**56 jobs**, newest first. Updated Wed Dec 16, 9:03 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (13)](#wednesday-dec-9-13)
+Coverage check: of 875 matching jobs that job sites and feeds listed this week, 522 (59%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (13)](#wednesday-dec-9-13)
+
+## Wednesday, Dec 16 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 8:46 AM | [Jr. Network Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004) | Two Six Technologies | Tysons, Virginia | 75 | entry-level title |
 
 ## Tuesday, Dec 15 (14)
 
@@ -98,12 +106,13 @@ Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) �
 | 9:46 AM | [Network Administrator](https://ekgz.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1968) | Ekgz Fa Us6 Oraclecloud Com | Irving, TX, United States (onsite) | 60 | 3+ yrs exp |
 | 9:32 AM | [Field Network Engineer](https://careers.nebius.com/?gh_jid=5072917101) | Nebius | New Jersey, United States | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:45 AM | [Subject Matter Expert Infrastructure Engineer](https://jobs.lever.co/redhorsecorp/cdd5c5ab-a58a-45a5-8140-ede1ed4bd94f) | Redhorse | Herndon, VA (onsite) | 55 | rules: network work in the text; needs: security clearance |
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 50 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
 | 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) +1 more (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 7:53 PM | [System Administrator I - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 40 | rules: entry-level title; 5+ yrs exp; network work in the text; needs… |
@@ -187,8 +196,6 @@ Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) �
 | date only | [Senior Network Infrastructure Engineer](https://apply.workable.com/charger-logistics-inc/j/463FE3A2C2/) | Charger Logistics Inc | United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [SME Network Engineer - Dell Servers](https://apply.workable.com/gritter-francona/j/236A8CAFF1/) | Gritter Francona | Washington, District of Columbia, Unite… | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
-| 8:25 AM | [Telecommunications Network Analyst I-59024-001](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044493) | Ejis Fa Us6 Oraclecloud Com | United States | 50 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
-| 11:00 PM | [Senior DevOps Network Engineer](https://careers-scires.icims.com/jobs/12825/senior-devops-network-engineer/job) | Scientific Research Corporati… | North Charleston, SC, United States | 45 | rules: 10+ yrs exp; senior title; needs: SECURITY CLEARANCE |
 | 11:00 PM | [Network Security Engineer](https://careers-industechnology.icims.com/jobs/2545/network-security-engineer/job) | INDUS Technology, Inc. | Newport, RI, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: secret clearance |
 | 11:00 PM | [UEWR System Administrator](https://careers-indyneinc.icims.com/jobs/5930/uewr-system-administrator/job) | InDyne | BEALE AFB, CA, United States | 30 | rules: 8+ yrs exp; network work in the text; needs: Security Clearance |
 | 11:00 PM | [Data Center Engineer](https://careers-industechnology.icims.com/jobs/2547/data-center-engineer/job) | INDUS Technology, Inc. | Newport, RI, United States | 55 | rules: 2+ yrs exp; no future H-1B sponsorship; network work in the te… |
