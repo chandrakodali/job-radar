@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**196 jobs**, newest first. Updated Wed Dec 16, 6:54 AM CST from 16,194 company job boards and other sources.
+**196 jobs**, newest first. Updated Wed Dec 16, 7:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 66 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,896 matching jobs that job sites and feeds listed this week, 2,408 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (42)](#wednesday-dec-9-42)
 
@@ -244,7 +246,7 @@ Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (44)](#tuesday-dec-15-44) 
 | 9:30 AM | [Site Reliability Engineer (SRE)](https://jobs.ashbyhq.com/allwyn-corp/b9286d6f-bb64-4631-8c44-dd3dd07ef29d) | Allwyn Corp | Allwyn US- Remote (remote) | 57 | 3+ yrs exp |
 | 7:31 AM | [Cloud Engineer III](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26951) | Pearson | Durham, NC, United States (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (347)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (346)
 
 <details><summary>Show</summary>
 
@@ -585,7 +587,6 @@ Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (44)](#tuesday-dec-15-44) 
 | 11:00 PM | [Senior GitLab CI/CD Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17128) | Kgs | Washington, DC, US (remote) | 27 | rules: 5+ yrs exp; senior title; needs: Public Trust clearance |
 | 11:00 PM | [Senior Windows Systems Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17122) | Kgs | Washington, DC, US (remote) | 27 | rules: 6+ yrs exp; senior title; needs: Public Trust clearance |
 | 7:12 PM | [Senior DevOps Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205239994497_1&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 38 | rules: 14+ yrs exp; senior title; needs: TS/SCI clearance |
-| date only | [Systems Administrator 2 (FST - 157)](https://jobs.jobvite.com/sagecor/job/o3acBfwK) | SageCor Solutions | Annapolis Junction, Maryland, United St… | 18 | rules: 10+ yrs exp; needs: Active TS/SCI |
 | 7:24 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1973c88d-268f-4770-b0d8-d417fd17e2e5&ccId=19000101_000001&jobId=9201175125188_1&lang=en_US) | 1973C88D 268F 4770 B0D8 D417F… | Bakersfield, CA | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 4:36 PM | [Sr. DevOps Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45d0c09a-f362-43e9-a0af-463afde0dc5f&ccId=19000101_000001&jobId=9207723871235_7&lang=en_US) | 45D0C09A F362 43E9 A0Af 463Af… | Seal Beach, CA | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:03 PM | [Senior Platform Engineer, Agentic Infrastructure](https://jobs.ashbyhq.com/vClusterLabs/b43cacdc-341b-461f-b8cd-be5145222de4) | vCluster Labs | United States; Canada (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
