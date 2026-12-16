@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**319 jobs**, newest first. Updated Wed Dec 16, 1:58 AM CST from 16,149 company job boards and other sources.
+**317 jobs**, newest first. Updated Wed Dec 16, 2:15 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-200 repeat listings (same company and title in another place or on another source) are merged into one row.
+199 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,253 matching jobs that job sites and feeds listed this week, 1,384 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (69)](#wednesday-dec-9-69)
+Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (67)](#wednesday-dec-9-67)
 
 ## Wednesday, Dec 16 (3)
 
@@ -295,7 +293,7 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (69)
+## Wednesday, Dec 9 (67)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -366,8 +364,6 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Staten Island](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830531) | Macy's | Staten Island, NY, United States | 75 | entry-level title |
 | 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, University Squa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830530) | Macy's | University Heights, OH, United States | 75 | entry-level title |
 | 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Cumberland Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830496) | Macy's | Atlanta, GA, United States | 75 | entry-level title |
-| 2:00 AM | [Associate AI Engineer](https://jobs.dayforcehcm.com/en-US/navex/JobOpenings/jobs/8363) | Navex | Houston, TX, US | 75 | entry-level title |
-| 2:00 AM | [TAssociate Help Desk Engineer](https://jobs.dayforcehcm.com/en-US/kestra/kestracareersite/jobs/9393) | Kestra | Tempe, AZ, US | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1528)
 
