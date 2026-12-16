@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-15.
+Updated 2026-12-16.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 28306
-- 2: 142850
-- 3: 403304
-- 4: 119639
-- 5: 38842
-- 9: 130771
+- 1: 28347
+- 2: 143111
+- 3: 404607
+- 4: 119753
+- 5: 38896
+- 9: 128998
 
 ## By category
 
-- unknown: 130771
-- ats: 54038
-- blocked: 3820
-- careers_page_unclear: 374808
-- doc: 1576
-- email: 69909
-- external_board: 9548
-- form: 99671
-- js_only: 620
-- no_careers_page: 56053
-- no_openings: 28496
-- robots_disallowed: 9729
-- unreachable: 24673
+- unknown: 128998
+- ats: 54122
+- blocked: 3828
+- careers_page_unclear: 376012
+- doc: 1581
+- email: 70050
+- external_board: 9568
+- form: 99827
+- js_only: 621
+- no_careers_page: 56063
+- no_openings: 28595
+- robots_disallowed: 9745
+- unreachable: 24702
 
 ## By us
 
-- unknown: 130771
-- non_us: 49344
-- unknown: 380343
-- us: 303254
+- unknown: 128998
+- non_us: 49406
+- unknown: 381082
+- us: 304226
 
 ## By via
 
-- unknown: 130771
-- archive: 58167
-- live: 674774
+- unknown: 128998
+- archive: 58302
+- live: 676412
 
 ## Tier 1 sites
 
