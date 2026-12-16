@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**198 jobs**, newest first. Updated Tue Dec 15, 7:24 PM CST from 16,194 company job boards and other sources.
+**199 jobs**, newest first. Updated Tue Dec 15, 7:37 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (6)](#tuesday-dec-8-6)
+Coverage check: of 3,745 matching jobs that job sites and feeds listed this week, 2,306 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (6)](#tuesday-dec-8-6)
 
 ## Wednesday, Dec 16 (1)
 
@@ -14,11 +16,12 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) 
 |---|---|---|---|---:|---|
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
 
-## Tuesday, Dec 15 (40)
+## Tuesday, Dec 15 (41)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:28 PM | [Project Mgmt Support/Infrastructure & Cloud Ops Programmatic SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205273383727_161&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… |  | 65 | location unclear; E-Verify |
+| 7:38 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/Harmonic/7a0ce18d-efe8-44b9-aa8b-26c34722d08e) | Harmonic | Palo Alto | 60 | 4+ yrs exp |
 | 5:43 PM | [Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202085484088_4&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | US | 75 | 0-2 yrs exp |
 | 4:37 PM (seen) | [Network Engineer](https://ats.rippling.com/commandlink/jobs/bfecf844-dd8d-4702-b927-ca24d7689098) | Commandlink | Remote (United States) (remote) | 32 |  |
 | 4:05 PM | [Platform Engineer](https://news.ycombinator.com/item?id=50911461) | New Lantern | San Francisco, CA | 60 | 4+ yrs exp |
@@ -251,7 +254,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) 
 | 8:21 PM | [IT & Internal Systems Engineer (AI-First)](https://job-boards.greenhouse.io/newsbreak/jobs/4735084006) | NewsBreak | Mountain View, California, United States | 45 | 3+ yrs exp |
 | 8:14 PM | [Software Engineer, Algorithms & Infrastructure](https://jobs.ashbyhq.com/base-power/0ccc74f5-3330-4379-9faa-6ca1b39d4593) | Base Power | Austin, TX (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (354)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (355)
 
 <details><summary>Show</summary>
 
@@ -268,6 +271,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) 
 | 7:09 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000167329993-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:29 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294413004) | Five9 | San Ramon, CA (Hybrid) (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 6:27 PM | [Sr. AI DevOps Developer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017472756-sr-ai-devops-developer-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
+| 6:09 PM | [Senior Network Engineer - Cloud Infrastructure & Zero Trust](https://jobs.workable.com/view/qZDd3SZezAzQsajB94SbdD/remote-senior-network-engineer---cloud-infrastructure-%26-zero-trust-in-washington-at-rcg) | RCG | Washington, District of Columbia (remot… (remote) | 52 | rules: senior title, years not stated; needs: Public Trust Clearance |
 | 5:52 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3) | Brettonai | San Francisco, CA (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:47 PM | [Senior Full-Stack Platform Engineer](https://jobs.ashbyhq.com/plenful/a483a9d4-5a00-4608-bd7c-96d45484c356) | Plenful | San Francisco, CA; Seattle, WA; Chicago… (hybrid) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:06 PM | [Infrastructure Engineer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017471636--infrastructure-engineer-korean-bilingual-) | SBTGlobalInc | Auburn Hills, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
