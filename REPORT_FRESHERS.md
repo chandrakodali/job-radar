@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**312 jobs**, newest first. Updated Wed Dec 16, 10:58 AM CST from 16,149 company job boards and other sources.
+**296 jobs**, newest first. Updated Wed Dec 16, 11:16 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-238 repeat listings (same company and title in another place or on another source) are merged into one row.
+231 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,485 matching jobs that job sites and feeds listed this week, 1,522 (43%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (47)](#friday-dec-11-47) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (47)](#wednesday-dec-9-47)
+Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (47)](#friday-dec-11-47) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (31)](#wednesday-dec-9-31)
 
 ## Wednesday, Dec 16 (22)
 
@@ -35,7 +33,7 @@ Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (70)](#tuesday-dec-15-70
 | 3:29 AM | [Receiving Support Associate, Part Time - Fashion Valley (TEMP)](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831694) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States +2 more | 75 | entry-level title |
 | 3:29 AM | [Seasonal Fulfillment and Receiving Support Associate, Bay Plaza](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831734) | Macy's | Bronx, NY, United States | 75 | entry-level title |
 | 3:29 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fl…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831647) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
-| 3:29 AM | [Seasonal Customer Support Associate, Part Time - King Of Prussia](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831722) | Ebwh Fa Us2 Oraclecloud Com | King of Prussia, PA, United States +25 … | 75 | entry-level title; repost |
+| 3:29 AM | [Seasonal Customer Support Associate, Part Time - King Of Prussia](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831722) | Ebwh Fa Us2 Oraclecloud Com | King of Prussia, PA, United States +23 … | 75 | entry-level title; repost |
 
 ## Tuesday, Dec 15 (70)
 
@@ -242,8 +240,8 @@ Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (70)](#tuesday-dec-15-70
 | 11:23 AM (seen) | [Contractor - Customer Support Specialist - Unified Login Migration](https://jobs.jobvite.com/drillinginfo/job/oDtbBfwC) | Drillinginfo |  | 65 | 1+ yrs exp; entry level (from the text); location unclear |
 | 11:20 AM | [Support Engineer I](https://job-boards.greenhouse.io/cleo/jobs/4763136005) | Cleo | Remote - USA (remote) | 82 | entry-level title; 1+ yrs exp |
 | 11:11 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/26d11278-e165-4525-b47b-1582f0856816) | Clera | San Francisco (onsite) | 85 | entry level (from the text); sponsors visas; repost |
-| date only | [New College Grad - ASIC Gen-AI Data Scientist](https://micron.eightfold.ai/careers/job/46029047) | Micron | San Jose, CA, US; Folsom, CA, US; Minne… (onsite) | 80 | entry-level title |
 | date only | [Business support administrator apprenticeship](https://lmpgroup.bamboohr.com/careers/5206) | Lmpgroup | Batley, West Yorkshire | 70 | entry-level title; location unclear |
+| date only | [New College Grad - ASIC Gen-AI Data Scientist](https://micron.eightfold.ai/careers/job/46029047) | Micron | San Jose, CA, US; Folsom, CA, US; Minne… (onsite) | 80 | entry-level title |
 | date only | [Backend Engineer, Fraud Protection](https://paypal.eightfold.ai/careers/job/274923559064) | PayPal | San Jose, CA, US (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 | date only | [Software Engineering](https://apply.workable.com/neurohire-dot-a-i/j/631557F101/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | date only | [Mandarin Speaking - IT Onsite Support Engineer](https://foxconnqedge.applytojob.com/apply/uKJOj9tJI4/Mandarin-Speaking-IT-Onsite-Support-Engineer) | Foxconn | Houston, TX | 75 | entry level (from the text) |
@@ -310,7 +308,7 @@ Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (70)](#tuesday-dec-15-70
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (47)
+## Wednesday, Dec 9 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -345,22 +343,6 @@ Jump to: [Wed 16 (22)](#wednesday-dec-16-22) · [Tue 15 (70)](#tuesday-dec-15-70
 | 1:20 PM | [Systems Engineer](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166300269-systems-engineer-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 80 | entry level (from the text) |
 | 12:28 PM | [Specialist Quality Assurance - Non-Comp](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28254) | Efuq Fa Us6 Oraclecloud Com | Washington, DC, United States (onsite) | 80 | 1+ yrs exp |
 | 11:27 AM | [Building Products Field/Lab Test Technician](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16463) | Intertek | Plano, TX, United States | 75 | entry level (from the text) |
-| date only | [Junior Developer](https://careers.quality-ai.com/job/Bangalore-Junior-Developer-560045/62209544/) | Qualitest |  | 70 | entry-level title; location unclear |
-| date only | [Technical Writer - Import/Export Specialist, ACT University](https://www.amazon.jobs/en/jobs/10624195/technical-writer-import-export-specialist-act-university) | Amazon.com Services LLC | Nashville, Tennessee, USA | 75 | 1+ yrs exp |
-| date only | [Performance & Business Intelligence Analyst](https://windcave.bamboohr.com/careers/179) | Windcave | Santa Venera, MT | 75 | entry level (from the text) |
-| date only | [System Integration Engineer](https://appliedmaterials.eightfold.ai/careers/job/790314042118) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 80 | entry level (from the text) |
-| date only | [Data Center Technician, DC Ops](https://www.amazon.jobs/en/jobs/10623769/data-center-technician-dc-ops) | Amazon Data Services, Inc. | Santa Clara, California, USA | 70 | 1+ yrs exp; no future H-1B sponsorship |
-| date only | [Network Deploy Technician, ID Deploy Optical Team](https://www.amazon.jobs/en/jobs/10624508/network-deploy-technician-id-deploy-optical-team) | Amazon Data Services, Inc. | Haymarket, Virginia, USA | 75 | 1+ yrs exp |
-| date only | [Office Support Specialist I](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008DL&lang=en) | Commonwealth of Massachusetts | Massachusetts-Southbridge | 75 | entry-level title |
-| date only | [Forward Deployed Engineer, AWS SDE Early Career (US) 2027](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027) | Amazon.com Services LLC | New York, New York, USA | 75 | entry-level title |
-| date only | [Machine Learning, Engineer – Model Optimization & Quantization](https://qualcomm.eightfold.ai/careers/job/446720702341) | Qualcomm | Santa Clara, CA, US (onsite) | 80 | entry level (from the text) |
-| date only | [Help Desk Analyst](https://alllinestechnology.applytojob.com/apply/1TiXVmsQnE/Help-Desk-Analyst) | All Lines Technology | Cranberry Township, PA | 85 | 1+ yrs exp; entry level (from the text) |
-| date only | [Automation Technician (Allen-Bradley)](https://gabletek.applytojob.com/apply/yDjCWF09Nu/Automation-Technician-AllenBradley) | GABLETEK | Troy, MI | 85 | 1+ yrs exp; entry level (from the text) |
-| date only | [Network Technician](https://morristechnology.bamboohr.com/careers/451) | Morristechnology | Peoria, Illinois | 75 | 1+ yrs exp |
-| date only | [Integration Specialist Lab Engineer I, Final Integration](https://www.amazon.jobs/en/jobs/10625113/integration-specialist-lab-engineer-i-final-integration) | Amazon Kuiper Manufacturing E… | Kirkland, Washington, USA | 75 | entry-level title |
-| date only | [Controls Integration Engineer, One MHS / Systems Integration and Flow](https://www.amazon.jobs/en/jobs/10625121/controls-integration-engineer-one-mhs-systems-integration-and-flow) | Amazon.com Services LLC | Atlanta, Georgia, USA | 75 | entry level (from the text) |
-| date only | [SAP Developer-Level 1](https://careers.cintas.com/job/Mason-SAP-Developer-Level-1-OH-45040/1457125600/) | Cintas | Mason, OH, United States | 68 | entry-level title |
-| date only | [(USA) Security Systems Analyst](https://morrisonexpress.bamboohr.com/careers/1469) | Morrisonexpress | Elk Grove Village, Illinois | 63 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1537)
 
