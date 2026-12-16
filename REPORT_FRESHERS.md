@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**317 jobs**, newest first. Updated Wed Dec 16, 2:15 AM CST from 16,194 company job boards and other sources.
+**317 jobs**, newest first. Updated Wed Dec 16, 2:58 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 199 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,320 matching jobs that job sites and feeds listed this week, 1,429 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (63)](#monday-dec-14-63) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (49)](#friday-dec-11-49) · [Thu 10 (46)](#thursday-dec-10-46) · [Wed 9 (67)](#wednesday-dec-9-67)
 
@@ -365,7 +367,7 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, University Squa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830530) | Macy's | University Heights, OH, United States | 75 | entry-level title |
 | 3:28 AM | [Seasonal Fulfillment and Receiving Support Associate, Cumberland Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830496) | Macy's | Atlanta, GA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1528)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1530)
 
 <details><summary>Show</summary>
 
@@ -375,6 +377,8 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [SAC Test Analyst](https://careers.quality-ai.com/job/Bangalore-SAC-Test-Analyst-560045/62401544/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
+| 2:45 AM | [Expert Mainframe Systems Programmer – VSE](https://jobs.lever.co/jobgether/e2b76541-b545-48c2-927d-de2e12491d2a) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 2:04 AM | [Cyber Security Engineer](https://jobs.lever.co/jobgether/9d9a9c8d-6aae-4f60-9c41-f1e577a4a324) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:03 AM | [Network System Administrator](https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: security clearance |
 | 1:58 AM | [Physical Security Specialist](https://jobs.lever.co/jobgether/0914ec3e-273a-4a86-b429-f07495dce893) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; needs: security clearance |
@@ -769,7 +773,5 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (70)](#tuesday-dec-15-70) 
 | 3:28 PM | [Software Engineer, Delivery / CD](https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2) | OpenAI | San Francisco; New York City; Seattle | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 3:22 PM | [Data Engineer](https://jobs.smartrecruiters.com/PublicStorage/744000167038560-data-engineer) | PublicStorage | Burbank, CA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
 | 3:18 PM | [UI/UX Product Design Engineer](https://jobs.ashbyhq.com/union-tech/da3a533b-cb62-405a-9b93-83c765331140) | Union Tech | Dallas, TX (onsite) | 65 | rules: 3+ yrs exp; needs: DoD clearance |
-| 3:14 PM | [Data Security Administrator (Contract)](https://job-boards.greenhouse.io/colovore/jobs/4552062009) | Colovore | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:14 PM | [Oracle and SQL Server DBA](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114425) | Arconic | Davenport, IA, United States (onsite) | 50 | rules: 5+ yrs exp; needs: ITAR |
 
 </details>
