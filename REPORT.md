@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Wed Dec 16, 2:54 AM CST from 16,194 company job boards and other sources.
+**196 jobs**, newest first. Updated Wed Dec 16, 3:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 66 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (44)](#wednesday-dec-9-44)
+Coverage check: of 3,844 matching jobs that job sites and feeds listed this week, 2,374 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (2)
+Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (44)](#wednesday-dec-9-44)
+
+## Wednesday, Dec 16 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
+| 3:07 AM (seen) | [Senior Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/o7jSAfwC) | Nutanix |  | 40 | 3+ yrs exp; senior title; location unclear |
 | 12:26 AM | [Site Reliability Engineer II](https://jobs.lever.co/jobgether/f6a9088f-314c-4606-8004-98388032f2c3) | Jobgether | US (remote) | 67 | 2+ yrs exp |
 
 ## Tuesday, Dec 15 (44)
