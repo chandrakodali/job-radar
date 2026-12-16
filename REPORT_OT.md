@@ -1,12 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**8 jobs**, newest first. Updated Wed Dec 16, 12:01 PM CST from 16,149 company job boards and other sources.
+**7 jobs**, newest first. Updated Wed Dec 16, 12:21 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Coverage check: of 1,843 matching jobs that job sites and feeds listed this week, 1,063 (57%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1) · [Wed 9 (1)](#wednesday-dec-9-1)
+Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1)
 
 ## Tuesday, Dec 15 (2)
 
@@ -34,12 +32,6 @@ Jump to: [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [S
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 12:00 PM (seen) | [OT Security Engineer 3465](https://geniusroad.catsone.com/careers/41437-General/jobs/16879596-OT-Security-Engineer-3465/) | Geniusroad |  | 45 | 4+ yrs exp |
-
-## Wednesday, Dec 9 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 12:04 PM | [Engineer, OT Infrastructure Americas](https://jobs.newmont.com/us/en/job/NMCNMCUS45216EXTERNALENUS) | Newmont | Denver, Colorado, United States (hybrid) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (13)
 
