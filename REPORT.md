@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**199 jobs**, newest first. Updated Tue Dec 15, 7:55 PM CST from 16,194 company job boards and other sources.
+**201 jobs**, newest first. Updated Tue Dec 15, 8:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-66 repeat listings (same company and title in another place or on another source) are merged into one row.
+67 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (6)](#tuesday-dec-8-6)
+Coverage check: of 3,751 matching jobs that job sites and feeds listed this week, 2,310 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (6)](#tuesday-dec-8-6)
 
 ## Wednesday, Dec 16 (1)
 
@@ -14,11 +16,14 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 |---|---|---|---|---:|---|
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
 
-## Tuesday, Dec 15 (41)
+## Tuesday, Dec 15 (44)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:28 PM | [Project Mgmt Support/Infrastructure & Cloud Ops Programmatic SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205273383727_161&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… |  | 65 | location unclear; E-Verify |
+| 7:44 PM | [Data Platform Engineer](https://job-boards.greenhouse.io/layerhealth/jobs/5512248008) | Layer Health | Boston, Massachusetts, United States, N… | 60 | 3+ yrs exp |
+| 7:43 PM | [Customer Reliability Engineer or Technical Specialist](https://jobs.smartrecruiters.com/SmithsGroup2/744000167346864-customer-reliability-engineer-or-technical-specialist) | Smiths Detection Group | Cedar Rapids, IA, United States | 65 | repost |
+| 7:42 PM | [Forward Deployed Engineer, Infrastructure](https://jobs.ashbyhq.com/Harmonic/fa042545-7707-46c1-a58d-0a1b6c96e767) | Harmonic | Palo Alto | 75 | 1+ yrs exp |
 | 7:38 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/Harmonic/7a0ce18d-efe8-44b9-aa8b-26c34722d08e) | Harmonic | Palo Alto | 60 | 4+ yrs exp |
 | 5:43 PM | [Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202085484088_4&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | US | 75 | 0-2 yrs exp |
 | 4:37 PM (seen) | [Network Engineer](https://ats.rippling.com/commandlink/jobs/bfecf844-dd8d-4702-b927-ca24d7689098) | Commandlink | Remote (United States) (remote) | 32 |  |
@@ -60,7 +65,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Monday, Dec 14 (37)
+## Monday, Dec 14 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -79,7 +84,6 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 | 2:37 PM (seen) | [Database Reliability Engineer ID99042](https://agileengine.zohorecruit.com/jobs/Careers/248544000267388336/Database-Reliability-Engineer-ID99042) | Agileengine | SAN JOSE PINULA, Guatemala | 50 |  |
 | 2:13 PM | [Hiring - SRE Engineer - DevOps with .Net or Java and (Python)](https://jobs.workable.com/view/k2D1gGWu2dKiCNup5NTfB3/hiring---sre-engineer---devops-with-.net-or-java-and-(python)-in-charlotte-at-stradit) | StradIT | Charlotte, North Carolina (onsite) | 70 |  |
 | 1:59 PM | [Infrastructure Engineer](https://job-boards.greenhouse.io/mesh/jobs/5509946008) | Mesh | New York (remote) | 62 |  |
-| 1:59 PM | [Customer Reliability Engineer or Technical Specialist](https://jobs.smartrecruiters.com/SmithsGroup2/744000167028146-customer-reliability-engineer-or-technical-specialist) | Smiths Detection Group | Cedar Rapids, IA, United States | 65 |  |
 | 1:52 PM | [Senior Cloud Traffic Engineer, Apple Pay](https://jobs.apple.com/en-us/details/200699585/senior-cloud-traffic-engineer-apple-pay) | Apple | United States of America | 55 | senior title, years not stated |
 | 1:24 PM | [Client Platform & M365 Systems Engineer, Ford Energy](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75173) | Ford Motor Company | Glendale, KY, United States (onsite) | 50 | 3+ yrs exp |
 | 1:24 PM | [Client Platform & M365 Systems Engineer, Ford Energy](https://ford.eightfold.ai/careers/job/563568454306953) | Ford | Glendale, KY, US (onsite) | 50 | 3+ yrs exp |
@@ -252,7 +256,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 | 8:21 PM | [IT & Internal Systems Engineer (AI-First)](https://job-boards.greenhouse.io/newsbreak/jobs/4735084006) | NewsBreak | Mountain View, California, United States | 45 | 3+ yrs exp |
 | 8:14 PM | [Software Engineer, Algorithms & Infrastructure](https://jobs.ashbyhq.com/base-power/0ccc74f5-3330-4379-9faa-6ca1b39d4593) | Base Power | Austin, TX (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (355)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (354)
 
 <details><summary>Show</summary>
 
@@ -314,6 +318,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 | date only | [Reliability Engineer](https://hp.eightfold.ai/careers/job/46048618) | Hp | Corvallis, OR, US (onsite) | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Sr AI Strategist, Frontier Services, Quick Deployment Engineering](https://www.amazon.jobs/en/jobs/10630181/sr-ai-strategist-frontier-services-quick-deployment-engineering) | Amazon Web Services, Inc. | Seattle, Washington, USA | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [DevOps Engineer](https://apply.workable.com/raydar/j/9153861F6D/) | Raydar | New York, New York, United States | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
+| date only | [Cluster Architecture and Deployment Engineer - DSX Delivery](https://nvidia.eightfold.ai/careers/job/893399327333) | Nvidia | Santa Clara, CA, US; Austin, TX, US; TX… (remote) | 15 | rules: 15+ yrs exp; asks for 15+ years of experience |
 | 10:56 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8487851?gh_jid=8487851) | Roblox | Ashburn, Virginia, United States | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 10:28 AM | [Junior Cloud Administrator](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006) | Accenture | Hill AFB, UT | 75 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; nee… |
 | 9:28 AM | [Cloud Systems Administrator 2](https://jobs.gem.com/the-swift-group/am9icG9zdDrBEqQPeZ1YpCXyqyj0z0H5) | The Swift Group | Annapolis Junction, MD; Hanover, MD (onsite) | 45 | rules: 7+ yrs exp; needs: Security Clearance |
@@ -598,9 +603,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (41)](#tuesday-dec-15-41) 
 | 8:31 PM | [Cloud Platform Software Engineer — Global Connected Vehicle Platform](https://ford.eightfold.ai/careers/job/563568454323442) | Ford | US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:18 PM | [Cloud Computing Specialist – Senior](https://jobs.lever.co/jobgether/c512bcb0-8931-4c9a-bf9c-2ec40c3377f8) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; needs: Public Trust clearance |
 | 8:18 PM | [Cloud Security Engineer](https://jobs.ashbyhq.com/chambercardio/69070b37-8bff-4acd-b31e-aabb16457813) | Chamber Cardio | Remote (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: US Citizenship … |
-| 7:45 PM | [IT Ops Engineer](https://jobs.ashbyhq.com/42dot/837b9747-01b0-43d3-bf57-b1bb91412701) | 42dot | Sunnyvale, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:12 PM | [Senior DevOps Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205239994497_1&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 38 | rules: 14+ yrs exp; senior title; needs: TS/SCI clearance |
-| date only | [Reliability Engineer (Systems)](https://ngc.eightfold.ai/careers/job/1340075630734) | Ngc | Melbourne, FL, US (onsite) | 58 | rules: 2+ yrs exp; needs: Top Secret clearance |
 | date only | [Systems Administrator 2 (FST - 157)](https://jobs.jobvite.com/sagecor/job/o3acBfwK) | SageCor Solutions | Annapolis Junction, Maryland, United St… | 18 | rules: 10+ yrs exp; needs: Active TS/SCI |
 | 7:24 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1973c88d-268f-4770-b0d8-d417fd17e2e5&ccId=19000101_000001&jobId=9201175125188_1&lang=en_US) | 1973C88D 268F 4770 B0D8 D417F… | Bakersfield, CA | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 4:36 PM | [Sr. DevOps Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45d0c09a-f362-43e9-a0af-463afde0dc5f&ccId=19000101_000001&jobId=9207723871235_7&lang=en_US) | 45D0C09A F362 43E9 A0Af 463Af… | Seal Beach, CA | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
