@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**200 jobs**, newest first. Updated Tue Dec 15, 6:37 PM CST from 16,149 company job boards and other sources.
+**198 jobs**, newest first. Updated Tue Dec 15, 6:54 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-79 repeat listings (same company and title in another place or on another source) are merged into one row.
+78 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,714 matching jobs that job sites and feeds listed this week, 2,284 (61%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (8)](#tuesday-dec-8-8)
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (6)](#tuesday-dec-8-6)
 
 ## Wednesday, Dec 16 (1)
 
@@ -242,7 +240,7 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) 
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 55 |  |
 | 12:00 AM | [Building Automation Specialist, Networked Infrastructure System Suppo…](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9931) | Htseng | Houston, TX, US | 65 |  |
 
-## Tuesday, Dec 8 (8)
+## Tuesday, Dec 8 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -252,8 +250,6 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) 
 | 11:00 PM | [DevOps Engineer](https://careers-epeconsulting.icims.com/jobs/2455/devops-engineer/job) | Electric Power Engineers | United States | 60 | 3+ yrs exp |
 | 8:21 PM | [IT & Internal Systems Engineer (AI-First)](https://job-boards.greenhouse.io/newsbreak/jobs/4735084006) | NewsBreak | Mountain View, California, United States | 45 | 3+ yrs exp |
 | 8:14 PM | [Software Engineer, Algorithms & Infrastructure](https://jobs.ashbyhq.com/base-power/0ccc74f5-3330-4379-9faa-6ca1b39d4593) | Base Power | Austin, TX (onsite) | 70 |  |
-| 6:52 PM | [Network Engineer, Vehicle Communications](https://www.saildrone.com/careers/available-jobs?gh_jid=4543414009) | Saildroneinc | Alameda, California, United States | 60 | 2+ yrs exp |
-| 6:40 PM | [DevSecOps Customer Care Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215303) | DTCC | Dallas, TX, United States; Tampa, FL, U… | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (352)
 
