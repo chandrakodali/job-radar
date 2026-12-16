@@ -1,15 +1,14 @@
 # Auto Radar: latest matches
 
-Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Tue Dec 15, 09:54 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (17)
+## Posted in the last 24 hours (16)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
 | 88 | [ADAS-  Software Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5327218007) | ALTEN Technology USA | Troy, Michigan, United States | Dec 15 | Functional safety, ASPICE, ADAS, IBM DOORS/DNG, C, Embedded software, Requirements engine… | Cybersecurity (ISO 21434), Debugging hardware (Lauterbach/J… | 3+ yrs |
-| 85 | [BSW Embedded Software Engineer](https://careers.stellantis.com/job/24320194/bsw-embedded-software-engineer-auburn-hills-mi/) | Stellantis | Auburn Hills, MI, US | Dec 15 | AUTOSAR Classic, MISRA C, ASPICE, ISO 26262, Functional safety, C, CAN/CAN FD, ECU softwa… | BSW/MCAL configuration, Hardware design (FPGA/PCB/analog), … | 5+ yrs |
 | 79 | [Embedded Controls Engineer](https://jobs.ashbyhq.com/observable-space/7b5d25aa-0603-4792-8b24-17783aadfee2) | Observable Space | Los Angeles, CA (onsite) | Dec 15 | Simulink, MATLAB, Embedded software, Controls/algorithms, C, C++, Python, Code reviews, G… | Hardware design (FPGA/PCB/analog), Debugging hardware (Laut… | 5+ yrs |
 | 78 | [Staff Software Test Automation Engineer, Camera/ADAS](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75441) | Ford Motor Company | Palo Alto, CA, United States (hybrid) | Dec 15 | ISO 26262, SIL testing, ASPICE, ADAS, Requirements engineering, CAN/CAN FD, Requirements-… | HIL testing, SOTIF (ISO 21448), Automotive Ethernet/SOME-IP… | 6+ yrs; stretch: senior-level title; sponsors visas |
 | 78 | [Senior Integration Engineer - Display and Touch](https://jobs.ashbyhq.com/rivianvw.tech/d9b0616c-1fde-40c9-bb1e-8dd78d5b5ff0) | Rivian and Volkswagen Group T… | Palo Alto, California (hybrid) | Dec 15 | ISO 26262, Functional safety, C, CAN/CAN FD, Embedded software, C++, ECU software, Automo… | Automotive Ethernet/SOME-IP, QNX, Android Automotive, Test … | 5+ yrs |
@@ -26,9 +25,9 @@ Last new match: **Tue Dec 15, 09:54 PM EST**. Score is 0–100 and uses no AI: t
 | 58 | [ML Engineer, II - Tracking](https://job-boards.greenhouse.io/torcrobotics/jobs/8985461002) | Torc Robotics | Remote (remote) | Dec 15 | C++, ISO 26262, Functional safety, Code reviews, Python | Perception/computer vision, Machine learning, Planning/loca… | 1+ yrs; location unclear |
 | 57 | [Modeling Simulation Software Engineer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2620072) | SAIC | El Segundo, CA, United States (onsite) | Dec 15 | Simulink, Model-based design, MATLAB, C++, Code reviews, Python, Agile/Scrum/Jira | C#/.NET, Java, Multicore/concurrency | 9+ yrs |
 
-## Found in the last 60 days, posted earlier (2116)
+## Found in the last 60 days, posted earlier (2117)
 
-Showing the 400 best of 2116; the rest are in the full history file.
+Showing the 400 best of 2117; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -66,6 +65,7 @@ Showing the 400 best of 2116; the rest are in the full history file.
 | 85 | [Senior Embedded Software Engineer (C++) - Hardware Safety](https://job-boards.greenhouse.io/latitude/jobs/8395533) | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit,… (remote) | Nov 17 | ISO 26262, Functional safety, Requirements engineering, C, Embedded software, C++, ADAS, … | Microcontrollers, RTOS, Multicore/concurrency, Debugging ha… | 2+ yrs; sponsors visas |
 | 85 | [Sr. Embedded Software Validation Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9200922204508_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | Nov 23 | ISO 26262, Functional safety, Embedded software, C, CAN/CAN FD, Requirements-based testin… | HIL testing | 5+ yrs |
 | 85 | [Senior Software Developer in Test](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75374) | Ford Motor Company | Palo Alto, CA, United States (hybrid) | Dec 14 | ISO 26262, SIL testing, C, CAN/CAN FD, Embedded software, SWC/RTE design, C++, Unit testi… | HIL testing, Hardware design (FPGA/PCB/analog), Battery/BMS… | 3+ yrs; sponsors visas |
+| 85 | [BSW Embedded Software Engineer](https://careers.stellantis.com/job/24320194/bsw-embedded-software-engineer-auburn-hills-mi/) | Stellantis | Auburn Hills, MI, US | Dec 15 | AUTOSAR Classic, MISRA C, ASPICE, ISO 26262, Functional safety, C, CAN/CAN FD, ECU softwa… | BSW/MCAL configuration, Hardware design (FPGA/PCB/analog), … | 5+ yrs |
 | 84 | [Modeling & Simulation Engineer – Automotive](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211909007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | Simulink, Model-based design, ADAS, MATLAB, Jenkins/CI, Controls/algorithms, MIL testing,… | – | 3+ yrs; open 124 days |
 | 84 | [ADAS Software Update Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71399) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 15 | Model-based design, ADAS, Functional safety, Requirements engineering, IBM DOORS/DNG, CAN… | Cybersecurity (ISO 21434), Automotive Ethernet/SOME-IP, UDS… | 5+ yrs; open 61 days |
 | 84 | [Embedded Software Engineer II](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Embedded-Software-Engineer-II_REQ026361-1) | Gentex | Zeeland, MI; Ottawa 25 | Oct 15 | Embedded software, Requirements engineering, C, Static analysis (QAC/Coverity/Klocwork), … | RTOS | 2+ yrs; open 61 days; E-Verify |
@@ -431,7 +431,6 @@ Showing the 400 best of 2116; the rest are in the full history file.
 | 74 | [Software Engineer, AV Platform MCU](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Software-Engineer--AV-Platform-MCU_JR-202622947-2) | General Motors | Milford, Michigan, United States of Ame… (onsite) | Nov 01 | AUTOSAR Classic, ISO 26262, MIL testing, Functional safety, ADAS, IBM DOORS/DNG, C, Embed… | BSW/MCAL configuration, Device drivers/BSP, Cybersecurity (… | 2+ yrs; no visa sponsorship |
 | 74 | [Technical Specialist, Functional Safety Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5281792007) | ALTEN Technology USA | Southfield, Michigan | Nov 02 | ISO 26262, Functional safety, ASPICE, Requirements engineering, Embedded software, Automo… | SOTIF (ISO 21448) | 8+ yrs |
 | 74 | [Autonomous Vehicle Embedded Software Engineer](https://careers.capgemini.com/job/Houston%2C-TX-Autonomous-Vehicle-Embedded-Software-Engineer-TX-77001/1444535133/) | Capgemini | Houston, TX, United States | Nov 02 | Embedded software, C, CAN/CAN FD, C++, Unit testing, Controls/algorithms, Software integr… | Device drivers/BSP, RTOS, ROS, Perception/computer vision | 3+ yrs |
-| 74 | [Autonomous Vehicle Embedded Software Engineer](https://careers.capgemini.com/job/Houston%2C-TX-Autonomous-Vehicle-Embedded-Software-Engineer-TX-77001/1444462333/) | Capgemini | Houston, TX, United States | Nov 02 | Embedded software, C, CAN/CAN FD, C++, Unit testing, Controls/algorithms, Software integr… | Device drivers/BSP, RTOS, ROS, Perception/computer vision | 3+ yrs; repost |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1264 in the last 60 days)
 
