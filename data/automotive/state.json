@@ -15016,7 +15016,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3134,
+ "found_cursor": 32,
  "last_digest": "2026-12-15",
  "missed_companies": {},
  "missing_once": {
@@ -22837,7 +22837,7 @@
   },
   "chronosphere": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "circleci": {
    "ats": "greenhouse",
@@ -22849,7 +22849,7 @@
   },
   "confluent": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "coreweave": {
    "ats": "greenhouse",
@@ -22865,7 +22865,7 @@
   },
   "dbtlabsinc": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "digitalocean98": {
    "ats": "greenhouse",
@@ -22901,7 +22901,7 @@
   },
   "flyio": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "gitlab": {
    "ats": "greenhouse",
@@ -22909,7 +22909,7 @@
   },
   "grammarly": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "gusto": {
    "ats": "greenhouse",
@@ -22917,7 +22917,7 @@
   },
   "harness": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "harnessinc": {
    "ats": "greenhouse",
@@ -22929,7 +22929,7 @@
   },
   "hubspot": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "instacart": {
    "ats": "greenhouse",
@@ -22989,11 +22989,11 @@
   },
   "retool": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "rippling": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "samsara": {
    "ats": "greenhouse",
@@ -23001,11 +23001,11 @@
   },
   "soloio": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "sourcegraph": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "sourcegraph91": {
    "ats": "greenhouse",
@@ -23037,11 +23037,11 @@
   },
   "teleport": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "temporaltechnologies": {
    "ats": null,
-   "checked": "2026-12-09"
+   "checked": "2026-12-16"
   },
   "toast": {
    "ats": "greenhouse",
@@ -23416,300 +23416,6 @@
    ],
    "t": "2026-12-09"
   },
-  "andrewjackson-puzzlehr.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ],
-    [
-     false,
-     "/jobs/search"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "apac-blackhawknetwork.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "apac-cookmedical.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "apac-external-aitworldwide.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "apaccareers-trinseo.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "appliedcomputing.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "apply.careers.transcom.com": {
    "r": [
     [
@@ -23993,31 +23699,6 @@
    ],
    "t": "2026-12-09"
   },
-  "appsfactory.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "aramcoservices.applytojob.com": {
    "r": [
     [
@@ -24036,59 +23717,6 @@
    ],
    "t": "2026-11-18"
   },
-  "arc-onesolutions.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "archetypestrategy.applytojob.com": {
    "r": [
     [
@@ -24106,77 +23734,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "ares.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "areto.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "argcareers-bridgenext.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "arminstitute.applytojob.com": {
    "r": [
@@ -24216,59 +23773,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "artemisarc-aptiveresources.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "arteratechnologies.applytojob.com": {
    "r": [
@@ -24327,68 +23831,6 @@
     ]
    ],
    "t": "2026-12-13"
-  },
-  "asiacareers-celanese.icims.com": {
-   "r": [
-    [
-     false,
-     "/jobs/*referral"
-    ],
-    [
-     false,
-     "/jobs/referral"
-    ],
-    [
-     false,
-     "/jobs/*login"
-    ],
-    [
-     false,
-     "/jobs/login"
-    ],
-    [
-     false,
-     "/jobs/*candidate"
-    ],
-    [
-     false,
-     "/jobs/candidate"
-    ],
-    [
-     false,
-     "/jobs/reminder"
-    ],
-    [
-     false,
-     "/connect"
-    ],
-    [
-     false,
-     "/connect/*interest"
-    ],
-    [
-     false,
-     "/connect/interest"
-    ],
-    [
-     false,
-     "/connect/*resume"
-    ],
-    [
-     false,
-     "/connect/resume"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "aspincorporated.applytojob.com": {
-   "r": [
-    [
-     false,
-     "/cb"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "asrinternationalcorp.applytojob.com": {
    "r": [
@@ -24541,48 +23983,6 @@
    ],
    "t": "2026-12-12"
   },
-  "astonmartinf1.pinpointhq.com": {
-   "r": [
-    [
-     false,
-     "/mydata"
-    ],
-    [
-     false,
-     "/admin"
-    ],
-    [
-     false,
-     "/companies"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "ateme.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "athenatechgrp.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -24595,15 +23995,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "autorabit.applytojob.com": {
-   "r": [
-    [
-     false,
-     "/cb"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "aviron.breezy.hr": {
    "r": [
@@ -45001,15 +44392,6 @@
    ],
    "t": "2026-12-09"
   },
-  "center.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "chenegamios.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -45509,31 +44891,6 @@
     ]
    ],
    "t": "2026-11-25"
-  },
-  "coligoab.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "computershareams.avature.net": {
    "r": [
@@ -46211,15 +45568,6 @@
    "r": [],
    "t": "2026-11-28"
   },
-  "dh-mechatronic-ag.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "dhcareers.avature.net": {
    "r": [
     [
@@ -46453,24 +45801,6 @@
     ]
    ],
    "t": "2026-12-13"
-  },
-  "die-tum-campus-heilbronn-ggmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "digitalalchemylimited.applytojob.com": {
-   "r": [
-    [
-     false,
-     "/cb"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "digitalfoundry.applytojob.com": {
    "r": [
@@ -47055,15 +46385,6 @@
    ],
    "t": "2026-12-09"
   },
-  "efr-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "egbc.applytojob.com": {
    "r": [
     [
@@ -47417,15 +46738,6 @@
    ],
    "t": "2026-12-09"
   },
-  "ethosveterinaryhealth.applytojob.com": {
-   "r": [
-    [
-     false,
-     "/cb"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "evertz.applytojob.com": {
    "r": [
     [
@@ -47726,15 +47038,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "favorit.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "field-careers-gmr.icims.com": {
    "r": [
@@ -48144,15 +47447,6 @@
    ],
    "t": "2026-12-13"
   },
-  "forum-berufsbildung.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "forvis.avature.net": {
    "r": [
     [
@@ -48358,15 +47652,6 @@
    ],
    "t": "2026-12-09"
   },
-  "frederix.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "freeeup.breezy.hr": {
    "r": [
     [
@@ -48465,15 +47750,6 @@
    ],
    "t": "2026-12-09"
   },
-  "friedrich-zufall-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "fusionhcr.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -48546,50 +47822,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "gast-ev.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "gastrohero.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "gaudlitz.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "gembaadvantage.pinpointhq.com": {
-   "r": [
-    [
-     false,
-     "/mydata"
-    ],
-    [
-     false,
-     "/admin"
-    ],
-    [
-     false,
-     "/companies"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "genalyte.applytojob.com": {
    "r": [
@@ -48920,116 +48152,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "globalworking.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "gluecklichegaeste.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "goodpower.applytojob.com": {
    "r": [
@@ -49851,107 +48973,6 @@
    ],
    "t": "2026-11-25"
   },
-  "hiresparks.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "hit.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -50009,31 +49030,6 @@
    ],
    "t": "2026-12-09"
   },
-  "hometree-1690194722.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "hraadvisors.applytojob.com": {
    "r": [
     [
@@ -50046,31 +49042,6 @@
   "hrpks.catsone.com": {
    "r": [],
    "t": "2026-11-28"
-  },
-  "huaweiresearchcentergermanyaustria.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "hunteramenitiesinternational.catsone.com": {
    "r": [],
@@ -50224,107 +49195,6 @@
    ],
    "t": "2026-12-09"
   },
-  "indigobeam.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "infineon.eightfold.ai": {
    "r": [
     [
@@ -50415,56 +49285,6 @@
     ]
    ],
    "t": "2026-11-25"
-  },
-  "infotreeglobalsolutions.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "ingeteam.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "innoflightinc.applytojob.com": {
    "r": [
@@ -54674,15 +53494,6 @@
    "r": [],
    "t": "2026-11-28"
   },
-  "korn-recycling.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "kp.taleo.net": {
    "r": [],
    "t": "2026-12-10"
@@ -54695,15 +53506,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "laerz-weiss.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "lamons.applytojob.com": {
    "r": [
@@ -54837,15 +53639,6 @@
    "r": [],
    "t": "2026-11-28"
   },
-  "loesche-gmbh-1.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "lowrisc.applytojob.com": {
    "r": [
     [
@@ -54907,15 +53700,6 @@
    ],
    "t": "2026-11-18"
   },
-  "maibornwolff.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "main-princeton.icims.com": {
    "r": [
     [
@@ -54968,107 +53752,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "mainlinetalent.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "mamoru.applytojob.com": {
    "r": [
@@ -55454,132 +54137,6 @@
    ],
    "t": "2026-12-09"
   },
-  "maplabs.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "marketpartner.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "massanf.taleo.net": {
    "r": [],
    "t": "2026-12-09"
@@ -55812,31 +54369,6 @@
     ]
    ],
    "t": "2026-12-13"
-  },
-  "metaline.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "metecs.applytojob.com": {
    "r": [
@@ -56603,15 +55135,6 @@
    ],
    "t": "2026-12-09"
   },
-  "minehubtechnologies.applytojob.com": {
-   "r": [
-    [
-     false,
-     "/cb"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "mkconsultinggroup.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -56619,56 +55142,6 @@
   "mlarteka.catsone.com": {
    "r": [],
    "t": "2026-11-28"
-  },
-  "mobriengroup-1734440486.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "modjo.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "mojposaoba.catsone.com": {
    "r": [],
@@ -56706,40 +55179,6 @@
     ]
    ],
    "t": "2026-11-18"
-  },
-  "mountainwarehouse.pinpointhq.com": {
-   "r": [
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "mpsystems.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "mt.avature.net": {
    "r": [
@@ -56794,40 +55233,6 @@
    "r": [],
    "t": "2026-12-09"
   },
-  "multiversecomputing.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "munerio.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "mycareer.heraeus.com": {
    "r": [
     [
@@ -56873,15 +55278,6 @@
    ],
    "t": "2026-12-09"
   },
-  "mynaric.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "nationsbenefits.breezy.hr": {
    "r": [
     [
@@ -56925,40 +55321,6 @@
    ],
    "t": "2026-12-09"
   },
-  "netactive.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "netnordicgroupas.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "new-incentives.breezy.hr": {
    "r": [
     [
@@ -56979,56 +55341,6 @@
     ]
    ],
    "t": "2026-11-25"
-  },
-  "newground.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "newgroundalliancenew-adage.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "newventurefund.applytojob.com": {
    "r": [
@@ -57129,31 +55441,6 @@
   "north-wind-group.breezy.hr": {
    "r": [],
    "t": "2026-12-09"
-  },
-  "northway.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "northwest.catsone.com": {
    "r": [],
@@ -57271,15 +55558,6 @@
     ]
    ],
    "t": "2026-11-25"
-  },
-  "nuvotex.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "nva.avature.net": {
    "r": [
@@ -57582,15 +55860,6 @@
    ],
    "t": "2026-12-09"
   },
-  "oshmanfamilyjcc.applytojob.com": {
-   "r": [
-    [
-     false,
-     "/cb"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "ouster.applytojob.com": {
    "r": [
     [
@@ -57617,107 +55886,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "partifyusa.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "paypal.eightfold.ai": {
    "r": [
@@ -57797,15 +55965,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "personalfactory.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "perspectivetherapeutics.applytojob.com": {
    "r": [
@@ -57896,15 +56055,6 @@
    ],
    "t": "2026-12-09"
   },
-  "planet-biogastechnik-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "planetgreen.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -57961,76 +56111,6 @@
     ]
    ],
    "t": "2026-12-12"
-  },
-  "plexus.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "pmx.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "pointblueconservationscience.applytojob.com": {
    "r": [
@@ -58135,107 +56215,6 @@
    ],
    "t": "2026-12-09"
   },
-  "premiersecurity.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "primero.avature.net": {
    "r": [
     [
@@ -58297,107 +56276,6 @@
    ],
    "t": "2026-12-12"
   },
-  "prosolaramerica.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "prospectequities.applytojob.com": {
    "r": [
     [
@@ -58427,15 +56305,6 @@
   "pyrovio.breezy.hr": {
    "r": [],
    "t": "2026-12-09"
-  },
-  "q-ant-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "qatarairways.avature.net": {
    "r": [
@@ -58858,15 +56727,6 @@
    ],
    "t": "2026-12-09"
   },
-  "rrcpowersolutions.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "rrhrsolutions.applytojob.com": {
    "r": [
     [
@@ -58875,15 +56735,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "rumble.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "sabanto.breezy.hr": {
    "r": [
@@ -59174,116 +57025,6 @@
    "r": [],
    "t": "2026-11-28"
   },
-  "seitenbau-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "sell2rent.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "setofx.applytojob.com": {
    "r": [
     [
@@ -59396,15 +57137,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "sievon.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "sigmadesign.applytojob.com": {
    "r": [
@@ -59552,168 +57284,6 @@
    ],
    "t": "2026-11-26"
   },
-  "skybrid.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "slb.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "slhs.avature.net": {
    "r": [
     [
@@ -59855,132 +57425,6 @@
    ],
    "t": "2026-12-13"
   },
-  "smartmanagedsolutions-1734694596.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "snssystem.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "social-discovery-ventures.breezy.hr": {
    "r": [
     [
@@ -60001,24 +57445,6 @@
     ]
    ],
    "t": "2026-11-28"
-  },
-  "soft-cloud.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "solar-materials-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "solugen.breezy.hr": {
    "r": [
@@ -60072,31 +57498,6 @@
    ],
    "t": "2026-12-09"
   },
-  "sparteo.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "specialisterne.applytojob.com": {
    "r": [
     [
@@ -60115,119 +57516,9 @@
    ],
    "t": "2026-12-09"
   },
-  "sportec-solutions.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "ssa.catsone.com": {
    "r": [],
    "t": "2026-11-28"
-  },
-  "ssati.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "stacklet.breezy.hr": {
    "r": [
@@ -60303,67 +57594,6 @@
    ],
    "t": "2026-12-09"
   },
-  "starbucks-staging.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "starbucks.eightfold.ai": {
    "r": [
     [
@@ -60433,15 +57663,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "stenon-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "strativia.catsone.com": {
    "r": [],
@@ -61022,132 +58243,6 @@
    ],
    "t": "2026-12-09"
   },
-  "team-up.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "teamviewer.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "teamwork-ovg.icims.com": {
    "r": [
     [
@@ -61210,31 +58305,6 @@
    ],
    "t": "2026-12-09"
   },
-  "technicalequipmentsales.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "techoundsllc.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -61251,67 +58321,6 @@
   "teklaresearch.catsone.com": {
    "r": [],
    "t": "2026-11-28"
-  },
-  "telekom-growthhub.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "tennet.avature.net": {
    "r": [
@@ -61699,27 +58708,6 @@
    "r": [],
    "t": "2026-11-28"
   },
-  "thorne.pinpointhq.com": {
-   "r": [
-    [
-     false,
-     "/mydata"
-    ],
-    [
-     false,
-     "/admin"
-    ],
-    [
-     false,
-     "/companies"
-    ],
-    [
-     false,
-     "/postings/326e1919-93fc-4b40-886b-c4ece6a9533c"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "tmf.avature.net": {
    "r": [
     [
@@ -61836,107 +58824,6 @@
     ]
    ],
    "t": "2026-12-12"
-  },
-  "torchinsky.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "totalenergies.avature.net": {
    "r": [
@@ -62380,40 +59267,6 @@
    ],
    "t": "2026-12-09"
   },
-  "tradingeu.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "tradingview.teamtailor.com": {
-   "r": [
-    [
-     false,
-     "/app/"
-    ],
-    [
-     false,
-     "/messages/"
-    ],
-    [
-     false,
-     "/messenger/"
-    ],
-    [
-     false,
-     "/facebook/tab/"
-    ],
-    [
-     false,
-     "/jobs/internal/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "trainingforvis.avature.net": {
    "r": [
     [
@@ -62853,96 +59706,6 @@
    ],
    "t": "2026-12-10"
   },
-  "trilongroup.pinpointhq.com": {
-   "r": [
-    [
-     false,
-     "/mydata"
-    ],
-    [
-     false,
-     "/admin"
-    ],
-    [
-     false,
-     "/companies"
-    ],
-    [
-     false,
-     "/postings/ee1ec20e-4836-4b89-a65e-299a561e888a"
-    ],
-    [
-     false,
-     "/postings/3d08ee29-d314-4cd6-ae1b-ece64b3765e0"
-    ],
-    [
-     false,
-     "/postings/857c8922-406a-420b-a989-0fc7a5a00c30"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "trinet.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "triquest.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -62974,15 +59737,6 @@
    ],
    "t": "2026-12-09"
   },
-  "trusteq-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "tt.teamtailor.com": {
    "r": [],
    "t": "2026-11-19"
@@ -62999,107 +59753,6 @@
     ]
    ],
    "t": "2026-11-18"
-  },
-  "turkeyanaclinic.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "tuva.breezy.hr": {
    "r": [
@@ -63699,67 +60352,6 @@
    ],
    "t": "2026-12-12"
   },
-  "ukg.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "unifi.avature.net": {
    "r": [
     [
@@ -63954,116 +60546,6 @@
     ]
    ],
    "t": "2026-11-18"
-  },
-  "uptime365.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
-  "urari.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "us-careers.crown.com": {
    "r": [
@@ -64861,15 +61343,6 @@
    ],
    "t": "2026-11-18"
   },
-  "verivox.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "versa.applytojob.com": {
    "r": [
     [
@@ -64886,15 +61359,6 @@
   "vetsez.breezy.hr": {
    "r": [],
    "t": "2026-12-09"
-  },
-  "vgsi.applytojob.com": {
-   "r": [
-    [
-     false,
-     "/cb"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "virtualtechnologygroupllc.applytojob.com": {
    "r": [
@@ -64913,67 +61377,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "vodafone.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "votingworks.breezy.hr": {
    "r": [
@@ -65005,15 +61408,6 @@
    ],
    "t": "2026-12-09"
   },
-  "vulcan-energie-ressourcen-gmbh.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "vulcanmat.taleo.net": {
    "r": [],
    "t": "2026-12-10"
@@ -65030,15 +61424,6 @@
    "r": [],
    "t": "2026-11-28"
   },
-  "weclapp.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "westworksgroupinc.catsone.com": {
    "r": [],
    "t": "2026-11-28"
@@ -65051,67 +61436,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "whirlpool.eightfold.ai": {
-   "r": [
-    [
-     false,
-     "/"
-    ],
-    [
-     true,
-     "/$"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/api/apply"
-    ],
-    [
-     true,
-     "/api/pcsx"
-    ],
-    [
-     true,
-     "/candidate/login"
-    ],
-    [
-     true,
-     "/login"
-    ],
-    [
-     true,
-     "/events/candidate"
-    ],
-    [
-     true,
-     "/events/open"
-    ],
-    [
-     true,
-     "/api/events"
-    ],
-    [
-     true,
-     "/careerhub/explore/jobs"
-    ],
-    [
-     true,
-     "/api/career_hub"
-    ],
-    [
-     true,
-     "/static/gen"
-    ],
-    [
-     true,
-     "/gen"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "wholesale-harborfoods.icims.com": {
    "r": [
@@ -65165,15 +61489,6 @@
     ]
    ],
    "t": "2026-12-09"
-  },
-  "widas.jobs.personio.de": {
-   "r": [
-    [
-     true,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "wilsonhcg.avature.net": {
    "r": [
@@ -65904,107 +62219,6 @@
    ],
    "t": "2026-11-18"
   },
-  "xnrsolutions.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
-  },
   "xtscareers.applytojob.com": {
    "r": [
     [
@@ -66030,107 +62244,6 @@
     ]
    ],
    "t": "2026-11-18"
-  },
-  "yourgesture.zohorecruit.com": {
-   "r": [
-    [
-     true,
-     "/recruit/Portal.na"
-    ],
-    [
-     true,
-     "/recruit/ViewJob.na"
-    ],
-    [
-     true,
-     "/recruit/Apply.na"
-    ],
-    [
-     true,
-     "/recruit/PortalDetail.na"
-    ],
-    [
-     true,
-     "/recruit/PortalForm.na"
-    ],
-    [
-     true,
-     "/recruit/RegisterForm.na"
-    ],
-    [
-     true,
-     "/recruit/WebFormServeServlet"
-    ],
-    [
-     true,
-     "/recruit/downloadrssfeed"
-    ],
-    [
-     true,
-     "/recruit/sitemapfeed"
-    ],
-    [
-     true,
-     "/ats/Portal.na"
-    ],
-    [
-     true,
-     "/ats/ViewJob.na"
-    ],
-    [
-     true,
-     "/ats/Apply.na"
-    ],
-    [
-     true,
-     "/careers"
-    ],
-    [
-     true,
-     "/clientportal"
-    ],
-    [
-     true,
-     "/candidateportal"
-    ],
-    [
-     true,
-     "/jobs"
-    ],
-    [
-     true,
-     "/jobs/"
-    ],
-    [
-     true,
-     "/jobs/*"
-    ],
-    [
-     true,
-     "/recruit/viewCareerImage.do"
-    ],
-    [
-     true,
-     "/customportal"
-    ],
-    [
-     true,
-     "/forms/*"
-    ],
-    [
-     true,
-     "/recruit/viewWebformLogo.do"
-    ],
-    [
-     true,
-     "/privacy-policy"
-    ],
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-15"
   },
   "zebra.eightfold.ai": {
    "r": [
@@ -89121,7 +85234,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 5,
+ "term_cursor": 15,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
