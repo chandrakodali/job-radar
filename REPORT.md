@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Wed Dec 16, 10:07 AM CST from 16,149 company job boards and other sources.
+**195 jobs**, newest first. Updated Wed Dec 16, 10:24 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 69 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,937 matching jobs that job sites and feeds listed this week, 2,438 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (35)](#wednesday-dec-9-35)
 
@@ -245,7 +243,7 @@ Jump to: [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (43)](#tuesday-dec-15-43
 | 10:59 AM | [Software Engineer, Infrastructure Execute](https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006) | CoreWeave | New York, NY / San Francisco, CA / Bell… | 85 | 2+ yrs exp; priority company |
 | 10:37 AM (seen) | [Deployment Engineer](https://ats.rippling.com/walden-robotics/jobs/39e190b0-16eb-426a-be23-68f8d334ce98) | Walden Robotics | Cambridge, MA (onsite) | 40 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (343)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (339)
 
 <details><summary>Show</summary>
 
@@ -568,10 +566,6 @@ Jump to: [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (43)](#tuesday-dec-15-43
 | 10:53 AM | [Platform Engineer](https://jobs.ashbyhq.com/onebrief/37b29b15-09e4-41fb-90ef-848d00f00f25) | Onebrief | United States / Remote (remote) | 42 | rules: 5+ yrs exp; needs: SECRET clearance |
 | 10:39 AM | [Systems Administrator - Secret Required](https://careers.akima.com/jobs/33036?lang=en-us) | Akima | Falls Church, Virginia | 45 | rules: 3+ yrs exp; needs: Secret clearance |
 | 10:13 AM | [Senior Site Reliability Engineer](https://jobs.smartrecruiters.com/Nexthink/744000166268819-senior-site-reliability-engineer-) | Nexthink | Boston, MA, United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 9:50 AM | [Senior Platform Engineer](https://job-boards.greenhouse.io/doma/jobs/8444443) | Doma | Remote USA (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 9:50 AM | [Platform Engineer, Agentic AI](https://ensono.com/company/careers/jobs-board/?gh_jid=4761232005) | Ensono | Gdansk, Poland; Remote - United States;… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:46 AM | [Network Administrator](https://ekgz.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/DarlingII/job/1968) | Ekgz Fa Us6 Oraclecloud Com | Irving, TX, United States (onsite) | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 9:43 AM | [Systems Reliability and Maintainability Engineer](https://job-boards.greenhouse.io/chaosindustries/jobs/5313340007) | CHAOS Industries | El Segundo, California, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [System Administrator](https://careers-e2.icims.com/jobs/7051/system-administrator/job) | E2 Consulting Engineers | United States | 25 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:00 PM | [Senior Cloud Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17100) | Kgs | Washington, DC, US (remote) | 42 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
 | 11:00 PM | [Senior Linux Systems Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17110) | Kgs | Washington, DC, US (remote) | 27 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
