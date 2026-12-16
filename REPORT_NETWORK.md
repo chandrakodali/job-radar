@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**52 jobs**, newest first. Updated Wed Dec 16, 3:00 PM CST from 16,149 company job boards and other sources.
+**51 jobs**, newest first. Updated Wed Dec 16, 3:17 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 22 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 914 matching jobs that job sites and feeds listed this week, 539 (58%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (6)](#wednesday-dec-9-6)
+Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (5)](#wednesday-dec-9-5)
 
 ## Wednesday, Dec 16 (5)
 
@@ -91,7 +89,7 @@ Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 2:11 PM | [IT Engineer - San Francisco](https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0) | Happyrobot | San Francisco (hybrid) | 50 | 3+ yrs exp; network work in the text |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | 3+ yrs exp |
 
-## Wednesday, Dec 9 (6)
+## Wednesday, Dec 9 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -100,7 +98,6 @@ Jump to: [Wed 16 (5)](#wednesday-dec-16-5) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 6:36 PM | [IT Associate Engineer – Infrastructure Network](https://job-boards.greenhouse.io/lumosfiber/jobs/5507383008) | Lumos | High Point, North Carolina | 70 | entry-level title; 0-2 yrs exp; network work in the text |
 | 3:57 PM | [Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721876) | FiberLight LLC | Allen, TX, United States | 60 | 3+ yrs exp |
 | 3:22 PM | [Senior Network Engineer, Edge & Backbone](https://job-boards.greenhouse.io/lightningai/jobs/8230246003) | Lightningai | Remote (remote) | 47 | senior title, years not stated; location unclear |
-| 3:06 PM | [Senior Cloud Infrastructure Engineer](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) | CoreWeave | Dallas, TX / Bellevue, WA / Sunnyvale, … | 55 | 3+ yrs exp; senior title; priority company; network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
 
