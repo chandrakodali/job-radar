@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Tue Dec 15, 10:30 PM CST from 16,149 company job boards and other sources.
+**76 jobs**, newest first. Updated Tue Dec 15, 10:47 PM CST from 16,194 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 74 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 6,572 matching jobs that job sites and feeds listed this week, 4,099 (62%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (2)](#tuesday-dec-8-2)
+Jump to: [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12) · [Tue 8 (1)](#tuesday-dec-8-1)
 
 ## Tuesday, Dec 15 (17)
 
@@ -115,12 +113,11 @@ Jump to: [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (14)](#monday-dec-14-14) �
 | 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
 | 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
-## Tuesday, Dec 8 (2)
+## Tuesday, Dec 8 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Senior Software Engineer](https://careers-americas.icims.com/jobs/31203/senior-software-engineer/job) | Atlassian | San Francisco, CA, United States (remote) | 42 | 4+ yrs exp; senior title; requires Java |
-| 10:32 PM | [IRS CAS-Senior Software Developer/Engineer CBS-O&M](https://jobs.lever.co/jobgether/761272d2-cb7a-4e4c-a669-68d8206a589d) | Jobgether | US (remote) | 37 | senior title, years not stated; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
 
