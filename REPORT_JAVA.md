@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Wed Dec 16, 6:00 AM CST from 16,149 company job boards and other sources.
+**76 jobs**, newest first. Updated Wed Dec 16, 6:17 AM CST from 16,194 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 77 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 6,771 matching jobs that job sites and feeds listed this week, 4,213 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (16)](#thursday-dec-10-16) · [Wed 9 (12)](#wednesday-dec-9-12)
 
@@ -121,7 +119,7 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) 
 | 6:20 AM | [Software Engineer 3, Search Backend](https://jobs.lever.co/jobgether/5753042b-4617-4489-9318-c225dfe81bf1) | Jobgether | US (remote) | 42 | 4+ yrs exp; requires Java |
 | 6:18 AM | [Desenvolvedor(a) de Software Sênior / Java](https://job-boards.greenhouse.io/elo/jobs/4483733009) | Elo | Barueri/SP | 60 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (77)
 
 <details><summary>Show</summary>
 
@@ -195,7 +193,6 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (16)](#tuesday-dec-15-16) 
 | 2:58 PM | [E-Commerce Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73092) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 2:37 PM | [Full Stack Developer 3](https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/107412) | Egpy Fa Us2 Oraclecloud Com | United States | 40 | rules: 3+ yrs exp; senior title; requires Java; needs: Public Trust c… |
 | 2:04 PM | [Senior Backend Engineer - (Java/Spring Boot)](https://jobs.ashbyhq.com/gen-digital/4de4bdbf-2004-41e9-b041-35b5b105b334) | Gen Digital | USA - New York, NY (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Senior Java Developer (experience with blockchain and crypto)](https://intellecteu.bamboohr.com/careers/465) | Intellecteu | Remote | 40 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
 | date only | [Senior Software Engineer- Backend Java](https://paypal.eightfold.ai/careers/job/274923559074) | PayPal | San Jose, CA, US (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Java Developer](https://citi.eightfold.ai/careers/job/859039447228) | Citi | Mississauga, ON, CA (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:36 AM | [Senior Web Developer (5900)](https://www.smxtech.com/careers/?gh_jid=8229679003) | Smxtech | Port Hueneme, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; requires… |
