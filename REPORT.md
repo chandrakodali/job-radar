@@ -1,12 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**200 jobs**, newest first. Updated Tue Dec 15, 5:54 PM CST from 16,194 company job boards and other sources.
+**201 jobs**, newest first. Updated Tue Dec 15, 6:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 79 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (9)](#tuesday-dec-8-9)
+Coverage check: of 3,714 matching jobs that job sites and feeds listed this week, 2,284 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (9)](#tuesday-dec-8-9)
+
+## Wednesday, Dec 16 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | 3+ yrs exp |
 
 ## Tuesday, Dec 15 (40)
 
@@ -248,7 +256,7 @@ Jump to: [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) �
 | 6:40 PM | [DevSecOps Customer Care Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215303) | DTCC | Dallas, TX, United States; Tampa, FL, U… | 75 | entry-level title |
 | 6:34 PM | [Site Reliability Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c6080aa-b301-48ff-b408-c79a84ddeadf&ccId=19000101_000001&jobId=9206087045641_3&lang=en_US) | 4C6080Aa B301 48Ff B408 C79A8… | Remote | 55 | 4+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (349)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (351)
 
 <details><summary>Show</summary>
 
@@ -259,6 +267,8 @@ Jump to: [Tue 15 (40)](#tuesday-dec-15-40) · [Mon 14 (37)](#monday-dec-14-37) �
 | 8:23 PM | [Senior Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736231) | Eastern Shawnee Companies LLC | Fort Benning, GA, United States | 30 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 7:53 PM | [System Administrator I - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 40 | rules: entry-level title; 5+ yrs exp; needs: TS/SCI clearance |
 | 7:44 PM | [Network Engineer - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469755) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 30 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
+| 5:52 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3) | Brettonai | San Francisco, CA (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:47 PM | [Senior Full-Stack Platform Engineer](https://jobs.ashbyhq.com/plenful/a483a9d4-5a00-4608-bd7c-96d45484c356) | Plenful | San Francisco, CA; Seattle, WA; Chicago… (hybrid) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:06 PM | [Infrastructure Engineer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017471636--infrastructure-engineer-korean-bilingual-) | SBTGlobalInc | Auburn Hills, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:00 PM | [Senior Site Reliability Engineer](https://www.suki.ai/open-positions?gh_jid=8236544003) | Suki | Redwood City, CA (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 4:18 PM | [Oracle Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5512093008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
