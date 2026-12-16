@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Wed Dec 16, 4:55 PM CST from 16,149 company job boards and other sources.
+**319 jobs**, newest first. Updated Wed Dec 16, 5:16 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-256 repeat listings (same company and title in another place or on another source) are merged into one row.
+253 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,687 matching jobs that job sites and feeds listed this week, 1,623 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (47)](#friday-dec-11-47) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (15)](#wednesday-dec-9-15)
+Jump to: [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (47)](#friday-dec-11-47) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (14)](#wednesday-dec-9-14)
 
 ## Wednesday, Dec 16 (62)
 
@@ -350,7 +348,7 @@ Jump to: [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (72)](#tuesday-dec-15-72
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (15)
+## Wednesday, Dec 9 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -368,7 +366,6 @@ Jump to: [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (72)](#tuesday-dec-15-72
 | 6:36 PM | [IT Associate Engineer – Infrastructure Network](https://job-boards.greenhouse.io/lumosfiber/jobs/5507383008) | Lumos | High Point, North Carolina | 85 | entry-level title; 0-2 yrs exp |
 | 5:51 PM (seen) | [Confluent Entry Level Software Engineer 2027 - Bellevue](https://careers.ibm.com/careers/JobDetail?jobId=148101) | IBM | Bellevue, United States (hybrid) | 65 | entry-level title |
 | 5:51 PM (seen) | [Technical Support Product Specialist (Voice)](https://intermedia.pinpointhq.com/en/postings/63fe943f-34bb-4563-b5ad-71f077507b38) | Intermedia | United States (remote) | 67 | 1+ yrs exp; entry level (from the text) |
-| 4:57 PM | [Application Analyst Associate (Epic ClinDoc or Inpatient Orders Certi…](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166321959-application-analyst-associate-epic-clindoc-or-inpatient-orders-certified-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 90 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1490)
 
