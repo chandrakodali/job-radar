@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Tue Dec 15, 6:19 PM CST from 16,194 company job boards and other sources.
+**56 jobs**, newest first. Updated Tue Dec 15, 6:58 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14) · [Tue 8 (1)](#tuesday-dec-8-1)
+Coverage check: of 791 matching jobs that job sites and feeds listed this week, 482 (60%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (8)](#thursday-dec-10-8) · [Wed 9 (14)](#wednesday-dec-9-14)
 
 ## Tuesday, Dec 15 (14)
 
@@ -99,13 +101,7 @@ Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) �
 | 9:32 AM | [Field Network Engineer](https://careers.nebius.com/?gh_jid=5072917101) | Nebius | New Jersey, United States | 60 | 3+ yrs exp |
 | 3:22 AM | [Network Engineer](https://jobs.workable.com/view/c22AQgnBA6afmN58ibnb7P/network-engineer-in-massachusetts-at-man-group) | Man Group | Massachusetts (onsite) | 70 |  |
 
-## Tuesday, Dec 8 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 6:52 PM | [Network Engineer, Vehicle Communications](https://www.saildrone.com/careers/available-jobs?gh_jid=4543414009) | Saildroneinc | Alameda, California, United States | 75 | 2+ yrs exp |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
 <details><summary>Show</summary>
 
@@ -113,6 +109,7 @@ Jump to: [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) �
 |---|---|---|---|---:|---|
 | 7:53 PM | [System Administrator I - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 40 | rules: entry-level title; 5+ yrs exp; network work in the text; needs… |
 | 7:44 PM | [Network Engineer - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469755) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 45 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
+| 6:29 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294413004) | Five9 | San Ramon, CA (Hybrid) (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:05 PM | [Network Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734515) | Ryan Consulting Group Inc | Owego, NY, United States +1 more | 55 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 2:00 PM (seen) | [Network Security Engineer II Remote](https://nssfed.catsone.com/careers/1396-General/jobs/16881725-Network-Security-Engineer-II-Remote/) | Nssfed |  | 25 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
 | 12:52 PM | [Infrastructure Engineer III - Network Engineering](https://hcal.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2398) | Subaru | Camden, NJ, United States | 50 | rules: 6+ yrs exp; senior title; E-Verify; asks for 6+ years of exper… |
