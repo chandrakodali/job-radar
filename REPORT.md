@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**199 jobs**, newest first. Updated Tue Dec 15, 8:54 PM CST from 16,194 company job boards and other sources.
+**199 jobs**, newest first. Updated Tue Dec 15, 9:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 67 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,755 matching jobs that job sites and feeds listed this week, 2,314 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (45)](#wednesday-dec-9-45) · [Tue 8 (4)](#tuesday-dec-8-4)
 
@@ -265,10 +267,10 @@ Jump to: [Wed 16 (1)](#wednesday-dec-16-1) · [Tue 15 (44)](#tuesday-dec-15-44) 
 | 9:10 PM | [Reliability Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736459) | Lactalis US Yogurt, Inc. | Londonderry, NH, United States | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
 | 8:23 PM | [Senior Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736231) | Eastern Shawnee Companies LLC | Fort Benning, GA, United States | 30 | rules: 10+ yrs exp; senior title; needs: security clearance |
+| 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) +1 more (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 7:53 PM | [System Administrator I - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 40 | rules: entry-level title; 5+ yrs exp; needs: TS/SCI clearance |
 | 7:44 PM | [Network Engineer - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469755) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 30 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
 | 7:09 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000167329993-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:29 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294413004) | Five9 | San Ramon, CA (Hybrid) (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 6:27 PM | [Sr. AI DevOps Developer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017472756-sr-ai-devops-developer-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 6:09 PM | [Senior Network Engineer - Cloud Infrastructure & Zero Trust](https://jobs.workable.com/view/qZDd3SZezAzQsajB94SbdD/remote-senior-network-engineer---cloud-infrastructure-%26-zero-trust-in-washington-at-rcg) | RCG | Washington, District of Columbia (remot… (remote) | 52 | rules: senior title, years not stated; needs: Public Trust Clearance |
 | 5:52 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3) | Brettonai | San Francisco, CA (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
