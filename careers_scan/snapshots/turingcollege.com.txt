@@ -78,7 +78,6 @@ Identifying trends of marketing campaigns on an e-commerce site.
 Creating an interactive dashboard to track daily payment data.
 Analysing and effectively presenting findings based on how long it takes users to make purchases on your website.
 Learn from experts who are 100% up‑to‑date with the industry trends
-STL
 Adomas Lingevičius
 AI Engineer at Ignitis Group
 With over 10 years of experience in data science, data engineering and AI, Adomas helps learners build practical, real-world skills. He currently works on a customer service system spanning both ESO and Ignitis, with the potential to reach up to 2 million customers across Lithuania. Since 2020, he has mentored over 100 Turing College students in Data Science, Data Engineering and Data Analytics.

@@ -2,17 +2,17 @@ Join LangGenius
 Build the bridge
 between AI and
 the real world.
-Most careers are built around waiting — for the right project, the right scale, the right moment when your work actually reaches people. Here, that moment is every week. The code you write runs on over a million machines. The decision you make on a Tuesday afternoon changes how developers across 175 countries build AI applications. You don't earn that leverage eventually. It's already there, from day one.
+Most careers are built around waiting — for the right project, the right scale, the right moment when your work actually reaches people. Here, that moment is every week. The code you write runs on over two million machines. The decision you make on a Tuesday afternoon changes how developers across 175 countries build AI applications. You don't earn that leverage eventually. It's already there, from day one.
 See Open Roles
 Why it matters →
 163K+
 GitHub
 Stars
 Top 60 open source of all time
-1.4M+
+2.4M+
 Machines running
 Dify worldwide
-280+
+300+
 Enterprise customers
 Maersk · ETS · Anker · Novartis
 $30M
@@ -58,11 +58,6 @@ Awaken good intent. Don't enforce compliance.
 Drucker said management's essence is not control — it's awakening each person's desire to create something beautiful. We build the environment, not a system people must obey.
 We must first become the future organization.
 To know what organizations look like when AI is truly powerful, we have to become one first. Over 60% of our codebase is built by LLMs. Every workflow and every piece of infrastructure must be AI-native by design.
-The
-founding team
-⊕ click to
-expand
-joinus.dify.ai
 seen in
 "This Middle School Dropout Built His AI Startup — Now He's Scaling It in Silicon Valley"
 Anna

@@ -2,10 +2,11 @@ Koyal
 The AI Film Company
 Koyal is the AI film company behind Koyal Act 3, Film Arena, Studio Koko and Koyal Experiences.
 Koyal Act 3
-Filmmaking platform where you can create consistent characters, assets, locations, and storyboards for a full-length film with AI agents. Koyal Act 3 is coming soon.
+Filmmaking platform where you can create consistent characters, assets, locations, and storyboards for a full-length film with AI agents. Koyal Act 3 is live now
 Start creating
+Koyal Act 3 is live now
 Film Arena
-Research-backed video and image benchmarks, published at NeurIPS and built on 4.5 million+ human votes. Connect via MCP to route every shot to the right model using our live leaderboard.
+Research-backed video and image benchmarks, published at NeurIPS and built on 9.5 million+ human votes. Connect via MCP to route every shot to the right model using our live leaderboard.
 Enter the Arena
 Research-backed
 Connect via MCP

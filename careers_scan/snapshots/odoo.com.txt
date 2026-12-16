@@ -1,13 +1,13 @@
 Want to have an impact while having fun ?
 Your next adventure starts below!
 Countries
-All Countries 196
+All Countries 199
 India 15
 Kenya 12
 United Arab Emirates 12
-Italy 4
+Italy 6
 Australia 4
-Belgium 46
+Belgium 47
 Spain 10
 Philippines 8
 Hong Kong 15
@@ -15,8 +15,8 @@ Germany 10
 France 5
 United States 19
 Brazil 8
-Indonesia 17
 Luxembourg 3
+Indonesia 17
 Mexico 8
 Offices
 All Offices 19
@@ -30,14 +30,14 @@ Direct Sales 4
 Finance 1
 Partnership Recruitment 4
 Direct Customer Success 3
-Business Support 2
 Indirect Sales 1
+Business Support 2
 Marketing 1
 Business Services 1
 Job position
 Filters
 All Countries
-196
+199
 India
 Kenya
 United Arab Emirates
@@ -51,8 +51,8 @@ Germany
 France
 United States
 Brazil
-Indonesia
 Luxembourg
+Indonesia
 Mexico
 All Offices
 Odoo Inc.
@@ -64,8 +64,8 @@ Direct Sales
 Finance
 Partnership Recruitment
 Direct Customer Success
-Business Support
 Indirect Sales
+Business Support
 Marketing
 Business Services
 Junior R&D Software Engineer
@@ -87,23 +87,23 @@ This is a hybrid (4 days in office, 1 day work from home on Fridays) role in Bri
 Account Executive, French
 Sales / Direct Sales
 Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations. Apply now!
-GTM Account Executive, North America
-Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
 Account Executive
+Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
+GTM Account Executive, North America
 Senior Accountant
 Administration / Finance
-Partner Account Executive, French
+Partner Account Executive, Dutch
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
-Customer Care Associate (Indirect)
+Customer Care Associate (Direct)
 Sales / Direct Customer Success
 Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
-Partner Account Executive, Dutch
-Customer Care Associate (Direct)
 Customer Care Associate, French (Direct)
-Technical Support Specialist
-Services / Business Support
-Join our Technical Support Team! Empower customers to use all the features and functions of Odoo, become an apps expert (no programming skills needed), create solutions, and gather valuable feedback.
+Customer Care Associate (Indirect)
+Partner Account Executive, French
+Channel Account Manager
+Sales / Indirect Sales
+Collaborate with Odoo partners to sell and implement our software, pursue leads, and close deals. You'll become a multi-industry business management expert!
 Job Events
 Discover and discuss the open positions at Odoo.
 Next events

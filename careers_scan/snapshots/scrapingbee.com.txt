@@ -176,7 +176,7 @@ Dedicated Account Manager
 Standard plans
 Hobby
 $19 /mo
-API Credits: 75,000
+API Credits: 100,000
 Concurrent requests: 25
 Geotargeting: Included
 Screenshots & Extraction Rules: Included

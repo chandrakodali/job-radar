@@ -1,6 +1,6 @@
 All articles
 Topics
-E-invoicing 21 ZUGFeRD 17 XRechnung 13 Time tracking 17 Accounting 36 Controlling 5 Self-billing 6 Security 5
+E-invoicing 21 ZUGFeRD 17 XRechnung 13 Time tracking 17 Accounting 37 Controlling 5 Self-billing 6 Security 5
 Subscribe to the newsletter
 Once or twice a month: new features, important changes and reading on time tracking and e-invoicing.
 Try ZEIT.IO for free
@@ -9,7 +9,11 @@ Start for free
 Blog - Latest articles on time tracking & e-invoices
 For agencies, consultancies and freelancers: guides and background on time tracking, e-invoicing, self-billing and project controlling – and what is changing in ZEIT.IO right now.
 Subscribe to new articles in your feed reader: RSS feed , Atom feed or JSON Feed .
-129 articles found
+130 articles found
+Import customers and suppliers from DATEV
+Upload DATEV's Debitoren/Kreditoren export unchanged: ZEIT.IO turns Debitoren into customers and Kreditoren into suppliers – with account, VAT ID and address. A second upload creates no duplicates.
+Accounting Integrations
+December 16, 2026 · 5 min read
 Open items list: who owes what, and since when
 ZEIT.IO shows open items for outgoing and incoming invoices: ageing buckets, a balance per customer and supplier, a payment preview for 7, 14 and 30 days, a CSV for your tax advisor – and the list for any past cut-off date, such as 31 December.
 Accounting Controlling
@@ -43,7 +47,6 @@ Accounting CreditNotes E-Invoice EN16931 ZUGFeRD
 December 01, 2026 · 6 min read
 DATEV export: bookings, not retyped invoices
 ZEIT.IO exports incoming and outgoing invoices as a DATEV booking batch for SKR03 and SKR04. Together with DATEV Upload Mail your tax advisor gets document and booking – no retyping, no double export.
-Accounting Integrations
 Invoice to the USA: tax category O, not AE
 Invoice to the USA or Hong Kong: ZEIT.IO sets tax category O instead of AE for company customers in 29 countries without VAT. Each organisation can edit the country list, and the e-invoice carries the exemption reason VATEX-EU-O.
 E-Invoice EN16931 XRechnung ZUGFeRD
@@ -94,7 +97,3 @@ The hours come from the timesheet. Everything else now comes from your catalogue
 ZEIT.IO articles: set up flat rates, licences and products once with price and unit, restrict them to customers and add them to new invoices automatically. Your CRM or shop can now manage the catalogue through the REST API.
 Accounting E-Invoice XRechnung ZUGFeRD
 October 27, 2026 · 6 min read
-PHP and Node.js vulnerabilities: ZEIT.IO is not affected
-Critical flaws in PHP and Node.js? ZEIT.IO is not affected: neither runs on our servers. On top of that, we check for vulnerabilities every week and install security updates automatically.
-Security
-October 22, 2026 · 4 min read

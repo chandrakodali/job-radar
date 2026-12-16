@@ -1,19 +1,30 @@
-Careers
-Shape the future of small business.
-We're here for small business. If building AI systems that transform an entire ecosystem sounds exciting to you, let's talk!
-Here's who we're looking for
-All of our roles are in-person and full-time in our San Francisco office. It's more fun that way.
+Small business is a big deal.
+We build and run online shops for small businesses, so selling online never has to become a second job.
+The work spans engineering, design and growth, not just one piece of the puzzle. That’s how we turn our most ambitious ideas into something a business owner can actually use.
+The perspectives that make our team special.
+Bold, always.
+Big ideas deserve a real attempt. We challenge the obvious, take thoughtful risks and turn conviction into work we can put in someone’s hands.
+Better together.
+Different perspectives make us better. Engineers, designers and growth thinkers work side by side, share what they know and make each other’s ideas stronger.
+Get your hands dirty.
+We learn by doing. Get close to the customer, make the first version and keep improving it. Everyone here helps turn the idea into something real.
+Open roles
+All roles are in-person.
 AI Engineer
-Full-time San Francisco
-Build the systems that turn broad goals like "get me customers" into reliable, autonomous results for thousands of different small businesses.
-Orchestrate long-running agent workflows, retrieval, context management, structured generation, and evaluations
+San Francisco · Full-time View role Close details
+Build the agents that design, write and run online shops for thousands of different small businesses, reliably and on their own.
+What you’ll work on
+Orchestrate long-running agent systems, retrieval, context management, structured generation and evaluations
 Combine model reasoning with deterministic software across data pipelines and production infrastructure
-Integrate models with APIs, browsers, databases, and third-party tools — then ship quickly and learn from real customer behavior
-Apply
+Integrate models with APIs, browsers, databases and third-party tools, then ship quickly and learn from real customer behavior
+Email [email protected] with a short introduction, plus your résumé, a portfolio of previous projects, or both.
+Apply for AI Engineer
 Growth
-Own hands-on growth for LemonLime while helping us understand what works for every small business we serve.
-Find and run outreach, partnerships, content, events, and new sales channels across industries
+Own hands-on growth for LemonLime, and learn what makes small businesses start selling online with us.
+Find and run partnerships, content, events and new channels across industries
 Plan bold, attention-grabbing experiments and test unconventional ideas quickly
-Talk constantly to customers and turn winning approaches into repeatable, automated workflows
-Don't see the right role?
-We're always interested in meeting talented people. Send us a note at [email protected] and tell us what you'd bring to the team.
+Talk to owners constantly and turn what works into repeatable, automated playbooks
+Apply for Growth
+Don’t see your role?
+If this is the kind of work you care about, we’d still like to hear from you. Send a little about yourself and something you’ve made.
+Send us an email

@@ -3,6 +3,7 @@ Services
 Search Engine Optimization
 SEO Services
 SEO Agency
+National SEO
 SEO Consultant
 SEO Audit & Analysis
 Link Building
@@ -10,10 +11,14 @@ Backlink Removal
 Backlink Enhancement
 AI SEO Services
 Local SEO Services
+Google Business Profile
+Home Services SEO
 Mobile Optimization
 Industries We Serve
 Locations
 PPC Management
+Local Services Ads
+ChatGPT Ads
 PPC Remarketing
 Bing PPC Management
 Google Shopping Ads
@@ -22,7 +27,7 @@ Social Media Management
 Social Media Marketing
 Social Media Optimization
 Social Brand Management
-SEO Copywriting
+SEO Content Writing
 Blog Writing
 Press Releases
 Web Development

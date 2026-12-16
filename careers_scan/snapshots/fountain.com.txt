@@ -1,18 +1,18 @@
 Trusted by +500 of the top frontline employers
-Ask it. Run it.
-Fill your open roles with a single prompt. “Fill my three open roles for next week.”
-Get a demo
 The problem
 Hiring shouldn't cost you your shift.
 You need people on the floor, and hiring arrives as forms, follow-ups and a shortlist that misses what the job actually needs. You run the interviews between shifts, the role stays open, and your team covers the gap.
-Cue for hiring managers
-Watch how Cue brings you people ready for a yes.
-From a single prompt, Cue opens the role, screens the applicants and returns a ranked shortlist with interview notes.
-Run your team. Just Ask .
-Fill my three open roles for next week.
-Give me my shortlist for tomorrow’s interviews.
-Who starts on my team Monday?
-Ask anything
+Try it on your own hiring
+See where your hiring loses applicants.
+Enter your company name or website. In 60 seconds, you get a scan of your career site, job posts, pay, and apply flow.
+60-second scan of Career site Job posts Pay Apply flow
+Meet Orchestra
+Brief it once, the way you would brief a new hire. Decide what needs your yes. Orchestra’s agents do the rest, and every run is logged in plain language.
+Orchestra for hiring managers
+Brief it Monday. Meet only the people who fit.
+“Fill my open roles this week without chasing anyone.”
+Orchestra’s agents open the role, call and screen every applicant, and book the interviews. You get a shortlist with notes and decide who moves on.
+Get a demo
 The Fountain Suite
 Every tool your team needs. One platform.
 Gartner®
@@ -23,12 +23,13 @@ Massive impact. Real outcomes.
 View all stories
 48%
 increase in offer acceptance, with a 23% decrease in no-shows
+Read the story
 50%
 improvement in conversion through the interview stage
 16%
 increase in day-one retention
 Meet Your Talent Agents
-Cue deploys AI agents that call, qualify, and resolve automatically.
+Orchestra's agents call, qualify, and resolve automatically.
 See it in action
 Anna, AI Recruiter
 Screens every candidate, 24/7, so you never miss top talent.
@@ -36,10 +37,10 @@ Emma, AI Onboarding Support
 Gets every new hire ready, handling every form and question before day one.
 Sam, AI Retention
 Keeps your team connected and motivated. The result: engage, retain, repeat.
-Powered by Cue
-Your roles don't fill themselves. Cue does it for you.
-Cue takes the request, works the pipeline and comes back with people ready for a yes, so your part of hiring stays a decision.
-Certificated & Compliant
+Run the Show
+Write the job once. Orchestra runs it.
+Describe the job in your own words. Orchestra turns it into rules you can check, and asks you before anything that needs your yes.
+Certified & Compliant
 Fountain holds the certifications your IT and Legal teams require.
 SOC 2
 Audited security controls and role-based access.
@@ -47,8 +48,8 @@ ISO 42001
 Certified AI management. Every action logged.
 GDPR
 Compliant data handling across every region.
-Your tools stay. Cue connects them.
-One prompt runs actions across your stack, from job boards to your workforce management system, with no manual handoff.
+Your tools stay. Fountain connects them.
+Orchestra’s agents act across your stack, from job boards to your workforce management system, with no manual handoff.
 View all integrations
 We'd love to hear from you!
 Fill out the form and a team member will get back to you as quickly as possible.

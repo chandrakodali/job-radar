@@ -6,77 +6,71 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-My Search History Knows When I Stopped Pretending
-AheadKit
-Dec 15
-# discuss
+Lessons From Nearly 20 Years in Tech
+Jamie Duncan
+Dec 16
 # career
-# beginners
-# programming
+# leadership
+# techculture
+# reflection
 Add Comment
-6 min read
-Six Years of Roofing Taught Me to Distrust “It’s Just One Button”
-Bradley Matera
-# webdev
-7 min read
-An eSIM is not automatically cheaper than roaming: the arithmetic for a two-week trip
-Backpro
-# productivity
-# travel
-# tools
-4 min read
-Structured interview scorecards: how to build a 1–5 rubric your hiring managers will actually use
-Infyva Team
-# hiring
-# management
 5 min read
-Rehearsing an English presentation with an LLM before a meeting: prompts that help, and where they stop
-Asa Zukhal
-# ai
-# learning
-Seasonal pay is a date problem as much as a rate problem
-Nick Rio
-2 min read
-Design Patterns: Builder Pattern
-Rohith V
-# java
-1 reaction
-1 comment
-3 min read
-Most ATS advice you've read is wrong. The systems don't "read" your resume like
-Pritam Avuthu
+Your Skills Section Is in the Resume. The Parser Still Cannot Find It.
+Jordan Vance
 # resume
-# ats
 # jobsearch
-LLM or plain code? What a fair AI engineering test should score
-Tusshar Pingle
-# llm
-2 reactions
-15 comments
-Field note: a break timer knows the time, not what your morning cost
-Pace
-# adhd
-# remote
-How I Got Into GSoC (and Stopped Being Scared of Jenkins)
-Vandit Singh
-# opensource
-# jenkins
-Senior and Staff Software Engineer Interview Preparation: A Complete Technical Guide for 2027
-Devrim Ozcay | ProdRescue
-# interview
-# systemdesign
+# programming
+13 min read
+I read 337 universities' NIRF 2025 data sheets. Here is what their graduates earn.
+Vidya Life
+# datascience
+# opendata
+# india
+2 min read
+The Long Hike: A Self Reflection
+Keelan Vella
+9 min read
+The Vibe Shift: An Unrecognisable Industry
+# ai
 # softwareengineering
-17 min read
-A project update a client can read in thirty seconds
-Abhishek Shekhar
+Is small-business web work still worth learning when clients can build with AI? Two sides and where we lean
+Wbcom Designs 💡
+# discuss
+# webdev
+# freelancing
+4 min read
+Setting OKRs: Lessons from 15 Years as a Product Leader
+Salem Evbogbai
+# productmanagement
+# productivity
+From IC PM to Product Leader: Navigating the Challenges of Leading Your First Team
+3 min read
+Take-Home Task: Normalize Editor State Without Inferring Access
+Camila Martinez
+# interview
+# opensource
+What to say when a client asks for your rate before you've scoped the work
+Zitou Studio
 # freelance
-1 min read
-The Prompt Engineer Job Description Is Wrong. Here Is the Real One
-FARHAN HABIB FARAZ
-# promptengineering
-# futureofwork
-How I Write Technical Specs That Are Easy for the Team to Understand and Build
-Alaa
+Will we still have frontend devs in a year?
+Ilya Rovda
+# frontend
+6 min read
+January is when your paycheck model breaks: three 2027 rule changes, dated
+Nick Rio
+# data
+# fintech
+How to Read Documentation as a Beginner: Stop Drowning, Start Finding
+Arhan Khan
+# beginners
+All six certification bodies publish an appeal. None of them covers a failed exam
+Exametics
+# certification
+# comptia
+# security
+15 min read
+One body says 16. One says 13 - unless you are in India. Four publish no exam age at all
+12 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled

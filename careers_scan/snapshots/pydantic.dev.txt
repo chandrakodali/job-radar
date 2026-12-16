@@ -20,7 +20,7 @@ Across our open-source projects
 Pydantic 29.9k
 Pydantic AI 21.7k
 Monty 9.3k
-Logfire 4.5k
+Logfire 4.6k
 The Pydantic Open Source Fund
 For too long the open source ecosystem has been taken for granted. We're proud to be part of the movement to change that. Pydantic is a member
 of the Open Source Pledge and supports individuals whose work the whole ecosystem depends on.

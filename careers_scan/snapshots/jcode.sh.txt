@@ -232,6 +232,26 @@ Super+N opens a session beside the one you are in.
 Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
+Unreleased
+2026-12-16 · today
+Changes since v1.9.0
+Automatically listed from commit messages.
+docs update downloads badge
+fix release SDK event streams and acceptance timers on send failure (fixes #2711)
+fix skip background updates for the Unix API bridge (fixes #2667)
+fix isolate picker writes and flicker state in parallel TUI tests (fixes #2623)
+fix test hibernation notices with optional memory samples (fixes #2619)
+docs update weekly stars chart
+commit Elect one mobile reconciliation worker per Jcode home
+serverless bound live progress queues and forward SSE deltas without cloning turn history
+commit Exit Unix companions when their socket is lost and skip test-session autostart
+mcp share cold discovery across daemons and start cached stdio helpers on demand
+commit Keep per-run daemons owned across reconnects and reloads
+commit Handle probe timestamps and companion socket checks explicitly
+commit Reuse compatible live stdio MCP helpers across Unix daemons
+commit Recover private lifetime on the first exec from a legacy Jcode runtime
+commit Preserve private ownership when concurrent legacy reloads race the global marker
+commit Keep disconnected and fallback hosted turns out of rolling handoff
 v1.9.0
 2026-12-15 · 1d ago
 Video attachments, spoken replies and live worker progress

@@ -1,17 +1,10 @@
 Showing 1–12 of 180 results
 Fruits & Veggies (Delhi NCR)
-Organic Strawberry
-₹ 200.00
-Add Item
-This product has multiple variants. The options may be chosen on the product page
-200 g
-Organic Strawberry quantity
-Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg
-₹ 160.00
-1 kg
-Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg quantity
 Organic Fuyu Persimmons (4pcs/ kg)
 ₹ 500.00
+Add Item
+This product has multiple variants. The options may be chosen on the product page
+1 kg
 Organic Fuyu Persimmons (4pcs/ kg) quantity
 Organic Elaichi Banana (Semi Ripe) 11pcs/kg
 ₹ 240.00
@@ -40,9 +33,6 @@ Frozen Mango Pulp (100% Pure & Natural) quantity
 Organic Potato
 ₹ 75.00
 Organic Potato quantity
-Organic Tomato
-Price range: ₹70.00 through ₹130.00
-Organic Tomato quantity
 Organic Ginger
 100 g
 Organic Ginger quantity
@@ -55,9 +45,6 @@ Organic Mirch/Green Chilli quantity
 Organic Desi Coriander (Dhaniya)
 ₹ 25.00
 Organic Desi Coriander (Dhaniya) quantity
-Desi Spinach (Palak) (with little holes & spots)
-Price range: ₹30.00 through ₹55.00
-Desi Spinach (Palak) (with little holes & spots) quantity
 Organic Curry Leaves (Kadi Patta)
 ₹ 30.00
 1 Bunch (10 twigs)
@@ -81,51 +68,31 @@ Organic Kaddu / Green Pumpkin(Whole)
 ₹ 130.00
 1.5 kg
 Organic Kaddu / Green Pumpkin(Whole) quantity
-Organic Green Capsicum / Shimla Mirch
-₹ 55.00
-Organic Green Capsicum / Shimla Mirch quantity
 Organic French Beans
 Price range: ₹50.00 through ₹80.00
 Organic French Beans quantity
-Organic Mustard Leaves – Sarson Saag (with little holes & spots)
-Price range: ₹35.00 through ₹60.00
-Organic Mustard Leaves - Sarson Saag (with little holes & spots) quantity
 Organic Kumbhkat Lemon
 ₹ 50.00
+200 g
 Organic Kumbhkat Lemon quantity
 Organic Karela/Bitter Gourd
 ₹ 65.00
 Organic Karela/Bitter Gourd quantity
-Organic Beetroot
-Organic Beetroot quantity
-Organic Big Round Brinjal
-Organic Big Round Brinjal quantity
 Organic Bok Choy (with little holes & spots)
 Organic Bok Choy (with little holes & spots) quantity
 Organic Brinjal – Small
+₹ 55.00
 Organic Brinjal - Small quantity
-Organic Red Carrot
-Organic Red Carrot quantity
 Organic Celery
 Price range: ₹90.00 through ₹250.00
 750 g
 Organic Celery quantity
-Organic Green Peas – Matar
-Price range: ₹135.00 through ₹250.00
-Organic Green Peas - Matar quantity
-Organic Green Lettuce
-Price range: ₹60.00 through ₹110.00
-Organic Green Lettuce quantity
 Organic Iceberg Lettuce
 Price range: ₹170.00 through ₹330.00
 Organic Iceberg Lettuce quantity
 Desi Raw Papaya (Green)
 ₹ 60.00
 Desi Raw Papaya (Green) quantity
-Organic Parwal / Pointed Gourd
-Organic Parwal / Pointed Gourd quantity
-Organic Dill leaves
-Organic Dill leaves quantity
 Organic Sem Phali
 Organic Sem Phali quantity
 Organic Chappan Tinda
@@ -141,6 +108,7 @@ Light Brown Sesame Seeds
 Price range: ₹70.00 through ₹120.00
 Light Brown Sesame Seeds quantity
 Bajra Whole
+Price range: ₹60.00 through ₹110.00
 Bajra Whole quantity
 Kalabhat Black Rice
 Price range: ₹145.00 through ₹275.00
@@ -208,6 +176,7 @@ Unpolished Desi Moong Whole Green
 Price range: ₹110.00 through ₹210.00
 Unpolished Desi Moong Whole Green quantity
 Unpolished Desi Arhar Dal
+Price range: ₹135.00 through ₹250.00
 Unpolished Desi Arhar Dal quantity
 Unpolished Masoor Dal Dhuli – Red Split
 Price range: ₹105.00 through ₹190.00
@@ -482,3 +451,6 @@ Price range: ₹1,230.00 through ₹2,328.00
 Uncategorized
 About Us
 Login
+Shop
+Chat
+Cart

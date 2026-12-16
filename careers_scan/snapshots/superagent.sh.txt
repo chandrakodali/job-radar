@@ -65,14 +65,14 @@ You get ongoing product and model updates backed by security research. Security 
 You do the work of a security company. Track research, update prompts and tests, and give agents past findings and decisions.
 Changelog
 View changelog
+Dec 16, 2026
+Know when a PR finding is fixed
+Superagent now confirms when a later commit fixes a PR security finding, replies in the finding's thread with a machine-readable marker, and sends a pr_finding.fixed webhook, on GitHub and Bitbucket.
 Dec 14, 2026
 Site Guard for Vercel
 Catch AI hacking agents on your Vercel projects. Connect the Superagent Vercel integration, add Site Guard to your Next.js proxy, and block probing visitors without moving your DNS.
 Dec 8, 2026
 Catch AI hacking tools like Strix and ARTEX with decoys on your Cloudflare-proxied app, block their follow-up requests, and get webhook alerts when a visitor takes the bait.
-Nov 24, 2026
-Superagent for Slack
-Ask Superagent about security risk in Slack, start red-team assessments, and get verified findings in your channels.
 Frequently asked questions
 How do I get started?
 Create an account, connect the software you want to protect, and choose your first security check. For repositories, install the Superagent Security GitHub App and select which repositories to connect. Read the setup guide .

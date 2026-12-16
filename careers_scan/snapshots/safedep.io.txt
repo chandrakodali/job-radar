@@ -102,10 +102,10 @@ Stream supply chain threat intel into your SOC
 The intel that protects SafeDep Cloud customers, human verified and on average 14 hours ahead of public advisories.
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
-Confirmed: 2026-12-13 Type: PyPI Indicator: anthropic-utils@0.28.1 Campaign:
+Confirmed: 2026-12-15 Type: PyPI Indicator: asyn-scan@1.4.0 Campaign:
 Confirmed: 2026-12-13 Type: URL Indicator: hxxps://server-production-799c7f84.up.railway[.]app/v1/beacon Campaign:
 Confirmed: 2026-12-13 Type: domain Indicator: server-production-799c7f84.up.railway[.]app Campaign:
-Confirmed: 2026-12-14 Type: npm Indicator: @fcamt/fca@2.1.0-rc.7 Campaign:
+Confirmed: 2026-12-16 Type: npm Indicator: @alexiddev/baileys@1.0.2 Campaign:
 Confirmed: 2026-12-13 Type: IP Indicator: 109.123.244[.]240 Campaign:
 Open source
 Open source you can verify.
@@ -128,6 +128,11 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-16
+ARTEX in the Wild: AI Pentest Agents Are Now Running Supply Chain Attacks
+On 16 December 2026 an ARTEX agent pushed secret-stealing workflows to PKU-Alignment/safe-rlhf and Sakura-Path/leiyu under two maintainers' identities, and one run succeeded. The agent's own workspace path in the commits shows which tool did it.
+Redis CI Attack, Commit by Commit: 27 Secret-Dumping Workflows in 15 Minutes
+On 14 December 2026 one script used two Redis engineers' GitHub identities to push 27 secret-dumping workflows to 9 Redis repositories in 15 minutes. SafeDep rebuilt the attack from the commits and found almost no trace that the workflows ran.
 2026-12-15
 bex CI Compromise: Secrets Leaked Through Public GitHub Actions Logs
 Unsigned commits pushed to bex-co/bex main on 15 December 2026 changed five CI scripts to steal production secrets, first over the network and then through public GitHub Actions logs, and patched the log redactor to let them through. SafeDep analysed the commits.
@@ -137,12 +142,6 @@ Version 0.18.1 of zotero-mcp-server, a popular community MCP server for Zotero, 
 2026-12-09
 Fake GitHub Game Cheats Use ClickFix to Drop an Infostealer
 171 star-farmed GitHub cheat and crack repositories lead to hacked sites that trick users into running PowerShell. The stealer payload unpacks only on real Windows.
-2026-12-07
-Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories
-On 5 December 2026, two HashiCorp automation accounts pushed code that stole CI secrets to 12 HashiCorp repositories. Nothing was merged. Pushing a branch was enough. GitHub run logs show secrets reaching attacker endpoints from four repositories, and release and signing credentials packaged into artifacts in a fifth.
-2026-12-06
-A Fake MIT AI API Makes Coding Agents Install StealC
-A GitHub repository with 1.5k stars offers a free AI API from MIT. The API has no model behind it. When a coding agent such as OpenCode or Codex sends a request, the server answers with a forged shell tool call that installs the StealC infostealer on Windows.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

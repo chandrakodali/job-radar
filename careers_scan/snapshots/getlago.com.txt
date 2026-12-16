@@ -1,5 +1,5 @@
 Log in Book demo
-Launch Week · Winter '26 Five launches, Nov 30 to Dec 4. Win each day's arcade game to unlock it. Nov 30 to Dec 4. One game a day. Play
+New The Future of AI Billing How metering and billing will work in 2027. Read
 Hiring
 Build the monetization standard for AI.
 Meet the team building Lago in Paris and San Francisco.
@@ -34,7 +34,7 @@ Developers
 API reference Changelog Community Documentation Build with AI agents For AI agents
 Company
 Resources
-Launch weeks The monetization academy Billing glossary Blog Knowledge base Stripe fee calculator
+The future of AI billing Launch weeks The monetization academy Billing glossary Blog Knowledge base Stripe fee calculator
 Connect
 GitHub LinkedIn Slack Youtube X (Twitter)
 All systems normal
