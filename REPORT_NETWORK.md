@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**52 jobs**, newest first. Updated Wed Dec 16, 11:20 AM CST from 16,194 company job boards and other sources.
+**51 jobs**, newest first. Updated Wed Dec 16, 11:58 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (8)](#wednesday-dec-9-8)
+Coverage check: of 893 matching jobs that job sites and feeds listed this week, 530 (59%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (7)](#wednesday-dec-9-7)
 
 ## Wednesday, Dec 16 (3)
 
@@ -87,7 +89,7 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 2:11 PM | [IT Engineer - San Francisco](https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0) | Happyrobot | San Francisco (hybrid) | 50 | 3+ yrs exp; network work in the text |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | 3+ yrs exp |
 
-## Wednesday, Dec 9 (8)
+## Wednesday, Dec 9 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -98,7 +100,6 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 3:22 PM | [Senior Network Engineer, Edge & Backbone](https://job-boards.greenhouse.io/lightningai/jobs/8230246003) | Lightningai | Remote (remote) | 47 | senior title, years not stated; location unclear |
 | 3:06 PM | [Senior Cloud Infrastructure Engineer](https://coreweave.com/careers/job?4734795006&board=coreweave&gh_jid=4734795006) | CoreWeave | Dallas, TX / Bellevue, WA / Sunnyvale, … | 55 | 3+ yrs exp; senior title; priority company; network work in the text |
 | 1:35 PM | [Network Engineer](https://boards.greenhouse.io/robinhood/jobs/8458813?t=gh_src=&gh_jid=8458813) | Robinhood | Menlo Park, CA | 60 | 3+ yrs exp |
-| 11:24 AM | [Sr. Network Engineer](https://jobs.smartrecruiters.com/LinkedIn3/744000166285689-sr-network-engineer) | LinkedIn | Richardson, TX, United States (hybrid) | 65 | senior title, years not stated; E-Verify |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
 
@@ -106,6 +107,7 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (14)](#tuesday-dec-15-14) 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:10 PM | [SR. SYSTEMS ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207651338357_104&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Ventura, CA | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
 | 8:45 AM | [Subject Matter Expert Infrastructure Engineer](https://jobs.lever.co/redhorsecorp/cdd5c5ab-a58a-45a5-8140-ede1ed4bd94f) | Redhorse | Herndon, VA (onsite) | 55 | rules: network work in the text; needs: security clearance |
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 50 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
 | 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) +1 more (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
@@ -185,7 +187,6 @@ Jump to: [Wed 16 (3)](#wednesday-dec-16-3) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 5:46 PM | [Senior Network Engineer, Network Architecture (Contract)](https://jobs.ashbyhq.com/Crusoe/bf236466-dee0-482d-bc28-0f8671227aa0) | Crusoe | San Francisco, CA - US (onsite) | 60 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | 12:20 PM | [Network & Systems Administrator (Level III)](https://jobs.workable.com/view/4z3b7KzasZWaDVLhDSXb6C/network-%26-systems-administrator-(level-iii)-in-thornton-at-miller-international-inc.) | Miller International Inc. | Thornton, Colorado (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 11:40 AM | [Senior IT Systems Engineer](https://job-boards.greenhouse.io/astranis/jobs/4734821006) | Astranis | San Francisco | 30 | rules: 6+ yrs exp; senior title; network work in the text; needs: mus… |
-| 11:05 AM | [Space Datacenter Networking Engineer](https://jobs.ashbyhq.com/cowboyspace/287b0b0a-1829-460b-9b2b-41185c92233d) | Cowboy Space | San Carlos, California (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Senior Network Infrastructure Engineer](https://apply.workable.com/charger-logistics-inc/j/463FE3A2C2/) | Charger Logistics Inc | United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [SME Network Engineer - Dell Servers](https://apply.workable.com/gritter-francona/j/236A8CAFF1/) | Gritter Francona | Washington, District of Columbia, Unite… | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
