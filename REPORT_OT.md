@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Thu Dec 17, 12:37 PM CST from 16,194 company job boards.
+**9 jobs**, newest first. Updated Thu Dec 17, 2:04 PM CST from 16,149 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,747 matching jobs that job sites and feeds listed this week, 1,019 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1)
 
@@ -40,7 +42,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (2)](#wednesday-dec-16-2) �
 |---|---|---|---|---:|---|
 | 11:24 PM | [Associate OT Security Analyst (US)](https://job-boards.greenhouse.io/dragos/jobs/5502454008) | Dragos | United States | 70 | entry-level title; 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (15)
 
 <details><summary>Show</summary>
 
@@ -61,7 +63,5 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (2)](#wednesday-dec-16-2) �
 | 11:08 AM | [SME Operational Technology Systems Administrator](https://job-boards.greenhouse.io/m9solutions/jobs/5326095007) | M9Solutions | Washington, DC - TS/SCI clearance requi… | 45 | rules: 12+ yrs exp; needs: TS/SCI clearance |
 | date only | [Industrial Connectivity & SCADA Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125553EXTERNALENGLOBAL) | Quest Global | Columbus, Georgia, United States | 45 | rules: 5+ yrs exp; needs: U.S. citizenship is required |
 | 5:00 PM | [Senior Information Security Engineer](https://jobs.dayforcehcm.com/en-US/delrin/CANDIDATEPORTAL/jobs/535) | Delrin | US | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
-| 2:00 PM (seen) | [EngineerCyber and Industrial Control System Administrator](https://chenegamios.catsone.com/careers/102818-Chronos-Operations/jobs/16880628-EngineerCyber-and-Industrial-Control-System-Administrator/) | Chenegamios |  | 35 | rules: 5+ yrs exp; E-Verify; needs: Secret Clearance |
-| 12:57 PM | [Systems Administrator](https://jobs.ashbyhq.com/hadrian-automation/1c6b9104-fed0-45e4-943d-b92ce79e772b) | Hadrian | Los Angeles, CA (onsite) | 35 | rules: 5+ yrs exp; OT network work in the text; needs: must be a U.S.… |
 
 </details>
