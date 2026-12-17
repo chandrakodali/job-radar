@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**190 jobs**, newest first. Updated Thu Dec 17, 6:24 AM CST from 16,194 company job boards and other sources.
+**191 jobs**, newest first. Updated Thu Dec 17, 6:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-55 repeat listings (same company and title in another place or on another source) are merged into one row.
+56 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (6)](#thursday-dec-17-6) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+Coverage check: of 3,507 matching jobs that job sites and feeds listed this week, 2,263 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (6)
+Jump to: [Thu 17 (7)](#thursday-dec-17-7) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+
+## Thursday, Dec 17 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:55 AM | [senior engineer, Cloud Platform (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082427820) | Starbucks | Seattle, WA, US (onsite) | 65 | 4+ yrs exp; senior title |
 | 5:39 AM | [IT Application Development Research Assistant, Bureau of IT Applicati…](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505111-it-application-development-research-assistant-bureau-of-it-application-and-platform-engineering) | Cityofnewyork | Long Island City, NY, United States | 65 |  |
 | 5:39 AM | [System Administrator, Bureau of IT Infrastructure and Support Services](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504961-system-administrator-bureau-of-it-infrastructure-and-support-services) | Cityofnewyork | Long Island City, NY, United States | 65 |  |
 | 5:23 AM | [DevOps and Production Support Specialist for the Division of HPD Tech](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504716-devops-and-production-support-specialist-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 2+ yrs exp |
@@ -238,13 +241,15 @@ Jump to: [Thu 17 (6)](#thursday-dec-17-6) · [Wed 16 (36)](#wednesday-dec-16-36)
 | 8:34 AM | [Senior Cloud & Application Security Engineer](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000612) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
 | 7:25 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/adapty-io/dbdc261c-3e00-4bff-bcc2-efea4d706edd) | Adapty Io | Remote; Remote (Georgia); Remote (Cypru… (remote) | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (341)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (343)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Sr. Cloud Engineer - Server Excellence Center](https://careers.mann-hummel.com/job/Bangalore-Sr_-Cloud-Engineer-Server-Excellence-Center-560022/1467089533/) | MANN+HUMMEL |  | 40 | rules: 6+ yrs exp; senior title; location unclear; asks for 6+ years … |
+| 6:37 AM (seen) | [Enterprise DevOps Engineer Kubernetes AWS Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16861444-Enterprise--DevOps-Engineer--Kubernetes-AWS-Python/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
+| 6:11 AM | [Systems Administrator - Operations](https://hardrockdigital.recruitee.com/o/systems-administrator-operations) | Hard Rock Digital | Hollywood, Florida, United States; Las … (hybrid) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:14 AM | [Senior FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740406) | QBE Global LLC | Washington D.C., DC, United States | 30 | rules: 10+ yrs exp; senior title; needs: Secret clearance |
 | 3:09 AM | [FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740405) | QBE Global LLC | Washington D.C., DC, United States | 30 | rules: 5+ yrs exp; needs: Secret clearance |
 | 12:47 AM | [Sr. Network Engineer](https://jobs.lever.co/jobgether/32b008c6-9818-42fe-8411-fb5053c7df75) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
