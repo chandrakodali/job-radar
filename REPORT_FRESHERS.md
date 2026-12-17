@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**308 jobs**, newest first. Updated Thu Dec 17, 2:31 PM CST from 16,149 company job boards and other sources.
+**308 jobs**, newest first. Updated Thu Dec 17, 3:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 245 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,547 matching jobs that job sites and feeds listed this week, 1,608 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-68) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (17)](#thursday-dec-10-17)
 
@@ -358,7 +356,7 @@ Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-6
 | 3:50 PM | [Coder 1 - Clinic](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs/job/53313) | Eqtm Fa Us2 Oraclecloud Com | Baton Rouge, LA, United States (remote) | 82 | 1+ yrs exp; entry level (from the text) |
 | 3:45 PM | [High Voltage Power Systems Engineer](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101044) | WSP | Ft Worth, TX, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1472)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1448)
 
 <details><summary>Show</summary>
 
@@ -380,8 +378,8 @@ Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-6
 | 2:16 PM | [Quality Assurance Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbbaff48-df23-4cbe-8061-8ba5aec29ac8&ccId=9200533975119_2&jobId=9201479668936_59&lang=en_US) | Bbbaff48 Df23 4Cbe 8061 8Ba5A… | Houston, TX | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:50 PM | [Business Analyst, Global Performance Excellence](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201223884284_1&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Uniontown, OH | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:38 AM | [Business Analyst (Product & Pricing)](https://job-boards.greenhouse.io/fuseglobalpartners/jobs/5513831008) | Fuseglobalpartners | St. Louis, MO | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Software Engineering Technical Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2029636EXTERNALENGLOBAL) | Cisco | San Francisco, California, United State… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [APPLICATION DEVELOPER](https://jobs.atos.net/job/Alpharetta-APPLICATION-DEVELOPER-GA-30004/1467366133/) | Atos | Alpharetta, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Software Engineering Technical Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2029636EXTERNALENGLOBAL) | Cisco | San Francisco, California, United State… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Software Development Engineer, Ads AI Core Infra](https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra) | Amazon.com Services LLC | New York, New York, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10632038/data-center-technician) | Amazon Data Services, Inc. | Wharton, Texas, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | date only | [Software Development Engineer, Alexa Personal Agents](https://www.amazon.jobs/en/jobs/10631460/software-development-engineer-alexa-personal-agents) | Amazon.com Services LLC | Irvine, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
