@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**312 jobs**, newest first. Updated Thu Dec 17, 12:31 PM CST from 16,194 company job boards and other sources.
+**310 jobs**, newest first. Updated Thu Dec 17, 1:01 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 245 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (26)](#thursday-dec-17-26) · [Wed 16 (67)](#wednesday-dec-16-67) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (23)](#thursday-dec-10-23)
+Coverage check: of 3,547 matching jobs that job sites and feeds listed this week, 1,608 (45%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 17 (26)](#thursday-dec-17-26) · [Wed 16 (67)](#wednesday-dec-16-67) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (21)](#thursday-dec-10-21)
 
 ## Thursday, Dec 17 (26)
 
@@ -332,7 +334,7 @@ Jump to: [Thu 17 (26)](#thursday-dec-17-26) · [Wed 16 (67)](#wednesday-dec-16-6
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 | 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
 
-## Thursday, Dec 10 (23)
+## Thursday, Dec 10 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -357,15 +359,15 @@ Jump to: [Thu 17 (26)](#thursday-dec-17-26) · [Wed 16 (67)](#wednesday-dec-16-6
 | 2:16 PM | [Software Systems Engineer - Software Health and Complexity](https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3) | Zoox | Foster City, CA (hybrid) | 90 | 1+ yrs exp; entry level (from the text) |
 | 1:56 PM | [Trade Support Associate I](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808735) | JP Morgan Chase | NY, United States | 75 | entry-level title |
 | 1:43 PM | [Project Support Specialist I](https://fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1029/job/16796) | Zachry Group | Downers Grove, IL, United States (onsite) | 90 | entry-level title; 1+ yrs exp |
-| 12:56 PM | [Engineer- Rotational Program](https://jobs.smartrecruiters.com/Wabtec/3743990017378226-engineer-rotational-program) | Wabtec | Cedar Rapids, IA, United States | 70 | entry-level title; no future H-1B sponsorship |
-| 12:44 PM | [Lab Robotics and Automation Engineer](https://jobs.smartrecruiters.com/Eurofins/744000166514154-lab-robotics-and-automation-engineer) | Eurofins | West Point, PA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1513)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1489)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:23 PM | [Aviation Product Support Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741756) | Trax USA Corp. | Coral Gables, FL, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:01 PM | [Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d8b611e8-a0cf-4221-a0b5-44c64f3b72b4&ccId=19000101_000001&jobId=9202622860579_7&lang=en_US) | D8B611E8 A0Cf 4221 A0B5 44C64… | US; New York City, NY; Seattle, WA; San… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:44 PM | [Performance Test Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741329) | PhoenixTeam | Arlington, VA, United States | 60 | rules: 3+ yrs exp; needs: Public Trust clearance |
 | 4:31 PM | [Regulatory Permitting and Technical Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad333ea2-8bdb-4f34-a4b4-928a2644de1c&ccId=19000101_000001&jobId=9207651087686_35&lang=en_US) | Ad333Ea2 8Bdb 4F34 A4B4 928A2… | Richland, WA | 45 | rules: 9+ yrs exp; needs: Public Trust clearance |
 | 3:18 PM | [Service Desk Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201334978185_12&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
@@ -505,6 +507,7 @@ Jump to: [Thu 17 (26)](#thursday-dec-17-26) · [Wed 16 (67)](#wednesday-dec-16-6
 | 11:00 PM | [UKG Pro WFM Developer](https://careers-vhchealth.icims.com/jobs/17149/ukg-pro-wfm-developer/job) | VHC Health | Alexandria, VA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Workday Developer](https://careers-vhchealth.icims.com/jobs/17148/workday-developer/job) | VHC Health | Alexandria, VA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Palantir Foundry/Vantage Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17493) | Kgs | New Cumberland, PA, US +1 more | 45 | rules: 10+ yrs exp; needs: Secret clearance |
+| 11:00 PM | [IT Administrator](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32349) | Medplast | Laconia, NH, US | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:40 PM | [Security Engineer](https://jobs.lever.co/jobgether/40f068a1-293b-466f-b68e-fec8a150008a) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:27 PM (seen) | [Implementation Consultant](https://jobs.jobvite.com/tylertech/job/oI6ZAfw7) | Tyler Technologies | Overland Park, Kansas | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:00 PM | [RN - Quality Assurance](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/478247) | Evac Fa Us2 Oraclecloud Com | Spokane, WA, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -763,8 +766,5 @@ Jump to: [Thu 17 (26)](#thursday-dec-17-26) · [Wed 16 (67)](#wednesday-dec-16-6
 | 11:00 PM | [Project Coordinator/Business Analyst](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32947) | Asrcfh | Washington, DC, US | 45 | rules: 8+ yrs exp; needs: security clearance |
 | 11:00 PM | [IT Helpdesk Support-Level 1 (Onsite: Sacremento, CA)](https://jobs.dayforcehcm.com/en-US/vitu/CANDIDATEPORTAL/jobs/5076) | Vitu | Sacramento, CA, US | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [SOC Operator Part Time Armed Experience](https://securitycareers-aus.icims.com/jobs/1780230/soc-operator-part-time-armed-experience/job) | Allied Universal | Fairfax, VA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:00 PM | [SOC Operator Armed Experienced](https://securitycareers-aus.icims.com/jobs/1780222/soc-operator-armed-experienced/job) | Allied Universal | Fairfax, VA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:00 PM | [IT Business Intellligence Developer](https://jobs.dayforcehcm.com/en-US/gpec/CANDIDATEPORTAL/jobs/16025) | Gpec | Raleigh, NC, US | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 11:00 PM | [Business Systems Analyst](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17391) | Kgs | Kettering, OH, US | 60 | rules: 3+ yrs exp; needs: Must be a U.S. Citizen |
 
 </details>
