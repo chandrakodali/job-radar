@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**312 jobs**, newest first. Updated Thu Dec 17, 2:15 AM CST from 16,194 company job boards and other sources.
+**312 jobs**, newest first. Updated Thu Dec 17, 3:00 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 261 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,527 matching jobs that job sites and feeds listed this week, 1,603 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (43)](#thursday-dec-10-43)
 
@@ -360,7 +362,7 @@ Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 6:22 AM | [Mobile Technician](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166435699-mobile-technician) | City of Philadelphia | Philadelphia, PA, United States | 75 | 1+ yrs exp |
 | 3:37 AM | [Seasonal Fulfillment and Receiving Support Associate, Chandler Fashio…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830721) | Macy's | Chandler, AZ, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1512)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1515)
 
 <details><summary>Show</summary>
 
@@ -377,6 +379,10 @@ Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69)
 | date only | [Assoc Security Technical Analyst](https://careers.consumersenergy.com/job/JACKSON-Assoc-Security-Technical-Analyst-MI/1459442500/) | CMS Energy | JACKSON, MI, United States | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
 | date only | [Intralogistics Automation Engineer](https://jobs.lear.com/job/Southfield-Intralogistics-Automation-Engineer-MI-48033/1467095933/) | Lear | Southfield, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:09 AM | [FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740405) | QBE Global LLC | Washington D.C., DC, United States | 45 | rules: 5+ yrs exp; needs: Secret clearance |
+| 3:03 AM | [Planning Data Specialist](https://jobs.lever.co/jobgether/3554e386-8452-4bae-85e0-383fba1b221a) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 2:57 AM | [Manual Tester](https://jobs.lever.co/jobgether/fd6c72ff-be44-440c-ac64-560f5dbc18aa) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; needs: Public Trust clearance |
+| 2:46 AM | [Packet Core and Cloud Infra SME](https://ericsson.eightfold.ai/careers/job/563121777115427) | Ericsson | Lagos, LA, NG; Abuja, Federal Capital T… (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 1:59 AM | [Cyber Security Analyst](https://amdocs.eightfold.ai/careers/job/563431015348979) | Amdocs | पुणे, MH, IN (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 1:49 AM | [IT Operations Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&ccId=19000101_000001&jobId=9201540231158_101&lang=en_US) | Cbabd1Ae 568B 4F70 933B 3F462… | East Syracuse, NY | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 1:14 AM | [TIER I HELP DESK](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83f09532-d0a1-4ef8-8b8d-020d43de957b&ccId=19000101_000001&jobId=9202045954868_133&lang=en_US) | 83F09532 D0A1 4Ef8 8B8D 020D4… | Oceanside, CA | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | 12:34 AM | [Cyber Security Engineer](https://jobs.lever.co/jobgether/339e83dc-df6b-4294-9488-f6ee15ff11bf) | Jobgether | US (remote) | 42 | rules: 13+ yrs exp; needs: security clearance |
@@ -762,9 +768,5 @@ Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 1:57 PM | [Automation Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736062) | B0291521 07E0 416D A243 75569… | USA | 80 | rules: 2+ yrs exp; E-Verify; needs: Security Clearance |
 | 1:56 PM (seen) | [Community Support Specialist - Adult](https://compasshealthnetwork.pinpointhq.com/en/postings/3c9dec67-2c1b-4977-8c82-b450d664b1fa) | Compasshealthnetwork | Troy +5 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 1:56 PM (seen) | [Network Plant Engineer SME – Inside and Outside Plant](https://jobs.jobvite.com/actionet/job/o4SdBfwu) | ActioNet |  | 30 | rules: 12+ yrs exp; needs: Secret clearance |
-| 1:56 PM (seen) | [Linux Administrator Remote](https://nssfed.catsone.com/careers/1396-General/jobs/16881739-Linux-Administrator-Remote/) | Nssfed |  | 30 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
-| 1:56 PM (seen) | [Systems Engineer Avionics Display Applications](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16881753-Systems-Engineer--Avionics-Display-Applications/) | Realtime |  | 25 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
-| 1:56 PM (seen) | [Systems Engineer Automatic Flight Controls](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16881752-Systems-Engineer--Automatic-Flight-Controls/) | Realtime |  | 55 | rules: 2+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
-| 1:56 PM (seen) | [Systems Engineer Aircraft State](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16881750-Systems-Engineer--Aircraft-State/) | Realtime |  | 25 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 
 </details>
