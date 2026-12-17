@@ -1,12 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Thu Dec 17, 7:17 AM CST from 16,194 company job boards and other sources.
+**76 jobs**, newest first. Updated Thu Dec 17, 7:17 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (13)](#thursday-dec-10-13)
+Coverage check: of 6,546 matching jobs that job sites and feeds listed this week, 3,968 (60%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (13)](#thursday-dec-10-13)
+
+## Thursday, Dec 17 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 7:17 AM (seen) | [Enterprise Senior Software Engineer Java Spring AWS](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881952-Enterprise--Senior-Software-Engineer--Java-Spring-AWS/) | Erias |  | 35 | senior title, years not stated; location unclear |
+| 7:17 AM (seen) | [Enterprise Software Engineer React Java UIUX](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881691-Enterprise--Software-Engineer--React-Java-UIUX/) | Erias |  | 45 | location unclear |
 
 ## Wednesday, Dec 16 (13)
 
@@ -112,13 +121,14 @@ Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17
 | date only | [Software Engineer Full Stack / Backend I (Full Time) - United States](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023935EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 55 | 2+ yrs exp; requires Java |
 | 8:41 AM | [Software Development Engineer III - C# and Azure](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261376) | GM financial | Arlington, TX, United States (hybrid) | 50 | 4+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (80)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Dev Engineer III, Amazon Interactive Video Service (IVS)](https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs) | Amazon Data Services, Inc. | San Francisco, California, USA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
+| 7:17 AM (seen) | [Enterprise Cloud Software Engineer AWS Python Java](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881937-Enterprise--Cloud-Software-Engineer--AWS-Python-Java/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
 | 6:07 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017498786-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:00 PM | [Sr. Java/Python Full Stack Developer- Bilingual Korean/ English](https://jobs.smartrecruiters.com/WJCompany/744000167537929-sr-java-python-full-stack-developer-bilingual-korean-english) | Woongjin | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 5:47 PM | [Senior Full Stack Software Engineer](https://jobs.ashbyhq.com/union-tech/2aad34d8-1219-44eb-8ad4-f0a499a4f82e) | Union Tech | Dallas, TX +1 more (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
