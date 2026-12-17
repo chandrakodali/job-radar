@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**184 jobs**, newest first. Updated Thu Dec 17, 3:37 AM CST from 16,149 company job boards and other sources.
+**184 jobs**, newest first. Updated Thu Dec 17, 3:54 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 49 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,475 matching jobs that job sites and feeds listed this week, 2,244 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
 
@@ -234,7 +232,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (35)](#wednesday-dec-16-35)
 | 8:34 AM | [Senior Cloud & Application Security Engineer](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000612) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
 | 7:25 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/adapty-io/dbdc261c-3e00-4bff-bcc2-efea4d706edd) | Adapty Io | Remote; Remote (Georgia); Remote (Cypru… (remote) | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (344)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (343)
 
 <details><summary>Show</summary>
 
@@ -562,7 +560,6 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (35)](#wednesday-dec-16-35)
 | 6:22 AM | [Senior Software Engineer (Platform Engineering)](https://jobs.lever.co/jobgether/6a22861a-3aae-43e2-928a-b66846d4a211) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 5:53 AM | [Full Stack Platform Engineer](https://jobs.lever.co/jobgether/b0b322da-2f99-49f8-a68d-537801903271) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
 | 3:51 AM | [Network Infrastructure Engineer](https://jobs.lever.co/jobgether/99d35b1f-d5ec-47ac-a9ba-b168af14cfa8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
-| 3:39 AM | [Engineer, GPU/MLOps](https://jobs.lever.co/jobgether/0a4151a2-c05d-4294-810a-420c7d34fa8e) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 3:00 AM | [Cloud Systems Administrator (Remote)](https://jobs.dayforcehcm.com/en-US/allianthcm/Alliant/jobs/45411) | Allianthcm | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:00 AM | [Cloud Systems Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/allianthcm/Alliant/jobs/45407) | Allianthcm | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Network Engineer](https://careers-dminc.icims.com/jobs/29427/network-engineer/job) | DMI | Newark, NJ, United States | 30 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
