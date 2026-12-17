@@ -13013,7 +13013,7 @@
   "workday:carrier|wd5|jobs": 100,
   "workday:cat|wd5|caterpillarcareers": 20,
   "workday:dtna|wd5|dtna_external": 57,
-  "workday:geaerospace|wd5|ge_externalsite": 89,
+  "workday:geaerospace|wd5|ge_externalsite": 40,
   "workday:generalmotors|wd5|careers_gm": 363,
   "workday:gentex|wd5|gentex": 73,
   "workday:hitachi|wd1|hitachi": 120,
@@ -15046,7 +15046,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3014,
+ "found_cursor": 53,
  "last_digest": "2026-12-17",
  "missed_companies": {},
  "missing_once": {
@@ -22699,7 +22699,7 @@
   "workday:gables|wd5|Gables_Careers": "2026-11-20T18:01+00:00",
   "workday:gapinc|wd1|GAPINC": "2026-11-20T18:01+00:00",
   "workday:gdit|wd5|gdit_earlytalent": "2026-11-20T18:01+00:00",
-  "workday:geaerospace|wd5|GE_ExternalSite": "2026-12-07T17:11+00:00",
+  "workday:geaerospace|wd5|GE_ExternalSite": "2026-12-17T13:34+00:00",
   "workday:generalmotors|wd5|Careers_GM": "2026-12-08T10:40+00:00",
   "workday:genesys|wd1|Genesys": "2026-11-20T18:01+00:00",
   "workday:gentex|wd5|Gentex": "2026-12-11T06:12+00:00",
@@ -82697,6 +82697,9 @@
   "workday:geaerospace|wd5|GE_ExternalSite:R5043815": "2026-12-07",
   "workday:geaerospace|wd5|GE_ExternalSite:R5043918": "2026-11-30",
   "workday:geaerospace|wd5|GE_ExternalSite:R5044221": "2026-12-07",
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044607": "2026-12-17",
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044786": "2026-12-17",
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044799": "2026-12-17",
   "workday:generac|wd5|external:JR18236": "2026-11-12",
   "workday:generalmotors|wd5|Careers_GM:JR-202507991": "2026-11-11",
   "workday:generalmotors|wd5|Careers_GM:JR-202509584": "2026-11-11",
@@ -85556,7 +85559,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 17,
+ "term_cursor": 27,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -85646,6 +85649,11 @@
   "workday:geaerospace|wd5|GE_ExternalSite:R5043614": 1,
   "workday:geaerospace|wd5|GE_ExternalSite:R5043737": 1,
   "workday:geaerospace|wd5|GE_ExternalSite:R5043750": 1,
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044158": 1,
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044613": 1,
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044675": 1,
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044779": 1,
+  "workday:geaerospace|wd5|GE_ExternalSite:R5044800": 1,
   "workday:generalmotors|wd5|Careers_GM:JR-202619555": 3,
   "workday:generalmotors|wd5|Careers_GM:JR-202620725": 3,
   "workday:generalmotors|wd5|Careers_GM:JR-202624197": 1,
