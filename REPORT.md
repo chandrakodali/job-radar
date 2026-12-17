@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Thu Dec 17, 3:37 PM CST from 16,149 company job boards and other sources.
+**191 jobs**, newest first. Updated Thu Dec 17, 4:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,550 matching jobs that job sites and feeds listed this week, 2,293 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (8)](#thursday-dec-10-8)
 
@@ -241,7 +239,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 5:58 PM | [Systems Engineer II - Azure Infrastructure SaaS (Remote USA)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8781b54c-a13e-4584-93c7-fc74cce40486&ccId=19000101_000001&jobId=9201879674607_95&lang=en_US) | 8781B54C A13E 4584 93C7 Fc74C… | Work From Home - USA, US | 50 | 4+ yrs exp; no future H-1B sponsorship |
 | 5:13 PM | [Sr. DevOps Engineer](https://jobs.apple.com/en-us/details/200699138/sr-devops-engineer) | Apple | United States of America | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (311)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (305)
 
 <details><summary>Show</summary>
 
@@ -538,16 +536,10 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 8:02 PM | [A/C System Configuration Management Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17b87f3e-11d6-434a-b3df-0d83d72f832b&ccId=19000101_000001&jobId=9201095712786_1&lang=en_US) | 17B87F3E 11D6 434A B3Df 0D83D… | Ypsilanti, MI | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 5:05 PM | [Network Engineer](https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238) | Coinbase | Remote - USA (remote) | 32 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | 3:44 PM | [Site Reliability Engineer, Storage - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474268) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:40 PM | [Site Reliability Engineer - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474271) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:37 PM (seen) | [Reliability Engineer](https://harpe.catsone.com/careers/50081-General/jobs/16880674-Reliability-Engineer/) | Harpe |  | 15 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:21 PM | [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://jobs.dropbox.com/listing/8301489?gh_jid=8301489) | Dropbox | Remote - US: Select locations (remote) | 42 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
-| 3:19 PM | [Cloud Network Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022976) | ADT | Boca Raton, FL, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:07 PM | [Launch Engineer - Infrastructure](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6286022004) | Stokespacetechnologies | Cape Canaveral, Florida | 80 | rules: 2+ yrs exp; E-Verify; needs: must be a U.S. citizen |
-| date only | [Network Administrator](https://morristechnology.bamboohr.com/careers/457) | Morristechnology | Shreveport, Louisiana | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Product Quality & Reliability Engineer (E3 SR)](https://appliedmaterials.eightfold.ai/careers/job/790318978757) | Appliedmaterials | Santa Clara, CA, US (onsite) | 45 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | date only | [Deployment Engineer II](https://netrix-global.breezy.hr/p/994cdccbedfe-deployment-engineer-ii) | Netrix Global | Wyomissing, PA, United States | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior CI/CD Engineer](https://nvidia.eightfold.ai/careers/job/893399225363) | Nvidia | Santa Clara, CA, US (onsite) | 23 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 11:00 PM | [Sr Linux Engineer](https://careers-mercuryinsurance.icims.com/jobs/7122/sr-linux-engineer/job) | Mercury Insurance | Remote, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [NetOps System Administrator](https://jobs-bylight.icims.com/jobs/12734/netops-system-administrator/job) | By Light Professional IT Serv… | Annapolis Junction, MD, United States | 30 | rules: 5+ yrs exp; needs: Security Clearance |
 | 9:52 PM | [IT SYSTEMS ENGINEER (SERVER ENGINEER)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=14fa7571-bfac-427f-aa18-9488391d4c5e&ccId=19000101_000001&jobId=9202987285139_1&lang=en_US) | 14Fa7571 Bfac 427F Aa18 94883… | New York, NY | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:54 PM | [Sr Data Engineer, Growth & Data Ops](https://job-boards.greenhouse.io/endorlabs/jobs/4762342005) | Endorlabs | Palo Alto, CA | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
