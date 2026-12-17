@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**308 jobs**, newest first. Updated Thu Dec 17, 3:01 PM CST from 16,194 company job boards and other sources.
+**308 jobs**, newest first. Updated Thu Dec 17, 3:31 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 245 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,547 matching jobs that job sites and feeds listed this week, 1,608 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-68) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (17)](#thursday-dec-10-17)
 
@@ -356,12 +358,18 @@ Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-6
 | 3:50 PM | [Coder 1 - Clinic](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs/job/53313) | Eqtm Fa Us2 Oraclecloud Com | Baton Rouge, LA, United States (remote) | 82 | 1+ yrs exp; entry level (from the text) |
 | 3:45 PM | [High Voltage Power Systems Engineer](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101044) | WSP | Ft Worth, TX, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1448)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1454)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:00 PM | [Splunk Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252921_51&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Odenton, MD | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
+| 8:56 PM | [Firmware Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201272540801_548&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Orlando, FL | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 8:42 PM | [Business Systems, Data & CI Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8acb171b-dbaf-4e68-8d25-853771a89616&ccId=19000101_000001&jobId=9201291853228_2&lang=en_US) | 8Acb171B Dbaf 4E68 8D25 85377… | Bloomington, MN | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 8:37 PM | [DevOps Engineer - Cloud & Automation (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252921_17&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 10+ yrs exp; needs: TS/SCI clearance |
+| 8:31 PM | [DevOps Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9201839929592_1&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
+| 8:17 PM | [Data Center Critical Facilities Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&ccId=19000101_000001&jobId=9203203822046_1271&lang=en_US) | D5856577 2C4F 400C Bcf3 4F80A… | United States, US; El, Paso, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 7:53 PM | [Bilingual Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201272544282_504&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Fishers, IN | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 7:36 PM | [Cybersecurity Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201096457130_15&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Charleston, SC | 60 | rules: 3+ yrs exp; needs: SECRET clearance |
 | 6:41 PM | [Quality Assurance and Quality Control Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e42f39d-de20-4d17-962a-020eabf942fe&ccId=19000101_000001&jobId=9205279449305_382&lang=en_US) | 7E42F39D De20 4D17 962A 020Ea… | New York, NY | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -756,11 +764,5 @@ Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-6
 | 4:00 AM | [GIS Analyst](https://jobs.dayforcehcm.com/en-US/kennedyjc/CANDIDATEPORTAL/jobs/12504) | Kennedyjc | Fort Worth, TX, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:45 AM | [Expert Mainframe Systems Programmer – VSE](https://jobs.lever.co/jobgether/e2b76541-b545-48c2-927d-de2e12491d2a) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 2:03 AM | [Network System Administrator](https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: security clearance |
-| 2:00 AM | [Data Platform Engineer](https://jobs.dayforcehcm.com/en-US/kestra/kestracareersite/jobs/9480) | Kestra | Austin, TX, US | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 2:00 AM | [QA Documentation Specialist WA Plant](https://jobs.dayforcehcm.com/en-US/pipingrock/CANDIDATEPORTAL/jobs/11253) | Pipingrock | Vancouver, WA, US | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 1:58 AM | [Physical Security Specialist](https://jobs.lever.co/jobgether/0914ec3e-273a-4a86-b429-f07495dce893) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; needs: security clearance |
-| 1:57 AM | [Appian Developer](https://jobs.lever.co/jobgether/a3e45443-6d57-4af7-962f-4c5d9b126779) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
-| 1:00 AM | [IT EPIC Security Analyst](https://careers-commonspirit.icims.com/jobs/514990/it-epic-security-analyst/job) | CommonSpirit Health | Remote (remote) | 52 | rules: 4+ yrs exp; location unclear; asks for 4+ years of experience |
-| 12:40 AM | [BI & Data Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4733768) | Rand Technology LLC | Irvine, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
