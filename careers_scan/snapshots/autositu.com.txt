@@ -17,7 +17,7 @@ Every quantity points back to the elements and sheets it was measured from, so y
 Capabilities
 What AutoSitu does for you here.
 All-division coverage
-Roughly fourteen working divisions across sitework, structure, envelope, interiors and MEP — so a set produces a complete quantity picture rather than a few trades.
+16 working divisions across sitework, structure, envelope, interiors and MEP — so a set produces a complete quantity picture rather than a few trades.
 Element-level quantities
 Areas, lengths, counts and volumes derived from the building and site elements themselves — walls, slabs, openings, finishes, fixtures, paving, utilities and earthwork.
 Organized the way you estimate

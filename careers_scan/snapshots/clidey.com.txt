@@ -4,7 +4,7 @@ Take a problem from idea to production and own the outcome, on a technical team 
 See open roles ↓
 About us
 Infrastructure for the modern data stack.
-Clidey builds infrastructure for the modern data stack. Our flagship product, WhoDB, is an open-source data platform that lets teams connect, explore, and understand their data without giving up control of it.
+Clidey builds infrastructure for the modern data stack. Our flagship product, WhoDB, lets teams connect, explore, and understand their data without giving up control of it. WhoDB Community is our open-source database workspace.
 We're an early stage, small, technical team. We're looking for engineers to help us build what's next.
 What we look for
 01 Curiosity You want to understand how things actually work, not just how to use them. You investigate, benchmark, and question assumptions instead of taking them at face value.

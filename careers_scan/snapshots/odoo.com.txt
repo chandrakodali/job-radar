@@ -1,13 +1,13 @@
 Want to have an impact while having fun ?
 Your next adventure starts below!
 Countries
-All Countries 199
+All Countries 198
 India 15
 Kenya 12
 United Arab Emirates 12
 Italy 6
 Australia 4
-Belgium 47
+Belgium 46
 Spain 10
 Philippines 8
 Hong Kong 15
@@ -30,14 +30,14 @@ Direct Sales 4
 Finance 1
 Partnership Recruitment 4
 Direct Customer Success 3
-Indirect Sales 1
 Business Support 2
+Indirect Sales 1
 Marketing 1
 Business Services 1
 Job position
 Filters
 All Countries
-199
+198
 India
 Kenya
 United Arab Emirates
@@ -64,8 +64,8 @@ Direct Sales
 Finance
 Partnership Recruitment
 Direct Customer Success
-Indirect Sales
 Business Support
+Indirect Sales
 Marketing
 Business Services
 Junior R&D Software Engineer
@@ -95,15 +95,15 @@ Administration / Finance
 Partner Account Executive, Dutch
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
-Customer Care Associate (Direct)
+Customer Care Associate, French (Direct)
 Sales / Direct Customer Success
 Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
-Customer Care Associate, French (Direct)
-Customer Care Associate (Indirect)
 Partner Account Executive, French
-Channel Account Manager
-Sales / Indirect Sales
-Collaborate with Odoo partners to sell and implement our software, pursue leads, and close deals. You'll become a multi-industry business management expert!
+Customer Care Associate (Direct)
+Customer Care Associate (Indirect)
+Technical Support Specialist
+Services / Business Support
+Join our Technical Support Team! Empower customers to use all the features and functions of Odoo, become an apps expert (no programming skills needed), create solutions, and gather valuable feedback.
 Job Events
 Discover and discuss the open positions at Odoo.
 Next events

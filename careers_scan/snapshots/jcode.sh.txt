@@ -233,7 +233,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-16 · today
+2026-12-17 · today
 Changes since v1.9.0
 Automatically listed from commit messages.
 docs update downloads badge
@@ -252,27 +252,56 @@ commit Reuse compatible live stdio MCP helpers across Unix daemons
 commit Recover private lifetime on the first exec from a legacy Jcode runtime
 commit Preserve private ownership when concurrent legacy reloads race the global marker
 commit Keep disconnected and fallback hosted turns out of rolling handoff
+commit Share live TUI registration and window ancestry across desktop features
+commit Carry user-turn elapsed time across auto-pokes and show the timing split in the TUI
+commit Request read-only hosted grants for mobile relays and queued cloud turns
+commit Report tiled niri positions for live local sessions without claiming phone commands
+commit Shorten the turn footer to total time and poke count
+commit Keep elapsed time visible on narrow TUI status and footer rows
+commit Authenticate short-lived tenant grants for isolated mobile execution and retain active turns
+commit Persist fresh mobile execution sessions before handing out their IDs
+commit Keep Persistent deadlines anchored to prompts across tool and swarm updates
+commit Report unconfirmed background tasks on inspection without aborting the hosted turn
+commit Report the successful hosted serving account during inference, before turn completion
+commit Relay confirmed hosted account changes to attached clients during streaming
+commit Align Persistent budgets with compaction fallbacks and swarm channel updates
+commit Show the serving credential in serverless overscroll and flag metered API switches
+commit Restore the active hosted credential when attaching to a busy session
+commit Reuse parsed multi-megabyte pinned plans across frame passes and release on idle
+commit Share raw tool failure status across row rendering and copy targeting
+commit Skip todo failure scans for unrelated transcript tools
+commit Skip ANSI copies and redundant wrapper scans for plain tool results
+commit Paint attached history before remote deep idle and wake on dirty frame deadlines
+commit Reuse one staged layout and project only visible pinned todo rows per frame
+commit Skip hidden tool summaries and build styled timing metadata once
+commit Count hidden staged lanes without formatting their off-screen titles
+commit Hydrate remote metadata after first paint and restore bounded history recovery
+commit Bound mobile todo and request payloads before upload
+commit Reuse validated journal appends instead of reopening large mobile snapshots
+commit Report canonical wire prefix changes and per-request socket status on KV cache misses
+commit Keep provider-only gateway restores unpinned
+commit Let fresh mobile saves bypass a stalled session and resume verified chunks
 v1.9.0
-2026-12-15 · 1d ago
+2026-12-15 · 2d ago
 Video attachments, spoken replies and live worker progress
 Release highlights.
 highlight Drop a video into the terminal or use jcode run --video to ask about a recording on supported models, with silent frame previews for ChatGPT and Codex sign-ins
 highlight Turn on spoken replies in the current conversation with /jarvis, check readiness with /jarvis status and stop playback with /jarvis off
 highlight After a network interruption, hosted sessions reconnect to the original turn and worker instead of sending your prompt or running tools again
 v1.8.0
-2026-12-14 · 2d ago
+2026-12-14 · 3d ago
 Persistent follow-ups and longer serverless sessions
 highlight Use /poke during an active daemon turn to enable automatic follow-ups without interrupting the agent
 highlight Terminal forks keep your pinned todos, plan and goals without linking back to running tasks in the original session
 highlight Long serverless sessions now shrink conversation history as they approach the context limit or recover from overflow, without rerunning completed tools
 v1.7.0
-2026-12-12 · 4d ago
+2026-12-12 · 5d ago
 Persistent reasoning, timed loops, and smoother serverless turns
 highlight Use /effort persistent for GPT-6.3 Astra reasoning, with a visible fallback to Max if the gateway rejects Persistent
 highlight Run timed follow-ups with /loop 0.5 for 30 minutes, check /loop status or use /loop stop while the TUI stays open
 highlight Serverless sessions can use your connected computer’s model provider when the hosted service lacks credentials
 v1.6.1
-2026-12-11 · 5d ago
+2026-12-11 · 6d ago
 Steadier serverless sessions and ACP fixes
 highlight Messages you send mid-turn in a serverless session reach the agent right away instead of waiting for the turn to end
 highlight jcode falls back to the local runtime when the serverless gateway is unreachable

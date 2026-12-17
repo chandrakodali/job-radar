@@ -10,6 +10,9 @@ Contact
 Questions? Email us at
 info@dmodel.ai
 Blog
+LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery
+Cao, Jain, and Sanchez-Stern, December 2026
+We gave frontier coding agents a model's weights and asked for its smallest accurate circuit. The best agents converge on a shared algorithm, LoopMask, that finds sparser circuits than Edge Pruning and EAP-IG.
 Discovering Concept-Editing Algorithms With LLM Agents
 Scherlis and Bishka, et al., July 2026
 We tasked LLM agents with inventing concept-erasure algorithms. They discovered six algorithm families across 50 concepts, all of which out-perform LEACE on a non-linear probe.

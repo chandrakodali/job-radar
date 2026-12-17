@@ -6,71 +6,77 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Lessons From Nearly 20 Years in Tech
-Jamie Duncan
-Dec 16
-# career
-# leadership
-# techculture
-# reflection
-Add Comment
-5 min read
-Your Skills Section Is in the Resume. The Parser Still Cannot Find It.
-Jordan Vance
-# resume
-# jobsearch
-# programming
-13 min read
-I read 337 universities' NIRF 2025 data sheets. Here is what their graduates earn.
-Vidya Life
-# datascience
-# opendata
-# india
-2 min read
-The Long Hike: A Self Reflection
-Keelan Vella
-9 min read
-The Vibe Shift: An Unrecognisable Industry
+Fast, good, cheap: can we finally pick all three?
+Christian Buckner
+Dec 17
 # ai
-# softwareengineering
-Is small-business web work still worth learning when clients can build with AI? Two sides and where we lean
-Wbcom Designs 💡
-# discuss
-# webdev
-# freelancing
-4 min read
-Setting OKRs: Lessons from 15 Years as a Product Leader
-Salem Evbogbai
-# productmanagement
+# startup
 # productivity
-From IC PM to Product Leader: Navigating the Challenges of Leading Your First Team
-3 min read
-Take-Home Task: Normalize Editor State Without Inferring Access
-Camila Martinez
-# interview
-# opensource
-What to say when a client asks for your rate before you've scoped the work
-Zitou Studio
-# freelance
-Will we still have frontend devs in a year?
-Ilya Rovda
-# frontend
+# career
+Add Comment
+15 min read
+AI writes the code now. here's what still makes someone senior (from an SRE who runs agents all day)
+Fajar Hidayat
+# devops
+5 min read
+Two numbers your AI stack and your job search are both missing
+enekfl0820
 6 min read
-January is when your paycheck model breaks: three 2027 rule changes, dated
+AI Coding Tools Cut Junior Hiring 40% — What Developers Must Do Now
+Mamta rana
+# hiring
+# software
+2 min read
+It's Okay to Slow Down | Coffee with Debbie #4
+Debbie O'Brien
+Dec 16
+# devrel
+# motivation
+# podcast
+3 reactions
+11 min read
+India's Dholera Chip Fab Explained — What Students Should Learn Now
+Skills 101
+# beginners
+# programming
+# interview
+Your hiring manager is the bottleneck, and nobody measures it
+Osama Qotb
+# management
+3 min read
+The 2,080-Hour Myth: What My Freelance Rate Was Actually Paying Me
+lsharper66
+# freelance
+# finance
+1 comment
+How to Check Your Resume Keywords Against a Job Post (Free, in Your Browser)
+Sujal Khatri
+# tools
+I Modelled a £75,000 London Salary as Data — Real Pay Is Doing None of the Work
 Nick Rio
 # data
-# fintech
-How to Read Documentation as a Beginner: Stop Drowning, Start Finding
-Arhan Khan
-# beginners
-All six certification bodies publish an appeal. None of them covers a failed exam
+The centre is 40 minutes late. Only one of six bodies tells you what you are owed
 Exametics
 # certification
 # comptia
 # security
-15 min read
-One body says 16. One says 13 - unless you are in India. Four publish no exam age at all
-12 min read
+9 min read
+You changed your name. Six certification bodies, six different deadlines to tell them
+10 min read
+One job posting, seventeen rulebooks: US pay transparency in December 2026
+jwrkh0943-ctrl
+# compliance
+4 min read
+Workday Autofill Messed Up Your Resume? Fix It First
+Muhammad Ali Mughal
+# jobsearch
+# resume
+7 min read
+What you earn by leaving things on: 10 platforms that pay for bandwidth, storage, and GPU time in Korea (Dec 2026)
+JK Jung
+# passiveincome
+# sidehustle
+# webdev
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -86,17 +92,17 @@ Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
-People Are Vibe-Coding Clones of Every Paid App. What Actually Survives?
 The 2026 Software Engineer Job Market in 6 Numbers
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
-Salesforce SMTS Interview Experience (Offer Accepted)
+A Simple Guide to Passing the Claude Certified Developer Exam
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+Salesforce SMTS Interview Experience (Offer Accepted)
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
 Company career page scraper: every open job from any company, by name or domain
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+The mental toll of working in tech
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

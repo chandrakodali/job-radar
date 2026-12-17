@@ -50,6 +50,9 @@ Customer Support Department
 Senior Escalations Manager
 Escalation Manager
 Bengaluru, Karnataka, India, APAC
+Developer Experience Department
+Developer Experience Program Manager
+Remote, Any, United States, AMER
 Engineering Department
 Staff Site Reliability Engineer
 Principal Software Engineer, Data Lakes
@@ -103,6 +106,7 @@ Senior Commercial Counsel
 USA - Philadelphia (dbt)
 Marketing Department
 Marketing Strategy Insights Lead
+Lifecycle Marketing Manager
 Enterprise Demand Generation Lead, North America
 Staff Web Designer ( Hybrid)
 Staff Web Designer (Hybrid)
@@ -114,7 +118,6 @@ Senior Product Design Manager
 Senior Product Manager, Orchestration
 Senior Product Manager, Adapters
 Staff Product Manager, Databases
-Remote, Any, United States, AMER
 Staff Technical Writer
 Senior Product Designer
 Staff Product Operations Manager
@@ -169,8 +172,8 @@ Sydney, New South Wales, Australia, APAC
 Sales Development Representative, Spanish Speaker
 Manager, Business Development (Commercial)
 Strategy & Operations Department
-Revenue Operations Manager
 Global Head of Deal Strategy and Operations
+Revenue Operations Manager
 Deal Strategist
 Systems Engineering Department
 Senior Staff Systems Engineer, Data & Integrations
