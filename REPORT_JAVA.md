@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**75 jobs**, newest first. Updated Wed Dec 16, 5:47 PM CST from 16,194 company job boards and other sources.
+**75 jobs**, newest first. Updated Wed Dec 16, 6:08 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 87 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,204 matching jobs that job sites and feeds listed this week, 3,806 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15)
 
@@ -113,12 +115,15 @@ Jump to: [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (17)](#tuesday-dec-15-17
 | 3:16 AM | [Software Engineer BackEnd Springboot Sr](https://softtek.eightfold.ai/careers/job/893399180352) | Softtek | Madrid, MD, ES (onsite) | 60 | senior title, years not stated |
 | 2:56 AM | [Software Engineer BackEnd Springboot Pr](https://softtek.eightfold.ai/careers/job/893399181604) | Softtek | Madrid, MD, ES (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (80)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:07 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017498786-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 6:00 PM | [Sr. Java/Python Full Stack Developer- Bilingual Korean/ English](https://jobs.smartrecruiters.com/WJCompany/744000167537929-sr-java-python-full-stack-developer-bilingual-korean-english) | Woongjin | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
+| 5:47 PM | [Senior Full Stack Software Engineer](https://jobs.ashbyhq.com/union-tech/2aad34d8-1219-44eb-8ad4-f0a499a4f82e) | Union Tech | Dallas, TX +1 more (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 5:20 PM | [Sr Software Engineer - FullStack  Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304082) | Uber | San Francisco, CA, United States; Sunny… | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 1:35 PM | [Software Engineer, Developer Experience](https://job-boards.greenhouse.io/nextinsurance66/jobs/8219677003) | Nextinsurance66 | Boston, MA | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 1:20 PM | [Senior Full Stack Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75194) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 35 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
@@ -138,7 +143,6 @@ Jump to: [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (17)](#tuesday-dec-15-17
 | 9:18 PM | [Senior Cloud Application Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1659a4ca-7fe0-420f-b762-cde87860dd3b&ccId=19000101_000001&jobId=9201479878455_132&lang=en_US) | 1659A4Ca 7Fe0 420F B762 Cde87… | Washington D.C, DC | 30 | rules: 7+ yrs exp; senior title; requires Java; needs: DoD clearance |
 | 7:58 PM | [Full Stack Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736708006?gh_jid=4736708006) | Accenture | Chantilly, VA; Herndon, VA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
 | 5:14 PM | [Senior Software Engineer, Matchmaking](https://careers.roblox.com/jobs/8443488?gh_jid=8443488) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 4:11 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017470206-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:32 PM | [Senior Software Engineer – Workload Secrets Vault](https://jobs.ashbyhq.com/delinea/0b3e5e7f-bc77-40fe-8e41-5dede685096e) | Delinea | U.S. Remote (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Software Engineer (req-333)](https://apply.workable.com/cathexis/j/848844F04C/) | Cathexis | Tysons, Virginia, United States | 45 | rules: 4+ yrs exp; requires Java; needs: SECRET clearance |
 | 10:58 AM | [Hiring - Senior Full Stack Java Developer / Kiro / Agentic AI Expert](https://jobs.workable.com/view/h3PhR7n85mwMZJujE4AK26/hybrid-hiring---senior-full-stack-java-developer-%7C-kiro-%2F-agentic-ai-expert-in-dallas-at-stradit) | StradIT | Dallas, Texas +1 more (hybrid) | 50 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
