@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**311 jobs**, newest first. Updated Thu Dec 17, 12:48 AM CST from 16,194 company job boards and other sources.
+**311 jobs**, newest first. Updated Thu Dec 17, 12:49 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 260 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,517 matching jobs that job sites and feeds listed this week, 1,601 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (43)](#thursday-dec-10-43)
 
@@ -377,6 +379,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 3:09 AM | [FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740405) | QBE Global LLC | Washington D.C., DC, United States | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 | 1:49 AM | [IT Operations Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&ccId=19000101_000001&jobId=9201540231158_101&lang=en_US) | Cbabd1Ae 568B 4F70 933B 3F462… | East Syracuse, NY | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 1:14 AM | [TIER I HELP DESK](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83f09532-d0a1-4ef8-8b8d-020d43de957b&ccId=19000101_000001&jobId=9202045954868_133&lang=en_US) | 83F09532 D0A1 4Ef8 8B8D 020D4… | Oceanside, CA | 75 | rules: 1+ yrs exp; needs: Security Clearance |
+| 12:34 AM | [Cyber Security Engineer](https://jobs.lever.co/jobgether/339e83dc-df6b-4294-9488-f6ee15ff11bf) | Jobgether | US (remote) | 42 | rules: 13+ yrs exp; needs: security clearance |
 | 12:30 AM | [Platform Analyst (VA ESOM)](https://jobs.lever.co/jobgether/67405009-8df1-4ea9-a05b-4fcb5b848b3a) | Jobgether | US (remote) | 42 | rules: 13+ yrs exp; needs: security clearance |
 | 12:26 AM | [Proposal and Database Operations Analyst](https://jobs.lever.co/jobgether/b2ee8685-3819-4d41-b9b3-c4c55755888b) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
 | 12:21 AM | [Manual/Automation Tester](https://jobs.lever.co/jobgether/a322603c-5ffa-42eb-afcb-759f6af785b9) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -630,7 +633,6 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 5:00 AM | [Help Desk Technician](https://jobs.dayforcehcm.com/en-US/ppcw/CANDIDATEPORTAL/jobs/1708) | Ppcw | Eugene, OR, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:00 AM | [GIS Analyst](https://jobs.dayforcehcm.com/en-US/kennedyjc/CANDIDATEPORTAL/jobs/12504) | Kennedyjc | Fort Worth, TX, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:45 AM | [Expert Mainframe Systems Programmer – VSE](https://jobs.lever.co/jobgether/e2b76541-b545-48c2-927d-de2e12491d2a) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
-| 2:04 AM | [Cyber Security Engineer](https://jobs.lever.co/jobgether/9d9a9c8d-6aae-4f60-9c41-f1e577a4a324) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:03 AM | [Network System Administrator](https://jobs.lever.co/jobgether/dc28bc9e-1e88-483e-b85e-17962f84f066) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: security clearance |
 | 2:00 AM | [Data Platform Engineer](https://jobs.dayforcehcm.com/en-US/kestra/kestracareersite/jobs/9480) | Kestra | Austin, TX, US | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:00 AM | [QA Documentation Specialist WA Plant](https://jobs.dayforcehcm.com/en-US/pipingrock/CANDIDATEPORTAL/jobs/11253) | Pipingrock | Vancouver, WA, US | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
