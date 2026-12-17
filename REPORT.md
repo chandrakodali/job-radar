@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**202 jobs**, newest first. Updated Thu Dec 17, 9:07 AM CST from 16,149 company job boards and other sources.
+**200 jobs**, newest first. Updated Thu Dec 17, 9:25 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-103 repeat listings (same company and title in another place or on another source) are merged into one row.
+102 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,534 matching jobs that job sites and feeds listed this week, 2,282 (64%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 17 (20)](#thursday-dec-17-20) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (23)](#thursday-dec-10-23)
+Jump to: [Thu 17 (20)](#thursday-dec-17-20) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (21)](#thursday-dec-10-21)
 
 ## Thursday, Dec 17 (20)
 
@@ -224,7 +222,7 @@ Jump to: [Thu 17 (20)](#thursday-dec-17-20) · [Wed 16 (36)](#wednesday-dec-16-3
 | 1:00 AM | [Technology Infrastructure Security and Compliance Specialist I](https://jobs.dayforcehcm.com/en-US/centauri/CANDIDATEPORTAL/jobs/8701) | Centauri |  (remote) | 77 | entry-level title; 2+ yrs exp; location unclear |
 | 1:00 AM | [Software Engineer II, Build Engineer](https://jobs.dayforcehcm.com/en-US/aui/CANDIDATEPORTAL/jobs/2483) | Aui | CHARLOTTESVILLE, VA, US; Socorro, NM, U… | 50 | 1+ yrs exp; no future H-1B sponsorship |
 
-## Thursday, Dec 10 (23)
+## Thursday, Dec 10 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -249,8 +247,6 @@ Jump to: [Thu 17 (20)](#thursday-dec-17-20) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Platform and DevOps Engineer](https://haasf1team.bamboohr.com/careers/954) | Haasf1Team | Banbury, Oxfordshire | 55 | 3+ yrs exp; location unclear |
 | date only | [Reliability Engineer](https://qrcgroup.zohorecruit.com/jobs/Careers/593241000015692184/Reliability-Engineer) | Qrcgroup | Carolina, Puerto Rico | 45 | location unclear |
 | date only | [Senior Site Reliability Engineer](https://apply.workable.com/runware/j/17F08F1D0D/) | Runware | United States (remote) | 52 | senior title, years not stated |
-| 9:23 AM | [Senior DevSecOps Engineer](https://hczw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17696) | CSC | United States (hybrid) | 53 | 4+ yrs exp; senior title |
-| 9:08 AM | [Data Center Infrastructure Operations](https://jobs.ashbyhq.com/designworkstalent/bd79ec40-8107-4a0d-bd12-0d0986dd15d2) | Designworkstalent | Bellevue (hybrid) | 75 | 2+ yrs exp; staffing/consulting firm: verify it's real |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (337)
 
