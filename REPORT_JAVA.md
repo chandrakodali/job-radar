@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Thu Dec 17, 3:03 PM CST from 16,149 company job boards and other sources.
+**69 jobs**, newest first. Updated Thu Dec 17, 3:32 PM CST from 16,194 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 97 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 6,625 matching jobs that job sites and feeds listed this week, 4,004 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (4)](#thursday-dec-10-4)
 
@@ -114,7 +112,7 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 5:10 PM | [Application Software Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) | Oracle | United States | 55 | entry-level title; requires Java |
 | 4:11 PM | [Software Engineer II, Foundry Agents - CoreAI](https://microsoft.eightfold.ai/careers/job/1970393556863227) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 60 | 2+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (75)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
 
 <details><summary>Show</summary>
 
@@ -188,11 +186,9 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 12:00 AM | [Integration Engineer Sr](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105719) | Mydayforce | US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Software Developer](https://careers-peopletec.icims.com/jobs/5359/software-developer/job) | PeopleTec | Huntsville, AL, United States | 55 | rules: E-Verify; requires Java; needs: Top Secret clearance |
 | 11:00 PM | [Software Engineer](https://careers-peopletec.icims.com/jobs/5360/software-engineer/job) | PeopleTec | Huntsville, AL, United States | 35 | rules: 8+ yrs exp; E-Verify; requires Java; needs: Top Secret clearan… |
-| 8:15 PM | [PIDS Software Programmer (Java/Oracle)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad333ea2-8bdb-4f34-a4b4-928a2644de1c&ccId=19000101_000001&jobId=9207648008992_34&lang=en_US) | Ad333Ea2 8Bdb 4F34 A4B4 928A2… | San Antonio, TX | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 4:15 PM | [Software Engineer - RMS](https://mark43.com/list-job/8474593?gh_jid=8474593) | Mark43 | Remote (remote) | 17 | rules: 6+ yrs exp; location unclear; no future H-1B sponsorship; requ… |
 | 4:10 PM | [Senior Software Engineer Full Stack - Java (Modernization)](https://jobs.ashbyhq.com/ad-hoc/6960bd7d-5555-4340-818b-4286beff21fa) | Ad Hoc | Remote (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 3:29 PM | [Senior Software Engineer - Trust Platform](https://ripple.com/careers/all-jobs/job/8474326?gh_jid=8474326) | Ripple | San Francisco, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 2:43 PM | [Sr. Full Stack Engineer](https://boards.greenhouse.io/capitaltg/jobs/5323552007?gh_jid=5323552007) | Capitaltg | Remote (US) (remote) | 27 | rules: 7+ yrs exp; senior title; requires Java; needs: Public Trust c… |
 | date only | [Senior Java Software Engineer](https://citi.eightfold.ai/careers/job/859039429877) | Citi | Mississauga, ON, CA (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:02 AM | [Senior Software Engineer (Mexico)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Remote, US (Anywhere in the World) (remote) | 15 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 
