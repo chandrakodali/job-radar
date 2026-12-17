@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Thu Dec 17, 6:18 AM CST from 16,194 company job boards and other sources.
+**74 jobs**, newest first. Updated Thu Dec 17, 7:00 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 6,546 matching jobs that job sites and feeds listed this week, 3,968 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (13)](#thursday-dec-10-13)
 
@@ -112,7 +114,7 @@ Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17
 | date only | [Software Engineer Full Stack / Backend I (Full Time) - United States](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023935EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 55 | 2+ yrs exp; requires Java |
 | 8:41 AM | [Software Development Engineer III - C# and Azure](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261376) | GM financial | Arlington, TX, United States (hybrid) | 50 | 4+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (81)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
 
 <details><summary>Show</summary>
 
@@ -196,8 +198,6 @@ Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17
 | date only | [Senior Java Software Engineer](https://citi.eightfold.ai/careers/job/859039429877) | Citi | Mississauga, ON, CA (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 9:08 AM | [Senior Software Engineer, Core Trade](https://jobs.ashbyhq.com/drivewealth/f694dca7-390b-4ba5-8af1-1ae9654783e4) | DriveWealth | Chicago, IL (hybrid) | 30 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; requires… |
 | 8:32 AM | [Senior Backend Engineer (Remote)](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4546085009) | Fanatics | Dallas, TX, United States; Los Angeles,… | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
-| 6:22 AM | [Senior Software Engineer (Platform Engineering)](https://jobs.lever.co/jobgether/6a22861a-3aae-43e2-928a-b66846d4a211) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; requires Java; asks for 10+ years o… |
-| 5:49 AM | [Senior Software Back End Engineer](https://jobs.lever.co/jobgether/c6431465-5b4c-4948-82d5-b8940aa0fea9) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; needs: Must be a U.S.… |
 | 12:02 AM | [Senior Software Engineer (Mexico)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Remote, US (Anywhere in the World) (remote) | 15 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 
 </details>
