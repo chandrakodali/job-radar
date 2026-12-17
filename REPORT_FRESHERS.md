@@ -1,19 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**312 jobs**, newest first. Updated Thu Dec 17, 3:17 AM CST from 16,194 company job boards and other sources.
+**313 jobs**, newest first. Updated Thu Dec 17, 3:56 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 261 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (43)](#thursday-dec-10-43)
+Coverage check: of 3,529 matching jobs that job sites and feeds listed this week, 1,604 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (2)
+Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (69)](#wednesday-dec-16-69) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (42)](#thursday-dec-10-42)
+
+## Thursday, Dec 17 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/7376E62246/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Data Center Logistics Specialist, Logistics](https://www.amazon.jobs/en/jobs/10631696/data-center-logistics-specialist-logistics) | Amazon Data Services, Inc. | Ridgeland, Mississippi, USA | 70 | 1+ yrs exp; no future H-1B sponsorship |
+| 3:24 AM | [Seasonal Fulfillment and Receiving Support Associate, Coronado Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831932) | Macy's | Albuquerque, NM, United States | 75 | entry-level title |
+| 3:24 AM | [Vendor Stock Support Associate, South Beach - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831919) | Macy's | Miami Beach, FL, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Wednesday, Dec 16 (69)
 
@@ -312,7 +316,7 @@ Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 | 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
 
-## Thursday, Dec 10 (43)
+## Thursday, Dec 10 (42)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -358,9 +362,8 @@ Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 8:00 AM | [Test Technician - Entry level](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16483) | Intertek | Plymouth, MI, United States | 68 | entry-level title |
 | 7:27 AM | [Associate Email Developer](https://jobs.workable.com/view/md5BCVRfkwwGFpXFN1hihn/hybrid-associate-email-developer-in-indianapolis-at-stitch-consulting-services%2C-inc.) | Stitch Consulting Services, I… | Indianapolis, Indiana (hybrid) | 70 | entry-level title; no future H-1B sponsorship; staffing/consulting fi… |
 | 6:22 AM | [Mobile Technician](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166435699-mobile-technician) | City of Philadelphia | Philadelphia, PA, United States | 75 | 1+ yrs exp |
-| 3:37 AM | [Seasonal Fulfillment and Receiving Support Associate, Chandler Fashio…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830721) | Macy's | Chandler, AZ, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1515)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1516)
 
 <details><summary>Show</summary>
 
@@ -376,6 +379,10 @@ Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69)
 | date only | [Test Technician](https://foxconnassemblyllc.applytojob.com/apply/fpPlcjCdXR/Test-Technician) | Foxconn Industrial Internet | Sunnyvale, CA | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | date only | [Assoc Security Technical Analyst](https://careers.consumersenergy.com/job/JACKSON-Assoc-Security-Technical-Analyst-MI/1459442500/) | CMS Energy | JACKSON, MI, United States | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
 | date only | [Intralogistics Automation Engineer](https://jobs.lear.com/job/Southfield-Intralogistics-Automation-Engineer-MI-48033/1467095933/) | Lear | Southfield, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 3:56 AM (seen) | [Software Engineer – EO Team](https://app.careerpuck.com/job-board/truefoundry/job/FlyQ-unL) | Truefoundry | San Francisco, CA (Hybrid) (hybrid) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 3:46 AM | [Software Engineer](https://jobs.ashbyhq.com/foundationhealthcareers/56e64ab7-620a-498a-a932-9e3907688ab2) | Foundation Health | Orlando, FL (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 3:42 AM | [Cash Application Specialist](https://jobs.lever.co/jobgether/f78d2744-cf6e-4f68-a423-829a28ab1b6f) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 3:30 AM | [Enterprise Data Analyst](https://jobs.lever.co/jobgether/9bb4e985-3a45-430a-8bde-19b79d6bcd6a) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:09 AM | [FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740405) | QBE Global LLC | Washington D.C., DC, United States | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 | 3:03 AM | [Planning Data Specialist](https://jobs.lever.co/jobgether/3554e386-8452-4bae-85e0-383fba1b221a) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 2:57 AM | [Manual Tester](https://jobs.lever.co/jobgether/fd6c72ff-be44-440c-ac64-560f5dbc18aa) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; needs: Public Trust clearance |
@@ -762,9 +769,5 @@ Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 2:03 PM | [Flight Test Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917492525) | Mtsi Va | Eglin AFB, FL, US (onsite) | 80 | rules: 2+ yrs exp; needs: Secret Clearance |
 | 2:02 PM | [CAD Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&ccId=19000101_000001&jobId=9201327721987_7&lang=en_US) | 83Dc9318 3388 4A8D A7F8 86616… | Rockville, MD | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:00 PM | [Data Scientist (6416)](https://job-boards.greenhouse.io/itd/jobs/4554965009) | Itd | Bellevue, WA | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
-| 1:58 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205273383727_105&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… | Merritt Island, FL | 80 | rules: 2+ yrs exp; E-Verify; needs: ITAR |
-| 1:57 PM | [Automation Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736062) | B0291521 07E0 416D A243 75569… | USA | 80 | rules: 2+ yrs exp; E-Verify; needs: Security Clearance |
-| 1:56 PM (seen) | [Community Support Specialist - Adult](https://compasshealthnetwork.pinpointhq.com/en/postings/3c9dec67-2c1b-4977-8c82-b450d664b1fa) | Compasshealthnetwork | Troy +5 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 1:56 PM (seen) | [Network Plant Engineer SME – Inside and Outside Plant](https://jobs.jobvite.com/actionet/job/o4SdBfwu) | ActioNet |  | 30 | rules: 12+ yrs exp; needs: Secret clearance |
 
 </details>
