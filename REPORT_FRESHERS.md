@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**311 jobs**, newest first. Updated Thu Dec 17, 1:11 AM CST from 16,194 company job boards and other sources.
+**312 jobs**, newest first. Updated Thu Dec 17, 1:57 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-260 repeat listings (same company and title in another place or on another source) are merged into one row.
+261 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (43)](#thursday-dec-10-43)
+Coverage check: of 3,517 matching jobs that job sites and feeds listed this week, 1,601 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (1)
+Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (69)](#wednesday-dec-16-69) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (43)](#thursday-dec-10-43)
+
+## Thursday, Dec 17 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/7376E62246/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
+| date only | [Data Center Logistics Specialist, Logistics](https://www.amazon.jobs/en/jobs/10631696/data-center-logistics-specialist-logistics) | Amazon Data Services, Inc. | Ridgeland, Mississippi, USA | 70 | 1+ yrs exp; no future H-1B sponsorship |
 
 ## Wednesday, Dec 16 (69)
 
@@ -374,6 +377,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69)
 | date only | [Electronics / Principle Electronics – Data Center Engineer](https://ngc.eightfold.ai/careers/job/1340075649959) | Ngc | San Diego, CA, US (onsite) | 50 | rules: 6+ yrs exp; needs: Secret Clearance |
 | date only | [Test Technician](https://foxconnassemblyllc.applytojob.com/apply/fpPlcjCdXR/Test-Technician) | Foxconn Industrial Internet | Sunnyvale, CA | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | date only | [Assoc Security Technical Analyst](https://careers.consumersenergy.com/job/JACKSON-Assoc-Security-Technical-Analyst-MI/1459442500/) | CMS Energy | JACKSON, MI, United States | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
+| date only | [Intralogistics Automation Engineer](https://jobs.lear.com/job/Southfield-Intralogistics-Automation-Engineer-MI-48033/1467095933/) | Lear | Southfield, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:09 AM | [FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740405) | QBE Global LLC | Washington D.C., DC, United States | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 | 1:49 AM | [IT Operations Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&ccId=19000101_000001&jobId=9201540231158_101&lang=en_US) | Cbabd1Ae 568B 4F70 933B 3F462… | East Syracuse, NY | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 1:14 AM | [TIER I HELP DESK](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83f09532-d0a1-4ef8-8b8d-020d43de957b&ccId=19000101_000001&jobId=9202045954868_133&lang=en_US) | 83F09532 D0A1 4Ef8 8B8D 020D4… | Oceanside, CA | 75 | rules: 1+ yrs exp; needs: Security Clearance |
@@ -509,7 +513,6 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 11:17 AM | [Compliance and Operations Risk Test Specialist - Corporate Sector - A…](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802589) | JP Morgan Chase | San Antonio, TX, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 11:10 AM | [QA Engineer](https://jobs.ashbyhq.com/Clera/748dda47-d22e-4e2e-957e-b26a5741f962) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:01 AM | [EPIC AMBULATORY SOLUTIONS ANALYST- MAINTENANCE](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4724664) | Cab4161A B9De 40E7 85E8 27920… | USA (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
-| date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032968EXTERNALENGLOBAL) | Cisco | Seattle, Washington, United States of A… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10629395/data-center-technician) | Amazon Data Services, Inc. | Glendale, Arizona, USA +2 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10629398/data-center-technician-night-role) | Amazon Data Services, Inc. | Litchfield Park, Arizona, USA +3 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | date only | [Systems Engineer](https://ngc.eightfold.ai/careers/job/1340075952724) | Ngc | Los Angeles, CA, US +1 more (onsite) | 80 | rules: 2+ yrs exp; needs: Secret clearance |
@@ -529,6 +532,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69)
 | date only | [Business Analyst I (Full Time) United States](https://careers.cisco.com/global/en/job/CISCISGLOBAL2025739EXTERNALENGLOBAL) | Cisco | Atlanta, Georgia, United States of Amer… | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Remote Business Analyst, Excel and Forecasting (US)](https://apply.workable.com/weekday-1/j/CAA9C78B76/) | Weekday AI | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Business Analyst, In Force Life](https://jobs.lincolnfinancial.com/job/Greensboro-Business-Analyst%2C-In-Force-Life-NC-27395/1459121800/) | Lincoln Financial | Greensboro, NC, United States | 65 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
+| date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032968EXTERNALENGLOBAL) | Cisco | Seattle, Washington, United States of A… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Data Engineer, Central InfraOps Analytics Team](https://www.amazon.jobs/en/jobs/10630858/data-engineer-central-infraops-analytics-team) | Amazon Data Services, Inc. | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Embedded Software Dev Engineer, AWS Hardware Engineering Services](https://www.amazon.jobs/en/jobs/10630846/embedded-software-dev-engineer-aws-hardware-engineering-services) | Amazon Data Services, Inc. | Austin, Texas, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/9D68144750/) | Thrive 7 | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -764,6 +768,5 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 1:56 PM (seen) | [Systems Engineer Avionics Display Applications](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16881753-Systems-Engineer--Avionics-Display-Applications/) | Realtime |  | 25 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 1:56 PM (seen) | [Systems Engineer Automatic Flight Controls](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16881752-Systems-Engineer--Automatic-Flight-Controls/) | Realtime |  | 55 | rules: 2+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 1:56 PM (seen) | [Systems Engineer Aircraft State](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16881750-Systems-Engineer--Aircraft-State/) | Realtime |  | 25 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
-| 1:56 PM (seen) | [Systems Engineer Aircraft Recorders](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16881748-Systems-Engineer--Aircraft-Recorders/) | Realtime |  | 25 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 
 </details>
