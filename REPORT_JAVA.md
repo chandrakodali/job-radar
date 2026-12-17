@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Thu Dec 17, 10:54 AM CST from 16,194 company job boards and other sources.
+**71 jobs**, newest first. Updated Thu Dec 17, 11:32 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-106 repeat listings (same company and title in another place or on another source) are merged into one row.
+104 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (12)](#thursday-dec-10-12)
+Coverage check: of 6,625 matching jobs that job sites and feeds listed this week, 4,004 (60%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (6)](#thursday-dec-10-6)
 
 ## Thursday, Dec 17 (4)
 
@@ -103,7 +105,7 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 7:58 AM | [Software Engineer (Developer Relations, SI Integrations)](https://job-boards.greenhouse.io/bandwidth/jobs/8448193) | Bandwidth | Raleigh, NC | 60 | 2+ yrs exp; requires Java |
 | 1:36 AM | [Software Engineer II - Supply Chain](https://jobs.lever.co/jobgether/37433a5a-5e95-4a9f-b4d9-fcd8603b1808) | Jobgether | US (remote) | 37 | 3+ yrs exp; requires Java |
 
-## Thursday, Dec 10 (12)
+## Thursday, Dec 10 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -113,12 +115,6 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 4:11 PM | [Software Engineer II, Foundry Agents - CoreAI](https://microsoft.eightfold.ai/careers/job/1970393556863227) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 60 | 2+ yrs exp; requires Java |
 | 2:55 PM | [Java Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210762715) | JP Morgan Chase | Seattle, WA, United States | 60 | 3+ yrs exp; senior title |
 | 1:44 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/341608) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
-| 11:27 AM (seen) | [Senior Java Engineer ID104903](https://agileengine.zohorecruit.com/jobs/Careers/248544000267192464/Senior-Java-Engineer-ID104903) | Agileengine | SAN JOSE PINULA, Guatemala | 40 | senior title, years not stated |
-| date only | [Software Engineer (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031491EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | 3+ yrs exp; requires Java |
-| date only | [Java Developer](https://careers.capgemini.com/job/Irving%2C-TX-Java-Developer-TX-75014/1465112133/) | Capgemini | Irving, TX, United States | 65 |  |
-| date only | [Software Development Engineer II, Data Nexus](https://www.amazon.jobs/en/jobs/10625825/software-development-engineer-ii-data-nexus) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
-| date only | [Senior Backend Software Engineer, Data Platform](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031786EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | 4+ yrs exp; senior title; requires Java |
-| date only | [Software Engineer Full Stack / Backend I (Full Time) - United States](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023935EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 55 | 2+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
 
