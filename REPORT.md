@@ -1,24 +1,31 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**185 jobs**, newest first. Updated Thu Dec 17, 5:24 AM CST from 16,194 company job boards and other sources.
+**190 jobs**, newest first. Updated Thu Dec 17, 5:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-49 repeat listings (same company and title in another place or on another source) are merged into one row.
+55 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+Coverage check: of 3,503 matching jobs that job sites and feeds listed this week, 2,259 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (2)
+Jump to: [Thu 17 (6)](#thursday-dec-17-6) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+
+## Thursday, Dec 17 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:39 AM | [IT Application Development Research Assistant, Bureau of IT Applicati…](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505111-it-application-development-research-assistant-bureau-of-it-application-and-platform-engineering) | Cityofnewyork | Long Island City, NY, United States | 65 |  |
+| 5:39 AM | [System Administrator, Bureau of IT Infrastructure and Support Services](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504961-system-administrator-bureau-of-it-infrastructure-and-support-services) | Cityofnewyork | Long Island City, NY, United States | 65 |  |
+| 5:23 AM | [DevOps and Production Support Specialist for the Division of HPD Tech](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504716-devops-and-production-support-specialist-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 2+ yrs exp |
+| 5:20 AM | [Cybersecurity Engineer (Cloud Security)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504656-cybersecurity-engineer-cloud-security-) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 | 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 | 1:56 AM | [7695 - Senior Analyst MLOps](https://softtek.eightfold.ai/careers/job/893399349274) | Softtek | ES (onsite) | 55 | senior title, years not stated; location unclear |
 
-## Wednesday, Dec 16 (35)
+## Wednesday, Dec 16 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:52 PM | [Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354525) | Oracle | Nashville, TN, United States; United St… | 55 | 4+ yrs exp |
 | 7:36 PM | [Senior Cloud Applications Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8485649) | Pure Storage | Santa Clara, California | 55 | senior title, years not stated |
 | 6:20 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/triumph-arcade/d3868a9c-ddc2-420b-8a2d-d1ec02d60cf5) | Triumph | San Francisco HQ (onsite) | 70 |  |
 | 6:08 PM | [Senior Platform Engineer](https://jobs.ashbyhq.com/Jellyfish/de24f6d5-5ba3-4078-ae5e-db0202e412e4) | Jellyfish | Remote - US (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
