@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Wed Dec 16, 7:12 PM CST from 16,194 company job boards and other sources.
+**51 jobs**, newest first. Updated Wed Dec 16, 7:29 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 22 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 850 matching jobs that job sites and feeds listed this week, 512 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7) · [Wed 9 (2)](#wednesday-dec-9-2)
 
@@ -99,7 +101,7 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 10:36 PM | [DATA CENTER ENGINEER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681964) | XR Trading LLC | Chicago, IL, United States | 45 | no future H-1B sponsorship; network work in the text |
 | 8:45 PM | [Wi-Fi Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4721410) | Summit Broadband | Orlando, FL, United States | 80 | 1+ yrs exp; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
 
 <details><summary>Show</summary>
 
@@ -107,6 +109,7 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) 
 |---|---|---|---|---:|---|
 | 8:25 PM | [Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201901959662_10&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Colorado Springs, CO | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | 8:09 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739342) | CompQsoft, Inc. | KITTERY, ME, United States (remote) | 62 | rules: needs: ts   Clearance |
+| 6:53 PM | [Network Administrator III](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003750) | GCI | United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 5:10 PM | [SR. SYSTEMS ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207651338357_104&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Ventura, CA | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
 | 4:28 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/terrapowerllc/jobs/4555555009) | Terrapowerllc | Bellevue, Washington, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:12 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/mettel/jobs/4736919006) | MetTel | Holmdel, New Jersey, United States | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
