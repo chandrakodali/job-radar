@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Thu Dec 17, 2:25 AM CST from 16,194 company job boards.
+**9 jobs**, newest first. Updated Thu Dec 17, 4:03 AM CST from 16,149 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 1,741 matching jobs that job sites and feeds listed this week, 1,018 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1)
 
@@ -40,12 +42,13 @@ Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) ·
 |---|---|---|---|---:|---|
 | 12:00 PM (seen) | [OT Security Engineer 3465](https://geniusroad.catsone.com/careers/41437-General/jobs/16879596-OT-Security-Engineer-3465/) | Geniusroad |  | 45 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Intralogistics Automation Engineer](https://jobs.lear.com/job/Southfield-Intralogistics-Automation-Engineer-MI-48033/1467095933/) | Lear | Southfield, MI, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
 | 4:28 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/terrapowerllc/jobs/4555555009) | Terrapowerllc | Bellevue, Washington, United States | 30 | rules: 8+ yrs exp; senior title; OT network work in the text; asks fo… |
 | 2:45 PM | [US IT & OT Engineer](https://jobs.workable.com/view/vd5q61czEVdxNwd7jsoYj9/us-it-%26-ot-engineer-in-muscle-shoals-at-all.space) | ALL.SPACE | Muscle Shoals, Alabama (onsite) | 70 | rules: needs: security clearance |
 | date only | [US IT & OT Engineer](https://apply.workable.com/allspace/j/9C997373EF/) | Allspace | Muscle Shoals, Alabama, United States +… | 65 | rules: needs: security clearance |
