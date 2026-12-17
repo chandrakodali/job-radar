@@ -1,10 +1,10 @@
 # Auto Radar: latest matches
 
-Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Thu Dec 17, 02:31 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Thu Dec 17, 03:07 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (14)
+## Posted in the last 24 hours (15)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@ Last new match: **Thu Dec 17, 02:31 PM EST**. Score is 0–100 and uses no AI: t
 | 73 | [Staff Systems Engineer, Vehicle Controls (Autonomous Driving & Active…](https://careers.withwaymo.com/jobs?gh_jid=8487535) | Waymo | Mountain View, CA, USA | Dec 16 | ISO 26262, Functional safety, ADAS, MATLAB, Requirements engineering, CAN/CAN FD, Automot… | SOTIF (ISO 21448) | 7+ yrs; stretch: senior-level title |
 | 69 | [Embedded Software Development Engineer, Hardware Compute Group, Hardw…](https://www.amazon.jobs/en/jobs/10632440/embedded-software-development-engineer-hardware-compute-group-hardware-compute-group) | Amazon.com Services LLC | Sunnyvale, California, USA | Dec 16 | C, Embedded software, C++ | – | 3+ yrs |
 | 66 | [Vehicle Calibration Engineer - Software Integration (Autonomous Vehic…](https://jobs.paccar.com/job/Mount-Vernon-Vehicle-Calibration-Engineer-Software-Integration-%28Autonomous-Vehicle-Platform%29-WA-98273-9671/1467445933/) | PACCAR | Mount Vernon, WA, United States | Dec 16 | CAN/CAN FD, Requirements-based testing, Controls/algorithms, Software integration/build/r… | UDS/diagnostics, Calibration (XCP/INCA/CANape), Powertrain/… | 3+ yrs |
+| 65 | [ADAS Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75943) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Dec 17 | ADAS, ECU software, Embedded software, V-model | HIL testing, UDS/diagnostics, Perception/computer vision, V… |  |
 | 62 | [Senior Staff Engineer Functional Safety Test Software Development (f/…](https://infineon.eightfold.ai/careers/job/563808970806057) | Infineon | Dresden, SN, DE (onsite) | Dec 17 | Functional safety, C, Automotive software, Python | – | 5+ yrs; stretch: senior-level title; contract |
 | 60 | [Senior Software Engineer, Embedded Frameworks](https://jobs.smartrecruiters.com/Intuitive/744000167730139-senior-software-engineer-embedded-frameworks) | Intuitive Surgical | Sunnyvale, CA, United States | Dec 17 | C++, Embedded software, Python | Machine learning, Multicore/concurrency | 5+ yrs (MS path) |
 | 59 | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200700583/embedded-software-infrastructure-engineer) | Apple | United States of America | Dec 17 | Embedded software | Bootloaders |  |
@@ -23,9 +24,9 @@ Last new match: **Thu Dec 17, 02:31 PM EST**. Score is 0–100 and uses no AI: t
 | 39 | [Controls Engineer](https://ats.rippling.com/cintal/jobs/12a76ce6-9d1c-4eab-996e-2dd4b5c0d81e) | Cintal | East Peoria, IL (onsite) | Dec 16 |  | – | description not read |
 | 37 | [Engine Simulation Engineer](https://ats.rippling.com/cintal/jobs/3738054e-0a5b-4b9e-85ad-0cb3201424b7) | Cintal | Chillicothe, IL (onsite) | Dec 16 |  | – | description not read |
 
-## Found in the last 60 days, posted earlier (2146)
+## Found in the last 60 days, posted earlier (2145)
 
-Showing the 400 best of 2146; the rest are in the full history file.
+Showing the 400 best of 2145; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
