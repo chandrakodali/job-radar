@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Wed Dec 16, 9:53 PM CST from 16,194 company job boards and other sources.
+**320 jobs**, newest first. Updated Wed Dec 16, 10:27 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 262 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,411 matching jobs that job sites and feeds listed this week, 1,546 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (6)](#wednesday-dec-9-6)
 
@@ -373,7 +375,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70)
 | 11:00 PM | [Engineer 1, Software - Workforce Technology Engineering](https://us-erac.icims.com/jobs/653789/engineer-1%2c-software---workforce-technology-engineering/job) | Enterprise Holdings | St. Louis, MO, United States (remote) | 82 | entry-level title; 1+ yrs exp |
 | 10:36 PM | [DATA CENTER ENGINEER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4681964) | XR Trading LLC | Chicago, IL, United States | 70 | entry level (from the text); no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1505)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1507)
 
 <details><summary>Show</summary>
 
@@ -390,6 +392,8 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70)
 | 3:09 AM | [FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740405) | QBE Global LLC | Washington D.C., DC, United States | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 | 1:49 AM | [IT Operations Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&ccId=19000101_000001&jobId=9201540231158_101&lang=en_US) | Cbabd1Ae 568B 4F70 933B 3F462… | East Syracuse, NY | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 1:14 AM | [TIER I HELP DESK](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83f09532-d0a1-4ef8-8b8d-020d43de957b&ccId=19000101_000001&jobId=9202045954868_133&lang=en_US) | 83F09532 D0A1 4Ef8 8B8D 020D4… | Oceanside, CA | 75 | rules: 1+ yrs exp; needs: Security Clearance |
+| 10:27 PM (seen) | [Implementation Consultant](https://jobs.jobvite.com/tylertech/job/oI6ZAfw7) | Tyler Technologies | Overland Park, Kansas | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 10:00 PM | [RN - Quality Assurance](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/478247) | Evac Fa Us2 Oraclecloud Com | Spokane, WA, United States (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:33 PM | [Help Desk Support Specialists](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739791) | Eastern Shawnee Companies LLC | Fort Benning, GA, United States | 45 | rules: 7+ yrs exp; needs: security clearance |
 | 9:29 PM (seen) | [Software Developer - Networking](https://jobs.jobvite.com/nutanix/job/omubBfwm) | Nutanix |  | 55 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 9:17 PM | [Peer Support Specialist (Req 101144)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739682) | Whitney M Young Jr Health Cen… | Albany, NY, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -777,7 +781,5 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70)
 | 1:38 PM | [SIL & HWIL Design & Test Engineer](https://helsing.ai/jobs/5059527101?gh_jid=5059527101) | Helsing | Washington, DC | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 1:36 PM | [Data Engineer](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167294247-data-engineer) | City of Philadelphia | Philadelphia, PA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 1:26 PM | [Software Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734110) | Blitt and Gaines, P.C. | Kansas City, MO, United States +1 more | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
-| 1:26 PM | [Guidewire PolicyCenter QA Engineer](https://job-boards.greenhouse.io/formativgroup/jobs/4554791009) | Formativgroup | Remote/US - Full - Time (remote) | 52 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
-| 1:18 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/dyna-robotics/549d894f-b701-4e50-aaf2-5043209e3031) | Dyna Robotics | Redwood City, CA (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
