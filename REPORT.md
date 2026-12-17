@@ -1,17 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**201 jobs**, newest first. Updated Thu Dec 17, 10:24 AM CST from 16,194 company job boards and other sources.
+**204 jobs**, newest first. Updated Thu Dec 17, 10:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-102 repeat listings (same company and title in another place or on another source) are merged into one row.
+103 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (21)](#thursday-dec-17-21) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (21)](#thursday-dec-10-21)
+Coverage check: of 3,550 matching jobs that job sites and feeds listed this week, 2,293 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (21)
+Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (21)](#thursday-dec-10-21)
+
+## Thursday, Dec 17 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior SRE/XRE Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034316EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 70 | 1+ yrs exp; senior title |
+| 10:37 AM (seen) | [Cloud Program Support Specialist](https://ats.rippling.com/hunterstrategy/jobs/5c84e63d-8a7a-455d-a780-7af6f650c175) | Hunter Strategy | Washington, DC (onsite) | 55 |  |
+| 10:21 AM | [The Core Engineering, Dallas, Associate, SRE](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785) | Goldman Sachs | Dallas, TX, United States | 75 | entry-level title |
 | 9:21 AM | [Wealth Infrastructure Specialist – Business Analyst](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50680) | Citizens Financial Group | United States | 70 | 2+ yrs exp; no future H-1B sponsorship |
 | 9:07 AM (seen) | [MLOps Engineer ID72409](https://agileengine.zohorecruit.com/jobs/Careers/248544000267513922/MLOps-Engineer-ID72409) | Agileengine | Miami, United States +22 more | 50 |  |
 | 9:07 AM (seen) | [DevOps Engineer (Remote)](https://ats.rippling.com/smartsuite/jobs/82546a5e-4ec8-416b-a090-c37f97a2d55a) | Smartsuite | Overland Park, KS +1 more (onsite) | 55 |  |
@@ -249,7 +254,7 @@ Jump to: [Thu 17 (21)](#thursday-dec-17-21) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Reliability Engineer](https://qrcgroup.zohorecruit.com/jobs/Careers/593241000015692184/Reliability-Engineer) | Qrcgroup | Carolina, Puerto Rico | 45 | location unclear |
 | date only | [Senior Site Reliability Engineer](https://apply.workable.com/runware/j/17F08F1D0D/) | Runware | United States (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (329)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (330)
 
 <details><summary>Show</summary>
 
@@ -259,6 +264,7 @@ Jump to: [Thu 17 (21)](#thursday-dec-17-21) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Senior DevOps Engineer](https://pemcco.bamboohr.com/careers/306) | Pemcco | Washington, District of Columbia +1 more | 45 | rules: 10+ yrs exp; senior title; needs: Security Clearance |
 | date only | [Sr. Cloud Engineer - Server Excellence Center](https://careers.mann-hummel.com/job/Bangalore-Sr_-Cloud-Engineer-Server-Excellence-Center-560022/1467089533/) | MANN+HUMMEL |  | 40 | rules: 6+ yrs exp; senior title; location unclear; asks for 6+ years … |
 | date only | [Senior Network Engineer](https://haasf1team.bamboohr.com/careers/957) | Haasf1Team | Banbury, Oxfordshire | 25 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
+| 10:26 AM | [System Administrator 2-IT](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330) | Oracle | Kansas City, MO, United States | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:05 AM | [Systems Administrator](https://ironbow-com.sandbox.hs-sites.com/job-details?gh_jid=5324495007) | Ironbowtechnologies | Macdill AFB, Florida, United States | 50 | rules: needs: Active TS/SCI |
 | 8:42 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/344195) | Oracle | Nashville, TN, United States +1 more | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:37 AM (seen) | [Enterprise Cloud Software Engineer AWS Python Java](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881937-Enterprise--Cloud-Software-Engineer--AWS-Python-Java/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
