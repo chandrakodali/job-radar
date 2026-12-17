@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**204 jobs**, newest first. Updated Thu Dec 17, 10:37 AM CST from 16,149 company job boards and other sources.
+**204 jobs**, newest first. Updated Thu Dec 17, 10:55 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 103 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,550 matching jobs that job sites and feeds listed this week, 2,293 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (21)](#thursday-dec-10-21)
 
@@ -254,7 +252,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Reliability Engineer](https://qrcgroup.zohorecruit.com/jobs/Careers/593241000015692184/Reliability-Engineer) | Qrcgroup | Carolina, Puerto Rico | 45 | location unclear |
 | date only | [Senior Site Reliability Engineer](https://apply.workable.com/runware/j/17F08F1D0D/) | Runware | United States (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (330)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (326)
 
 <details><summary>Show</summary>
 
@@ -562,7 +560,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 11:44 AM | [IT Operations Engineer](https://job-boards.greenhouse.io/snorkelai/jobs/6285317004) | Snorkel AI | San Francisco, CA (Hybrid) (hybrid) | 35 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 11:38 AM | [Data Platform Engineer (Copy)](https://jobs.gem.com/the-swift-group/am9icG9zdDpTdsxYrZd6JdtQ_4F5cREH) | The Swift Group | Herndon, VA (onsite) | 50 | rules: 8+ yrs exp; needs: security clearance |
 | 11:12 AM | [Senior Platform Engineer](https://job-boards.greenhouse.io/twilio/jobs/8400397) | Twilio | Remote - US (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; asks for 5+ years of exper… |
-| date only | [Network Engineer - Prime Contract](https://setofx.applytojob.com/apply/YPUoldidYh/Network-Engineer-Prime-Contract) | Set of X | Ft Meade; Hanover, MD | 60 | rules: 2+ yrs exp; needs: TS/SCI clearance |
 | date only | [AI Application Security Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2024999EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Senior Scientific Data Platform Engineer (Joint Genome Institute)](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=108039&lang=en) | Lawrence Berkeley National La… |  | 50 | rules: 8+ yrs exp; senior title; likely H-1B cap-exempt (verify); ask… |
 | date only | [DC Configuration Management Specialist](https://foxconnggroup.applytojob.com/apply/lIZfOaw7XT/DC-Configuration-Management-Specialist) | Foxconn Industrial Internet | Houston, TX | 35 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
@@ -572,9 +569,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Deployment Engineer II](https://netrix-global.breezy.hr/p/994cdccbedfe-deployment-engineer-ii) | Netrix Global | Wyomissing, PA, United States | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior CI/CD Engineer](https://nvidia.eightfold.ai/careers/job/893399225363) | Nvidia | Santa Clara, CA, US (onsite) | 23 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 10:56 AM | [Senior DevOps Engineer](https://job-boards.greenhouse.io/coreone/jobs/8976734002) | Coreone | McLean, VA | 45 | rules: 5+ yrs exp; senior title; needs: TS/SCI Clearance |
-| 10:37 AM | [AWS GovCloud Security Engineer](https://jobs.smartrecruiters.com/OteemoInc/744000166492919-aws-govcloud-security-engineer) | OteemoInc | Reston, VA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 10:29 AM | [Senior Software Engineer for Infrastructure Automation - IT](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/303265) | Dell Technologies | Round Rock, TX, United States (onsite) | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 9:04 AM | [Senior Site Reliability Engineer](https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9) | Plaid | San Francisco HQ; Seattle Office (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Financial System Administrator (Beale AFB)](https://careers-manolani.icims.com/jobs/4714/financial-system-administrator-%28beale-afb%29/job) | Mano Lani | Marysville, CA, United States | 50 | rules: needs: Security Clearance |
 | 11:00 PM | [Telecom Network Engineer 3- Staffing](https://circetusa-kgpco.icims.com/jobs/4716/telecom-network-engineer-3--staffing/job) | Circet USA | Plano, TX, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [MAVEN System Administrator](https://careers-americansystems.icims.com/jobs/6808/maven-system-administrator/job) | AMERICAN SYSTEMS | Quantico, VA, United States | 50 | rules: needs: Active TS/SCI |
