@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**313 jobs**, newest first. Updated Thu Dec 17, 4:19 AM CST from 16,194 company job boards and other sources.
+**313 jobs**, newest first. Updated Thu Dec 17, 4:57 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 260 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,529 matching jobs that job sites and feeds listed this week, 1,604 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (69)](#wednesday-dec-16-69) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (42)](#thursday-dec-10-42)
 
@@ -361,7 +363,7 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (69)](#wednesday-dec-16-69)
 | 7:27 AM | [Associate Email Developer](https://jobs.workable.com/view/md5BCVRfkwwGFpXFN1hihn/hybrid-associate-email-developer-in-indianapolis-at-stitch-consulting-services%2C-inc.) | Stitch Consulting Services, I… | Indianapolis, Indiana (hybrid) | 70 | entry-level title; no future H-1B sponsorship; staffing/consulting fi… |
 | 6:22 AM | [Mobile Technician](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166435699-mobile-technician) | City of Philadelphia | Philadelphia, PA, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1516)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1514)
 
 <details><summary>Show</summary>
 
