@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**184 jobs**, newest first. Updated Thu Dec 17, 4:24 AM CST from 16,194 company job boards and other sources.
+**185 jobs**, newest first. Updated Thu Dec 17, 4:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 49 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+Coverage check: of 3,491 matching jobs that job sites and feeds listed this week, 2,255 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (1)
+Jump to: [Thu 17 (2)](#thursday-dec-17-2) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+
+## Thursday, Dec 17 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 | 1:56 AM | [7695 - Senior Analyst MLOps](https://softtek.eightfold.ai/careers/job/893399349274) | Softtek | ES (onsite) | 55 | senior title, years not stated; location unclear |
 
 ## Wednesday, Dec 16 (35)
