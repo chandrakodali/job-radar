@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**308 jobs**, newest first. Updated Thu Dec 17, 3:31 PM CST from 16,149 company job boards and other sources.
+**304 jobs**, newest first. Updated Thu Dec 17, 4:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-245 repeat listings (same company and title in another place or on another source) are merged into one row.
+244 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,547 matching jobs that job sites and feeds listed this week, 1,608 (45%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-68) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (17)](#thursday-dec-10-17)
+Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-68) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (13)](#thursday-dec-10-13)
 
 ## Thursday, Dec 17 (27)
 
@@ -336,7 +334,7 @@ Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-6
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 | 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
 
-## Thursday, Dec 10 (17)
+## Thursday, Dec 10 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -353,12 +351,8 @@ Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-6
 | 5:10 PM | [Application Software Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351466) | Oracle | United States | 75 | entry-level title |
 | 5:07 PM | [Junior Application Engineer - Fort Lauderdale FL](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22619) | Citco | Fort Lauderdale, FL, United States (hybrid) | 80 | entry-level title |
 | 4:21 PM | [Jr. Software Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000166544661-jr-software-engineer) | NBCUniversal | Universal City, CALIFORNIA, United Stat… (hybrid) | 90 | entry-level title; 1+ yrs exp |
-| 3:54 PM (seen) | [Entry Level Back-End Developer-Tucson-AZ](https://careers.ibm.com/careers/JobDetail?jobId=131023) | IBM | TUCSON, United States (hybrid) | 65 | entry-level title |
-| 3:52 PM | [Pricing Data Analyst](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10836) | Cva Fa Us1 Oraclecloud Com | San Antonio, TX, United States | 75 | entry level (from the text) |
-| 3:50 PM | [Coder 1 - Clinic](https://eqtm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fmolhs/job/53313) | Eqtm Fa Us2 Oraclecloud Com | Baton Rouge, LA, United States (remote) | 82 | 1+ yrs exp; entry level (from the text) |
-| 3:45 PM | [High Voltage Power Systems Engineer](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101044) | WSP | Ft Worth, TX, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1454)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1425)
 
 <details><summary>Show</summary>
 
@@ -644,9 +638,9 @@ Jump to: [Thu 17 (27)](#thursday-dec-17-27) · [Wed 16 (68)](#wednesday-dec-16-6
 | 11:17 AM | [Compliance and Operations Risk Test Specialist - Corporate Sector - A…](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802589) | JP Morgan Chase | San Antonio, TX, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 11:10 AM | [QA Engineer](https://jobs.ashbyhq.com/Clera/748dda47-d22e-4e2e-957e-b26a5741f962) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:01 AM | [EPIC AMBULATORY SOLUTIONS ANALYST- MAINTENANCE](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4724664) | Cab4161A B9De 40E7 85E8 27920… | USA (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
-| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033282EXTERNALENGLOBAL) | Cisco | Chicago, Illinois, United States of Ame… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10630479/software-development-engineer) | Amazon.com Services LLC | Sunnyvale, California, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [IT Field Technician - On Call - Plano, Allen & McKinney, TX](https://apply.workable.com/geeks-on-site/j/57C4E2B5C7/) | Geeks On Site | Allen, Texas, United States +46 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033282EXTERNALENGLOBAL) | Cisco | Chicago, Illinois, United States of Ame… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Solution Engineer](https://internaljobs.centurylink.com/job/Remote-Solution-Engineer/1459399200/) | CenturyLink | Remote, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Python Backend Engineer](https://careers.capgemini.com/job/Burlington%2C-MA-Python-Backend-Engineer-MA-01803/1466997233/) | Capgemini | Burlington, MA, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10629398/data-center-technician-night-role) | Amazon Data Services, Inc. | Litchfield Park, Arizona, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
