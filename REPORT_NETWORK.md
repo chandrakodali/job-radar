@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Thu Dec 17, 1:33 PM CST from 16,194 company job boards and other sources.
+**51 jobs**, newest first. Updated Thu Dec 17, 2:03 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 22 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 921 matching jobs that job sites and feeds listed this week, 540 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (6)](#thursday-dec-10-6)
 
@@ -99,7 +101,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (10)](#wednesday-dec-16-10)
 | 4:01 PM | [Network Tech- Onsite](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160065) | Community Health Systems | Powell, TN, United States | 60 | 2+ yrs exp; network work in the text |
 | 2:11 PM | [IT Engineer - San Francisco](https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0) | Happyrobot | San Francisco (hybrid) | 50 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -114,6 +116,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (10)](#wednesday-dec-16-10)
 | 12:47 AM | [Sr. Network Engineer](https://jobs.lever.co/jobgether/32b008c6-9818-42fe-8411-fb5053c7df75) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:12 AM | [Senior HPC Networking Engineer](https://jobs.smartrecruiters.com/Mirantis/744000167595489-senior-hpc-networking-engineer) | Mirantis | Remote, USA, United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [NOC Technician Tier 3](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17497) | Kgs | Washington, DC, US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
+| 11:00 PM | [Systems Engineer](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3830) | Ait | Plano, TX, US | 30 | rules: 10+ yrs exp; network work in the text; needs: Security Clearan… |
 | 8:25 PM | [Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201901959662_10&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Colorado Springs, CO | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | 8:09 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739342) | CompQsoft, Inc. | KITTERY, ME, United States (remote) | 62 | rules: needs: ts   Clearance |
 | 6:53 PM | [Network Administrator III](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003750) | GCI | United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
@@ -194,12 +197,9 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (10)](#wednesday-dec-16-10)
 | 7:29 PM | [Senior Systems Administrator](https://jobs.workable.com/view/eCquyND7wraxRdfvYstrEW/remote-senior-systems-administrator-in-foxborough-at-thrive) | Thrive | Foxborough, Massachusetts (remote) (remote) | 27 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
 | 5:05 PM | [Network Engineer](https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238) | Coinbase | Remote - USA (remote) | 47 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | 3:19 PM | [Cloud Network Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022976) | ADT | Boca Raton, FL, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 1:37 PM | [Sr Engineer, Network - IT Infrastructure - Full Time (Sayre)](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22406) | Elfw Fa Us2 Oraclecloud Com | Sayre, PA, United States | 25 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
-| 1:36 PM | [Engineer, Network - IT Infrastructure - Full Time (On-site, Binghamto…](https://elfw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/17728) | Elfw Fa Us2 Oraclecloud Com | Binghamton, NY, United States | 25 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | date only | [Network Engineer](https://morristechnology.bamboohr.com/careers/453) | Morristechnology | St. Louis, Missouri | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Cisco Wireless Engineer](https://morristechnology.bamboohr.com/careers/454) | Morristechnology | St. Louis, Missouri | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Network Administrator](https://morristechnology.bamboohr.com/careers/457) | Morristechnology | Shreveport, Louisiana | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:00 PM | [Telecom Network Engineer 3- Staffing](https://circetusa-kgpco.icims.com/jobs/4716/telecom-network-engineer-3--staffing/job) | Circet USA | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
 
 </details>
