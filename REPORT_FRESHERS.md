@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**324 jobs**, newest first. Updated Wed Dec 16, 7:27 PM CST from 16,149 company job boards and other sources.
+**323 jobs**, newest first. Updated Wed Dec 16, 7:44 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 262 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,305 matching jobs that job sites and feeds listed this week, 1,492 (45%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (10)](#wednesday-dec-9-10)
+Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (62)](#monday-dec-14-62) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (45)](#thursday-dec-10-45) · [Wed 9 (9)](#wednesday-dec-9-9)
 
 ## Thursday, Dec 17 (1)
 
@@ -364,7 +362,7 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70)
 | 12:38 AM | [Systems Engineer, Metrology Hardware / 10090](https://job-boards.greenhouse.io/sitimecorporation/jobs/4545676009) | SiTime | Hsin-Chu | 80 | 0-2 yrs exp; entry level (from the text); location unclear |
 | 12:00 AM | [Associate, Cloud Engineer](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9453) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 9 (10)
+## Wednesday, Dec 9 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -377,7 +375,6 @@ Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (70)](#wednesday-dec-16-70)
 | 8:59 PM | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8471762) | Waymo | PERM - N/A | 85 | 1+ yrs exp; entry level (from the text); repost |
 | 8:22 PM | [SAP FICO Functional Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&ccId=19000101_000001&jobId=9205270816883_129&lang=en_US) | Fad4E2Be B8F0 4485 A534 2F571… | Lewisburg, TN | 85 | 0-2 yrs exp; entry level (from the text) |
 | 7:46 PM | [Data Scientist (All Levels)](https://www.fanduel.careers/open-positions?gh_jid=8471896) | Fanduel | Jersey City, New Jersey, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 7:30 PM | [Junior Engineer (Environmental) (5201) - Citywide (Eligible List ID #…](https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017357376-junior-engineer-environmental-5201-citywide-eligible-list-id-c00498-) | City and County of San Franci… | San Francisco, CA, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1502)
 
