@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Wed Dec 16, 10:50 PM CST from 16,194 company job boards and other sources.
+**49 jobs**, newest first. Updated Wed Dec 16, 11:32 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 22 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 890 matching jobs that job sites and feeds listed this week, 528 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7)
 
@@ -92,7 +94,7 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 2:11 PM | [IT Engineer - San Francisco](https://jobs.ashbyhq.com/happyrobot.ai/f0971f8a-abca-47e2-9d56-10c15b9979d0) | Happyrobot | San Francisco (hybrid) | 50 | 3+ yrs exp; network work in the text |
 | date only | [Network Support Engineer](https://zenlayer.bamboohr.com/careers/446) | Zenlayer | Diamond Bar, California | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
 
 <details><summary>Show</summary>
 
@@ -193,7 +195,6 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | 3:51 AM | [Network Infrastructure Engineer](https://jobs.lever.co/jobgether/99d35b1f-d5ec-47ac-a9ba-b168af14cfa8) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: U.S. citizenship is required |
 | 11:00 PM | [Network Engineer](https://careers-dminc.icims.com/jobs/29427/network-engineer/job) | DMI | Newark, NJ, United States | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
 | 11:00 PM | [Telecom Network Engineer 3- Staffing](https://circetusa-kgpco.icims.com/jobs/4716/telecom-network-engineer-3--staffing/job) | Circet USA | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 10:01 PM | [Senior Network Infrastructure Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4611) | Akamai Technologies | United States (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
 | 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 
