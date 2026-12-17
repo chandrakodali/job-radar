@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Thu Dec 17, 2:18 AM CST from 16,194 company job boards and other sources.
+**75 jobs**, newest first. Updated Thu Dec 17, 3:02 AM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 84 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (15)](#thursday-dec-10-15)
+Coverage check: of 6,465 matching jobs that job sites and feeds listed this week, 3,921 (60%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (14)](#friday-dec-11-14) · [Thu 10 (14)](#thursday-dec-10-14)
 
 ## Wednesday, Dec 16 (13)
 
@@ -94,7 +96,7 @@ Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17
 | 7:58 AM | [Software Engineer (Developer Relations, SI Integrations)](https://job-boards.greenhouse.io/bandwidth/jobs/8448193) | Bandwidth | Raleigh, NC | 60 | 2+ yrs exp; requires Java |
 | 1:36 AM | [Software Engineer II - Supply Chain](https://jobs.lever.co/jobgether/37433a5a-5e95-4a9f-b4d9-fcd8603b1808) | Jobgether | US (remote) | 37 | 3+ yrs exp; requires Java |
 
-## Thursday, Dec 10 (15)
+## Thursday, Dec 10 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -112,7 +114,6 @@ Jump to: [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17
 | date only | [Software Engineer Full Stack / Backend I (Full Time) - United States](https://careers.cisco.com/global/en/job/CISCISGLOBAL2023935EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 55 | 2+ yrs exp; requires Java |
 | 8:41 AM | [Software Development Engineer III - C# and Azure](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261376) | GM financial | Arlington, TX, United States (hybrid) | 50 | 4+ yrs exp; senior title; requires Java |
 | 3:16 AM | [Software Engineer BackEnd Springboot Sr](https://softtek.eightfold.ai/careers/job/893399180352) | Softtek | Madrid, MD, ES (onsite) | 60 | senior title, years not stated |
-| 2:56 AM | [Software Engineer BackEnd Springboot Pr](https://softtek.eightfold.ai/careers/job/893399181604) | Softtek | Madrid, MD, ES (onsite) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (81)
 
