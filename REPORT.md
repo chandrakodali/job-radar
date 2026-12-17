@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**201 jobs**, newest first. Updated Thu Dec 17, 10:07 AM CST from 16,149 company job boards and other sources.
+**201 jobs**, newest first. Updated Thu Dec 17, 10:24 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 102 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,538 matching jobs that job sites and feeds listed this week, 2,286 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (21)](#thursday-dec-17-21) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (21)](#thursday-dec-10-21)
 
@@ -251,7 +249,7 @@ Jump to: [Thu 17 (21)](#thursday-dec-17-21) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Reliability Engineer](https://qrcgroup.zohorecruit.com/jobs/Careers/593241000015692184/Reliability-Engineer) | Qrcgroup | Carolina, Puerto Rico | 45 | location unclear |
 | date only | [Senior Site Reliability Engineer](https://apply.workable.com/runware/j/17F08F1D0D/) | Runware | United States (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (333)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (329)
 
 <details><summary>Show</summary>
 
@@ -541,7 +539,6 @@ Jump to: [Thu 17 (21)](#thursday-dec-17-21) · [Wed 16 (36)](#wednesday-dec-16-3
 | 8:02 PM | [A/C System Configuration Management Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17b87f3e-11d6-434a-b3df-0d83d72f832b&ccId=19000101_000001&jobId=9201095712786_1&lang=en_US) | 17B87F3E 11D6 434A B3Df 0D83D… | Ypsilanti, MI | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 6:16 PM | [IT Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e5360e53-0e72-41c4-b1bf-01f1613310c6&ccId=19000101_000001&jobId=9205262159276_11&lang=en_US) | E5360E53 0E72 41C4 B1Bf 01F16… | Arlington, VA | 30 | rules: 5+ yrs exp; needs: security clearance |
 | 5:05 PM | [Network Engineer](https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238) | Coinbase | Remote - USA (remote) | 32 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
-| 3:44 PM | [Learning Management System Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4725105) | Library Systems & Services LLC | Aurora, CO, United States | 30 | rules: 5+ yrs exp; needs: security clearance |
 | 3:44 PM | [Site Reliability Engineer, Storage - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474268) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:40 PM | [Site Reliability Engineer - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8474271) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:37 PM (seen) | [Reliability Engineer](https://harpe.catsone.com/careers/50081-General/jobs/16880674-Reliability-Engineer/) | Harpe |  | 15 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -571,10 +568,7 @@ Jump to: [Thu 17 (21)](#thursday-dec-17-21) · [Wed 16 (36)](#wednesday-dec-16-3
 | 10:56 AM | [Senior DevOps Engineer](https://job-boards.greenhouse.io/coreone/jobs/8976734002) | Coreone | McLean, VA | 45 | rules: 5+ yrs exp; senior title; needs: TS/SCI Clearance |
 | 10:37 AM | [AWS GovCloud Security Engineer](https://jobs.smartrecruiters.com/OteemoInc/744000166492919-aws-govcloud-security-engineer) | OteemoInc | Reston, VA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:29 AM | [Senior Software Engineer for Infrastructure Automation - IT](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/303265) | Dell Technologies | Round Rock, TX, United States (onsite) | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 9:42 AM | [Network Engineer](https://jobs.gem.com/the-swift-group/am9icG9zdDpgDORFh8Q6SblW9fTewfiZ) | The Swift Group | Warrenton, VA (onsite) | 35 | rules: 10+ yrs exp; needs: active TS/SCI |
-| 9:38 AM | [Stormwater Infrastructure Asset Management Specialist](https://jobs.lever.co/true-environmental/04d802b1-0eb3-47eb-a75b-ce09f749b77c) | True Environmental | Chantilly, VA (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:04 AM | [Senior Site Reliability Engineer](https://jobs.ashbyhq.com/plaid/1a0a728b-b482-4932-8d1f-9a8cf6f4b0a9) | Plaid | San Francisco HQ; Seattle Office (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 11:00 PM | [Observability Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17163) | Kgs | Washington, DC, US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
 | 11:00 PM | [Financial System Administrator (Beale AFB)](https://careers-manolani.icims.com/jobs/4714/financial-system-administrator-%28beale-afb%29/job) | Mano Lani | Marysville, CA, United States | 50 | rules: needs: Security Clearance |
 | 11:00 PM | [Telecom Network Engineer 3- Staffing](https://circetusa-kgpco.icims.com/jobs/4716/telecom-network-engineer-3--staffing/job) | Circet USA | Plano, TX, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [MAVEN System Administrator](https://careers-americansystems.icims.com/jobs/6808/maven-system-administrator/job) | AMERICAN SYSTEMS | Quantico, VA, United States | 50 | rules: needs: Active TS/SCI |
