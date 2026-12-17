@@ -1,10 +1,8 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Thu Dec 17, 4:03 AM CST from 16,149 company job boards.
+**9 jobs**, newest first. Updated Thu Dec 17, 4:20 AM CST from 16,194 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
-
-Coverage check: of 1,741 matching jobs that job sites and feeds listed this week, 1,018 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1) · [Thu 10 (1)](#thursday-dec-10-1)
 
