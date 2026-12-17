@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2035 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2034 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -10,19 +10,19 @@ Make sure each of these is written on the resume in the words employers use: rec
 |---|---:|---:|
 | Embedded software | 1081 jobs (53%) | 777 (38%) |
 | C++ | 924 jobs (45%) | 615 (30%) |
-| Python | 798 jobs (39%) | 491 (24%) |
+| Python | 797 jobs (39%) | 490 (24%) |
 | C | 679 jobs (33%) | 454 (22%) |
 | Controls/algorithms | 668 jobs (33%) | 320 (16%) |
 | CAN/CAN FD | 570 jobs (28%) | 301 (15%) |
-| Functional safety | 517 jobs (25%) | 218 (11%) |
+| Functional safety | 516 jobs (25%) | 218 (11%) |
 | Requirements engineering | 463 jobs (23%) | 150 (7%) |
 | MATLAB | 454 jobs (22%) | 252 (12%) |
 | Simulink | 377 jobs (19%) | 201 (10%) |
 | Requirements-based testing | 359 jobs (18%) | 53 (3%) |
 | Automotive software | 341 jobs (17%) | 125 (6%) |
-| Git | 341 jobs (17%) | 193 (9%) |
-| Agile/Scrum/Jira | 321 jobs (16%) | 146 (7%) |
-| Jenkins/CI | 307 jobs (15%) | 135 (7%) |
+| Git | 340 jobs (17%) | 192 (9%) |
+| Agile/Scrum/Jira | 320 jobs (16%) | 145 (7%) |
+| Jenkins/CI | 306 jobs (15%) | 134 (7%) |
 | Code reviews | 293 jobs (14%) | 49 (2%) |
 | Software integration/build/release | 278 jobs (14%) | 113 (6%) |
 | ADAS | 277 jobs (14%) | 123 (6%) |
@@ -32,7 +32,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Model-based design | 158 jobs (8%) | 79 (4%) |
 | Vehicle dynamics/chassis | 149 jobs (7%) | 62 (3%) |
 | Simulation and modeling | 148 jobs (7%) | 34 (2%) |
-| SWC/RTE design | 147 jobs (7%) | 19 (1%) |
+| SWC/RTE design | 146 jobs (7%) | 19 (1%) |
 
 ## Skills the resume does not show, most asked first
 
@@ -48,7 +48,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Microcontrollers | 331 jobs (16%) | 176 (9%) |
 | Device drivers/BSP | 319 jobs (16%) | 195 (10%) |
 | Vehicle/bench testing | 303 jobs (15%) | 88 (4%) |
-| Perception/computer vision | 234 jobs (11%) | 96 (5%) |
+| Perception/computer vision | 233 jobs (11%) | 96 (5%) |
 | Vector CANoe/CANalyzer | 232 jobs (11%) | 124 (6%) |
 | Multicore/concurrency | 230 jobs (11%) | 113 (6%) |
 | Embedded Linux/kernel | 226 jobs (11%) | 143 (7%) |

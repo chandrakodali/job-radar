@@ -1,6 +1,6 @@
 # Auto Radar: latest matches
 
-Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Thu Dec 17, 03:58 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
@@ -21,9 +21,9 @@ Last new match: **Thu Dec 17, 03:58 AM EST**. Score is 0–100 and uses no AI: t
 | 39 | [Controls Engineer](https://ats.rippling.com/cintal/jobs/12a76ce6-9d1c-4eab-996e-2dd4b5c0d81e) | Cintal | East Peoria, IL (onsite) | Dec 16 |  | – | description not read |
 | 37 | [Engine Simulation Engineer](https://ats.rippling.com/cintal/jobs/3738054e-0a5b-4b9e-85ad-0cb3201424b7) | Cintal | Chillicothe, IL (onsite) | Dec 16 |  | – | description not read |
 
-## Found in the last 60 days, posted earlier (2138)
+## Found in the last 60 days, posted earlier (2137)
 
-Showing the 400 best of 2138; the rest are in the full history file.
+Showing the 400 best of 2137; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Showing the 400 best of 2138; the rest are in the full history file.
 | 85 | [Senior Software Developer in Test](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75374) | Ford Motor Company | Palo Alto, CA, United States (hybrid) | Dec 14 | ISO 26262, SIL testing, C, CAN/CAN FD, Embedded software, SWC/RTE design, C++, Unit testi… | HIL testing, Hardware design (FPGA/PCB/analog), Battery/BMS… | 3+ yrs; sponsors visas |
 | 85 | [BSW Embedded Software Engineer](https://careers.stellantis.com/job/24320194/bsw-embedded-software-engineer-auburn-hills-mi/) | Stellantis | Auburn Hills, MI, US | Dec 15 | AUTOSAR Classic, MISRA C, ASPICE, ISO 26262, Functional safety, C, CAN/CAN FD, ECU softwa… | BSW/MCAL configuration, Hardware design (FPGA/PCB/analog), … | 5+ yrs |
 | 84 | [Modeling & Simulation Engineer – Automotive](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211909007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | Simulink, Model-based design, ADAS, MATLAB, Jenkins/CI, Controls/algorithms, MIL testing,… | – | 3+ yrs; open 125 days |
-| 84 | [ADAS Software Update Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71399) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 15 | Model-based design, ADAS, Functional safety, Requirements engineering, IBM DOORS/DNG, CAN… | Cybersecurity (ISO 21434), Automotive Ethernet/SOME-IP, UDS… | 5+ yrs; open 62 days |
+| 84 | [ADAS Software Update Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71399) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 15 | Model-based design, ADAS, Functional safety, Requirements engineering, IBM DOORS/DNG, CAN… | Cybersecurity (ISO 21434), Automotive Ethernet/SOME-IP, UDS… | 5+ yrs; open 63 days |
 | 84 | [Embedded Software Engineer II](https://gentex.wd5.myworkdayjobs.com/Gentex/job/Zeeland-MI/Embedded-Software-Engineer-II_REQ026361-1) | Gentex | Zeeland, MI; Ottawa 25 | Oct 15 | Embedded software, Requirements engineering, C, Static analysis (QAC/Coverity/Klocwork), … | RTOS | 2+ yrs; open 62 days; E-Verify |
 | 84 | [Senior Controls Engineer – Powertrain Controls](https://lucidmotors.com/careers/search/5260924007?gh_jid=5260924007) | Lucid Motors | Southfield, MI | Oct 26 | Simulink, Stateflow, Model-based design, MATLAB, Embedded Coder, AUTOSAR Classic, ISO 262… | Powertrain/engine/transmission, Perception/computer vision,… | 4+ yrs |
 | 84 | [Embedded Software Development & Integration Engineer](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-Embedded-Software-Development-&-Integration-Engineer-MI-48198/1377685600/) | Hyundai Motor Group (HATCI / … | Superior Charter Township, MI, United S… | Oct 27 | Simulink, Model-based design, Auto code generation, MATLAB, Embedded software, CAN/CAN FD… | Calibration (XCP/INCA/CANape) | 3+ yrs |
