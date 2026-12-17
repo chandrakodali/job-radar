@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**320 jobs**, newest first. Updated Thu Dec 17, 9:55 AM CST from 16,149 company job boards and other sources.
+**320 jobs**, newest first. Updated Thu Dec 17, 10:13 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 293 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,547 matching jobs that job sites and feeds listed this week, 1,608 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (17)](#thursday-dec-17-17) · [Wed 16 (68)](#wednesday-dec-16-68) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (61)](#monday-dec-14-61) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (38)](#thursday-dec-10-38)
 
@@ -370,7 +368,7 @@ Jump to: [Thu 17 (17)](#thursday-dec-17-17) · [Wed 16 (68)](#wednesday-dec-16-6
 | date only | [Associate Automation Engineering Analyst](https://jobs.newellbrands.com/job/Atlanta-Associate-Automation-Engineering-Analyst-Geor/1457754200/) | Newell Brands | Atlanta, Georgia, United States | 85 | entry-level title; 0-2 yrs exp |
 | date only | [Product Support and Operations Specialist, Lion Holdings](https://valuetainment.applytojob.com/apply/BVqVlC5M6z/Product-Support-And-Operations-Specialist-Lion-Holdings) | Valuetainment | Fort Lauderdale, FL | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1562)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1533)
 
 <details><summary>Show</summary>
 
