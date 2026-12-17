@@ -13,7 +13,7 @@ Event Management
 Warehouse and Logistics
 Teamlead Lagerlogistik | E-Commerce
 Partner Manager | International (temporary)
-JOB OFFERS: 14
+JOB OFFERS: 11
 Looking for a job
 Job Level
 Department
@@ -28,16 +28,11 @@ Bönen
 Partner Manager | International
 Customer Service
 After Sales Business Developer | Kundenservice
-Product
-Senior Product Manager | Product Knowledge & Intelligence
 Tech
 Engineering Manager | Mobile Engineering
-Online Marketing
-Team Lead Performance Marketing I Search
 Staff Search Engineer | Elasticsearch
 Senior DevOps Engineer | Data Platform
 (Senior) Sales Manager | Dutch Market
-Key Account Manager | International
 Initiativ
 Initiativbewerbung / Speculative application
 Internationalization
@@ -106,8 +101,9 @@ All our departments mesh together like clockwork.
 Whether for our partners, customers or society – every team makes a crucial contribution to our shared success.
 Click a tile to learn more about our tech and non-tech teams and get a look behind the scenes at how we work. The indicator on each tile shows you in real time if we have any open positions in that area.
 3 open jobs
+Product
+Online Marketing
 1 open job
-4 open jobs
 Legal, Risk & Compliance
 Direct Sales
 Finance

@@ -1,4 +1,4 @@
-Wasp is now 100% TypeScript Meet TS Spec →
+Wasp 1.0 is coming: follow our progress along →
 Move fast and understand things.
 Wasp is a batteries-included web framework with a Spec - describe your full-stack web app in TypeScript , instead of assembling it piece by piece. Auth, RPC, APIs, jobs, email, WebSockets, and more. React & Node.js. Deploy anywhere.
 Get Started Documentation

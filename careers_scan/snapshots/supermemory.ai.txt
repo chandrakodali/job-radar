@@ -2,10 +2,10 @@ Superintelligence requires supermemory .
 Supermemory is a frontier lab building memory and continual learning systems for agents.
 Start building Talk to sales
 Used in production by the world's best agents
-Alfi
 shapes.inc
 Zo Computer
 Keiki
+Adapt
 Join 100,000+ developers building with supermemory.
 Adobe
 Microsoft

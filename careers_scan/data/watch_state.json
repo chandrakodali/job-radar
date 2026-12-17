@@ -1,6 +1,6 @@
 {
  "100x.bot": {
-  "fails": 64
+  "fails": 65
  },
  "10by10.io": {
   "checked": "2026-12-17",
@@ -11,7 +11,7 @@
   "fails": 0
  },
  "10xscience.com": {
-  "fails": 64
+  "fails": 65
  },
  "1849.bio": {
   "checked": "2026-12-17",
@@ -50,7 +50,7 @@
   "fails": 0
  },
  "a1base.com": {
-  "fails": 64
+  "fails": 65
  },
  "abelpolice.com": {
   "checked": "2026-12-17",
@@ -94,7 +94,7 @@
  },
  "advantageclub.co": {
   "checked": "2026-12-17",
-  "fails": 0
+  "fails": 1
  },
  "adyn.com": {
   "checked": "2026-12-17",
@@ -137,7 +137,7 @@
   "fails": 0
  },
  "aiosmedical.notion.site": {
-  "fails": 64
+  "fails": 65
  },
  "airfordable.com": {
   "checked": "2026-12-17",
@@ -188,14 +188,14 @@
   "fails": 0
  },
  "alemhealth.com": {
-  "fails": 64
+  "fails": 65
  },
  "algorand.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "algouniversity.com": {
-  "fails": 64
+  "fails": 65
  },
  "aliceplatform.com": {
   "checked": "2026-12-17",
@@ -210,10 +210,10 @@
   "fails": 0
  },
  "alt-x.co": {
-  "fails": 64
+  "fails": 65
  },
  "altair-health.com": {
-  "fails": 64
+  "fails": 65
  },
  "altur.io": {
   "checked": "2026-12-17",
@@ -221,7 +221,7 @@
  },
  "alude.com.br": {
   "checked": "2026-12-15",
-  "fails": 3
+  "fails": 4
  },
  "amazon.jobs": {
   "checked": "2026-12-17",
@@ -256,7 +256,7 @@
   "fails": 0
  },
  "andtiny.com": {
-  "fails": 64
+  "fails": 65
  },
  "andustry.com": {
   "checked": "2026-12-17",
@@ -275,7 +275,7 @@
   "fails": 0
  },
  "antgroup.com": {
-  "fails": 64
+  "fails": 65
  },
  "anto.bio": {
   "checked": "2026-12-17",
@@ -310,24 +310,24 @@
   "fails": 0
  },
  "aptdeco.com": {
-  "fails": 64
+  "fails": 65
  },
  "aquasec.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "archangelhealth.ai": {
-  "fails": 64
+  "fails": 65
  },
  "archform.com": {
-  "fails": 64
+  "fails": 65
  },
  "arcprize.org": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "aren.com": {
-  "fails": 64
+  "fails": 65
  },
  "aresindustries.com": {
   "checked": "2026-12-17",
@@ -347,7 +347,7 @@
  },
  "ariglad.com": {
   "checked": "2026-11-17",
-  "fails": 47
+  "fails": 48
  },
  "arintra.com": {
   "checked": "2026-12-17",
@@ -358,8 +358,8 @@
   "fails": 0
  },
  "arkency.com": {
-  "checked": "2026-12-16",
-  "fails": 1
+  "checked": "2026-12-17",
+  "fails": 0
  },
  "armilla.ai": {
   "checked": "2026-12-17",
@@ -422,7 +422,7 @@
   "fails": 0
  },
  "astroenergy.ai": {
-  "fails": 64
+  "fails": 65
  },
  "asynchronics.com": {
   "checked": "2026-12-17",
@@ -437,7 +437,7 @@
   "fails": 0
  },
  "atopile.io": {
-  "fails": 64
+  "fails": 65
  },
  "atrisa.ai": {
   "checked": "2026-12-17",
@@ -452,10 +452,10 @@
   "fails": 0
  },
  "attunement.ai": {
-  "fails": 64
+  "fails": 65
  },
  "atuin.sh": {
-  "fails": 64
+  "fails": 65
  },
  "audun.co": {
   "checked": "2026-12-17",
@@ -510,10 +510,10 @@
   "fails": 0
  },
  "axionorbital.space": {
-  "fails": 64
+  "fails": 65
  },
  "axisanalysis.com": {
-  "fails": 64
+  "fails": 65
  },
  "baculasystems.com": {
   "checked": "2026-12-17",
@@ -528,7 +528,7 @@
   "fails": 0
  },
  "bandcamp.com": {
-  "fails": 64
+  "fails": 65
  },
  "bandzoogle.com": {
   "checked": "2026-12-17",
@@ -543,7 +543,7 @@
   "fails": 0
  },
  "basalt.space": {
-  "fails": 64
+  "fails": 65
  },
  "basecamp.com": {
   "checked": "2026-12-17",
@@ -558,10 +558,10 @@
   "fails": 0
  },
  "bayesline.com": {
-  "fails": 64
+  "fails": 65
  },
  "beanstalk.farm": {
-  "fails": 64
+  "fails": 65
  },
  "bebanjo.com": {
   "checked": "2026-12-17",
@@ -584,7 +584,7 @@
   "fails": 0
  },
  "bespokesoftwaredevelopment.com": {
-  "fails": 64
+  "fails": 65
  },
  "bestpractical.com": {
   "checked": "2026-12-17",
@@ -595,7 +595,7 @@
   "fails": 0
  },
  "beyondcompany.com.br": {
-  "fails": 64
+  "fails": 65
  },
  "bfl.ai": {
   "checked": "2026-12-17",
@@ -610,7 +610,7 @@
   "fails": 0
  },
  "bilanc.co": {
-  "fails": 64
+  "fails": 65
  },
  "bilsteingroup.com": {
   "checked": "2026-12-17",
@@ -642,7 +642,7 @@
  },
  "bizmark.ai": {
   "checked": "2026-12-06",
-  "fails": 14
+  "fails": 15
  },
  "bknd.io": {
   "checked": "2026-12-17",
@@ -661,21 +661,21 @@
   "fails": 0
  },
  "blink.new": {
-  "fails": 64
+  "fails": 65
  },
  "blitznocode.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "blockscope.co": {
-  "fails": 64
+  "fails": 65
  },
  "bluespark.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "boletomovil.com": {
-  "fails": 64
+  "fails": 65
  },
  "bolsterbuilt.com": {
   "checked": "2026-12-17",
@@ -702,10 +702,10 @@
   "fails": 0
  },
  "bottomless.com": {
-  "fails": 64
+  "fails": 65
  },
  "boxes.dev": {
-  "fails": 64
+  "fails": 65
  },
  "brainkey.ai": {
   "checked": "2026-12-17",
@@ -752,10 +752,10 @@
   "fails": 0
  },
  "bucket.bot": {
-  "fails": 64
+  "fails": 65
  },
  "buf.build": {
-  "fails": 64
+  "fails": 65
  },
  "buildbuddy.io": {
   "checked": "2026-12-17",
@@ -783,10 +783,10 @@
  },
  "buymeacoffee.com": {
   "checked": "2026-11-26",
-  "fails": 29
+  "fails": 30
  },
  "buypower.ng": {
-  "fails": 64
+  "fails": 65
  },
  "byteask.ai": {
   "checked": "2026-12-17",
@@ -838,7 +838,7 @@
  },
  "candoriq.com": {
   "checked": "2026-11-19",
-  "fails": 44
+  "fails": 45
  },
  "canix.com": {
   "checked": "2026-12-17",
@@ -849,7 +849,7 @@
   "fails": 0
  },
  "capgemini.com": {
-  "fails": 64
+  "fails": 65
  },
  "capital-placement.com": {
   "checked": "2026-12-17",
@@ -857,10 +857,10 @@
  },
  "captain.dev": {
   "checked": "2026-11-19",
-  "fails": 44
+  "fails": 45
  },
  "carbonblack.com": {
-  "fails": 64
+  "fails": 65
  },
  "cardsagainsthumanity.com": {
   "checked": "2026-12-17",
@@ -915,20 +915,20 @@
   "fails": 0
  },
  "celltype.com": {
-  "fails": 64
+  "fails": 65
  },
  "centauri-ai.tech": {
-  "fails": 64
+  "fails": 65
  },
  "cerbos.dev": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "cercli.com": {
-  "fails": 64
+  "fails": 65
  },
  "cero.ai": {
-  "fails": 64
+  "fails": 65
  },
  "certainlyhealth.com": {
   "checked": "2026-12-17",
@@ -959,25 +959,25 @@
   "fails": 0
  },
  "cherry-ai.com": {
-  "fails": 64
+  "fails": 65
  },
  "chess.com": {
   "checked": "2026-12-15",
-  "fails": 3
+  "fails": 4
  },
  "chonkie.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "chowcentral.com": {
-  "fails": 64
+  "fails": 65
  },
  "chrt.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "chunkr.ai": {
-  "fails": 64
+  "fails": 65
  },
  "circuitlab.com": {
   "checked": "2026-12-17",
@@ -1033,7 +1033,7 @@
  },
  "cobbery.com": {
   "checked": "2026-11-15",
-  "fails": 51
+  "fails": 52
  },
  "cococart.co": {
   "checked": "2026-12-17",
@@ -1052,17 +1052,17 @@
   "fails": 0
  },
  "codeboarding.org": {
-  "fails": 64
+  "fails": 65
  },
  "codecombat.com": {
-  "fails": 64
+  "fails": 65
  },
  "codefresh.io": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "codelikeagirl.com": {
-  "fails": 64
+  "fails": 65
  },
  "codenow.org": {
   "checked": "2026-12-17",
@@ -1077,17 +1077,17 @@
   "fails": 0
  },
  "codingcops.com": {
-  "fails": 64
+  "fails": 65
  },
  "cofia.ai": {
-  "fails": 64
+  "fails": 65
  },
  "cognizant.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "cohesionplatform.com": {
-  "fails": 64
+  "fails": 65
  },
  "coingape.com": {
   "checked": "2026-12-17",
@@ -1130,7 +1130,7 @@
   "fails": 0
  },
  "conntour.com": {
-  "fails": 64
+  "fails": 65
  },
  "constructable.ai": {
   "checked": "2026-12-17",
@@ -1161,7 +1161,7 @@
   "fails": 0
  },
  "coodesh.com": {
-  "fails": 64
+  "fails": 65
  },
  "copilotkit.ai": {
   "checked": "2026-12-17",
@@ -1180,14 +1180,14 @@
   "fails": 0
  },
  "corgilabs.ai": {
-  "fails": 64
+  "fails": 65
  },
  "cortexrobot.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "cosmic-chimps.com": {
-  "fails": 64
+  "fails": 65
  },
  "cosmicstack.ai": {
   "checked": "2026-12-17",
@@ -1206,7 +1206,7 @@
   "fails": 0
  },
  "coze.com": {
-  "fails": 64
+  "fails": 65
  },
  "crabnebula.dev": {
   "checked": "2026-12-17",
@@ -1217,7 +1217,7 @@
   "fails": 0
  },
  "craniometrix.com": {
-  "fails": 64
+  "fails": 65
  },
  "cranston.ai": {
   "checked": "2026-12-17",
@@ -1240,7 +1240,7 @@
   "fails": 0
  },
  "crossover.com": {
-  "fails": 64
+  "fails": 65
  },
  "crowdsec.net": {
   "checked": "2026-12-17",
@@ -1279,7 +1279,7 @@
   "fails": 0
  },
  "dagworks.io": {
-  "fails": 64
+  "fails": 65
  },
  "daily.co": {
   "checked": "2026-12-17",
@@ -1298,14 +1298,14 @@
   "fails": 0
  },
  "darkgrade.com": {
-  "fails": 64
+  "fails": 65
  },
  "darrow.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "darsel.tech": {
-  "fails": 64
+  "fails": 65
  },
  "databend.com": {
   "checked": "2026-12-17",
@@ -1329,7 +1329,7 @@
  },
  "datanodelabs.com": {
   "checked": "2026-12-04",
-  "fails": 18
+  "fails": 19
  },
  "datarobot.com": {
   "checked": "2026-12-17",
@@ -1360,14 +1360,14 @@
   "fails": 0
  },
  "datrics.ai": {
-  "fails": 64
+  "fails": 65
  },
  "dayflow.so": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "dayra.co": {
-  "fails": 64
+  "fails": 65
  },
  "daytona.io": {
   "checked": "2026-12-17",
@@ -1378,7 +1378,7 @@
   "fails": 0
  },
  "decisional.com": {
-  "fails": 64
+  "fails": 65
  },
  "deciso.com": {
   "checked": "2026-12-17",
@@ -1386,17 +1386,17 @@
  },
  "decuff.ai": {
   "checked": "2026-11-11",
-  "fails": 59
+  "fails": 60
  },
  "deep24.com": {
-  "fails": 64
+  "fails": 65
  },
  "deepreach.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "deepseek.com": {
-  "fails": 64
+  "fails": 65
  },
  "deepsource.com": {
   "checked": "2026-12-17",
@@ -1411,17 +1411,17 @@
   "fails": 0
  },
  "democracy.earth": {
-  "fails": 64
+  "fails": 65
  },
  "dench.com": {
-  "fails": 64
+  "fails": 65
  },
  "denki.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "depict.ai": {
-  "fails": 64
+  "fails": 65
  },
  "deployrobotics.co": {
   "checked": "2026-12-17",
@@ -1432,7 +1432,7 @@
   "fails": 0
  },
  "deskpass.com": {
-  "fails": 64
+  "fails": 65
  },
  "detroitwaterproject.org": {
   "checked": "2026-12-17",
@@ -1463,17 +1463,17 @@
   "fails": 0
  },
  "digipals.app": {
-  "fails": 64
+  "fails": 65
  },
  "digitalocean.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "dimely.com": {
-  "fails": 64
+  "fails": 65
  },
  "dinesafe.org": {
-  "fails": 64
+  "fails": 65
  },
  "dipolelabs.com": {
   "checked": "2026-12-17",
@@ -1504,7 +1504,7 @@
   "fails": 0
  },
  "docmost.com": {
-  "fails": 64
+  "fails": 65
  },
  "documenso.com": {
   "checked": "2026-12-17",
@@ -1540,7 +1540,7 @@
  },
  "doublerobotics.com": {
   "checked": "2026-12-01",
-  "fails": 21
+  "fails": 22
  },
  "dowjones.com": {
   "checked": "2026-12-17",
@@ -1563,27 +1563,27 @@
   "fails": 0
  },
  "dramadrama.ai": {
-  "fails": 64
+  "fails": 65
  },
  "dreamcraft.com": {
-  "fails": 64
+  "fails": 65
  },
  "dreamrp.com": {
-  "fails": 64
+  "fails": 65
  },
  "dripcapital.com": {
-  "fails": 64
+  "fails": 65
  },
  "droidrun.ai": {
   "checked": "2026-12-17",
-  "fails": 0
+  "fails": 1
  },
  "dronedeploy.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "dsbrigade.com": {
-  "fails": 64
+  "fails": 65
  },
  "dub.co": {
   "checked": "2026-12-17",
@@ -1598,10 +1598,10 @@
   "fails": 0
  },
  "durioo.com": {
-  "fails": 64
+  "fails": 65
  },
  "dylibso.com": {
-  "fails": 64
+  "fails": 65
  },
  "dyspatch.io": {
   "checked": "2026-12-17",
@@ -1629,10 +1629,10 @@
  },
  "easystack.io": {
   "checked": "2026-12-14",
-  "fails": 4
+  "fails": 5
  },
  "eatstreet.com": {
-  "fails": 64
+  "fails": 65
  },
  "ecomp.so": {
   "checked": "2026-12-17",
@@ -1656,7 +1656,7 @@
  },
  "edgetrace.ai": {
   "checked": "2026-11-11",
-  "fails": 59
+  "fails": 60
  },
  "edurev.in": {
   "checked": "2026-12-17",
@@ -1679,7 +1679,7 @@
   "fails": 0
  },
  "eggnog.ai": {
-  "fails": 64
+  "fails": 65
  },
  "egoai.com": {
   "checked": "2026-12-17",
@@ -1691,7 +1691,7 @@
  },
  "ekholabs.com": {
   "checked": "2026-11-16",
-  "fails": 50
+  "fails": 51
  },
  "elastic.co": {
   "checked": "2026-12-17",
@@ -1718,14 +1718,14 @@
   "fails": 0
  },
  "elythea.org": {
-  "fails": 64
+  "fails": 65
  },
  "embedder.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "emcie.co": {
-  "fails": 64
+  "fails": 65
  },
  "emotenow.com": {
   "checked": "2026-12-17",
@@ -1756,7 +1756,7 @@
   "fails": 0
  },
  "ente.io": {
-  "fails": 64
+  "fails": 65
  },
  "entocycle.com": {
   "checked": "2026-12-17",
@@ -1791,7 +1791,7 @@
   "fails": 0
  },
  "erad.co": {
-  "fails": 64
+  "fails": 65
  },
  "estoca.com.br": {
   "checked": "2026-12-17",
@@ -1838,14 +1838,14 @@
   "fails": 0
  },
  "excalidraw.com": {
-  "fails": 64
+  "fails": 65
  },
  "excepgen.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "exonic.ai": {
-  "fails": 64
+  "fails": 65
  },
  "exosat.com": {
   "checked": "2026-12-17",
@@ -1856,17 +1856,17 @@
   "fails": 0
  },
  "expanse.sh": {
-  "fails": 64
+  "fails": 65
  },
  "expectedparrot.com": {
-  "fails": 64
+  "fails": 65
  },
  "experiment.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "explorex.co": {
-  "fails": 64
+  "fails": 65
  },
  "extern.com": {
   "checked": "2026-12-17",
@@ -1877,7 +1877,7 @@
   "fails": 0
  },
  "ezeit.ai": {
-  "fails": 64
+  "fails": 65
  },
  "f4.dev": {
   "checked": "2026-12-17",
@@ -1912,7 +1912,7 @@
   "fails": 0
  },
  "fed10.ai": {
-  "fails": 64
+  "fails": 65
  },
  "femaleinvest.com": {
   "checked": "2026-12-17",
@@ -1931,10 +1931,10 @@
   "fails": 0
  },
  "fetii.com": {
-  "fails": 64
+  "fails": 65
  },
  "ffwagency.com": {
-  "fails": 64
+  "fails": 65
  },
  "fiberplane.com": {
   "checked": "2026-12-17",
@@ -1985,7 +1985,7 @@
   "fails": 0
  },
  "fithub.com.co": {
-  "fails": 64
+  "fails": 65
  },
  "fivexl.io": {
   "checked": "2026-12-17",
@@ -2008,7 +2008,7 @@
   "fails": 0
  },
  "flick.art": {
-  "fails": 64
+  "fails": 65
  },
  "flightaware.com": {
   "checked": "2026-12-17",
@@ -2016,10 +2016,10 @@
  },
  "flightfox.com": {
   "checked": "2026-11-16",
-  "fails": 50
+  "fails": 51
  },
  "flockjay.com": {
-  "fails": 64
+  "fails": 65
  },
  "flocksafety.com": {
   "checked": "2026-12-17",
@@ -2054,7 +2054,7 @@
   "fails": 0
  },
  "fogbender.com": {
-  "fails": 64
+  "fails": 65
  },
  "fohandboh.com": {
   "checked": "2026-12-17",
@@ -2077,14 +2077,14 @@
   "fails": 0
  },
  "forgeautomation.ca": {
-  "fails": 64
+  "fails": 65
  },
  "formbricks.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "forum.market": {
-  "fails": 64
+  "fails": 65
  },
  "fountain.com": {
   "checked": "2026-12-17",
@@ -2107,11 +2107,11 @@
   "fails": 0
  },
  "freeletics.com": {
-  "fails": 64
+  "fails": 65
  },
  "freeportmarkets.com": {
   "checked": "2026-12-12",
-  "fails": 6
+  "fails": 7
  },
  "freestyle.ai": {
   "checked": "2026-12-17",
@@ -2127,7 +2127,7 @@
  },
  "front.page": {
   "checked": "2026-11-27",
-  "fails": 28
+  "fails": 29
  },
  "frontier.site": {
   "checked": "2026-12-17",
@@ -2158,7 +2158,7 @@
   "fails": 0
  },
  "galini.ai": {
-  "fails": 64
+  "fails": 65
  },
  "gbatteries.com": {
   "checked": "2026-12-17",
@@ -2181,7 +2181,7 @@
   "fails": 0
  },
  "general-instinct.com": {
-  "fails": 64
+  "fails": 65
  },
  "generalaviation.com": {
   "checked": "2026-12-17",
@@ -2192,7 +2192,7 @@
   "fails": 0
  },
  "generaltrajectory.com": {
-  "fails": 64
+  "fails": 65
  },
  "geo-jobe.com": {
   "checked": "2026-12-17",
@@ -2219,7 +2219,7 @@
   "fails": 0
  },
  "getbluma.com": {
-  "fails": 64
+  "fails": 65
  },
  "getcabal.com": {
   "checked": "2026-12-17",
@@ -2270,14 +2270,14 @@
   "fails": 0
  },
  "getironleap.io": {
-  "fails": 64
+  "fails": 65
  },
  "getjust.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "getkosh.com": {
-  "fails": 64
+  "fails": 65
  },
  "getlago.com": {
   "checked": "2026-12-17",
@@ -2340,7 +2340,7 @@
   "fails": 0
  },
  "getspine.ai": {
-  "fails": 64
+  "fails": 65
  },
  "getspokn.com": {
   "checked": "2026-12-17",
@@ -2367,7 +2367,7 @@
   "fails": 0
  },
  "gitbutler.com": {
-  "fails": 64
+  "fails": 65
  },
  "gitmcp.io": {
   "checked": "2026-12-17",
@@ -2427,17 +2427,17 @@
  },
  "gofmx.com": {
   "checked": "2026-11-25",
-  "fails": 32
+  "fails": 33
  },
  "gogograndparent.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "gojabu.com": {
-  "fails": 64
+  "fails": 65
  },
  "gojob.com": {
-  "fails": 64
+  "fails": 65
  },
  "golem.cloud": {
   "checked": "2026-12-17",
@@ -2456,14 +2456,14 @@
   "fails": 0
  },
  "gosats.io": {
-  "fails": 64
+  "fails": 65
  },
  "gotlanded.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "govguard.com": {
-  "fails": 64
+  "fails": 65
  },
  "grafbase.com": {
   "checked": "2026-12-17",
@@ -2471,7 +2471,7 @@
  },
  "graphide.com": {
   "checked": "2026-12-05",
-  "fails": 15
+  "fails": 16
  },
  "graphify.com": {
   "checked": "2026-12-17",
@@ -2486,7 +2486,7 @@
   "fails": 0
  },
  "greypointindustries.com": {
-  "fails": 64
+  "fails": 65
  },
  "gridium.com": {
   "checked": "2026-12-17",
@@ -2513,7 +2513,7 @@
   "fails": 0
  },
  "gullak.money": {
-  "fails": 64
+  "fails": 65
  },
  "gupy.io": {
   "checked": "2026-12-17",
@@ -2552,14 +2552,14 @@
   "fails": 0
  },
  "headforwards.com": {
-  "fails": 64
+  "fails": 65
  },
  "healiahealth.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "healthharbor.co": {
-  "fails": 64
+  "fails": 65
  },
  "heapanalytics.com": {
   "checked": "2026-12-17",
@@ -2578,7 +2578,7 @@
   "fails": 0
  },
  "helixnano.com": {
-  "fails": 64
+  "fails": 65
  },
  "hellocozmo.ai": {
   "checked": "2026-12-17",
@@ -2586,7 +2586,7 @@
  },
  "hellotrepo.com": {
   "checked": "2026-11-11",
-  "fails": 60
+  "fails": 61
  },
  "hemut.com": {
   "checked": "2026-12-17",
@@ -2669,14 +2669,14 @@
   "fails": 0
  },
  "hlaboratories.com": {
-  "fails": 64
+  "fails": 65
  },
  "hogaru.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "holaos.ai": {
-  "fails": 64
+  "fails": 65
  },
  "honeybadger.io": {
   "checked": "2026-12-17",
@@ -2691,7 +2691,7 @@
   "fails": 0
  },
  "hotglue.com": {
-  "fails": 64
+  "fails": 65
  },
  "hub.xyz": {
   "checked": "2026-12-17",
@@ -2707,7 +2707,7 @@
  },
  "hudson-labs.com": {
   "checked": "2026-11-26",
-  "fails": 29
+  "fails": 30
  },
  "hugo.events": {
   "checked": "2026-12-17",
@@ -2722,7 +2722,7 @@
   "fails": 0
  },
  "humandx.org": {
-  "fails": 64
+  "fails": 65
  },
  "humanegenomics.com": {
   "checked": "2026-12-17",
@@ -2773,14 +2773,14 @@
   "fails": 0
  },
  "icepanel.io": {
-  "fails": 64
+  "fails": 65
  },
  "icinga.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "idonethis.com": {
-  "fails": 64
+  "fails": 65
  },
  "ifsight.com": {
   "checked": "2026-12-17",
@@ -2795,7 +2795,7 @@
   "fails": 0
  },
  "illumelabs.ai": {
-  "fails": 64
+  "fails": 65
  },
  "imicrobes.com": {
   "checked": "2026-12-17",
@@ -2854,10 +2854,10 @@
   "fails": 0
  },
  "inpharmd.com": {
-  "fails": 64
+  "fails": 65
  },
  "inputright.com": {
-  "fails": 64
+  "fails": 65
  },
  "inquery.ai": {
   "checked": "2026-12-17",
@@ -2872,7 +2872,7 @@
   "fails": 0
  },
  "instacrops.com": {
-  "fails": 64
+  "fails": 65
  },
  "instantdb.com": {
   "checked": "2026-12-17",
@@ -2883,14 +2883,14 @@
   "fails": 0
  },
  "interaapps.de": {
-  "fails": 64
+  "fails": 65
  },
  "interfaze.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "intheroom.social": {
-  "fails": 64
+  "fails": 65
  },
  "intuit.com": {
   "checked": "2026-12-17",
@@ -2937,7 +2937,7 @@
   "fails": 0
  },
  "issen.com": {
-  "fails": 64
+  "fails": 65
  },
  "item.app": {
   "checked": "2026-12-17",
@@ -2953,7 +2953,7 @@
  },
  "jaaz.app": {
   "checked": "2026-12-12",
-  "fails": 6
+  "fails": 7
  },
  "jarmin.ai": {
   "checked": "2026-12-17",
@@ -2964,14 +2964,14 @@
   "fails": 0
  },
  "jestor.com": {
-  "fails": 64
+  "fails": 65
  },
  "jetadmin.io": {
-  "fails": 64
+  "fails": 65
  },
  "jinba.io": {
   "checked": "2026-11-29",
-  "fails": 23
+  "fails": 24
  },
  "jitter.video": {
   "checked": "2026-12-17",
@@ -2990,7 +2990,7 @@
   "fails": 0
  },
  "joinplanbase.com": {
-  "fails": 64
+  "fails": 65
  },
  "joinreframeapp.com": {
   "checked": "2026-12-17",
@@ -3009,7 +3009,7 @@
   "fails": 0
  },
  "julep.ai": {
-  "fails": 64
+  "fails": 65
  },
  "jupiterone.com": {
   "checked": "2026-12-17",
@@ -3028,7 +3028,7 @@
   "fails": 0
  },
  "kaagaz.app": {
-  "fails": 64
+  "fails": 65
  },
  "kairoxsys.com": {
   "checked": "2026-12-17",
@@ -3107,7 +3107,7 @@
   "fails": 0
  },
  "klic.studio": {
-  "fails": 64
+  "fails": 65
  },
  "kodezi.com": {
   "checked": "2026-12-17",
@@ -3146,7 +3146,7 @@
   "fails": 0
  },
  "kredi.mx": {
-  "fails": 64
+  "fails": 65
  },
  "kubeshop.io": {
   "checked": "2026-12-17",
@@ -3197,10 +3197,10 @@
   "fails": 0
  },
  "latted.com": {
-  "fails": 64
+  "fails": 65
  },
  "laylo.com": {
-  "fails": 64
+  "fails": 65
  },
  "leadbay.ai": {
   "checked": "2026-12-17",
@@ -3287,7 +3287,7 @@
   "fails": 0
  },
  "lighttwist.com": {
-  "fails": 64
+  "fails": 65
  },
  "ligo.bio": {
   "checked": "2026-12-17",
@@ -3346,20 +3346,20 @@
   "fails": 0
  },
  "lizza.link": {
-  "fails": 64
+  "fails": 65
  },
  "logica.cloud": {
-  "fails": 64
+  "fails": 65
  },
  "logical.io": {
-  "fails": 64
+  "fails": 65
  },
  "logisticsos.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "logseq.com": {
-  "fails": 64
+  "fails": 65
  },
  "loopfour.com": {
   "checked": "2026-12-17",
@@ -3382,7 +3382,7 @@
   "fails": 0
  },
  "lucenthq.com": {
-  "fails": 64
+  "fails": 65
  },
  "lucidic.ai": {
   "checked": "2026-12-17",
@@ -3413,14 +3413,14 @@
   "fails": 0
  },
  "lynks.com": {
-  "fails": 64
+  "fails": 65
  },
  "machine26.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "madebythomas.ai": {
-  "fails": 64
+  "fails": 65
  },
  "madethis.com": {
   "checked": "2026-12-17",
@@ -3439,7 +3439,7 @@
   "fails": 0
  },
  "magnaplay.com": {
-  "fails": 64
+  "fails": 65
  },
  "magnetictax.com": {
   "checked": "2026-12-17",
@@ -3466,14 +3466,14 @@
   "fails": 0
  },
  "mangomedical.io": {
-  "fails": 64
+  "fails": 65
  },
  "mantisbiotech.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "mantys.io": {
-  "fails": 64
+  "fails": 65
  },
  "marimo.io": {
   "checked": "2026-12-17",
@@ -3492,14 +3492,14 @@
   "fails": 0
  },
  "martini.film": {
-  "fails": 64
+  "fails": 65
  },
  "massivepixel.io": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "materee.id": {
-  "fails": 64
+  "fails": 65
  },
  "materialdepot.in": {
   "checked": "2026-12-17",
@@ -3518,7 +3518,7 @@
   "fails": 0
  },
  "mayvue.com": {
-  "fails": 64
+  "fails": 65
  },
  "mbodi.ai": {
   "checked": "2026-12-17",
@@ -3537,7 +3537,7 @@
   "fails": 0
  },
  "medpiper.com": {
-  "fails": 64
+  "fails": 65
  },
  "medplum.com": {
   "checked": "2026-12-17",
@@ -3556,7 +3556,7 @@
   "fails": 0
  },
  "meitre.com": {
-  "fails": 64
+  "fails": 65
  },
  "memberful.com": {
   "checked": "2026-12-17",
@@ -3571,7 +3571,7 @@
   "fails": 0
  },
  "mendelia.com": {
-  "fails": 64
+  "fails": 65
  },
  "mentalhappy.com": {
   "checked": "2026-12-17",
@@ -3634,24 +3634,24 @@
   "fails": 0
  },
  "mintplexlabs.com": {
-  "fails": 64
+  "fails": 65
  },
  "mirantis.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "mirurobotics.com": {
-  "fails": 64
+  "fails": 65
  },
  "miso.kr": {
-  "fails": 64
+  "fails": 65
  },
  "miyagilabs.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "mobileboost.io": {
-  "fails": 64
+  "fails": 65
  },
  "mobiusmaterials.com": {
   "checked": "2026-12-17",
@@ -3710,7 +3710,7 @@
   "fails": 0
  },
  "multica.ai": {
-  "fails": 64
+  "fails": 65
  },
  "multifactor.com": {
   "checked": "2026-12-17",
@@ -3721,7 +3721,7 @@
   "fails": 0
  },
  "musicarena.io": {
-  "fails": 64
+  "fails": 65
  },
  "muzz.com": {
   "checked": "2026-12-17",
@@ -3736,10 +3736,10 @@
   "fails": 0
  },
  "myeazipay.com": {
-  "fails": 64
+  "fails": 65
  },
  "myunowallet.com": {
-  "fails": 64
+  "fails": 65
  },
  "myvendy.com": {
   "checked": "2026-12-17",
@@ -3774,7 +3774,7 @@
   "fails": 0
  },
  "nestjs.com": {
-  "fails": 64
+  "fails": 65
  },
  "nestorup.com": {
   "checked": "2026-12-17",
@@ -3793,10 +3793,10 @@
   "fails": 0
  },
  "neuromorphic.vision": {
-  "fails": 64
+  "fails": 65
  },
  "nevamind.ai": {
-  "fails": 64
+  "fails": 65
  },
  "newsblur.com": {
   "checked": "2026-12-17",
@@ -3808,14 +3808,14 @@
  },
  "nextcloud.com": {
   "checked": "2026-12-17",
-  "fails": 0
+  "fails": 1
  },
  "nextpay.world": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "nexu.mx": {
-  "fails": 64
+  "fails": 65
  },
  "ngt.academy": {
   "checked": "2026-12-17",
@@ -3846,7 +3846,7 @@
   "fails": 0
  },
  "noso.so": {
-  "fails": 64
+  "fails": 65
  },
  "novu.co": {
   "checked": "2026-12-17",
@@ -3865,14 +3865,14 @@
   "fails": 0
  },
  "ntfy.sh": {
-  "fails": 64
+  "fails": 65
  },
  "nuagebiz.tech": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "numen.com": {
-  "fails": 64
+  "fails": 65
  },
  "numero.ai": {
   "checked": "2026-12-17",
@@ -3900,7 +3900,7 @@
  },
  "nuvocargo.com": {
   "checked": "2026-11-12",
-  "fails": 57
+  "fails": 58
  },
  "nuvola.tech": {
   "checked": "2026-12-17",
@@ -3931,7 +3931,7 @@
   "fails": 0
  },
  "odastudio.ai": {
-  "fails": 64
+  "fails": 65
  },
  "odoo.com": {
   "checked": "2026-12-17",
@@ -3946,7 +3946,7 @@
   "fails": 0
  },
  "oliolabs.co": {
-  "fails": 64
+  "fails": 65
  },
  "ollieorder.com": {
   "checked": "2026-12-17",
@@ -3985,7 +3985,7 @@
   "fails": 0
  },
  "onefin.in": {
-  "fails": 64
+  "fails": 65
  },
  "onehash.ai": {
   "checked": "2026-12-17",
@@ -4025,7 +4025,7 @@
  },
  "opencitylabs.it": {
   "checked": "2026-11-27",
-  "fails": 28
+  "fails": 29
  },
  "opencraft.com": {
   "checked": "2026-12-17",
@@ -4036,17 +4036,17 @@
   "fails": 0
  },
  "openebs.io": {
-  "fails": 64
+  "fails": 65
  },
  "openfoundry.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "openintake.ai": {
-  "fails": 64
+  "fails": 65
  },
  "openlakehq.com": {
-  "fails": 64
+  "fails": 65
  },
  "openlayer.com": {
   "checked": "2026-12-17",
@@ -4061,14 +4061,14 @@
   "fails": 0
  },
  "openpipe.ai": {
-  "fails": 64
+  "fails": 65
  },
  "openrelay.inc": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "opensaas.sh": {
-  "fails": 64
+  "fails": 65
  },
  "opensrcsec.com": {
   "checked": "2026-12-17",
@@ -4083,14 +4083,14 @@
   "fails": 0
  },
  "openviking.ai": {
-  "fails": 64
+  "fails": 65
  },
  "openwhispr.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "operatechnologies.com": {
-  "fails": 64
+  "fails": 65
  },
  "operonsolutions.com": {
   "checked": "2026-12-17",
@@ -4105,14 +4105,14 @@
   "fails": 0
  },
  "orbio.earth": {
-  "fails": 64
+  "fails": 65
  },
  "orchid.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "orchid.health": {
-  "fails": 64
+  "fails": 65
  },
  "ordermentum.com": {
   "checked": "2026-12-17",
@@ -4127,10 +4127,10 @@
   "fails": 0
  },
  "ornadyne.com": {
-  "fails": 64
+  "fails": 65
  },
  "osism.tech": {
-  "fails": 64
+  "fails": 65
  },
  "osium.ai": {
   "checked": "2026-12-17",
@@ -4157,7 +4157,7 @@
   "fails": 0
  },
  "outtalent.com": {
-  "fails": 64
+  "fails": 65
  },
  "overshoot.ai": {
   "checked": "2026-12-17",
@@ -4189,7 +4189,7 @@
  },
  "palettelabs.com": {
   "checked": "2026-11-13",
-  "fails": 55
+  "fails": 56
  },
  "palitronica.com": {
   "checked": "2026-12-17",
@@ -4208,7 +4208,7 @@
   "fails": 0
  },
  "pangea.app": {
-  "fails": 64
+  "fails": 65
  },
  "pango.ai": {
   "checked": "2026-12-17",
@@ -4243,10 +4243,10 @@
   "fails": 0
  },
  "parrotapp.com": {
-  "fails": 64
+  "fails": 65
  },
  "parsagon.io": {
-  "fails": 64
+  "fails": 65
  },
  "parse.bot": {
   "checked": "2026-12-17",
@@ -4273,14 +4273,14 @@
   "fails": 0
  },
  "pave-robotics.com": {
-  "fails": 64
+  "fails": 65
  },
  "paveai.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "paylocity.com": {
-  "fails": 64
+  "fails": 65
  },
  "paywithlocus.com": {
   "checked": "2026-12-17",
@@ -4320,7 +4320,7 @@
  },
  "permit.io": {
   "checked": "2026-12-15",
-  "fails": 3
+  "fails": 4
  },
  "persist-ai.com": {
   "checked": "2026-12-17",
@@ -4335,7 +4335,7 @@
   "fails": 0
  },
  "petrarch.co": {
-  "fails": 64
+  "fails": 65
  },
  "pex.com": {
   "checked": "2026-12-17",
@@ -4350,7 +4350,7 @@
   "fails": 0
  },
  "philon.ai": {
-  "fails": 64
+  "fails": 65
  },
  "photoprism.app": {
   "checked": "2026-12-17",
@@ -4361,20 +4361,20 @@
   "fails": 0
  },
  "pickle.com": {
-  "fails": 64
+  "fails": 65
  },
  "picknik.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "pidedirecto.mx": {
-  "fails": 64
+  "fails": 65
  },
  "pigeondocuments.com": {
-  "fails": 64
+  "fails": 65
  },
  "pillar.io": {
-  "fails": 64
+  "fails": 65
  },
  "pineparkhealth.com": {
   "checked": "2026-12-17",
@@ -4389,13 +4389,13 @@
   "fails": 0
  },
  "pipekit.io": {
-  "fails": 64
+  "fails": 65
  },
  "pirislabs.io": {
-  "fails": 64
+  "fails": 65
  },
  "pirsch.io": {
-  "fails": 64
+  "fails": 65
  },
  "plakar.io": {
   "checked": "2026-12-17",
@@ -4414,10 +4414,10 @@
   "fails": 0
  },
  "playdreamworld.com": {
-  "fails": 64
+  "fails": 65
  },
  "plena.health": {
-  "fails": 64
+  "fails": 65
  },
  "plex.tv": {
   "checked": "2026-12-17",
@@ -4433,7 +4433,7 @@
  },
  "plutis.io": {
   "checked": "2026-11-25",
-  "fails": 31
+  "fails": 32
  },
  "pola.rs": {
   "checked": "2026-12-17",
@@ -4461,7 +4461,7 @@
  },
  "pops.fyi": {
   "checked": "2026-11-19",
-  "fails": 44
+  "fails": 45
  },
  "port.io": {
   "checked": "2026-12-17",
@@ -4480,14 +4480,14 @@
   "fails": 0
  },
  "powerrouter.io": {
-  "fails": 64
+  "fails": 65
  },
  "pragma.co": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "pragmaticleaders.io": {
-  "fails": 64
+  "fails": 65
  },
  "precip.ai": {
   "checked": "2026-12-17",
@@ -4502,10 +4502,10 @@
   "fails": 0
  },
  "predictmobile.com": {
-  "fails": 64
+  "fails": 65
  },
  "prembly.com": {
-  "fails": 64
+  "fails": 65
  },
  "prenda.com": {
   "checked": "2026-12-17",
@@ -4533,7 +4533,7 @@
  },
  "princeps.dev": {
   "checked": "2026-11-21",
-  "fails": 40
+  "fails": 41
  },
  "prisma.io": {
   "checked": "2026-12-17",
@@ -4544,7 +4544,7 @@
   "fails": 0
  },
  "prized.dev": {
-  "fails": 64
+  "fails": 65
  },
  "probo.com": {
   "checked": "2026-12-17",
@@ -4571,7 +4571,7 @@
   "fails": 0
  },
  "prooftrading.com": {
-  "fails": 64
+  "fails": 65
  },
  "propexo.com": {
   "checked": "2026-12-17",
@@ -4590,7 +4590,7 @@
   "fails": 0
  },
  "provenskincare.com": {
-  "fails": 64
+  "fails": 65
  },
  "provision.com": {
   "checked": "2026-12-17",
@@ -4621,7 +4621,7 @@
   "fails": 0
  },
  "puter.com": {
-  "fails": 64
+  "fails": 65
  },
  "pyannote.ai": {
   "checked": "2026-12-17",
@@ -4632,10 +4632,10 @@
   "fails": 0
  },
  "pyrls.com": {
-  "fails": 64
+  "fails": 65
  },
  "qfex.com": {
-  "fails": 64
+  "fails": 65
  },
  "qovery.com": {
   "checked": "2026-12-17",
@@ -4646,10 +4646,10 @@
   "fails": 0
  },
  "quadrant.health": {
-  "fails": 64
+  "fails": 65
  },
  "quant-ux.com": {
-  "fails": 64
+  "fails": 65
  },
  "quickchat.ai": {
   "checked": "2026-12-17",
@@ -4664,10 +4664,10 @@
   "fails": 0
  },
  "quikpago.com": {
-  "fails": 64
+  "fails": 65
  },
  "quill.co": {
-  "fails": 64
+  "fails": 65
  },
  "quillbills.com": {
   "checked": "2026-12-17",
@@ -4686,21 +4686,21 @@
   "fails": 0
  },
  "raga.ai": {
-  "fails": 64
+  "fails": 65
  },
  "ragas.io": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "rainbow.me": {
-  "fails": 64
+  "fails": 65
  },
  "ralo.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "randomlabs.ai": {
-  "fails": 64
+  "fails": 65
  },
  "ranenetwork.com": {
   "checked": "2026-12-17",
@@ -4716,7 +4716,7 @@
  },
  "ratlog.space": {
   "checked": "2026-12-15",
-  "fails": 3
+  "fails": 4
  },
  "ravion.com": {
   "checked": "2026-12-17",
@@ -4731,7 +4731,7 @@
   "fails": 0
  },
  "rct.ai": {
-  "fails": 64
+  "fails": 65
  },
  "reactiveops.com": {
   "checked": "2026-12-17",
@@ -4750,7 +4750,7 @@
   "fails": 0
  },
  "reasonblocks.com": {
-  "fails": 64
+  "fails": 65
  },
  "rebill.com": {
   "checked": "2026-12-17",
@@ -4765,10 +4765,10 @@
   "fails": 0
  },
  "recurrency.com": {
-  "fails": 64
+  "fails": 65
  },
  "recurse.com": {
-  "fails": 64
+  "fails": 65
  },
  "red-gate.com": {
   "checked": "2026-12-17",
@@ -4779,7 +4779,7 @@
   "fails": 0
  },
  "redbrickai.com": {
-  "fails": 64
+  "fails": 65
  },
  "reditus.space": {
   "checked": "2026-12-17",
@@ -4798,7 +4798,7 @@
   "fails": 0
  },
  "reducer.co.uk": {
-  "fails": 64
+  "fails": 65
  },
  "refresh.dev": {
   "checked": "2026-12-17",
@@ -4813,7 +4813,7 @@
   "fails": 0
  },
  "rejoyhealth.com": {
-  "fails": 64
+  "fails": 65
  },
  "rekursiv.ai": {
   "checked": "2026-12-17",
@@ -4828,7 +4828,7 @@
   "fails": 0
  },
  "relvy.ai": {
-  "fails": 64
+  "fails": 65
  },
  "remedial.health": {
   "checked": "2026-12-17",
@@ -4891,14 +4891,14 @@
   "fails": 0
  },
  "revoy.com": {
-  "fails": 64
+  "fails": 65
  },
  "revyl.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "rgilabs.com": {
-  "fails": 64
+  "fails": 65
  },
  "rhodecode.com": {
   "checked": "2026-12-17",
@@ -4917,7 +4917,7 @@
   "fails": 0
  },
  "rio.dev": {
-  "fails": 64
+  "fails": 65
  },
  "rippling.com": {
   "checked": "2026-12-17",
@@ -4928,7 +4928,7 @@
   "fails": 0
  },
  "riverbank.sh": {
-  "fails": 64
+  "fails": 65
  },
  "rivermarkets.com": {
   "checked": "2026-12-17",
@@ -4955,30 +4955,30 @@
   "fails": 0
  },
  "rocketable.com": {
-  "fails": 64
+  "fails": 65
  },
  "roomstorm.com": {
-  "fails": 64
+  "fails": 65
  },
  "roserocket.com": {
-  "fails": 64
+  "fails": 65
  },
  "roundabout.tech": {
-  "fails": 64
+  "fails": 65
  },
  "routant.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "rowboatlabs.com": {
-  "fails": 64
+  "fails": 65
  },
  "rowflow.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "rownd.ai": {
-  "fails": 64
+  "fails": 65
  },
  "rtcamp.com": {
   "checked": "2026-12-17",
@@ -4989,7 +4989,7 @@
   "fails": 0
  },
  "runlocal.ai": {
-  "fails": 64
+  "fails": 65
  },
  "runparagon.com": {
   "checked": "2026-12-17",
@@ -5017,24 +5017,24 @@
  },
  "ryft.io": {
   "checked": "2026-11-20",
-  "fails": 42
+  "fails": 43
  },
  "safedep.io": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "safetywing.com": {
-  "fails": 64
+  "fails": 65
  },
  "sagaland.ai": {
-  "fails": 64
+  "fails": 65
  },
  "sakneen.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "salarybook.co.in": {
-  "fails": 64
+  "fails": 65
  },
  "saleor.io": {
   "checked": "2026-12-17",
@@ -5050,10 +5050,10 @@
  },
  "samora.ai": {
   "checked": "2026-11-20",
-  "fails": 42
+  "fails": 43
  },
  "sandra-ai.com": {
-  "fails": 64
+  "fails": 65
  },
  "sanifu.ai": {
   "checked": "2026-12-17",
@@ -5072,7 +5072,7 @@
   "fails": 0
  },
  "saudara.ai": {
-  "fails": 64
+  "fails": 65
  },
  "sayr.io": {
   "checked": "2026-12-17",
@@ -5087,7 +5087,7 @@
   "fails": 0
  },
  "schemeflow.com": {
-  "fails": 64
+  "fails": 65
  },
  "sciloop.dev": {
   "checked": "2026-12-17",
@@ -5106,7 +5106,7 @@
   "fails": 0
  },
  "screenshottocode.com": {
-  "fails": 64
+  "fails": 65
  },
  "scrimba.com": {
   "checked": "2026-12-17",
@@ -5149,28 +5149,28 @@
   "fails": 0
  },
  "sennu.ai": {
-  "fails": 64
+  "fails": 65
  },
  "sensible.bio": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "senso.ai": {
-  "fails": 64
+  "fails": 65
  },
  "seoinc.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "sequinai.com": {
-  "fails": 64
+  "fails": 65
  },
  "serenedb.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "sero.so": {
-  "fails": 64
+  "fails": 65
  },
  "serpapi.com": {
   "checked": "2026-12-17",
@@ -5194,7 +5194,7 @@
  },
  "shardeum.org": {
   "checked": "2026-11-13",
-  "fails": 56
+  "fails": 57
  },
  "sharetribe.com": {
   "checked": "2026-12-17",
@@ -5205,7 +5205,7 @@
   "fails": 0
  },
  "sharpe.sh": {
-  "fails": 64
+  "fails": 65
  },
  "sheetjs.com": {
   "checked": "2026-12-17",
@@ -5260,7 +5260,7 @@
   "fails": 0
  },
  "siphoxhealth.com": {
-  "fails": 64
+  "fails": 65
  },
  "sitefire.ai": {
   "checked": "2026-12-17",
@@ -5327,7 +5327,7 @@
   "fails": 0
  },
  "sonatoria.com": {
-  "fails": 64
+  "fails": 65
  },
  "soniahealth.com": {
   "checked": "2026-12-17",
@@ -5362,7 +5362,7 @@
   "fails": 0
  },
  "spennyapp.com": {
-  "fails": 64
+  "fails": 65
  },
  "spice.ai": {
   "checked": "2026-12-17",
@@ -5405,14 +5405,14 @@
   "fails": 0
  },
  "stafbook.com": {
-  "fails": 64
+  "fails": 65
  },
  "stakpak.dev": {
-  "fails": 64
+  "fails": 65
  },
  "standardmachines.com": {
   "checked": "2026-11-16",
-  "fails": 49
+  "fails": 50
  },
  "standout.work": {
   "checked": "2026-12-17",
@@ -5435,7 +5435,7 @@
   "fails": 0
  },
  "stayflexi.com": {
-  "fails": 64
+  "fails": 65
  },
  "stellarsleep.com": {
   "checked": "2026-12-17",
@@ -5454,14 +5454,14 @@
   "fails": 0
  },
  "stockunlock.com": {
-  "fails": 64
+  "fails": 65
  },
  "stokespace.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "stormy.ai": {
-  "fails": 64
+  "fails": 65
  },
  "strac.io": {
   "checked": "2026-12-17",
@@ -5488,7 +5488,7 @@
   "fails": 0
  },
  "strongcompute.com": {
-  "fails": 64
+  "fails": 65
  },
  "struct.ai": {
   "checked": "2026-12-17",
@@ -5496,10 +5496,10 @@
  },
  "studysoup.com": {
   "checked": "2026-11-12",
-  "fails": 58
+  "fails": 59
  },
  "studystream.live": {
-  "fails": 64
+  "fails": 65
  },
  "suitecrm.com": {
   "checked": "2026-12-17",
@@ -5514,7 +5514,7 @@
   "fails": 0
  },
  "sunlightapi.com": {
-  "fails": 64
+  "fails": 65
  },
  "superagent.sh": {
   "checked": "2026-12-17",
@@ -5526,17 +5526,17 @@
  },
  "superbar.ai": {
   "checked": "2026-12-08",
-  "fails": 11
+  "fails": 12
  },
  "superdesign.dev": {
-  "fails": 64
+  "fails": 65
  },
  "superglue.ai": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "superlog.sh": {
-  "fails": 64
+  "fails": 65
  },
  "supermemory.ai": {
   "checked": "2026-12-17",
@@ -5551,7 +5551,7 @@
   "fails": 0
  },
  "sureformhq.com": {
-  "fails": 64
+  "fails": 65
  },
  "surevine.com": {
   "checked": "2026-12-17",
@@ -5574,7 +5574,7 @@
   "fails": 0
  },
  "swiggy.com": {
-  "fails": 64
+  "fails": 65
  },
  "syde.com": {
   "checked": "2026-12-17",
@@ -5593,7 +5593,7 @@
   "fails": 0
  },
  "synaraops.com": {
-  "fails": 64
+  "fails": 65
  },
  "sync.so": {
   "checked": "2026-12-17",
@@ -5608,7 +5608,7 @@
   "fails": 0
  },
  "synnada.ai": {
-  "fails": 64
+  "fails": 65
  },
  "synphony.co": {
   "checked": "2026-12-17",
@@ -5639,14 +5639,14 @@
   "fails": 0
  },
  "tagmango.com": {
-  "fails": 64
+  "fails": 65
  },
  "taigabilling.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "talc.ai": {
-  "fails": 64
+  "fails": 65
  },
  "talentpluto.com": {
   "checked": "2026-12-17",
@@ -5657,14 +5657,14 @@
   "fails": 0
  },
  "tappityapp.com": {
-  "fails": 64
+  "fails": 65
  },
  "taskade.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "tasker.ai": {
-  "fails": 64
+  "fails": 65
  },
  "tasklet.ai": {
   "checked": "2026-12-17",
@@ -5719,17 +5719,17 @@
   "fails": 0
  },
  "terapify.com": {
-  "fails": 64
+  "fails": 65
  },
  "termii.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "terrakotta.ai": {
-  "fails": 64
+  "fails": 65
  },
  "terranox.ai": {
-  "fails": 64
+  "fails": 65
  },
  "terrateam.io": {
   "checked": "2026-12-17",
@@ -5740,7 +5740,7 @@
   "fails": 0
  },
  "tether.to": {
-  "fails": 64
+  "fails": 65
  },
  "thealttex.com": {
   "checked": "2026-12-17",
@@ -5767,7 +5767,7 @@
   "fails": 0
  },
  "theliva.ai": {
-  "fails": 64
+  "fails": 65
  },
  "themobilereality.com": {
   "checked": "2026-12-17",
@@ -5786,7 +5786,7 @@
   "fails": 0
  },
  "thethirdplace.is": {
-  "fails": 64
+  "fails": 65
  },
  "thirdlayer.inc": {
   "checked": "2026-12-17",
@@ -5801,7 +5801,7 @@
   "fails": 0
  },
  "ticketwallet.com": {
-  "fails": 64
+  "fails": 65
  },
  "tiendacrypto.com": {
   "checked": "2026-12-17",
@@ -5832,7 +5832,7 @@
   "fails": 0
  },
  "toasttab.com": {
-  "fails": 64
+  "fails": 65
  },
  "tolemi.com": {
   "checked": "2026-12-17",
@@ -5847,21 +5847,21 @@
   "fails": 0
  },
  "toothy.ai": {
-  "fails": 64
+  "fails": 65
  },
  "topkey.io": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "topship.africa": {
-  "fails": 64
+  "fails": 65
  },
  "tornyol.com": {
-  "fails": 64
+  "fails": 65
  },
  "touchandpay.me": {
   "checked": "2026-11-17",
-  "fails": 48
+  "fails": 49
  },
  "tracerml.ai": {
   "checked": "2026-12-17",
@@ -5888,7 +5888,7 @@
   "fails": 0
  },
  "transastra.com": {
-  "fails": 64
+  "fails": 65
  },
  "transfeera.com": {
   "checked": "2026-12-17",
@@ -5899,7 +5899,7 @@
   "fails": 0
  },
  "trapezehealth.com": {
-  "fails": 64
+  "fails": 65
  },
  "treez.io": {
   "checked": "2026-12-17",
@@ -5914,10 +5914,10 @@
   "fails": 0
  },
  "triply.co": {
-  "fails": 64
+  "fails": 65
  },
  "true3d.com": {
-  "fails": 64
+  "fails": 65
  },
  "truemetrics.io": {
   "checked": "2026-12-17",
@@ -5928,7 +5928,7 @@
   "fails": 0
  },
  "tryalchemize.com": {
-  "fails": 64
+  "fails": 65
  },
  "trychert.com": {
   "checked": "2026-12-17",
@@ -5939,17 +5939,17 @@
   "fails": 0
  },
  "trydock.ai": {
-  "fails": 64
+  "fails": 65
  },
  "tryhelium.com": {
-  "fails": 64
+  "fails": 65
  },
  "trykarat.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "trykura.com": {
-  "fails": 64
+  "fails": 65
  },
  "trymaximal.com": {
   "checked": "2026-12-17",
@@ -5960,10 +5960,10 @@
   "fails": 0
  },
  "trynearby.com": {
-  "fails": 64
+  "fails": 65
  },
  "tryoctapulse.com": {
-  "fails": 64
+  "fails": 65
  },
  "tryopentag.com": {
   "checked": "2026-12-17",
@@ -5974,21 +5974,21 @@
   "fails": 0
  },
  "tryrote.com": {
-  "fails": 64
+  "fails": 65
  },
  "trystratify.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "trysummon.com": {
-  "fails": 64
+  "fails": 65
  },
  "tryterra.co": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "tryterracotta.com": {
-  "fails": 64
+  "fails": 65
  },
  "trytruewind.com": {
   "checked": "2026-12-17",
@@ -6075,7 +6075,7 @@
   "fails": 0
  },
  "unum.cloud": {
-  "fails": 64
+  "fails": 65
  },
  "upcall.com": {
   "checked": "2026-12-17",
@@ -6134,7 +6134,7 @@
   "fails": 0
  },
  "usefr.com": {
-  "fails": 64
+  "fails": 65
  },
  "useocular.com": {
   "checked": "2026-12-17",
@@ -6157,7 +6157,7 @@
   "fails": 0
  },
  "usereframe.ai": {
-  "fails": 64
+  "fails": 65
  },
  "useterse.ai": {
   "checked": "2026-12-17",
@@ -6184,14 +6184,14 @@
   "fails": 0
  },
  "varos.com": {
-  "fails": 64
+  "fails": 65
  },
  "vates.tech": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "vaultpay.io": {
-  "fails": 64
+  "fails": 65
  },
  "vectorlegal.com": {
   "checked": "2026-12-17",
@@ -6210,8 +6210,8 @@
   "fails": 0
  },
  "velontra.com": {
-  "checked": "2026-12-16",
-  "fails": 2
+  "checked": "2026-12-17",
+  "fails": 0
  },
  "velt.dev": {
   "checked": "2026-12-17",
@@ -6226,18 +6226,18 @@
   "fails": 0
  },
  "vendra.io": {
-  "fails": 64
+  "fails": 65
  },
  "vendure.io": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "venue.ink": {
-  "fails": 64
+  "fails": 65
  },
  "verdictmachine.com": {
   "checked": "2026-12-02",
-  "fails": 20
+  "fails": 21
  },
  "verdun.ai": {
   "checked": "2026-12-17",
@@ -6264,14 +6264,14 @@
   "fails": 0
  },
  "vespin.dev": {
-  "fails": 64
+  "fails": 65
  },
  "vetnio.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "vetrec.io": {
-  "fails": 64
+  "fails": 65
  },
  "vibeflow.ai": {
   "checked": "2026-12-17",
@@ -6287,10 +6287,10 @@
  },
  "vidyard.com": {
   "checked": "2026-12-17",
-  "fails": 0
+  "fails": 1
  },
  "villagelabs.app": {
-  "fails": 64
+  "fails": 65
  },
  "vincoed.com": {
   "checked": "2026-12-17",
@@ -6309,7 +6309,7 @@
   "fails": 0
  },
  "vmware.com": {
-  "fails": 64
+  "fails": 65
  },
  "vocode.dev": {
   "checked": "2026-12-17",
@@ -6320,7 +6320,7 @@
   "fails": 0
  },
  "vorflux.ai": {
-  "fails": 64
+  "fails": 65
  },
  "vshn.ch": {
   "checked": "2026-12-17",
@@ -6399,7 +6399,7 @@
   "fails": 0
  },
  "wealor.ai": {
-  "fails": 64
+  "fails": 65
  },
  "webdevstudios.com": {
   "checked": "2026-12-17",
@@ -6442,7 +6442,7 @@
   "fails": 0
  },
  "wherobots.com": {
-  "fails": 64
+  "fails": 65
  },
  "whitecapseo.com": {
   "checked": "2026-12-17",
@@ -6462,7 +6462,7 @@
  },
  "wideframe.com": {
   "checked": "2026-12-14",
-  "fails": 4
+  "fails": 5
  },
  "wikihow.com": {
   "checked": "2026-12-17",
@@ -6481,7 +6481,7 @@
   "fails": 0
  },
  "windwalk.com": {
-  "fails": 64
+  "fails": 65
  },
  "wingmanlaw.com": {
   "checked": "2026-12-17",
@@ -6528,14 +6528,14 @@
   "fails": 0
  },
  "wordware.ai": {
-  "fails": 64
+  "fails": 65
  },
  "workflow86.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "wren.co": {
-  "fails": 64
+  "fails": 65
  },
  "wyeworks.com": {
   "checked": "2026-12-17",
@@ -6562,10 +6562,10 @@
   "fails": 0
  },
  "xulux.ai": {
-  "fails": 64
+  "fails": 65
  },
  "y0n3da.xyz": {
-  "fails": 64
+  "fails": 65
  },
  "yahooinc.com": {
   "checked": "2026-12-17",
@@ -6613,14 +6613,14 @@
  },
  "zama.ai": {
   "checked": "2026-12-11",
-  "fails": 7
+  "fails": 8
  },
  "zaplar.com": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "zaymo.com": {
-  "fails": 64
+  "fails": 65
  },
  "zeit.io": {
   "checked": "2026-12-17",
@@ -6643,7 +6643,7 @@
   "fails": 0
  },
  "zenysis.com": {
-  "fails": 64
+  "fails": 65
  },
  "zeonsystems.ai": {
   "checked": "2026-12-17",
@@ -6658,10 +6658,10 @@
   "fails": 0
  },
  "zeptonow.com": {
-  "fails": 64
+  "fails": 65
  },
  "zeroheight.com": {
-  "fails": 64
+  "fails": 65
  },
  "zeropath.com": {
   "checked": "2026-12-17",
@@ -6680,17 +6680,17 @@
   "fails": 0
  },
  "zignaly.io": {
-  "fails": 64
+  "fails": 65
  },
  "zolar.de": {
   "checked": "2026-12-17",
   "fails": 0
  },
  "zolvo.com": {
-  "fails": 64
+  "fails": 65
  },
  "zootools.co": {
-  "fails": 64
+  "fails": 65
  },
  "zscc.ai": {
   "checked": "2026-12-17",

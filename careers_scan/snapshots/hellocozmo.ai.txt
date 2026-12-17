@@ -42,12 +42,12 @@ Yes. Each office sets its own list, hours and service area.
 How long does a new location take?
 Most offices are live within a week. The first days are setup and testing, then the agent takes calls for a few hours a day before it goes to 24/7.
 Hear Cozmo answer as your company.
-Enter your website and your phone number, and an agent set up for your company will call you.
+Enter your name, your website and your phone number, and an agent set up for your company will call you.
 An agent set up from your own website
 It asks what a coordinator would ask on a new loss
 Nothing to install or set up on your side
 Get a call from Cozmo
-Fill in two fields and Cozmo calls you.
+Fill in three fields and Cozmo calls you.
 By selecting Call me now you agree that Cozmo AI may call this number with an AI agent. Calls are recorded.
 Or book a demo with the team.
 Related products

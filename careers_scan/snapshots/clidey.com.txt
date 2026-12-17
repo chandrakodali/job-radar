@@ -1,7 +1,7 @@
 Careers at Clidey
 Help us build what's next.
 Take a problem from idea to production and own the outcome, on a technical team where your decisions matter.
-See open roles ↓
+Explore roles ↓
 About us
 Infrastructure for the modern data stack.
 Clidey builds infrastructure for the modern data stack. Our flagship product, WhoDB, lets teams connect, explore, and understand their data without giving up control of it. WhoDB Community is our open-source database workspace.
@@ -19,8 +19,7 @@ THE INTERVIEW
 We care more about how you think than how many technologies are on your CV. Expect to talk through things you've built, decisions you've made, and how you debug and learn unfamiliar systems.
 COMPENSATION
 Competitive salary and meaningful equity, based on experience and fit.
-Open roles
-APPLICATIONS CLOSE NOV 15
+Roles at Clidey
 THE ROLE
 This isn't a ticket-execution role. You take a problem from idea to production and own the outcome. That means understanding it, designing the solution, building it, testing it, deploying it, and finishing it.
 Go TypeScript React Kubernetes AWS / GCP PostgreSQL Distributed systems
@@ -30,5 +29,5 @@ PROBABLY NOT FOR YOU IF − You need to be told exactly what to work on − "My 
 If you're the kind of engineer who sees a problem and thinks "I'll figure it out," send us your CV and, more importantly, show us something you've built. Apply →
 Don't see your role? Tell us what you'd build.
 Careers
-Show us what you’ve built.
-Send your CV link and a project you’re proud of. The Clidey team will review your application.
+Tell us about your work.
+Send your CV link and an example of work you’re proud of.

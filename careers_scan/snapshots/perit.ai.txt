@@ -1,50 +1,88 @@
 Open roles
-11 roles open right now.
+21 roles open right now.
 Every listing shows the pay the posting carries, before you click. 925 people have applied across these postings so far.
-AI Data Annotation (Fixed Term)
+Word alignment
+German Freelance AI Data Annotator (Alignment)
+Align every spoken word in German audio to its exact place in the transcript. Work any hours, from anywhere.
+Pay
+$130
+Type
+Freelance
+Location
+Remote
+Posted
+17 Dec 2026
+Apply View role
 Transcription
-Listen to audio, check the transcript against what was actually said, and apply the guideline consistently.
-Contract · India (Remote) · posted 8 Sept 2026
-$260–365 / month Apply by form
-View role
-AI Data Annotation (FTC)
-The same transcription work on a full-time footing, for people who want the hours rather than the flexibility.
-Full-time · India (Remote) · posted 7 Sept 2026
-AI Data Annotation (Remote)
-Transcription review, fully remote, open to candidates based around Bengaluru.
-Contract · Bengaluru, Karnataka, India (Remote) · posted 7 Sept 2026
-Freelance AI Data Annotation (Alignment)
-Word alignment 200 applicants
-Put every spoken word where it belongs in the timeline. No fixed schedule, no weekly minimum.
-Freelance · Bengaluru, Karnataka, India (Remote) · posted 21 Sept 2026
-$17–31 / audio hour Apply by form
-AI Data Annotation (Fixed Term Contract)
-Transcription 200 applicants
-Fixed-term transcription work on the Bengaluru posting, fully remote.
-Contract · Bengaluru, Karnataka, India (Remote) · posted 19 Sept 2026
-Audio Conversation Rater (Fixed Contract)
-Voice rating 142 applicants
-Rate what an AI voice agent said and how it sounded, and defend every score in your own words.
-$260 / month Apply by form
-Freelance Audio Conversation Rater
-Voice rating 183 applicants
-The same rating work, freelance — 30 to 50 hours a week, on your own schedule.
-Freelance · Bengaluru, Karnataka, India (Remote) · posted 19 Sept 2026
-$210–315 / month Apply by form
-Hindi Freelance AI Data Annotator (Transcription)
-Transcribe and check Hindi audio against the guideline. Work any hours, from anywhere.
-Freelance · India (Remote) · posted 22 Sept 2026
-Rate on application Apply by form
-Spanish Freelance AI Data Annotator (Transcription)
-Transcribe and check Spanish audio against the guideline. Work any hours, from anywhere.
-Freelance · France (Remote) · posted 24 Sept 2026
-Chinese Freelance AI Data Annotator (Transcription)
-Transcribe and check Chinese audio against the guideline, paid per hour of audio you deliver.
-Freelance · Singapore · Malaysia (Remote) · posted 24 Sept 2026
-$45 / audio hour Apply by form
 German Freelance AI Data Annotator (Transcription)
 Transcribe and check German audio against the guideline. Work any hours, from anywhere.
-Freelance · Switzerland · Austria (Remote) · posted 24 Sept 2026
+$60
+Switzerland · Austria (Remote)
+24 Sept 2026
+French Freelance AI Data Annotator (Alignment)
+Align every spoken word in French audio to its exact place in the transcript. Work any hours, from anywhere.
+Rate on application
+French Freelance AI Data Annotator (Transcription)
+Transcribe and check French audio against the guideline. Work any hours, from anywhere.
+Italian Freelance AI Data Annotator (Alignment)
+Align every spoken word in Italian audio to its exact place in the transcript. Work any hours, from anywhere.
+$80
+Italian Freelance AI Data Annotator (Transcription)
+Transcribe and check Italian audio against the guideline. Work any hours, from anywhere.
+$30
+Spanish Freelance AI Data Annotator (Alignment)
+Align every spoken word in Spanish audio to its exact place in the transcript. Work any hours, from anywhere.
+$100
+Spanish Freelance AI Data Annotator (Transcription)
+Transcribe and check Spanish audio against the guideline. Work any hours, from anywhere.
+$50
+France (Remote)
+Portuguese Freelance AI Data Annotator (Alignment)
+Align every spoken word in Portuguese audio to its exact place in the transcript. Work any hours, from anywhere.
+Portuguese Freelance AI Data Annotator (Transcription)
+Transcribe and check Portuguese audio against the guideline. Work any hours, from anywhere.
+AI Data Annotation (Fixed Term)
+Listen to audio, check the transcript against what was actually said, and apply the guideline consistently.
+$260–365 per month
+Contract
+India (Remote)
+8 Sept 2026
+AI Data Annotation (FTC)
+The same transcription work on a full-time footing, for people who want the hours rather than the flexibility.
+Full-time
+7 Sept 2026
+AI Data Annotation (Remote)
+Transcription review, fully remote, open to candidates based around Bengaluru.
+Bengaluru, Karnataka, India (Remote)
+Freelance AI Data Annotation (Alignment)
+Put every spoken word where it belongs in the timeline. No fixed schedule, no weekly minimum.
+$17–31 per audio hour
+21 Sept 2026
+Applicants
+200
+AI Data Annotation (Fixed Term Contract)
+Fixed-term transcription work on the Bengaluru posting, fully remote.
+19 Sept 2026
+Voice rating
+Audio Conversation Rater (Fixed Contract)
+Rate what an AI voice agent said and how it sounded, and defend every score in your own words.
+$260 per month
+142
+Freelance Audio Conversation Rater
+The same rating work, freelance — 30 to 50 hours a week, on your own schedule.
+$210–315 per month
+183
+Hindi Freelance AI Data Annotator (Alignment)
+Align every spoken word in Hindi audio to its exact place in the transcript. Work any hours, from anywhere.
+Hindi Freelance AI Data Annotator (Transcription)
+Transcribe and check Hindi audio against the guideline. Work any hours, from anywhere.
+22 Sept 2026
+Chinese Freelance AI Data Annotator (Alignment)
+Align every spoken word in Chinese audio to its exact place in the transcript. Work any hours, from anywhere.
+Chinese Freelance AI Data Annotator (Transcription)
+Transcribe and check Chinese audio against the guideline, paid per hour of audio you deliver.
+$45 per audio hour
+Singapore · Malaysia (Remote)
 Your language or sector is not listed? Tell us the credential — we open clusters as customers ask for them, and this bench is where we look first.
 The rate is on the listing
 You see what the work pays before you start. No bidding, no reverse auction.

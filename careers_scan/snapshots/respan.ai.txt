@@ -8,3 +8,7 @@ Open roles
 Every open role, its description and its application are on our Y Combinator page . If no role fits, write to careers@respan.ai . We hire exceptional people first.
 About Contact
 Join the Span-03 waitlist
+Essential
+Remembers your preferences and keeps the site working.
+Analytics
+Product analytics, attribution, performance, and session replay.

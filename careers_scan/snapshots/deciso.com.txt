@@ -47,5 +47,50 @@ We are not just a company; we are a collective of rebels and thought leaders in 
 We foster a culture of collaboration and creativity, where every voice is heard and valued. Our team operates with hardly any hierarchy, allowing for a dynamic and inclusive work environment where ideas flow freely, and innovation thrives.
 Join us on our mission to shape the future of network security. Explore our career opportunities and become part of a team that dares to challenge the status quo and redefine what it means to be a leader in the industry.
 We are looking for
-Initiative application
-Currently we have no vacancies within our firm. But we are always looking for talent in the field of network security. If your interested in working at Deciso send an email with your motivation to contact@deciso.com
+Commercieel medewerk(st)er
+Zie jij in een klantvraag al de volgende commerciële kans?
+Bij Deciso krijg je de ruimte om die op te pakken. Je adviseert klanten over netwerkbeveiliging, maakt van een aanvraag een overtuigend voorstel en bouwt relaties uit met klanten en partners wereldwijd. Dat doe je vanuit Middelharnis, samen met onze commercieel directeur en collega’s die de producten zelf ontwikkelen.
+Jouw rol bij Deciso
+Een IT-dienstverlener wil weten welke firewall past bij de omgeving van zijn klant. Een bestaande partner ziet mogelijkheden om onze oplossingen breder aan te bieden. Jij stelt de juiste vragen, maakt helder wat Deciso kan bieden en zorgt dat er een volgende stap komt.
+Je pakt commerciële aanvragen uit binnen- en buitenland op, adviseert over onze hardware en software en volgt je offertes actief op.
+Je onderhoudt klant- en partnerrelaties en ziet waar we die kunnen uitbouwen.
+Je denkt met onze commercieel directeur mee over hoe we Deciso en OPNsense® in de markt neerzetten en vertaalt signalen van klanten naar verkoopkansen.
+Je schakelt met ons externe marketingbureau over brochures en verkoopmateriaal dat aansluit op de vragen die jij in de markt hoort.
+Het product achter je verhaal
+Bij Deciso ontwikkelen we onze eigen hardware én OPNsense®, ons open-source platform voor firewall en netwerkbeveiliging. Bedrijven, overheden, datacenters en IT-dienstverleners vertrouwen er wereldwijd op om hun netwerken veilig en beschikbaar te houden. Omdat we hardware en software zelf ontwikkelen, zit de technische kennis dicht bij je. Heb je een klantvraag die om verdieping vraagt, dan kun je direct met de makers schakelen.
+Sinds onze start in 2000 zijn we uitgegroeid tot een internationaal technologiebedrijf. Vanuit Middelharnis werken we met 13 collega’s aan nieuwe producten en aan de uitbreiding van ons internationale partnernetwerk. In zo’n compact team krijg je ruimte om commerciële kansen zelf op te pakken en ideeën snel in de praktijk te brengen.
+Wat breng je mee?
+Jij weet hoe je een commercieel gesprek verder brengt. Je luistert, vraagt door en komt terug op wat je hebt afgesproken. Ook als er meerdere aanvragen tegelijk lopen, houd je overzicht en weet je welke klant of partner actie van je verwacht.
+Een afgeronde mbo- of hbo-opleiding in commercie, IT of bedrijfskunde.
+Minimaal drie jaar ervaring in een vergelijkbare commerciële functie.
+Affiniteit met IT, netwerken of cybersecurity en de nieuwsgierigheid om je in onze producten te verdiepen.
+Uitstekende beheersing van het Nederlands en Engels. Duits is een pluspunt.
+Wat je bij ons kunt verwachten
+Je krijgt een zelfstandige commerciële rol in een informeel team, met korte lijnen naar de directie en ruimte voor je eigen ideeën. Je bouwt je kennis van netwerkbeveiliging verder uit en hebt direct invloed op hoe we klanten en partners bedienen.
+€ 3.500 tot € 4.700 bruto per maand op fulltimebasis, afhankelijk van je kennis en ervaring.
+8% vakantiegeld over je bruto jaarsalaris.
+25 vakantiedagen.
+Een vergoeding voor pensioenopbouw.
+Interesse?
+Vertel ons kort wat je aanspreekt aan deze rol en welke commerciële kans jij in je huidige of vorige functie hebt opgepakt. Stuur je motivatie en CV naar contact@deciso.com
+Assemblage & logistiek medewerk(st)er
+Bij Deciso begint netwerkbeveiliging aan jouw werkbank.
+Werk je graag met je handen en krijg je er net zo veel voldoening van als alles in het magazijn klopt? Dan komen we graag met je in contact!
+Bij Deciso ontwikkelen en produceren we hoogwaardige hardware- en softwareoplossingen. Veel daarvan doen we zelf, van ontwikkeling en assemblage tot magazijn en verzending. Daardoor werk je dicht bij de techniek en kun je snel schakelen met de collega’s die onze producten ontwikkelen, bouwen en versturen.
+Wat ga je doen?
+Je wisselt werk aan de assemblagetafel af met taken in het magazijn. Het ene moment schroef je onderdelen vast en controleer je of alles goed gemonteerd is. Even later neem je een levering aan of maak je een bestelling klaar voor verzending.
+Aan de assemblagetafel
+Je zet onderdelen van onze hardware in elkaar en controleert of alles goed vastzit en compleet is.
+Zie je iets dat afwijkt? Dan bespreek je dit met je collega, zodat het wordt opgelost voordat het apparaat de deur uitgaat.
+Je verpakt de hardware zorgvuldig, zodat die goed beschermd op weg gaat naar de klant.
+In het magazijn
+Je ontvangt goederen, controleert artikelen en aantallen en legt de onderdelen op de juiste plek.
+Je houdt het magazijn overzichtelijk en helpt de voorraad bij te houden.
+Je verzamelt de bestelde artikelen, controleert of de bestelling compleet is en maakt die verzendklaar.
+Je vindt techniek of elektronica interessant, werkt nauwkeurig en houdt overzicht als je tussen taken wisselt. Je pakt je werk zelfstandig op en stemt met collega’s af als je iets tegenkomt dat aandacht nodig heeft.
+Verder, beheers je het Nederlands, het Engels of beide talen goed.
+Je woont binnen ongeveer 20 kilometer van onze werklocatie. Een auto of fiets is handig, omdat we beperkt bereikbaar zijn met het openbaar vervoer.
+Je leert het werk in de praktijk
+We laten je zien hoe onze apparatuur in elkaar zit, waar je op let bij een kwaliteitscontrole en hoe je een bestelling klaarmaakt. Heb je al ervaring met assemblage, logistiek of techniek? Dan kun je die direct inzetten. Wil je die ervaring juist opdoen? Ook dan ben je welkom.
+Zin om mee te bouwen?
+Vertel ons kort wat jou aanspreekt in de combinatie van techniek en logistiek. We maken graag kennis met je! Stuur je motivatie en CV naar contact@deciso.com

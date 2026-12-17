@@ -86,7 +86,6 @@ Senior Site Reliability Engineer
 Senior Software Engineer - Fusion Adapters
 Lead Full Stack Engineer
 Staff Program Manager, Knowledge Management
-Engineering Manager
 Staff Software Engineer, Backend
 USA - New York
 Principal Software Engineer
@@ -173,7 +172,7 @@ Sales Development Representative, Spanish Speaker
 Manager, Business Development (Commercial)
 Strategy & Operations Department
 Global Head of Deal Strategy and Operations
-Revenue Operations Manager
+Post Sales Operations Manager
 Deal Strategist
 Systems Engineering Department
 Senior Staff Systems Engineer, Data & Integrations
@@ -181,3 +180,4 @@ Senior Systems Engineer, Data and Integrations
 Systems Engineer II - R&D Business Systems
 Senior People Systems Engineer
 Senior Systems Engineer, Customer Support Systems
+Director, Systems Engineering

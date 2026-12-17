@@ -6,103 +6,101 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Fast, good, cheap: can we finally pick all three?
-Christian Buckner
+Are You Dumb, Bro? There's a $580 Billion Queue
+Jonathan Murray
 Dec 17
+# discuss
 # ai
-# startup
-# productivity
 # career
-Add Comment
-15 min read
-AI writes the code now. here's what still makes someone senior (from an SRE who runs agents all day)
-Fajar Hidayat
-# devops
-5 min read
-Two numbers your AI stack and your job search are both missing
-enekfl0820
-6 min read
-AI Coding Tools Cut Junior Hiring 40% — What Developers Must Do Now
-Mamta rana
-# hiring
-# software
-2 min read
-It's Okay to Slow Down | Coffee with Debbie #4
-Debbie O'Brien
-Dec 16
-# devrel
-# motivation
-# podcast
+# cloud
 3 reactions
-11 min read
-India's Dholera Chip Fab Explained — What Students Should Learn Now
-Skills 101
-# beginners
-# programming
-# interview
-Your hiring manager is the bottleneck, and nobody measures it
-Osama Qotb
-# management
+Add Comment
 3 min read
-The 2,080-Hour Myth: What My Freelance Rate Was Actually Paying Me
-lsharper66
-# freelance
-# finance
+I posted for 2 weeks and got almost nothing. What am I missing?
+Ameer Hamza
+# beginners
+# writing
 1 comment
-How to Check Your Resume Keywords Against a Job Post (Free, in Your Browser)
-Sujal Khatri
-# tools
-I Modelled a £75,000 London Salary as Data — Real Pay Is Doing None of the Work
-Nick Rio
-# data
-The centre is 40 minutes late. Only one of six bodies tells you what you are owed
-Exametics
-# certification
-# comptia
-# security
-9 min read
-You changed your name. Six certification bodies, six different deadlines to tell them
-10 min read
-One job posting, seventeen rulebooks: US pay transparency in December 2026
-jwrkh0943-ctrl
-# compliance
-4 min read
-Workday Autofill Messed Up Your Resume? Fix It First
-Muhammad Ali Mughal
-# jobsearch
-# resume
-7 min read
-What you earn by leaving things on: 10 platforms that pay for bandwidth, storage, and GPU time in Korea (Dec 2026)
-JK Jung
-# passiveincome
-# sidehustle
+1 min read
+Advice for Laid Off Engineers: Persistence, Passion and Network
+Frances Coronel
+# essays
+# mentoring
 # webdev
+5 min read
+Technical feasibility is not replacement: what two German datasets actually say
+Mentat Codes
+# data
+# germany
+2 min read
+I chased my dream CS degree, now AI has me wondering, should I risk my savings on an MSc abroad or stay safe locally?
+Arestis Konstantinou
+The job description versus the job
+Deep Boda
+# devops
+# hiring
+# sre
+10 original CS0-004 practice questions with explanations
+Half-Open Notes
+# security
+# cybersecurity
+6 min read
+Field Notes from the Frontier: 5 Shifts I Brought Home
+# speaking
+7 min read
+Junior Android resumes work better when they talk shipping first
+Sarah Mitchell
+# jobs
+# resume
+# mobile
+4 min read
+Forward deployed engineer in India: the job, pay in real job posts, how to become one
+Shobhan Biswas
+# india
+Technical debt: how to explain it to a CFO
+KZSalesHub
+# technicaldebt
+# refactoring
+January Changes the Answer: Modelling an €80,000 Berlin Salary for 2027
+Nick Rio
+Every New Risk in AI Is Also a New Career
+kashh
+How We Measure STAR "I vs We" Drift, Backstory Bloat, and Acoustic Pauses in Engineering Interviews
+ShipCraft Labs
+# engineering
+# javascript
+# interviewing
+Billing Clients Across USD, EUR & GBP in 2027: How Hidden FX Spreads & Tax Thresholds Quietly Eat 8% of Your Rate
+Vinicius o Matos
+# freelance
+# remote
+# finance
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
+Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Want to make DEV your full-time job? We're hiring a Community Manager!
-Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
-The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
+The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
-The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
+The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
 The 2026 Software Engineer Job Market in 6 Numbers
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
 A Simple Guide to Passing the Claude Certified Developer Exam
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
-Salesforce SMTS Interview Experience (Offer Accepted)
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
+A Late Interviewer: The 30-Minute Rule and What to Say
 Company career page scraper: every open job from any company, by name or domain
-The mental toll of working in tech
+30 System Design Questions for Frontend & Fullstack Interviews
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

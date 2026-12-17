@@ -8,6 +8,12 @@ we encourage you to apply regardless as we've always got things cooking!
 Loading jobs…
 Enter the skill(s) that fit your interests and background
 AI helps our recruiting team assess and prioritize applications. Our team makes the final hiring decisions. How we use AI in recruiting
+Senior Backend (.Net) Engineer
+Forward Deployed Engineer
+Timezone: GMT-5
+LLM Engineering AI Python Cloud Network
+Senior Roku Engineer
+Roku
 Senior Backend (Python) Engineer
 Python
 Director of Software Engineering
@@ -16,7 +22,6 @@ AI Native Product React React Native Python Next.js
 Senior Software Engineer (Node/Angular)
 Node.js REST API MongoDB AI Claude Code Angular React GCP
 Microsoft Dynamics (Great Plains) Specialist
-Timezone: GMT-5
 Great Plains SQL
 Senior Software Engineer (Go/AWS)
 Timezone: GMT-8
@@ -66,8 +71,6 @@ Technical Lead .Net Backend Architecture Java Kubernetes Integration Architectur
 Senior Android Engineer
 Timezone: GMT-3
 Android Java Kotlin Jetpack MVVM Kotlin Coroutines
-Forward Deployed Engineer
-LLM Engineering AI Python Cloud Network
 Senior React Native Engineer (Mobile)
 React Mobile React Native Redux MobX
 Senior Data Engineer (Analyst/Scientist)
@@ -97,8 +100,6 @@ Timezone: GMT-4
 Python TypeScript Go Shopify Principal Architect
 Senior Python Engineer
 Python PostgreSQL Fast API
-Senior Roku Engineer
-Roku
 Physicist with Python Proficiency - AI Trainer
 Physic Python AI Agents Physics
 Senior Software Engineer - LLM Trainer

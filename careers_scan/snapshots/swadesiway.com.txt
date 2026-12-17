@@ -8,9 +8,19 @@ This product has multiple variants. The options may be chosen on the product pag
 1 kg
 2 kg
 Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots) quantity
+Organic Strawberry
+₹ 200.00
+200 g
+Organic Strawberry quantity
+Organic Fuyu Persimmons (4pcs/ kg)
+₹ 500.00
+Organic Fuyu Persimmons (4pcs/ kg) quantity
 Organic Pomelo
 ₹ 150.00
 Organic Pomelo quantity
+Organic Elaichi Banana (Semi Ripe) 11pcs/kg
+₹ 240.00
+Organic Elaichi Banana (Semi Ripe) 11pcs/kg quantity
 Organic Malta
 Price range: ₹90.00 through ₹175.00
 Organic Malta quantity
@@ -33,9 +43,14 @@ Frozen Mango Pulp (100% Pure & Natural) quantity
 Organic Potato
 ₹ 75.00
 Organic Potato quantity
+Organic Tomato
+Price range: ₹70.00 through ₹130.00
+Organic Tomato quantity
+Organic Ginger
+100 g
+Organic Ginger quantity
 Organic Lehsun/Garlic
 ₹ 40.00
-100 g
 Organic Lehsun/Garlic quantity
 Organic Desi Coriander (Dhaniya)
 ₹ 25.00
@@ -52,19 +67,12 @@ Desi Moringa Fresh Leaves quantity
 Desi Radish / Mooli
 Price range: ₹40.00 through ₹75.00
 Desi Radish / Mooli quantity
-Desi Lauki (Bottle Gourd)
-₹ 50.00
-600 g
-Desi Lauki (Bottle Gourd) quantity
 Organic Cabbage – Green
 ₹ 80.00
 Organic Cabbage - Green quantity
-Organic Kaddu / Green Pumpkin(Sliced)
-Organic Kaddu / Green Pumpkin(Sliced) quantity
-Organic Kaddu / Green Pumpkin(Whole)
-₹ 130.00
-1.5 kg
-Organic Kaddu / Green Pumpkin(Whole) quantity
+Organic Cauliflower (Gobhi)
+Price range: ₹50.00 through ₹90.00
+Organic Cauliflower (Gobhi) quantity
 Organic French Beans
 Price range: ₹50.00 through ₹80.00
 Organic French Beans quantity
@@ -72,7 +80,7 @@ Organic Mustard Leaves – Sarson Saag (with little holes & spots)
 Price range: ₹35.00 through ₹60.00
 Organic Mustard Leaves - Sarson Saag (with little holes & spots) quantity
 Organic Kumbhkat Lemon
-200 g
+₹ 50.00
 Organic Kumbhkat Lemon quantity
 Organic Karela/Bitter Gourd
 ₹ 65.00
@@ -87,12 +95,15 @@ Organic Yellow Bell Pepper quantity
 Organic Big Round Brinjal
 Organic Big Round Brinjal quantity
 Organic Bok Choy (with little holes & spots)
-Price range: ₹50.00 through ₹90.00
 Organic Bok Choy (with little holes & spots) quantity
 Organic Brinjal – Small
 ₹ 55.00
 Organic Brinjal - Small quantity
+Organic Broccoli
+Price range: ₹110.00 through ₹200.00
+Organic Broccoli quantity
 Organic Red Carrot
+Price range: ₹50.00 through ₹95.00
 Organic Red Carrot quantity
 Organic Celery
 Price range: ₹90.00 through ₹250.00
@@ -116,9 +127,6 @@ Organic Sem Phali
 Organic Sem Phali quantity
 Organic Chappan Tinda
 Organic Chappan Tinda quantity
-Desi Red Radish
-Price range: ₹55.00 through ₹90.00
-Desi Red Radish quantity
 Organic Raw Banana
 Organic Raw Banana quantity
 Organic Desi Kachchi Haldi
@@ -131,15 +139,15 @@ Price range: ₹70.00 through ₹120.00
 Light Brown Sesame Seeds quantity
 Bajra Whole
 Bajra Whole quantity
+Chingrihuli Red Rice
+Price range: ₹85.00 through ₹160.00
+Chingrihuli Red Rice quantity
 Kalabhat Black Rice
 Price range: ₹145.00 through ₹275.00
 Kalabhat Black Rice quantity
 Kalonji
 Price range: ₹60.00 through ₹115.00
 Kalonji quantity
-Out of stock
-Chingrihuli Red Rice
-Price range: ₹85.00 through ₹160.00
 Slow Chakki Aata
 Stone Ground Khapli Whole Wheat Flour
 Price range: ₹180.00 through ₹850.00
@@ -177,16 +185,22 @@ Stone-Ground Bajra/Pearl Millet Flour | Cold-pressed quantity
 Sprouted Ragi Flour | Cold-pressed
 Price range: ₹100.00 through ₹185.00
 Sprouted Ragi Flour | Cold-pressed quantity
+Sprouted Bajra Flour | Cold-pressed
+Sprouted Bajra Flour | Cold-pressed quantity
 Barley Flour
 Price range: ₹60.00 through ₹200.00
 Barley Flour quantity
 Rice Flour
 Price range: ₹60.00 through ₹100.00
 Rice Flour quantity
-Sprouted Bajra Flour | Cold-pressed
+Out of stock
 Sprouted Ragi & Bajra Flour Combo | Cold-pressed
 Price range: ₹195.00 through ₹360.00
 Dals & Pulses
+Everyday Whole Pulses Pack
+Price range: ₹563.00 through ₹1,054.00
+1 kg x 5
+Everyday Whole Pulses Pack quantity
 Unpolished Desi Moong Dal Dhuli (Yellow)
 Price range: ₹120.00 through ₹220.00
 Unpolished Desi Moong Dal Dhuli (Yellow) quantity
@@ -233,15 +247,14 @@ Whole Soyabean quantity
 Premium Whole Peanuts
 Price range: ₹160.00 through ₹300.00
 Premium Whole Peanuts quantity
+Unpolished White Kabuli Chana | Chole
+Unpolished White Kabuli Chana | Chole quantity
 Unpolished Kala Chana
 Price range: ₹85.00 through ₹155.00
 Unpolished Kala Chana quantity
 Bhatt Dal (Black Soyabean)
 Price range: ₹110.00 through ₹195.00
 Bhatt Dal (Black Soyabean) quantity
-Everyday Whole Pulses Pack
-Price range: ₹563.00 through ₹1,054.00
-Unpolished White Kabuli Chana | Chole
 Oils & Ghee
 Cold-Pressed Coconut Oil
 Price range: ₹385.00 through ₹3,650.00
@@ -376,7 +389,6 @@ Whole Cashews quantity
 Millets & Superfoods
 Sridhanya Unpolished Millet Combo
 Price range: ₹426.00 through ₹774.00
-1 kg x 5
 Sridhanya Unpolished Millet Combo quantity
 Amaranth Whole
 Price range: ₹85.00 through ₹150.00

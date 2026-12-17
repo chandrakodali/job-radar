@@ -1,4 +1,3 @@
-Store Pro AI iOS Windows Teams Enterprise Blog Pricing
 Log in Download
 Log in
 Help us make work frictionless
@@ -60,22 +59,66 @@ Inclusivity
 We come from different backgrounds and reflect our diverse community. We treat each other as we want to be treated.
 Team
 We’re a team who previously helped build products for millions of people across the internet at Spotify, Facebook, Zoho, Google, HackerOne, Rainbow, Cloudflare, and more.
+Marcos Sánchez-Dehesa Software Engineer
+Previously a Software Engineer at Kitchen Stories, and Relayr.
+Would do anything for a good black paella with alioli.
+MSD
+Jordan Amblin Product Designer
+Previously worked at Pitch, MetaLab and a few others.
+Enjoys ascending hills on two wheels.
+Benoît Grélard UI Software Engineer
+Created and maintained Radix UI at Modulz (acquired) and WorkOS.
+I cycle, play piano (was in a band for 10 years!), drive virtual rally cars, love to cook!
+Pavlo Kovalchuk AI Engineer
+Previously worked as a Machine Learning Engineer at Fenergo and Sentinels.
+Enjoys playing basketball, cooking, and hiking.
+Daniel Sequeira Head of Business Operations
+Previously Engineering Manager at Pento, MessageBird and Bynder.
+Was a roller hockey player for 17 years.
+Grzegorz Krukowski Software Engineer
+Previously worked at Memorado, Goodbeans, and Outfittery as an iOS Developer.
+Has worked in the gaming industry for most of his career.
+Andrey Nekrasov Software Engineer
+Previously worked on Microsoft projects and AAA games.
+Loves to cycle and explore nature.
+Alexandr Subbotin Software Engineer
+Previously CTO at Appbooster, creator of Cerebro app.
+Junior FPV-drone pilot.
+Nichlas Wærnes Andersen Product Designer
+Previously worked as a freelance designer.
+Is officially Raycast’s first employee.
+NWA
+Miguel Caetano Dias Founding GTM
+Previously a Senior Solutions Engineer at Cloudflare.
+A jet lag enthusiast with a micro data center in his home office.
+MCD
+Sorin Muntean Software Engineer
+Previously a Software Engineer at Ottonova, and Internations.org.
+Used to drive an ambulance for the Red Cross.
 Tirta Wulandari Technical Support Specialist
 Previously worked at Pitch, CrossEngage, and TrustYou.
 Enjoys sewing and is passionate about fabrics.
 Beth Staff Head of Finance
 Formerly Finance at Sylvera and Tessian.
 Enjoys adventuring in nature and delicious food.
-Hugo Cuvillier Software Engineer
-Previously worked at Apple and Meta.
-F1 afficionado, eternal tennis learner - loves racing anything with (or without) an engine.
-Alexandr Subbotin Software Engineer
-Previously CTO at Appbooster, creator of Cerebro app.
-Junior FPV-drone pilot.
-Jac Peregrine-Davies Technical Support Specialist
-Previously a Technical Representative at 1Password.
-Knows way too much about the Eurovision Song Contest.
-JPD
+Inga Hampton Product Designer
+Previously at Reddit.
+I'm starting a micro farm & have two donkeys, Ebenezer & Pablo.
+Bruno Reis Video Producer
+Previously at his own video production company.
+Capybara enthusiast.
+Ilia Glushchenko Software Engineer
+Previously a Game Developer, worked on Project Deios, Astroneer and Halo Infinite.
+Boulder bro, born and raised in the coldest region on Earth.
+John Buckley Software Engineer
+Previously a Software Engineer at Colortrix, Olive Toast Software, and Crocodile Clips.
+Cannot go a single day without marmalade.
+Alicia Merlino Software Engineer
+Previously at Attio.
+Was a pharmacist before becoming an engineer. Enjoys sewing and playing music.
+Petr Nikolaev CTO & Co-Founder
+Previously worked at Meta as a Software Engineer on Spark AR and WhatsApp.
+Was a professional poker player before started a normal job as a developer.
 João Neves Software Engineer
 Previously at Daily.co, Embark Studios, EA DICE and Klarna.
 Plays beach volleyball and takes pictures (mostly of his cat).
@@ -85,105 +128,61 @@ Huge film lover, especially Korean/Japanese films
 Alexander Antonov Product Designer
 Previously at Nansen, several design agencies, and Apple.
 Dog walker of Olly the Shiba Inu.
+Thomas Mann CEO & Co-Founder
+Previously worked at Meta, working on Spark AR as a Software Engineer.
+Before Raycast, toured through Europe as a DJ.
+Per Nielsen Tikær Technical Community Manager
+Previously a Software Engineer at Klean.
+An educated truck driver who made his first homepage back in 1997.
+PNT
+Johan Thorell iOS Engineer
+Previously at Reason Studios, Bontouch and others.
+Used to slap the bass 4-5 hours every day, now I just slap my keyboard.
+Hugo Cuvillier Software Engineer
+Previously worked at Apple and Meta.
+F1 afficionado, eternal tennis learner - loves racing anything with (or without) an engine.
+Roy van Rooijen Product Designer
+Previously co-founded Sketch Runner, worked at Pitch, and some others...
+Played baseball for 15 seasons.
+RvR
+Jac Peregrine-Davies Technical Support Specialist
+Previously a Technical Representative at 1Password.
+Knows way too much about the Eurovision Song Contest.
+JPD
+Dianne McEwan Engineering Manager
+Previously worked at Buffer, Prodigy Finance amongst others.
+Competed as a professional triathlete and cyclist. Now a mom, trying to keep fit, enjoying the Swiss outdoor life.
+Dhruv Suthar Community Engineer
+Previously Software Engineer 2 at Codal. Loves video games and cats.
+DSS
+Mathieu Dutour Software Engineer
+Previously an Engineer at GitBook, Sketch, and Enki.
+Learned how to ski, before knowing how to run.
 Dany Castillo Software Engineer
 Previously founding engineer at Rise Calendar.
 Only wears black.
-Ilia Glushchenko Software Engineer
-Previously a Game Developer, worked on Project Deios, Astroneer and Halo Infinite.
-Boulder bro, born and raised in the coldest region on Earth.
 Andreas Elia Software Engineer
 Previously a Software Engineer at CACI.
 Enjoys hiking, gaming and cinema.
 AEL
 Stephanie Leong Community Manager
 Previously built communities at EyeEm and Pitch.
-Miguel Caetano Dias Founding GTM
-Previously a Senior Solutions Engineer at Cloudflare.
-A jet lag enthusiast with a micro data center in his home office.
-MCD
-Bruno Reis Video Producer
-Previously at his own video production company.
-Capybara enthusiast.
-Roy van Rooijen Product Designer
-Previously co-founded Sketch Runner, worked at Pitch, and some others...
-Played baseball for 15 seasons.
-RvR
-Alicia Merlino Software Engineer
-Previously at Attio.
-Was a pharmacist before becoming an engineer. Enjoys sewing and playing music.
-Dhruv Suthar Community Engineer
-Previously Software Engineer 2 at Codal. Loves video games and cats.
-DSS
+Pedro Duarte Hype Lead
+Previously helped create Radix, Stitches, and RainbowKit.
+Used to play harmonica in a Rockabilly band.
 Samuel Kraft Design Engineer
 Previously worked at Bitrefill, Tracklib and a few others.
-Johan Thorell iOS Engineer
-Previously at Reason Studios, Bontouch and others.
-Used to slap the bass 4-5 hours every day, now I just slap my keyboard.
-Petr Nikolaev CTO & Co-Founder
-Previously worked at Meta as a Software Engineer on Spark AR and WhatsApp.
-Was a professional poker player before started a normal job as a developer.
-Andrey Nekrasov Software Engineer
-Previously worked on Microsoft projects and AAA games.
-Loves to cycle and explore nature.
-Daniel Sequeira Head of Business Operations
-Previously Engineering Manager at Pento, MessageBird and Bynder.
-Was a roller hockey player for 17 years.
-Benoît Grélard UI Software Engineer
-Created and maintained Radix UI at Modulz (acquired) and WorkOS.
-I cycle, play piano (was in a band for 10 years!), drive virtual rally cars, love to cook!
-Thomas Mann CEO & Co-Founder
-Previously worked at Meta, working on Spark AR as a Software Engineer.
-Before Raycast, toured through Europe as a DJ.
 Marcin Naglik Software Engineer
 Previously at DataCamp, AirHelp and a few others.
 Enjoys playing pool and watching snooker.
 MNA
-Grzegorz Krukowski Software Engineer
-Previously worked at Memorado, Goodbeans, and Outfittery as an iOS Developer.
-Has worked in the gaming industry for most of his career.
-Pavlo Kovalchuk AI Engineer
-Previously worked as a Machine Learning Engineer at Fenergo and Sentinels.
-Enjoys playing basketball, cooking, and hiking.
-Mathieu Dutour Software Engineer
-Previously an Engineer at GitBook, Sketch, and Enki.
-Learned how to ski, before knowing how to run.
-Giedrė Blekaitė Software Engineer
-Previously at Pixelmator and Nord Security.
-Is a sucker for Scandinavian blues rock.
-Inga Hampton Product Designer
-Previously at Reddit.
-I'm starting a micro farm & have two donkeys, Ebenezer & Pablo.
-Dianne McEwan Engineering Manager
-Previously worked at Buffer, Prodigy Finance amongst others.
-Competed as a professional triathlete and cyclist. Now a mom, trying to keep fit, enjoying the Swiss outdoor life.
 David Claridge Technical Support Specialist
 Previously at Meta, Fidel API and others.
 Enjoys retro tech and gaming. Has a dog called Random.
 DAC
-Pedro Duarte Hype Lead
-Previously helped create Radix, Stitches, and RainbowKit.
-Used to play harmonica in a Rockabilly band.
-Nichlas Wærnes Andersen Product Designer
-Previously worked as a freelance designer.
-Is officially Raycast’s first employee.
-NWA
-Jordan Amblin Product Designer
-Previously worked at Pitch, MetaLab and a few others.
-Enjoys ascending hills on two wheels.
-Per Nielsen Tikær Technical Community Manager
-Previously a Software Engineer at Klean.
-An educated truck driver who made his first homepage back in 1997.
-PNT
-Marcos Sánchez-Dehesa Software Engineer
-Previously a Software Engineer at Kitchen Stories, and Relayr.
-Would do anything for a good black paella with alioli.
-MSD
-John Buckley Software Engineer
-Previously a Software Engineer at Colortrix, Olive Toast Software, and Crocodile Clips.
-Cannot go a single day without marmalade.
-Sorin Muntean Software Engineer
-Previously a Software Engineer at Ottonova, and Internations.org.
-Used to drive an ambulance for the Red Cross.
+Giedrė Blekaitė Software Engineer
+Previously at Pixelmator and Nord Security.
+Is a sucker for Scandinavian blues rock.
 Folks so far
 Countries
 Raypets

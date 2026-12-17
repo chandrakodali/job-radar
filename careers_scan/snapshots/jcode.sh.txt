@@ -210,12 +210,12 @@ Default Python kernel entry point
 Default coding tools
 3,638
 gpt-5.6-sol code mode, local core (Linux)
-4,476
+4,517
 Default Linux session; tools in context up front, 11 more deferred
 4,982
 CLI build / Claude Sonnet / Linux bash
 Jcode, all loaded
-7,188
+7,229
 Same session after loading every deferred tool
 Claude Code : not measured. Third-party leaked source lacks a verified default build/profile and pinned schema serializer.
 Normalized native tool definitions only · o200k_base · no MCP server tools or provider framing · method · data
@@ -232,59 +232,16 @@ Super+N opens a session beside the one you are in.
 Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
-Unreleased
+v1.10.0
 2026-12-17 · today
-Changes since v1.9.0
-Automatically listed from commit messages.
-docs update downloads badge
-fix release SDK event streams and acceptance timers on send failure (fixes #2711)
-fix skip background updates for the Unix API bridge (fixes #2667)
-fix isolate picker writes and flicker state in parallel TUI tests (fixes #2623)
-fix test hibernation notices with optional memory samples (fixes #2619)
-docs update weekly stars chart
-commit Elect one mobile reconciliation worker per Jcode home
-serverless bound live progress queues and forward SSE deltas without cloning turn history
-commit Exit Unix companions when their socket is lost and skip test-session autostart
-mcp share cold discovery across daemons and start cached stdio helpers on demand
-commit Keep per-run daemons owned across reconnects and reloads
-commit Handle probe timestamps and companion socket checks explicitly
-commit Reuse compatible live stdio MCP helpers across Unix daemons
-commit Recover private lifetime on the first exec from a legacy Jcode runtime
-commit Preserve private ownership when concurrent legacy reloads race the global marker
-commit Keep disconnected and fallback hosted turns out of rolling handoff
-commit Share live TUI registration and window ancestry across desktop features
-commit Carry user-turn elapsed time across auto-pokes and show the timing split in the TUI
-commit Request read-only hosted grants for mobile relays and queued cloud turns
-commit Report tiled niri positions for live local sessions without claiming phone commands
-commit Shorten the turn footer to total time and poke count
-commit Keep elapsed time visible on narrow TUI status and footer rows
-commit Authenticate short-lived tenant grants for isolated mobile execution and retain active turns
-commit Persist fresh mobile execution sessions before handing out their IDs
-commit Keep Persistent deadlines anchored to prompts across tool and swarm updates
-commit Report unconfirmed background tasks on inspection without aborting the hosted turn
-commit Report the successful hosted serving account during inference, before turn completion
-commit Relay confirmed hosted account changes to attached clients during streaming
-commit Align Persistent budgets with compaction fallbacks and swarm channel updates
-commit Show the serving credential in serverless overscroll and flag metered API switches
-commit Restore the active hosted credential when attaching to a busy session
-commit Reuse parsed multi-megabyte pinned plans across frame passes and release on idle
-commit Share raw tool failure status across row rendering and copy targeting
-commit Skip todo failure scans for unrelated transcript tools
-commit Skip ANSI copies and redundant wrapper scans for plain tool results
-commit Paint attached history before remote deep idle and wake on dirty frame deadlines
-commit Reuse one staged layout and project only visible pinned todo rows per frame
-commit Skip hidden tool summaries and build styled timing metadata once
-commit Count hidden staged lanes without formatting their off-screen titles
-commit Hydrate remote metadata after first paint and restore bounded history recovery
-commit Bound mobile todo and request payloads before upload
-commit Reuse validated journal appends instead of reopening large mobile snapshots
-commit Report canonical wire prefix changes and per-request socket status on KV cache misses
-commit Keep provider-only gateway restores unpinned
-commit Let fresh mobile saves bypass a stalled session and resume verified chunks
+Live API costs, clearer errors and faster sessions
+Release highlights.
+highlight Paste your first prompt as soon as Jcode opens, even while the terminal is detecting colors or reconnecting to the server
+highlight Long conversations open faster and stay responsive as workers report progress, even with large pinned plans and tool results
+highlight Hosted updates let active turns finish before reloading, so a reload from another client won’t resubmit your prompt or repeat a tool call
 v1.9.0
 2026-12-15 · 2d ago
 Video attachments, spoken replies and live worker progress
-Release highlights.
 highlight Drop a video into the terminal or use jcode run --video to ask about a recording on supported models, with silent frame previews for ChatGPT and Codex sign-ins
 highlight Turn on spoken replies in the current conversation with /jarvis, check readiness with /jarvis status and stop playback with /jarvis off
 highlight After a network interruption, hosted sessions reconnect to the original turn and worker instead of sending your prompt or running tools again
