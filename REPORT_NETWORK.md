@@ -1,12 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Thu Dec 17, 8:12 AM CST from 16,194 company job boards and other sources.
+**50 jobs**, newest first. Updated Thu Dec 17, 9:00 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 22 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7)
+Coverage check: of 921 matching jobs that job sites and feeds listed this week, 540 (58%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (7)](#thursday-dec-10-7)
+
+## Thursday, Dec 17 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 8:19 AM | [Managed Services Consultant, Network Security](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000167685689-managed-services-consultant-network-security) | CheckPointSoftwareTechnologie… | Dallas, TX, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship; network work in the text |
 
 ## Wednesday, Dec 16 (8)
 
@@ -99,6 +107,7 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Network Engineer](https://haasf1team.bamboohr.com/careers/957) | Haasf1Team | Banbury, Oxfordshire | 40 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
+| 8:23 AM | [Systems Engineer](https://job-boards.greenhouse.io/coreone/jobs/8986666002) | Coreone | Sterling, VA | 60 | rules: 2+ yrs exp; network work in the text; needs: Secret clearance |
 | 7:18 AM | [Network Planner / C-UAS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736350) | E926C1C8 23Ba 4Afe 9A02 2F0F8… | USA | 50 | rules: network work in the text; needs: Security Clearance |
 | 5:20 AM | [Net Engineer – Full Stack / Integrations, Software](https://jobs.lever.co/jobgether/b2226515-7162-419a-8f08-e3c88709732c) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:47 AM | [Sr. Network Engineer](https://jobs.lever.co/jobgether/32b008c6-9818-42fe-8411-fb5053c7df75) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -194,7 +203,6 @@ Jump to: [Wed 16 (8)](#wednesday-dec-16-8) · [Tue 15 (14)](#tuesday-dec-15-14) 
 | date only | [Network Administrator](https://morristechnology.bamboohr.com/careers/457) | Morristechnology | Shreveport, Louisiana | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:42 AM | [Network Engineer](https://jobs.gem.com/the-swift-group/am9icG9zdDpgDORFh8Q6SblW9fTewfiZ) | The Swift Group | Warrenton, VA (onsite) | 50 | rules: 10+ yrs exp; needs: active TS/SCI |
 | 9:33 AM | [Network Engineer Level 3](https://jobs.gem.com/the-swift-group/am9icG9zdDpRZyQp4ClWfj1yoTNzKlh8) | The Swift Group | Annapolis Junction, MD (onsite) | 50 | rules: 10+ yrs exp; senior title; needs: security clearance |
-| 11:00 PM | [Network Engineer](https://careers-dminc.icims.com/jobs/29427/network-engineer/job) | DMI | Newark, NJ, United States | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
 | 11:00 PM | [Telecom Network Engineer 3- Staffing](https://circetusa-kgpco.icims.com/jobs/4716/telecom-network-engineer-3--staffing/job) | Circet USA | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
 | 3:29 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207593541013_25&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 15 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
