@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**193 jobs**, newest first. Updated Thu Dec 17, 3:01 PM CST from 16,194 company job boards and other sources.
+**193 jobs**, newest first. Updated Thu Dec 17, 3:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 102 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,550 matching jobs that job sites and feeds listed this week, 2,293 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (10)](#thursday-dec-10-10)
 
@@ -241,12 +243,14 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 3:15 PM | [Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Eng…](https://news.ycombinator.com/item?id=50844602) | Multifactor | San Francisco | 50 | senior title, years not stated; no future H-1B sponsorship |
 | 3:07 PM (seen) | [DevOps Engineer](https://ats.rippling.com/mdintegrations/jobs/af5713a1-8ae8-4a7f-aef9-7d97fee8aa28) | Mdintegrations | Remote (United States) (remote) | 47 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (309)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (311)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:37 PM | [DevOps Engineer - Cloud & Automation (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252921_17&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 60 | rules: 4+ yrs exp; needs: TS/SCI clearance |
+| 8:31 PM | [DevOps Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9201839929592_1&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
 | 4:34 PM | [Sr. UNIX Technology Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ec4dd6d-8d16-4303-8c2b-a76d9376f7aa&ccId=19000101_000001&jobId=9203203104470_98&lang=en_US) | 7Ec4Dd6D 8D16 4303 8C2B A76D9… | Johnston, IA | 35 | rules: 5+ yrs exp; senior title; sponsors visas; asks for 5+ years of… |
 | 2:33 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207705346479_230&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 2:09 PM | [Sr Embedded Linux Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4323337) | 333Acf0F A1A9 4185 A438 25640… | USA | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
