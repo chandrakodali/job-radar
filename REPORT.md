@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**184 jobs**, newest first. Updated Wed Dec 16, 7:24 PM CST from 16,194 company job boards and other sources.
+**185 jobs**, newest first. Updated Wed Dec 16, 7:37 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 49 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (1)](#wednesday-dec-9-1)
+Coverage check: of 3,382 matching jobs that job sites and feeds listed this week, 2,182 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 16 (34)
+Jump to: [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (26)](#thursday-dec-10-26) · [Wed 9 (1)](#wednesday-dec-9-1)
+
+## Wednesday, Dec 16 (35)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:36 PM | [Senior Cloud Applications Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8485649) | Pure Storage | Santa Clara, California | 55 | senior title, years not stated |
 | 6:20 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/triumph-arcade/d3868a9c-ddc2-420b-8a2d-d1ec02d60cf5) | Triumph | San Francisco HQ (onsite) | 70 |  |
 | 6:08 PM | [Senior Platform Engineer](https://jobs.ashbyhq.com/Jellyfish/de24f6d5-5ba3-4078-ae5e-db0202e412e4) | Jellyfish | Remote - US (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
 | 5:59 PM | [Junior Cloud Infrastructure Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736930006?gh_jid=4736930006) | Accenture | Colorado Springs, CO | 75 | entry-level title; 2+ yrs exp; no future H-1B sponsorship |
@@ -232,7 +235,7 @@ Jump to: [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (44)](#tuesday-dec-15-44
 |---|---|---|---|---:|---|
 | 8:07 PM (seen) | [Software Engineer 2 - AI MLOps - Kubernetes Platform](https://jobs.jobvite.com/nutanix/job/oEcbBfwm) | Nutanix |  | 40 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (338)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (342)
 
 <details><summary>Show</summary>
 
@@ -240,8 +243,12 @@ Jump to: [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (44)](#tuesday-dec-15-44
 |---|---|---|---|---:|---|
 | 8:25 PM | [Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201901959662_10&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Colorado Springs, CO | 60 | rules: 2+ yrs exp; needs: Security Clearance |
 | 8:09 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739342) | CompQsoft, Inc. | KITTERY, ME, United States (remote) | 47 | rules: needs: ts   Clearance |
+| 7:21 PM | [workfront system administrator](https://starbucks.eightfold.ai/careers/job/481082193963) | Starbucks | Seattle, WA, US (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:53 PM | [Network Administrator III](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003750) | GCI | United States | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 6:43 PM | [Network Engineer - Enterprise & Lab Infrastructure](https://jobs.workable.com/view/4sAbgph9HriyHqkwwrvmMp/network-engineer---enterprise-%26-lab-infrastructure-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
 | 6:39 PM | [Database/Web System Administrator - DARPA PSS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734326) | Accora | Arlington, VA, United States | 35 | rules: 8+ yrs exp; E-Verify; needs: Security Clearance |
+| 6:38 PM | [Linux System Administrator/Platform Engineer 3065-51](https://jobs.workable.com/view/7vcMKAMZx7iw4i5q6Le8oL/linux-system-administrator%2Fplatform-engineer-3065-51-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
+| 6:35 PM | [Windows System Administrator 3065-50](https://jobs.workable.com/view/e4aUvgwq6c8Hk4cskYHDye/windows-system-administrator-3065-50-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 55 | rules: needs: Security Clearance |
 | 5:36 PM | [IT Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9206018574018_14&lang=en_US) | 13506473 8528 417A B040 40786… | Colorado Springs, CO | 45 | rules: 4+ yrs exp; needs: SECRET CLEARANCE |
 | 5:31 PM | [AI deployment engineer (West)](https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5) | Writer | San Francisco, CA; Seattle, WA +1 more (hybrid) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:10 PM | [SR. SYSTEMS ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207651338357_104&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Ventura, CA | 30 | rules: 5+ yrs exp; senior title; needs: U.S. Citizenship required |
