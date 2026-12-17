@@ -1,17 +1,25 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**192 jobs**, newest first. Updated Thu Dec 17, 7:24 AM CST from 16,194 company job boards and other sources.
+**197 jobs**, newest first. Updated Thu Dec 17, 7:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-56 repeat listings (same company and title in another place or on another source) are merged into one row.
+57 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+Coverage check: of 3,523 matching jobs that job sites and feeds listed this week, 2,274 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (8)
+Jump to: [Thu 17 (14)](#thursday-dec-17-14) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (24)](#thursday-dec-10-24)
+
+## Thursday, Dec 17 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:37 AM (seen) | [Enterprise Senior DevOps Engineer Linux Kubernetes Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16882128-Enterprise--Senior-DevOps-Engineer--Linux-Kubernetes-Python/) | Erias |  | 35 | senior title, years not stated; location unclear |
+| 7:37 AM (seen) | [Enterprise DevOps Engineer Linux Kubernetes Bash Docker](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16882121-Enterprise--DevOps-Engineer--Linux-Kubernetes-Bash-Docker/) | Erias |  | 45 | location unclear |
+| 7:37 AM (seen) | [Enterprise Software Engineer DevOps AWS Linux](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881994-Enterprise--Software-Engineer--DevOps-AWS-Linux/) | Erias |  | 45 | location unclear |
+| 7:37 AM (seen) | [Enterprise System Administrator Unix Windows Troubleshoot](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881989-Enterprise--System-Administrator--Unix-Windows-Troubleshoot/) | Erias |  | 30 | location unclear |
+| 7:37 AM (seen) | [Enterprise Senior DevOps Engineer Kubernetes Ansible GitLab](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881688-Enterprise--Senior-DevOps-Engineer--Kubernetes-Ansible-GitLab/) | Erias |  | 35 | senior title, years not stated; location unclear |
+| 7:37 AM (seen) | [Enterprise Senior DevOps Engineer AWS Terraform Kubernetes](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881676-Enterprise--Senior-DevOps-Engineer--AWS-Terraform-Kubernetes/) | Erias |  | 35 | senior title, years not stated; location unclear |
 | 6:48 AM | [IT Systems Engineer Senior](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441530) | Cummins | Columbus, IN, United States | 45 | 3+ yrs exp; senior title |
 | 5:55 AM | [senior engineer, Cloud Platform (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082427820) | Starbucks | Seattle, WA, US (onsite) | 65 | 4+ yrs exp; senior title |
 | 5:39 AM | [IT Application Development Research Assistant, Bureau of IT Applicati…](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505111-it-application-development-research-assistant-bureau-of-it-application-and-platform-engineering) | Cityofnewyork | Long Island City, NY, United States | 65 |  |
@@ -210,7 +218,7 @@ Jump to: [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (36)](#wednesday-dec-16-36)
 | 1:00 AM | [Technology Infrastructure Security and Compliance Specialist I](https://jobs.dayforcehcm.com/en-US/centauri/CANDIDATEPORTAL/jobs/8701) | Centauri |  (remote) | 77 | entry-level title; 2+ yrs exp; location unclear |
 | 1:00 AM | [Software Engineer II, Build Engineer](https://jobs.dayforcehcm.com/en-US/aui/CANDIDATEPORTAL/jobs/2483) | Aui | CHARLOTTESVILLE, VA, US; Socorro, NM, U… | 50 | 1+ yrs exp; no future H-1B sponsorship |
 
-## Thursday, Dec 10 (25)
+## Thursday, Dec 10 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -238,15 +246,17 @@ Jump to: [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (36)](#wednesday-dec-16-36)
 | 9:08 AM | [Data Center Infrastructure Operations](https://jobs.ashbyhq.com/designworkstalent/bd79ec40-8107-4a0d-bd12-0d0986dd15d2) | Designworkstalent | Bellevue (hybrid) | 75 | 2+ yrs exp; staffing/consulting firm: verify it's real |
 | 9:07 AM (seen) | [IT SRE, Partner AI Tooling](https://app.careerpuck.com/job-board/blinkhealth/job/unC4RWCZ) | Blinkhealth | New York, NY, Pittsburgh, PA, San Franc… | 50 | repost |
 | 8:34 AM | [Senior Cloud & Application Security Engineer](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000612) | Consolidated Edison | New York, NY, United States | 75 | 2+ yrs exp; senior title |
-| 7:25 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/adapty-io/dbdc261c-3e00-4bff-bcc2-efea4d706edd) | Adapty Io | Remote; Remote (Georgia); Remote (Cypru… (remote) | 40 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (342)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (345)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Sr. Cloud Engineer - Server Excellence Center](https://careers.mann-hummel.com/job/Bangalore-Sr_-Cloud-Engineer-Server-Excellence-Center-560022/1467089533/) | MANN+HUMMEL |  | 40 | rules: 6+ yrs exp; senior title; location unclear; asks for 6+ years … |
+| 7:37 AM (seen) | [Enterprise Cloud Software Engineer AWS Python Java](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881937-Enterprise--Cloud-Software-Engineer--AWS-Python-Java/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
+| 7:37 AM (seen) | [Enterprise Software Engineer Python Kubernetes REST](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16838537-Enterprise--Software-Engineer--Python-Kubernetes-REST/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
+| 7:37 AM (seen) | [Enterprise DevOps Engineer AWS Python Git](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16835583-Enterprise--DevOps-Engineer--AWS-Python-Git/) | Erias |  | 45 | rules: 3+ yrs exp; needs: Security clearance |
 | 6:37 AM (seen) | [Enterprise DevOps Engineer Kubernetes AWS Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16861444-Enterprise--DevOps-Engineer--Kubernetes-AWS-Python/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
 | 6:11 AM | [Systems Administrator - Operations](https://hardrockdigital.recruitee.com/o/systems-administrator-operations) | Hard Rock Digital | Hollywood, Florida, United States; Las … (hybrid) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:14 AM | [Senior FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740406) | QBE Global LLC | Washington D.C., DC, United States | 30 | rules: 10+ yrs exp; senior title; needs: Secret clearance |
