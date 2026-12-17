@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-16.
+Updated 2026-12-17.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,11 +8,11 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 27683
-- 2: 143185
-- 3: 405166
-- 4: 119776
-- 5: 38904
+- 1: 27589
+- 2: 143215
+- 3: 405216
+- 4: 119782
+- 5: 38912
 - 9: 128998
 
 ## By category
@@ -20,29 +20,29 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - unknown: 128998
 - ats: 54125
 - blocked: 3828
-- careers_page_unclear: 376557
+- careers_page_unclear: 376603
 - doc: 1577
-- email: 69857
-- external_board: 9569
-- form: 99434
+- email: 69823
+- external_board: 9570
+- form: 99404
 - js_only: 621
-- no_careers_page: 56082
-- no_openings: 28609
-- robots_disallowed: 9753
-- unreachable: 24702
+- no_careers_page: 56087
+- no_openings: 28613
+- robots_disallowed: 9757
+- unreachable: 24706
 
 ## By us
 
 - unknown: 128998
-- non_us: 49429
-- unknown: 381187
-- us: 304098
+- non_us: 49438
+- unknown: 381184
+- us: 304092
 
 ## By via
 
 - unknown: 128998
-- archive: 59042
-- live: 675672
+- archive: 58951
+- live: 675763
 
 ## Tier 1 sites
 
@@ -169,6 +169,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 1Plan (1plan.com)
 - 1st Choice Beauty Supply - Beauty One Stop (1stchoicebeauty.com)
 - 1st4connect (1st4connect.com)
+- 1stopVAT (1stopvat.com)
 - 1Trooper (1trooper.com)
 - 1Win APK (1winapk.com)
 - 1xBet (1xbetcasinoca.com)
@@ -245,4 +246,3 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3DII Industrial Imaging (3dii.net)
 - 3DMations™ (3dmations.com)
 - 3DUNIVERSUM (3duniversum.com)
-- 3DX Industries (3dxindustries.com)
