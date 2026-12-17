@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Thu Dec 17, 6:54 AM CST from 16,194 company job boards and other sources.
+**192 jobs**, newest first. Updated Thu Dec 17, 7:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 56 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (7)](#thursday-dec-17-7) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+Coverage check: of 3,511 matching jobs that job sites and feeds listed this week, 2,267 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (7)
+Jump to: [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (25)](#thursday-dec-10-25)
+
+## Thursday, Dec 17 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:48 AM | [IT Systems Engineer Senior](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441530) | Cummins | Columbus, IN, United States | 45 | 3+ yrs exp; senior title |
 | 5:55 AM | [senior engineer, Cloud Platform (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082427820) | Starbucks | Seattle, WA, US (onsite) | 65 | 4+ yrs exp; senior title |
 | 5:39 AM | [IT Application Development Research Assistant, Bureau of IT Applicati…](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017505111-it-application-development-research-assistant-bureau-of-it-application-and-platform-engineering) | Cityofnewyork | Long Island City, NY, United States | 65 |  |
 | 5:39 AM | [System Administrator, Bureau of IT Infrastructure and Support Services](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504961-system-administrator-bureau-of-it-infrastructure-and-support-services) | Cityofnewyork | Long Island City, NY, United States | 65 |  |
