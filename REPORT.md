@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**190 jobs**, newest first. Updated Thu Dec 17, 5:37 PM CST from 16,149 company job boards and other sources.
+**189 jobs**, newest first. Updated Thu Dec 17, 6:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,550 matching jobs that job sites and feeds listed this week, 2,293 (64%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (7)](#thursday-dec-10-7)
+Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (6)](#thursday-dec-10-6)
 
 ## Thursday, Dec 17 (24)
 
@@ -228,7 +226,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 1:00 AM | [Technology Infrastructure Security and Compliance Specialist I](https://jobs.dayforcehcm.com/en-US/centauri/CANDIDATEPORTAL/jobs/8701) | Centauri |  (remote) | 77 | entry-level title; 2+ yrs exp; location unclear |
 | 1:00 AM | [Software Engineer II, Build Engineer](https://jobs.dayforcehcm.com/en-US/aui/CANDIDATEPORTAL/jobs/2483) | Aui | CHARLOTTESVILLE, VA, US; Socorro, NM, U… | 50 | 1+ yrs exp; no future H-1B sponsorship |
 
-## Thursday, Dec 10 (7)
+## Thursday, Dec 10 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -238,7 +236,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 11:00 PM | [Infrastructure Analyst II](https://careers-hines.icims.com/jobs/16735/infrastructure-analyst-ii/job) | Hines | Ashburn, VA, United States | 70 | 2+ yrs exp |
 | 10:21 PM | [ML Ops Platform Engineer](https://news.ycombinator.com/item?id=50848540) | SumerSports | Remote (US) (remote) | 57 | 4+ yrs exp |
 | 8:19 PM | [Security SRE](https://jobs.apple.com/en-us/details/200698625/security-sre) | Apple | United States of America | 65 |  |
-| 5:58 PM | [Systems Engineer II - Azure Infrastructure SaaS (Remote USA)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8781b54c-a13e-4584-93c7-fc74cce40486&ccId=19000101_000001&jobId=9201879674607_95&lang=en_US) | 8781B54C A13E 4584 93C7 Fc74C… | Work From Home - USA, US | 50 | 4+ yrs exp; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (303)
 
