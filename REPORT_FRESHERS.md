@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**343 jobs**, newest first. Updated Fri Dec 18, 12:31 PM CST from 16,149 company job boards and other sources.
+**342 jobs**, newest first. Updated Fri Dec 18, 1:00 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-258 repeat listings (same company and title in another place or on another source) are merged into one row.
+257 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,173 matching jobs that job sites and feeds listed this week, 1,462 (46%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (34)](#friday-dec-18-34) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (20)](#friday-dec-11-20)
+Jump to: [Fri 18 (34)](#friday-dec-18-34) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (19)](#friday-dec-11-19)
 
 ## Friday, Dec 18 (34)
 
@@ -293,7 +291,7 @@ Jump to: [Fri 18 (34)](#friday-dec-18-34) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 8:00 PM | [Quality Assurance Specialist-URM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=95b1fb83-92bd-4515-841c-8cadfdb3dc44&ccId=19000101_000001&jobId=9201259454208_35&lang=en_US) | 95B1Fb83 92Bd 4515 841C 8Cadf… | Remote, Remote | 75 | 1+ yrs exp |
 | 5:50 PM | [Test Engineer I, Structures Test](https://boards.greenhouse.io/vast/jobs/4736423006?gh_jid=4736423006) | VAST | Long Beach, California, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:40 PM | [Android Engineer, Crypto Core Trading](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | Robinhood | Menlo Park, CA | 75 | 1+ yrs exp |
-| 5:28 PM | [Merchandising Support Associate, Part Time - Fashion Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831542) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States +1 more | 75 | entry-level title; repost |
+| 5:28 PM | [Merchandising Support Associate, Part Time - Fashion Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831542) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States | 75 | entry-level title; repost |
 | 5:28 PM | [Vendor Stock Support Associate, Roosevelt Field - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831538) | Macy's | Garden City, NY, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Culver City Cen…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831473) | Macy's | Culver City, CA, United States | 75 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Southlake Mall …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831459) | Macy's | Morrow, GA, United States | 75 | entry-level title |
@@ -368,7 +366,7 @@ Jump to: [Fri 18 (34)](#friday-dec-18-34) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (20)
+## Friday, Dec 11 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -391,7 +389,6 @@ Jump to: [Fri 18 (34)](#friday-dec-18-34) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 1:47 PM | [Customer Support Specialist](https://jobs.ashbyhq.com/HighlightTA/ab72143a-1788-4e92-a80e-6a728550921a) | HighlightTA | Oklahoma (remote) | 72 | 1+ yrs exp |
 | 1:43 PM | [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304) | Veeva Systems | New York - New York City +2 more (hybrid) | 75 | entry-level title; no future H-1B sponsorship |
 | 1:21 PM | [IT Support Specialist 1](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33765) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 85 | entry-level title; 1+ yrs exp |
-| 12:37 PM | [Early Career Engineer](https://jobs.smartrecruiters.com/RESPECInc/744000166721619-early-career-engineer) | RESPEC | Cheyenne, WY, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1538)
 
