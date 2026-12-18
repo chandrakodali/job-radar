@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**53 jobs**, newest first. Updated Fri Dec 18, 7:02 AM CST from 16,194 company job boards and other sources.
+**54 jobs**, newest first. Updated Fri Dec 18, 7:31 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 20 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8)
+Coverage check: of 915 matching jobs that job sites and feeds listed this week, 531 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 18 (1)
+Jump to: [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8)
+
+## Friday, Dec 18 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:37 AM | [Network Technician](https://jobs.smartrecruiters.com/Brightspeed/744000167886320-network-technician) | Brightspeed | Fayetteville, NC, United States | 60 | 3+ yrs exp |
 | 6:21 AM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167871259-network-engineer) | Jobs for Humanity | New York, NY, United States (remote) | 62 |  |
 
 ## Thursday, Dec 17 (8)
