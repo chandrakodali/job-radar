@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**337 jobs**, newest first. Updated Thu Dec 17, 11:31 PM CST from 16,194 company job boards and other sources.
+**337 jobs**, newest first. Updated Thu Dec 17, 11:57 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 252 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,133 matching jobs that job sites and feeds listed this week, 1,458 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45) · [Thu 10 (1)](#thursday-dec-10-1)
 
@@ -390,7 +392,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 |---|---|---|---|---:|---|
 | 11:58 PM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39884EXTERNALENUS) | Molson Coors Beverage Company | Plano, US-TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1546)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1550)
 
 <details><summary>Show</summary>
 
@@ -407,6 +409,10 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | date only | [Data Governance Analyst](https://contexture.bamboohr.com/careers/173) | Contexture | Multiple Bases (Phoenix Arizona; Grand … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Backend Software Engineer](https://apply.workable.com/raydar/j/E335E46543/) | Raydar | San Francisco, California, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:34 AM | [Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743471) | BN, an Augeo company | Rochester, NY, United States (remote) | 67 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
+| 11:48 PM | [AI Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121141) | Howmet Aerospace | Whitehall, MI, United States (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:44 PM | [Data Scientist, AI Resilience](https://jobs.ashbyhq.com/openai-foundation/bfbc1e98-fa42-46ef-af13-214c4d318479) | Openai Foundation | San Francisco (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 11:35 PM | [Data Platform Engineer](https://jobs.lever.co/jobgether/6693a24b-f1f9-4136-bdbd-abd6b2c1d8ff) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 11:25 PM | [Systems Engineer, Mid-Market, Commercial](https://jobs.lever.co/jobgether/a72139f7-4d5d-42b9-b618-8d94cd5f54f9) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:14 PM | [APPLICATION ENGINEER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743350) | W-Industries of Texas, LLC | SPRING, TX, United States | 50 | rules: 6+ yrs exp; E-Verify; asks for 6+ years of experience |
 | 11:06 PM | [Reporting Analyst](https://jobs.lever.co/jobgether/b272a369-7da2-4aa7-867b-e206855dcf23) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: U.S. citizenship is required |
 | 10:08 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=871d089f-05e3-40e7-b9fc-9f432c673422&ccId=9200157727740_2&jobId=9200953875908_176&lang=en_US) | 871D089F 05E3 40E7 B9Fc 9F432… | Galveston, TX | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -612,6 +618,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | date only | [Help Desk Support Engineer](https://jobs.jobvite.com/pentabuildinggroup/job/oQOeBfwd) | The PENTA Building Group | Irvine, CA, United States | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Technical Product Analyst](https://nvidia.eightfold.ai/careers/job/893399391131) | Nvidia | Santa Clara, CA, US (onsite) | 43 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Java Software Engineer, Risk Technology](https://citi.eightfold.ai/careers/job/859039180021) | Citi | Irving, TX, US (hybrid) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Operation Quality Engineer - Data & Analyst](https://hp.eightfold.ai/careers/job/46029012) | Hp | SG (onsite) | 53 | rules: 4+ yrs exp; location unclear; asks for 4+ years of experience |
 | 10:59 AM | [Technology Support Specialist](https://gka.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4621) | Eastern Bank | Boston, MA, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:49 AM | [AI Platform Engineer](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) | Rivet Industries | Los Angeles, CA; Washington, DC; Bellev… (onsite) | 50 | rules: 8+ yrs exp; needs: security clearance |
 | 10:46 AM | [Hardware Applications Engineer](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018363) | Texas Instruments | Dallas, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -791,10 +798,5 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 2:52 PM | [Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=9201327538825_19&lang=en_US) | 94F16522 9F0F 4A13 B72C B0Eaf… | Remote | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | 2:46 PM | [Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a) | Benchling | San Francisco, CA (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:43 PM | [GDS Support Specialist](https://senecaholdings.com/jobs/?gh_jid=4764271005) | Shinvestmentsllc | Remote (remote) | 67 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
-| 2:42 PM | [Data Scientist 822](https://job-boards.greenhouse.io/freedomconsulting/jobs/5329241007) | Freedom Technology Solutions … | St. Louis, MO | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
-| 2:34 PM | [DevOps Engineer](https://jobs.smartrecruiters.com/Endava/744000167517756-devops-engineer) | Endava | Remote, , United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:32 PM | [Campus Technology Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7421b050-ddd7-4ade-98d4-ab789c0e7a2f&ccId=19000101_000001&jobId=9201222788028_1&lang=en_US) | 7421B050 Ddd7 4Ade 98D4 Ab789… | New York, NY | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
-| 2:27 PM | [Software Engineer](https://jobs.smartrecruiters.com/WellmarkInc/744000167517149-software-engineer) | Wellmark | Des Moines, IA, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:26 PM | [SEO and AI Search Specialist](https://technologyadvice.com/careers/opportunities/6283984004?gh_jid=6283984004) | Technologyadvice | United States - Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
