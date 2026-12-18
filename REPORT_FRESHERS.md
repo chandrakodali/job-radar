@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**346 jobs**, newest first. Updated Fri Dec 18, 10:32 AM CST from 16,149 company job boards and other sources.
+**340 jobs**, newest first. Updated Fri Dec 18, 11:01 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-258 repeat listings (same company and title in another place or on another source) are merged into one row.
+255 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,163 matching jobs that job sites and feeds listed this week, 1,461 (46%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (35)](#friday-dec-11-35)
+Jump to: [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (29)](#friday-dec-11-29)
 
 ## Friday, Dec 18 (22)
 
@@ -88,7 +86,6 @@ Jump to: [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 11:50 AM | [Security Engineer](https://jobs.ashbyhq.com/Mastra/240b10d9-566a-4d43-9589-80e93c9dc2a9) | Mastra | Remote | 70 | entry level (from the text); location unclear |
 | 11:35 AM | [Gallery Housekeeping Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42419) | RH | Seattle, WA, United States | 75 | entry-level title |
 | 11:19 AM | [Food Safety & Quality Assurance Analyst](https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop-GSC/job/1176) | Wingstop Restaurants | Dallas, TX, United States (onsite) | 80 | 1+ yrs exp |
-| date only | [New College Grad - AI Engineer](https://micron.eightfold.ai/careers/job/44053598) | Micron | Boise, ID, US +1 more (onsite) | 73 | entry-level title |
 | date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/7376E62246/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10631846/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Wharton, Texas, USA +2 more | 70 | 1+ yrs exp; no future H-1B sponsorship |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10631770/data-center-technician) | Amazon Data Services, Inc. | Fairless Hills, Pennsylvania, USA +4 mo… | 70 | 1+ yrs exp; no future H-1B sponsorship |
@@ -102,6 +99,7 @@ Jump to: [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (81)](#thursday-dec-17-81) 
 | date only | [Software Verification Engineer - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399385902) | Nvidia | Westford, MA, US (onsite) | 73 | entry-level title |
 | date only | [Developer Technology Engineer, AI - New College Grad 2026](https://nvidia.eightfold.ai/careers/job/893393807738) | Nvidia | Santa Clara, CA, US; Austin, TX, US; Du… (onsite) | 73 | entry-level title |
 | date only | [RF Technology Development Device Engineer (2027 New College Graduate)](https://globalfoundries.eightfold.ai/careers/job/563980770506158) | Globalfoundries | Essex, VT, US (onsite) | 73 | entry-level title |
+| date only | [New College Grad - AI Engineer](https://micron.eightfold.ai/careers/job/44053598) | Micron | Boise, ID, US (onsite) | 73 | entry-level title |
 | date only | [Business Analyst, Associate](https://careers.pge.com/job/Pleasanton-Business-Analyst%2C-Associate-CA-94588/1459665600/) | PG&E | Pleasanton, CA, United States | 68 | entry-level title |
 | date only | [CRM Specialist (Junior Level)](https://heliosww.applytojob.com/apply/et7gLAeyMS/CRM-Specialist-Junior-Level) | Helios WorldWide | Santa Monica, CA | 78 | entry-level title; 1+ yrs exp |
 | date only | [Data Engineer](https://citi.eightfold.ai/careers/job/859039511377) | Citi | Irving, TX, US (onsite) | 83 | 1+ yrs exp; entry level (from the text) |
@@ -356,7 +354,7 @@ Jump to: [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (35)
+## Friday, Dec 11 (29)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -389,12 +387,6 @@ Jump to: [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 11:23 AM (seen) | [Contractor - Customer Support Specialist - Unified Login Migration](https://jobs.jobvite.com/drillinginfo/job/oDtbBfwC) | Drillinginfo |  | 65 | 1+ yrs exp; entry level (from the text); location unclear |
 | 11:20 AM | [Support Engineer I](https://job-boards.greenhouse.io/cleo/jobs/4763136005) | Cleo | Remote - USA (remote) | 82 | entry-level title; 1+ yrs exp |
 | 11:11 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/26d11278-e165-4525-b47b-1582f0856816) | Clera | San Francisco (onsite) | 85 | entry level (from the text); sponsors visas; repost |
-| date only | [Business support administrator apprenticeship](https://lmpgroup.bamboohr.com/careers/5206) | Lmpgroup | Batley, West Yorkshire | 70 | entry-level title; location unclear |
-| date only | [Backend Engineer, Fraud Protection](https://paypal.eightfold.ai/careers/job/274923559064) | PayPal | San Jose, CA, US (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
-| date only | [Software Engineering](https://apply.workable.com/neurohire-dot-a-i/j/631557F101/) | neurohire.ai | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
-| date only | [Mandarin Speaking - IT Onsite Support Engineer](https://foxconnqedge.applytojob.com/apply/uKJOj9tJI4/Mandarin-Speaking-IT-Onsite-Support-Engineer) | Foxconn | Houston, TX | 75 | entry level (from the text) |
-| date only | [Systems Development Engineer, Early Career – 2027 (US)](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) | Amazon Development Center U.S… | Seattle, Washington, USA | 75 | entry-level title |
-| date only | [Junior IT Support](https://work4u.bamboohr.com/careers/1022) | Work4U | Αthens, Glyfada | 58 | entry-level title; location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1541)
 
