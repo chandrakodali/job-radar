@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**346 jobs**, newest first. Updated Fri Dec 18, 1:19 PM CST from 16,149 company job boards and other sources.
+**343 jobs**, newest first. Updated Fri Dec 18, 1:48 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-257 repeat listings (same company and title in another place or on another source) are merged into one row.
+255 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,173 matching jobs that job sites and feeds listed this week, 1,462 (46%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (38)](#friday-dec-18-38) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (19)](#friday-dec-11-19)
+Jump to: [Fri 18 (38)](#friday-dec-18-38) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (16)](#friday-dec-11-16)
 
 ## Friday, Dec 18 (38)
 
@@ -372,7 +370,7 @@ Jump to: [Fri 18 (38)](#friday-dec-18-38) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (19)
+## Friday, Dec 11 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -392,11 +390,8 @@ Jump to: [Fri 18 (38)](#friday-dec-18-38) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 2:23 PM (seen) | [Customer Support Specialist](https://gloryglobal.pinpointhq.com/en/postings/8326ef0f-9a1c-4e01-afcf-629ccc993829) | Gloryglobal | United States/Carrollton, TX (hybrid) | 65 | 1+ yrs exp |
 | 2:23 PM | [Associate Consultant, Impact Assessment/Biodiversity/Ecology](https://jobs.smartrecruiters.com/Ramboll3/744000166735369-associate-consultant-impact-assessment-biodiversity-ecology) | Ramboll | Los Angeles, California, , United States (remote) | 82 | entry-level title; 0-2 yrs exp; repost |
 | 2:18 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/ed988f79-8f3f-494b-88d5-b493d3f418a3) | Bland AI | San Francisco | 75 | 1+ yrs exp; repost |
-| 1:47 PM | [Customer Support Specialist](https://jobs.ashbyhq.com/HighlightTA/ab72143a-1788-4e92-a80e-6a728550921a) | HighlightTA | Oklahoma (remote) | 72 | 1+ yrs exp |
-| 1:43 PM | [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304) | Veeva Systems | New York - New York City +2 more (hybrid) | 75 | entry-level title; no future H-1B sponsorship |
-| 1:21 PM | [IT Support Specialist 1](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33765) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1549)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1521)
 
 <details><summary>Show</summary>
 
@@ -444,10 +439,10 @@ Jump to: [Fri 18 (38)](#friday-dec-18-38) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 11:14 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d9b2454b-33aa-41de-b184-3f1948a3d4c6) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:03 AM | [Customer Solutions Specialist](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75293) | Hdox Fa Us6 Oraclecloud Com | Tampa, FL, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:03 AM | [Data Scientist](https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [IT Field Technician - On Call - Callahan & Nassau County, FL](https://apply.workable.com/geeks-on-site/j/930049CDCD/) | Geeks On Site | Callahan, Florida, United States +67 mo… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031577EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032671EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Software Engineering Technical Leader - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031816EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| date only | [IT Field Technician - On Call - Callahan & Nassau County, FL](https://apply.workable.com/geeks-on-site/j/930049CDCD/) | Geeks On Site | Callahan, Florida, United States +58 mo… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10633558/data-center-technician) | Amazon Data Services, Inc. | Louisa, Virginia, USA +2 more | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | date only | [Systems Engineer](https://apply.workable.com/thrive-7/j/44B4938698/) | Thrive 7 | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Data Center Technician, ADC InfraOps DCO](https://www.amazon.jobs/en/jobs/10633412/data-center-technician-adc-infraops-dco) | Amazon Data Services, Inc. | Hilliard, Ohio, USA +1 more | 75 | rules: 2+ yrs exp; needs: Security Clearance |
