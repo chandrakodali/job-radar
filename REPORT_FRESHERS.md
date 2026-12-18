@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**344 jobs**, newest first. Updated Fri Dec 18, 9:31 AM CST from 16,149 company job boards and other sources.
+**341 jobs**, newest first. Updated Fri Dec 18, 10:00 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-258 repeat listings (same company and title in another place or on another source) are merged into one row.
+255 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,163 matching jobs that job sites and feeds listed this week, 1,461 (46%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (15)](#friday-dec-18-15) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (39)](#friday-dec-11-39)
+Jump to: [Fri 18 (15)](#friday-dec-18-15) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (36)](#friday-dec-11-36)
 
 ## Friday, Dec 18 (15)
 
@@ -46,7 +44,7 @@ Jump to: [Fri 18 (15)](#friday-dec-18-15) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 7:00 PM | [Graduate Engineer](https://jobs.dayforcehcm.com/en-US/canalriver/candidateportal/jobs/5875) | Canalriver | Newark-on-Trent, England, GB; Burnley, … | 75 | entry-level title |
 | 6:54 PM | [Data Annotation Analyst](https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480) | Adaptive Security | NYC (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
 | 6:41 PM | [AI Analyst](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) | Kin | Remote (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
-| 6:21 PM | [Administrative Support Associate - Neuro Surgery](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204748) | Northwell Health | Lake Success, Nassau, United States +3 … | 85 | entry-level title; 0-2 yrs exp |
+| 6:21 PM | [Administrative Support Associate - Neuro Surgery](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204748) | Northwell Health | Lake Success, Nassau, United States +1 … | 85 | entry-level title; 0-2 yrs exp |
 | 5:25 PM | [Vendor Stock Support Associate, South Beach - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832045) | Macy's | Miami Beach, FL, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 5:25 PM | [Seasonal Receiving Support Associate, Part Time - Soho](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832026) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States +7 more | 75 | entry-level title |
 | 5:24 PM | [Seasonal Customer Support Associate, Part Time - White Plains](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831973) | Ebwh Fa Us2 Oraclecloud Com | White Plains, NY, United States +5 more | 75 | entry-level title; repost |
@@ -350,7 +348,7 @@ Jump to: [Fri 18 (15)](#friday-dec-18-15) · [Thu 17 (81)](#thursday-dec-17-81) 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (39)
+## Friday, Dec 11 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -390,9 +388,6 @@ Jump to: [Fri 18 (15)](#friday-dec-18-15) · [Thu 17 (81)](#thursday-dec-17-81) 
 | date only | [Systems Development Engineer, Early Career – 2027 (US)](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) | Amazon Development Center U.S… | Seattle, Washington, USA | 75 | entry-level title |
 | date only | [Junior IT Support](https://work4u.bamboohr.com/careers/1022) | Work4U | Αthens, Glyfada | 58 | entry-level title; location unclear |
 | 10:25 AM | [Mobile Technician-New Hire Sign on Bonus $2500](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2355323) | Emcm Fa Us2 Oraclecloud Com | Pawtucket, RI, United States (onsite) | 80 | 1+ yrs exp |
-| 9:43 AM | [Tech Support Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166687491--tech-support-analyst-associate-) | Northwestern Medicine | Grayslake, IL, United States | 85 | entry-level title; 0-2 yrs exp; repost |
-| 9:41 AM | [Technical Analyst I](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78585) | Staples | Ontario, CA, United States (onsite) | 90 | entry-level title; 0-2 yrs exp |
-| 9:35 AM | [Junior Engineer, Bridge Inspection](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4532956) | A266F7D5 Cb81 4F7A Bc86 20089… | NY, USA | 75 | entry-level title; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1555)
 
