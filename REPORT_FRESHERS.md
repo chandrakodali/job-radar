@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**337 jobs**, newest first. Updated Fri Dec 18, 6:30 AM CST from 16,194 company job boards and other sources.
+**337 jobs**, newest first. Updated Fri Dec 18, 7:03 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 253 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,153 matching jobs that job sites and feeds listed this week, 1,461 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (41)](#friday-dec-11-41)
 
@@ -385,12 +387,13 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (82)](#thursday-dec-17-82) ·
 | 8:31 AM | [Software Engineer](https://jobs.smartrecruiters.com/Experian/744000166670489-software-engineer) | Experian | United States, UNITED STATES, United St… (hybrid) | 90 | 1+ yrs exp; entry level (from the text); repost |
 | 8:28 AM | [Implementation Specialist, Small Market Business](https://job-boards.greenhouse.io/bestpass/jobs/4734691006) | Bestpass | United States (Remote) (remote) | 82 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1541)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1547)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:24 PM | [SharePoint and Power Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205277280198_26&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… | Merritt Island, FL | 80 | rules: 2+ yrs exp; E-Verify; needs: ITAR |
 | date only | [Software Engineering Technical Leader - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031816EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032671EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Network Security Engineer](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6662) | UCSF | San Francisco, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -401,7 +404,12 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (82)](#thursday-dec-17-82) ·
 | date only | [SCIF Accreditation Analyst, US Amazon Dedicated Cloud Security](https://www.amazon.jobs/en/jobs/10632872/scif-accreditation-analyst-us-amazon-dedicated-cloud-security) | Amazon.com Services LLC | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Data Governance Analyst](https://contexture.bamboohr.com/careers/173) | Contexture | Multiple Bases (Phoenix Arizona; Grand … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Backend Software Engineer](https://apply.workable.com/raydar/j/E335E46543/) | Raydar | San Francisco, California, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 7:19 AM | [Basalt Solutions Consultant](https://jobs.gem.com/basalt-health/am9icG9zdDqDHmm4b_DUZ37ww14poADl) | Basalt Health | Remote US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:02 AM (seen) | [Transit Railcar Technology Specialist Series](https://jobs.jobvite.com/metropolitantransportationauthority/job/odteBfwf) | Metropolitan Transportation A… | Brooklyn, NY | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:37 AM | [Back-End Programmer/Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529664-back-end-programmer-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:37 AM | [Front-End Programmer/Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529926-front-end-programmer-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:37 AM | [Sustainability Data Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529627-sustainability-data-analyst) | Cityofnewyork | New York, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 5:37 AM | [Business Intelligence Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529906-business-intelligence-analyst) | Cityofnewyork | Queens, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:20 AM | [Associate Engineer, Building Optimization](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529416-associate-engineer-building-optimization) | Cityofnewyork | New York City, NY, United States | 55 | rules: entry-level title; 6+ yrs exp; asks for 6+ years of experience |
 | 5:19 AM | [Cybersecurity Analyst (GRC)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529311-cybersecurity-analyst-grc-) | Cityofnewyork | New York City, NY, United States | 65 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
 | 3:45 AM | [Digital Solution Engineer](https://microsoft.eightfold.ai/careers/job/1970393557138785) | Microsoft | Ireland, Multiple Locations, Multiple L… (onsite) | 50 | rules: 12+ yrs exp; asks for 12+ years of experience |
@@ -777,6 +785,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (82)](#thursday-dec-17-82) ·
 | 4:01 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06742) | Black Box | United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 3:57 PM | [Data Center Operations Specialist](https://microsoft.eightfold.ai/careers/job/1970393557139056) | Microsoft | Boston, MA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:54 PM (seen) | [Cloud Engineer AWS Keycloak](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16882030-Cloud-Engineer--AWS--Keycloak/) | Newgentechnologies |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 3:53 PM | [Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insur…](https://jobs.lever.co/protective/cda548fc-8f6d-4cf4-82f0-dfcd5025b8b0) | Protective Life | New York Metropolitan Area (remote) | 45 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 3:44 PM | [Microsoft Security Consultant](https://job-boards.greenhouse.io/quisitivejobs/jobs/8496746) | Quisitivejobs | Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:41 PM | [Test & Accessibility Engineer (Expert)](https://jobs.smartrecruiters.com/SOSi1/3743990017496504-test-accessibility-engineer-expert-) | SOSi | Chantilly, VA, United States | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 3:40 PM | [DevOps Engineer](https://jobs.smartrecruiters.com/SOSi1/3743990017496516-devops-engineer) | SOSi | Chantilly, VA, United States +1 more | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -784,12 +793,5 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (82)](#thursday-dec-17-82) ·
 | 3:36 PM | [Network Security Engineer](https://gfiber.com/careers/job/?gh_jid=6296967004) | Googlefiber | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:24 PM | [Splunk Enterprise and Enterprise Security Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732514) | 6564E9F5 2C3C 42B0 Aad3 99Fc8… | USA | 45 | rules: 15+ yrs exp; needs: Security clearance |
 | 3:23 PM | [Quantum Security Discovery & Assessment Specialist](https://boards.greenhouse.io/accenturefederalservices/jobs/4736907006?gh_jid=4736907006) | Accenture | Fort Belvoir, VA | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
-| 3:23 PM | [Front Office Support Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739668) | 6Dfd5E39 7094 4436 9E66 C28Bd… | USA | 45 | rules: 5+ yrs exp; needs: Secret clearance |
-| 3:19 PM | [Technical Security Support Specialist - DARPA PSS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734570) | Accora | Arlington, VA, United States | 50 | rules: 12+ yrs exp; E-Verify; needs: Security Clearance |
-| 3:19 PM | [SDET](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5328511007) | Sparksoft | Remote/Hybrid if local to Maryland (hybrid) | 50 | rules: 5+ yrs exp; needs: Public Trust clearance |
-| 3:18 PM | [Offensive Security Engineer](https://jobs.ashbyhq.com/delinea/5f80003c-8338-4ec6-b35f-76b6ae5be4c0) | Delinea | U.S. Remote (remote) | 57 | rules: 3+ yrs exp; needs: ITAR |
-| 3:17 PM | [IT Analyst Security and Operations](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6294289004) | Definiumtherapeutics | Hybrid (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 3:15 PM | [Data Governance & Reporting Analyst](https://jobs.smartrecruiters.com/SyngentaGroup/744000167524179-data-governance-reporting-analyst) | Syngenta Group | Greensboro, North Carolina, United Stat… (remote) | 37 | rules: 8+ yrs exp; no future H-1B sponsorship; asks for 8+ years of e… |
-| 3:15 PM | [UNIX/Windows System Administrator](https://job-boards.greenhouse.io/d2consulting/jobs/5513091008) | D2Consulting | Aurora, CO | 40 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 
 </details>
