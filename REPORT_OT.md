@@ -1,12 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**12 jobs**, newest first. Updated Fri Dec 18, 8:04 AM CST from 16,149 company job boards.
+**12 jobs**, newest first. Updated Fri Dec 18, 8:33 AM CST from 16,194 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,566 matching jobs that job sites and feeds listed this week, 934 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1)
 
@@ -52,7 +50,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (3)](#thursday-dec-17-3) · [
 |---|---|---|---|---:|---|
 | 11:24 PM | [Associate OT Security Analyst (US)](https://job-boards.greenhouse.io/dragos/jobs/5502454008) | Dragos | United States | 70 | entry-level title; 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (15)
 
 <details><summary>Show</summary>
 
@@ -73,6 +71,5 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (3)](#thursday-dec-17-3) · [
 | 9:35 PM | [Process Control Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbce9f8a-eda6-490c-a9d2-d5eb40c08080&ccId=19000101_000001&jobId=9202083408398_31&lang=en_US) | Bbce9F8A Eda6 490C A9D2 D5Eb4… |  | 25 | rules: 5+ yrs exp; location unclear; OT network work in the text; ask… |
 | 11:08 AM | [SME Operational Technology Systems Administrator](https://job-boards.greenhouse.io/m9solutions/jobs/5326095007) | M9Solutions | Washington, DC - TS/SCI clearance requi… | 45 | rules: 12+ yrs exp; needs: TS/SCI clearance |
 | date only | [Industrial Connectivity & SCADA Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125553EXTERNALENGLOBAL) | Quest Global | Columbus, Georgia, United States | 45 | rules: 5+ yrs exp; needs: U.S. citizenship is required |
-| 5:00 PM | [Senior Information Security Engineer](https://jobs.dayforcehcm.com/en-US/delrin/CANDIDATEPORTAL/jobs/535) | Delrin | US | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 
 </details>
