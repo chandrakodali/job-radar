@@ -18,18 +18,6 @@
   "core_remaining": 0,
   "pending": [
     {
-      "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/nj/somerville",
-      "label": "Somerville",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
-      "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/nj/south-brunswick-township",
-      "label": "South Brunswick Township",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
       "url": "https://tallo.com/talent/job/browse/technology/network-engineer-or-architect/ny/auburn",
       "label": "Auburn",
       "count": 1,
