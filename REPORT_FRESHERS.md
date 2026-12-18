@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**342 jobs**, newest first. Updated Fri Dec 18, 4:32 PM CST from 16,149 company job boards and other sources.
+**341 jobs**, newest first. Updated Fri Dec 18, 5:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 263 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,183 matching jobs that job sites and feeds listed this week, 1,463 (45%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (47)](#friday-dec-18-47) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (6)](#friday-dec-11-6)
+Jump to: [Fri 18 (47)](#friday-dec-18-47) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (5)](#friday-dec-11-5)
 
 ## Friday, Dec 18 (47)
 
@@ -381,7 +379,7 @@ Jump to: [Fri 18 (47)](#friday-dec-18-47) · [Thu 17 (82)](#thursday-dec-17-82) 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (6)
+## Friday, Dec 11 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -390,7 +388,6 @@ Jump to: [Fri 18 (47)](#friday-dec-18-47) · [Thu 17 (82)](#thursday-dec-17-82) 
 | 7:39 PM | [System Controls Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729200) | Enchanted Rock Management LLC | Cypress, TX, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 | 6:56 PM (seen) | [Associate Application Consultant - AWS Cloud 2027](https://careers.ibm.com/careers/JobDetail?jobId=128633) | IBM | Dallas, United States | 60 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Willowbrook Mal…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830944) | Macy's | Houston, TX, United States | 75 | entry-level title |
-| 4:48 PM | [Junior Data Analyst](https://jobs.workable.com/view/vddHGdUKE5tVv3KrRdX2iY/junior-data-analyst-in-cary-at-gallo-mechanical) | Gallo Mechanical | Cary, North Carolina (onsite) | 80 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1494)
 
