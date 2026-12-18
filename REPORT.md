@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**179 jobs**, newest first. Updated Fri Dec 18, 5:31 AM CST from 16,194 company job boards and other sources.
+**179 jobs**, newest first. Updated Fri Dec 18, 5:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (32)](#friday-dec-11-32)
 
@@ -222,7 +224,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 6:52 AM | [Platform Operations Engineer - Remote US](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4732) | Akamai Technologies | United States (remote) | 72 | 2+ yrs exp |
 | 6:34 AM | [Software Technical Leader - Reliability Platforms SRE](https://mercadolibre.eightfold.ai/careers/job/44445345) | Mercadolibre | CABA, CABA, AR (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (292)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
 
 <details><summary>Show</summary>
 
@@ -509,7 +511,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 8:29 AM | [Senior Space Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8232501003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 8:06 AM | [Senior Network Administrator (5908)](https://www.smxtech.com/careers/?gh_jid=8231983003) | Smxtech | Patuxent River, MD | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: T… |
 | 7:55 AM | [Sr. Data Platform Engineer](https://job-boards.greenhouse.io/bandwidth/jobs/8448132) | Bandwidth | Raleigh, NC | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 5:40 AM | [Site Reliability Engineering](https://jobs.smartrecruiters.com/Miratech1/744000166635706-site-reliability-engineering-) | Miratech1 | Canada, USA, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32760) | Asrcfh | Washington, DC, US | 45 | rules: 4+ yrs exp; senior title; needs: US Citizenship is required |
 | 11:00 PM | [Senior Research Network Engineer](https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://careers-ropesgray.icims.com/jobs/9732/senior-network-engineer/job) | Ropes & Gray | New York, NY, United States; Chicago, I… | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
