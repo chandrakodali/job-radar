@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2059 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2060 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -12,27 +12,27 @@ Make sure each of these is written on the resume in the words employers use: rec
 | C++ | 935 jobs (45%) | 622 (30%) |
 | Python | 807 jobs (39%) | 495 (24%) |
 | C | 687 jobs (33%) | 457 (22%) |
-| Controls/algorithms | 679 jobs (33%) | 321 (16%) |
+| Controls/algorithms | 680 jobs (33%) | 321 (16%) |
 | CAN/CAN FD | 578 jobs (28%) | 305 (15%) |
 | Functional safety | 516 jobs (25%) | 218 (11%) |
 | Requirements engineering | 462 jobs (22%) | 150 (7%) |
-| MATLAB | 456 jobs (22%) | 252 (12%) |
-| Simulink | 378 jobs (18%) | 201 (10%) |
+| MATLAB | 457 jobs (22%) | 252 (12%) |
+| Simulink | 379 jobs (18%) | 201 (10%) |
 | Requirements-based testing | 364 jobs (18%) | 52 (3%) |
 | Git | 342 jobs (17%) | 192 (9%) |
 | Automotive software | 340 jobs (17%) | 123 (6%) |
 | Agile/Scrum/Jira | 321 jobs (16%) | 144 (7%) |
 | Jenkins/CI | 309 jobs (15%) | 134 (7%) |
-| Code reviews | 296 jobs (14%) | 50 (2%) |
+| Code reviews | 297 jobs (14%) | 50 (2%) |
 | Software integration/build/release | 287 jobs (14%) | 117 (6%) |
 | ADAS | 279 jobs (14%) | 125 (6%) |
-| ISO 26262 | 278 jobs (14%) | 138 (7%) |
+| ISO 26262 | 278 jobs (13%) | 138 (7%) |
 | ECU software | 271 jobs (13%) | 87 (4%) |
 | SIL testing | 224 jobs (11%) | 62 (3%) |
-| Model-based design | 157 jobs (8%) | 77 (4%) |
+| Model-based design | 158 jobs (8%) | 78 (4%) |
 | Vehicle dynamics/chassis | 153 jobs (7%) | 65 (3%) |
+| Simulation and modeling | 151 jobs (7%) | 34 (2%) |
 | SWC/RTE design | 150 jobs (7%) | 21 (1%) |
-| Simulation and modeling | 150 jobs (7%) | 34 (2%) |
 
 ## Skills the resume does not show, most asked first
 
@@ -52,7 +52,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Vector CANoe/CANalyzer | 235 jobs (11%) | 123 (6%) |
 | Multicore/concurrency | 234 jobs (11%) | 116 (6%) |
 | Embedded Linux/kernel | 231 jobs (11%) | 144 (7%) |
-| Powertrain/engine/transmission | 229 jobs (11%) | 115 (6%) |
+| Powertrain/engine/transmission | 230 jobs (11%) | 115 (6%) |
 | Cybersecurity (ISO 21434) | 213 jobs (10%) | 76 (4%) |
 | Calibration (XCP/INCA/CANape) | 176 jobs (9%) | 108 (5%) |
 | LIN | 168 jobs (8%) | 73 (4%) |

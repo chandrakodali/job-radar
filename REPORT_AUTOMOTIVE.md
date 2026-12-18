@@ -1,14 +1,15 @@
 # Auto Radar: latest matches
 
-Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Fri Dec 18, 04:01 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Fri Dec 18, 05:04 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (18)
+## Posted in the last 24 hours (19)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
 | 86 | [Software Integration & Validation Engineer](https://jobs.paccar.com/job/Bellevue-Software-Integration-&-Validation-Engineer-WA-98004/1467965133/) | PACCAR | Bellevue, WA, United States | Dec 17 | ISO 26262, Functional safety, Embedded software, ASPICE, SWC/RTE design, Requirements eng… | Cybersecurity (ISO 21434) | 3+ yrs |
+| 83 | [Sr Analytical Engineer-MBD](https://careers.dauch.com/en/job/detroit/sr-analytical-engineer-mbd/44944/104779402400) | Dauch (American Axle) |  | Dec 17 | Model-based design, Simulink, MATLAB, Controls/algorithms, Simulation and modeling, Code … | Powertrain/engine/transmission | 5+ yrs |
 | 80 | [Product Development Engineer-Steering Systems HIL](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75239) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Dec 18 | EPS/steering, Simulink, Model-based design, ISO 26262, Steer-by-wire, SIL testing, Functi… | HIL testing, dSPACE, NI tools (LabVIEW/TestStand/VeriStand)… | 3+ yrs |
 | 74 | [Chassis Controls Engineer, Brakes & Steering](https://job-boards.greenhouse.io/harbingermotors/jobs/5331217007) | Harbinger Motors | Garden Grove, CA | Dec 18 | EPS/steering, ECU software, Controls/algorithms, Automotive software, Vehicle dynamics/ch… | Vector CANoe/CANalyzer, Calibration (XCP/INCA/CANape), Brak… |  |
 | 73 | [Firmware Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201272540801_548&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Orlando, FL | Dec 17 | C, Embedded software, C++, Requirements-based testing, CAN/CAN FD, Code reviews, Controls… | Hardware design (FPGA/PCB/analog), Debugging hardware (Laut… | 3+ yrs |
@@ -434,7 +435,7 @@ Showing the 400 best of 2157; the rest are in the full history file.
 | 74 | [Senior Software Engineer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Senior-Software-Engineer_JR-202622383) | General Motors | Milford, Michigan, United States of Ame… (hybrid) | Oct 13 | Simulink, MATLAB, C, CAN/CAN FD, ECU software, Embedded software, Controls/algorithms, Si… | HIL testing, dSPACE, Vector CANoe/CANalyzer, Calibration (X… | 5+ yrs; open 65 days; repost |
 | 74 | [Senior Systems Engineer,  Autonomy/ADAS](https://lucidmotors.com/careers/search/5244176007?gh_jid=5244176007) | Lucid Motors | Southfield, MI | Oct 21 | ISO 26262, Functional safety, ADAS, Requirements engineering, C++, Embedded software, Mod… | SOTIF (ISO 21448), Vector CANoe/CANalyzer, Perception/compu… | 6+ yrs |
 
-## Hidden from alerts: clearance/citizenship or rejected by the AI check (1293 in the last 60 days)
+## Hidden from alerts: clearance/citizenship or rejected by the AI check (1296 in the last 60 days)
 
 Jobs that need a security clearance, US citizenship or ITAR status, jobs asking for 10+ years of experience, jobs whose text names none of the resume's tools, and jobs the AI check of the full description against the resume judged a different kind of job. The reason is in the Notes column. Listed so nothing is dropped silently.
 
