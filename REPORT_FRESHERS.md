@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**342 jobs**, newest first. Updated Thu Dec 17, 10:02 PM CST from 16,149 company job boards and other sources.
+**341 jobs**, newest first. Updated Thu Dec 17, 10:30 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-255 repeat listings (same company and title in another place or on another source) are merged into one row.
+254 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,123 matching jobs that job sites and feeds listed this week, 1,458 (46%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45) · [Thu 10 (6)](#thursday-dec-10-6)
+Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45) · [Thu 10 (5)](#thursday-dec-10-5)
 
 ## Friday, Dec 18 (1)
 
@@ -340,7 +338,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 10:25 PM | [IT Support Desk Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730018) | HEARTLAND BUSINESS SYSTEMS LLC | Brookfield, WI, United States +1 more (remote) | 77 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
+| 10:25 PM | [IT Support Desk Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730018) | HEARTLAND BUSINESS SYSTEMS LLC | Brookfield, WI, United States (remote) | 77 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 | 8:39 PM | [Treatment Support Technician 1 - Part-time](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4200553) | Gateway Rehabilitation Center… | Aliquippa, PA, United States | 75 | entry-level title |
 | 7:39 PM | [System Controls Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729200) | Enchanted Rock Management LLC | Cypress, TX, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 | 6:56 PM (seen) | [Associate Application Consultant - AWS Cloud 2027](https://careers.ibm.com/careers/JobDetail?jobId=128633) | IBM | Dallas, United States | 60 | entry-level title |
@@ -386,7 +384,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 | 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
 
-## Thursday, Dec 10 (6)
+## Thursday, Dec 10 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -395,7 +393,6 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 11:00 PM | [Property & Casualty Support Services Associate](https://careers-federatedinsurance.icims.com/jobs/6327/property-%26-casualty-support-services-associate/job) | Federated Insurance | Mankato, MN, United States +1 more | 70 | entry-level title; no future H-1B sponsorship |
 | 11:00 PM | [Customer Support Specialist I (Remote)](https://jobs.dayforcehcm.com/en-US/vitu/120762/jobs/5068) | Vitu | Ocala, FL, US +1 more | 75 | entry-level title |
 | 11:00 PM | [Associate Salesforce Administrator](https://careers-mrocorp.icims.com/jobs/3139/associate-salesforce-administrator/job) | MRO Corporation | Remote, United States (remote) | 72 | entry-level title |
-| 10:06 PM | [Data Entry Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=9203222472153_178&lang=en_US) | 553B3B64 Bbe3 4Ed0 B7C0 Bdb1B… | Poulsbo, WA | 70 | entry-level title; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1541)
 
