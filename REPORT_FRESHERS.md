@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**336 jobs**, newest first. Updated Fri Dec 18, 5:30 AM CST from 16,194 company job boards and other sources.
+**337 jobs**, newest first. Updated Fri Dec 18, 6:02 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 253 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (41)](#friday-dec-11-41)
+Coverage check: of 3,153 matching jobs that job sites and feeds listed this week, 1,461 (46%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (41)](#friday-dec-11-41)
 
 ## Friday, Dec 18 (6)
 
@@ -19,7 +21,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | 12:34 AM | [Data Center Technician](https://microsoft.eightfold.ai/careers/job/1970393557139061) | Microsoft | HK +2 more (onsite) | 75 | 1+ yrs exp; location unclear |
 | 12:00 AM | [Business Intelligence - Health Data Analyst 133-2022](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6775) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 
-## Thursday, Dec 17 (81)
+## Thursday, Dec 17 (82)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -32,6 +34,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | 7:54 PM | [Security Associate (on-call)](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28540) | Efuq Fa Us6 Oraclecloud Com | Honolulu, HI, United States +1 more (onsite) | 80 | entry-level title |
 | 7:30 PM | [Information Security Assistant - Volunteer Services](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/479319) | Evac Fa Us2 Oraclecloud Com | Apple Valley, CA, United States (onsite) | 80 | entry level (from the text) |
 | 7:24 PM | [Software Engineer (Operations Technology & Automation)](https://jobs.ashbyhq.com/triumph-arcade/e31c8de8-aecc-49a6-b4e2-3e28b5e5c0b2) | Triumph | San Francisco HQ (onsite) | 80 | 1+ yrs exp |
+| 7:00 PM | [Graduate Engineer](https://jobs.dayforcehcm.com/en-US/canalriver/candidateportal/jobs/5875) | Canalriver | Newark-on-Trent, England, GB; Burnley, … | 75 | entry-level title |
 | 6:54 PM | [Data Annotation Analyst](https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480) | Adaptive Security | NYC (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
 | 6:41 PM | [AI Analyst](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) | Kin | Remote (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 6:21 PM | [Administrative Support Associate - Neuro Surgery](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/204748) | Northwell Health | Lake Success, Nassau, United States +3 … | 85 | entry-level title; 0-2 yrs exp |
@@ -384,7 +387,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | 8:31 AM | [Software Engineer](https://jobs.smartrecruiters.com/Experian/744000166670489-software-engineer) | Experian | United States, UNITED STATES, United St… (hybrid) | 90 | 1+ yrs exp; entry level (from the text); repost |
 | 8:28 AM | [Implementation Specialist, Small Market Business](https://job-boards.greenhouse.io/bestpass/jobs/4734691006) | Bestpass | United States (Remote) (remote) | 82 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1544)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1545)
 
 <details><summary>Show</summary>
 
@@ -400,6 +403,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | date only | [SCIF Accreditation Analyst, US Amazon Dedicated Cloud Security](https://www.amazon.jobs/en/jobs/10632872/scif-accreditation-analyst-us-amazon-dedicated-cloud-security) | Amazon.com Services LLC | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Data Governance Analyst](https://contexture.bamboohr.com/careers/173) | Contexture | Multiple Bases (Phoenix Arizona; Grand … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Backend Software Engineer](https://apply.workable.com/raydar/j/E335E46543/) | Raydar | San Francisco, California, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 6:02 AM (seen) | [Transit Railcar Technology Specialist Series](https://jobs.jobvite.com/metropolitantransportationauthority/job/odteBfwf) | Metropolitan Transportation A… | Brooklyn, NY | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:20 AM | [Associate Engineer, Building Optimization](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529416-associate-engineer-building-optimization) | Cityofnewyork | New York City, NY, United States | 55 | rules: entry-level title; 6+ yrs exp; asks for 6+ years of experience |
 | 5:19 AM | [Cybersecurity Analyst (GRC)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529311-cybersecurity-analyst-grc-) | Cityofnewyork | New York City, NY, United States | 65 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
 | 3:45 AM | [Digital Solution Engineer](https://microsoft.eightfold.ai/careers/job/1970393557138785) | Microsoft | Ireland, Multiple Locations, Multiple L… (onsite) | 50 | rules: 12+ yrs exp; asks for 12+ years of experience |
@@ -789,6 +793,5 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | 3:17 PM | [IT Analyst Security and Operations](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6294289004) | Definiumtherapeutics | Hybrid (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 3:15 PM | [Data Governance & Reporting Analyst](https://jobs.smartrecruiters.com/SyngentaGroup/744000167524179-data-governance-reporting-analyst) | Syngenta Group | Greensboro, North Carolina, United Stat… (remote) | 37 | rules: 8+ yrs exp; no future H-1B sponsorship; asks for 8+ years of e… |
 | 3:15 PM | [UNIX/Windows System Administrator](https://job-boards.greenhouse.io/d2consulting/jobs/5513091008) | D2Consulting | Aurora, CO | 40 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
-| 2:54 PM (seen) | [Tier I Help Desk Analyst](https://newgentechnologies.catsone.com/careers/52695-General/jobs/16882015-Tier-I-Help-Desk-Analyst/) | Newgentechnologies |  | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
