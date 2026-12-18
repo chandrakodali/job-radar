@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**52 jobs**, newest first. Updated Fri Dec 18, 5:01 PM CST from 16,149 company job boards and other sources.
+**52 jobs**, newest first. Updated Fri Dec 18, 5:30 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 959 matching jobs that job sites and feeds listed this week, 550 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (7)](#friday-dec-18-7) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (1)](#friday-dec-11-1)
 
@@ -102,7 +100,7 @@ Jump to: [Fri 18 (7)](#friday-dec-18-7) · [Thu 17 (8)](#thursday-dec-17-8) · [
 |---|---|---|---|---:|---|
 | 5:48 PM (seen) | [Senior Field Network Engineer, Cleared](https://ats.rippling.com/aalyria-careers/jobs/94e481bb-599a-4b40-97f3-d17e1934a975) | Aalyria | Hybrid (District of Columbia, US) (hybrid) | 45 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (89)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (88)
 
 <details><summary>Show</summary>
 
@@ -195,7 +193,6 @@ Jump to: [Fri 18 (7)](#friday-dec-18-7) · [Thu 17 (8)](#thursday-dec-17-8) · [
 | 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:12 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c) | Apex | Los Angeles | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Mus… |
 | 11:00 PM | [Senior Network & Cloud Security Engineer](https://careers-dminc.icims.com/jobs/29497/senior-network-%26-cloud-security-engineer/job) | DMI | Crownsville, MD, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
-| 5:04 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/nttdatausa/jobs/8984122002) | Nttdatausa | Manhattan, New York, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
 
 </details>
