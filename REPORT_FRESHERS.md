@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**339 jobs**, newest first. Updated Fri Dec 18, 2:01 AM CST from 16,149 company job boards and other sources.
+**339 jobs**, newest first. Updated Fri Dec 18, 2:31 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 256 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,143 matching jobs that job sites and feeds listed this week, 1,459 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (44)](#friday-dec-11-44)
 
@@ -389,7 +387,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | 3:26 AM | [Administrative Support Team Associate, Galleria at Houston - Flex](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830825) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1549)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1548)
 
 <details><summary>Show</summary>
 
@@ -530,7 +528,6 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | 11:26 AM | [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/e0842430-8b5b-495f-8bf4-4ade92555076) | Clera | United States (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:06 AM | [Scaled Solutions Engineer](https://job-boards.greenhouse.io/boxinc/jobs/8463102) | Box | Chicago, Illinois, United States +2 more | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:02 AM | [Founding Applied AI Engineer](https://jobs.ashbyhq.com/Clera/ef51a514-82ef-46cd-b08c-5c049a901b66) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
-| date only | [APPLICATION DEVELOPER](https://jobs.atos.net/job/Alpharetta-APPLICATION-DEVELOPER-GA-30004/1467366133/) | Atos | Alpharetta, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [IT Field Technician - On Call - Minneapolis-St. Paul-Bloomington MN](https://apply.workable.com/geeks-on-site/j/642AD0AAB0/) | Geeks On Site | Minneapolis, Minnesota, United States +… | 68 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031838EXTERNALENGLOBAL) | Cisco | Richfield, Ohio, United States of Ameri… | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer, Ads AI Core Infra](https://www.amazon.jobs/en/jobs/10631590/software-development-engineer-ads-ai-core-infra) | Amazon.com Services LLC | New York, New York, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -555,6 +552,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | date only | [Cybersecurity Engineer](https://pemcco.bamboohr.com/careers/304) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Associate Simulation Software Engineer / Simulation Software Engineer](https://ngc.eightfold.ai/careers/job/1340072657077) | Ngc | Melbourne, FL, US; Oklahoma City, OK, US (onsite) | 90 | rules: entry-level title; 0-2 yrs exp; needs: CLEARANCE REQUIRED |
 | date only | [Systems Software Analyst](https://ngc.eightfold.ai/careers/job/1340075822770) | Ngc | New York, NY, US (remote) | 57 | rules: 4+ yrs exp; needs: CLEARANCE REQUIRED |
+| date only | [APPLICATION DEVELOPER](https://jobs.atos.net/job/Alpharetta-APPLICATION-DEVELOPER-GA-30004/1467366133/) | Atos | Alpharetta, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Front-End Engineer](https://careers.capgemini.com/job/New-York%2C-NY-Front-End-Engineer-NY-10001/1467339233/) | Capgemini | New York, NY, United States | 45 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | date only | [Information Security Specialist](https://pemcco.bamboohr.com/careers/305) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Specialist, Information Security](https://jobs.jobvite.com/arc-aspicio/job/ocEeBfwp) | Arc Aspicio | Washington, District Of Columbia, Unite… | 45 | rules: 6+ yrs exp; needs: Secret Clearance |
