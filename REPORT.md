@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**157 jobs**, newest first. Updated Fri Dec 18, 3:07 PM CST from 16,149 company job boards and other sources.
+**153 jobs**, newest first. Updated Fri Dec 18, 3:31 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-94 repeat listings (same company and title in another place or on another source) are merged into one row.
+90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (8)](#friday-dec-11-8)
+Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (4)](#friday-dec-11-4)
 
 ## Friday, Dec 18 (1)
 
@@ -194,7 +192,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | date only | [Workstation Deployment Engineer (Wixom, Michigan)](https://apply.workable.com/thrive-7/j/5000B67696/) | Thrive 7 | Wixom, Michigan, United States | 60 | 1+ yrs exp |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (8)
+## Friday, Dec 11 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -202,10 +200,6 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | 6:07 PM (seen) | [Senior Field Network Engineer, Cleared](https://ats.rippling.com/aalyria-careers/jobs/94e481bb-599a-4b40-97f3-d17e1934a975) | Aalyria | Hybrid (District of Columbia, US) (hybrid) | 30 | senior title, years not stated |
 | 6:02 PM | [ML Infrastructure Engineer, Data Pipeline (All Levels)](https://careers.rivian.com/jobs/35222?lang=en-us) | Rivian | Palo Alto, California | 65 |  |
 | 3:36 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728072) | Entech Computer Services LLC | Bradenton, FL, United States | 55 | E-Verify |
-| 3:29 PM | [Security Engineer, Infrastructure](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) | Coinbase | Remote - USA (remote) | 77 | 2+ yrs exp; E-Verify |
-| 3:26 PM | [Associate Cloud Support Engineer](https://www.digitalocean.com/careers/position/apply/?gh_jid=8351049) | DigitalOcean | Seattle +4 more | 95 | entry-level title; 0-2 yrs exp; priority company |
-| 3:18 PM | [Infrastructure Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121048) | Howmet Aerospace | Wichita Falls, TX, United States (onsite) | 70 |  |
-| 3:13 PM | [Software Engineer III - Python & Java, AWS, Terraform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (260)
 
