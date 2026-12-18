@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**337 jobs**, newest first. Updated Thu Dec 17, 11:57 PM CST from 16,149 company job boards and other sources.
+**336 jobs**, newest first. Updated Fri Dec 18, 12:26 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 252 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,133 matching jobs that job sites and feeds listed this week, 1,458 (46%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45) · [Thu 10 (1)](#thursday-dec-10-1)
+Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45)
 
 ## Friday, Dec 18 (1)
 
@@ -386,13 +384,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
 | 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
 
-## Thursday, Dec 10 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:58 PM | [CDX Rotational Program Associate](https://careers.molsoncoors.com/global/en/job/MQXMOLUS39884EXTERNALENUS) | Molson Coors Beverage Company | Plano, US-TX, United States | 75 | entry-level title |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1550)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1549)
 
 <details><summary>Show</summary>
 
