@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**159 jobs**, newest first. Updated Fri Dec 18, 12:01 PM CST from 16,194 company job boards and other sources.
+**158 jobs**, newest first. Updated Fri Dec 18, 12:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (12)](#friday-dec-11-12)
+Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (11)](#friday-dec-11-11)
 
 ## Thursday, Dec 17 (24)
 
@@ -185,7 +187,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Workstation Deployment Engineer (Wixom, Michigan)](https://apply.workable.com/thrive-7/j/5000B67696/) | Thrive 7 | Wixom, Michigan, United States | 60 | 1+ yrs exp |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (12)
+## Friday, Dec 11 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -200,9 +202,8 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 2:18 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/ed988f79-8f3f-494b-88d5-b493d3f418a3) | Bland AI | San Francisco | 75 | 1+ yrs exp; repost |
 | 1:56 PM | [Software Engineer: DevOps/Automation Engineer](https://jobs.apple.com/en-us/details/200698779/software-engineer-devops-automation-engineer) | Apple | United States of America | 65 |  |
 | 1:02 PM | [Platform Engineer](https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435) | Ello | San Francisco, CA | 75 | 2+ yrs exp |
-| 12:03 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/possible-finance/6cb94079-5738-4932-9d76-c8494257f694) | Possible Finance | Seattle, WA (hybrid) | 60 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (277)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (275)
 
 <details><summary>Show</summary>
 
@@ -452,7 +453,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Azure Engineer](https://spacedynamicslaboratory.applytojob.com/apply/0Puvii8O2e/Azure-Engineer) | Space Dynamics Laboratory | North Logan, UT | 45 | rules: 5+ yrs exp; needs: security clearance |
 | date only | [Azure Administrator](https://spacedynamicslaboratory.applytojob.com/apply/iNBWuefLVf/Azure-Administrator) | Space Dynamics Laboratory | North Logan, UT | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 6:26 PM | [Senior Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/beaconai/e0c1f5a6-ea63-4216-b088-47f71eec414e) | Beacon AI | San Carlos  - Hybrid | 50 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
-| 5:54 PM | [Senior Production Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728751) | ACQCENTRIC INC | Huntsville, AL, United States | 30 | rules: 10+ yrs exp; senior title; needs: Security Clearance |
 | 5:05 PM | [Cloud Security Engineer](https://jobs.ashbyhq.com/slash-financial/bdd2be78-b1fb-45cf-98ce-bbcbe1adee72) | Slash Financial | San Francisco Office (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:21 PM | [Senior Build Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8233167003) | Rocket Lab USA | Stennis Space Center, MS | 50 | rules: entry-level title; senior title, years not stated; needs: must… |
 | 4:07 PM (seen) | [Network Engineer (Gov't Tech)](https://jobs.jobvite.com/sikichcareers/job/oSkdBfwK) | Sikich | Washington, District Of Columbia | 15 | rules: 7+ yrs exp; needs: Must be a United States Citizen |
@@ -467,7 +467,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 12:46 PM | [Site Reliability Engineer III](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017603) | American Express | Phoenix, AZ, United States (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:27 PM | [Network Engineer (Platform)](https://jobs.ashbyhq.com/northwoodspace/1d6dacd1-7378-47e8-9122-b8ba19679beb) | Northwood Space | Torrance, CA | 50 | rules: needs: must be a U.S. citizen |
 | 12:23 PM | [Infrastructure Engineer, Edge/Onprem (Platform)](https://jobs.ashbyhq.com/northwoodspace/fb30ca50-20f9-4d2c-bb99-6687eaf519ed) | Northwood Space | Washington D.C. (onsite) | 65 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
-| date only | [Expert Digital Reliability Engineer](https://jobdetails.nestle.com/job/St_-Louis-Expert-Digital-Reliability-Engineer-MO-63102/1465623333/) | Nestle | St. Louis, MO, United States | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Windows Systems Engineer, Region Services Corporate Infrastructure (V…](https://www.amazon.jobs/en/jobs/10627167/windows-systems-engineer-region-services-corporate-infrastructure-vector-team) | Amazon Development Center U.S… | Jessup, Maryland, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | date only | [Senior Platform Software Engineer – AI/ML & GPU Infrastructure](https://careers.cisco.com/global/en/job/CISCISGLOBAL2028133EXTERNALENGLOBAL) | Cisco | San Jose, California, United States of … | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Systems Administrator](https://apply.workable.com/saalex/j/F569FBC2ED/) | Saalex | Patuxent River, Maryland, United States | 30 | rules: 7+ yrs exp; needs: Security Clearance |
