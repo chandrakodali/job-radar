@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2051 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2049 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,17 +8,17 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1093 jobs (53%) | 785 (38%) |
-| C++ | 933 jobs (45%) | 620 (30%) |
+| Embedded software | 1092 jobs (53%) | 784 (38%) |
+| C++ | 932 jobs (45%) | 620 (30%) |
 | Python | 805 jobs (39%) | 493 (24%) |
-| C | 686 jobs (33%) | 456 (22%) |
+| C | 685 jobs (33%) | 456 (22%) |
 | Controls/algorithms | 672 jobs (33%) | 320 (16%) |
-| CAN/CAN FD | 574 jobs (28%) | 303 (15%) |
-| Functional safety | 514 jobs (25%) | 216 (11%) |
+| CAN/CAN FD | 573 jobs (28%) | 303 (15%) |
+| Functional safety | 513 jobs (25%) | 216 (11%) |
 | Requirements engineering | 462 jobs (23%) | 150 (7%) |
 | MATLAB | 454 jobs (22%) | 252 (12%) |
 | Simulink | 376 jobs (18%) | 201 (10%) |
-| Requirements-based testing | 364 jobs (18%) | 53 (3%) |
+| Requirements-based testing | 363 jobs (18%) | 53 (3%) |
 | Automotive software | 341 jobs (17%) | 125 (6%) |
 | Git | 341 jobs (17%) | 192 (9%) |
 | Agile/Scrum/Jira | 322 jobs (16%) | 145 (7%) |
@@ -43,7 +43,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | HIL testing | 522 jobs (25%) | 176 (9%) |
 | Hardware design (FPGA/PCB/analog) | 436 jobs (21%) | 242 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 390 jobs (19%) | 237 (12%) |
-| RTOS | 382 jobs (19%) | 240 (12%) |
+| RTOS | 381 jobs (19%) | 240 (12%) |
 | Test automation scripting | 343 jobs (17%) | 138 (7%) |
 | Microcontrollers | 331 jobs (16%) | 176 (9%) |
 | Device drivers/BSP | 322 jobs (16%) | 195 (10%) |
@@ -56,7 +56,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Cybersecurity (ISO 21434) | 214 jobs (10%) | 77 (4%) |
 | Calibration (XCP/INCA/CANape) | 174 jobs (8%) | 108 (5%) |
 | Inverter/power electronics | 168 jobs (8%) | 101 (5%) |
-| LIN | 166 jobs (8%) | 73 (4%) |
+| LIN | 165 jobs (8%) | 73 (4%) |
 | Motor control | 142 jobs (7%) | 70 (3%) |
 | UDS/diagnostics | 142 jobs (7%) | 70 (3%) |
 | Machine learning | 133 jobs (6%) | 58 (3%) |
