@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Fri Dec 18, 12:01 PM CST from 16,194 company job boards and other sources.
+**51 jobs**, newest first. Updated Fri Dec 18, 12:33 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 937 matching jobs that job sites and feeds listed this week, 543 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (4)](#friday-dec-18-4) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (3)](#friday-dec-11-3)
 
@@ -99,13 +101,14 @@ Jump to: [Fri 18 (4)](#friday-dec-18-4) · [Thu 17 (8)](#thursday-dec-17-8) · [
 | 3:54 PM | [Open Talent Network: Senior Network/Security Engineer](https://jobs.ashbyhq.com/ad-hoc/c6517371-96e5-4e6f-bfb8-79a5f92124fc) | Ad Hoc | Remote (remote) | 37 | senior title, years not stated; network work in the text |
 | 3:36 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728072) | Entech Computer Services LLC | Bradenton, FL, United States | 55 | E-Verify; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (98)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 2:05 PM | [IT System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5eed0337-2122-494b-a487-942b1091baab&ccId=19000101_000001&jobId=9206092068701_90&lang=en_US) | 5Eed0337 2122 494B A487 942B1… | Atlanta, GA | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
+| 12:14 PM | [Systems Engineer III](https://job-boards.greenhouse.io/astronicscorporation/jobs/4560245009) | Astronics | Kent, Washington, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
 | date only | [Network Security Engineer](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6662) | UCSF | San Francisco, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Network Administrator](https://foxconnggroup.applytojob.com/apply/Ymiv6NkdA6/Senior-Network-Administrator) | Foxconn Industrial Internet | Houston, TX | 50 | rules: 10+ yrs exp; senior title; E-Verify; asks for 10+ years of exp… |
 | date only | [IT Infrastructure Engineer](https://apply.workable.com/terabase-energy/j/5E8EEB1087/) | Terabase | Berkeley, California, United States | 30 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
@@ -190,7 +193,6 @@ Jump to: [Fri 18 (4)](#friday-dec-18-4) · [Thu 17 (8)](#thursday-dec-17-8) · [
 | 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:12 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c) | Apex | Los Angeles | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Mus… |
 | 11:00 PM | [Senior Network & Cloud Security Engineer](https://careers-dminc.icims.com/jobs/29497/senior-network-%26-cloud-security-engineer/job) | DMI | Crownsville, MD, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
-| 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 45 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
 | 5:04 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/nttdatausa/jobs/8984122002) | Nttdatausa | Manhattan, New York, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:01 PM (seen) | [Network Engineer (Gov't Tech)](https://jobs.jobvite.com/sikichcareers/job/oSkdBfwK) | Sikich | Washington, District Of Columbia | 30 | rules: 7+ yrs exp; needs: Must be a United States Citizen |
 | 2:57 PM | [Network Engineer Subject Matter Expert (SME)](https://jobs.workable.com/view/2M8GgyqhgeGSb4FdqQnKpS/hybrid-network-engineer-subject-matter-expert-(sme)-in-suitland-at-ignite-it) | Ignite IT | Suitland, Maryland (hybrid) | 70 | rules: needs: must be U.S. citizen |
@@ -199,7 +201,6 @@ Jump to: [Fri 18 (4)](#friday-dec-18-4) · [Thu 17 (8)](#thursday-dec-17-8) · [
 | date only | [Observability & Network Latency Engineer  - C13 - IRVING](https://citi.eightfold.ai/careers/job/859039428278) | Citi | Irving, TX, US; Jacksonville, FL, US; T… (hybrid) | 35 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | date only | [Network Engineer Subject Matter Expert (SME)](https://apply.workable.com/ignite-33/j/8790CC7054/) | Ignite 33 | Suitland, Maryland, United States | 45 | rules: 12+ yrs exp; needs: must be U.S. citizen |
 | 12:00 AM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32760) | Asrcfh | Washington, DC, US | 60 | rules: 4+ yrs exp; senior title; needs: US Citizenship is required |
-| 11:00 PM | [Firewall Engineer](https://careers-cayuseholdings.icims.com/jobs/5446/firewall-engineer/job) | Cayuse Holdings | Arlington, VA, United States | 45 | rules: 7+ yrs exp; needs: security clearance |
 | 11:00 PM | [Systems Engineer, Senior](https://everwatch-everwatchsolutions.icims.com/jobs/4198/systems-engineer%2c-senior/job) | Everwatch | Annapolis Junction, MD, United States | 30 | rules: 14+ yrs exp; senior title; network work in the text; needs: TS… |
 | 11:00 PM | [Network Analyst](https://careers-abacustech.icims.com/jobs/9408/network-analyst/job) | Abacus Technology | Montgomery, AL, United States | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
