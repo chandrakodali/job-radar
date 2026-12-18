@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Fri Dec 18, 2:32 AM CST from 16,194 company job boards.
+**11 jobs**, newest first. Updated Fri Dec 18, 4:03 AM CST from 16,149 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,549 matching jobs that job sites and feeds listed this week, 926 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1)
 
@@ -44,12 +46,13 @@ Jump to: [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) �
 |---|---|---|---|---:|---|
 | 11:24 PM | [Associate OT Security Analyst (US)](https://job-boards.greenhouse.io/dragos/jobs/5502454008) | Dragos | United States | 70 | entry-level title; 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (15)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (16)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:24 PM | [Field Controls Engineer](https://jobs.ashbyhq.com/xnrgy-climate-systems/af8939da-abf8-4d04-ade9-f3b5dd4b3ac9) | Xnrgy Climate Systems | Mesa (onsite) | 35 | rules: 7+ yrs exp; OT network work in the text; asks for 7+ years of … |
 | 2:33 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207705346479_230&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 30 | rules: 10+ yrs exp; OT network work in the text; asks for 10+ years o… |
 | date only | [Intralogistics Automation Engineer](https://jobs.lear.com/job/Southfield-Intralogistics-Automation-Engineer-MI-48033/1467095933/) | Lear | Southfield, MI, United States | 30 | rules: 5+ yrs exp; OT network work in the text; asks for 5+ years of … |
 | 9:35 AM | [I&C / Industrial Automation Engineer - Mining](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009343) | Stantec | Phoenix, AZ, United States; Denver, CO,… (hybrid) | 35 | rules: 10+ yrs exp; OT network work in the text; asks for 10+ years o… |
