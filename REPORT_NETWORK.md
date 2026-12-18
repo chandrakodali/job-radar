@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**53 jobs**, newest first. Updated Thu Dec 17, 9:34 PM CST from 16,149 company job boards and other sources.
+**53 jobs**, newest first. Updated Thu Dec 17, 10:03 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 20 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 841 matching jobs that job sites and feeds listed this week, 492 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (7)](#thursday-dec-17-7) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8) · [Thu 10 (2)](#thursday-dec-10-2)
 
@@ -103,7 +101,7 @@ Jump to: [Thu 17 (7)](#thursday-dec-17-7) · [Wed 16 (10)](#wednesday-dec-16-10)
 | 11:00 PM | [Senior Research Network Engineer](https://careers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job) | New York University | New York, NY, United States | 55 | senior title, years not stated |
 | 11:00 PM | [Engineer 1, Network - Global Network](https://us-erac.icims.com/jobs/654086/engineer-1%2c-network---global-network/job) | Enterprise Holdings | St. Louis, MO, United States (remote) | 57 | entry-level title; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (100)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (99)
 
 <details><summary>Show</summary>
 
@@ -207,7 +205,6 @@ Jump to: [Thu 17 (7)](#thursday-dec-17-7) · [Wed 16 (10)](#wednesday-dec-16-10)
 | 11:00 PM | [Firewall Engineer](https://careers-cayuseholdings.icims.com/jobs/5446/firewall-engineer/job) | Cayuse Holdings | Arlington, VA, United States | 45 | rules: 7+ yrs exp; needs: security clearance |
 | 11:00 PM | [Systems Engineer, Senior](https://everwatch-everwatchsolutions.icims.com/jobs/4198/systems-engineer%2c-senior/job) | Everwatch | Annapolis Junction, MD, United States | 30 | rules: 14+ yrs exp; senior title; network work in the text; needs: TS… |
 | 11:00 PM | [Network Analyst](https://careers-abacustech.icims.com/jobs/9408/network-analyst/job) | Abacus Technology | Montgomery, AL, United States | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
-| 7:29 PM | [Senior Systems Administrator](https://jobs.workable.com/view/eCquyND7wraxRdfvYstrEW/remote-senior-systems-administrator-in-foxborough-at-thrive) | Thrive | Foxborough, Massachusetts (remote) (remote) | 27 | rules: 7+ yrs exp; senior title; network work in the text; asks for 7… |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
 
 </details>
