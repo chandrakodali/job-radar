@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**157 jobs**, newest first. Updated Fri Dec 18, 3:01 PM CST from 16,194 company job boards and other sources.
+**157 jobs**, newest first. Updated Fri Dec 18, 3:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (8)](#friday-dec-11-8)
 
@@ -205,7 +207,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | 3:18 PM | [Infrastructure Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121048) | Howmet Aerospace | Wichita Falls, TX, United States (onsite) | 70 |  |
 | 3:13 PM | [Software Engineer III - Python & Java, AWS, Terraform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (263)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (260)
 
 <details><summary>Show</summary>
 
@@ -461,10 +463,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | 4:21 PM | [Senior Build Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8233167003) | Rocket Lab USA | Stennis Space Center, MS | 50 | rules: entry-level title; senior title, years not stated; needs: must… |
 | 4:07 PM (seen) | [Network Engineer (Gov't Tech)](https://jobs.jobvite.com/sikichcareers/job/oSkdBfwK) | Sikich | Washington, District Of Columbia | 15 | rules: 7+ yrs exp; needs: Must be a United States Citizen |
 | 3:34 PM | [Senior ML Platform Engineer (Databricks)](https://jobs.ashbyhq.com/Unlearn/01a2aba2-1d90-4b49-9681-b36eee69762b) | Unlearn | Remote; San Francisco (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 2:40 PM | [DrillOps Field Deployment Engineer](https://slb.eightfold.ai/careers/job/563499734831060) | Slb | Midland, TX, US (onsite) | 60 | rules: E-Verify; adjacent title, little DevOps/cloud work in the text |
 | 12:56 PM | [Cloud Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735826006?gh_jid=4735826006) | Accenture | Colorado Springs, CO | 43 | rules: no future H-1B sponsorship; needs: Security Clearance |
-| date only | [Senior Production Engineer](https://cintel.bamboohr.com/careers/603) | Cintel | Huntsville, Alabama | 30 | rules: 10+ yrs exp; senior title; needs: security clearance |
-| date only | [Network Engineer Subject Matter Expert (SME)](https://apply.workable.com/ignite-33/j/8790CC7054/) | Ignite 33 | Suitland, Maryland, United States | 30 | rules: 12+ yrs exp; needs: must be U.S. citizen |
 | date only | [Amazon Dedicated Cloud Engineer, Region Reliability Engineering](https://www.amazon.jobs/en/jobs/10627332/amazon-dedicated-cloud-engineer-region-reliability-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | date only | [Sr Forward Deployed Engineer, Forward Deployment Engineering](https://www.amazon.jobs/en/jobs/10627390/sr-forward-deployed-engineer-forward-deployment-engineering) | Amazon Web Services, Inc. | East Palo Alto, California, USA | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Cloud Software Engineer, Developer Tools](https://nvidia.eightfold.ai/careers/job/893399249359) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
