@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**189 jobs**, newest first. Updated Thu Dec 17, 6:07 PM CST from 16,149 company job boards and other sources.
+**189 jobs**, newest first. Updated Thu Dec 17, 6:31 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (6)](#thursday-dec-10-6)
 
@@ -239,7 +237,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 10:21 PM | [ML Ops Platform Engineer](https://news.ycombinator.com/item?id=50848540) | SumerSports | Remote (US) (remote) | 57 | 4+ yrs exp |
 | 8:19 PM | [Security SRE](https://jobs.apple.com/en-us/details/200698625/security-sre) | Apple | United States of America | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (303)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
 
 <details><summary>Show</summary>
 
@@ -535,18 +533,13 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 11:00 PM | [Senior Research Network Engineer](https://uscareers-nyu.icims.com/jobs/15621/senior-research-network-engineer/job) | New York University | New York, NY, United States | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer](https://careers-ropesgray.icims.com/jobs/9732/senior-network-engineer/job) | Ropes & Gray | New York, NY, United States; Chicago, I… | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [Network Engineer (Mid-Level)](https://hotjobs-teksynap.icims.com/jobs/11778/network-engineer-%28mid-level%29/job) | UNAVAILABLE | Huntsville, AL, United States | 45 | rules: 3+ yrs exp; needs: Security Clearance |
-| 8:02 PM | [A/C System Configuration Management Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17b87f3e-11d6-434a-b3df-0d83d72f832b&ccId=19000101_000001&jobId=9201095712786_1&lang=en_US) | 17B87F3E 11D6 434A B3Df 0D83D… | Ypsilanti, MI | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 2:07 PM | [Launch Engineer - Infrastructure](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6286022004) | Stokespacetechnologies | Cape Canaveral, Florida | 80 | rules: 2+ yrs exp; E-Verify; needs: must be a U.S. citizen |
-| date only | [Deployment Engineer II](https://netrix-global.breezy.hr/p/994cdccbedfe-deployment-engineer-ii) | Netrix Global | Wyomissing, PA, United States | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior CI/CD Engineer](https://nvidia.eightfold.ai/careers/job/893399225363) | Nvidia | Santa Clara, CA, US (onsite) | 23 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 9:52 PM | [IT SYSTEMS ENGINEER (SERVER ENGINEER)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=14fa7571-bfac-427f-aa18-9488391d4c5e&ccId=19000101_000001&jobId=9202987285139_1&lang=en_US) | 14Fa7571 Bfac 427F Aa18 94883… | New York, NY | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:54 PM | [Sr Data Engineer, Growth & Data Ops](https://job-boards.greenhouse.io/endorlabs/jobs/4762342005) | Endorlabs | Palo Alto, CA | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 18 | rules: 5+ yrs exp; needs: Security Clearance |
 | 7:24 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1973c88d-268f-4770-b0d8-d417fd17e2e5&ccId=19000101_000001&jobId=9201175125188_1&lang=en_US) | 1973C88D 268F 4770 B0D8 D417F… | Bakersfield, CA | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 4:36 PM | [Sr. DevOps Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=45d0c09a-f362-43e9-a0af-463afde0dc5f&ccId=19000101_000001&jobId=9207723871235_7&lang=en_US) | 45D0C09A F362 43E9 A0Af 463Af… | Seal Beach, CA | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Cloud Data Engineer](https://p3it.bamboohr.com/careers/57) | P3It | Reston, Virginia | 30 | rules: 9+ yrs exp; needs: security clearance |
 | 6:36 AM | [Senior System Administrator](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3103) | Ehjd Fa Em2 Oraclecloud Com | United States | 13 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 8:10 PM | [Network and Computer Systems Administrator, Journeyman](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244ae70f-13c8-4ab6-b68a-c2964191a80a&ccId=19000101_000001&jobId=9207723945920_2&lang=en_US) | 244Ae70F 13C8 4Ab6 B68A C2964… | Patuxent River,, MD | 33 | rules: 4+ yrs exp; needs: Security Clearance |
 | 12:14 PM | [Sr. Infrastructure Engineer (OpenShift / VMware)](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5490140008) | Data Systems Analysts | Fort Gordon, GA | 35 | rules: 7+ yrs exp; senior title; E-Verify; needs: Top Secret clearance |
 
 </details>
