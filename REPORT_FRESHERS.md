@@ -1,12 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Thu Dec 17, 9:30 PM CST from 16,194 company job boards and other sources.
+**342 jobs**, newest first. Updated Thu Dec 17, 10:02 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 255 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45) · [Thu 10 (6)](#thursday-dec-10-6)
+Coverage check: of 3,123 matching jobs that job sites and feeds listed this week, 1,458 (46%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45) · [Thu 10 (6)](#thursday-dec-10-6)
+
+## Friday, Dec 18 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Full-Stack AI Engineer](https://apply.workable.com/raydar/j/26702B2A53/) | Raydar | New York, New York, United States | 75 | entry level (from the text) |
 
 ## Thursday, Dec 17 (80)
 
@@ -404,6 +412,7 @@ Jump to: [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-6
 | date only | [Software Development Engineer, Leo Telemetry Platform](https://www.amazon.jobs/en/jobs/10632743/software-development-engineer-leo-telemetry-platform) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [SCIF Accreditation Analyst, US Amazon Dedicated Cloud Security](https://www.amazon.jobs/en/jobs/10632872/scif-accreditation-analyst-us-amazon-dedicated-cloud-security) | Amazon.com Services LLC | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Data Governance Analyst](https://contexture.bamboohr.com/careers/173) | Contexture | Multiple Bases (Phoenix Arizona; Grand … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| date only | [Backend Software Engineer](https://apply.workable.com/raydar/j/E335E46543/) | Raydar | San Francisco, California, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:34 AM | [Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743471) | BN, an Augeo company | Rochester, NY, United States (remote) | 67 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 11:14 PM | [APPLICATION ENGINEER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743350) | W-Industries of Texas, LLC | SPRING, TX, United States | 50 | rules: 6+ yrs exp; E-Verify; asks for 6+ years of experience |
 | 10:08 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=871d089f-05e3-40e7-b9fc-9f432c673422&ccId=9200157727740_2&jobId=9200953875908_176&lang=en_US) | 871D089F 05E3 40E7 B9Fc 9F432… | Galveston, TX | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -599,6 +608,8 @@ Jump to: [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-6
 | date only | [IDD Quality Assurance Coordinator (Statewide - Maryland)](https://jobs.jobvite.com/communityoptions/job/oLPeBfw9) | Community Options, Inc. | Rockville, Maryland, United States | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [AWS Systems Engineer](https://jobs.jobvite.com/metaphaseconsulting/job/opReBfwP) | MetaPhase Consulting | Washington, DC, United States | 33 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | date only | [Help Desk Support Engineer](https://jobs.jobvite.com/pentabuildinggroup/job/oQOeBfwd) | The PENTA Building Group | Irvine, CA, United States | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Technical Product Analyst](https://nvidia.eightfold.ai/careers/job/893399391131) | Nvidia | Santa Clara, CA, US (onsite) | 43 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Java Software Engineer, Risk Technology](https://citi.eightfold.ai/careers/job/859039180021) | Citi | Irving, TX, US (hybrid) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:59 AM | [Technology Support Specialist](https://gka.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4621) | Eastern Bank | Boston, MA, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:49 AM | [AI Platform Engineer](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) | Rivet Industries | Los Angeles, CA; Washington, DC; Bellev… (onsite) | 50 | rules: 8+ yrs exp; needs: security clearance |
 | 10:46 AM | [Hardware Applications Engineer](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018363) | Texas Instruments | Dallas, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -792,8 +803,5 @@ Jump to: [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-6
 | 2:02 PM | [Security Engineer, Corporate Security](https://job-boards.greenhouse.io/flexport/jobs/8489274) | Flexport | Bellevue, Washington, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:00 PM | [RESEA Data Entry Specialist](https://jobs.smartrecruiters.com/Equus/744000167514169-resea-data-entry-specialist) | Equus | El Paso, TX, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 1:58 PM | [Performance Tester (GCP)](https://jobs.smartrecruiters.com/Endava/744000167513979-performance-tester-gcp-) | Endava | Remote, , United States (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| 1:57 PM | [Jr. IT Systems Administrator](https://job-boards.greenhouse.io/coreone/jobs/8989378002) | Coreone | Sterling, VA | 70 | rules: entry-level title; 3+ yrs exp; needs: SECRET Clearance |
-| 1:57 PM | [EMC Test Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bdc625b7-1795-4137-852b-f8d749a4f5a5&ccId=19000101_000001&jobId=9201881320042_67&lang=en_US) | Bdc625B7 1795 4137 852B F8D74… |  | 60 | rules: 3+ yrs exp; location unclear; E-Verify; asks for 3+ years of e… |
-| 1:56 PM (seen) | [Technical Support Specialist I](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=991484&lang=en) | UT Southwestern Medical Center | Texas-Dallas-6201 Harry Hines Blvd | 70 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
