@@ -23,6 +23,10 @@ Yours truly,
 Spree Commerce Core Team
 Evaluate Spree in a free Sandbox
 Get started Contact us
+Featured success story · Healthcare
+Featured: How Fullscript Scaled From MVP to a Billion-Dollar Provider-Dispensing Platform on Spree Commerce
+125,000 provider storefronts and roughly 10 million patients across the United States and Canada, on the open-source foundation Fullscript started on in 2011.
+Read the story and download the case study →
 Written by: Mike Faber Spree Evangelist. Co-founder and CEO of Vendo.
 Mike is a Spree Evangelist, promoting the platform's features and keeping the community updated on its roadmap. Mike is also a co-founder and CEO of Vendo, a major Spree contributor and provider of its Enterprise Edition, getting you more features, more security, more integrations so you can go live faster and get all the latest improvements first.
 Open-source Ecommerce October 27, 2026

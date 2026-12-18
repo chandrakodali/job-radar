@@ -46,8 +46,8 @@ How to Build an Enterprise AI Chatbot That Actually Solves Problems
 AI chatbot development services should catch wrong answers before customers do. See how three reasoning tracks and smart handoffs make enterprise bots safer.
 Designing Reliable Hybrid AI Architecture for Enterprises
 Learn how to build a hybrid AI architecture with enterprise AI governance and audit trails that explain any output without re-running the model.
-How to Detect Model Drift Before Your Business Does
-A drifting model never throws an error. See how data drift, feature skew, and concept drift fail silently and how model drift detection catches each one.
+What Microsoft Ignite Taught Me About Running AI Agents in the Real World
+Microsoft Ignite 2026 added tools to govern and identify AI agents. Bill Curry explains what they mean for teams moving pilots into real business processes.
 FAQS
 Popular Questions About Working at Improving
 Still have questions about working at Improving? Below, we answer some of the most common inquiries we receive. If you still can't find what you’re looking for, feel free to reach out using the form below and our team will be happy to help.

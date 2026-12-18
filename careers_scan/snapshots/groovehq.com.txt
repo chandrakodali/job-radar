@@ -35,7 +35,7 @@ We rebuilt our helpdesk AI-native and called it Helply. It connects to your prod
 You decide what it answers on its own, what waits for a person and what it never touches. Your team stays in charge.
 Today
 The proof is us.
-We run our own support on Helply: 2 full-time people for 1,200+ customers. Without it we would need three times the team.
+We run our own support lean, with 2 FTE and Helply for 1,200+ customers. Without it we would need three times the team.
 Support teams that get real leverage from agents will outrun the ones that keep adding headcount. We want to be the helpdesk that gets them there.
 A note from Alex
 I’ve run a helpdesk company for 15 years, and every helpdesk I knew made the team do the work. Helply is the one I wish we’d had: it learns your business and does the work, inside the rules you set. We run our own support on it every day.
@@ -77,7 +77,7 @@ Remote-first
 Customers
 1,200+ companies
 Our own support
-2 full-time people
+2 FTE plus Helply
 Pricing
 Plans from $99 a month
 Free trial
@@ -92,7 +92,7 @@ Plans start at $99 a month for Starter, with 1 user and 2,500 AI credits. Plans 
 How is Helply different from Zendesk and Intercom?
 Helply is built around AI agents from the ground up instead of adding AI features to a legacy help desk. It charges for AI work in pooled credits rather than per resolution. It replaces Zendesk, Intercom, Freshdesk, Front, Help Scout, Pylon and Plain rather than integrating with them.
 Does Helply replace my support team?
-No. Helply gives each person more leverage. We run our own support with 2 full-time people for 1,200+ customers. People direct the work and handle the moments that need judgment.
+No. Helply gives each person more leverage. We run our own support with 2 FTE and Helply for 1,200+ customers. People direct the work and handle the moments that need judgment.
 Can I try Helply before buying?
 Yes. There’s a 14-day free trial that needs no card. You can also book a demo to see Helply run against your own workflows.
 Is Helply secure?

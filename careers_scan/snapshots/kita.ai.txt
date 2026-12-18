@@ -1,17 +1,5 @@
 Come build the credit layer for the rest of the world.
-Credit is the difference between a business that grows and one that doesn’t, a family that absorbs a shock and one that doesn’t. We hand lenders a decision-ready credit assessment in under a minute, and we’ve done it for more than $130 million in loan volume across Southeast Asia, Latin America, and the US.
-We are a lean team in San Francisco. The category moves under your feet: what a model can read, what a regulator will accept, and what a lender will buy all change month to month, and the work is figuring out what that means before anyone else does.
-Backed by
-A $4.5M seed led by BoxGroup, with Apex Star Capital, the family office of Xiaomi co-founder Lin Bin. Angels include Shivani Siroya, Kaz Nejatian of Opendoor, Linda Du of Valon, and Lisa Gokongwei-Cheng.
-The team
-Lean, and you own a surface outright
-Not a slice of someone else’s. Engineers sit in on sales calls and read the contracts, GTM can explain how the assessment works, and there is no layer between you and what gets built next.
-The benefits
-Equity that is a real number
-Competitive salary with bands on the role, meaningful early equity, health coverage, relocation support, travel across our markets, offsites, team gym sessions, and a lot of good food.
-What you learn
-Credit, frontier models, and global markets
-How to pull human-level insight out of a model and make it hold up under an auditor, a regulator, and a credit committee. This is AI aimed at one of the most pressing problems affecting real people: who gets seen as creditworthy, and who never gets looked at.
+Lenders use Kita to reach a credit decision in under a minute. We’ve assessed more than $130 million in loans across Southeast Asia, Latin America and the US, with a lean team in San Francisco.
 Open roles
 Chief of Staff Founders’ Office · San Francisco / Manila Founding Engineer Engineering · San Francisco Founding GTM Go-To-Market · San Francisco Senior Underwriting Consultant Product Advisory · Remote, United States
-No years-of-experience requirement on our full-time roles. Show us what you’ve built. Nothing fits? founders@kita.ai and tell us what you would own.
+Don’t see your role? Write to hiring@kita.ai .

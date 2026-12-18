@@ -90,7 +90,6 @@ Staff Software Engineer, Backend
 USA - New York
 Principal Software Engineer
 Remote, Arizona, United States, AMER
-Senior Staff Forward Deployed Engineer
 AI Technical Engineer
 Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin (dbt)
 Technical Program Manager, Reliability
@@ -106,7 +105,6 @@ USA - Philadelphia (dbt)
 Marketing Department
 Marketing Strategy Insights Lead
 Lifecycle Marketing Manager
-Enterprise Demand Generation Lead, North America
 Staff Web Designer ( Hybrid)
 Staff Web Designer (Hybrid)
 Senior Web Growth & Analytics Manager (Hrbrid)
@@ -157,6 +155,8 @@ Oakland, California, United States; Oakland, California, United States, AMER
 Strategic Account Manager (Denver)
 Strategic Account Manager (Oakland)
 Lead, Competitive Intelligence Specialist
+Sales Enablement Manager
+CRI - Remote
 Manager, Solutions Engineering (Commercial)
 Sales/Business Development Team
 Sales Development Representative, Italian and Spanish Speaker
@@ -174,6 +174,7 @@ Strategy & Operations Department
 Global Head of Deal Strategy and Operations
 Post Sales Operations Manager
 Deal Strategist
+Senior Marketing Operations Manager
 Systems Engineering Department
 Senior Staff Systems Engineer, Data & Integrations
 Senior Systems Engineer, Data and Integrations

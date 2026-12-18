@@ -232,33 +232,76 @@ Super+N opens a session beside the one you are in.
 Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
+Unreleased
+2026-12-17 · 1d ago
+Changes since v1.10.0
+Automatically listed from commit messages.
+commit Match live tool labels to the underlying receipt before classifying errors
+commit Guard gateway and catalog routes against model picker loading text
+commit Keep OpenAI platform keys out of ChatGPT OAuth slots on first login
+commit Keep tool status visible on narrow rows and sanitize failure previews
+commit Distinguish provider quota failures and bound OpenRouter output reservations
+fix render loading status outside selectable model rows
+commit Keep partial and restored batch errors visible with their child receipts and copy targets
+fix preserve failed ToolDone receipts instead of local diffs
+commit Publish bounded local Git summaries in mobile session presence
+fix skip Gemini imports that require a rejected refresh token
+commit Distinguish missing shell status from success in clipped and orphaned batches
+commit Recover automatic ChatGPT defaults on the same login without relaxing explicit pins
+commit Respect final shell exits and distinguish log inspections from build and background failures
+commit Preserve background shell failures and avoid guessing hints from clipped commands
+commit Keep explicit CLI defaults pinned and protect mixed logins from metered upgrades
+commit Explain cloud login, organization and pool rejections without leaking upstream details
+commit Validate only the selected onboarding route and distinguish plan problems from expired logins
+commit Keep loading model state with the picker openers under source-size budgets
+commit Validate newly added provider profiles with their configured model and auth-test defaults
+commit Recognize reused OAuth refresh grants without treating transient responses as revocation
+commit Bind vault reads and refreshes to the signed provider and renew grants on route switches
+commit Document grant scope, model switching and tenant-isolation coverage
+commit Normalize fixed-length auth proxy requests before forwarding tenant authorization
+commit Reject only exhausted Codex imports, guard external renewal and keep subscription logins off metered keys
+commit Return actionable 409s for legacy worker login rejections and expired routing grants
+commit Renew the serving ChatGPT login and use a still-live bearer until expiry
+commit Fail closed on unreadable subscription stores and handle optional onboarding parses explicitly
+commit Isolate the agent picker save from concurrent onboarding homes
+commit Keep text-only phone turns as user prompts instead of system wakes
+commit Report bounded Git commit summaries and mark only session-confirmed Git receipts
+commit Show the intent first with subtle clarity tints and a compact phase and focus row
+commit Sync real plan intent and bounded active work with exact progress for large todo boards
+commit Display accurate whole-plan progress even when the phone receives only active lanes
+commit Carry typed interleaves through the gateway and centralize daemon, SDK and mobile transcript roles
+commit Offer an inline intent and progress row for keyboard-constrained plan views
+commit Refresh active mobile plans independently of transcript acknowledgments
+docs update downloads badge
+docs record verified provider-bound proxy production handoff
+commit Show local quota reset times in the account router header
+commit Show time remaining until quota resets in the account header
 v1.10.0
-2026-12-17 · today
 Live API costs, clearer errors and faster sessions
 Release highlights.
 highlight Paste your first prompt as soon as Jcode opens, even while the terminal is detecting colors or reconnecting to the server
 highlight Long conversations open faster and stay responsive as workers report progress, even with large pinned plans and tool results
 highlight Hosted updates let active turns finish before reloading, so a reload from another client won’t resubmit your prompt or repeat a tool call
 v1.9.0
-2026-12-15 · 2d ago
+2026-12-15 · 3d ago
 Video attachments, spoken replies and live worker progress
 highlight Drop a video into the terminal or use jcode run --video to ask about a recording on supported models, with silent frame previews for ChatGPT and Codex sign-ins
 highlight Turn on spoken replies in the current conversation with /jarvis, check readiness with /jarvis status and stop playback with /jarvis off
 highlight After a network interruption, hosted sessions reconnect to the original turn and worker instead of sending your prompt or running tools again
 v1.8.0
-2026-12-14 · 3d ago
+2026-12-14 · 4d ago
 Persistent follow-ups and longer serverless sessions
 highlight Use /poke during an active daemon turn to enable automatic follow-ups without interrupting the agent
 highlight Terminal forks keep your pinned todos, plan and goals without linking back to running tasks in the original session
 highlight Long serverless sessions now shrink conversation history as they approach the context limit or recover from overflow, without rerunning completed tools
 v1.7.0
-2026-12-12 · 5d ago
+2026-12-12 · 6d ago
 Persistent reasoning, timed loops, and smoother serverless turns
 highlight Use /effort persistent for GPT-6.3 Astra reasoning, with a visible fallback to Max if the gateway rejects Persistent
 highlight Run timed follow-ups with /loop 0.5 for 30 minutes, check /loop status or use /loop stop while the TUI stays open
 highlight Serverless sessions can use your connected computer’s model provider when the hosted service lacks credentials
 v1.6.1
-2026-12-11 · 6d ago
+2026-12-11 · 7d ago
 Steadier serverless sessions and ACP fixes
 highlight Messages you send mid-turn in a serverless session reach the agent right away instead of waiting for the turn to end
 highlight jcode falls back to the local runtime when the serverless gateway is unreachable

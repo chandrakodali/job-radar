@@ -106,4 +106,4 @@ You keep ownership of the source code, schematics, documents, and data you submi
 Meet Embedder, your team's
 autonomous firmware engineer
 Latest updates View all →
-Embedded Computing Design names Embedder a Best in Show winner in the Dev Tools, Software & OS category at electronica 2026 → Embedder Joins RISC-V International as a Strategic Member → Embedder Launches Embedder Free, Bringing Hardware-Aware AI to Every Embedded Developer →
+Embedder Integrates Perforce QAC to Check AI-Written Embedded Code Against MISRA C:2025 → Embedded Computing Design names Embedder a Best in Show winner in the Dev Tools, Software & OS category at electronica 2026 → Embedder Joins RISC-V International as a Strategic Member →

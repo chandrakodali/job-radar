@@ -1,4 +1,4 @@
-Mirantis Enterprise AI Gateway is in technology preview | Request an invite
+Mirantis Enterprise AI Gateway is in technology preview Request an invite
 Contact Us
 NVIDIA Partnership
 Docs
@@ -83,28 +83,6 @@ Careers
 Leadership
 Events
 GET STARTED
-Why k0rdent
-AI INFRASTRUCTURE
-DEVELOPER TOOLS
-AI INFERENCE
-AI AGENTS
-KUBERNETES & CONTAINERS
-PRIVATE CLOUD & VIRTUALIZATION
-— Unified Control Plane
-— Virtualization
-— Private Clouds
-— AI cloud
-— Sovereign Cloud
-— Enterprise AI Factory
-— Government AI Factory
-— Turnkey Training
-— Turnkey Inference
-— Self-Service Portals
-— Inference Mesh
-— Model Registry
-— MCP AdaptiveOps
-Services
-Get Started
 CAREERS AT MIRANTIS
 If you’re ambitious and thrive on getting tough, real-world problems solved with a smart, motivated team, we’d love you to join us.
 Open Positions
@@ -136,6 +114,7 @@ Open Source
 k0rdent
 k0smotron
 k0s
+Services
 Knowledge Base
 OpenShift vs Rancher vs Mirantis
 Company

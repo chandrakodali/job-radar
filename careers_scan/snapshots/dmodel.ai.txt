@@ -10,6 +10,9 @@ Contact
 Questions? Email us at
 info@dmodel.ai
 Blog
+Scaling RLVR for Automated Interpretability with Sparse Autoencoder Feature Descriptions
+Jain, December 2026
+We train a model on our own RL environments using verifiable rewards. It beats every open model we tested at describing SAE features and narrows the gap with frontier models, at a lower cost.
 LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery
 Cao, Jain, and Sanchez-Stern, December 2026
 We gave frontier coding agents a model's weights and asked for its smallest accurate circuit. The best agents converge on a shared algorithm, LoopMask, that finds sparser circuits than Edge Pruning and EAP-IG.

@@ -37,11 +37,10 @@ Bill Sheil
 Senior Engineer
 Breno Salvador
 Marketing Front-End Engineer
-Brian Bartman
-Senior Software Engineer
 Dani Pálma
 Developer Relations
 Daniel Nelson
+Senior Software Engineer
 Dave Yaffe
 CEO & Co-founder
 Dizzy Smith
@@ -73,8 +72,6 @@ Seán Whelan
 Solutions Engineer
 Will Baker
 William Donnelly
-Zulfikar Qureshi
-Head of Sales Engineering
 Our investors
 Come work with us
 About you : You’re curious, self-driven, and inspired by the challenge of making complex systems simple. You see the potential in a world powered by dependable, right-time data and you want to help build it.

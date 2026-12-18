@@ -6,101 +6,97 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Are You Dumb, Bro? There's a $580 Billion Queue
-Jonathan Murray
-Dec 17
-# discuss
-# ai
+Three sentences that keep a project from becoming an argument
+Abhishek Shekhar
+Dec 18
+# productivity
 # career
-# cloud
-3 reactions
-Add Comment
-3 min read
-I posted for 2 weeks and got almost nothing. What am I missing?
-Ameer Hamza
-# beginners
-# writing
 1 comment
 1 min read
-Advice for Laid Off Engineers: Persistence, Passion and Network
-Frances Coronel
-# essays
-# mentoring
-# webdev
+C++ to CUDA: How to Become a GPU Performance Engineer (With a Triton Kernel Example)
+Sandip Maity
+# cpp
+# cuda
+# gpu
+Add Comment
+3 min read
+What to check in the 30 seconds before you hit Apply
+Xingji Yan
+# beginners
+# codenewbie
 5 min read
-Technical feasibility is not replacement: what two German datasets actually say
-Mentat Codes
-# data
-# germany
-2 min read
-I chased my dream CS degree, now AI has me wondering, should I risk my savings on an MSc abroad or stay safe locally?
-Arestis Konstantinou
-The job description versus the job
-Deep Boda
-# devops
-# hiring
-# sre
-10 original CS0-004 practice questions with explanations
-Half-Open Notes
-# security
-# cybersecurity
-6 min read
-Field Notes from the Frontier: 5 Shifts I Brought Home
-# speaking
-7 min read
-Junior Android resumes work better when they talk shipping first
-Sarah Mitchell
-# jobs
-# resume
-# mobile
-4 min read
-Forward deployed engineer in India: the job, pay in real job posts, how to become one
-Shobhan Biswas
-# india
-Technical debt: how to explain it to a CFO
-KZSalesHub
-# technicaldebt
-# refactoring
-January Changes the Answer: Modelling an €80,000 Berlin Salary for 2027
-Nick Rio
-Every New Risk in AI Is Also a New Career
-kashh
-How We Measure STAR "I vs We" Drift, Backstory Bloat, and Acoustic Pauses in Engineering Interviews
-ShipCraft Labs
-# engineering
+Building a Free AI Mock Interview Tool That Works in Japanese and English
+微客AI助手
+# ai
 # javascript
-# interviewing
-Billing Clients Across USD, EUR & GBP in 2027: How Hidden FX Spreads & Tax Thresholds Quietly Eat 8% of Your Rate
-Vinicius o Matos
+# webdev
+2 min read
+My job matcher has 8 hard rules. My 20 real labels only ever tested 2 of them
+Matt
+# testing
+# typescript
+# opensource
+6 min read
+What a front desk taught me about building software for institutes
+M. Abu Backer Siddique
+Your job ad is a contract you did not mean to sign
+Osama Qotb
+# hiring
+# management
+We Cut Our Browser-Based ID Photo Tool's Load Time by 70% (Here's the Pipeline)
+# performance
+The 4-sentence email I send when a client asks for "one small tweak"
+Plainwork Studio
+# showdev
 # freelance
-# remote
-# finance
+2 comments
+One page, six seconds: the ATS-safe resume structure and the four-part bullet formula
+CareerNote
+# resume
+# careeradvice
+7 min read
+The offer call lasts four minutes and sets your pay for years: a 4-beat script frame and the 5 buckets of total comp
+# salary
+I treated my budget like a config file: take-home first, rent second, rules last
+Nick Rio
+# money
+# personalfinance
+STAR is not enough: a 5-part answer architecture that survives the follow-up and the AI screen
+# interview
+Your freelance rate is a calculation, not a market fact
+Work Kit Studio
+# startup
+What Exactly Are You Supposed to Know After 5 Years as a Software Engineer?
+Emily Woods
+# sql
+# careerdevelopment
+4 reactions
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
-Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
+Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 Want to make DEV your full-time job? We're hiring a Community Manager!
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
+Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
-Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
 The 2026 Software Engineer Job Market in 6 Numbers
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-What an Anthropic hiring manager stopped asking candidates to do
 A Simple Guide to Passing the Claude Certified Developer Exam
+What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
-A Late Interviewer: The 30-Minute Rule and What to Say
 Company career page scraper: every open job from any company, by name or domain
-30 System Design Questions for Frontend & Fullstack Interviews
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+How to follow up after an internship application
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

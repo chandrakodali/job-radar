@@ -1,7 +1,8 @@
 Introducing Pantheon Train your own self-improving agent
-No public openings right now.
+Open positions
 We are still interested in people who care deeply about infrastructure, agent reliability, and unusually good developer tools.
 Introduce yourself
+View jobs on Ashby
 Make your agents more capable in the real world.
 Spin up isolated environments with API twins, full traces, and production-data for apps and agents that need to act.
 Start a sandbox

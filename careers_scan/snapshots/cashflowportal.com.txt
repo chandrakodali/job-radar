@@ -119,7 +119,7 @@ CRE underwriting guide Real estate underwriting AI parsing Underwriting model
 Property management
 Bookkeeping Bank sync QuickBooks integration Reports Owner portal Maintenance Applications & eSign Tenant screening CRM Rent collection Tenant portal Communication
 Fund admin
-Fund administration Institutional fund administration SPVs Fund admin services Integrated CPA services
+Fund administration Institutional fund administration SPVs Fund admin services
 Banking
 Integrated banking
 Leads
