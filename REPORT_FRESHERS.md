@@ -1,24 +1,27 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**337 jobs**, newest first. Updated Fri Dec 18, 1:30 AM CST from 16,194 company job boards and other sources.
+**339 jobs**, newest first. Updated Fri Dec 18, 2:01 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 256 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (5)](#friday-dec-18-5) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (44)](#friday-dec-11-44)
+Coverage check: of 3,143 matching jobs that job sites and feeds listed this week, 1,459 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 18 (5)
+Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (44)](#friday-dec-11-44)
+
+## Friday, Dec 18 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Full-Stack AI Engineer](https://apply.workable.com/raydar/j/26702B2A53/) | Raydar | New York, New York, United States | 75 | entry level (from the text) |
+| 1:28 AM | [Accelerator Software Engineer, Diagnostics and Debug](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b) | Etched | San Jose (onsite) | 85 | 1+ yrs exp; E-Verify |
 | 1:06 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24731) | Egua Fa Us2 Oraclecloud Com | El Paso, TX, United States (onsite) | 80 | entry-level title; repost |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 | 12:34 AM | [Data Center Technician](https://microsoft.eightfold.ai/careers/job/1970393557139061) | Microsoft | HK +3 more (onsite) | 75 | 1+ yrs exp; location unclear |
 | 12:00 AM | [Business Intelligence - Health Data Analyst 133-2022](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6775) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 
-## Thursday, Dec 17 (80)
+## Thursday, Dec 17 (81)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -85,6 +88,7 @@ Jump to: [Fri 18 (5)](#friday-dec-18-5) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | date only | [RF Technology Development Device Engineer (2027 New College Graduate)](https://globalfoundries.eightfold.ai/careers/job/563980770506158) | Globalfoundries | Essex, VT, US (onsite) | 73 | entry-level title |
 | date only | [Business Analyst, Associate](https://careers.pge.com/job/Pleasanton-Business-Analyst%2C-Associate-CA-94588/1459665600/) | PG&E | Pleasanton, CA, United States | 68 | entry-level title |
 | date only | [CRM Specialist (Junior Level)](https://heliosww.applytojob.com/apply/et7gLAeyMS/CRM-Specialist-Junior-Level) | Helios WorldWide | Santa Monica, CA | 78 | entry-level title; 1+ yrs exp |
+| date only | [Data Engineer](https://citi.eightfold.ai/careers/job/859039511377) | Citi | Irving, TX, US (onsite) | 83 | 1+ yrs exp; entry level (from the text) |
 | 10:57 AM | [Junior Regional IT Support Analyst](https://jobs.smartrecruiters.com/UmdaschGroup/744000167725069-junior-regional-it-support-analyst) | UmdaschGroup | Kenilworth, NJ, United States (hybrid) | 90 | entry-level title; 1+ yrs exp; repost |
 | 10:44 AM | [Associate Analyst, Provider Configuration](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040416) | Molina Healthcare | United States | 85 | entry-level title; 1+ yrs exp |
 | 10:28 AM | [Intermediate GIS Analyst](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101336) | WSP | Anchorage, AK, United States | 75 | 1+ yrs exp |
