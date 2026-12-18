@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-17.
+Updated 2026-12-18.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 27589
-- 2: 143215
-- 3: 405216
-- 4: 119782
-- 5: 38912
+- 1: 27340
+- 2: 143243
+- 3: 405424
+- 4: 119791
+- 5: 38916
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
-- ats: 54125
+- ats: 54127
 - blocked: 3828
-- careers_page_unclear: 376603
-- doc: 1577
-- email: 69823
+- careers_page_unclear: 376799
+- doc: 1576
+- email: 69747
 - external_board: 9570
-- form: 99404
+- form: 99260
 - js_only: 621
-- no_careers_page: 56087
-- no_openings: 28613
-- robots_disallowed: 9757
-- unreachable: 24706
+- no_careers_page: 56094
+- no_openings: 28625
+- robots_disallowed: 9760
+- unreachable: 24707
 
 ## By us
 
 - unknown: 128998
-- non_us: 49438
-- unknown: 381184
-- us: 304092
+- non_us: 49445
+- unknown: 381215
+- us: 304054
 
 ## By via
 
 - unknown: 128998
-- archive: 58951
-- live: 675763
+- archive: 59133
+- live: 675581
 
 ## Tier 1 sites
 
@@ -239,10 +239,10 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
+- 3D Architectural Visualization (yantramstudio.com)
 - 3D International (3di-bahrain.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
 - 3DII Industrial Imaging (3dii.net)
 - 3DMations™ (3dmations.com)
-- 3DUNIVERSUM (3duniversum.com)
