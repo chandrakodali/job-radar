@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**163 jobs**, newest first. Updated Fri Dec 18, 11:07 AM CST from 16,149 company job boards and other sources.
+**159 jobs**, newest first. Updated Fri Dec 18, 11:31 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (16)](#friday-dec-11-16)
+Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (12)](#friday-dec-11-12)
 
 ## Thursday, Dec 17 (24)
 
@@ -187,7 +185,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Workstation Deployment Engineer (Wixom, Michigan)](https://apply.workable.com/thrive-7/j/5000B67696/) | Thrive 7 | Wixom, Michigan, United States | 60 | 1+ yrs exp |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (16)
+## Friday, Dec 11 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -203,10 +201,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 1:56 PM | [Software Engineer: DevOps/Automation Engineer](https://jobs.apple.com/en-us/details/200698779/software-engineer-devops-automation-engineer) | Apple | United States of America | 65 |  |
 | 1:02 PM | [Platform Engineer](https://jobs.ashbyhq.com/ello/9d704982-08da-46e4-b1a7-c7a3c9c0b435) | Ello | San Francisco, CA | 75 | 2+ yrs exp |
 | 12:03 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/possible-finance/6cb94079-5738-4932-9d76-c8494257f694) | Possible Finance | Seattle, WA (hybrid) | 60 | senior title, years not stated |
-| 11:21 AM | [Software Engineer III - Cloud Platform](https://ukg.eightfold.ai/careers/job/893399222942) | Ukg | Lowell, MA, US; Atlanta, GA, US; Alphar… (hybrid) | 70 | 4+ yrs exp; senior title; E-Verify |
-| 11:19 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/aed82c6d-3de1-45a2-927b-374397f35d8a) | Clera | San Francisco (onsite) | 70 | 3+ yrs exp; sponsors visas |
-| 11:12 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/olix/065b264f-7815-428b-8ccf-aef2aeb3d233) | OLIX | London, UK; Austin, TX (onsite) | 70 |  |
-| 11:11 AM | [Infrastructure Support Engineer](https://senecaholdings.com/jobs/?gh_jid=4763074005) | Shinvestmentsllc | Virginia Beach, VA | 75 | 2+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (278)
 
