@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Fri Dec 18, 11:33 AM CST from 16,194 company job boards and other sources.
+**55 jobs**, newest first. Updated Fri Dec 18, 12:03 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,683 matching jobs that job sites and feeds listed this week, 3,386 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (4)](#friday-dec-11-4)
 
@@ -93,7 +95,7 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 1:34 PM | [Software Engineer, Identity and Access Management](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) | Roblox | San Mateo, CA, United States | 60 | 1+ yrs exp; requires Java |
 | 1:07 PM | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008) | Block | Seattle, WA, United States of America +… (remote) | 42 | 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (67)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
 
 <details><summary>Show</summary>
 
@@ -163,8 +165,6 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | date only | [Software Engineer Level 3 or 4 (AHT)](https://ngc.eightfold.ai/careers/job/1340075846209) | Ngc | Aurora, CO, US; McClellan Park, CA, US;… (onsite) | 65 | rules: 1+ yrs exp; senior title; requires Java; needs: Top Secret cle… |
 | 5:00 AM | [Software Engineer III](https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/3076) | Ibgllc | Greenwich, CT, US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 12:00 AM | [Integration Engineer Sr](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105719) | Mydayforce | US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 11:00 PM | [Software Developer](https://careers-peopletec.icims.com/jobs/5359/software-developer/job) | PeopleTec | Huntsville, AL, United States | 55 | rules: E-Verify; requires Java; needs: Top Secret clearance |
-| 11:00 PM | [Software Engineer](https://careers-peopletec.icims.com/jobs/5360/software-engineer/job) | PeopleTec | Huntsville, AL, United States | 35 | rules: 8+ yrs exp; E-Verify; requires Java; needs: Top Secret clearan… |
 | 12:02 AM | [Senior Software Engineer (Mexico)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Remote, US (Anywhere in the World) (remote) | 15 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 
 </details>
