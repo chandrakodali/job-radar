@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**300 jobs**, newest first. Updated Thu Dec 17, 5:31 PM CST from 16,149 company job boards and other sources.
+**300 jobs**, newest first. Updated Thu Dec 17, 6:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 232 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,547 matching jobs that job sites and feeds listed this week, 1,608 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (28)](#thursday-dec-17-28) · [Wed 16 (68)](#wednesday-dec-16-68) · [Tue 15 (72)](#tuesday-dec-15-72) · [Mon 14 (60)](#monday-dec-14-60) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (46)](#friday-dec-11-46) · [Thu 10 (8)](#thursday-dec-10-8)
 
@@ -350,7 +348,7 @@ Jump to: [Thu 17 (28)](#thursday-dec-17-28) · [Wed 16 (68)](#wednesday-dec-16-6
 | 7:54 PM | [Application Support Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720093) | First Rate Inc | Berwyn, PA, United States | 75 | 1+ yrs exp |
 | 7:17 PM | [Software Engineer, Product (New Grad)](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) | Cybernetic Labs | San Francisco (onsite) | 80 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1417)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1404)
 
 <details><summary>Show</summary>
 
@@ -641,7 +639,6 @@ Jump to: [Thu 17 (28)](#thursday-dec-17-28) · [Wed 16 (68)](#wednesday-dec-16-6
 | 11:17 AM | [Compliance and Operations Risk Test Specialist - Corporate Sector - A…](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802589) | JP Morgan Chase | San Antonio, TX, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 11:10 AM | [QA Engineer](https://jobs.ashbyhq.com/Clera/748dda47-d22e-4e2e-957e-b26a5741f962) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:01 AM | [EPIC AMBULATORY SOLUTIONS ANALYST- MAINTENANCE](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4724664) | Cab4161A B9De 40E7 85E8 27920… | USA (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
-| date only | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10630479/software-development-engineer) | Amazon.com Services LLC | Sunnyvale, California, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [IT Field Technician - On Call - Plano, Allen & McKinney, TX](https://apply.workable.com/geeks-on-site/j/57C4E2B5C7/) | Geeks On Site | Allen, Texas, United States +46 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033282EXTERNALENGLOBAL) | Cisco | Chicago, Illinois, United States of Ame… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Solution Engineer](https://internaljobs.centurylink.com/job/Remote-Solution-Engineer/1459399200/) | CenturyLink | Remote, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -649,6 +646,7 @@ Jump to: [Thu 17 (28)](#thursday-dec-17-28) · [Wed 16 (68)](#wednesday-dec-16-6
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10629398/data-center-technician-night-role) | Amazon Data Services, Inc. | Litchfield Park, Arizona, USA +1 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | date only | [Software Engineer (3/4) – Mission Planning & Scheduling (MPS) AHT](https://ngc.eightfold.ai/careers/job/1340075946940) | Ngc | Dulles, VA, US +1 more (onsite) | 50 | rules: 8+ yrs exp; needs: Top Secret clearance |
 | date only | [Software Developer - Platform Engineering](https://apply.workable.com/toyota-tsusho-systems/j/F19D7A8747/) | Toyota Tsusho Systems | Plano, Texas, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10630479/software-development-engineer) | Amazon.com Services LLC | Sunnyvale, California, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Amazon Leo e-commerce](https://www.amazon.jobs/en/jobs/10630497/software-development-engineer-amazon-leo-e-commerce) | Amazon Kuiper Commercial Serv… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [SAC Test Analyst](https://careers.quality-ai.com/job/Bangalore-SAC-Test-Analyst-560045/62401544/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
