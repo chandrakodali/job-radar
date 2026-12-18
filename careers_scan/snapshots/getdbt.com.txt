@@ -83,8 +83,7 @@ Manager Software Engineering
 Senior Software Engineer, Developer Experience
 Novi Sad, South Bačka, Serbia, EMEA
 Senior Site Reliability Engineer
-Senior Software Engineer - Fusion Adapters
-Lead Full Stack Engineer
+Senior Software Engineer, Fusion Adapters
 Staff Program Manager, Knowledge Management
 Staff Software Engineer, Backend
 USA - New York
@@ -97,6 +96,8 @@ Finance Department
 Global Payroll Analyst
 GTM Finance Manager
 Revenue Technical Accounting Senior Manager
+International Accounting Manager
+Remote, Ireland, EMEA
 IT & Sec Department
 GRC Staff Engineer
 Legal Department
@@ -163,9 +164,6 @@ Sales Development Representative, Italian and Spanish Speaker
 IRL - Dublin (dbt)
 Manager, Business Development (Enterprise)
 Denver, Colorado, United States, AMER; USA - Austin (dbt)
-Business Development Rep, Enterprise, DACH
-London, England, United Kingdom
-Business Development Rep, Enterprise, German Speaking
 Business Development Rep, Commercial
 Sydney, New South Wales, Australia, APAC
 Sales Development Representative, Spanish Speaker

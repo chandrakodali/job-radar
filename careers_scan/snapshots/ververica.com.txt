@@ -25,7 +25,7 @@ Published on: 2026-12-07 | Intern
 ABOUT VERVERICA
 We’re the company behind Apache Flink® and Apache Fluss™. This open-source technology lets businesses act on data the second it happens: catching fraud before a payment goes through, or updating recommendations while you scroll. Engineering teams around the world build on what we make.
 THE ROLE
-You’ll shape how Ververica shows up on social media. That starts with LinkedIn and YouTube, then TikTok, Instagram and whatever platform comes next. We care about more than likes. We want the right people curious enough to start a conversation with us. You’ll work closely with our marketing and sales teams, and you’ll have real freedom to experiment.
+You’ll shape how Ververica shows up on social media. That starts with LinkedIn and YouTube, then TikTok, Instagram and whatever platform comes next. We care about more than likes. We want the right people curious enough to start a conversation with us. You’ll work closely with our marketing and sales teams, and you’ll have real freedom to experiment. This is a paid role.
 WHAT YOU’LL DO
 Make short-form video your main format, from idea to filming, editing and publishing
 Grow our LinkedIn with content engineers actually stop scrolling for

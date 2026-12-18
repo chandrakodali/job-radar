@@ -1,6 +1,6 @@
 About Strive
-Strive is an online math & coding school for kids (8–18). We help students start and commit to their math and coding journeys by making the subjects fun and exciting. We focus, above all else, on making the process of learning joyful.
-Our mission is to make education more joyful and meaningful. We teach coding, math and custom STEM courses to kids aged 8 to 18, and build the tools to support teachers to deliver engaging learning experiences.
+Strive is an online math & coding school for kids (8–19). We help students start and commit to their math and coding journeys by making the subjects fun and exciting. We focus, above all else, on making the process of learning joyful.
+Our mission is to make education more joyful and meaningful. We teach coding, math and custom STEM courses to kids aged 8 to 19, and build the tools to support teachers to deliver engaging learning experiences.
 We’re a remote-first company with teachers and employees from South Africa, Singapore, India, the USA, and the Philippines.
 We’re a well-funded startup backed by YCombinator and early investors of Spotify and Facebook.
 Open positions

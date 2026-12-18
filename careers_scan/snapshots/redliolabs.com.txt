@@ -1,58 +1,66 @@
-We are hiring in Ahmedabad
 Careers at Redlio Labs
-Engineering, design, marketing and sales roles in Ahmedabad, for people who want to work on software that reaches production. Read a role below, or send a general application.
+We’re hiring for marketing, sales, design and engineering in Ahmedabad. You’ll work on real client projects and talk to the clients yourself.
 See open positions Send a general application
-Open positions (4)
-SEO Executive Marketing · Full time
-Business Development Executive Sales · Full time
-UI/UX Designer Design · Full time
-MERN Stack Developer Engineering · Full time
-Life at Redlio Labs
-Why work here
-A team day out
-Software that stays in production
-You build systems clients run for years, not demos that are thrown away.
-You talk to the client
-The people doing the work talk to the client directly. There is no account manager in between.
-At work in the office
-Every release is reviewed
-Each release is peer reviewed before it ships, so you learn from the people around you.
-Clients across five regions
-Work for organizations in the US, the UK, Europe, Australia and the UAE.
-The team together
-A current stack
-Most of our work runs on Next.js, React, Node, PostgreSQL and MongoDB.
-Ganesh festival
-Christmas in the office
-One office in Vastrapur
-The team works together in our office in Vastrapur, Ahmedabad.
-A water park outing
-The company you would be joining
-Redlio Labs designs, builds and grows software for mid-size and large companies, from one office in Ahmedabad.
-Founded in Ahmedabad, and building software since.
-2014
-Client rating on Clutch, from 15 verified reviews.
-5.0
-Regions our clients are in: the US, the UK, Europe, Australia and the UAE.
-Open positions right now, in marketing, sales, design and engineering.
-Open roles
-Open positions
+Open positions in our Ahmedabad office
+Open a role to see the work and the skills we ask for. Applications close on Mar 31, 2027.
 Marketing
 SEO Executive
-We are looking for an SEO Executive with 2+ years of experience to plan and carry out on-page, technical and off-page SEO for our own website and for client websites.
-Ahmedabad, India
-Full time
-2+ years
+Ahmedabad, India Full time 2+ years of experience Apply by Mar 31, 2027
 Sales
 Business Development Executive
-We are looking for a Business Development Executive with 2+ years of experience in IT sales to generate leads through outbound outreach and manage client relationships.
 Design
 UI/UX Designer
-We are looking for a UI/UX Designer with 3+ years of experience to design enterprise web applications, from user research and wireframes through to final interfaces in Figma.
-3+ years
+Ahmedabad, India Full time 3+ years of experience Apply by Mar 31, 2027
 Engineering
 MERN Stack Developer
-We are looking for a MERN Stack Developer with 2+ years of experience to build and maintain web applications using React, Next.js, Node.js and PostgreSQL.
-Don’t see your role?
-Tell us what you build, and share the work that shows it.
-Send a general application
+One project, four teams
+A website project can pass through every team here. Choose yours and see what you’d do at each step.
+1 . First call
+You find the company, learn what they need and book the call.
+You lead this step
+2 . Design
+You prepare the estimate and the proposal with the technical team.
+Design leads this step
+3 . Build
+You help the new client settle in with the delivery team.
+Engineering leads this step
+4 . Check
+The other teams have this one.
+5 . After launch
+You stay in touch. Seven in ten clients come back.
+Marketing leads this step
+Sales is hiring.
+What to expect when you join
+You work on client projects, with people who can help you.
+You talk to the client yourself
+There’s no account manager in between. You hear what the client needs from the client, and you can ask.
+Your work gets a second look
+A teammate checks each release before it goes live. You learn from them, and they learn from you.
+Next.js
+React
+Node.js
+PostgreSQL
+MongoDB
+You use current tools
+Most of our software runs on these five.
+You sit with the whole team
+Designers, developers and marketers work side by side in Vastrapur.
+Europe
+Australia
+UAE
+Your clients are abroad
+You’ll write and speak to them in English.
+332+
+Projects delivered
+Since 2014, in software, websites and marketing. Your first one adds to them.
+Don’t see your role? Write to us anyway
+Tell us what you do and share a link to work you’re proud of. It’s one short form, and we’ll get back to you.
+Send a general application About Redlio Labs
+Questions about applying
+What people ask us before they send a CV.
+Ask us by email
+Open the role you like and choose “Apply for this role”. Fill in one short form and attach your CV. You can also email it to hr@redliolabs.com.
+On Mar 31, 2027, for every role that is open now. Send yours before then. The date is on each role’s page too.
+Your CV as a PDF or Word file, up to 5 MB. We also ask for your years of experience, and your current and expected salary (CTC). If you have a portfolio, GitHub or LinkedIn page, add the link.
+Yes. Send a general application and tell us what kind of work you’re looking for.
+You’ll get an email to confirm that your application reached us. The people hiring for the role read it, and we’ll get back to you.

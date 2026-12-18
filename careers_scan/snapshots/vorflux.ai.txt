@@ -1,0 +1,24 @@
+Careers
+Careers at Vorflux
+Vorflux builds AutoBots: 24x7 AI coworkers that live in Slack. See what we build and what we believe about small teams.
+01 · What we build
+More leverage for every person on a team
+AutoBots start the work
+You give an AutoBot a goal and a home channel in Slack. It owns the outcome, watches your webhooks and pulls people in only at the approval steps.
+Agent sessions finish it
+Each agent session plans, builds, tests and opens a pull request on its own dedicated cloud machine.
+People keep the creative work
+Teams give AutoBots ongoing responsibilities, then set direction and do the creative work. Read the docs to see how it works.
+02 · What we believe
+Small teams win on leverage
+Leverage per person decides it
+Headcount is the slow way to take ground. What decides who wins is how much ground each person on the team can hold.
+People own the zero to one
+The thing a customer cannot ask for takes taste and judgment, and it stays human. Agents own the n to n+1 work.
+Read the manifesto
+Our founder, Prasanna Sankar, explains these ideas in Leverage wins the land grab .
+03 · Roles
+Open roles
+We don’t have any open roles at the moment.
+This build is not signed yet macOS warns on first launch, and it does not update itself.
+The desktop app is for Mac. On another device, open the web app .

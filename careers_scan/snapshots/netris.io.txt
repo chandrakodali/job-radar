@@ -6,16 +6,16 @@ See open roles
 About Netris
 Open Positions
 Filter By:
-Network Architect (Datacenter & EVPN/VXLAN)
-Hybrid
+Networking Solutions Architect
+Remote, US
 Solutions Engineering / Pre-Sales
 Read More
+Network Architect (Datacenter & EVPN/VXLAN)
+Hybrid
 Networking Solutions Architect – EMEA Region
 Remote, EMEA
 Networking Solutions Architect – APAC Region
 Remote, APAC
-Networking Solutions Architect
-Remote, US
 Account Manager — Singapore & Southeast Asia
 Remote, Singapore
 Sales
@@ -24,31 +24,31 @@ Sales Director — APAC
 Business Development Manager
 Santa Clara, CA
 Network Automation Engineer
-Technical Training & Enablement Manager
+Product Designer (UX)
 Product
 Product Architect
-Senior Marketing Operations Manager
-Marketing
-Senior Technical Product Marketing Manager – GTM and Sales Enablement
-Senior Technical Product Marketing Manager – Partner Ecosystem and Customer Advocacy
+Technical Training & Enablement Manager
 Senior Marketing Designer
+Marketing
 Event Marketing Manager
+Senior Technical Product Marketing Manager – Partner Ecosystem and Customer Advocacy
+Senior Technical Product Marketing Manager – GTM and Sales Enablement
 Contracts Manager
 Legal
 IT Operations Administrator
 Data Center Lab Engineer
 Senior Accountant
 Finance
-Software Architect
-Engineering
-Senior DevOps/Integration Engineer – AI Infrastructure Platform
 Senior Software Engineer
 Remote, Armenia
-Network Architect – Linux & XDP Dataplane
-Network Architect – Arista EOS & SONiC
-Staff Software Engineer – Network Automation & Distributed Systems
+Engineering
 Staff Software Engineer – Rust, Distributed Systems & Infrastructure
+Staff Software Engineer – Network Automation & Distributed Systems
+Network Architect – Arista EOS & SONiC
+Network Architect – Linux & XDP Dataplane
+Software Architect
+Senior DevOps/Integration Engineer – AI Infrastructure Platform
 Senior Network Engineer
 Customer Success
-Senior DevOps Engineer
 Senior Network Engineer (Channels/Partners)
+Senior DevOps Engineer

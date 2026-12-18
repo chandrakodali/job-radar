@@ -233,7 +233,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-17 · 1d ago
+2026-12-18 · today
 Changes since v1.10.0
 Automatically listed from commit messages.
 commit Match live tool labels to the underlying receipt before classifying errors
@@ -276,7 +276,26 @@ docs update downloads badge
 docs record verified provider-bound proxy production handoff
 commit Show local quota reset times in the account router header
 commit Show time remaining until quota resets in the account header
+docs update weekly stars chart
+commit Recognize standalone provider keys separately from login and chat text
+commit Send each Discord release as one message, including older sectioned notes
+commit Show only the confirmed OAuth login after a usage reset
+commit Account-route spent serverless default to named same-provider accounts
+onboarding remove Esc skip and local-only option from serverless account chooser
+commit Treat explicit vault quota exhaustion as definitive unless a hosted receipt stops replay
+commit Reproduce the v1.10.0 implicit ChatGPT route and stop on a real plan limit
+commit Intercept standalone API keys before hosted turns, recovery and interleaves
+commit Keep first-run import choices to Continue and Import less
+commit Recover explicit pre-stream OpenAI Persistent switch rejections once
+commit Route key-only pastes to login guidance before chat history, queues and reconnect
+commit Guide missing provider requests to login after checking approved routes
+commit Leave concurrent usage-card rendering for its matching usage-reset state change
+commit Remove Esc-to-skip from guided onboarding and keep sign-in cancellation
+commit Show the onboarding recovery picker until Esc returns to the login card
+commit resume picker: favor user prompts in ranking, hints and preview jump
+commit Prioritize newer releases over usage in the /model picker
 v1.10.0
+2026-12-17 · 1d ago
 Live API costs, clearer errors and faster sessions
 Release highlights.
 highlight Paste your first prompt as soon as Jcode opens, even while the terminal is detecting colors or reconnecting to the server

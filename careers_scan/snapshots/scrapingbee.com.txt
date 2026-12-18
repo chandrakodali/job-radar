@@ -262,6 +262,11 @@ Simply sign up for your free API key with 1000 free credits. Install our SDK, sp
 Can I integrate this with my recruitment database or ATS?
 Absolutely. Our API returns clean, structured JSON that can be easily integrated with any recruitment database, applicant tracking system, or business intelligence tool. The consistent data format makes integration straightforward for both technical and non-technical teams.
 Related Articles
+37 min read
+Implementing Licensed Data Feeds With TollBit and Python
+Learn how to implement licensed data feeds with TollBit and Python, compare licenses, control acquisition costs, and integrate web scraping.
+Ilya Krukowski
+18 December 2026
 17 min read
 Moli Headless Browser: Scraping With a Rust Browser for AI Agents
 The Moli headless browser is an open-source Rust browser for AI agents. Scrape with its CLI and Playwright, and handle the pages that block it.
@@ -271,11 +276,6 @@ ScrapingBee vs Firecrawl (2026): Features Compared
 ScrapingBee vs Firecrawl compared on data extraction, proxies, geotargeting, dedicated APIs, crawling, and test results on 17 popular targets.
 Satyam Tripathi
 10 December 2026
-47 min read
-Tamper-Evident Data Lineage for Web Scraping in Python
-Learn how to build a tamper-evident web scraping pipeline in Python using SHA-256 hashing, Merkle trees, provenance logs, and digital signatures.
-Ilya Krukowski
-08 December 2026
 Explore Web Scraping Blog
 All Available Scrapers
 Browse our complete collection of web scraping APIs
@@ -441,7 +441,6 @@ Freelancer.com Scraper
 Funda Scraper
 G2 Scraper
 GameStop Scraper
-GasBuddy Scraper
 Gelbe Seiten Scraper
 Getty Images Scraper
 GetYourGuide Scraper

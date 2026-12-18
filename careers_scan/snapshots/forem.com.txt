@@ -6,71 +6,76 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Three sentences that keep a project from becoming an argument
-Abhishek Shekhar
+Open Source: The Fourteen Lines That Changed My Career
+Doc changes beat practice repos
+Domenico Tenace
+for The Startup Café
 Dec 18
-# productivity
-# career
-1 comment
-1 min read
-C++ to CUDA: How to Become a GPU Performance Engineer (With a Triton Kernel Example)
-Sandip Maity
-# cpp
-# cuda
-# gpu
-Add Comment
-3 min read
-What to check in the 30 seconds before you hit Apply
-Xingji Yan
-# beginners
-# codenewbie
-5 min read
-Building a Free AI Mock Interview Tool That Works in Japanese and English
-微客AI助手
-# ai
-# javascript
-# webdev
-2 min read
-My job matcher has 8 hard rules. My 20 real labels only ever tested 2 of them
-Matt
-# testing
-# typescript
 # opensource
-6 min read
-What a front desk taught me about building software for institutes
-M. Abu Backer Siddique
-Your job ad is a contract you did not mean to sign
-Osama Qotb
-# hiring
-# management
-We Cut Our Browser-Based ID Photo Tool's Load Time by 70% (Here's the Pipeline)
-# performance
-The 4-sentence email I send when a client asks for "one small tweak"
-Plainwork Studio
-# showdev
-# freelance
+# github
+# career
+# beginners
+26 reactions
+5 comments
+5 min read
+I Was the Yes Guy. It Wasn't Helping Anyone.
+Dhaval Agr'vat
+# softwareengineering
+# webdev
+# programming
+6 reactions
 2 comments
-One page, six seconds: the ATS-safe resume structure and the four-part bullet formula
-CareerNote
-# resume
-# careeradvice
+6 min read
+AI Can Write Code Faster Than I Can Review It. That's Becoming a Problem.
+Wei Chen
+# discuss
+# ai
+1 comment
+Job hunting with Claude Code: ten weeks, 293 commits, and an offer
+Chuck Meyer
+# claudecode
+# productivity
+2 reactions
+11 min read
+How to Build a Developer Portfolio When All Your Work Is Private
+Samuel Adekunle
+# techwithsam
+5 reactions
+Add Comment
 7 min read
-The offer call lasts four minutes and sets your pay for years: a 4-beat script frame and the 5 buckets of total comp
-# salary
-I treated my budget like a config file: take-home first, rent second, rules last
-Nick Rio
-# money
-# personalfinance
-STAR is not enough: a 5-part answer architecture that survives the follow-up and the AI screen
+How to Answer "Tell Me About a Time Your Project Was Behind Schedule" in an EM Interview
+RainbowRoadPrep
+# management
 # interview
-Your freelance rate is a calculation, not a market fact
+# leadership
+4 min read
+We read all 91 winning projects from 9 Devpost hackathons. Here is what they had in common.
+ArkNet Digital
+# hackathon
+Freelancing in year one: the spreadsheet version, not the highlight reel
+Nick Rio
+2 min read
+Why I Made My ATS Resume Checker Work Offline (No API Key Required)
+Udeep Chowdary
+# python
+3 min read
+You Improved API Performance by 40%. Can You Prove It?
+Qavilo Career
+# performance
+Perguntas Idiotas Evitam Problemas
+Tiago
+for Programado
+# braziliandevs
+2027: o ano em que o dev vira gerente de agentes
+Why $75/hr Freelance Rate Actually Nets $38/hr After Tax & Unbilled Hours (2027 Exact Math)
 Work Kit Studio
-# startup
-What Exactly Are You Supposed to Know After 5 Years as a Software Engineer?
-Emily Woods
-# sql
-# careerdevelopment
-4 reactions
+# freelance
+# tax
+# smallbusiness
+8 min read
+Especialista ou Generalista
+Qualidade de Software e Código
+# softskills
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled

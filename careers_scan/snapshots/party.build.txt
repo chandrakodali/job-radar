@@ -63,7 +63,7 @@ Unblock work from anywhere
 Get a notification when a session needs you. Review the options, pick one, or send a voice note from your phone.
 Agent stack & IDE
 Choose a harness and model for each agent
-Run agents with Party credits or your own keys. Guide the work in Cursor, Claude Code, or Codex, and mix in agents running OpenCode or Grok Build.
+Run agents with Party credits or your own keys. Guide the work in Cursor, Claude Code, or Codex, and mix in agents running OpenCode.
 Environments & isolation
 Scoped Environments and tenant isolation
 Environments define the runtime and access boundaries for each session, with tenant-level sandboxing around your team’s work. We do not use your code or session content to train foundation models.
@@ -106,7 +106,7 @@ Custom pricing
 Contact Sales
 Keys, credits, card verification, and session limits
 Bring your own keys
-Use your own credentials or API keys free, with no card required, across Cursor, Claude Code, OpenAI Codex, OpenCode, and Grok Build, including AWS Bedrock, Azure Foundry, OpenRouter, and Fireworks.
+Use your own credentials or API keys free, with no card required, across Cursor, Claude Code, OpenAI Codex, and OpenCode, including AWS Bedrock, Azure Foundry, OpenRouter, and Fireworks.
 Credits & card check
 Party-managed providers require a quick $0 card verification with no charge. Free credits are granted once; Starter and Pro include credits each month plus a one-time bonus.
 Concurrent sessions
@@ -116,7 +116,7 @@ Answers before you start
 Does Party work on existing codebases, or only new projects?
 Both. Connect your GitHub repositories to ship features, fix bugs, and review changes on existing production code, or spin up a new project from a rough idea.
 How is Party different from solo coding tools like Cursor or Claude Code?
-Solo coding tools speed up one person writing code. Party gives PMs, designers, and engineers one shared workspace with live Previews, Autopilot, and a Decision queue, and runs Cursor, Claude Code, OpenAI Codex, OpenCode, and Grok Build underneath.
+Solo coding tools speed up one person writing code. Party gives PMs, designers, and engineers one shared workspace with live Previews, Autopilot, and a Decision queue, and runs Cursor, Claude Code, OpenAI Codex, and OpenCode underneath.
 Do I need a credit card to start?
 No card is required if you bring your own model keys. If you want to use Party-managed providers and unlock the $100 Free credit allocation, we run a quick $0 card verification check with no charge.
 Do you train foundation models on our code or conversations?

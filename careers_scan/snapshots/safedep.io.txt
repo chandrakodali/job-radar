@@ -1,4 +1,4 @@
-New Blog: Microsoft agent-framework Compromised Twice on PyPI 18 Nov 2026
+New Blog: CryRaster: A Four-Stage npm Attack That Drops a Windows RAT 18 Dec 2026
 For hands-on security engineering teams
 Stop malicious packages before they run
 On developer machines, AI coding agents, code repositories, CI/CD. Everywhere 3rd party code is pulled in.
@@ -130,7 +130,7 @@ The research behind our threat intel
 We publish what we find, with the code and the indicators.
 2026-12-18
 CryRaster: A Four-Stage npm Attack That Drops a Windows RAT
-CryRaster is a new npm attack. Its author split a Windows malware chain across three packages that look harmless on their own. raster-svg hides an encrypted installer inside an SVG logo, and raster-decode decrypts it. The chain ends in a remote access trojan that steals Discord accounts, browser data and cryptocurrency wallets.
+CryRaster is a new npm attack. Its author split a Windows malware chain across three packages that look harmless on their own. raster-svg hides an encrypted installer inside an SVG logo, and raster-decode decrypts it. The chain ends in CryBound, a paid remote access trojan that steals Discord accounts, browser data and cryptocurrency wallets.
 2026-12-17
 How a Failed Conda Install Leaked Julia's CI Keys to an AI Attack Agent
 A failed Conda install printed the Buildkite job environment, with the key that decrypts Julia ecosystem CI secrets, into a public SciML benchmark page. SafeDep traced the 19 commits and 21 workflow runs that followed.

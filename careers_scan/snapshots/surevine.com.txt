@@ -7,13 +7,9 @@ Surevine offers a platform for you to transform your individual talents into str
 Want to get a feel for what it's like to work here?
 View our guide to working at Surevine
 Who we are looking for
-Junior Software Engineer
-A remote (UK based) role. Fantastic opportunity for a Junior Software Engineer to work on real production systems from day 1.
-Find out more
-Security Engineer
-A remote (UK based) role. Exciting opportunity for someone wanting to develop their skills and grow with a role
 Software Engineer
 A remote (UK based) role. Fantastic opportunity for a mid-level Software Engineer to join our growing team.
+Find out more
 How to apply
 Developer? Show us your code! It matters to us and we want it to matter to you. Show us your GitHub profile.
 We’d rather not do this, but if you don’t have an online professional profile send us your CV.
