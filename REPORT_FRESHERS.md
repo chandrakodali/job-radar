@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**337 jobs**, newest first. Updated Fri Dec 18, 4:01 AM CST from 16,149 company job boards and other sources.
+**337 jobs**, newest first. Updated Fri Dec 18, 4:30 AM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 254 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,143 matching jobs that job sites and feeds listed this week, 1,459 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (42)](#friday-dec-11-42)
 
@@ -387,7 +385,7 @@ Jump to: [Fri 18 (6)](#friday-dec-18-6) · [Thu 17 (81)](#thursday-dec-17-81) ·
 | 8:28 AM | [Implementation Specialist, Small Market Business](https://job-boards.greenhouse.io/bestpass/jobs/4734691006) | Bestpass | United States (Remote) (remote) | 82 | 1+ yrs exp; entry level (from the text) |
 | 5:00 AM | [Overnight Support Specialist - Turning Point (Sunday-Thursday, 11:00p…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16361) | Pplco | Santa Monica, CA, US; Santa Monica, CA,… | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1546)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1545)
 
 <details><summary>Show</summary>
 
