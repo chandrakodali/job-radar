@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Fri Dec 18, 11:03 AM CST from 16,149 company job boards and other sources.
+**55 jobs**, newest first. Updated Fri Dec 18, 11:33 AM CST from 16,194 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 70 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,683 matching jobs that job sites and feeds listed this week, 3,386 (59%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (5)](#friday-dec-11-5)
+Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2) · [Fri 11 (4)](#friday-dec-11-4)
 
 ## Thursday, Dec 17 (4)
 
@@ -86,7 +84,7 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 9:43 AM | [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8476924) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; E-Verify; requires Java |
 | 12:03 AM | [Senior Application Engineering, Supply Chain Management Autonomous Su…](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166782079-senior-application-engineering-supply-chain-management-autonomous-suite-palo-alto) | SAPITBusinessSysteme | Palo Alto, CA, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 
-## Friday, Dec 11 (5)
+## Friday, Dec 11 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -94,7 +92,6 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 2:52 PM | [Associate Software Engineer](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11390) | Fortive | Austin, TX, United States; Dallas, TX, … (hybrid) | 75 | entry-level title; 1+ yrs exp; requires Java |
 | 1:34 PM | [Software Engineer, Identity and Access Management](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) | Roblox | San Mateo, CA, United States | 60 | 1+ yrs exp; requires Java |
 | 1:07 PM | [Software Engineer, Bank Rails](http://block.xyz/careers/jobs/5509033008?gh_jid=5509033008) | Block | Seattle, WA, United States of America +… (remote) | 42 | 3+ yrs exp; requires Java |
-| 11:21 AM | [Software Engineer III - Cloud Platform](https://ukg.eightfold.ai/careers/job/893399222942) | Ukg | Lowell, MA, US; Atlanta, GA, US; Alphar… (hybrid) | 55 | 4+ yrs exp; senior title; E-Verify; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (67)
 
