@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**189 jobs**, newest first. Updated Thu Dec 17, 6:37 PM CST from 16,149 company job boards and other sources.
+**189 jobs**, newest first. Updated Thu Dec 17, 7:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (36)](#friday-dec-11-36) · [Thu 10 (6)](#thursday-dec-10-6)
 
@@ -239,7 +237,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 10:21 PM | [ML Ops Platform Engineer](https://news.ycombinator.com/item?id=50848540) | SumerSports | Remote (US) (remote) | 57 | 4+ yrs exp |
 | 8:19 PM | [Security SRE](https://jobs.apple.com/en-us/details/200698625/security-sre) | Apple | United States of America | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (297)
 
 <details><summary>Show</summary>
 
@@ -503,7 +501,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 12:27 PM | [Network Engineer (Platform)](https://jobs.ashbyhq.com/northwoodspace/1d6dacd1-7378-47e8-9122-b8ba19679beb) | Northwood Space | Torrance, CA | 50 | rules: needs: must be a U.S. citizen |
 | 12:23 PM | [Infrastructure Engineer, Edge/Onprem (Platform)](https://jobs.ashbyhq.com/northwoodspace/fb30ca50-20f9-4d2c-bb99-6687eaf519ed) | Northwood Space | Washington D.C. (onsite) | 65 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 11:02 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/35c8f12e-2a4b-4c91-b1e2-4fc1d5ac0c86) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
-| date only | [Wafer Level Reliability Engineer](https://micron.eightfold.ai/careers/job/45979641) | Micron | Boise, ID, US (onsite) | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Senior Systems Administrator](https://apply.workable.com/thrive-7/j/88FA5C7D75/) | Thrive 7 | Foxborough, Massachusetts, United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Systems Administrator 3rd Shift](https://apply.workable.com/ignite-33/j/FF77354F8F/) | Ignite 33 | Memphis, Tennessee, United States | 45 | rules: 3+ yrs exp; needs: U.S. Citizenship Required |
 | date only | [DevOps Engineer](https://apply.workable.com/callminer/j/069701AAD8/) | Callminer | Waltham, Massachusetts, United States +… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
