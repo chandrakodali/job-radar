@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**176 jobs**, newest first. Updated Fri Dec 18, 8:31 AM CST from 16,194 company job boards and other sources.
+**175 jobs**, newest first. Updated Fri Dec 18, 8:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 95 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (29)](#friday-dec-11-29)
+Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (28)](#friday-dec-11-28)
 
 ## Thursday, Dec 17 (24)
 
@@ -185,7 +187,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Workstation Deployment Engineer (Wixom, Michigan)](https://apply.workable.com/thrive-7/j/5000B67696/) | Thrive 7 | Wixom, Michigan, United States | 60 | 1+ yrs exp |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (29)
+## Friday, Dec 11 (28)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -217,14 +219,15 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 10:10 AM | [Infrastructure Test Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/215371) | Ebxr Fa Us2 Oraclecloud Com | Dallas, TX, United States; Tampa, FL, U… | 60 | entry-level title; senior title, years not stated |
 | 9:29 AM | [What you would own: security, scaling to millions of users, and produ…](https://news.ycombinator.com/item?id=50854406) | Consumer social app | San Francisco (relocating; Europe-based… | 65 |  |
 | 9:20 AM | [Windows Server Engineer - Infrastructure](https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005) | Chicago Trading Company | Chicago, Illinois, United States | 60 | 3+ yrs exp |
-| 8:33 AM | [Systems & Network Administrator](https://jobs.ashbyhq.com/samet-corporation/adb3bfb8-95c1-4476-b432-71e19bb49ab4) | Samet Corporation | Samet Greensboro (onsite) | 55 | 3+ yrs exp; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (287)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (288)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:05 PM | [IT System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5eed0337-2122-494b-a487-942b1091baab&ccId=19000101_000001&jobId=9206092068701_90&lang=en_US) | 5Eed0337 2122 494B A487 942B1… | Atlanta, GA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 11:00 PM | [Cloud Network Engineer](https://jobs.dayforcehcm.com/en-US/meduit/CANDIDATEPORTAL/jobs/164) | Meduit |  (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 8:45 PM | [Senior DevOps Engineer - Cloud & Automation (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_149&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 6+ yrs exp; senior title; needs: TS/SCI clearance |
 | 8:37 PM | [DevOps Engineer - Cloud & Automation (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252921_17&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 60 | rules: 4+ yrs exp; needs: TS/SCI clearance |
 | 8:31 PM | [DevOps Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9201839929592_1&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
@@ -502,7 +505,6 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 9:36 AM | [Site Reliability Engineer](https://jobs.smartrecruiters.com/Miratech1/744000166687917-site-reliability-engineer) | Miratech1 | United States, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:14 AM | [Senior AI Network Systems Engineer](https://microsoft.eightfold.ai/careers/job/1970393556938118) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:09 AM | [Senior Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/voleon/06b71069-99ef-44d4-a890-b47584f35c0d) | The Voleon Group | Remote, United States; New York City, N… (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 8:29 AM | [Senior Space Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8232501003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 12:00 AM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32760) | Asrcfh | Washington, DC, US | 45 | rules: 4+ yrs exp; senior title; needs: US Citizenship is required |
 | 11:00 PM | [Senior Network Engineer](https://careers-ropesgray.icims.com/jobs/9732/senior-network-engineer/job) | Ropes & Gray | New York, NY, United States; Chicago, I… | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [Network Engineer (Mid-Level)](https://hotjobs-teksynap.icims.com/jobs/11778/network-engineer-%28mid-level%29/job) | UNAVAILABLE | Huntsville, AL, United States | 45 | rules: 3+ yrs exp; needs: Security Clearance |
