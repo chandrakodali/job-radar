@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**158 jobs**, newest first. Updated Fri Dec 18, 12:31 PM CST from 16,194 company job boards and other sources.
+**159 jobs**, newest first. Updated Fri Dec 18, 12:37 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (11)](#friday-dec-11-11)
+Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (24)
+Jump to: [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (11)](#friday-dec-11-11)
+
+## Thursday, Dec 17 (25)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [DevOps Engineer](https://jobs.dayforcehcm.com/en-US/crisis24/CANDIDATEPORTAL/jobs/25974) | Crisis24 | Annapolis, MD, US | 65 |  |
 | date only | [Senior SRE/XRE Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034316EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 70 | 1+ yrs exp; senior title |
 | 10:37 AM (seen) | [Cloud Program Support Specialist](https://ats.rippling.com/hunterstrategy/jobs/5c84e63d-8a7a-455d-a780-7af6f650c175) | Hunter Strategy | Washington, DC (onsite) | 55 |  |
 | 10:21 AM | [The Core Engineering, Dallas, Associate, SRE](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785) | Goldman Sachs | Dallas, TX, United States | 75 | entry-level title |
