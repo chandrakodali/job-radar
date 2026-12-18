@@ -1,10 +1,10 @@
 # Auto Radar: latest matches
 
-Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Thu Dec 17, 11:06 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Fri Dec 18, 01:32 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (13)
+## Posted in the last 24 hours (14)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -21,6 +21,7 @@ Last new match: **Thu Dec 17, 11:06 PM EST**. Score is 0–100 and uses no AI: t
 | 59 | [Senior Software Engineer, Embedded Frameworks](https://jobs.smartrecruiters.com/Intuitive/744000167755544-senior-software-engineer-embedded-frameworks) | Intuitive Surgical | Sunnyvale, CA, United States | Dec 17 | C++, Embedded software, Python | Machine learning, Multicore/concurrency | 5+ yrs (MS path) |
 | 58 | [Senior/Staff Embedded Software Engineer](https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4) | Zoox | Foster City, CA (onsite) | Dec 17 | Auto code generation, Embedded software, C, C++, Software integration/build/release, Pyth… | HIL testing, Device drivers/BSP, Embedded Linux/kernel, Har… | 7+ yrs; stretch: senior-level title; contract |
 | 50 | [Sr. / Staff / Sr. Staff Firmware Validation Engineer](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4386175009) | SK hynix | San Jose | Dec 17 | Python | – | 1+ yrs (MS path); stretch: senior-level title |
+| 45 | [Electronics, Embedded Systems & Robotics Specialist](https://apply.workable.com/weekday-1/j/883B026982/) | Weekday AI | United States (remote) | Dec 17 | Embedded software | Hardware design (FPGA/PCB/analog) | contract |
 
 ## Found in the last 60 days, posted earlier (2150)
 
@@ -313,7 +314,7 @@ Showing the 400 best of 2150; the rest are in the full history file.
 | 76 | [Senior TCMS Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Senior-TCMS-Engineer_R0138265) | Hitachi | Hagerstown, Maryland, United States (onsite) | Oct 05 | Requirements engineering, C, Embedded software, C++, Simulink, Model-based design, MATLAB… | – | 5+ yrs; open 73 days |
 | 76 | [Bare Metal Embedded Firmware Engineer (C, Microcontrollers)](https://jobs.smartrecruiters.com/Wabtec/3743990015908316-bare-metal-embedded-firmware-engineer-c-microcontrollers-) | Wabtec | Salem, VA, United States | Oct 05 | Embedded software, MATLAB, C, CAN/CAN FD, C++, Unit testing, Jenkins/CI, Controls/algorit… | Device drivers/BSP, Hardware design (FPGA/PCB/analog), NI t… | 5+ yrs; open 73 days |
 | 76 | [Software Validation Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72173) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 06 | Functional safety, MATLAB, Requirements engineering, CAN/CAN FD, Embedded software, Autom… | HIL testing, Battery/BMS, Test automation scripting, LIN, S… | 2+ yrs; open 72 days |
-| 76 | [GNC Engineer II (Autonomy Solutions)  (Dallas/Ft Worth, TX or Tempe, …](https://jobs.dayforcehcm.com/en-US/kubota/candidateportal/jobs/13544) | Kubota | Tempe, AZ, US; Grapevine, TX, US | Oct 07 | Simulink, Model-based design, Auto code generation, Functional safety, MATLAB, Embedded s… | – | open 71 days |
+| 76 | [GNC Engineer II (Autonomy Solutions)  (Dallas/Ft Worth, TX or Tempe, …](https://jobs.dayforcehcm.com/en-US/kubota/candidateportal/jobs/13544) | Kubota | Tempe, AZ, US; Grapevine, TX, US | Oct 07 | Simulink, Model-based design, Auto code generation, Functional safety, MATLAB, Embedded s… | – | open 72 days |
 | 76 | [Sr. Autonomy Systems Validation Engineer - TAPG](https://careers.rivian.com/jobs/34573?lang=en-us) | Rivian | Wittmann, Arizona | Oct 19 | ISO 26262, SIL testing, Functional safety, ASPICE, ADAS, MATLAB, Requirements engineering… | HIL testing, SOTIF (ISO 21448), Aerospace/industrial safety… | 3+ yrs |
 | 76 | [Embedded Firmware Specialist](https://eaton.eightfold.ai/careers/job/687239826309) | Eaton | Raleigh, NC, US (onsite) | Oct 21 | C, Embedded software, C++, Simulink, Stateflow, Requirements engineering, Auto code gener… | Hardware design (FPGA/PCB/analog), Inverter/power electroni… | 6+ yrs; sponsors visas |
 | 76 | [Senior Controls Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990016316437-senior-controls-engineer) | Wabtec | Erie, PA, United States (hybrid) | Oct 21 | Simulink, Model-based design, MATLAB, Controls/algorithms, Simulation and modeling, Vehic… | – |  |

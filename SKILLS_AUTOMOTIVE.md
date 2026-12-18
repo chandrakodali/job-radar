@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2047 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2048 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,10 +8,10 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1092 jobs (53%) | 784 (38%) |
+| Embedded software | 1093 jobs (53%) | 785 (38%) |
 | C++ | 932 jobs (46%) | 620 (30%) |
 | Python | 803 jobs (39%) | 491 (24%) |
-| C | 686 jobs (34%) | 457 (22%) |
+| C | 686 jobs (33%) | 457 (22%) |
 | Controls/algorithms | 672 jobs (33%) | 320 (16%) |
 | CAN/CAN FD | 572 jobs (28%) | 302 (15%) |
 | Functional safety | 513 jobs (25%) | 216 (11%) |
@@ -40,12 +40,12 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| HIL testing | 522 jobs (26%) | 176 (9%) |
-| Hardware design (FPGA/PCB/analog) | 437 jobs (21%) | 242 (12%) |
+| HIL testing | 522 jobs (25%) | 176 (9%) |
+| Hardware design (FPGA/PCB/analog) | 438 jobs (21%) | 243 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 390 jobs (19%) | 237 (12%) |
 | RTOS | 382 jobs (19%) | 240 (12%) |
 | Test automation scripting | 341 jobs (17%) | 137 (7%) |
-| Microcontrollers | 331 jobs (16%) | 176 (9%) |
+| Microcontrollers | 332 jobs (16%) | 176 (9%) |
 | Device drivers/BSP | 323 jobs (16%) | 195 (10%) |
 | Vehicle/bench testing | 305 jobs (15%) | 88 (4%) |
 | Perception/computer vision | 234 jobs (11%) | 96 (5%) |
