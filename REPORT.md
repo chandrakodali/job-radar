@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**152 jobs**, newest first. Updated Fri Dec 18, 5:07 PM CST from 16,149 company job boards and other sources.
+**152 jobs**, newest first. Updated Fri Dec 18, 5:31 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (3)](#friday-dec-11-3)
 
@@ -202,7 +200,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | 6:07 PM (seen) | [Senior Field Network Engineer, Cleared](https://ats.rippling.com/aalyria-careers/jobs/94e481bb-599a-4b40-97f3-d17e1934a975) | Aalyria | Hybrid (District of Columbia, US) (hybrid) | 30 | senior title, years not stated |
 | 6:02 PM | [ML Infrastructure Engineer, Data Pipeline (All Levels)](https://careers.rivian.com/jobs/35222?lang=en-us) | Rivian | Palo Alto, California | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (255)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (254)
 
 <details><summary>Show</summary>
 
@@ -455,7 +453,6 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | date only | [Azure Engineer](https://spacedynamicslaboratory.applytojob.com/apply/0Puvii8O2e/Azure-Engineer) | Space Dynamics Laboratory | North Logan, UT | 45 | rules: 5+ yrs exp; needs: security clearance |
 | date only | [Azure Administrator](https://spacedynamicslaboratory.applytojob.com/apply/iNBWuefLVf/Azure-Administrator) | Space Dynamics Laboratory | North Logan, UT | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 6:26 PM | [Senior Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/beaconai/e0c1f5a6-ea63-4216-b088-47f71eec414e) | Beacon AI | San Carlos  - Hybrid | 50 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
-| 5:05 PM | [Cloud Security Engineer](https://jobs.ashbyhq.com/slash-financial/bdd2be78-b1fb-45cf-98ce-bbcbe1adee72) | Slash Financial | San Francisco Office (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:56 PM | [Cloud Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735826006?gh_jid=4735826006) | Accenture | Colorado Springs, CO | 43 | rules: no future H-1B sponsorship; needs: Security Clearance |
 | date only | [Sr Forward Deployed Engineer, Forward Deployment Engineering](https://www.amazon.jobs/en/jobs/10627390/sr-forward-deployed-engineer-forward-deployment-engineering) | Amazon Web Services, Inc. | East Palo Alto, California, USA | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Cloud Software Engineer, Developer Tools](https://nvidia.eightfold.ai/careers/job/893399249359) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
