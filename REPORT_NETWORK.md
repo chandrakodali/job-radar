@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Thu Dec 17, 11:03 PM CST from 16,194 company job boards and other sources.
+**52 jobs**, newest first. Updated Thu Dec 17, 11:31 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 20 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (7)](#thursday-dec-17-7) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8)
+Coverage check: of 859 matching jobs that job sites and feeds listed this week, 503 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 17 (7)
+Jump to: [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (8)](#friday-dec-11-8)
+
+## Thursday, Dec 17 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:25 PM | [Systems Engineer, Mid-Market, Commercial](https://jobs.lever.co/jobgether/a72139f7-4d5d-42b9-b618-8d94cd5f54f9) | Jobgether | US (remote) | 42 | 3+ yrs exp; network work in the text |
 | 5:17 PM | [Senior Network Reliability Engineer - Physical](https://careers.roblox.com/jobs/8440680?gh_jid=8440680) | Roblox | San Mateo, CA, United States | 55 | senior title, years not stated |
 | 3:51 PM | [Network Engineer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762479--network-engineer-associate-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 90 | entry-level title; 0-2 yrs exp |
 | 2:10 PM | [IT Systems Engineer](https://jobs.ashbyhq.com/ekarobotics/285e2126-4d34-4f4e-9ae0-38e5ae001fb9) | Ekarobotics | Boston Area (onsite) | 50 | 3+ yrs exp; network work in the text |
