@@ -1,15 +1,21 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**9 jobs**, newest first. Updated Fri Dec 18, 12:28 AM CST from 16,194 company job boards.
+**11 jobs**, newest first. Updated Fri Dec 18, 2:03 AM CST from 16,149 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Thu 17 (1)](#thursday-dec-17-1) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1)
+3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-## Thursday, Dec 17 (1)
+Coverage check: of 1,549 matching jobs that job sites and feeds listed this week, 926 (59%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (3)](#monday-dec-14-3) · [Sun 13 (1)](#sunday-dec-13-1)
+
+## Thursday, Dec 17 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:04 PM | [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) | Anthropic | Remote-Friendly (Travel Required), Unit… (remote) | 62 |  |
+| 2:23 PM | [SCADA Engineer II, III, Sr.](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/23282) | Emje Fa Us6 Oraclecloud Com | Glen Ellyn, IL, United States | 45 | senior title, years not stated |
 | 5:20 AM | [Cybersecurity Engineer (ICS/OT Security)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504636-cybersecurity-engineer-ics-ot-security-) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 
 ## Wednesday, Dec 16 (2)
