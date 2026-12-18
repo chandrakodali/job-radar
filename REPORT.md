@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**171 jobs**, newest first. Updated Fri Dec 18, 10:37 AM CST from 16,149 company job boards and other sources.
+**164 jobs**, newest first. Updated Fri Dec 18, 11:01 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (24)](#friday-dec-11-24)
+Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (17)](#friday-dec-11-17)
 
 ## Thursday, Dec 17 (24)
 
@@ -187,7 +185,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Workstation Deployment Engineer (Wixom, Michigan)](https://apply.workable.com/thrive-7/j/5000B67696/) | Thrive 7 | Wixom, Michigan, United States | 60 | 1+ yrs exp |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (24)
+## Friday, Dec 11 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -208,15 +206,8 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | 11:12 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/olix/065b264f-7815-428b-8ccf-aef2aeb3d233) | OLIX | London, UK; Austin, TX (onsite) | 70 |  |
 | 11:11 AM | [Infrastructure Support Engineer](https://senecaholdings.com/jobs/?gh_jid=4763074005) | Shinvestmentsllc | Virginia Beach, VA | 75 | 2+ yrs exp |
 | 11:04 AM | [Cloud Citrix Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3022979) | ADT | Irving, TX, United States | 65 |  |
-| date only | [Platform Engineer II](https://jobs.mcdonalds.com/job/Chicago-Platform-Engineer-II-IL-60607/1457947000/) | McDonald's | Chicago, IL, United States | 55 | 4+ yrs exp |
-| date only | [Cloud Infrastructure Engineer](https://apply.workable.com/planetart/j/539019225B/) | PlanetArt | Calabasas, California, United States | 60 | 3+ yrs exp |
-| date only | [Senior Platform Engineer](https://apply.workable.com/talentpluto/j/40162092F4/) | Talentpluto | United States (remote) | 52 | 3+ yrs exp; senior title; staffing/consulting firm: verify it's real |
-| date only | [Site Reliability Operations Analyst, Ass](https://careers.pge.com/job/Fairfield-Site-Reliability-Operations-Analyst%2C-Ass-CA-94533/1458040700/) | PG&E | Fairfield, CA, United States | 65 |  |
-| date only | [Mainframe Storage Engineer](https://morganstanley.eightfold.ai/careers/job/549801310895) | Morganstanley | New York, NY, US (onsite) | 55 |  |
-| date only | [Systems Development Engineer, Early Career – 2027 (US)](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us) | Amazon Development Center U.S… | Seattle, Washington, USA | 75 | entry-level title |
-| date only | [Systems Reliability Test Engineer - Robotics](https://sigmadesign.applytojob.com/apply/gyZ5oh5nl2/Systems-Reliability-Test-Engineer-Robotics) | Sigma Design | Redmond, WA | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (283)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (280)
 
 <details><summary>Show</summary>
 
@@ -495,10 +486,7 @@ Jump to: [Thu 17 (24)](#thursday-dec-17-24) · [Wed 16 (36)](#wednesday-dec-16-3
 | date only | [Sr Forward Deployed Engineer, Forward Deployment Engineering](https://www.amazon.jobs/en/jobs/10627390/sr-forward-deployed-engineer-forward-deployment-engineering) | Amazon Web Services, Inc. | East Palo Alto, California, USA | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Cloud Software Engineer, Developer Tools](https://nvidia.eightfold.ai/careers/job/893399249359) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 10:48 AM | [Sr Network Reliability Engineer](https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/19948) | Resideo | Golden Valley, MN, United States; Louis… (hybrid) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 10:36 AM | [Adv Computer Sys Admin Inst  - Loring JCC](https://jobs.smartrecruiters.com/Equus/744000166701439-adv-computer-sys-admin-inst-loring-jcc) | Equus | Limestone, ME, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
-| 10:25 AM | [Sr. IT System Engineer](https://careers.rivian.com/jobs/41333?lang=en-us) | Rivian | Palo Alto, California | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:00 AM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32760) | Asrcfh | Washington, DC, US | 45 | rules: 4+ yrs exp; senior title; needs: US Citizenship is required |
-| 11:00 PM | [Network Engineer (Mid-Level)](https://hotjobs-teksynap.icims.com/jobs/11778/network-engineer-%28mid-level%29/job) | UNAVAILABLE | Huntsville, AL, United States | 45 | rules: 3+ yrs exp; needs: Security Clearance |
 | 2:07 PM | [Launch Engineer - Infrastructure](https://job-boards.greenhouse.io/stokespacetechnologies/jobs/6286022004) | Stokespacetechnologies | Cape Canaveral, Florida | 80 | rules: 2+ yrs exp; E-Verify; needs: must be a U.S. citizen |
 | 7:54 PM | [Sr Data Engineer, Growth & Data Ops](https://job-boards.greenhouse.io/endorlabs/jobs/4762342005) | Endorlabs | Palo Alto, CA | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 18 | rules: 5+ yrs exp; needs: Security Clearance |
