@@ -1,18 +1,24 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**336 jobs**, newest first. Updated Fri Dec 18, 12:26 AM CST from 16,194 company job boards and other sources.
+**337 jobs**, newest first. Updated Fri Dec 18, 1:01 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-252 repeat listings (same company and title in another place or on another source) are merged into one row.
+256 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (59)](#monday-dec-14-59) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (45)](#friday-dec-11-45)
+Coverage check: of 3,133 matching jobs that job sites and feeds listed this week, 1,458 (46%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 18 (1)
+Jump to: [Fri 18 (5)](#friday-dec-18-5) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (71)](#tuesday-dec-15-71) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6) · [Fri 11 (44)](#friday-dec-11-44)
+
+## Friday, Dec 18 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Full-Stack AI Engineer](https://apply.workable.com/raydar/j/26702B2A53/) | Raydar | New York, New York, United States | 75 | entry level (from the text) |
+| 1:06 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24731) | Egua Fa Us2 Oraclecloud Com | El Paso, TX, United States (onsite) | 80 | entry-level title; repost |
+| 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
+| 12:34 AM | [Data Center Technician](https://microsoft.eightfold.ai/careers/job/1970393557139061) | Microsoft | HK +3 more (onsite) | 75 | 1+ yrs exp; location unclear |
+| 12:00 AM | [Business Intelligence - Health Data Analyst 133-2022](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6775) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 
 ## Thursday, Dec 17 (80)
 
@@ -99,7 +105,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 12:00 AM | [Junior Systems Analyst](https://jobs.dayforcehcm.com/en-US/pca/CANDIDATEPORTAL/jobs/65972) | Pca | Lake Forest, IL, US | 75 | entry-level title |
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (62)
+## Wednesday, Dec 16 (61)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -151,7 +157,6 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | date only | [Applied AI Engineer (Forward Deployed)](https://apply.workable.com/jeffreym-consulting/j/992F511F7E/) | JeffreyM Consulting | San Francisco, California, United States | 70 | 1+ yrs exp; staffing/consulting firm: verify it's real |
 | date only | [Growth & Creative Rotational Program](https://bookofthemonth.applytojob.com/apply/ZbhZHbAxQC/Growth-Creative-Rotational-Program) | Book of the Month | New York, NY | 75 | entry-level title |
 | date only | [Security Engineer I, RTA Security Engineering](https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering) | Amazon.com Services LLC | Seattle, Washington, USA | 75 | entry-level title |
-| 10:50 AM | [Data Center Technician](https://microsoft.eightfold.ai/careers/job/1970393557136581) | Microsoft | Phoenix, AZ, US +2 more (onsite) | 75 | 1+ yrs exp; no future H-1B sponsorship |
 | 10:38 AM | [Data Analyst](https://job-boards.greenhouse.io/strivehealth/jobs/4736662006) | Strivehealth | Denver, CO (hybrid) | 75 | 1+ yrs exp; no future H-1B sponsorship |
 | 9:23 AM | [Associate Platform Specialist, Apple Ads](https://jobs.apple.com/en-us/details/200689535/associate-platform-specialist-apple-ads) | Apple | United States of America | 75 | entry-level title |
 | 9:23 AM | [Full Stack Software Workflow Engineer (PHP)](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69247) | Hdox Fa Us6 Oraclecloud Com | Marlborough, MA, United States | 85 | 1+ yrs exp; entry level (from the text) |
@@ -242,7 +247,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (59)
+## Monday, Dec 14 (58)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -270,7 +275,6 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 3:48 PM | [Associate Firmware Engineer](https://jobs.smartrecruiters.com/Keenfinity/744000167041429-associate-firmware-engineer) | Keenfinity | Fairport, NY, United States (hybrid) | 90 | entry-level title; 1+ yrs exp |
 | 3:42 PM | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | Databricks | United States (remote) | 72 | entry level (from the text) |
 | 3:26 PM | [Software Engineer](https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7) | Charta Health | San Francisco; New York City (onsite) | 80 | 0-2 yrs exp; repost |
-| 3:23 PM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167037496-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text) |
 | 2:51 PM | [Associate Platform Engineer](https://www.bridgewaybentech.com/job-posting?gh_jid=8985797002) | Bridgeway | Remote (remote) | 77 | entry-level title; 1+ yrs exp; location unclear |
 | 2:33 PM | [Data Scientist Product, Corporate Strategy](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) | Robinhood | Menlo Park, CA | 68 | 1+ yrs exp |
 | 2:26 PM | [IT Specialist](https://www.klaviyo.com/careers/jobs/8231493003?gh_jid=8231493003) | Klaviyo | Boston, MA | 85 | 1+ yrs exp; entry level (from the text) |
@@ -334,7 +338,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Friday, Dec 11 (45)
+## Friday, Dec 11 (44)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -382,9 +386,8 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 5:00 AM | [Overnight Support Specialist - Turning Point (Sunday-Thursday, 11:00p…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16361) | Pplco | Santa Monica, CA, US; Santa Monica, CA,… | 75 | 1+ yrs exp |
 | 3:26 AM | [Administrative Support Team Associate, Galleria at Houston - Flex](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830825) | Macy's | Houston, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Woodfield](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_830878) | Macy's | Schaumburg, IL, United States | 75 | entry-level title |
-| 1:00 AM | [Denials Coder](https://careers-commonspirit.icims.com/jobs/510500/denials-coder/job) | CHI Health Clinic |  | 70 | 1+ yrs exp; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1549)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1550)
 
 <details><summary>Show</summary>
 
@@ -401,6 +404,7 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | date only | [Data Governance Analyst](https://contexture.bamboohr.com/careers/173) | Contexture | Multiple Bases (Phoenix Arizona; Grand … | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Backend Software Engineer](https://apply.workable.com/raydar/j/E335E46543/) | Raydar | San Francisco, California, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:34 AM | [Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743471) | BN, an Augeo company | Rochester, NY, United States (remote) | 67 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
+| 12:00 AM | [Solution Engineer - Cloud & AI Applications](https://microsoft.eightfold.ai/careers/job/1970393557096870) | Microsoft | US (onsite) | 60 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
 | 11:48 PM | [AI Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121141) | Howmet Aerospace | Whitehall, MI, United States (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:44 PM | [Data Scientist, AI Resilience](https://jobs.ashbyhq.com/openai-foundation/bfbc1e98-fa42-46ef-af13-214c4d318479) | Openai Foundation | San Francisco (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:35 PM | [Data Platform Engineer](https://jobs.lever.co/jobgether/6693a24b-f1f9-4136-bdbd-abd6b2c1d8ff) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -789,6 +793,5 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (80)](#thursday-dec-17-80) ·
 | 2:54 PM | [SAP BTP Identity & Access (IAS) Consultant](https://boards.greenhouse.io/accenturefederalservices/jobs/4735203006?gh_jid=4735203006) | Accenture | Washington, DC | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: Public Trust Cl… |
 | 2:52 PM | [Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=9201327538825_19&lang=en_US) | 94F16522 9F0F 4A13 B72C B0Eaf… | Remote | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | 2:46 PM | [Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/benchling/036ce141-6461-4a5c-9a4f-4b3c2652fd7a) | Benchling | San Francisco, CA (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:43 PM | [GDS Support Specialist](https://senecaholdings.com/jobs/?gh_jid=4764271005) | Shinvestmentsllc | Remote (remote) | 67 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 
 </details>
