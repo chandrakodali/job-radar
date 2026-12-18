@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Fri Dec 18, 12:33 PM CST from 16,149 company job boards and other sources.
+**51 jobs**, newest first. Updated Fri Dec 18, 1:02 PM CST from 16,194 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 937 matching jobs that job sites and feeds listed this week, 543 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (4)](#friday-dec-18-4) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1) · [Fri 11 (3)](#friday-dec-11-3)
 
@@ -101,7 +99,7 @@ Jump to: [Fri 18 (4)](#friday-dec-18-4) · [Thu 17 (8)](#thursday-dec-17-8) · [
 | 3:54 PM | [Open Talent Network: Senior Network/Security Engineer](https://jobs.ashbyhq.com/ad-hoc/c6517371-96e5-4e6f-bfb8-79a5f92124fc) | Ad Hoc | Remote (remote) | 37 | senior title, years not stated; network work in the text |
 | 3:36 PM | [IT Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4728072) | Entech Computer Services LLC | Bradenton, FL, United States | 55 | E-Verify; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (97)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (96)
 
 <details><summary>Show</summary>
 
@@ -197,7 +195,6 @@ Jump to: [Fri 18 (4)](#friday-dec-18-4) · [Thu 17 (8)](#thursday-dec-17-8) · [
 | 4:01 PM (seen) | [Network Engineer (Gov't Tech)](https://jobs.jobvite.com/sikichcareers/job/oSkdBfwK) | Sikich | Washington, District Of Columbia | 30 | rules: 7+ yrs exp; needs: Must be a United States Citizen |
 | 2:57 PM | [Network Engineer Subject Matter Expert (SME)](https://jobs.workable.com/view/2M8GgyqhgeGSb4FdqQnKpS/hybrid-network-engineer-subject-matter-expert-(sme)-in-suitland-at-ignite-it) | Ignite IT | Suitland, Maryland (hybrid) | 70 | rules: needs: must be U.S. citizen |
 | 2:01 PM | [Network Engineer](https://job-boards.greenhouse.io/patriotgrowthinsuranceservicesllc/jobs/4544688009) | Patriotgrowthinsuranceservice… | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:27 PM | [Network Engineer (Platform)](https://jobs.ashbyhq.com/northwoodspace/1d6dacd1-7378-47e8-9122-b8ba19679beb) | Northwood Space | Torrance, CA | 65 | rules: needs: must be a U.S. citizen |
 | date only | [Observability & Network Latency Engineer  - C13 - IRVING](https://citi.eightfold.ai/careers/job/859039428278) | Citi | Irving, TX, US; Jacksonville, FL, US; T… (hybrid) | 35 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | date only | [Network Engineer Subject Matter Expert (SME)](https://apply.workable.com/ignite-33/j/8790CC7054/) | Ignite 33 | Suitland, Maryland, United States | 45 | rules: 12+ yrs exp; needs: must be U.S. citizen |
 | 12:00 AM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32760) | Asrcfh | Washington, DC, US | 60 | rules: 4+ yrs exp; senior title; needs: US Citizenship is required |
