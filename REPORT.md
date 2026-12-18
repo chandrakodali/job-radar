@@ -1,12 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**156 jobs**, newest first. Updated Fri Dec 18, 2:26 PM CST from 16,194 company job boards and other sources.
+**157 jobs**, newest first. Updated Fri Dec 18, 2:37 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 94 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (8)](#friday-dec-11-8)
+Coverage check: of 2,935 matching jobs that job sites and feeds listed this week, 1,931 (65%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (8)](#friday-dec-11-8)
+
+## Friday, Dec 18 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 1:00 AM | [DevOps Engineer](https://jobs.dayforcehcm.com/en-US/sonifi/CANDIDATEPORTAL/jobs/5967) | Sonifi | US; Sioux Falls, SD, US | 70 | E-Verify |
 
 ## Thursday, Dec 17 (25)
 
@@ -199,13 +207,14 @@ Jump to: [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-3
 | 3:18 PM | [Infrastructure Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121048) | Howmet Aerospace | Wichita Falls, TX, United States (onsite) | 70 |  |
 | 3:13 PM | [Software Engineer III - Python & Java, AWS, Terraform](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813709) | JP Morgan Chase | Chicago, IL, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (262)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (263)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:48 PM | [Systems Administrator – Senior (Windows) - CCSA](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744904) | NEMEAN SOLUTIONS LLC | Arlington, VA, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| 2:36 PM | [Azure Virtual Desktop (AVD) Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3766528) | 4754Fdfb Ff65 491C 812A B0Fe7… | USA (remote) | 42 | rules: 7+ yrs exp; needs: Security Clearance |
 | 2:05 PM | [IT System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5eed0337-2122-494b-a487-942b1091baab&ccId=19000101_000001&jobId=9206092068701_90&lang=en_US) | 5Eed0337 2122 494B A487 942B1… | Atlanta, GA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Senior Cloud Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32998) | Asrcfh | Washington, DC, US | 45 | rules: 5+ yrs exp; senior title; needs: Secret Clearance |
 | 11:00 PM | [Cloud Network Engineer](https://jobs.dayforcehcm.com/en-US/meduit/CANDIDATEPORTAL/jobs/164) | Meduit |  (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
