@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**345 jobs**, newest first. Updated Fri Dec 18, 10:32 PM CST from 16,194 company job boards and other sources.
+**345 jobs**, newest first. Updated Fri Dec 18, 11:03 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,810 matching jobs that job sites and feeds listed this week, 1,355 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (8)](#saturday-dec-12-8)
 
@@ -388,19 +390,22 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1515)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1518)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:40 AM | [Application Security Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=9202107895672_27&lang=en_US) | 4E7045Bc 9C7F 4F9B Be17 00658… | Houston, XX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Machine Learning Engineer](https://www.amazon.jobs/en/jobs/10633377/machine-learning-engineer) | Amazon.com Services LLC | Sunnyvale, California, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Security Engineer, Ads Security](https://www.amazon.jobs/en/jobs/10633884/security-engineer-ads-security) | Amazon.com Services LLC | New York, New York, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Data Engineer, WWASFT - FIRE Analytics](https://www.amazon.jobs/en/jobs/10632749/data-engineer-wwasft-fire-analytics) | Amazon.com Services LLC | Jersey City, New Jersey, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Dev Engineer, Amazon Leo](https://www.amazon.jobs/en/jobs/10629448/software-dev-engineer-amazon-leo) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Software Development Engineer, AmazonAPI Infrastructure](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, AmazonAPI](https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Software Development Engineer, Leo Software and Networking Lab](https://www.amazon.jobs/en/jobs/10629040/software-development-engineer-leo-software-and-networking-lab) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 11:24 PM | [System Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746357) | Evans Inc. | Washington, DC, United States +1 more | 75 | rules: 2+ yrs exp; needs: security clearance |
+| 11:02 PM | [Implementation Analyst](https://jobs.ashbyhq.com/meridianlink/dc3d547f-dfb9-4822-ac48-1c90dfafca73) | Meridian Link | US Remote (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:04 PM | [Business Systems & Technology Optimization Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a63a361-7dad-4122-98c5-c5e948f6d913&ccId=9200116054819_2&jobId=9201325009234_90&lang=en_US) | 4A63A361 7Dad 4122 98C5 C5E94… | Schenectady, NY | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:49 PM | [Graduate Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3861805) | WESTWOOD PROFESSIONAL SERVICE… | Minnetonka, MN, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 9:28 PM | [IT Support Specialist](https://job-boards.greenhouse.io/chaosindustries/jobs/5331894007) | CHAOS Industries | Washington, District of Columbia, Unite… | 60 | rules: 4+ yrs exp; needs: ITAR |
@@ -791,8 +796,5 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | date only | [IT Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030909EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 38 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | date only | [Security Engineering Tech Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034455EXTERNALENGLOBAL) | Cisco | Boxborough, Massachusetts, United State… | 38 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Technical Leader Consulting Engineering](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030881EXTERNALENGLOBAL) | Cisco | Chicago, Illinois, United States of Ame… | 38 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| date only | [Environmental Health, Safety & Security Specialist](https://careers.varsitybrands.com/global/en/job/VABRUSJR115791EXTERNALENUS) | Varsity Brands | Hillsborough, North Carolina, United St… | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Software Developer (Genomics Analysis Team)](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=108123&lang=en) | Lawrence Berkeley National La… |  | 43 | rules: 5+ yrs exp; likely H-1B cap-exempt (verify); asks for 5+ years… |
-| date only | [Cleared Software Engineer](https://apply.workable.com/prosync/j/D446E1B2E9/) | Prosync | Annapolis Junction, Maryland, United St… | 53 | rules: 4+ yrs exp; needs: active Top Secret |
 
 </details>
