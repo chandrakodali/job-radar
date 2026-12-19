@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sat Dec 19, 2:30 PM CST from 16,194 company job boards and other sources.
+**341 jobs**, newest first. Updated Sat Dec 19, 3:01 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,860 matching jobs that job sites and feeds listed this week, 1,365 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (11)](#sunday-dec-13-11) · [Sat 12 (2)](#saturday-dec-12-2)
 
@@ -389,13 +391,14 @@ Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Mayfair](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831143) | Macy's | Wauwatosa, WI, United States | 75 | entry-level title; repost |
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Quaker Bridge M…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831137) | Macy's | Lawrenceville, NJ, United States | 75 | entry-level title; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1511)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1512)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:40 AM | [Application Security Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=9202107895672_27&lang=en_US) | 4E7045Bc 9C7F 4F9B Be17 00658… | Houston, XX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 1:52 PM | [Engineer, QA](https://hcas.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5136) | Hcas Fa Us1 Oraclecloud Com | Lewistown, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:23 AM | [Machine Learning Engineer, Mid-Level](https://jobs.ashbyhq.com/Clera/e61e62b9-2f7c-44d6-adaf-e425a7eed025) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Machine Learning Engineer](https://www.amazon.jobs/en/jobs/10633377/machine-learning-engineer) | Amazon.com Services LLC | Sunnyvale, California, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Security Engineer, Ads Security](https://www.amazon.jobs/en/jobs/10633884/security-engineer-ads-security) | Amazon.com Services LLC | New York, New York, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -794,6 +797,5 @@ Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) ·
 | date only | [Institutional Reporting Specialist - Associate / AVP - Purchase/New Y…](https://morganstanley.eightfold.ai/careers/job/549802003813) | Morganstanley | Harrison, NY, US; New York, NY, US; Sou… (onsite) | 68 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Associate Analyst, Systems](https://jobs.gxo.com/job/Perris-Associate-Analyst%2C-Systems-CA-92571-9717/1459663100/) | GXO Logistics | Perris, CA, US | 63 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Security Specialist 04300 LBYDF](https://north-wind-group.breezy.hr/p/11c4f43b9a46-security-specialist-04300-lbydf) | North Wind Group | WASHINGTON, DC, United States | 53 | rules: 3+ yrs exp; needs: SCI clearance |
-| date only | [PE Software Engineer](https://qualcomm.eightfold.ai/careers/job/446721155295) | Qualcomm | Santa Clara, CA, US (onsite) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
