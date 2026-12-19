@@ -75,7 +75,6 @@ Senior Engineering Manager, dbt Engine
 Senior Staff Software Engineer
 Oakland, California, United States
 Senior Software Development Engineer in Test, Database Automation
-Technical Program Manager, Security
 Senior Software Engineer, Orchestration
 Senior Staff Site Reliability Engineer
 Senior Software Development Engineer in Test
@@ -122,8 +121,8 @@ Staff Product Operations Manager
 Senior Product Operations Manager
 Staff Product Manager, Hybrid Deployment
 Professional Services Team
-Resident Solution Architect
 Lead Technical Instructor
+Manager, Cloud Onboarding Architects
 Sales Department
 Account Executive, Commercial (Denver)
 Strategic Account Manager (Austin)

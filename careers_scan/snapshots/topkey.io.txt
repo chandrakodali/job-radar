@@ -20,5 +20,7 @@ Bookkeeper (Junior-level)
 The Bookkeeper will handle the day-to-day bookkeeping work that keeps property-level financials clean and accurate for short-term rental and property management books.
 Accountant (Senior-level)
 The Accountant will work with product and engineering as a subject-matter expert on STR accounting while doing hands-on accounting work: reconciliations, close, owner ledgers, cleanup, and edge cases.
+Accounting Manager (Austin)
+The Accounting Manager will lead and scale Topkey's bookkeeping and accounting services: owning customer relationships, leading the bookkeeping team, and building an AI-powered accounting operation.
 Book a demo
 Oops! Something went wrong while submitting the form.

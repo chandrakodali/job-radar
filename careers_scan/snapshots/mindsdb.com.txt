@@ -73,4 +73,3 @@ Required for the site to work and to remember your privacy choices. Always on.
 Analytics
 Marketing measurement
 Click-ID attribution to ad platforms (Google, X, LinkedIn) and identified events so we can measure ad performance.
-California, Virginia, Colorado, Connecticut, Utah, and other US state privacy laws give you the right to opt out of the “sale” or “sharing” of your personal information for cross-context behavioral advertising. We don’t sell your information for money, but we do share identifiers with our advertising partners to measure ad performance. You can opt out here. This also turns off optional website analytics.

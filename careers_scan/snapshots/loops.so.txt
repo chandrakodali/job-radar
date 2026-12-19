@@ -1,8 +1,21 @@
-Careers at Loops
-A small, fully remote team building email for software companies.
-We have no open roles at the moment. Thanks for your interest in Loops.
-You can browse Work at a Startup to find roles at other startups.
-If you think you would be a good fit for Loops even though a role is not available, just email Chris and share why.
+Team
+11 people
+Where
+Fully remote
+Founded
+2022
+Customers
+Framer, Linear, Perplexity, Granola
+Open roles
+1 open role
+Remote (US)
+Full-time
+Marketing
+Head of Growth
+Own how more teams discover Loops, get to their first real send, and keep using it. You'll work directly with the founders and ship experiments yourself.
+$140K to $180K · 0.25% to 0.75% equity
+View role and apply
+If you think you'd be a good fit for a different role, email Chris and share why.
 What we work on
 Loops is the email platform for software companies. Chris and Adam started it in 2022, and Framer, Linear, Perplexity and Granola are among its customers today.
 A few recent projects: we moved production to AWS over six months with zero downtime, paused deploys over Black Friday so customer campaigns went out on time, and worked out why Gmail flags youtu.be links in tracked emails.

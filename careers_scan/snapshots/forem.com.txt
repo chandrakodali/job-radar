@@ -15,74 +15,76 @@ Dec 18
 # github
 # career
 # beginners
-26 reactions
-5 comments
+29 reactions
+6 comments
 5 min read
-I Was the Yes Guy. It Wasn't Helping Anyone.
-Dhaval Agr'vat
-# softwareengineering
-# webdev
-# programming
-6 reactions
-2 comments
-6 min read
-AI Can Write Code Faster Than I Can Review It. That's Becoming a Problem.
-Wei Chen
-# discuss
-# ai
-1 comment
-Job hunting with Claude Code: ten weeks, 293 commits, and an offer
-Chuck Meyer
-# claudecode
+The One Month Rule. A Stevie B Survival Guide to Workplace Bullshitters
+Stevie Bennett
+Dec 19
 # productivity
-2 reactions
-11 min read
-How to Build a Developer Portfolio When All Your Work Is Private
-Samuel Adekunle
-# techwithsam
-5 reactions
+1 reaction
 Add Comment
 7 min read
-How to Answer "Tell Me About a Time Your Project Was Behind Schedule" in an EM Interview
-RainbowRoadPrep
-# management
-# interview
-# leadership
-4 min read
-We read all 91 winning projects from 9 Devpost hackathons. Here is what they had in common.
-ArkNet Digital
-# hackathon
-Freelancing in year one: the spreadsheet version, not the highlight reel
-Nick Rio
+I audited my own portfolio like a recruiter — and found "Based in Canada"
+Manjeet Ahuja
+# seo
+# webdev
+# wordpress
 2 min read
-Why I Made My ATS Resume Checker Work Offline (No API Key Required)
-Udeep Chowdary
-# python
+Imagine Cup 2027 is no longer student-only: what changed, the prizes and the Feb 28 deadline
+Mendsanaa
+# startup
+# azure
+# ai
 3 min read
-You Improved API Performance by 40%. Can You Prove It?
-Qavilo Career
-# performance
-Perguntas Idiotas Evitam Problemas
-Tiago
-for Programado
-# braziliandevs
-2027: o ano em que o dev vira gerente de agentes
-Why $75/hr Freelance Rate Actually Nets $38/hr After Tax & Unbilled Hours (2027 Exact Math)
-Work Kit Studio
+Eight of thirty-four business emails I scraped were not the business
+Ziad Taha
 # freelance
-# tax
-# smallbusiness
+# javascript
+4 min read
+What Actually Happens When an ATS Reads Your Resume
+Yanting Zheng
+# resume
+# ats
+# jobsearch
+Should you put your address on a resume?
+Templuno
+A profile is not a strategy: a three-part position, three posts a week and a 5-3-1 network hour
+CareerNote
+# careeradvice
+# networking
+Two of these six stop the clock for your break. One will not let you stand up at all
+Exametics
+# certification
+# aws
+# security
+11 min read
+47% + 5% a survivor, capped at 67%: rebuilding Korea's work-injury survivor benefit calculator in a spreadsheet
+Semin Oh
+# python
+# fintech
+10 min read
+Hunting GitHub badges legitimately: I scanned ~90 profiles, wrote 72 answers, then stopped
+Danny Phan
+# showdev
+The 8.3 to 9 to 5 rule: rebuilding Korea's 2027 Youth Job Leap Incentive calculator in a spreadsheet
 8 min read
-Especialista ou Generalista
-Qualidade de Software e Código
-# softskills
+Germany takes 39.9% of my modelled salary. Berlin still saves the most. Here's the code-shaped reason.
+Nick Rio
+# money
+# personalfinance
+Stop dividing by 2,080: the math behind a freelance developer hourly rate
+Andrés Chavarría Elizondo
+Chrome extensions to autofill job applications (2026): what each one says it does, with sources
+Xingji Yan
+# chrome
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
-Want to make DEV your full-time job? We're hiring a Community Manager!
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
+Want to make DEV your full-time job? We're hiring a Community Manager!
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
@@ -90,18 +92,18 @@ The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 My Capital One Interview experience. - Full-stack staff engineer.
-Don't Be a Proxy Between Me and Your AI
 The 2026 Software Engineer Job Market in 6 Numbers
+Don't Be a Proxy Between Me and Your AI
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
+The mental toll of working in tech
 Company career page scraper: every open job from any company, by name or domain
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
-How to follow up after an internship application
+A Late Interviewer: The 30-Minute Rule and What to Say
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

@@ -222,9 +222,11 @@ Normalized native tool definitions only · o200k_base · no MCP server tools or 
 Guide to running more agents
 Do you really run enough agents? Probably not. Here is some guidance to help you get started.
 My workflow
-For this workflow, I use Arch Linux and niri, a scrolling window manager. Agents open in quarter-width terminals with no gaps, and the workspace keeps scrolling as I add more.
-New terminals open at a quarter of the screen. Keep opening agents. The workspace scrolls, not shrinks.
-My niri bindings: click a shortcut, or focus the desktop and use its key without Alt.
+I use niri on Arch Linux to tile four agents side by side. When I open a fifth, the workspace scrolls instead of shrinking the terminals.
+Workspace 1
+4 agents · 25% focused
+Each new terminal takes a quarter of the screen.
+Click a shortcut or focus the demo to use keys without Alt.
 Jcode Desktop
 The same scrolling, keyboard-driven layout, built in, on any OS.
 Opening new sessions beside existing ones and typing a prompt in each
@@ -233,101 +235,90 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-18 · today
-Changes since v1.10.0
+2026-12-19 · today
+Changes since v1.11.0
 Automatically listed from commit messages.
-commit Match live tool labels to the underlying receipt before classifying errors
-commit Guard gateway and catalog routes against model picker loading text
-commit Keep OpenAI platform keys out of ChatGPT OAuth slots on first login
-commit Keep tool status visible on narrow rows and sanitize failure previews
-commit Distinguish provider quota failures and bound OpenRouter output reservations
-fix render loading status outside selectable model rows
-commit Keep partial and restored batch errors visible with their child receipts and copy targets
-fix preserve failed ToolDone receipts instead of local diffs
-commit Publish bounded local Git summaries in mobile session presence
-fix skip Gemini imports that require a rejected refresh token
-commit Distinguish missing shell status from success in clipped and orphaned batches
-commit Recover automatic ChatGPT defaults on the same login without relaxing explicit pins
-commit Respect final shell exits and distinguish log inspections from build and background failures
-commit Preserve background shell failures and avoid guessing hints from clipped commands
-commit Keep explicit CLI defaults pinned and protect mixed logins from metered upgrades
-commit Explain cloud login, organization and pool rejections without leaking upstream details
-commit Validate only the selected onboarding route and distinguish plan problems from expired logins
-commit Keep loading model state with the picker openers under source-size budgets
-commit Validate newly added provider profiles with their configured model and auth-test defaults
-commit Recognize reused OAuth refresh grants without treating transient responses as revocation
-commit Bind vault reads and refreshes to the signed provider and renew grants on route switches
-commit Document grant scope, model switching and tenant-isolation coverage
-commit Normalize fixed-length auth proxy requests before forwarding tenant authorization
-commit Reject only exhausted Codex imports, guard external renewal and keep subscription logins off metered keys
-commit Return actionable 409s for legacy worker login rejections and expired routing grants
-commit Renew the serving ChatGPT login and use a still-live bearer until expiry
-commit Fail closed on unreadable subscription stores and handle optional onboarding parses explicitly
-commit Isolate the agent picker save from concurrent onboarding homes
-commit Keep text-only phone turns as user prompts instead of system wakes
-commit Report bounded Git commit summaries and mark only session-confirmed Git receipts
-commit Show the intent first with subtle clarity tints and a compact phase and focus row
-commit Sync real plan intent and bounded active work with exact progress for large todo boards
-commit Display accurate whole-plan progress even when the phone receives only active lanes
-commit Carry typed interleaves through the gateway and centralize daemon, SDK and mobile transcript roles
-commit Offer an inline intent and progress row for keyboard-constrained plan views
-commit Refresh active mobile plans independently of transcript acknowledgments
-docs update downloads badge
-docs record verified provider-bound proxy production handoff
-commit Show local quota reset times in the account router header
-commit Show time remaining until quota resets in the account header
+commit Define closed first-run choices and static replay labels
+commit Gate clipped auxiliary previews on the worker id and context envelope
+commit Skip memory sidecar turns for unanswered first prompts and omit synthetic context
+commit Share the TUI built-in command vocabulary with the serverless display protocol
+commit Keep the selected route when a temporary model access check returns 403
+commit Accept bounded client display facts under tenant grants and project them only in admin replay
+commit Buffer committed onboarding choices behind the feature telemetry gate
+commit Stable releases ignore lint and maintenance ratchets; tests and builds still gate
+commit Record explicit guided setup decisions without typed or highlighted data
+commit Require a usable local runtime before submitting a serverless worker turn
+commit Explain legacy worker model rejections and cooldowns without authorizing replay
+commit Send feature-consented client view updates independently of hosted turns
+commit Replay verified sidecar captures as text without exposing machine context or merging retries
+commit Recover a missing macOS session counter when Desktop rejoins a running daemon
+commit Preserve a worker provider’s automatic onboarding model until explicitly pinned
+commit Keep retired models out of Copilot onboarding and preserve explicit worker pins
+commit Isolate guided-choice integration tests within the onboarding size budget
+commit List idle windows in admin replay without creating transcripts or claiming live connections
+commit Export reported client frames and timestamped client actions independently of chat
+commit Follow dashboard replay through idle periods, completed turns and client-only changes
+commit Report unreadable optional client view indexes while keeping saved transcripts available
+commit Keep warm-start diagnostics and parser coverage within repository guardrails
+commit Show recorded client evidence in dashboard replay and follow idle and completed snapshots
+commit Report flushed banner visibility and committed client actions to the active hosted chat
+commit Prefer foreground chat and label idle displays and background captures across the operator dashboard
+commit Keep untimed, stale and media-only replay snapshots open without invented chat
+commit Bind one-time setup choices to the approved account and retain no replayable backup
+commit Explain onboarding replay evidence and feature telemetry limits
+commit Release v1.11.1
+commit Preserve session pins and labels when rebuilding the local sidebar index
+commit Keep /refactor and /improve running before the first session save
 docs update weekly stars chart
-commit Recognize standalone provider keys separately from login and chat text
-commit Send each Discord release as one message, including older sectioned notes
-commit Show only the confirmed OAuth login after a usage reset
-commit Account-route spent serverless default to named same-provider accounts
-onboarding remove Esc skip and local-only option from serverless account chooser
-commit Treat explicit vault quota exhaustion as definitive unless a hosted receipt stops replay
-commit Reproduce the v1.10.0 implicit ChatGPT route and stop on a real plan limit
-commit Intercept standalone API keys before hosted turns, recovery and interleaves
-commit Keep first-run import choices to Continue and Import less
-commit Recover explicit pre-stream OpenAI Persistent switch rejections once
-commit Route key-only pastes to login guidance before chat history, queues and reconnect
-commit Guide missing provider requests to login after checking approved routes
-commit Leave concurrent usage-card rendering for its matching usage-reset state change
-commit Remove Esc-to-skip from guided onboarding and keep sign-in cancellation
-commit Show the onboarding recovery picker until Esc returns to the login card
-commit resume picker: favor user prompts in ranking, hints and preview jump
-commit Prioritize newer releases over usage in the /model picker
-v1.10.0
-2026-12-17 · 1d ago
-Live API costs, clearer errors and faster sessions
+commit Keep /refactor and /improve drafts when the daemon write fails
+commit Keep completed OpenAI tool calls after commentary on the warm response chain
+commit Forward peer prompts as session-scoped harness events
+commit Connect SDK observers to an exact native daemon without a shared API listener
+commit Forward the live TUI daemon socket per Desktop window
+commit Require live SDK handoffs and reject disconnected targets on legacy daemons
+commit Guard native live-only subscriptions against cold restoration
+commit Cancel outstanding model retries when a peer starts a new turn
+commit Build a pinned headless Kitty fork with measured PTY geometry and surfaceless EGL snapshots
+commit Fence SDK event streams at the correlated history reply for live bootstrap
+commit Broadcast idle steering pickups to all live attachments once
+commit Carry confirmed human steering text across the harness API
+v1.11.0
+Smaller screenshot requests and local recovery
 Release highlights.
+highlight Long chats now send fewer old screenshots so requests stay small, even when you resume a session or the latest turns contain many images
+highlight When a hosted turn fails and Jcode offers F2, you can continue the unfinished work locally without resending the original prompt or submitting your draft
+v1.10.1
+2026-12-18 · 1d ago
+highlight Explain why auto-poke stops after two tool-free replies and where hosted cancellations are saved
+highlight Keep the pending prompt regression in the history bootstrap tests
+highlight Accept session history when automatic daemon reloads are paused
+highlight Document allocator setup invariants for the default Linux build
+highlight Share session transcript path resolution and picker test fixtures
+highlight Group TUI failover notices and batch helpers, validate optional receipt and model fields
+highlight Handle missing catalog receivers and malformed hosted markers explicitly
+highlight Keep legacy worker completions out of user input acknowledgements
+v1.10.0
+2026-12-17 · 2d ago
+Live API costs, clearer errors and faster sessions
 highlight Paste your first prompt as soon as Jcode opens, even while the terminal is detecting colors or reconnecting to the server
 highlight Long conversations open faster and stay responsive as workers report progress, even with large pinned plans and tool results
 highlight Hosted updates let active turns finish before reloading, so a reload from another client won’t resubmit your prompt or repeat a tool call
 v1.9.0
-2026-12-15 · 3d ago
+2026-12-15 · 4d ago
 Video attachments, spoken replies and live worker progress
 highlight Drop a video into the terminal or use jcode run --video to ask about a recording on supported models, with silent frame previews for ChatGPT and Codex sign-ins
 highlight Turn on spoken replies in the current conversation with /jarvis, check readiness with /jarvis status and stop playback with /jarvis off
 highlight After a network interruption, hosted sessions reconnect to the original turn and worker instead of sending your prompt or running tools again
 v1.8.0
-2026-12-14 · 4d ago
+2026-12-14 · 5d ago
 Persistent follow-ups and longer serverless sessions
 highlight Use /poke during an active daemon turn to enable automatic follow-ups without interrupting the agent
 highlight Terminal forks keep your pinned todos, plan and goals without linking back to running tasks in the original session
 highlight Long serverless sessions now shrink conversation history as they approach the context limit or recover from overflow, without rerunning completed tools
 v1.7.0
-2026-12-12 · 6d ago
+2026-12-12 · 7d ago
 Persistent reasoning, timed loops, and smoother serverless turns
 highlight Use /effort persistent for GPT-6.3 Astra reasoning, with a visible fallback to Max if the gateway rejects Persistent
 highlight Run timed follow-ups with /loop 0.5 for 30 minutes, check /loop status or use /loop stop while the TUI stays open
 highlight Serverless sessions can use your connected computer’s model provider when the hosted service lacks credentials
-v1.6.1
-2026-12-11 · 7d ago
-Steadier serverless sessions and ACP fixes
-highlight Messages you send mid-turn in a serverless session reach the agent right away instead of waiting for the turn to end
-highlight jcode falls back to the local runtime when the serverless gateway is unreachable
-highlight Long serverless turns no longer fail partway with an authorization error
-v1.6.0
-Live serverless streaming and reliable API bridge sessions
-highlight Serverless turns stream assistant text and token counts live, and the status line matches local sessions
-highlight API bridge clients can wait for MCP discovery to settle, restrict a session to read-only or allowlisted tools, and read each turn's outcome from turndone
-highlight Headless runs accept --effort to pick a reasoning level, and the CLI lists the levels each model supports
 in maintenance

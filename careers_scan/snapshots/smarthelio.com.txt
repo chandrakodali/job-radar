@@ -19,6 +19,9 @@ As part of our Y Combinator-backed startup, you’ll work alongside a passionate
 Didn't find a role you are looking for?
 Don’t worry, share your resume with us at [email protected] . We’ll consider it whenever we hire for a suitable role.
 Smarter Decisions Start Here
+December 16, 2026
+Case Study with Dominion Energy (US): From a targeted pilot to a 700 MWp partnership
+Data , AI , Article , Predictive Analytics
 December 3, 2026
 What RE+ 2026 revealed about solar and BESS operations in US
 Article , AI , News
@@ -28,7 +31,4 @@ Data , AI , Predictive Analytics , BESS
 November 3, 2026
 Reliable state-of-charge estimation for utility-scale BESS
 Technical Paper , BESS
-October 19, 2026
-Case Study: What vegetation and shading reveal about solar plant performance
-Data , AI , Predictive Analytics , Faults
 Explore Resources & Expert Insights
