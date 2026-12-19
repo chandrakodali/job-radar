@@ -1,16 +1,15 @@
 # Auto Radar: latest matches
 
-Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Fri Dec 18, 11:02 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (12)
+## Posted in the last 24 hours (10)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
 | 80 | [Product Development Engineer-Steering Systems HIL](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75239) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Dec 18 | EPS/steering, Simulink, Model-based design, ISO 26262, Steer-by-wire, SIL testing, Functi… | HIL testing, dSPACE, NI tools (LabVIEW/TestStand/VeriStand)… | 3+ yrs |
 | 74 | [Chassis Controls Engineer, Brakes & Steering](https://job-boards.greenhouse.io/harbingermotors/jobs/5331217007) | Harbinger Motors | Garden Grove, CA | Dec 18 | EPS/steering, ECU software, Controls/algorithms, Automotive software, Vehicle dynamics/ch… | Vector CANoe/CANalyzer, Calibration (XCP/INCA/CANape), Brak… |  |
-| 72 | [Senior QA Firmware / Hardware Engineer](https://jobs.ashbyhq.com/pragmatike/531ace7f-c3fe-4845-b356-2281e8fe9a46) | Pragmatike | Chicago ; San Francisco (onsite) | Dec 18 | C, Embedded software, C++, Requirements-based testing, Jenkins/CI, Python, Software integ… | Test automation scripting, Debugging hardware (Lauterbach/J… |  |
 | 71 | [Ford Racing Powertrain Controls: Sensors & Network Architecture Elect…](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75308) | Ford Motor Company | Allen Park, MI, United States (hybrid) | Dec 18 | Simulink, MATLAB, CAN/CAN FD, Controls/algorithms | UDS/diagnostics, Vector CANoe/CANalyzer, Calibration (XCP/I… | 3+ yrs |
 | 71 | [Systems Test Engineer I](https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f) | Aurora Innovation | Pittsburgh, PA (hybrid) | Dec 18 | Functional safety, ISO 26262, Requirements-based testing, Jenkins/CI, Automotive software… | – | 1+ yrs; entry-level title |
 | 69 | [Staff AV Test Engineer, HIL](https://motional.com/open-positions/?gh_jid=8238964003#/8238964003) | Motional | Pittsburgh, Pennsylvania, United States | Dec 18 | Simulink, ISO 26262, Functional safety, MATLAB, SIL testing, Requirements engineering, CA… | HIL testing, dSPACE, NI tools (LabVIEW/TestStand/VeriStand)… | 7+ yrs; stretch: senior-level title; E-Verify |
@@ -19,11 +18,10 @@ Last new match: **Fri Dec 18, 11:02 PM EST**. Score is 0–100 and uses no AI: t
 | 64 | [Senior Staff Vehicle Hardware Verification and Validation Engineer Le…](https://jobs.ashbyhq.com/aurora-operations-inc/17f36259-f6bc-4b11-9955-88f966ae4faf) | Aurora Innovation | Mountain View, CA (hybrid) | Dec 18 | Functional safety, Steer-by-wire, Requirements engineering, Polarion/Jama/codebeamer, C++… | HIL testing, Test automation scripting | 7+ yrs; stretch: senior-level title |
 | 64 | [Sr. Diagnostic Validation Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5331699007) | ALTEN Technology USA | Foster City, California | Dec 18 | IBM DOORS/DNG, ECU software, Requirements engineering, Requirements-based testing, ISO 26… | HIL testing, dSPACE, UDS/diagnostics, Vector CANoe/CANalyze… | 8+ yrs |
 | 63 | [Diagnostics Triage Engineer](https://jobs.ashbyhq.com/rivianvw.tech/50e9076e-047b-40f1-aef1-caa34e6c19f1) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Dec 18 | Embedded software, SWC/RTE design, Requirements engineering, Git, Python, Agile/Scrum/Jira | – |  |
-| 61 | [Senior Embedded Engineer (Defence)](https://jobs.ashbyhq.com/pragmatike/17f08e75-f0cd-46c3-b644-631981c59f0c) | Pragmatike | Chicago ; San Francisco (hybrid) | Dec 18 | CAN/CAN FD, Embedded software, C++, Code reviews, Jenkins/CI, Python | Embedded Linux/kernel, Microcontrollers, RTOS |  |
 
-## Found in the last 60 days, posted earlier (2169)
+## Found in the last 60 days, posted earlier (2171)
 
-Showing the 400 best of 2169; the rest are in the full history file.
+Showing the 400 best of 2171; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
