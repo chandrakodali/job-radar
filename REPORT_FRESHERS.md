@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sat Dec 19, 4:31 PM CST from 16,194 company job boards and other sources.
+**341 jobs**, newest first. Updated Sat Dec 19, 5:01 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-265 repeat listings (same company and title in another place or on another source) are merged into one row.
+266 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (11)](#sunday-dec-13-11) · [Sat 12 (2)](#saturday-dec-12-2)
+Coverage check: of 2,870 matching jobs that job sites and feeds listed this week, 1,367 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 19 (3)
+Jump to: [Sat 19 (4)](#saturday-dec-19-4) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (79)](#thursday-dec-17-79) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (11)](#sunday-dec-13-11) · [Sat 12 (2)](#saturday-dec-12-2)
+
+## Saturday, Dec 19 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:03 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/507d65f9-1bd4-4447-b595-804892ef9572) | Clera | San Francisco (onsite) | 85 | entry level (from the text); sponsors visas; repost |
+| date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/CE6E9A33FB/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
@@ -79,7 +82,7 @@ Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 12:34 AM | [Data Center Technician](https://microsoft.eightfold.ai/careers/job/1970393557139061) | Microsoft | HK +2 more (onsite) | 75 | 1+ yrs exp; location unclear |
 | 12:00 AM | [Business Intelligence - Health Data Analyst 133-2022](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6775) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 
-## Thursday, Dec 17 (80)
+## Thursday, Dec 17 (79)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -131,7 +134,6 @@ Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 11:35 AM | [Gallery Housekeeping Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42419) | RH | Seattle, WA, United States | 75 | entry-level title |
 | 11:19 AM | [Food Safety & Quality Assurance Analyst](https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop-GSC/job/1176) | Wingstop Restaurants | Dallas, TX, United States (onsite) | 80 | 1+ yrs exp |
 | date only | [Data Center Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10631846/data-center-technician-dcc-communities) | Amazon Data Services, Inc. | Wharton, Texas, USA +2 more | 70 | 1+ yrs exp; no future H-1B sponsorship |
-| date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/7376E62246/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | date only | [Data Center Logistics Specialist, Logistics](https://www.amazon.jobs/en/jobs/10631696/data-center-logistics-specialist-logistics) | Amazon Data Services, Inc. | Ridgeland, Mississippi, USA | 70 | 1+ yrs exp; no future H-1B sponsorship |
 | date only | [24444 - Junior Manual QA Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24444-Junior-Manual-QA-Engineer/62460444/) | Qualitest |  | 70 | entry-level title; location unclear |
 | date only | [IT Support Specialist](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93145) | Caesars Entertainment | Boonville, MO, United States (onsite) | 80 | entry level (from the text) |
