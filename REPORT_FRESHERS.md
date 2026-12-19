@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**345 jobs**, newest first. Updated Sat Dec 19, 5:30 AM CST from 16,194 company job boards and other sources.
+**345 jobs**, newest first. Updated Sat Dec 19, 6:01 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 266 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,830 matching jobs that job sites and feeds listed this week, 1,359 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6)
 
@@ -393,7 +395,7 @@ Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) ·
 | date only | [Job Title: Engineer I, Firmware Engineering](https://seagatecareers.com/job/Shugart-Engineer-I%2C-Firmware-Engineering/1426244600/) | Seagate Technology |  | 55 | entry-level title; location unclear |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1518)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1520)
 
 <details><summary>Show</summary>
 
@@ -407,6 +409,11 @@ Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) ·
 | date only | [Software Development Engineer, AmazonAPI Infrastructure](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, AmazonAPI](https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Leo Software and Networking Lab](https://www.amazon.jobs/en/jobs/10629040/software-development-engineer-leo-software-and-networking-lab) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
+| 5:37 AM | [Policy Systems Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550656-policy-systems-analyst) | Cityofnewyork | East Elmhurst, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:37 AM | [Data Analyst - Data Analytics and Reporting](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550521-data-analyst-data-analytics-and-reporting) | Cityofnewyork | New York, NY, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:37 AM | [Software Engineer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550471-software-engineer) | Cityofnewyork | New York City, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:36 AM | [Business Intelligence Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550506-business-intelligence-analyst) | Cityofnewyork | Queens, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:19 AM | [Associate Engineer, Building Optimization](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017550256-associate-engineer-building-optimization) | Cityofnewyork | New York City, NY, United States | 55 | rules: entry-level title; 6+ yrs exp; asks for 6+ years of experience |
 | 3:50 AM | [Technical Support Specialist](https://job-boards.greenhouse.io/duettoresearch/jobs/8500219) | Duetto Research | United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:01 AM | [Backend Engineer, Forward Deployed (Mid-level +)](https://jobs.ashbyhq.com/ellipsis-health/ca253e74-ffa4-4aef-a969-6e57de577cc4) | Ellipsis Health | San Francisco - Hybrid (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Information Technology - Azure Administrator 130-2069](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6783) | Ccok | Tulsa, OK, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -620,8 +627,6 @@ Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 5:37 AM | [Back-End Programmer/Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529664-back-end-programmer-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:37 AM | [Front-End Programmer/Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529926-front-end-programmer-developer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:37 AM | [Sustainability Data Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529627-sustainability-data-analyst) | Cityofnewyork | New York, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 5:37 AM | [Business Intelligence Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529906-business-intelligence-analyst) | Cityofnewyork | Queens, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 5:20 AM | [Associate Engineer, Building Optimization](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529416-associate-engineer-building-optimization) | Cityofnewyork | New York City, NY, United States | 55 | rules: entry-level title; 6+ yrs exp; asks for 6+ years of experience |
 | 5:19 AM | [Cybersecurity Analyst (GRC)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529311-cybersecurity-analyst-grc-) | Cityofnewyork | New York City, NY, United States | 65 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
 | 5:00 AM | [Billing Support Specialist - Sycuan Health Center](https://jobs.dayforcehcm.com/en-US/sycuan/CANDIDATEPORTAL/jobs/24680) | Sycuan | El Cajon, CA, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:45 AM | [Digital Solution Engineer](https://microsoft.eightfold.ai/careers/job/1970393557138785) | Microsoft | Ireland, Multiple Locations, Multiple L… (onsite) | 50 | rules: 12+ yrs exp; asks for 12+ years of experience |
@@ -796,8 +801,5 @@ Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) ·
 | date only | [Security Specialist 04300 LBYDF](https://north-wind-group.breezy.hr/p/11c4f43b9a46-security-specialist-04300-lbydf) | North Wind Group | WASHINGTON, DC, United States | 53 | rules: 3+ yrs exp; needs: SCI clearance |
 | date only | [PE Software Engineer](https://qualcomm.eightfold.ai/careers/job/446721155295) | Qualcomm | Santa Clara, CA, US (onsite) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [ERP Administrator](https://careers.itw.com/global/en/job/ITWITWUSJR11728EXTERNALENUS) | Illinois Tool Works | Tucker, Georgia, United States of Ameri… | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Software Engineer -- Splunk Platform Authorization](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034064EXTERNALENGLOBAL) | Cisco | Boulder, Colorado, United States of Ame… | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Leader, Solutions Engineer-Partner Enablement-Central/Eastern U.S.](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032886EXTERNALENGLOBAL) | Cisco | Dallas, Texas, United States of America | 38 | rules: 12+ yrs exp; asks for 12+ years of experience |
-| date only | [Security Solutions Engineer, U.S. Public Sector – SLED (NC, SC, GA)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033421EXTERNALENGLOBAL) | Cisco | Durham, North Carolina, United States o… | 38 | rules: 7+ yrs exp; asks for 7+ years of experience |
 
 </details>
