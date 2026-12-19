@@ -6,78 +6,75 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Open Source: The Fourteen Lines That Changed My Career
-Doc changes beat practice repos
-Domenico Tenace
-for The Startup Café
-Dec 18
-# opensource
-# github
-# career
-# beginners
-29 reactions
-6 comments
-5 min read
-The One Month Rule. A Stevie B Survival Guide to Workplace Bullshitters
-Stevie Bennett
+Leaving a "Good Enough" Job Is Weirdly Harder Than Leaving a Bad One
+Aryan Choudhary
 Dec 19
-# productivity
-1 reaction
+# discuss
+# career
+# careerdevelopment
+# mentalhealth
+8 reactions
+1 comment
+4 min read
+Just Tell Us Exactly How You Did It
+Jonathan Murray
+# ai
+# startup
+3 reactions
 Add Comment
 7 min read
-I audited my own portfolio like a recruiter — and found "Based in Canada"
-Manjeet Ahuja
-# seo
-# webdev
-# wordpress
+I Think Programmers Are Selling the Wrong Part of Their Brain
+v. Splicer
+# productivity
+# programming
+# learning
+2 reactions
+9 min read
+We Pulled 4,388 Live Remote Tech & AI Jobs With Published Salaries Straight From 232 Company ATS APIs (Free CSV + Findings)
+# data
+# opensource
 2 min read
-Imagine Cup 2027 is no longer student-only: what changed, the prizes and the Feb 28 deadline
-Mendsanaa
-# startup
-# azure
-# ai
-3 min read
-Eight of thirty-four business emails I scraped were not the business
-Ziad Taha
-# freelance
-# javascript
-4 min read
-What Actually Happens When an ATS Reads Your Resume
-Yanting Zheng
-# resume
-# ats
-# jobsearch
-Should you put your address on a resume?
-Templuno
-A profile is not a strategy: a three-part position, three posts a week and a 5-3-1 network hour
-CareerNote
-# careeradvice
-# networking
-Two of these six stop the clock for your break. One will not let you stand up at all
-Exametics
-# certification
-# aws
-# security
-11 min read
-47% + 5% a survivor, capped at 67%: rebuilding Korea's work-injury survivor benefit calculator in a spreadsheet
-Semin Oh
+DAY-0
+Akshita Panwar
+# buildinpublic
+# computerscience
+# machinelearning
+How To Improve Retention Using Excellent User Research Strategies- Part 2
+Salem Evbogbai
+# productmanagement
+# leadership
+How to pull salary and equity data from Ashby job boards (no scraping of HTML)
+Rowlinedata
 # python
-# fintech
-10 min read
-Hunting GitHub badges legitimately: I scanned ~90 profiles, wrote 72 answers, then stopped
-Danny Phan
-# showdev
-The 8.3 to 9 to 5 rule: rebuilding Korea's 2027 Youth Job Leap Incentive calculator in a spreadsheet
-8 min read
-Germany takes 39.9% of my modelled salary. Berlin still saves the most. Here's the code-shaped reason.
-Nick Rio
-# money
-# personalfinance
-Stop dividing by 2,080: the math behind a freelance developer hourly rate
-Andrés Chavarría Elizondo
-Chrome extensions to autofill job applications (2026): what each one says it does, with sources
-Xingji Yan
-# chrome
+# api
+# datascience
+3 min read
+16 kms por día y un montón de agentes
+Will
+# aws
+# agents
+A Good Code Review Is a Conversation, Not a Competition 🤝
+Lee Ming
+# developers
+# softwareengineering
+1 min read
+Stop tailoring your resume around five ATS keywords
+Sarah Mitchell
+# resume
+# jobs
+# hiring
+A 45-minute year-end handoff routine before Jan 1
+Ashborn Labs
+# watercooler
+# beginners
+Treat Your Startup's Finances Like Code: A Developer's Guide to Financial Systems
+Rachel Aurelia
+Imposter Syndrome for Developers: Why You Feel Like a Fraud and What Helps
+Arhan Khan
+The promotion nobody applied for: robot manager
+macro8n | Desktop Automation
+# automation
+Pair Programming for Beginners: Two Developers, One Keyboard, Better Code
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled

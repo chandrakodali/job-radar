@@ -1,494 +1,292 @@
 # Careers page changes
 
-Checked 2026-12-19 07:02 UTC: 1757 pages, 49 changed, 22 look like new postings.
-
-## [Arzana](https://www.arzana.com/careers/)
-
-- added: Build the frontier of manufacturing.
-- added: We're a small, fast‑moving team. Come sell and build the future of the shop floor.
-- added: See open roles
-- added: Why Arzana
-- added: If you want to ship code to production the same week, sell to the people who run America's factories, and see the impact of your work on the factory floor, Arzana is the place.
-- added: Some of us grew up in manufacturing families in Wisconsin and Iowa. Some of us just think a factory floor is the most interesting place to build right now.
-- added: We're backed by Y Combinator, and our office is in New York.
-- added: Sales Business Development Representative $65K to $85K base · $85K to $105K OTE Read more
-- added: Sales Account Executive $130K to $160K base · $200K to $230K OTE Read more
-- added: Sales Senior Account Executive $160K to $180K base · $240K to $350K OTE Read more
-- added: Engineering Forward Deployed Engineer $110K to $130K base · $130K to $150K OTE Read more
-- added: Don't see your role? Write to careers@arzana.com and pitch us.
-- removed: Build the future of manufacturing.
-- removed: We're a small, fast‑moving team solving real problems for manufacturers. If you want to write code that ships to production the same week, work directly with customers, and see the impact of your work
-- removed: See roles on Y Combinator
-- removed: Arzana is a Y Combinator company. Current openings are listed on the YC work‑at‑a‑startup board.
-- removed: [ See roles ]
+Checked 2026-12-19 17:59 UTC: 1757 pages, 24 changed, 12 look like new postings.
 
 ## [Aspora](https://aspora.com/)
 
-- added: £1 = ₹117.98
-- added: INR 1,17,980 .00
-- added: Remitly gives ₹ 370.00 less
-- added: ₹1,17,980
-- added: + ₹1,17,980.00
-- added: ₹ 1,17,980.00
-- added: ₹ 1,17,610.00
-- added: ₹ 1,17,420.97
-- added: ₹ 1,17,140.00
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 19 Dec 2026, 6:58 AM UK time.
-- removed: £1 = ₹118.11
-- removed: INR 1,18,110 .00
-- removed: Remitly gives ₹ 450.00 less
-- removed: ₹1,18,110
-- removed: + ₹1,18,110.00
+- added: £1 = ₹117.94
+- added: INR 1,17,940 .00
+- added: Remitly gives ₹ 330.00 less
+- added: ₹1,17,940
+- added: + ₹1,17,940.00
+- added: ₹ 1,17,940.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 19 Dec 2026, 5:56 PM UK time.
+- removed: £1 = ₹117.98
+- removed: INR 1,17,980 .00
+- removed: Remitly gives ₹ 370.00 less
+- removed: ₹1,17,980
+- removed: + ₹1,17,980.00
 
 ## [Bristle](https://www.bristlehealth.com/pages/careers-1)
 
-- added: $277.00
-- added: $248.00
-- added: $52.00
-- added: $44.00
-- added: $0.00 CAD
-- removed: $189.00
-- removed: $169.00
-- removed: $35.00
-- removed: $29.99
-- removed: $0.00 USD
+- added: $189.00
+- added: $169.00
+- added: $35.00
+- added: $29.99
+- added: $0.00 USD
+- removed: $277.00
+- removed: $248.00
+- removed: $52.00
+- removed: $44.00
+- removed: $0.00 CAD
 
-## [dbt Labs](https://www.getdbt.com/about-us/careers)
+## [Cognizant](https://careers.cognizant.com/india-en/)
 
-- added: Manager, Cloud Onboarding Architects
-- removed: Technical Program Manager, Security
-- removed: Resident Solution Architect
+- added: Technology Operations Engineer
+- added: Hyderabad, Telangana, India
+- added: DGM-Business Transformation
+- added: DGM-Quality Management
+- removed: Architect
+- removed: AWS Agentic AI Architect
+- removed: ASP. Net Developer(Mid) - Cards & Payments
+- removed: Noida, Uttar Pradesh, India
 
-## [Design Arena](https://www.intelligence.ai/careers)
+## [Conifer](https://www.conifer.build/careers/)
 
-- added: Help define what AI becomes good at. We're building the benchmarks and arenas that shape the future of design and intelligence. See how we hire.
-- added: See open positions
-- added: We're also backed by top-tier VC firms such as Index Ventures , Conviction , and Y Combinator .
-- added: Featured in
-- added: Our benefits
-- removed: Help define what AI becomes good at. We're building the benchmarks and arenas that shape the future of design and intelligence.
-- removed: See open positions How we hire
-- removed: Backed by
-- removed: Our Benefits
-
-## [Employment Hero](https://employmenthero.com/jobs/)
-
-- added: Vice President of Operations | Founder-Led Investment Group
-- added: Sansoni Management
-- added: Port Melbourne, Victoria 3207
-- added: Business Development Manager – Equipment and Sales
-- added: Norrish Earthmoving Repairs
-- added: Kalgoorlie, Western Australia 6430
-- added: Head of AI Team
-- added: HR Assistant
-- added: VETERINARY EMERGENCY CARE AUSTRALIA PTY LTD
-- added: Campbelltown, New South Wales 2560
-- added: Entry Level
-- added: Account Executive AU – Remote
-- added: Employment Hero
-- added: Commercial Manager
-- added: ULTIQA GROUP
-- removed: Sales & Function Coordinator
-- removed: RSLWA
-- removed: Perth, Western Australia 6000
-- removed: Sales Manager – Functions & Events
-- removed: YCS Research Officer
-
-## [Etsy](https://careers.etsy.com/)
-
-- added: Senior Software Engineer I
-- added: Ciudad de México, CDMX, Mexico City, Mexico, 06500
-- added: Software Engineer
-- removed: Senior Financial Systems Analyst
-- removed: Financial Systems
-
-## [Folo](https://folo.is/careers.html)
-
-- added: 65.4K
-- added: 62.7K
-- added: 67.1K
-- added: 64.4K
-- added: 65.2K
-- added: 61.9K
-- added: 61.3K
-- added: 61.5K
-- added: 64.2K
-- removed: 65.3K
-- removed: 62.6K
-- removed: 66.9K
-- removed: 64.3K
-- removed: 65.1K
+- added: Careers at Conifer
+- added: We build the infrastructure developers use to run AI applications across model providers. Join us in San Francisco or work remotely.
+- added: Open positions
+- added: Software Engineer, AI Gateway San Francisco or remote · Full-time $100,000–$150,000
+- added: Machine Learning Engineer San Francisco or remote · Full-time $150,000–$200,000
+- added: Product Engineer San Francisco or remote · Full-time $100,000–$150,000
+- removed: Careers
+- removed: We are hiring for three roles.
+- removed: Full time Engineer
+- removed: $100k–$150k
+- removed: Machine Learning Engineer
 
 ## [Forem](https://dev.to/t/career)
 
-- added: 29 reactions
-- added: 6 comments
-- added: The One Month Rule. A Stevie B Survival Guide to Workplace Bullshitters
-- added: Stevie Bennett
-- added: Dec 19
-- added: 1 reaction
-- added: I audited my own portfolio like a recruiter — and found "Based in Canada"
-- added: Manjeet Ahuja
-- added: # seo
-- added: # wordpress
-- added: Imagine Cup 2027 is no longer student-only: what changed, the prizes and the Feb 28 deadline
-- added: Mendsanaa
-- added: # startup
-- added: # azure
-- added: Eight of thirty-four business emails I scraped were not the business
-- removed: 26 reactions
-- removed: 5 comments
-- removed: I Was the Yes Guy. It Wasn't Helping Anyone.
-- removed: Dhaval Agr'vat
-- removed: # softwareengineering
-
-## [Gridium](https://gridium.com/about/working-at-gridium/)
-
-- added: Dréa Gay
-- added: Data Implementation Analyst
-- added: Dréa is based in Louisiana and loves traveling, perfecting her Portuguese, and exploring music through DJing and creating mashups. When she’s not analyzing data, you’ll find her hunting for vinyl or e
-- added: GTM Associate
-- added: Director of Account Management
-- removed: Ben Klaas
-- removed: Internal Tools Engineer
-- removed: Ben started professional life as a biologist (B.S. University of Wisconsin-Madison, M.S. Iowa State University), but long ago made the jump to the tech world, where his passion for data and puzzle sol
-- removed: Ben lives in Minneapolis, Minnesota with his wife and two daughters, where they barely endure the winter but absolutely love the summer.
-
-## [Hubspot](https://www.hubspot.com/careers/jobs?hubs_signup-url=www.hubspot.com%2Fcareers%2Fremote&hubs_signup-cta=careers-location-hero&page=1)
-
-- added: Principal Software Engineer- Observability
-- added: Principal Software Engineer, Release Engineering
-- added: Principal Software Engineer
-- added: Locations : Flex - Dublin, Ireland
-- added: Locations : Remote - Ireland
-- removed: Quote-to-Cash Coordinator - Italian Speaking
-- removed: Senior Solution Architect - German Speaking
-- removed: Teams : Scaled CS
-- removed: Quote-to-Cash Coordinator - English Speaking
-- removed: Quote-to-Cash Manager
+- added: Leaving a "Good Enough" Job Is Weirdly Harder Than Leaving a Bad One
+- added: Aryan Choudhary
+- added: # discuss
+- added: # careerdevelopment
+- added: # mentalhealth
+- added: 8 reactions
+- added: 1 comment
+- added: Just Tell Us Exactly How You Did It
+- added: Jonathan Murray
+- added: 3 reactions
+- added: I Think Programmers Are Selling the Wrong Part of Their Brain
+- added: v. Splicer
+- added: # programming
+- added: # learning
+- added: 2 reactions
+- removed: Open Source: The Fourteen Lines That Changed My Career
+- removed: Doc changes beat practice repos
+- removed: Domenico Tenace
+- removed: for The Startup Café
+- removed: Dec 18
 
 ## [Jcode](https://jcode.sh/careers)
 
-- added: I use niri on Arch Linux to tile four agents side by side. When I open a fifth, the workspace scrolls instead of shrinking the terminals.
-- added: Workspace 1
-- added: 4 agents · 25% focused
-- added: Each new terminal takes a quarter of the screen.
-- added: Click a shortcut or focus the demo to use keys without Alt.
-- added: 2026-12-19 · today
-- added: Changes since v1.11.0
-- added: commit Define closed first-run choices and static replay labels
-- added: commit Gate clipped auxiliary previews on the worker id and context envelope
-- added: commit Skip memory sidecar turns for unanswered first prompts and omit synthetic context
-- added: commit Share the TUI built-in command vocabulary with the serverless display protocol
-- added: commit Keep the selected route when a temporary model access check returns 403
-- added: commit Accept bounded client display facts under tenant grants and project them only in admin replay
-- added: commit Buffer committed onboarding choices behind the feature telemetry gate
-- added: commit Stable releases ignore lint and maintenance ratchets; tests and builds still gate
-- removed: For this workflow, I use Arch Linux and niri, a scrolling window manager. Agents open in quarter-width terminals with no gaps, and the workspace keeps scrolling as I add more.
-- removed: New terminals open at a quarter of the screen. Keep opening agents. The workspace scrolls, not shrinks.
-- removed: My niri bindings: click a shortcut, or focus the desktop and use its key without Alt.
-- removed: 2026-12-18 · today
-- removed: Changes since v1.10.0
-
-## [Loops](https://loops.so/careers)
-
-- added: Team
-- added: 11 people
-- added: Where
-- added: Fully remote
-- added: Founded
-- added: 2022
-- added: Customers
-- added: Framer, Linear, Perplexity, Granola
-- added: Open roles
-- added: 1 open role
-- added: Remote (US)
-- added: Full-time
-- added: Marketing
-- added: Head of Growth
-- added: Own how more teams discover Loops, get to their first real send, and keep using it. You'll work directly with the founders and ship experiments yourself.
-- removed: Careers at Loops
-- removed: A small, fully remote team building email for software companies.
-- removed: We have no open roles at the moment. Thanks for your interest in Loops.
-- removed: You can browse Work at a Startup to find roles at other startups.
-- removed: If you think you would be a good fit for Loops even though a role is not available, just email Chris and share why.
-
-## [Luxoft](https://career.luxoft.com/)
-
-- added: UI Designer (Intern)
-- added: Hefei, China
-- added: UI/UX Design
-
-## [Nextcloud](https://nextcloud.com/jobs/)
-
-- added: Application FAQs
-- added: All our open positions are listed on our careers page on JOIN . Choose the role that best matches your profile, click “Apply now” and upload your CV. Your application will go directly to our HR team f
-- added: If you are interested in more than one position, there is no need to submit multiple applications. Simply let us know which roles you are interested in, and we will consider your application for all r
-- added: We encourage you to apply again if you have gained new skills or experience since your previous application, or if you find another role that better matches your profile.
-- added: Thank you for your interest in Nextcloud! Our HR team reviews every application and will reach out if we need further information or if your profile is a good match for the role. Due to the volume of 
-- added: Please include your CV in PDF format, highlighting your relevant skills and experience. You are also welcome to include a short note about yourself and why you would like to join Nextcloud. Feel free 
-- added: Diversity and inclusion are among our core values at Nextcloud. As we continue to grow, we value different backgrounds, experiences and perspectives. Our recruitment, employment and career development
-- added: At Nextcloud, we do not accept unsolicited approaches from recruitment agencies, headhunters or outsourcing organizations. Please refrain from sending candidate profiles or other recruitment-related i
-- added: We’re hiring!
-- added: Work with people from around the world who share a passion for open source, privacy and digital freedom.
-- removed: FAQs applying with Nextcloud
-- removed: Contact us at jobs@nextcloud.com with your resume, the role you’re interested in and your motivation. We post new vacancies regularly, so it is worth having a look every now and then, if you don’t fin
-- removed: It is not necessary to apply multiple times when you see more than one vacancy that is of interest to you. In this case please let us know which positions are of interest to you, we will then be able 
-- removed: In case you have been rejected in the past, we encourage you to reapply if your qualifications or experience have changed in the meantime, or if you see a new role more suitable to your skills.
-- removed: Thanks for your interest in Nextcloud! We will reach out if we need more information from you.
+- added: Changes since v1.11.7
+- added: commit Require transport evidence for checked cached prompts, not for context estimates
+- added: commit Distinguish partial native and mirrored lifecycle coverage from disjoint response reports
+- added: commit Persist coverage gaps without transcript rows through journal, rewind, recovery and fork
+- added: commit Keep omitted responses visible to CLI coverage, replay and productivity totals
+- added: commit Invalidate incomplete runtime, roster and history totals on silent or mirrored agent responses
+- added: commit Align foreground run hooks and streamed prompt counts, preserve missing counters and clear rewound context
+- added: commit Expire hosted identity at inference boundaries without losing request-scoped quota failover
+- added: commit Replace corrected live worker measurements and suppress throughput across silent or partial calls
+- added: commit Release v1.11.8
+- added: commit Replace live TUI call snapshots, withdraw stale cache and keep incomplete turn rates unknown
+- added: commit Preserve absent versus measured-zero OAuth directions in daily and lifetime usage
+- added: commit Sample compaction once per accepted response and retire stale prompt and cache observations
+- added: commit Announce accepted Gemini Interactions before local receipt and usage evidence
+- added: commit Give the remote Done flush test more than a frame of paced text
+- removed: Changes since v1.11.0
+- removed: commit Define closed first-run choices and static replay labels
+- removed: commit Gate clipped auxiliary previews on the worker id and context envelope
+- removed: commit Skip memory sidecar turns for unanswered first prompts and omit synthetic context
+- removed: commit Share the TUI built-in command vocabulary with the serverless display protocol
 
 ## [Odoo](https://www.odoo.com/jobs)
 
-- added: All Countries 197
-- added: United States 18
-- added: All Offices 197
-- added: Odoo IN Pvt Ltd 15
-- added: Odoo KE LTD 13
-- added: Odoo Middle East DWC-LLC 11
-- added: ODOO ITALIA 6
-- added: Odoo AU Pty Ltd (Varsity Lakes) 4
-- added: Odoo Farm 2 6
-- added: Odoo ERP SP SL 2
-- added: Odoo (Philippines) 1
-- added: Odoo HK Limited 1
-- added: Louvain La Neuve 27
-- added: Odoo DE GmbH 10
-- added: Odoo Antwerp 13
-- removed: All Countries 198
-- removed: United States 19
-- removed: All Offices 19
-- removed: Odoo Inc. 17
-- removed: All Departments 19
+- added: All Offices 18
+- added: All Departments 18
+- added: Research & Development 1
+- added: Direct Sales 4
+- added: Finance 1
+- added: Partnership Recruitment 4
+- added: Direct Customer Success 3
+- added: Business Support 2
+- added: Indirect Sales 1
+- added: Marketing 1
+- added: Business Services 1
+- added: Junior R&D Software Engineer
+- added: 8000 Marina Blvd #300, Brisbane, CA 94005, United States
+- added: As an employee of our company, you will collaborate with each department
+- added: to create and deploy disruptive products. Come work at a growing company
+- removed: All Offices 197
+- removed: Odoo IN Pvt Ltd 15
+- removed: Odoo KE LTD 13
+- removed: Odoo Middle East DWC-LLC 11
+- removed: ODOO ITALIA 6
 
-## [ownCloud](https://owncloud.com/career/)
+## [Ooak Data](https://ooakdata.com/careers)
 
-- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1797652363 uolcn 1797652363 wo@kr 1797652363 
-- added: Please send us your application via e-mail to moc.d 1797652363 uolcn 1797652363 wo@kr 1797652363 ow 1797652363 – We will get back to you as soon as possible.
-- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1797562070 uolcn 1797562070 wo@kr 1797562070 
-- removed: Please send us your application via e-mail to moc.d 1797562070 uolcn 1797562070 wo@kr 1797562070 ow 1797562070 – We will get back to you as soon as possible.
+- added: Engineering
+- added: Senior DevOps Engineer Paris €65–95K 6+ years
+- added: Lead ML Engineer Paris €90–120K 6+ years
+- added: Lead Software Engineer Paris €80–100K 6+ years
+- added: Senior Data Engineer Paris €65–95K 3+ years
+- added: Senior Software Engineer Paris €65–95K 6+ years
+- added: Operations & Data
+- added: Senior Operations Manager Paris €65–80K 6+ years
+- added: Go-to-market
+- added: Growth Hacker, Data Sourcing Paris €65–80K 3+ years
+- added: Product
+- added: Product Manager Paris €70–90K 6+ years
+- added: Business & Support
+- added: Senior Technical Recruiter Paris €55–70K 3+ years
+- added: Head of Finance Paris €80–100K 11+ years
+- removed: Our open roles could not be loaded just now.
+- removed: See OOAK Data on Y Combinator for the latest.
 
 ## [Rippling](https://www.rippling.com/careers)
 
-- added: 35 B
-- added: …in 2021 alone. Millions of employees receive Rippling's signature pay stubs. Our infrastructure doesn't break a sweat.
-- added: Launching Headcount Planning, Remuneration Bands, Recruiting, and Performance Management, Rippling rounds out its talent products.
-- added: Customer success at Rippling
-- added: Engineering managers at Rippling
-- removed: $35 B
-- removed: …in 2021 alone. Millions of employees receive Rippling's signature paystubs. Our infrastructure doesn't break a sweat.
-- removed: Launching Headcount Planning, Compensation Bands, Recruiting, and Performance Management, Rippling rounds out its talent products.
-- removed: Customer Success at Rippling
-- removed: Engineering Manager at Rippling
+- added: $35 B
+- added: …in 2021 alone. Millions of employees receive Rippling's signature paystubs. Our infrastructure doesn't break a sweat.
+- added: Launching Headcount Planning, Compensation Bands, Recruiting, and Performance Management, Rippling rounds out its talent products.
+- added: Customer Success at Rippling
+- added: Engineering Manager at Rippling
+- removed: 35 B
+- removed: …in 2021 alone. Millions of employees receive Rippling's signature pay stubs. Our infrastructure doesn't break a sweat.
+- removed: Launching Headcount Planning, Remuneration Bands, Recruiting, and Performance Management, Rippling rounds out its talent products.
+- removed: Customer success at Rippling
+- removed: Engineering managers at Rippling
 
-## [Saleor](https://saleor.io/)
+## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: 593,023
-- added: 1,081,517
-- added: 17 hours ago 3.23.56
-- added: 12 days ago 3.22.78
-- added: 3.23.56 17 hours ago
-- added: 3.22.78 12 days ago
-- removed: 996,408
-- removed: 1,096,630
-- removed: 1 day ago 3.23.55
-- removed: 11 days ago 3.22.78
-- removed: 3.23.55 1 day ago
+- added: Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg
+- added: ₹ 160.00
+- added: Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg quantity
+- added: Organic Cabbage – Green
+- added: ₹ 80.00
+- added: Organic Cabbage - Green quantity
+- added: Organic Karela/Bitter Gourd
+- added: ₹ 65.00
+- added: Organic Karela/Bitter Gourd quantity
+- added: Organic Yellow Bell Pepper
+- added: Organic Yellow Bell Pepper quantity
+- added: Organic Red Carrot
+- added: Price range: ₹50.00 through ₹95.00
+- added: Organic Red Carrot quantity
+- added: Organic Green Peas – Matar
+- removed: Organic Pomelo
+- removed: ₹ 150.00
+- removed: Organic Pomelo quantity
+- removed: Organic Malta
+- removed: Price range: ₹90.00 through ₹175.00
 
-## [Stardex](https://jobs.stardex.com/stardex-ai)
+## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Open Positions ( 6 )
-- added: Software Engineer
-- added: Posted December 18, 2026
-- added: Support Lead
-- added: Posted April 16, 2026
-- added: Showing 6 of 6 positions
-- removed: Open Positions ( 4 )
-- removed: Showing 4 of 4 positions
-
-## [Topkey](https://topkey.io/careers)
-
-- added: Accounting Manager (Austin)
-- added: The Accounting Manager will lead and scale Topkey's bookkeeping and accounting services: owning customer relationships, leading the bookkeeping team, and building an AI-powered accounting operation.
+- added: Mental Health
+- added: Emily Blunt teared up explaining how John Krasinski helped her overcome panic attacks
+- added: Painter Grandma Moses didn’t start painting until 76. Her snowy scenes are still loved at Christmas.
+- added: Nostalgia
+- added: A lighthouse a mile off Oregon had no easy front door. Even getting to work was a feat.
+- added: IKEA turned its London store into a 26.2-mile race course. The finish line was wonderfully on-brand.
+- added: The unexpected reason why people like poorly wrapped gifts more than those with fancy paper
+- added: In 1864, a photographer captured haunting photos of the last living soldiers from the Revolutionary War
+- added: Emily Shiffer & Upworthy Staff
+- added: People Skills
+- added: Communication experts say highly likable people do 10 things in conversations to build relationships
+- added: Kids
+- added: A teacher asked 7th graders what 40-year-olds do for fun and their answers are merciless
+- added: Evan Porter & Upworthy Staff
+- added: A teacher asked 7th graders what 30-year-olds want for Christmas and their answers are hysterical
+- removed: Pop Culture
+- removed: Dolly Parton sang a Bee Gees song with Barry Gibb. It wasn’t ‘Islands in the Stream.’
+- removed: Merriam-Webster pointed out the comma placement in ‘God Rest Ye Merry, Gentlemen’ and people are revolting
+- removed: Health
+- removed: Experienced hospice nurse shares the 5 things you should do to live to 101
 
 ## [Zidisha](https://www.zidisha.org/careers.html)
 
-- added: 309,794
-- added: $21,507,451
-- added: 464,654
-- added: Tommatoe farming
-- added: Zambia, Zambia
-- added: By Victor Farming
-- added: Irrigation pipes and fertilizer
-- added: Lusaka, Zambia
-- added: By Detan Farming
-- removed: 309,791
-- removed: $21,506,866
-- removed: 464,633
-- removed: 15 % raised · $54 to go
-- removed: School fees
+- added: Cabbage farm expansion
+- added: Naivasha, Kenya
+- added: By Joseph Farming
+- added: 20 % raised · $19 to go
+- added: 12 % raised · $34 to go
+- added: 0 % raised · $59 to go
+- added: Transporting potatoes to market
+- added: By Florence Farming
+- added: 59 % raised · $25 to go
+- removed: 51 % raised · $30 to go
+- removed: 1 % raised · $163 to go
+- removed: From farm to income: poultry and rabbit project
+- removed: By Francis Livestock
+- removed: 1 % raised · $165 to go
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-19T07:00:48.149Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-18T18:26:15.384Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-19T17:57:49.700Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-19T07:00:48.149Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: microsoft 365 backup
-- added: rubrik vs veeam
-- added: nas backup software
-- removed: s3 backup software
-- removed: azure backup on premise
-- removed: cohesity vs veeam
+- added: enterprise data backup solutions
+- added: virtual machine backup software
+- added: sybase backup
+- removed: microsoft 365 backup
+- removed: rubrik vs veeam
+- removed: nas backup software
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-33818
-- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-106635
-
-## [CopilotKit](https://www.copilotkit.ai/careers) (minor change)
-
-- added: Save your spot
-- added: Live webinar · Dec 22, 10AM PT Live webinar · Dec 22 Webinar OpenBot Fundamentals: Getting Started with Your AI Coworker OpenBot Fundamentals
-- removed: Try OpenBot
-- removed: Open source Open source Open source OpenBot™: AI coworkers. Ready for the enterprise. AI coworkers
+- added: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-137113
+- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-33818
 
 ## [Coursera](https://careers.coursera.com/homepage) (minor change)
 
-- removed: We process your personal information to measure and improve our sites and service, to assist our marketing campaigns and to provide personalized content and advertising. You can exercise your privacy 
+- added: We process your personal information to measure and improve our sites and service, to assist our marketing campaigns and to provide personalized content and advertising. You can exercise your privacy 
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% SKYAI $0.0648 +33.40% SIREN $0.0144 -28.33% VIRTUAL $0.3202 +18.74% WLD $0.2655 +17.28% MORPHO $1.65 +14.61% NIGHT $0.0397 +12.28% PEPE $0.0₅418 +11.44% UNI $4.43 +11.19% FIL $0.4
-- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% M $0.5884 +10.62% HASH $0.0₂579 -9.64% STX $0.1935 +8.38% H $0.0₂496 +8.21% SKYAI $0.0534 +8.19% CPOOL $0.0248 +7.05% AERO $0.3637 +6.06% VVV $27.65 +5.97% T
-
-## [Fire Engine Red](https://www.carnegiehighered.com/about/careers/) (minor change)
-
-- removed: Assistant Director, Digital Strategy
-- removed: Learn More : Assistant Director, Digital Strategy
-- removed: Senior Digital Strategist
-- removed: Learn More : Senior Digital Strategist
-
-## [Gerencianet](https://sejaefi.gupy.io/) (minor change)
-
-- added: 0 jobs found for 0 filters applied
-- removed: 1 job found for 0 filters applied
-- removed: Job for Internship: Pessoa Estagiária de Política e Modelagem de Crédito e Cobrança
-- removed: Remote Work
-- removed: Internship
-
-## [Haven](https://havenservicing.com/careers/) (minor change)
-
-- added: Careers at haven.tech
-- added: View Haven’s jobs page on Wellfound
-- removed: We're Haven
-- removed: Join our team and help us unlock a new kind of homeownership — one that’s smarter, fairer, and all around better, for everyone involved
-- removed: See open positions
-- removed: We’re a startup with big ambitions
-- removed: It shouldn't be so hard to manage your home finances. We help homeowners navigate complicated decisions with simple technology that helps them achieve their goals. And we bring all the relevant partie
+- added: REF $0.2486 +353.53% SKYAI $0.0715 +34.44% SIREN $0.0144 -28.33% MORPHO $1.73 +17.20% WLD $0.26 +15.28% NIGHT $0.0385 +13.24% VET $0.0₂445 +11.25% VIRTUAL $0.3163 +10.93% AERO $0.3988 +10.58% TAO $178
+- removed: REF $0.2486 +353.53% SKYAI $0.0648 +33.40% SIREN $0.0144 -28.33% VIRTUAL $0.3202 +18.74% WLD $0.2655 +17.28% MORPHO $1.65 +14.61% NIGHT $0.0397 +12.28% PEPE $0.0₅418 +11.44% UNI $4.43 +11.19% FIL $0.4
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,810 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,804 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-
-## [Leadbay](https://leadbay.ai/) (minor change)
-
-- added: The world’s information
-- removed: Find any information
-
-## [LifestyleRx](https://lifestylerx.io/join-our-team) (minor change)
-
-- added: Team of 224 MDs across Canada
-- added: Our team consists of 224 specialists, family physicians, and registered dietitians, all working collaboratively to deliver the best possible care.
-- removed: Team of 225 MDs across Canada
-- removed: Our team consists of 225 specialists, family physicians, and registered dietitians, all working collaboratively to deliver the best possible care.
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,818 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,810 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
 ## [MindsDB](https://mindshub.ai/careers) (minor change)
 
-- removed: California, Virginia, Colorado, Connecticut, Utah, and other US state privacy laws give you the right to opt out of the “sale” or “sharing” of your personal information for cross-context behavioral ad
-
-## [Ollie Order](https://ollieorder.com/) (minor change)
-
-- added: Most reviewed craft beverage management software and ERP as of December 19, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 18, 2026
-
-## [Ooak Data](https://ooakdata.com/careers) (minor change)
-
-- added: Our open roles could not be loaded just now.
-- added: See OOAK Data on Y Combinator for the latest.
-- removed: Engineering
-- removed: Senior DevOps Engineer Paris €65–95K 6+ years
-- removed: Lead ML Engineer Paris €90–120K 6+ years
-- removed: Lead Software Engineer Paris €80–100K 6+ years
-- removed: Senior Data Engineer Paris €65–95K 3+ years
-
-## [Oway](https://www.oway.io/careers/) (minor change)
-
-- added: New Watch the demo : See Oway IOI in action
-
-## [Pally](https://pally.com/careers) (minor change)
-
-- added: Your campus, North America, the UK or Australia · Part-time, in person
-- removed: Your campus, US or UK · Part-time, in person
-
-## [Plivo](https://www.plivo.com/jobs/) (minor change)
-
-- added: ~/plivo 19:36:43
-- removed: ~/plivo 17:39:44
+- added: California, Virginia, Colorado, Connecticut, Utah, and other US state privacy laws give you the right to opt out of the “sale” or “sharing” of your personal information for cross-context behavioral ad
 
 ## [Preseen](https://preseen.com/) (minor change)
 
-- added: Fall 2026 Live 306 questions
-- added: 1st of 1,076
+- added: 1st of 1,032
+- removed: 1st of 1,076
 
-## [SmartHelio](https://smarthelio.com/careers/) (minor change)
+## [Saleor](https://saleor.io/) (minor change)
 
-- added: December 16, 2026
-- added: Case Study with Dominion Energy (US): From a targeted pilot to a 700 MWp partnership
-- added: Data , AI , Article , Predictive Analytics
-- removed: October 19, 2026
-- removed: Case Study: What vegetation and shading reveal about solar plant performance
-- removed: Data , AI , Predictive Analytics , Faults
-
-## [Swadesi Way](https://swadesiway.com/explore) (minor change)
-
-- removed: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots)
-- removed: Price range: ₹150.00 through ₹420.00
-- removed: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots) quantity
-- removed: Organic Fuyu Persimmons (4pcs/ kg)
-- removed: ₹ 500.00
+- added: 933,506
+- added: 1,077,844
+- added: 1 day ago 3.23.56
+- added: 3.23.56 1 day ago
+- removed: 593,023
+- removed: 1,081,517
+- removed: 17 hours ago 3.23.56
+- removed: 3.23.56 17 hours ago
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 30 subscribed today
-- removed: 31 subscribed today
+- added: 27 subscribed today
+- removed: 30 subscribed today
 
 ## [The Essential](https://theessential.com/pages/join) (minor change)
 
-- added: $0.00 CAD
-- removed: $0 USD
-
-## [Vendoo](https://vendoo.co/careers) (minor change)
-
-- removed: 💜 Last day: 10% OFF yearly plans ends at 11:59 PM ET.
-- removed: Get 10% OFF Now →
+- added: $0 USD
+- removed: $0.00 CAD
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19692 Stars
-- removed: 19686 Stars
-
-## [Vivo](https://vivo.gupy.io/) (minor change)
-
-- added: 82 jobs found for 0 filters applied
-- removed: 81 jobs found for 0 filters applied
-- removed: Brasília - DF
-
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
-
-- added: 242
-- removed: 236
+- added: 19699 Stars
+- removed: 19692 Stars
 
 ## Pages failing for 3+ checks
 
@@ -514,7 +312,7 @@ Checked 2026-12-19 07:02 UTC: 1757 pages, 49 changed, 22 look like new postings.
 - shardeum.org: failed (robots)
 - revoy.com: no readable text (JavaScript page?)
 - aiosmedical.notion.site: no readable text (JavaScript page?)
-- gojob.com: no readable text (JavaScript page?)
+- gojob.com: failed (redirects)
 - jetadmin.io: no readable text (JavaScript page?)
 - tagmango.com: no readable text (JavaScript page?)
 - zootools.co: no readable text (JavaScript page?)
@@ -525,6 +323,7 @@ Checked 2026-12-19 07:02 UTC: 1757 pages, 49 changed, 22 look like new postings.
 - bizmark.ai: failed (robots)
 - candoriq.com: no readable text (JavaScript page?)
 - capgemini.com: no readable text (JavaScript page?)
+- chess.com: failed (HTTP 403)
 - cobbery.com: failed (HTTP 404)
 - datanodelabs.com: failed (HTTP 404)
 - dreamcraft.com: no readable text (JavaScript page?)
@@ -548,6 +347,7 @@ Checked 2026-12-19 07:02 UTC: 1757 pages, 49 changed, 22 look like new postings.
 - algouniversity.com: no readable text (JavaScript page?)
 - alt-x.co: no readable text (JavaScript page?)
 - altair-health.com: no readable text (JavaScript page?)
+- alude.com.br: no readable text (JavaScript page?)
 - antgroup.com: no readable text (JavaScript page?)
 - aptdeco.com: no readable text (JavaScript page?)
 - archangelhealth.ai: no readable text (JavaScript page?)
@@ -618,7 +418,7 @@ Checked 2026-12-19 07:02 UTC: 1757 pages, 49 changed, 22 look like new postings.
 - dripcapital.com: no readable text (JavaScript page?)
 - durioo.com: no readable text (JavaScript page?)
 - dylibso.com: no readable text (JavaScript page?)
-- eatstreet.com: failed (HTTP 403)
+- eatstreet.com: no readable text (JavaScript page?)
 - myeazipay.com: no readable text (JavaScript page?)
 - eggnog.ai: no readable text (JavaScript page?)
 - elythea.org: no readable text (JavaScript page?)

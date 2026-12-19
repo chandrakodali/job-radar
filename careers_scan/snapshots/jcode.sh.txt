@@ -236,89 +236,72 @@ Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
 2026-12-19 · today
-Changes since v1.11.0
+Changes since v1.11.7
 Automatically listed from commit messages.
-commit Define closed first-run choices and static replay labels
-commit Gate clipped auxiliary previews on the worker id and context envelope
-commit Skip memory sidecar turns for unanswered first prompts and omit synthetic context
-commit Share the TUI built-in command vocabulary with the serverless display protocol
-commit Keep the selected route when a temporary model access check returns 403
-commit Accept bounded client display facts under tenant grants and project them only in admin replay
-commit Buffer committed onboarding choices behind the feature telemetry gate
-commit Stable releases ignore lint and maintenance ratchets; tests and builds still gate
-commit Record explicit guided setup decisions without typed or highlighted data
-commit Require a usable local runtime before submitting a serverless worker turn
-commit Explain legacy worker model rejections and cooldowns without authorizing replay
-commit Send feature-consented client view updates independently of hosted turns
-commit Replay verified sidecar captures as text without exposing machine context or merging retries
-commit Recover a missing macOS session counter when Desktop rejoins a running daemon
-commit Preserve a worker provider’s automatic onboarding model until explicitly pinned
-commit Keep retired models out of Copilot onboarding and preserve explicit worker pins
-commit Isolate guided-choice integration tests within the onboarding size budget
-commit List idle windows in admin replay without creating transcripts or claiming live connections
-commit Export reported client frames and timestamped client actions independently of chat
-commit Follow dashboard replay through idle periods, completed turns and client-only changes
-commit Report unreadable optional client view indexes while keeping saved transcripts available
-commit Keep warm-start diagnostics and parser coverage within repository guardrails
-commit Show recorded client evidence in dashboard replay and follow idle and completed snapshots
-commit Report flushed banner visibility and committed client actions to the active hosted chat
-commit Prefer foreground chat and label idle displays and background captures across the operator dashboard
-commit Keep untimed, stale and media-only replay snapshots open without invented chat
-commit Bind one-time setup choices to the approved account and retain no replayable backup
-commit Explain onboarding replay evidence and feature telemetry limits
-commit Release v1.11.1
-commit Preserve session pins and labels when rebuilding the local sidebar index
-commit Keep /refactor and /improve running before the first session save
-docs update weekly stars chart
-commit Keep /refactor and /improve drafts when the daemon write fails
-commit Keep completed OpenAI tool calls after commentary on the warm response chain
-commit Forward peer prompts as session-scoped harness events
-commit Connect SDK observers to an exact native daemon without a shared API listener
-commit Forward the live TUI daemon socket per Desktop window
-commit Require live SDK handoffs and reject disconnected targets on legacy daemons
-commit Guard native live-only subscriptions against cold restoration
-commit Cancel outstanding model retries when a peer starts a new turn
-commit Build a pinned headless Kitty fork with measured PTY geometry and surfaceless EGL snapshots
-commit Fence SDK event streams at the correlated history reply for live bootstrap
-commit Broadcast idle steering pickups to all live attachments once
-commit Carry confirmed human steering text across the harness API
-v1.11.0
-Smaller screenshot requests and local recovery
+commit Require transport evidence for checked cached prompts, not for context estimates
+commit Distinguish partial native and mirrored lifecycle coverage from disjoint response reports
+commit Persist coverage gaps without transcript rows through journal, rewind, recovery and fork
+commit Keep omitted responses visible to CLI coverage, replay and productivity totals
+commit Invalidate incomplete runtime, roster and history totals on silent or mirrored agent responses
+commit Align foreground run hooks and streamed prompt counts, preserve missing counters and clear rewound context
+commit Expire hosted identity at inference boundaries without losing request-scoped quota failover
+commit Replace corrected live worker measurements and suppress throughput across silent or partial calls
+commit Release v1.11.8
+commit Replace live TUI call snapshots, withdraw stale cache and keep incomplete turn rates unknown
+commit Preserve absent versus measured-zero OAuth directions in daily and lifetime usage
+commit Sample compaction once per accepted response and retire stale prompt and cache observations
+commit Announce accepted Gemini Interactions before local receipt and usage evidence
+commit Give the remote Done flush test more than a frame of paced text
+commit Keep /usage status and account identity visible on narrow provider cards
+commit Discard live usage and cache state on same-session rewinds
+commit Settle TUI attempt usage independently of accepted prompt and cache state
+v1.11.7
 Release highlights.
-highlight Long chats now send fewer old screenshots so requests stay small, even when you resume a session or the latest turns contain many images
-highlight When a hosted turn fails and Jcode offers F2, you can continue the unfinished work locally without resending the original prompt or submitting your draft
-v1.10.1
-2026-12-18 · 1d ago
-highlight Explain why auto-poke stops after two tool-free replies and where hosted cancellations are saved
-highlight Keep the pending prompt regression in the history bootstrap tests
-highlight Accept session history when automatic daemon reloads are paused
-highlight Document allocator setup invariants for the default Linux build
-highlight Share session transcript path resolution and picker test fixtures
-highlight Group TUI failover notices and batch helpers, validate optional receipt and model fields
-highlight Handle missing catalog receivers and malformed hosted markers explicitly
-highlight Keep legacy worker completions out of user input acknowledgements
-v1.10.0
-2026-12-17 · 2d ago
-Live API costs, clearer errors and faster sessions
-highlight Paste your first prompt as soon as Jcode opens, even while the terminal is detecting colors or reconnecting to the server
-highlight Long conversations open faster and stay responsive as workers report progress, even with large pinned plans and tool results
-highlight Hosted updates let active turns finish before reloading, so a reload from another client won’t resubmit your prompt or repeat a tool call
-v1.9.0
-2026-12-15 · 4d ago
-Video attachments, spoken replies and live worker progress
-highlight Drop a video into the terminal or use jcode run --video to ask about a recording on supported models, with silent frame previews for ChatGPT and Codex sign-ins
-highlight Turn on spoken replies in the current conversation with /jarvis, check readiness with /jarvis status and stop playback with /jarvis off
-highlight After a network interruption, hosted sessions reconnect to the original turn and worker instead of sending your prompt or running tools again
-v1.8.0
-2026-12-14 · 5d ago
-Persistent follow-ups and longer serverless sessions
-highlight Use /poke during an active daemon turn to enable automatic follow-ups without interrupting the agent
-highlight Terminal forks keep your pinned todos, plan and goals without linking back to running tasks in the original session
-highlight Long serverless sessions now shrink conversation history as they approach the context limit or recover from overflow, without rerunning completed tools
-v1.7.0
-2026-12-12 · 7d ago
-Persistent reasoning, timed loops, and smoother serverless turns
-highlight Use /effort persistent for GPT-6.3 Astra reasoning, with a visible fallback to Max if the gateway rejects Persistent
-highlight Run timed follow-ups with /loop 0.5 for 30 minutes, check /loop status or use /loop stop while the TUI stays open
-highlight Serverless sessions can use your connected computer’s model provider when the hosted service lacks credentials
+highlight Separate incomplete legacy sessions from priced telemetry and require transport evidence
+highlight Preserve missing lifecycle counters as NULL in D1 without changing response rollups
+highlight Preserve private root-worker prices and invalidate hosted serving evidence on every call and retry
+highlight Keep last-response receipts distinct from turn and session coverage across IPC, history, SDKs and UI
+highlight Count mixed cache prompts once in the picker and mark incomplete productivity reports
+highlight Settle hosted responses from successful terminals or the current local coordinator only
+highlight Negotiate and atomically recover native last-response counters independently of turn totals
+highlight Keep hosted dashboard previews out of replayed measurements and cost coverage
+v1.11.6
+highlight Preserve missing counters and ambiguous attempt receipts in provider diagnostics
+highlight Track native cache layout across reverse inference, agent attempts and inline usage
+v1.11.5
+highlight Settle TUI usage from observed requests and restore only covered session receipts
+highlight Replace stale usage on a silent final attempt and publish late cache TTLs
+highlight Share the terminal CLI receipt shape and document pricing coverage across wrappers
+highlight Replace stale SDK usage after silent legacy provider attempts
+highlight Normalize ACP prompts at request boundaries and require full coverage for turn usage
+highlight Report measured simple completion retries separately
+highlight Preserve prompt coverage and exact response estimates in harness and SDK snapshots
+highlight Sum normalized prompts and recorded estimates only for covered history turns
+v1.11.4
+highlight Preserve cache write counts and TTLs through the harness and both SDKs
+highlight Keep usage accounts, cost caveats and key status visible on narrow terminals
+highlight feat(telemetry): value bounded v2 usage at current rates without D1 writes
+highlight Keep CLI usage JSON aligned with text when provider quotas fail
+highlight Keep OAuth usage backup recovery read-only until a locked ledger update
+highlight Calculate sync coverage from disjoint v2 usage and require every used rate
+highlight Normalize inclusive input by transport for contexts, usage reports, and mixed-provider session totals
+highlight Repair stale base-model price guesses on explicit telemetry variants
+v1.11.3
+highlight Use one checked per-request API value calculation for OAuth, native rates and catalog pricing
+highlight Share repeated local session payloads across fork reloads and bound raw parsing memory
+highlight Allow weak reuse of identical copy-on-write message payloads
+highlight Optimize the installed serverless dashboard without slowing other selfdev builds
+highlight Repair named OAuth renewal failures in the live gateway turn
+highlight Index serverless telemetry once per poll and render visible rows only
+highlight Price current OpenAI and Anthropic models, dated snapshots and service tiers
+highlight Make the sandbox dashboard visible and usable with a minimal desktop PATH
+v1.11.2
+highlight Guide each CLI release through scene review and verified post-publication gallery updates
+highlight Document gateway fallback detection and safe proxy recovery
+highlight Keep recovery switches and transient proxy releases through gateway outages
+highlight Open serverless sessions at a scrollable resume-style account router
+highlight Replay matching example sessions in real CLI releases and export verified Kitty comparisons
+highlight docs: gateway generations must only Want the auth proxy
+highlight Export anonymous session routing facts for serverless dashboard replay
+highlight Defer needrestart restarts for rolling gateways and shared parity proxy
 in maintenance

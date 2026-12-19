@@ -1,8 +1,6 @@
-Careers
-We are hiring for three roles.
-Full time Engineer
-$100k–$150k
-Machine Learning Engineer
-$150k–$200k
-Product Engineer
-Write to contact@conifer.build with what you have built.
+Careers at Conifer
+We build the infrastructure developers use to run AI applications across model providers. Join us in San Francisco or work remotely.
+Open positions
+Software Engineer, AI Gateway San Francisco or remote · Full-time $100,000–$150,000
+Machine Learning Engineer San Francisco or remote · Full-time $150,000–$200,000
+Product Engineer San Francisco or remote · Full-time $100,000–$150,000

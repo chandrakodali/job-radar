@@ -19,64 +19,20 @@ Indonesia 17
 Luxembourg 3
 Mexico 8
 Offices
-All Offices 197
-Odoo IN Pvt Ltd 15
-Odoo KE LTD 13
-Odoo Middle East DWC-LLC 11
-ODOO ITALIA 6
-Odoo AU Pty Ltd (Varsity Lakes) 4
-Odoo Farm 2 6
-Odoo ERP SP SL 2
-Odoo (Philippines) 1
-Odoo HK Limited 1
-Louvain La Neuve 27
-Odoo DE GmbH 10
-Odoo Antwerp 13
-Odoo - Lyon Part Dieu 5
-Odoo BR LTDA 5
-Odoo ERP SP SL - Valencia 6
+All Offices 18
 Odoo Inc. 16
-PT Odoo Software Indonesia 17
-Odoo LU S.A. 3
-Odoo BR LTDA 3
-Odoo South DWC LLC 1
-Odoo Technologies S.A. de C.V. 3
-Odoo ERP SP SL - Valencia 3
-Odoo Farm 3 1
-Odoo 2
-Odoo HK Limited 10
-Odoo Technologies 5
 Odoo Inc. (Buffalo, NY) 2
-Odoo PH 1
-Odoo 1
-Odoo PH Events 1
 Departments
-All Departments 197
-Business Support 8
-Direct Sales 27
-Indirect Sales 14
-Marketing 11
-Business Services 27
-Partnership Recruitment 11
-Research & Development 11
-Direct Outbound Sales 3
-Direct Customer Success 8
-Finance 6
-Product Owners 1
-Direct Customer Care 5
-Sales 19
-Office Manager 1
-Direct MMC 5
-Indirect Customer Success 6
-Internship 6
-Events 2
-Content & Learning 2
-Human Resources 1
-Administration 1
-Education 1
-Development Services 1
-Outbound Sales (Partnership) 1
-Others
+All Departments 18
+Research & Development 1
+Direct Sales 4
+Finance 1
+Partnership Recruitment 4
+Direct Customer Success 3
+Business Support 2
+Indirect Sales 1
+Marketing 1
+Business Services 1
 Job position
 Filters
 All Countries
@@ -98,85 +54,52 @@ Indonesia
 Luxembourg
 Mexico
 All Offices
-Odoo IN Pvt Ltd
-Odoo KE LTD
-Odoo Middle East DWC-LLC
-ODOO ITALIA
-Odoo AU Pty Ltd (Varsity Lakes)
-Odoo Farm 2
-Odoo ERP SP SL
-Odoo (Philippines)
-Odoo HK Limited
-Louvain La Neuve
-Odoo DE GmbH
-Odoo Antwerp
-Odoo - Lyon Part Dieu
-Odoo BR LTDA
-Odoo ERP SP SL - Valencia
 Odoo Inc.
-PT Odoo Software Indonesia
-Odoo LU S.A.
-Odoo South DWC LLC
-Odoo Technologies S.A. de C.V.
-Odoo Farm 3
-Odoo
-Odoo Technologies
 Odoo Inc. (Buffalo, NY)
-Odoo PH
-Odoo PH Events
 All Departments
-Business Support
+Research & Development
 Direct Sales
+Finance
+Partnership Recruitment
+Direct Customer Success
+Business Support
 Indirect Sales
 Marketing
 Business Services
-Partnership Recruitment
-Research & Development
-Direct Outbound Sales
-Direct Customer Success
-Finance
-Product Owners
-Direct Customer Care
-Sales
-Office Manager
-Direct MMC
-Indirect Customer Success
-Internship
-Events
-Content & Learning
-Human Resources
-Administration
-Education
-Development Services
-Outbound Sales (Partnership)
-Business Support Analyst
+Junior R&D Software Engineer
 open positions
-401 & 402, 4th Floor, IT Tower 3, InfoCity, Gandhinagar 382007, Gujarat GJ, India
-Services / Business Support
-Business Support Analyst Intern (₹20,000.00/month stipend)
-Sales: Business Advisor
+8000 Marina Blvd #300, Brisbane, CA 94005, United States
+As an employee of our company, you will collaborate with each department
+to create and deploy disruptive products. Come work at a growing company
+that offers great benefits with opportunities to moving forward and learn
+alongside accomplished leaders. We're seeking an experienced and outstanding
+member of staff.
+This position is both creative and rigorous by nature you need to think
+outside the box. We expect the candidate to be proactive and have a "get it done"
+spirit. To be successful, you will have solid solving problem skills.
+Account Executive, French
 Sales / Direct Sales
-Sales Executive
-Standard Chartered Head Office, 3rd Floor, Chiromo, 48 Westlands Road, 00100 Nairobi, Kenya
-Permanent
-Work on the full sales cycle including a large part of analysis. Use your business knowledge to deal with SME's from different industries located abroad.
-Business Development Executive
-Employee
-Partner Manager - Africa (French Speaker)
-Sales / Indirect Sales
-Manage official partners by providing them the help and necessary skills in order to help them improve their business
-Event Telecaller
-Event Organizer
-open position
-Summer Internship - Field Sales
-Business Analyst - (French Speaker)
-Services / Business Services
-Analysez l'activité des clients et implémentez les applications Odoo.
-Partner Recruiter (French Speaker)
+Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations. Apply now!
+Account Executive
+Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
+GTM Account Executive, North America
+Senior Accountant
+Administration / Finance
+Partner Account Executive, French
 Sales / Partnership Recruitment
-Vos principales activités consisteront à recruter nos partenaires, à les intégrer et à les aider à remporter leurs premiers projets et clients grâce à votre excellente connaissance d'Odoo, tant sur le plan fonctionnel que commercial
-Partner Recruiter - Africa
-Your main activities will consist of recruiting our Partners, onboarding them, and make them win their first projects and clients thanks to your excellent Odoo knowledge, both in functional and sales terms.
+Develop, grow, and maintain our network of implementation partners in North America!
+Partner Account Executive, Dutch
+Customer Care Associate (Indirect)
+Sales / Direct Customer Success
+Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
+Customer Care Associate, French (Direct)
+Customer Care Associate (Direct)
+Technical Support Specialist
+Services / Business Support
+Join our Technical Support Team! Empower customers to use all the features and functions of Odoo, become an apps expert (no programming skills needed), create solutions, and gather valuable feedback.
+Channel Account Manager
+Sales / Indirect Sales
+Collaborate with Odoo partners to sell and implement our software, pursue leads, and close deals. You'll become a multi-industry business management expert!
 Job Events
 Discover and discuss the open positions at Odoo.
 Next events
@@ -188,10 +111,10 @@ Follow us
 #Odoo
 Any questions?
 Feel free to contact
-Jigisha Bankimchandra Trivedi (jira)
+Hunter Stoehr (hst)
 our Talent acquisition officer.
-jira@odoo.com
-63578 90539
+hst@odoo.com
+16502657645
 Odoo culture
 Founder's story
 Survival Guide

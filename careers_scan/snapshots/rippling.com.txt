@@ -13,7 +13,7 @@ $1.4 B+
 Raised to date
 3 ×
 YOY revenue growth
-35 B
+$35 B
 Payroll processed
 30 k
 Employee devices managed
@@ -56,7 +56,7 @@ After serving as Coinbase CPO, Jeremy Henrickson joins Rippling to lead product 
 Platform is launched
 Rippling launches Platform, an overhaul that gives employees a host of new capabilities and changes how we build products.
 Payroll processes $10B
-…in 2021 alone. Millions of employees receive Rippling's signature pay stubs. Our infrastructure doesn't break a sweat.
+…in 2021 alone. Millions of employees receive Rippling's signature paystubs. Our infrastructure doesn't break a sweat.
 CTO rounds out engineering
 Former founder and Amazon boss Gautam decides Rippling is headed places. He joins to help scale the engineering org.
 2022
@@ -68,7 +68,7 @@ Rippling goes global
 We launch Global Payroll , EOR , and globalized versions of nearly everything in Rippling’s product suite. Hello, World!
 2023
 Let's hear it for Talent
-Launching Headcount Planning, Remuneration Bands, Recruiting, and Performance Management, Rippling rounds out its talent products.
+Launching Headcount Planning, Compensation Bands, Recruiting, and Performance Management, Rippling rounds out its talent products.
 Rippling raises $500M
 Rippling weathers Silicon Valley Bank's collapse, raising $500M in a few short days to ensure companies will make payroll no matter what.
 2026
@@ -83,7 +83,7 @@ John Luttig
 @absoluttig
 “ One of my favorite things about Rippling is the people. I love working every day with some of the most talented, intelligent, hard-running, and personable people in the game. ”
 Shaunna Lansberry
-Customer success at Rippling
+Customer Success at Rippling
 “ Rippling provides me the opportunity to work at the intersection of HR & Technology, and the best part is that I get to do this with a group of really talented and driven individuals. That's what drives me at work everyday! ”
 Kriti Jain
 HR Business Partner at Rippling
@@ -95,7 +95,7 @@ Everett Randle
 @EverettRandle
 “ I think of my job as making the lives of our customers & internal team easier. I get super pumped up whenever I see a success story. ”
 Abhay Mangal
-Engineering managers at Rippling
+Engineering Manager at Rippling
 “ For years I wondered which company in the enterprise space would have the vision to challenge Microsoft, whose holistic view was always more appealing than even the best siloed SaaS apps. Rippling paints a vision of a single source-of-truth for everything employee-related in a company—and a future where Rippling is employers’ one-stop shop, impressive in breadth and depth. ”
 Ben Thompson
 @benthompson
