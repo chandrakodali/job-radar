@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Sat Dec 19, 2:31 PM CST from 16,194 company job boards and other sources.
+**67 jobs**, newest first. Updated Sat Dec 19, 3:02 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 5,212 matching jobs that job sites and feeds listed this week, 3,067 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
 
@@ -100,12 +102,13 @@ Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 9:21 AM | [Software Engineer III (Java/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 9:16 AM | [Full Stack Software Engineer III - React/Typescript/Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (80)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:14 PM | [Senior Backend Engineer, Real-time Data](https://jobs.ashbyhq.com/Clera/1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89) | Clera | remote | 25 | rules: 8+ yrs exp; senior title; location unclear; requires Java; ask… |
 | 12:49 AM | [Software Engineer III, OneSAF](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201484318719_2&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 45 | rules: 3+ yrs exp; senior title; requires Java; needs: U.S. citizensh… |
 | 8:03 PM (seen) | [Software Developer Backend Focus](https://careers.bitwise.tech/careers/101033-General/jobs/16882892-Software-Developer-Backend-Focus/) | Bitwise |  | 10 | rules: 7+ yrs exp; location unclear; requires Java; needs: SCI cleara… |
 | 3:52 PM | [Software Developer II - Application and Integration](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24939) | Montenson | Minneapolis, MN, United States (hybrid) | 25 | rules: 8+ yrs exp; no future H-1B sponsorship; requires Java; asks fo… |
