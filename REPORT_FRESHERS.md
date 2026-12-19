@@ -1,12 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**343 jobs**, newest first. Updated Sat Dec 19, 3:30 AM CST from 16,194 company job boards and other sources.
+**345 jobs**, newest first. Updated Sat Dec 19, 4:01 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 266 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6)
+Coverage check: of 2,830 matching jobs that job sites and feeds listed this week, 1,359 (48%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6)
+
+## Saturday, Dec 19 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
+| 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Friday, Dec 18 (58)
 
@@ -386,7 +395,7 @@ Jump to: [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) 
 | date only | [Job Title: Engineer I, Firmware Engineering](https://seagatecareers.com/job/Shugart-Engineer-I%2C-Firmware-Engineering/1426244600/) | Seagate Technology |  | 55 | entry-level title; location unclear |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1517)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1518)
 
 <details><summary>Show</summary>
 
@@ -400,6 +409,7 @@ Jump to: [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) 
 | date only | [Software Development Engineer, AmazonAPI Infrastructure](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, AmazonAPI](https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Leo Software and Networking Lab](https://www.amazon.jobs/en/jobs/10629040/software-development-engineer-leo-software-and-networking-lab) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
+| 3:50 AM | [Technical Support Specialist](https://job-boards.greenhouse.io/duettoresearch/jobs/8500219) | Duetto Research | United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 12:01 AM | [Backend Engineer, Forward Deployed (Mid-level +)](https://jobs.ashbyhq.com/ellipsis-health/ca253e74-ffa4-4aef-a969-6e57de577cc4) | Ellipsis Health | San Francisco - Hybrid (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Information Technology - Azure Administrator 130-2069](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6783) | Ccok | Tulsa, OK, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:24 PM | [System Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746357) | Evans Inc. | Washington, DC, United States +1 more | 75 | rules: 2+ yrs exp; needs: security clearance |
@@ -791,6 +801,5 @@ Jump to: [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) 
 | date only | [Software Engineer -- Splunk Platform Authorization](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034064EXTERNALENGLOBAL) | Cisco | Boulder, Colorado, United States of Ame… | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Leader, Solutions Engineer-Partner Enablement-Central/Eastern U.S.](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032886EXTERNALENGLOBAL) | Cisco | Dallas, Texas, United States of America | 38 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | date only | [Security Solutions Engineer, U.S. Public Sector – SLED (NC, SC, GA)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033421EXTERNALENGLOBAL) | Cisco | Durham, North Carolina, United States o… | 38 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [IT Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030909EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 38 | rules: 10+ yrs exp; asks for 10+ years of experience |
 
 </details>
