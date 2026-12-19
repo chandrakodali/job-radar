@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**345 jobs**, newest first. Updated Fri Dec 18, 11:31 PM CST from 16,194 company job boards and other sources.
+**345 jobs**, newest first. Updated Fri Dec 18, 11:46 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,810 matching jobs that job sites and feeds listed this week, 1,355 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (8)](#saturday-dec-12-8)
 
@@ -388,7 +390,7 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1518)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1519)
 
 <details><summary>Show</summary>
 
@@ -402,6 +404,7 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | date only | [Software Development Engineer, AmazonAPI Infrastructure](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, AmazonAPI](https://www.amazon.jobs/en/jobs/10633914/software-development-engineer-amazonapi) | Amazon.com Services LLC | Seattle, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Leo Software and Networking Lab](https://www.amazon.jobs/en/jobs/10629040/software-development-engineer-leo-software-and-networking-lab) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
+| 12:01 AM | [Backend Engineer, Forward Deployed (Mid-level +)](https://jobs.ashbyhq.com/ellipsis-health/ca253e74-ffa4-4aef-a969-6e57de577cc4) | Ellipsis Health | San Francisco - Hybrid (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:24 PM | [System Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746357) | Evans Inc. | Washington, DC, United States +1 more | 75 | rules: 2+ yrs exp; needs: security clearance |
 | 11:02 PM | [Implementation Analyst](https://jobs.ashbyhq.com/meridianlink/dc3d547f-dfb9-4822-ac48-1c90dfafca73) | Meridian Link | US Remote (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:04 PM | [Business Systems & Technology Optimization Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a63a361-7dad-4122-98c5-c5e948f6d913&ccId=9200116054819_2&jobId=9201325009234_90&lang=en_US) | 4A63A361 7Dad 4122 98C5 C5E94… | Schenectady, NY | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -793,6 +796,5 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | date only | [Security Solutions Engineer, U.S. Public Sector – SLED (NC, SC, GA)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033421EXTERNALENGLOBAL) | Cisco | Durham, North Carolina, United States o… | 38 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [IT Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030909EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 38 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | date only | [Security Engineering Tech Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034455EXTERNALENGLOBAL) | Cisco | Boxborough, Massachusetts, United State… | 38 | rules: 12+ yrs exp; asks for 12+ years of experience |
-| date only | [Technical Leader Consulting Engineering](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030881EXTERNALENGLOBAL) | Cisco | Chicago, Illinois, United States of Ame… | 38 | rules: 8+ yrs exp; asks for 8+ years of experience |
 
 </details>
