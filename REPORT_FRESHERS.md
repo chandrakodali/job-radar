@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**346 jobs**, newest first. Updated Fri Dec 18, 9:32 PM CST from 16,194 company job boards and other sources.
+**346 jobs**, newest first. Updated Fri Dec 18, 10:03 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,810 matching jobs that job sites and feeds listed this week, 1,355 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (8)](#saturday-dec-12-8) · [Fri 11 (1)](#friday-dec-11-1)
 
@@ -394,7 +396,7 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 |---|---|---|---|---:|---|
 | 10:25 PM | [IT Support Desk Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730018) | HEARTLAND BUSINESS SYSTEMS LLC | Brookfield, WI, United States (remote) | 77 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1516)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1515)
 
 <details><summary>Show</summary>
 
@@ -409,6 +411,7 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | 11:24 PM | [System Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746357) | Evans Inc. | Washington, DC, United States +1 more | 75 | rules: 2+ yrs exp; needs: security clearance |
 | 10:04 PM | [Business Systems & Technology Optimization Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a63a361-7dad-4122-98c5-c5e948f6d913&ccId=9200116054819_2&jobId=9201325009234_90&lang=en_US) | 4A63A361 7Dad 4122 98C5 C5E94… | Schenectady, NY | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:49 PM | [Graduate Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3861805) | WESTWOOD PROFESSIONAL SERVICE… | Minnetonka, MN, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 9:28 PM | [IT Support Specialist](https://job-boards.greenhouse.io/chaosindustries/jobs/5331894007) | CHAOS Industries | Washington, District of Columbia, Unite… | 60 | rules: 4+ yrs exp; needs: ITAR |
 | 9:09 PM | [AI Services Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c4000cb1-a39c-438d-94c7-ba150b897644&ccId=19000101_000001&jobId=9201648734009_2&lang=en_US) | C4000Cb1 A39C 438D 94C7 Ba150… | US; Cary, NC | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:06 PM | [Enterprise Automation Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4487947) | WESTWOOD PROFESSIONAL SERVICE… | Minnetonka, MN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:55 PM | [Data Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4612233) | Somerville-Cambridge Elder Se… | Somerville, MA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -424,7 +427,6 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | 6:44 PM | [Treasury Services Implementation Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1da3e70c-e60a-466c-a367-419990b1b80f&ccId=19000101_000001&jobId=9205259408198_36&lang=en_US) | 1Da3E70C E60A 466C A367 41999… | Oklahoma City, OK | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:17 PM | [Software Engineer, Infrastructure, Public Sector](https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a) | Serval | San Francisco (onsite) | 65 | rules: 4+ yrs exp; needs: TS/SCI clearance |
 | 6:17 PM | [Software Engineer, Backend, Public Sector](https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f) | Serval | San Francisco (onsite) | 65 | rules: 4+ yrs exp; needs: TS/SCI clearance |
-| 5:57 PM | [IT Support Specialist](https://job-boards.greenhouse.io/chaosindustries/jobs/5328933007) | CHAOS Industries | El Segundo, California, United States | 60 | rules: 4+ yrs exp; needs: ITAR |
 | 5:55 PM | [Technical Support Engineer - EV Charging](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9205277380610_9&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:53 PM | [Embedded Software Engineer – Launch Systems](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009) | Voyager Technologies | Mojave, CA; Long Beach, CA; El Segundo,… (remote) | 72 | rules: 2+ yrs exp; needs: Security Clearance |
 | 5:52 PM | [Customer Solutions Associate - ECP](https://ericsson.eightfold.ai/careers/job/563121777709479) | Ericsson | Morristown, NJ, US (onsite) | 55 | rules: entry-level title; 6+ yrs exp; no future H-1B sponsorship; ask… |
@@ -514,10 +516,10 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | 11:14 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d9b2454b-33aa-41de-b184-3f1948a3d4c6) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:03 AM | [Customer Solutions Specialist](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75293) | Hdox Fa Us6 Oraclecloud Com | Tampa, FL, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:03 AM | [Data Scientist](https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031577EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032671EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Software Engineering Technical Leader - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031816EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [IT Field Technician - On Call - Callahan & Nassau County, FL](https://apply.workable.com/geeks-on-site/j/930049CDCD/) | Geeks On Site | Callahan, Florida, United States +58 mo… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031577EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer - Apache Flink Engineer, Amazon Managed…](https://www.amazon.jobs/en/jobs/10633727/software-development-engineer-apache-flink-engineer-amazon-managed-service-for-apache-flink) | Amazon.com Services LLC | Seattle, Washington, USA +2 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10633558/data-center-technician) | Amazon Data Services, Inc. | Louisa, Virginia, USA +2 more | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | date only | [Systems Engineer](https://apply.workable.com/thrive-7/j/44B4938698/) | Thrive 7 | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
