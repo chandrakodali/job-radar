@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2064 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2065 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,7 +8,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1097 jobs (53%) | 790 (38%) |
+| Embedded software | 1098 jobs (53%) | 791 (38%) |
 | C++ | 935 jobs (45%) | 623 (30%) |
 | Python | 808 jobs (39%) | 496 (24%) |
 | C | 687 jobs (33%) | 457 (22%) |
