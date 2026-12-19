@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**345 jobs**, newest first. Updated Sat Dec 19, 9:30 AM CST from 16,194 company job boards and other sources.
+**344 jobs**, newest first. Updated Sat Dec 19, 10:01 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 266 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (6)](#saturday-dec-12-6)
+Coverage check: of 2,840 matching jobs that job sites and feeds listed this week, 1,361 (47%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (5)](#saturday-dec-12-5)
 
 ## Saturday, Dec 19 (2)
 
@@ -382,7 +384,7 @@ Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 11:06 AM | [Automation Engineer, Dealership Integrations](https://jobs.ashbyhq.com/Clera/648755cc-7d70-4e74-ab3d-643adb0c2aa8) | Clera | San Francisco (onsite) | 80 | entry level (from the text); repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Friendly Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831201) | Macy's | Greensboro, NC, United States | 75 | entry-level title; repost |
 
-## Saturday, Dec 12 (6)
+## Saturday, Dec 12 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -391,7 +393,6 @@ Jump to: [Sat 19 (2)](#saturday-dec-19-2) · [Fri 18 (58)](#friday-dec-18-58) ·
 | date only | [Junior Geographic Information Systems (GIS) Technician - Fiber Access…](https://careers.capgemini.com/job/Lisboa-Junior-Geographic-Information-Systems-%28GIS%29-Technician-Fiber-Access-Network/1463556233/) | Capgemini |  | 58 | entry-level title; location unclear |
 | date only | [Job Title: Test Infrastructure Software Engineer (Early Career)](https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-%28Early-Career%29-CO-80501/1459917900/) | Seagate Technology | CO 80501, United States | 63 | entry-level title |
 | date only | [Job Title: Engineer I, Firmware Engineering](https://seagatecareers.com/job/Shugart-Engineer-I%2C-Firmware-Engineering/1426244600/) | Seagate Technology |  | 55 | entry-level title; location unclear |
-| 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1518)
 
