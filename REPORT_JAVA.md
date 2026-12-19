@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Fri Dec 18, 8:32 PM CST from 16,194 company job boards and other sources.
+**68 jobs**, newest first. Updated Fri Dec 18, 9:04 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-85 repeat listings (same company and title in another place or on another source) are merged into one row.
+89 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,879 matching jobs that job sites and feeds listed this week, 2,897 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (17)](#friday-dec-18-17) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (2)](#saturday-dec-12-2)
 
@@ -106,7 +108,7 @@ Jump to: [Fri 18 (17)](#friday-dec-18-17) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 9:43 AM | [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8476924) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; E-Verify; requires Java |
 | 12:03 AM | [Senior Application Engineering, Supply Chain Management Autonomous Su…](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166782079-senior-application-engineering-supply-chain-management-autonomous-suite-palo-alto) | SAPITBusinessSysteme | Palo Alto, CA, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (77)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
 
 <details><summary>Show</summary>
 
@@ -126,6 +128,7 @@ Jump to: [Fri 18 (17)](#friday-dec-18-17) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 8:17 AM | [Senior Software Engineer](https://job-boards.greenhouse.io/clear/jobs/8486478) | CLEAR | New York, NY, United States | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 11:00 PM | [Oracle ADF Java Developer (Supporting JPL)](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33030) | Asrcfh | Pasadena, CA, US | 60 | rules: 4+ yrs exp; needs: Must be a US citizen |
 | 9:59 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&ccId=19000101_000001&jobId=9201883565905_200&lang=en_US) | 3E0B4A5D 028D 41C6 Be9E A5B22… | Westborough, MA | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
+| 4:50 PM | [Senior Platform Engineer (Crossplane)](https://virtasant.teamtailor.com/jobs/8907455-senior-platform-engineer-crossplane) | Virtasant | Austin, United States; Austin, United S… | 23 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 4:32 PM | [Application Developer (Java, C, SQL)](https://jobs.lever.co/jobgether/219cfa2f-204e-4ae8-bb0e-ca875bd7e36d) | Jobgether | US (remote) | 35 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:38 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/natera/jobs/6261266004) | Natera | US Remote (remote) | 20 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 12:25 PM | [Software Engineer](https://ford.eightfold.ai/careers/job/563568454416480) | Ford | Dearborn, MI, US (onsite) | 28 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
