@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**347 jobs**, newest first. Updated Fri Dec 18, 5:32 PM CST from 16,149 company job boards and other sources.
+**347 jobs**, newest first. Updated Fri Dec 18, 6:02 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,193 matching jobs that job sites and feeds listed this week, 1,465 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (56)](#friday-dec-18-56) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (7)](#saturday-dec-12-7) · [Fri 11 (4)](#friday-dec-11-4)
 
@@ -397,7 +395,7 @@ Jump to: [Fri 18 (56)](#friday-dec-18-56) · [Thu 17 (80)](#thursday-dec-17-80) 
 | 7:39 PM | [System Controls Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729200) | Enchanted Rock Management LLC | Cypress, TX, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 | 6:56 PM (seen) | [Associate Application Consultant - AWS Cloud 2027](https://careers.ibm.com/careers/JobDetail?jobId=128633) | IBM | Dallas, United States | 60 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1508)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1504)
 
 <details><summary>Show</summary>
 
