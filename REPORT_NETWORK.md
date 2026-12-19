@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Fri Dec 18, 9:01 PM CST from 16,194 company job boards and other sources.
+**52 jobs**, newest first. Updated Fri Dec 18, 9:31 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-12 repeat listings (same company and title in another place or on another source) are merged into one row.
+17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (7)](#friday-dec-18-7) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1)
+Coverage check: of 913 matching jobs that job sites and feeds listed this week, 509 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 18 (7)
+Jump to: [Fri 18 (8)](#friday-dec-18-8) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (10)](#wednesday-dec-16-10) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (10)](#monday-dec-14-10) · [Sun 13 (1)](#sunday-dec-13-1) · [Sat 12 (1)](#saturday-dec-12-1)
+
+## Friday, Dec 18 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:10 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/354788) | Eeho Fa Us2 Oraclecloud Com | United States; Austin, TX, United State… | 50 | senior title, years not stated |
 | 3:17 PM | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099-copy-of-copy-of-network-engineer) | Jobs for Humanity | Miami, FL, United States (remote) | 62 |  |
 | 3:16 PM | [Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965029-copy-of-network-engineer) | Jobs for Humanity | Los Angeles, CA, United States (remote) | 62 |  |
 | 2:44 PM | [Senior .NET Engineer](https://jobs.ashbyhq.com/leantechniques/03f7276c-7814-40a5-bb0a-78b8b518c248) | Lean TECHniques | Remote (remote) | 52 | senior title, years not stated |
