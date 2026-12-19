@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Sat Dec 19, 9:33 AM CST from 16,149 company job boards and other sources.
+**67 jobs**, newest first. Updated Sat Dec 19, 10:02 AM CST from 16,194 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 5,109 matching jobs that job sites and feeds listed this week, 3,020 (59%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14) · [Sat 12 (1)](#saturday-dec-12-1)
+Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
 
 ## Friday, Dec 18 (18)
 
@@ -101,12 +99,6 @@ Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | date only | [Java Full Stack Developer - Dallas, TX](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27592) | Photon | United States | 65 |  |
 | 9:21 AM | [Software Engineer III (Java/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 9:16 AM | [Full Stack Software Engineer III - React/Typescript/Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
-
-## Saturday, Dec 12 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 9:43 AM | [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8476924) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; E-Verify; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (80)
 
