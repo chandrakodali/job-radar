@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sat Dec 19, 12:01 PM CST from 16,149 company job boards and other sources.
+**341 jobs**, newest first. Updated Sat Dec 19, 12:30 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,850 matching jobs that job sites and feeds listed this week, 1,363 (47%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (11)](#sunday-dec-13-11) · [Sat 12 (2)](#saturday-dec-12-2)
 
@@ -391,7 +389,7 @@ Jump to: [Sat 19 (3)](#saturday-dec-19-3) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Mayfair](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831143) | Macy's | Wauwatosa, WI, United States | 75 | entry-level title; repost |
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Quaker Bridge M…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831137) | Macy's | Lawrenceville, NJ, United States | 75 | entry-level title; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1512)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1511)
 
 <details><summary>Show</summary>
 
