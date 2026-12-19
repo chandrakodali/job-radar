@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Fri Dec 18, 6:04 PM CST from 16,194 company job boards and other sources.
+**51 jobs**, newest first. Updated Fri Dec 18, 6:05 PM CST from 16,149 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 63 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 4,827 matching jobs that job sites and feeds listed this week, 2,874 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13) · [Tue 15 (17)](#tuesday-dec-15-17) · [Mon 14 (15)](#monday-dec-14-15) · [Sat 12 (2)](#saturday-dec-12-2)
 
@@ -84,13 +86,14 @@ Jump to: [Thu 17 (4)](#thursday-dec-17-4) · [Wed 16 (13)](#wednesday-dec-16-13)
 | 9:43 AM | [Software Engineer (L2)](https://job-boards.greenhouse.io/twilio/jobs/8476924) | Twilio | Remote - US (remote) | 47 | 4+ yrs exp; E-Verify; requires Java |
 | 12:03 AM | [Senior Application Engineering, Supply Chain Management Autonomous Su…](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166782079-senior-application-engineering-supply-chain-management-autonomous-suite-palo-alto) | SAPITBusinessSysteme | Palo Alto, CA, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (57)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (58)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:50 PM | [Applications Software Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201084643707_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 30 | rules: 15+ yrs exp; requires Java; needs: Top Secret Clearance |
+| 11:00 PM | [Oracle ADF Java Developer (Supporting JPL)](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33030) | Asrcfh | Pasadena, CA, US | 60 | rules: 4+ yrs exp; needs: Must be a US citizen |
 | 9:59 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&ccId=19000101_000001&jobId=9201883565905_200&lang=en_US) | 3E0B4A5D 028D 41C6 Be9E A5B22… | Westborough, MA | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | date only | [Software Dev Engineer III, Amazon Interactive Video Service (IVS)](https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs) | Amazon Data Services, Inc. | San Francisco, California, USA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:48 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000167706413-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
