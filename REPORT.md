@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**150 jobs**, newest first. Updated Fri Dec 18, 7:01 PM CST from 16,194 company job boards and other sources.
+**149 jobs**, newest first. Updated Fri Dec 18, 7:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 90 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3) · [Fri 11 (1)](#friday-dec-11-1)
+Coverage check: of 2,405 matching jobs that job sites and feeds listed this week, 1,588 (66%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (44)](#tuesday-dec-15-44) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (3)](#saturday-dec-12-3)
 
 ## Friday, Dec 18 (1)
 
@@ -191,12 +193,6 @@ Jump to: [Fri 18 (1)](#friday-dec-18-1) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | date only | [IT Systems Administrator](https://apply.workable.com/cloudshare/j/3849B1D994/) | Cloudshare | Denver, Colorado, United States | 45 | 3+ yrs exp |
 | date only | [Workstation Deployment Engineer (Wixom, Michigan)](https://apply.workable.com/thrive-7/j/5000B67696/) | Thrive 7 | Wixom, Michigan, United States | 60 | 1+ yrs exp |
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
-
-## Friday, Dec 11 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 7:07 PM (seen) | [Backend Engineer 2 - Kubernetes Development Platform](https://jobs.jobvite.com/nutanix/job/o876AfwF) | Nutanix |  | 50 | 2+ yrs exp; location unclear; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (252)
 
