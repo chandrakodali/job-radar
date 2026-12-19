@@ -13038,7 +13038,7 @@
   "workday:nvidia|wd5|nvidiaexternalcareersite": 20,
   "workday:nxp||careers": 173,
   "workday:oshkoshcorporation|wd5|oshkosh": 100,
-  "workday:phinia|wd5|phinia_careers": 19,
+  "workday:phinia|wd5|phinia_careers": 20,
   "workday:polaris|wd5|polarisjobs": 80,
   "workday:recar|wd108|slatecareers": 112,
   "workday:rockwellautomation|wd1|external_rockwell_automation": 20,
@@ -17579,7 +17579,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3011,
+ "found_cursor": 50,
  "last_digest": "2026-12-18",
  "missed_companies": {},
  "missing_once": {
@@ -25273,7 +25273,7 @@
   "workday:nxp||careers": "2026-12-19T04:35+00:00",
   "workday:oshkoshcorporation|wd5|Oshkosh": "2026-12-18T21:34+00:00",
   "workday:ourhrconnect|wd501|SCBlues": "2026-11-20T18:01+00:00",
-  "workday:phinia|wd5|PHINIA_Careers": "2026-12-12T12:14+00:00",
+  "workday:phinia|wd5|PHINIA_Careers": "2026-12-19T09:06+00:00",
   "workday:polaris|wd5|PolarisJobs": "2026-12-19T05:54+00:00",
   "workday:polestar|wd3|Careers": "2026-12-15T12:36+00:00",
   "workday:recar|wd108|SLATEcareers": "2026-12-18T04:06+00:00",
@@ -88243,7 +88243,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 41,
+ "term_cursor": 3,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
