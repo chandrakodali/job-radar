@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **16,230 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **16,286 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Fri Dec 18, 11:02 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Sat Dec 19, 05:34 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (4)
 
@@ -13,9 +13,9 @@ Last new match: **Fri Dec 18, 11:02 PM EST**. Score is 0–100 and uses no AI: t
 | 64 | [Senior Staff Vehicle Hardware Verification and Validation Engineer Le…](https://jobs.ashbyhq.com/aurora-operations-inc/17f36259-f6bc-4b11-9955-88f966ae4faf) | Aurora Innovation | Mountain View, CA (hybrid) | Dec 18 | Functional safety, Steer-by-wire, Requirements engineering, Polarion/Jama/codebeamer, C++… | HIL testing, Test automation scripting | 7+ yrs; stretch: senior-level title |
 | 64 | [Sr. Diagnostic Validation Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5331699007) | ALTEN Technology USA | Foster City, California | Dec 18 | IBM DOORS/DNG, ECU software, Requirements engineering, Requirements-based testing, ISO 26… | HIL testing, dSPACE, UDS/diagnostics, Vector CANoe/CANalyze… | 8+ yrs |
 
-## Found in the last 60 days, posted earlier (2177)
+## Found in the last 60 days, posted earlier (2178)
 
-Showing the 400 best of 2177; the rest are in the full history file.
+Showing the 400 best of 2178; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Showing the 400 best of 2177; the rest are in the full history file.
 | 86 | [Software Integration & Validation Engineer](https://jobs.paccar.com/job/Bellevue-Software-Integration-&-Validation-Engineer-WA-98004/1467965133/) | PACCAR | Bellevue, WA, United States | Dec 17 | ISO 26262, Functional safety, Embedded software, ASPICE, SWC/RTE design, Requirements eng… | Cybersecurity (ISO 21434) | 3+ yrs |
 | 85 | [Embedded Application Software Engineer](https://expleo-jobs-gb-en.icims.com/jobs/55106/embedded-application-software-engineer/job) | Expleo | Preston, LNH, United Kingdom | Aug 06 | Simulink, Model-based design, AUTOSAR Classic, ISO 26262, MIL testing, SIL testing, ASPIC… | HIL testing, Automotive Ethernet/SOME-IP, Calibration (XCP/… | open 135 days |
 | 85 | [Senior Embedded Software Engineer - ADAS / AD](https://lucidmotors.com/careers/search/5254646007?gh_jid=5254646007) | Lucid Motors | Southfield, MI | Oct 05 | AUTOSAR Classic, DaVinci Developer/Configurator, ADAS, C, Embedded software, SWC/RTE desi… | BSW/MCAL configuration, Automotive Ethernet/SOME-IP, UDS/di… | 5+ yrs; open 75 days |
-| 85 | [GNC Model-Based Design Engineer (Contract)](https://jobs.lever.co/pivotal/412666fe-0ec9-414d-abf1-824af3b9418a) | Pivotal Software | California - Remote (onsite) | Oct 06 | Model-based design, Simulink, Stateflow, Embedded Coder, Auto code generation, MIL testin… | Aerospace/industrial safety (DO-178C/IEC 61508), Test autom… | 2+ yrs; open 73 days; contract |
+| 85 | [GNC Model-Based Design Engineer (Contract)](https://jobs.lever.co/pivotal/412666fe-0ec9-414d-abf1-824af3b9418a) | Pivotal Software | California - Remote (onsite) | Oct 06 | Model-based design, Simulink, Stateflow, Embedded Coder, Auto code generation, MIL testin… | Aerospace/industrial safety (DO-178C/IEC 61508), Test autom… | 2+ yrs; open 74 days; contract |
 | 85 | [Functional Safety Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72288) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 16 | Functional safety, Model-based design, ISO 26262, EPS/steering, Steer-by-wire, Requiremen… | Powertrain/engine/transmission, Brakes | 2+ yrs; open 64 days |
 | 85 | [Sr Embedded Automotive Software Engineer/CONTRACT](https://careers.leggett.com/job/Detroit-Sr-Embedded-Automotive-Software-EngineerCONTRACT-MI-48201/1412489200/) | Leggett & Platt | Detroit, MI, United States | Oct 19 | Model-based design, AUTOSAR Classic, ISO 26262, MISRA C, ASPICE, Automotive software, C, … | UDS/diagnostics, LIN | 5+ yrs; open 61 days; contract |
 | 85 | [Engine Control System Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72782) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 19 | Simulink, Stateflow, Embedded Coder, Model-based design, ISO 26262, MIL testing, SIL test… | HIL testing, UDS/diagnostics, Calibration (XCP/INCA/CANape)… | 1+ yrs; open 61 days |

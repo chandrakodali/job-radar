@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2065 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2066 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,23 +8,23 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1098 jobs (53%) | 791 (38%) |
+| Embedded software | 1099 jobs (53%) | 792 (38%) |
 | C++ | 935 jobs (45%) | 623 (30%) |
-| Python | 808 jobs (39%) | 496 (24%) |
+| Python | 809 jobs (39%) | 496 (24%) |
 | C | 687 jobs (33%) | 457 (22%) |
 | Controls/algorithms | 680 jobs (33%) | 322 (16%) |
 | CAN/CAN FD | 580 jobs (28%) | 307 (15%) |
 | Functional safety | 518 jobs (25%) | 221 (11%) |
-| Requirements engineering | 466 jobs (23%) | 153 (7%) |
+| Requirements engineering | 467 jobs (23%) | 153 (7%) |
 | MATLAB | 457 jobs (22%) | 252 (12%) |
 | Simulink | 379 jobs (18%) | 201 (10%) |
 | Requirements-based testing | 364 jobs (18%) | 53 (3%) |
-| Git | 343 jobs (17%) | 193 (9%) |
+| Git | 344 jobs (17%) | 193 (9%) |
 | Automotive software | 341 jobs (17%) | 123 (6%) |
-| Agile/Scrum/Jira | 322 jobs (16%) | 145 (7%) |
+| Agile/Scrum/Jira | 323 jobs (16%) | 145 (7%) |
 | Jenkins/CI | 309 jobs (15%) | 134 (6%) |
-| Code reviews | 297 jobs (14%) | 50 (2%) |
-| Software integration/build/release | 288 jobs (14%) | 117 (6%) |
+| Code reviews | 298 jobs (14%) | 50 (2%) |
+| Software integration/build/release | 289 jobs (14%) | 117 (6%) |
 | ADAS | 279 jobs (14%) | 125 (6%) |
 | ISO 26262 | 279 jobs (14%) | 139 (7%) |
 | ECU software | 274 jobs (13%) | 89 (4%) |
