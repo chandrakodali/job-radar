@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**346 jobs**, newest first. Updated Fri Dec 18, 10:03 PM CST from 16,149 company job boards and other sources.
+**345 jobs**, newest first. Updated Fri Dec 18, 10:32 PM CST from 16,194 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,810 matching jobs that job sites and feeds listed this week, 1,355 (48%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (8)](#saturday-dec-12-8) · [Fri 11 (1)](#friday-dec-11-1)
+Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (12)](#sunday-dec-13-12) · [Sat 12 (8)](#saturday-dec-12-8)
 
 ## Friday, Dec 18 (57)
 
@@ -389,12 +387,6 @@ Jump to: [Fri 18 (57)](#friday-dec-18-57) · [Thu 17 (80)](#thursday-dec-17-80) 
 | 9:58 AM | [Associate Enterprise Cloud Engineer (Open to hiring at the Enterprise…](https://jobs.smartrecruiters.com/WellmarkInc/744000166789739-associate-enterprise-cloud-engineer-open-to-hiring-at-the-enterprise-cloud-engineer-1-level-) | Wellmark | Des Moines, IA, United States | 75 | entry-level title |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Empire](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831092) | Macy's | Sioux Falls, SD, United States | 75 | entry-level title; repost |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, North County Fa…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831111) | Macy's | Escondido, CA, United States | 75 | entry-level title |
-
-## Friday, Dec 11 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 10:25 PM | [IT Support Desk Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730018) | HEARTLAND BUSINESS SYSTEMS LLC | Brookfield, WI, United States (remote) | 77 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1515)
 
