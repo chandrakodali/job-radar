@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**149 jobs**, newest first. Updated Sat Dec 19, 10:31 AM CST from 16,194 company job boards and other sources.
+**149 jobs**, newest first. Updated Sat Dec 19, 10:37 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 91 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,405 matching jobs that job sites and feeds listed this week, 1,588 (66%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (3)](#friday-dec-18-3) · [Thu 17 (25)](#thursday-dec-17-25) · [Wed 16 (36)](#wednesday-dec-16-36) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4) · [Sat 12 (2)](#saturday-dec-12-2)
 
@@ -192,7 +194,7 @@ Jump to: [Fri 18 (3)](#friday-dec-18-3) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | date only | [IT Systems Administrator](https://apply.workable.com/cloudshare/j/3849B1D994/) | Cloudshare | Denver, Colorado, United States | 45 | 3+ yrs exp |
 | date only | [Workstation Deployment Engineer (Wixom, Michigan)](https://apply.workable.com/thrive-7/j/5000B67696/) | Thrive 7 | Wixom, Michigan, United States | 60 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (251)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (250)
 
 <details><summary>Show</summary>
 
@@ -443,7 +445,6 @@ Jump to: [Fri 18 (3)](#friday-dec-18-3) · [Thu 17 (25)](#thursday-dec-17-25) ·
 | 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 20 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:12 PM | [Senior Infrastructure Engineer](https://jobs.ashbyhq.com/apex-technology-inc/51c45191-dbdf-4387-8b24-02e084f9031c) | Apex | Los Angeles | 45 | rules: 8+ yrs exp; senior title; needs: Must be a US Citizen |
 | 11:00 PM | [Senior Network & Cloud Security Engineer](https://careers-dminc.icims.com/jobs/29497/senior-network-%26-cloud-security-engineer/job) | DMI | Crownsville, MD, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| date only | [Azure Administrator](https://spacedynamicslaboratory.applytojob.com/apply/iNBWuefLVf/Azure-Administrator) | Space Dynamics Laboratory | North Logan, UT | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 12:56 PM | [Cloud Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735826006?gh_jid=4735826006) | Accenture | Colorado Springs, CO | 43 | rules: no future H-1B sponsorship; needs: Security Clearance |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 18 | rules: 5+ yrs exp; needs: Security Clearance |
 | 7:24 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1973c88d-268f-4770-b0d8-d417fd17e2e5&ccId=19000101_000001&jobId=9201175125188_1&lang=en_US) | 1973C88D 268F 4770 B0D8 D417F… | Bakersfield, CA | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
