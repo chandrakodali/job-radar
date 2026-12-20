@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**196 jobs**, newest first. Updated Sun Dec 20, 10:37 AM CST from 16,149 company job boards and other sources.
+**195 jobs**, newest first. Updated Sun Dec 20, 10:57 AM CST from 16,194 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 125 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,017 matching jobs that job sites and feeds listed this week, 1,307 (64%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sun 20 (1)](#sunday-dec-20-1) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (43)](#thursday-dec-17-43) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4)
+Jump to: [Sun 20 (1)](#sunday-dec-20-1) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (43)](#thursday-dec-17-43) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (3)](#sunday-dec-13-3)
 
 ## Sunday, Dec 20 (1)
 
@@ -237,14 +235,13 @@ Jump to: [Sun 20 (1)](#sunday-dec-20-1) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 9:00 AM | [Power Platform DevOps Engineer](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6285236004) | Marinomanagementllc | Westport, CT | 65 |  |
 | 6:35 AM | [Software Engineer, Infrastructure (SF)](https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a) | General Medicine | San Francisco +1 more (hybrid) | 65 | 3+ yrs exp |
 
-## Sunday, Dec 13 (4)
+## Sunday, Dec 13 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Workflow, Continuous Integration & DevOps Developer](https://careers-lynker.icims.com/jobs/1959/workflow%2c-continuous-integration-%26-devops-developer/job) | Lynker | College Park, MD, United States (remote) | 67 | E-Verify |
 | 11:00 PM | [Platform Engineer II-Security](https://careers-stifel.icims.com/jobs/13886/platform-engineer-ii-security/job) | Stifel | Memphis, TN, United States | 70 | 2+ yrs exp |
 | 11:00 PM | [Platform Engineer II-Cloud - Azure](https://careers-stifel.icims.com/jobs/13887/platform-engineer-ii-cloud---azure/job) | Stifel | Memphis, TN, United States | 70 | 2+ yrs exp |
-| 10:50 AM | [Azure DevOps  AI Infrastructure Engineer](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002) | Axogen | Tampa, Florida, United States | 60 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (315)
 
