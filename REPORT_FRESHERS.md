@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sun Dec 20, 12:15 PM CST from 16,194 company job boards and other sources.
+**340 jobs**, newest first. Updated Sun Dec 20, 12:54 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-265 repeat listings (same company and title in another place or on another source) are merged into one row.
+264 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (10)](#sunday-dec-13-10)
+Coverage check: of 2,551 matching jobs that job sites and feeds listed this week, 1,246 (48%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (9)](#sunday-dec-13-9)
 
 ## Sunday, Dec 20 (2)
 
@@ -374,7 +376,7 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Sunday, Dec 13 (10)
+## Sunday, Dec 13 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -387,14 +389,15 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | 9:23 PM (seen) | [Bilingual Helpdesk Associate](https://ats.rippling.com/linxup/jobs/15e4d249-211a-4332-9d0b-d463072cc46c) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
 | 9:23 PM (seen) | [Helpdesk Associate](https://ats.rippling.com/linxup/jobs/9c667745-de39-49a1-b40f-e17b7f3e7c64) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
 | 7:00 PM | [Cybersecurity Consultant, DFIR](https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/4057) | Twh | US | 75 | 1+ yrs exp |
-| 12:28 PM | [Test Administrator (Albany, NY)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26933) | Pearson | Albany, NY, United States (onsite) | 80 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1517)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1519)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:19 PM | [Mixed Reality Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079194625_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 75 | rules: 2+ yrs exp; needs: Secret Clearance |
+| 6:16 PM | [Video Teleconference Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079645936_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 75 | rules: 2+ yrs exp; needs: Top Secret Clearance |
 | 11:51 AM | [IT Junior Developer](https://senecaholdings.com/jobs/?gh_jid=4766149005) | Shinvestmentsllc | Remote (remote) | 52 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 11:09 AM | [Core Systems Engineer](https://jobs.ashbyhq.com/Clera/70346335-817a-43d6-ad87-cbebf68e8d0b) | Clera | remote | 45 | rules: 8+ yrs exp; location unclear; sponsors visas; asks for 8+ year… |
 | 11:05 AM | [Full-Stack Software Engineer, Design](https://jobs.ashbyhq.com/Clera/c6b7f7d5-9d4c-46d6-a902-6f002bbbd7d3) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
@@ -793,7 +796,5 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | date only | [Security Engineer, Penetration Testing](https://careers.duke.edu/job/Durham-Security-Engineer%2C-Penetration-Testing-NC-27710/1459500900/) | Duke University | Durham, NC, United States | 65 | rules: 3+ yrs exp; likely H-1B cap-exempt (verify); asks for 3+ years… |
 | date only | [R&D Test & Service Technician](https://haasf1team.bamboohr.com/careers/958) | Haasf1Team | Banbury, Oxfordshire | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Cybersecurity Engineer](https://pemcco.bamboohr.com/careers/304) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
-| date only | [Associate Simulation Software Engineer / Simulation Software Engineer](https://ngc.eightfold.ai/careers/job/1340072657077) | Ngc | Melbourne, FL, US; Oklahoma City, OK, US (onsite) | 90 | rules: entry-level title; 0-2 yrs exp; needs: CLEARANCE REQUIRED |
-| date only | [Systems Software Analyst](https://ngc.eightfold.ai/careers/job/1340075822770) | Ngc | New York, NY, US (remote) | 57 | rules: 4+ yrs exp; needs: CLEARANCE REQUIRED |
 
 </details>
