@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-19.
+Updated 2026-12-20.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,11 +8,11 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 27264
-- 2: 143269
-- 3: 405461
-- 4: 119800
-- 5: 38920
+- 1: 26127
+- 2: 143303
+- 3: 406535
+- 4: 119822
+- 5: 38927
 - 9: 128998
 
 ## By category
@@ -20,29 +20,29 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - unknown: 128998
 - ats: 54130
 - blocked: 3828
-- careers_page_unclear: 376832
-- doc: 1576
-- email: 69719
+- careers_page_unclear: 377899
+- doc: 1573
+- email: 69303
 - external_board: 9570
-- form: 99238
+- form: 98554
 - js_only: 621
-- no_careers_page: 56100
-- no_openings: 28629
-- robots_disallowed: 9761
-- unreachable: 24710
+- no_careers_page: 56122
+- no_openings: 28636
+- robots_disallowed: 9766
+- unreachable: 24712
 
 ## By us
 
 - unknown: 128998
-- non_us: 49451
-- unknown: 381218
-- us: 304045
+- non_us: 49454
+- unknown: 381602
+- us: 303658
 
 ## By via
 
 - unknown: 128998
-- archive: 58531
-- live: 676183
+- archive: 59430
+- live: 675284
 
 ## Tier 1 sites
 
@@ -99,7 +99,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Opportunities in Germany (holzerscientific.com)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
-- & Recruitment Opportunities (elmex.net)
 - & Septic Service in Kansas City (honey-wagonkc.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
@@ -109,7 +108,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & with Ingonyama (ingonyama.com)
 - '58 Foundations & Waterproofing (58foundations.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
-- (973) 763-6611 (uniontool-mold.com)
 - (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - - Call us: 021 120 33 32 (neocruit.com)
@@ -133,7 +131,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 032 Ventures (032-ventures.com)
 - 1 Point 3 Creative Ltd (1point3creative.com)
 - 10 Pillars Solutions (10pillarssolutions.com)
-- 10 stars property management (10starshomes.com)
 - 10-8 Systems (10-8systems.com)
 - 100 Homes Reality (100homesreality.com)
 - 100 NUMBERY.COM (100numbery.com)
@@ -146,7 +143,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 10Lines (10linesrobots.com)
 - 10multiply (10multiply.com)
 - 10th Judicial Circuit Court (flcourts.org)
-- 10X Interactive (10xinteractive.com)
 - 10xDS (10xds.com)
 - 10zyme (10zyme.com)
 - 1120 Media Group (1120mediagroup.com)
@@ -162,7 +158,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 1903 Design Studio (1903designstudio.com)
 - 1A First Alternative (1afa.com)
 - 1Checkin (1checkin.app)
-- 1Datagroup (1datagroup.com)
 - 1Kings (1st-kings.com)
 - 1Legion (1legion.com)
 - 1Money (1money.com)
@@ -174,7 +169,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 1Win APK (1winapk.com)
 - 1xBet (1xbetcasinoca.com)
 - 1xBet UG (1xbetug.com)
-- 2 EFFE ENGINEERING (2effe.com)
 - 2 Sodas (2sodas.com)
 - 20/20 Engineering Inc. (2020engineer.com)
 - 20/20 Property Inspections (twenty20inspections.com)
@@ -195,7 +189,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 24SevenOffice ERP, MRP Solution (24sevenofficeus.com)
 - 24TechDesign (24techdesign.com)
 - 26 Lines of Code (26loc.com)
-- 27 Virtual (27virtual.com)
 - 29 King & Hazari Royal Card Games (evonixventures.com)
 - 2am.tech (2am.tech)
 - 2B Cloud Solutions (2b-cs.com)
@@ -210,7 +203,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 2Ring (2ring.com)
 - 2Wtrade (2wtrade.com)
 - 2X TOOL (2xtool.com)
-- 2x1app.com (2x1app.com)
 - 3 Bigs - (3bigs.com)
 - 3 Day Weekends 4 L 1 (mastercourseportal.wixsite.com)
 - 3 Percent Media (3percentmedia.com)
@@ -222,11 +214,9 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 314e (314e.com)
 - 31C (31c.io)
 - 350NH Action (350nhaction.org)
-- 360 Adept - Identify Clarify Achieve (360adept.com)
 - 360 Degree (360degreekop.com)
 - 360 Med Care (360med.care)
 - 360 Medical (360medical.net)
-- 360 Medical Billing Solutions (360medicalbillingservices.com)
 - 360 Translations (360translations.com)
 - 360 Wealth Management (360wealthmanagement.com)
 - 360-365.com (360-365.com)
@@ -234,15 +224,25 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 360Facilities (360-facilities.com)
 - 360insights (360insights.com)
 - 360PropertySourcing (360propertysourcing.com)
-- 360Solved.com (360solved.com)
 - 39 AI (39-ai.com)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
-- 3D International (3di-bahrain.com)
+- 3D Architectural Visualization (yantramstudio.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
 - 3DII Industrial Imaging (3dii.net)
 - 3DMations™ (3dmations.com)
 - 3DUNIVERSUM (3duniversum.com)
+- 3E Tech Corporation . . . Everybody Educates Everybody (3eweb.com)
+- 3ev (3ev.com)
+- 3F Labs (3f.xyz)
+- 3G Associates (3gassociates.org)
+- 3G Main (3gfederal.net)
+- 3hicm (3hicm.com)
+- 3in1-entertainment.com (3in1-entertainment.com)
+- 3Is (3is.co)
+- 3IS, Inc. (3iscorp.com)
+- 3llideas.com (3llideas.com)
+- 3N&M INNOVATION (3nminnovation.com)
