@@ -1,12 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**340 jobs**, newest first. Updated Sun Dec 20, 3:14 AM CST from 16,194 company job boards and other sources.
+**341 jobs**, newest first. Updated Sun Dec 20, 3:58 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-266 repeat listings (same company and title in another place or on another source) are merged into one row.
+265 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (11)](#sunday-dec-13-11)
+Coverage check: of 2,521 matching jobs that job sites and feeds listed this week, 1,237 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (10)](#sunday-dec-13-10)
+
+## Sunday, Dec 20 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 3:27 AM | [Administrative Support Team Associate, Lakeside Shopping Center - Par…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832398) | Macy's | Metairie, LA, United States | 85 | entry-level title; 1+ yrs exp |
+| 3:27 AM | [Vendor Stock Support Associate, Ala Moana Center - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832346) | Macy's | Honolulu, HI, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Saturday, Dec 19 (6)
 
@@ -367,7 +376,7 @@ Jump to: [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Sunday, Dec 13 (11)
+## Sunday, Dec 13 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -381,7 +390,6 @@ Jump to: [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 9:23 PM (seen) | [Helpdesk Associate](https://ats.rippling.com/linxup/jobs/9c667745-de39-49a1-b40f-e17b7f3e7c64) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
 | 7:00 PM | [Cybersecurity Consultant, DFIR](https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/4057) | Twh | US | 75 | 1+ yrs exp |
 | 12:28 PM | [Test Administrator (Albany, NY)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26933) | Pearson | Albany, NY, United States (onsite) | 80 | 1+ yrs exp |
-| 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Friendly Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831201) | Macy's | Greensboro, NC, United States | 75 | entry-level title; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1513)
 
