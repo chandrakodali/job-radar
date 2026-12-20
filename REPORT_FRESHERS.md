@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sun Dec 20, 9:15 AM CST from 16,194 company job boards and other sources.
+**341 jobs**, newest first. Updated Sun Dec 20, 9:55 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,541 matching jobs that job sites and feeds listed this week, 1,243 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (10)](#sunday-dec-13-10)
 
@@ -389,7 +391,7 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | 7:00 PM | [Cybersecurity Consultant, DFIR](https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/4057) | Twh | US | 75 | 1+ yrs exp |
 | 12:28 PM | [Test Administrator (Albany, NY)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26933) | Pearson | Albany, NY, United States (onsite) | 80 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1513)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1514)
 
 <details><summary>Show</summary>
 
@@ -401,6 +403,7 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | 11:26 PM (seen) | [IAM Analyst SailPoint 3473](https://geniusroad.catsone.com/careers/41437-General/jobs/16881039-IAM-Analyst--SailPoint-3473/) | Geniusroad |  | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [Quality Assurance Specialist  - Chicago](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7803) | Ipg | Chicago, IL, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [Operations & Support Analyst - IT](https://jobs.dayforcehcm.com/en-US/stateindustrial/CANDIDATEPORTAL/jobs/12390) | Stateindustrial | Hebron, OH, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 11:00 PM | [Enterprise Systems Analyst (supporting JPL)](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33034) | Asrcfh | Pasadena, CA, US | 85 | rules: 0-2 yrs exp; entry level (from the text); needs: US Citizenshi… |
 | 9:33 PM | [Software Engineer — Data Infrastructure & Tooling](https://jobs.ashbyhq.com/1x/dde9aabc-bfed-4e12-b339-376458dca50e) | 1X | San Carlos, CA (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:31 PM (seen) | [Test Engineer Advanced Metering Systems 3483](https://geniusroad.catsone.com/careers/41437-General/jobs/16882883-Test-Engineer--Advanced-Metering-Systems-3483/) | Geniusroad |  | 30 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 1:52 PM | [Engineer, QA](https://hcas.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5136) | Hcas Fa Us1 Oraclecloud Com | Lewistown, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -794,6 +797,5 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | date only | [Front-End Engineer](https://careers.capgemini.com/job/New-York%2C-NY-Front-End-Engineer-NY-10001/1467339233/) | Capgemini | New York, NY, United States | 45 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | date only | [Information Security Specialist](https://pemcco.bamboohr.com/careers/305) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Specialist, Information Security](https://jobs.jobvite.com/arc-aspicio/job/ocEeBfwp) | Arc Aspicio | Washington, District Of Columbia, Unite… | 45 | rules: 6+ yrs exp; needs: Secret Clearance |
-| date only | [Associate Computer Systems Security Analyst - Roy Utah](https://ngc.eightfold.ai/careers/job/1340075956156) | Ngc | Roy, UT, US (onsite) | 75 | rules: entry-level title; 4+ yrs exp; needs: security clearance |
 
 </details>
