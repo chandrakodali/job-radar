@@ -17578,7 +17578,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3002,
+ "found_cursor": 41,
  "last_digest": "2026-12-19",
  "missed_companies": {},
  "missing_once": {
@@ -49190,10 +49190,6 @@
    "r": [],
    "t": "2026-11-28"
   },
-  "encuadrado.teamtailor.com": {
-   "r": [],
-   "t": "2026-11-19"
-  },
   "energytransfer.taleo.net": {
    "r": [],
    "t": "2026-12-17"
@@ -58383,15 +58379,6 @@
    ],
    "t": "2026-12-16"
   },
-  "pica8.pinpointhq.com": {
-   "r": [
-    [
-     false,
-     "/"
-    ]
-   ],
-   "t": "2026-11-19"
-  },
   "pillarcareers-beitzelpillar.icims.com": {
    "r": [
     [
@@ -60066,23 +60053,6 @@
     ]
    ],
    "t": "2026-12-16"
-  },
-  "surrealdb.pinpointhq.com": {
-   "r": [
-    [
-     false,
-     "/mydata"
-    ],
-    [
-     false,
-     "/admin"
-    ],
-    [
-     false,
-     "/companies"
-    ]
-   ],
-   "t": "2026-11-19"
   },
   "swar.catsone.com": {
    "r": [],
@@ -62066,10 +62036,6 @@
     ]
    ],
    "t": "2026-12-16"
-  },
-  "tt.teamtailor.com": {
-   "r": [],
-   "t": "2026-11-19"
   },
   "tt4.catsone.com": {
    "r": [],
@@ -88256,7 +88222,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 37,
+ "term_cursor": 47,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
