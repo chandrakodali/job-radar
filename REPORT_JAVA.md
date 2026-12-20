@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Sat Dec 19, 6:32 PM CST from 16,149 company job boards and other sources.
+**67 jobs**, newest first. Updated Sat Dec 19, 7:01 PM CST from 16,194 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 4,378 matching jobs that job sites and feeds listed this week, 2,572 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
 
@@ -102,7 +100,7 @@ Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 9:21 AM | [Software Engineer III (Java/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 9:16 AM | [Full Stack Software Engineer III - React/Typescript/Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (80)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
 
 <details><summary>Show</summary>
 
@@ -186,7 +184,6 @@ Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 12:00 AM | [Sr. Software Engineer](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105738) | Mydayforce | Minneapolis, MN, US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Sr Full Stack Software Engineer](https://jobs.dayforcehcm.com/en-US/oec/USCANDIDATEPORTAL/jobs/9142) | Oec | Alpharetta, GA, US; Atlanta, GA, US | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 11:00 PM | [Full Stack Developer](https://careers-steampunk.icims.com/jobs/10203/full-stack-developer/job) | Steampunk | McLean, VA, United States | 35 | rules: 5+ yrs exp; E-Verify; requires Java; asks for 5+ years of expe… |
-| date only | [Java Full Stack Developer-(Angular, Spring boot)](https://globalfoundries.eightfold.ai/careers/job/563980771172993) | Globalfoundries | SG (onsite) | 45 | rules: 6+ yrs exp; location unclear; asks for 6+ years of experience |
 | 12:02 AM | [Senior Software Engineer (Mexico)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Remote, US (Anywhere in the World) (remote) | 15 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 
 </details>
