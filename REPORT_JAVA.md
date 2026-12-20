@@ -1,14 +1,16 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Sun Dec 20, 1:48 PM CST from 17,110 company job boards and other sources.
+**68 jobs**, newest first. Updated Sun Dec 20, 2:06 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
+Coverage check: of 4,676 matching jobs that job sites and feeds listed this week, 2,704 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 18 (18)
+Jump to: [Fri 18 (19)](#friday-dec-18-19) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
+
+## Friday, Dec 18 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -29,6 +31,7 @@ Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 10:46 AM | [Sr Software Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016018) | American Express | Atlanta, GA, United States; New York, N… (hybrid) | 55 | entry-level title; senior title, years not stated; requires Java |
 | 9:46 AM | [Senior Platform Software Engineer – Oracle Health / US Citizens & Gre…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354734) | Oracle | United States | 40 | 3+ yrs exp; senior title; requires Java |
 | 6:37 AM | [Remote Software Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | Jobs for Humanity | Denver, CO, United States (remote) | 47 | requires Java |
+| 3:00 AM | [Software Engineer](https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47424) | Ssc | Midvale, UT, US | 53 | 2+ yrs exp; requires Java |
 | 2:00 AM | [Senior Software Engineer - Java/ SQL](https://jobs.grainger.com/job/CHICAGO-Senior-Software-Engineer-Java-SQL-IL-60654-4203/1416875700/) | W.W. Grainger | CHICAGO, IL, United States | 55 | 3+ yrs exp; senior title; no future H-1B sponsorship |
 
 ## Thursday, Dec 17 (5)
@@ -100,13 +103,19 @@ Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 9:21 AM | [Software Engineer III (Java/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 9:16 AM | [Full Stack Software Engineer III - React/Typescript/Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (79)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (86)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:06 PM (seen) | [Fort Worth TX United States IT Software Engineer Fort Worth TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Fort-Worth-TX-United-States-IT-Software-Engineer-Fort-Worth-TX/3466) | Discovermgs Avature Net |  | 15 | rules: 5+ yrs exp; requires Java; needs: MUST BE A US CITIZEN |
+| 2:06 PM (seen) | [Austin TX United States Senior Software Engineer Austin TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Austin-TX-United-States-Senior-Software-Engineer-Austin-TX/3439) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
+| 2:06 PM (seen) | [San Jose CA United States Senior Software Engineer San Jose CA](https://discovermgs.avature.net/WorkMyWay/JobDetail/San-Jose-CA-United-States-Senior-Software-Engineer-San-Jose-CA/3438) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
+| 2:06 PM (seen) | [Seattle WA United States Senior Software Engineer Seattle WA](https://discovermgs.avature.net/WorkMyWay/JobDetail/Seattle-WA-United-States-Senior-Software-Engineer-Seattle-WA/3437) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
+| 2:06 PM (seen) | [Cleared Senior Software Developer](https://azusasolutions.catsone.com/careers/99566-General/jobs/16844529-Cleared-Senior-Software-Developer/) | Azusasolutions |  | 15 | rules: 8+ yrs exp; senior title; requires Java; needs: active TS/SCI |
 | 3:14 PM | [Senior Backend Engineer, Real-time Data](https://jobs.ashbyhq.com/Clera/1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89) | Clera | remote | 25 | rules: 8+ yrs exp; senior title; location unclear; requires Java; ask… |
+| 11:49 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/f3b78216-c349-4c9f-880e-8ddda5865416) | True Talent Solutions Partners | Remote (remote) | 15 | rules: 6+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 12:49 AM | [Software Engineer III, OneSAF](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201484318719_2&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 45 | rules: 3+ yrs exp; senior title; requires Java; needs: U.S. citizensh… |
 | 8:03 PM (seen) | [Software Developer Backend Focus](https://careers.bitwise.tech/careers/101033-General/jobs/16882892-Software-Developer-Backend-Focus/) | Bitwise |  | 10 | rules: 7+ yrs exp; location unclear; requires Java; needs: SCI cleara… |
 | 3:52 PM | [Software Developer II - Application and Integration](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24939) | Montenson | Minneapolis, MN, United States (hybrid) | 25 | rules: 8+ yrs exp; no future H-1B sponsorship; requires Java; asks fo… |
@@ -184,6 +193,7 @@ Jump to: [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 12:00 AM | [Sr. Software Engineer](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105738) | Mydayforce | Minneapolis, MN, US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Sr Full Stack Software Engineer](https://jobs.dayforcehcm.com/en-US/oec/USCANDIDATEPORTAL/jobs/9142) | Oec | Alpharetta, GA, US; Atlanta, GA, US | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 11:00 PM | [Full Stack Developer](https://careers-steampunk.icims.com/jobs/10203/full-stack-developer/job) | Steampunk | McLean, VA, United States | 35 | rules: 5+ yrs exp; E-Verify; requires Java; asks for 5+ years of expe… |
+| 8:49 PM | [Back End Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201271371616_54&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 30 | rules: 4+ yrs exp; requires Java; needs: U.S. Citizenship is required |
 | 12:02 AM | [Senior Software Engineer (Mexico)](https://weworkremotely.com/remote-jobs/sezzle-senior-software-engineer-mexico?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Sezzle | Remote, US (Anywhere in the World) (remote) | 15 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 
 </details>
