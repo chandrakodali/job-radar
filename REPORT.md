@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Sat Dec 19, 8:58 PM CST from 16,194 company job boards and other sources.
+**195 jobs**, newest first. Updated Sat Dec 19, 9:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 123 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,915 matching jobs that job sites and feeds listed this week, 1,254 (65%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (43)](#thursday-dec-17-43) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (4)](#sunday-dec-13-4)
 
@@ -238,7 +240,7 @@ Jump to: [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) 
 | 11:00 PM | [Platform Engineer II-Cloud - Azure](https://careers-stifel.icims.com/jobs/13887/platform-engineer-ii-cloud---azure/job) | Stifel | Memphis, TN, United States | 70 | 2+ yrs exp |
 | 10:50 AM | [Azure DevOps  AI Infrastructure Engineer](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002) | Axogen | Tampa, Florida, United States | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (313)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (314)
 
 <details><summary>Show</summary>
 
@@ -249,6 +251,7 @@ Jump to: [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) 
 | 11:04 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/f19cbc7b-5105-485e-a95c-ef31790e8f80) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | 12:00 AM | [Information Technology - Azure Administrator 130-2069](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6783) | Ccok | Tulsa, OK, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:09 PM | [AI Services Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c4000cb1-a39c-438d-94c7-ba150b897644&ccId=19000101_000001&jobId=9201648734009_2&lang=en_US) | C4000Cb1 A39C 438D 94C7 Ba150… | US; Cary, NC | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:00 PM | [Industrial Methods & Production Support Engineer](https://careers.capgemini.com/job/Industrial-Methods-&-Production-Support-Engineer/1369281433/) | Capgemini | MA | 38 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | 7:59 PM | [Plant Reliability Engineer](https://job-boards.greenhouse.io/kairospower/jobs/6288901004) | Kairos Power | Albuquerque, NM | 65 | rules: 2+ yrs exp; E-Verify; adjacent title, little DevOps/cloud work… |
 | 7:48 PM | [Systems Administrator – Senior (Windows) - CCSA](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744904) | NEMEAN SOLUTIONS LLC | Arlington, VA, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:17 PM | [Software Engineer, Infrastructure, Public Sector](https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a) | Serval | San Francisco (onsite) | 58 | rules: 4+ yrs exp; needs: TS/SCI clearance |
