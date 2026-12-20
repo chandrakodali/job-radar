@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**340 jobs**, newest first. Updated Sat Dec 19, 8:48 PM CST from 16,194 company job boards and other sources.
+**340 jobs**, newest first. Updated Sat Dec 19, 9:26 PM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 266 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,501 matching jobs that job sites and feeds listed this week, 1,231 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (11)](#sunday-dec-13-11)
 
@@ -383,12 +385,13 @@ Jump to: [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) ·
 | 12:28 PM | [Test Administrator (Albany, NY)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26933) | Pearson | Albany, NY, United States (onsite) | 80 | 1+ yrs exp |
 | 3:26 AM | [Seasonal Fulfillment and Receiving Support Associate, Friendly Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831201) | Macy's | Greensboro, NC, United States | 75 | entry-level title; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1508)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Development Engineer Hybrid North Carolina](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030496EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:40 AM | [Application Security Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=9202107895672_27&lang=en_US) | 4E7045Bc 9C7F 4F9B Be17 00658… | Houston, XX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:31 PM (seen) | [Test Engineer Advanced Metering Systems 3483](https://geniusroad.catsone.com/careers/41437-General/jobs/16882883-Test-Engineer--Advanced-Metering-Systems-3483/) | Geniusroad |  | 30 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 1:52 PM | [Engineer, QA](https://hcas.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5136) | Hcas Fa Us1 Oraclecloud Com | Lewistown, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -788,6 +791,5 @@ Jump to: [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) ·
 | date only | [Data Engineer (N4)](https://legato.bamboohr.com/careers/175) | Legato | Annapolis Junction, Maryland | 45 | rules: 12+ yrs exp; needs: Security Clearance |
 | date only | [Clearable Network Infrastructure Engineer I, Amazon Dedicated Cloud (…](https://www.amazon.jobs/en/jobs/10632587/clearable-network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Broomfield, Colorado, USA | 63 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | date only | [Institutional Reporting Specialist - Associate / AVP - Purchase/New Y…](https://morganstanley.eightfold.ai/careers/job/549802003813) | Morganstanley | Harrison, NY, US; New York, NY, US; Sou… (onsite) | 68 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Associate Analyst, Systems](https://jobs.gxo.com/job/Perris-Associate-Analyst%2C-Systems-CA-92571-9717/1459663100/) | GXO Logistics | Perris, CA, US | 63 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
