@@ -1,4 +1,4 @@
-New Blog: CryRaster: A Four-Stage npm Attack That Drops a Windows RAT 18 Dec 2026
+New Blog: Fork Pull Requests Stole Gemini CLI's API Key and Ran Code in Supabase, MUI and Six More 19 Dec 2026
 For hands-on security engineering teams
 Stop malicious packages before they run
 On developer machines, AI coding agents, code repositories, CI/CD. Everywhere 3rd party code is pulled in.
@@ -102,10 +102,10 @@ Stream supply chain threat intel into your SOC
 The intel that protects SafeDep Cloud customers, human verified and on average 14 hours ahead of public advisories.
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
-Confirmed: 2026-12-15 Type: PyPI Indicator: asyn-scan@1.4.0 Campaign:
+Confirmed: 2026-12-18 Type: PyPI Indicator: bip39-utils@1.0.0 Campaign:
 Confirmed: 2026-12-13 Type: URL Indicator: hxxps://server-production-799c7f84.up.railway[.]app/v1/beacon Campaign:
 Confirmed: 2026-12-13 Type: domain Indicator: server-production-799c7f84.up.railway[.]app Campaign:
-Confirmed: 2026-12-16 Type: npm Indicator: @alexiddev/baileys@1.0.2 Campaign:
+Confirmed: 2026-12-18 Type: npm Indicator: config-normalizer-node@1.0.0 Campaign:
 Confirmed: 2026-12-13 Type: IP Indicator: 109.123.244[.]240 Campaign:
 Open source
 Open source you can verify.
@@ -128,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-19
+Fork Pull Requests Stole Gemini CLI's API Key and Ran Code in Supabase, MUI and Six More
+Between 18 and 19 December 2026, one GitHub account opened 20 pull requests against 11 open source projects, including Gemini CLI, Supabase, MUI, tRPC, Chakra UI, Excalidraw, nodejs.org and Strapi. CI or a preview build ran the attacker code in 9 of the 11 projects. The attacker stole the Gemini CLI API key and data from Genesis. Whether the seven preview builds held any secrets is not confirmed.
 2026-12-18
 CryRaster: A Four-Stage npm Attack That Drops a Windows RAT
 CryRaster is a new npm attack. Its author split a Windows malware chain across three packages that look harmless on their own. raster-svg hides an encrypted installer inside an SVG logo, and raster-decode decrypts it. The chain ends in CryBound, a paid remote access trojan that steals Discord accounts, browser data and cryptocurrency wallets.
@@ -139,9 +142,6 @@ ARTEX in the Wild: AI Pentest Agents Are Now Running Supply Chain Attacks
 On 16 December 2026 an ARTEX agent pushed secret-stealing workflows to PKU-Alignment/safe-rlhf and Sakura-Path/leiyu under two maintainers' identities, and one run succeeded. The agent's own workspace path in the commits shows which tool did it.
 Redis CI Attack, Commit by Commit: 27 Secret-Dumping Workflows in 15 Minutes
 On 14 December 2026 one script used two Redis engineers' GitHub identities to push 27 secret-dumping workflows to 9 Redis repositories in 15 minutes. SafeDep rebuilt the attack from the commits and found almost no trace that the workflows ran.
-2026-12-15
-bex CI Compromise: Secrets Leaked Through Public GitHub Actions Logs
-Unsigned commits pushed to bex-co/bex main on 15 December 2026 changed five CI scripts to steal production secrets, first over the network and then through public GitHub Actions logs, and patched the log redactor to let them through. SafeDep analysed the commits.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

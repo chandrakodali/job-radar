@@ -7,100 +7,109 @@ Older #career posts
 … 75
 … 100
 Leaving a "Good Enough" Job Is Weirdly Harder Than Leaving a Bad One
+Financial comfort fuels chronic procrastination
 Aryan Choudhary
 Dec 19
 # discuss
 # career
 # careerdevelopment
 # mentalhealth
-8 reactions
-1 comment
+11 reactions
+5 comments
 4 min read
-Just Tell Us Exactly How You Did It
-Jonathan Murray
+If AI writes the CRUD endpoints, where do junior developers learn the codebase?
+Dr Shivani Jain
+Dec 20
 # ai
-# startup
-3 reactions
+# beginners
+# webdev
+1 reaction
+1 comment
+2 min read
+How I Indexed 23,800+ Direct Company ATS Boards to Filter Out Ghost Jobs and Fake Remote Roles
+Alex Tar
+# python
+# saas
+5 reactions
 Add Comment
-7 min read
+Out of quota by Wednesday
+Matt Cockayne
+# agents
+# cost
+5 min read
+Deep Work and Energy Management OS: A Weekly Time-Block System That Fits Real Energy
+CareerNote
+# productivity
+# worklifebalance
+# flowstate
+10 min read
+Claude AI vs. Dedicated AI Resume Builders: Tailoring Your Tech Resume to a JD Without Sounding Like a Bot
+Shubham Ghanghotia
+Why Outlook Went Down in November 2026 — Cloud Outages Explained
+Skills 101
+# programming
+# interview
+6 min read
+I Checked 100 Active YC Startups' Career Pages — Ashby Owns 85.7% of Detectable ATS Platforms
+lalishka
+# api
+# hiring
+# startup
 I Think Programmers Are Selling the Wrong Part of Their Brain
 v. Splicer
-# productivity
-# programming
 # learning
-2 reactions
+3 reactions
 9 min read
-We Pulled 4,388 Live Remote Tech & AI Jobs With Published Salaries Straight From 232 Company ATS APIs (Free CSV + Findings)
-# data
-# opensource
-2 min read
-DAY-0
-Akshita Panwar
-# buildinpublic
-# computerscience
-# machinelearning
-How To Improve Retention Using Excellent User Research Strategies- Part 2
-Salem Evbogbai
-# productmanagement
-# leadership
-How to pull salary and equity data from Ashby job boards (no scraping of HTML)
-Rowlinedata
-# python
-# api
-# datascience
+CompTIA Security+ SY0-801 PBQs: A Practical Playbook for Firewall ACLs, Log Triage, and Exam Pacing
+CertSimLab
+# cybersecurity
+# comptia
+# securityplus
 3 min read
-16 kms por día y un montón de agentes
-Will
-# aws
-# agents
-A Good Code Review Is a Conversation, Not a Competition 🤝
-Lee Ming
-# developers
-# softwareengineering
-1 min read
-Stop tailoring your resume around five ATS keywords
-Sarah Mitchell
+Talk to the super users before you write a line of code
+Jason Spight
+# architecture
+Icons on a Resume: Why Symbols Break ATS Text Extraction
+Muhammad Ali Mughal
 # resume
-# jobs
-# hiring
-A 45-minute year-end handoff routine before Jan 1
-Ashborn Labs
-# watercooler
-# beginners
-Treat Your Startup's Finances Like Code: A Developer's Guide to Financial Systems
-Rachel Aurelia
-Imposter Syndrome for Developers: Why You Feel Like a Fraud and What Helps
-Arhan Khan
-The promotion nobody applied for: robot manager
-macro8n | Desktop Automation
-# automation
-Pair Programming for Beginners: Two Developers, One Keyboard, Better Code
+# jobsearch
+# ats
+8 min read
+The Operator's Complete Index: 16 Practical Playbooks and 5 Prompt Packs (All Free to Read)
+# writing
+Voleon Interview Process & Questions
+Kevin Liu
+# softwareengineering
+The dry run said yes. The gate said no.
+bigdafeiyu
+# showdev
+# bots
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
-How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
+How to Become a Tech Conference Speaker (And Why You Might Regret It)
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Want to make DEV your full-time job? We're hiring a Community Manager!
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
+The 2026 Software Engineer Job Market in 6 Numbers
 Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
-My Capital One Interview experience. - Full-stack staff engineer.
-The 2026 Software Engineer Job Market in 6 Numbers
-Don't Be a Proxy Between Me and Your AI
 How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
+My Capital One Interview experience. - Full-stack staff engineer.
+Don't Be a Proxy Between Me and Your AI
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
+Frontend in the Age of AI
 Why Learn Rust in 2026? A Developer's Guide
-The mental toll of working in tech
+How to Navigate Software Engineering in 2027
 Company career page scraper: every open job from any company, by name or domain
-A Late Interviewer: The 30-Minute Rule and What to Say
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

@@ -1,24 +1,61 @@
 Opportunities
 Careers at Greptime ​
 Greptime builds an open-source observability database in Rust — one engine for metrics, logs, and traces ( github.com/GreptimeTeam/greptimedb ). We're a venture-backed early-stage team distributed across the US and China. It runs in production at companies with serious time-series workloads — observability, IoT, connected vehicles.
+Junior Technical Support Engineer ​
+Remote — United States. Full-time.
+The role ​
+You'll support customers across North America throughout their journey with GreptimeDB, from early-stage proof-of-concept (POC) evaluations to production deployments. You'll serve as a primary technical point of contact, helping customers troubleshoot issues, understand our products, and get the most out of GreptimeDB.
+This is a great opportunity for an early-career engineer who enjoys solving technical problems, working with customers, and developing expertise in distributed databases, cloud-native infrastructure, and observability.
+What you'll do ​
+Provide L1 and L2 technical support to customers through support tickets, Slack, email, and video calls
+Troubleshoot issues related to installation, configuration, data ingestion, queries, connectivity, and performance
+Participate in early-stage customer POCs, helping customers set up GreptimeDB, integrate their data pipelines, and evaluate product capabilities
+Reproduce customer-reported issues, collect diagnostic information, and escalate complex problems to the engineering team
+Own customer issues from initial report through resolution, providing clear and timely updates
+Collaborate with our globally distributed engineering team to investigate and resolve technical issues
+Contribute to technical documentation, troubleshooting guides, FAQs, and internal knowledge bases
+Gather customer feedback and help identify opportunities to improve our products and user experience
+What we want ​
+0–3 years of experience in technical support, software engineering, DevOps, database administration, or a related field. Recent graduates with relevant hands-on experience are welcome
+Familiarity with Linux environments and command-line tools
+Basic understanding of SQL and database fundamentals
+Familiarity with networking concepts and common protocols such as HTTP and TCP/IP
+Strong analytical and troubleshooting skills
+Excellent written and verbal communication skills in English, with the ability to explain technical concepts clearly to customers
+A strong sense of ownership, curiosity, and willingness to learn
+Ability to work independently in a remote environment and collaborate across time zones
+Based in the United States and available during US business hours
+Nice to have ​
+Experience with Docker, Kubernetes, or Helm
+Familiarity with AWS, Azure, or Google Cloud
+Experience with observability tools such as Prometheus, Grafana, OpenTelemetry, or InfluxDB
+Experience with scripting or programming in Python, Bash, Go, or Rust
+Previous experience in a customer-facing technical role
+Contributions to open-source projects or experience participating in open-source communities
+Any level of Mandarin Chinese proficiency is a plus
+Why join Greptime ​
+Work directly with the engineers building a modern open-source database
+Gain hands-on experience with real-world distributed systems and enterprise observability workloads
+Develop your technical expertise across databases, Kubernetes, cloud infrastructure, and observability
+Have a direct impact on customer success and product development
+Enjoy a remote-first working environment with a globally distributed team
+Grow with an early-stage infrastructure company and take on increasing technical ownership
+Apply ​
+Email [email protected] with your resume and a few sentences on a technical problem you're proud of having solved.
 Developer Relations Intern (North America) ​
 Remote — US or Canada. Part-time, about 20 hours a week.
-The role ​
 This internship covers content and community for developers in North America, so we want someone based there who knows where developers spend time, what they talk about, and how they talk.
-What you'll do ​
 Write English technical blog posts, tutorials, and demos
 Talk with developers on Slack, GitHub, X, and Reddit
 Help organize meetups, conferences, and hackathons in North America
 Collect community feedback and bring it to the product and engineering teams
 Work with product marketing, product, and engineering on content and launches
-What we want ​
 Based in the US or Canada and currently enrolled in a bachelor's degree or higher in CS, software engineering, or a related field
 Clear technical writing in English
 About 20 hours a week on average — fewer during exams, more around events
 Available for at least 6 months
 1–2 sync meetings a week, scheduled to work for both North American and China time zones; everything else is async
 Already reading Hacker News, spending time in technical Slack communities, and following Substack — not because of this job
-Nice to have ​
 A previous internship in data infrastructure, databases, observability, or cloud native
 Familiarity with the observability ecosystem: Prometheus, Grafana, OpenTelemetry
 Meaningful open-source contributions on GitHub
@@ -26,7 +63,6 @@ Technical blog posts or threads on X
 Organized a tech club, hackathon, or tech talk at school
 Compensation ​
 $25–35/hour USD, based on experience and background. Fully remote with flexible hours. School comes first — let us know ahead of exam weeks and deadlines. You'll work directly with engineers, PMs, and our international community. Strong performers can extend the internship, convert to full-time, or get a recommendation letter.
-Apply ​
 Email [email protected] with your resume and one piece of technical writing in English — a blog post, a repo, or an X thread. If you don't have one, send about 200 words in English on why you want to do DevRel.
 Greptime is an equal opportunity employer.
 Stay in the loop
