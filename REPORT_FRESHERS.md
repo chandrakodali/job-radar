@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sun Dec 20, 10:18 AM CST from 16,194 company job boards and other sources.
+**341 jobs**, newest first. Updated Sun Dec 20, 10:58 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,541 matching jobs that job sites and feeds listed this week, 1,243 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (10)](#sunday-dec-13-10)
 
@@ -397,6 +399,7 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer Hybrid North Carolina](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030496EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Image Processing Software Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319065669) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 10:33 AM | [Technical Support Specialist](https://jobs.ashbyhq.com/mimica/5350929b-eff7-4cd1-8747-2d1944574ba3) | Mimica | LATAM; USA (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:40 AM | [Application Security Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=9202107895672_27&lang=en_US) | 4E7045Bc 9C7F 4F9B Be17 00658… | Houston, XX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:26 PM (seen) | [IAM Analyst SailPoint 3473](https://geniusroad.catsone.com/careers/41437-General/jobs/16881039-IAM-Analyst--SailPoint-3473/) | Geniusroad |  | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [Quality Assurance Specialist  - Chicago](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7803) | Ipg | Chicago, IL, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -794,6 +797,5 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | date only | [APPLICATION DEVELOPER](https://jobs.atos.net/job/Alpharetta-APPLICATION-DEVELOPER-GA-30004/1467366133/) | Atos | Alpharetta, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Front-End Engineer](https://careers.capgemini.com/job/New-York%2C-NY-Front-End-Engineer-NY-10001/1467339233/) | Capgemini | New York, NY, United States | 45 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | date only | [Information Security Specialist](https://pemcco.bamboohr.com/careers/305) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
-| date only | [Specialist, Information Security](https://jobs.jobvite.com/arc-aspicio/job/ocEeBfwp) | Arc Aspicio | Washington, District Of Columbia, Unite… | 45 | rules: 6+ yrs exp; needs: Secret Clearance |
 
 </details>
