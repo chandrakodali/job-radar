@@ -1,4 +1,3 @@
-Join Span-03 waitlist Get API key
 How we work
 We are a small team. Research, engineering, design and go-to-market work side by side, and each person owns a problem end to end.
 Researchers train the models. Engineers and forward deployed engineers put them into production with customers. Sales and growth bring them to the teams that need them.
@@ -7,7 +6,6 @@ Our headquarters are in the SF Bay Area.
 Open roles
 Every open role, its description and its application are on our Y Combinator page . If no role fits, write to careers@respan.ai . We hire exceptional people first.
 About Contact
-Join the Span-03 waitlist
 Essential
 Remembers your preferences and keeps the site working.
 Analytics

@@ -2,7 +2,7 @@ Folo is the AI RSS Reader
 The AI that reads the internet for you,
 cutting through noise to surface the knowledge you actually care about.
 OpenAI News
-65.5K
+65.4K
 The OpenAI blog
 openai.com
 3Blue1Brown - YouTube

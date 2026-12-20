@@ -1,3 +1,4 @@
+Dashboard
 Open main menu
 Theme
 Turn your ideas into apps with full visual control
@@ -12,7 +13,8 @@ Hundreds of templates to start with
 Works with any backend, or create one
 Import, edit & export full code
 Human experts standing by
-Hire an expert to build your app
+Start building for free
+Import an existing app
 4.8 Avg Rating
 Trusted by 200k+ builders
 What's new

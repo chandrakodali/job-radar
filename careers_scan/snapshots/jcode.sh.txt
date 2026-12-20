@@ -285,6 +285,8 @@ commit Keep optional CPU load diagnostics unavailable on Android libc
 commit Recheck laptop presence after a phone session's first upload
 commit Embed reviewed CLI comparisons and refresh only opted-in stable Discord posts
 commit Carry the scoped preview marker through both native serverless agent loops
+docs update weekly stars chart
+commit Let pinned todo hosts match the progress rail and counts to their chrome
 v1.11.7
 2026-12-19 · 1d ago
 Release highlights.

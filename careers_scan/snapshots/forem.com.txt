@@ -6,89 +6,88 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Leaving a "Good Enough" Job Is Weirdly Harder Than Leaving a Bad One
-Financial comfort fuels chronic procrastination
-Aryan Choudhary
-Dec 19
-# discuss
-# career
-# careerdevelopment
-# mentalhealth
-11 reactions
-5 comments
-4 min read
-If AI writes the CRUD endpoints, where do junior developers learn the codebase?
-Dr Shivani Jain
+5 tools that helped me stop reaching for my phone between builds
+Pickups per day beat total hours
+James Anderson
 Dec 20
-# ai
-# beginners
-# webdev
-1 reaction
-1 comment
-2 min read
-How I Indexed 23,800+ Direct Company ATS Boards to Filter Out Ghost Jobs and Fake Remote Roles
-Alex Tar
-# python
-# saas
-5 reactions
-Add Comment
-Out of quota by Wednesday
-Matt Cockayne
-# agents
-# cost
-5 min read
-Deep Work and Energy Management OS: A Weekly Time-Block System That Fits Real Energy
-CareerNote
+# discuss
 # productivity
-# worklifebalance
-# flowstate
-10 min read
-Claude AI vs. Dedicated AI Resume Builders: Tailoring Your Tech Resume to a JD Without Sounding Like a Bot
-Shubham Ghanghotia
-Why Outlook Went Down in November 2026 — Cloud Outages Explained
-Skills 101
-# programming
-# interview
-6 min read
-I Checked 100 Active YC Startups' Career Pages — Ashby Owns 85.7% of Detectable ATS Platforms
-lalishka
-# api
-# hiring
-# startup
-I Think Programmers Are Selling the Wrong Part of Their Brain
-v. Splicer
-# learning
-3 reactions
-9 min read
-CompTIA Security+ SY0-801 PBQs: A Practical Playbook for Firewall ACLs, Log Triage, and Exam Pacing
-CertSimLab
-# cybersecurity
-# comptia
-# securityplus
+# mentalhealth
+# career
+27 reactions
+6 comments
 3 min read
-Talk to the super users before you write a line of code
-Jason Spight
-# architecture
-Icons on a Resume: Why Symbols Break ATS Text Extraction
-Muhammad Ali Mughal
-# resume
-# jobsearch
-# ats
+Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)
+Comments emphasize shipping ugly v1s fast
+Pratyush Ranjan Roul
+for Necoz
+# programming
+# tutorial
+50 reactions
+27 comments
+2 min read
+“We Built a Microservice.” The Interviewer Asked, “Why?”
+Qavilo Career
+# microservices
+# systemdesign
+5 reactions
+1 comment
 8 min read
-The Operator's Complete Index: 16 Practical Playbooks and 5 Prompt Packs (All Free to Read)
-# writing
-Voleon Interview Process & Questions
-Kevin Liu
-# softwareengineering
-The dry run said yes. The gate said no.
-bigdafeiyu
+Open Source Didn't Die in December. It Split Into Three. 🚪🚪🚪
+AheadKit
+# opensource
+Add Comment
+9 min read
+What production failure taught you the most in 2026?
+Kashif Manzer
+# devops
+Será que sou bom o suficiente?
+Bruno Andrade
+# beginners
+# motivation
+# braziliandevs
+How Developers Can Explain a Layoff in a Technical Interview
+Shyam
+# jobsearch
+# interview
+1 reaction
+5 min read
+How I built an AI product manager interview question drill on top of a portfolio rubric
+Jay
 # showdev
-# bots
+# ai
+# webdev
+6 min read
+CompTIA Security+ SY0-801 vs. SY0-701: Domain Weight Shifts, New AI/SSE Objectives, and a Practical Study Plan
+Jie Ying
+# security
+# comptia
+# cybersecurity
+AI Is Not Taking Every Job. It Is Taking the First Rung.
+Mohammad Hassan Amer
+# jobs
+I built a job board as an experiment for my friends — now opening it up for everyone (with a free MCP server)
+Chetan Saini
+# hiring
+# mcp
+Greenhouse job boards expose the application form of every job. Here is how to read it.
+Rowlinedata
+# python
+# api
+How to design a product that can grow itself 10x in year.
+Salem Evbogbai
+# productmanagement
+# leadership
+The product manager's checklist for launching a successful product
+The Support Ticket Skill AI Can't Do: Calming an Angry User
+Simant Dhakal
+# customersupport
+4 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
-Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
+Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Want to make DEV your full-time job? We're hiring a Community Manager!
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
@@ -106,10 +105,10 @@ A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
-Frontend in the Age of AI
-Why Learn Rust in 2026? A Developer's Guide
 How to Navigate Software Engineering in 2027
-Company career page scraper: every open job from any company, by name or domain
+Why Learn Rust in 2026? A Developer's Guide
+Frontend in the Age of AI
+A Late Interviewer: The 30-Minute Rule and What to Say
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account
