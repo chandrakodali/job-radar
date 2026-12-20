@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sun Dec 20, 11:15 AM CST from 16,194 company job boards and other sources.
+**341 jobs**, newest first. Updated Sun Dec 20, 11:57 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,551 matching jobs that job sites and feeds listed this week, 1,246 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (10)](#sunday-dec-13-10)
 
@@ -389,12 +391,16 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | 7:00 PM | [Cybersecurity Consultant, DFIR](https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/4057) | Twh | US | 75 | 1+ yrs exp |
 | 12:28 PM | [Test Administrator (Albany, NY)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26933) | Pearson | Albany, NY, United States (onsite) | 80 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1514)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1517)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:51 AM | [IT Junior Developer](https://senecaholdings.com/jobs/?gh_jid=4766149005) | Shinvestmentsllc | Remote (remote) | 52 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
+| 11:09 AM | [Core Systems Engineer](https://jobs.ashbyhq.com/Clera/70346335-817a-43d6-ad87-cbebf68e8d0b) | Clera | remote | 45 | rules: 8+ yrs exp; location unclear; sponsors visas; asks for 8+ year… |
+| 11:05 AM | [Full-Stack Software Engineer, Design](https://jobs.ashbyhq.com/Clera/c6b7f7d5-9d4c-46d6-a902-6f002bbbd7d3) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
+| 11:03 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/7ef581c8-959c-46fa-8ca0-12b31fe5b408) | Clera | San Francisco (onsite) | 85 | rules: 2+ yrs exp; sponsors visas; asks for 2+ years of experience |
 | date only | [Software Development Engineer Hybrid North Carolina](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030496EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Image Processing Software Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319065669) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:33 AM | [Technical Support Specialist](https://jobs.ashbyhq.com/mimica/5350929b-eff7-4cd1-8747-2d1944574ba3) | Mimica | LATAM; USA (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -625,7 +631,6 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | 8:51 AM | [Ford Racing Vehicle Dynamics Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75899) | Ford Motor Company | Allen Park, MI, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:51 AM | [Ford Racing Vehicle Dynamics Engineer](https://ford.eightfold.ai/careers/job/563568454403031) | Ford | Allen Park, MI, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:40 AM | [Desktop Support Analyst I](https://job-boards.greenhouse.io/dyopath/jobs/4737291006) | Dyopath | Santa Monica, CA | 70 | rules: entry-level title; 4+ yrs exp; asks for 4+ years of experience |
-| 8:04 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/57bcee70-2829-4cef-a554-cc60b6cf0d26) | Clera | San Francisco (onsite) | 55 | rules: 10+ yrs exp; sponsors visas; asks for 10+ years of experience |
 | 7:37 AM | [Network Technician](https://jobs.smartrecruiters.com/Brightspeed/744000167886320-network-technician) | Brightspeed | Fayetteville, NC, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 7:19 AM | [Basalt Solutions Consultant](https://jobs.gem.com/basalt-health/am9icG9zdDqDHmm4b_DUZ37ww14poADl) | Basalt Health | Remote US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:26 AM | [Tier 2 Support Engineer (SoCal)](https://jobs.lever.co/jobgether/03e7f48b-948c-4fe9-be81-5e447e95fc13) | Jobgether | US (remote) | 37 | rules: 7+ yrs exp; asks for 7+ years of experience |
@@ -792,8 +797,5 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | date only | [Cybersecurity Engineer](https://pemcco.bamboohr.com/careers/304) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Associate Simulation Software Engineer / Simulation Software Engineer](https://ngc.eightfold.ai/careers/job/1340072657077) | Ngc | Melbourne, FL, US; Oklahoma City, OK, US (onsite) | 90 | rules: entry-level title; 0-2 yrs exp; needs: CLEARANCE REQUIRED |
 | date only | [Systems Software Analyst](https://ngc.eightfold.ai/careers/job/1340075822770) | Ngc | New York, NY, US (remote) | 57 | rules: 4+ yrs exp; needs: CLEARANCE REQUIRED |
-| date only | [APPLICATION DEVELOPER](https://jobs.atos.net/job/Alpharetta-APPLICATION-DEVELOPER-GA-30004/1467366133/) | Atos | Alpharetta, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Front-End Engineer](https://careers.capgemini.com/job/New-York%2C-NY-Front-End-Engineer-NY-10001/1467339233/) | Capgemini | New York, NY, United States | 45 | rules: 9+ yrs exp; asks for 9+ years of experience |
-| date only | [Information Security Specialist](https://pemcco.bamboohr.com/careers/305) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 
 </details>
