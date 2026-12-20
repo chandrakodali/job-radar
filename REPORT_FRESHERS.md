@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**341 jobs**, newest first. Updated Sun Dec 20, 6:19 AM CST from 16,194 company job boards and other sources.
+**341 jobs**, newest first. Updated Sun Dec 20, 6:54 AM CST from 16,149 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 265 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,531 matching jobs that job sites and feeds listed this week, 1,240 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (57)](#monday-dec-14-57) · [Sun 13 (10)](#sunday-dec-13-10)
 
@@ -389,13 +391,14 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | 7:00 PM | [Cybersecurity Consultant, DFIR](https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/4057) | Twh | US | 75 | 1+ yrs exp |
 | 12:28 PM | [Test Administrator (Albany, NY)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26933) | Pearson | Albany, NY, United States (onsite) | 80 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1512)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1513)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer Hybrid North Carolina](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030496EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Image Processing Software Engineer](https://appliedmaterials.eightfold.ai/careers/job/790319065669) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 3:40 AM | [Application Security Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=9202107895672_27&lang=en_US) | 4E7045Bc 9C7F 4F9B Be17 00658… | Houston, XX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:26 PM (seen) | [IAM Analyst SailPoint 3473](https://geniusroad.catsone.com/careers/41437-General/jobs/16881039-IAM-Analyst--SailPoint-3473/) | Geniusroad |  | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [Quality Assurance Specialist  - Chicago](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7803) | Ipg | Chicago, IL, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -794,6 +797,5 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (6)](#saturday-dec-19-6) · [
 | date only | [Information Security Specialist](https://pemcco.bamboohr.com/careers/305) | Pemcco | Washington, District of Columbia | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | date only | [Specialist, Information Security](https://jobs.jobvite.com/arc-aspicio/job/ocEeBfwp) | Arc Aspicio | Washington, District Of Columbia, Unite… | 45 | rules: 6+ yrs exp; needs: Secret Clearance |
 | date only | [Associate Computer Systems Security Analyst - Roy Utah](https://ngc.eightfold.ai/careers/job/1340075956156) | Ngc | Roy, UT, US (onsite) | 75 | rules: entry-level title; 4+ yrs exp; needs: security clearance |
-| date only | [Data Solution Engineer](https://apply.workable.com/aretum/j/7222FB19DF/) | Aretum | McLean, Virginia, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
