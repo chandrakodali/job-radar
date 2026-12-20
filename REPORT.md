@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**196 jobs**, newest first. Updated Sun Dec 20, 12:55 PM CST from 16,194 company job boards and other sources.
+**196 jobs**, newest first. Updated Sun Dec 20, 1:07 PM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 125 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,036 matching jobs that job sites and feeds listed this week, 1,315 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (43)](#thursday-dec-17-43) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (3)](#sunday-dec-13-3)
 
@@ -244,12 +246,14 @@ Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 11:00 PM | [Platform Engineer II-Security](https://careers-stifel.icims.com/jobs/13886/platform-engineer-ii-security/job) | Stifel | Memphis, TN, United States | 70 | 2+ yrs exp |
 | 11:00 PM | [Platform Engineer II-Cloud - Azure](https://careers-stifel.icims.com/jobs/13887/platform-engineer-ii-cloud---azure/job) | Stifel | Memphis, TN, United States | 70 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (315)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (317)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:03 PM | [Senior Core Infrastructure Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/352986) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 40 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 1:03 PM | [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/352950) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 35 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 9:33 PM | [Software Engineer — Data Infrastructure & Tooling](https://jobs.ashbyhq.com/1x/dde9aabc-bfed-4e12-b339-376458dca50e) | 1X | San Carlos, CA (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:07 PM (seen) | [Senior ML Ops Engineer](https://app.careerpuck.com/job-board/trustly/job/Ws1uQfoh) | Trustly | San Francisco, New York +1 more (hybrid) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 6:37 PM (seen) | [Senior Build Reliability Engineer (Machine Shop)](https://impulsespace.pinpointhq.com/en/postings/77101b14-ef90-4189-b089-f0b77b6dd1f8) | Impulse Space | Redondo Beach (onsite) | 35 | rules: 7+ yrs exp; senior title; needs: ITAR |
