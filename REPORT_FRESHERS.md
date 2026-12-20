@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**359 jobs**, newest first. Updated Sun Dec 20, 2:24 PM CST from 17,110 company job boards and other sources.
+**359 jobs**, newest first. Updated Sun Dec 20, 3:01 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 269 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,562 matching jobs that job sites and feeds listed this week, 1,250 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (6)](#sunday-dec-20-6) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (63)](#wednesday-dec-16-63) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (9)](#sunday-dec-13-9)
 
@@ -407,7 +409,7 @@ Jump to: [Sun 20 (6)](#sunday-dec-20-6) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 9:23 PM (seen) | [Helpdesk Associate](https://ats.rippling.com/linxup/jobs/9c667745-de39-49a1-b40f-e17b7f3e7c64) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
 | 7:00 PM | [Cybersecurity Consultant, DFIR](https://jobs.dayforcehcm.com/en-US/twh/CANDIDATEPORTAL/jobs/4057) | Twh | US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1656)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1657)
 
 <details><summary>Show</summary>
 
@@ -415,6 +417,7 @@ Jump to: [Sun 20 (6)](#sunday-dec-20-6) · [Sat 19 (7)](#saturday-dec-19-7) · [
 |---|---|---|---|---:|---|
 | 6:19 PM | [Mixed Reality Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079194625_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 75 | rules: 2+ yrs exp; needs: Secret Clearance |
 | 6:16 PM | [Video Teleconference Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079645936_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 75 | rules: 2+ yrs exp; needs: Top Secret Clearance |
+| 2:45 PM | [Software Engineer - Risk Team](https://jobs.ashbyhq.com/rainforest-pay/29bf40f3-43af-4117-965e-5c3ed022c521) | Rainforest Pay | Atlanta HQ (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:00 PM (seen) | [Cleared Junior Pega Application Developer Hybrid](https://azusasolutions.catsone.com/careers/99566-General/jobs/16851028-Cleared-Junior-Pega-Application-Developer--Hybrid/) | Azusasolutions |  | 60 | rules: entry-level title; needs: Top Secret Clearance |
 | 2:00 PM (seen) | [Technology Specialist 1](https://holtgrp.pinpointhq.com/en/postings/d8d8da80-2ff7-4840-a0bc-3627ecfe17c3) | Holtgrp | Grand Prairie (onsite) | 70 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
 | 2:00 PM (seen) | [Asset Technology Field Technician 1](https://holtgrp.pinpointhq.com/en/postings/2a689e2f-53c7-44af-b4de-a96eac0d9a76) | Holtgrp | Georgetown (onsite) | 55 | rules: entry-level title; 3+ yrs exp; location unclear; asks for 3+ y… |
@@ -812,6 +815,5 @@ Jump to: [Sun 20 (6)](#sunday-dec-20-6) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 2:36 PM | [Technology Transfer Project Engineer (R&D)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020671) | Texas Instruments | Dallas, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:33 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207705346479_230&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 2:30 PM | [Business Intelligence Developer](https://job-boards.greenhouse.io/woolpert/jobs/4541376009) | Woolpert | Remote - United States (remote) | 52 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
-| 2:28 PM | [Help Desk Support 1 (Full Time)](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6093) | Erou Fa Us2 Oraclecloud Com | Fairfield, CA, United States (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 
 </details>
