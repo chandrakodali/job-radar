@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**195 jobs**, newest first. Updated Sun Dec 20, 10:57 AM CST from 16,194 company job boards and other sources.
+**196 jobs**, newest first. Updated Sun Dec 20, 11:07 AM CST from 16,149 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 125 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 20 (1)](#sunday-dec-20-1) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (43)](#thursday-dec-17-43) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (3)](#sunday-dec-13-3)
+Coverage check: of 2,017 matching jobs that job sites and feeds listed this week, 1,307 (64%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Sunday, Dec 20 (1)
+Jump to: [Sun 20 (2)](#sunday-dec-20-2) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (43)](#thursday-dec-17-43) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (3)](#sunday-dec-13-3)
+
+## Sunday, Dec 20 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:03 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/7ef581c8-959c-46fa-8ca0-12b31fe5b408) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas |
 | 8:46 AM | [Infrastructure Engineer III](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26018107) | Egug Fa Us2 Oraclecloud Com | Sunrise, FL, United States (hybrid) | 55 | senior title, years not stated |
 
 ## Saturday, Dec 19 (13)
