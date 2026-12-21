@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Sun Dec 20, 6:12 PM CST from 17,110 company job boards and other sources.
+**56 jobs**, newest first. Updated Sun Dec 20, 7:03 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 925 matching jobs that job sites and feeds listed this week, 471 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (11)](#monday-dec-14-11) · [Sun 13 (1)](#sunday-dec-13-1)
 
@@ -94,7 +96,7 @@ Jump to: [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) ·
 |---|---|---|---|---:|---|
 | 11:00 PM | [Cisco Network Engineer](https://careers-alliedconsultants.icims.com/jobs/9348/cisco-network-engineer/job) | Allied Consultants, Inc. | Austin, TX, United States | 60 | staffing/consulting firm: verify it's real |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (95)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
@@ -191,7 +193,6 @@ Jump to: [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) ·
 | 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; network work in the text; needs: Security Clearance |
 | 11:00 PM | [Telecommunications Engineer Senior](https://careers-allnativegroup.icims.com/jobs/11135/telecommunications-engineer-senior/job) | All Native Group | Washington, DC, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 11:00 PM | [Senior Network & Cloud Security Engineer](https://careers-dminc.icims.com/jobs/29497/senior-network-%26-cloud-security-engineer/job) | DMI | Crownsville, MD, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
 | 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 30 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
 | 4:18 PM | [Senior Systems Engineer (Linux / Virtualization)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201467148043_34&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 15 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
 | date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 33 | rules: 5+ yrs exp; needs: Security Clearance |
