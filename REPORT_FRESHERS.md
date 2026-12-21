@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**359 jobs**, newest first. Updated Sun Dec 20, 10:00 PM CST from 17,065 company job boards and other sources.
+**358 jobs**, newest first. Updated Sun Dec 20, 10:23 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 272 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,157 matching jobs that job sites and feeds listed this week, 1,094 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (6)](#sunday-dec-13-6)
+Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (5)](#sunday-dec-13-5)
 
 ## Monday, Dec 21 (3)
 
@@ -403,7 +401,7 @@ Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Sun 20 (7)](#sunday-dec-20-7) · [Sa
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Sunday, Dec 13 (6)
+## Sunday, Dec 13 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -412,7 +410,6 @@ Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Sun 20 (7)](#sunday-dec-20-7) · [Sa
 | 11:00 PM | [Data Center Technicians Entry Level and Experienced](https://jobs-veteransprime.icims.com/jobs/4602/data-center-technicians-entry-level-and-experienced/job) | Veterans Prime, Inc. | San Antonio, TX, United States | 75 | entry-level title |
 | 11:00 PM | [Refrigeration (Cascade & Compound systems) Start Up Technician](https://careers-emcorgroup.icims.com/jobs/1429/refrigeration-%28cascade-%26-compound-systems%29-start-up-technician/job) | EMCOR Group | Raleigh, NC, United States (remote) | 72 | 0-2 yrs exp |
 | 10:25 PM (seen) | [Automation Support Engineer (Contractor)](https://app.careerpuck.com/job-board/color-health/job/bzc6WP68) | Color Health | South San Francisco, California | 60 | 1+ yrs exp |
-| 10:02 PM | [Automation Support Engineer (Contractor)](https://jobs.ashbyhq.com/color-health/ad9f1148-5ddd-4bf2-90fd-8b9bf612d035) | Color | South San Francisco, California | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1626)
 
