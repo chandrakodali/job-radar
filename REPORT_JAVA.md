@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Mon Dec 21, 9:28 AM CST from 17,065 company job boards and other sources.
+**67 jobs**, newest first. Updated Mon Dec 21, 9:51 AM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 3,987 matching jobs that job sites and feeds listed this week, 2,198 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (12)](#monday-dec-14-12)
 
@@ -102,7 +100,7 @@ Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | date only | [Software Engineer](https://paypal.eightfold.ai/careers/job/274923311654) | PayPal | Scottsdale, AZ, US (onsite) | 50 | 3+ yrs exp; requires Java |
 | date only | [Java Full Stack Developer - Dallas, TX](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27592) | Photon | United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (85)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (84)
 
 <details><summary>Show</summary>
 
@@ -188,7 +186,6 @@ Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/oEzdBfwL) | Visionist | Columbia, MD, United States; Laurel, MD… | 30 | rules: 6+ yrs exp; requires Java; needs: security clearance |
 | date only | [Full stack-Backend cloud developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-stack-Backend-cloud-developer-NY-10001/1466062433/) | Capgemini | New York, NY, United States | 30 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
 | date only | [Full Stack Java and Angular Developer](https://citi.eightfold.ai/careers/job/859039356608) | Citi | Irving, TX, US; Jacksonville, FL, US (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 8:39 AM | [Sr Backend Software Developer, Data Catalog](https://virtasant.teamtailor.com/jobs/8884017-sr-backend-software-developer-data-catalog) | Virtasant | Austin, United States | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 12:00 AM | [Sr. Software Engineer](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105738) | Mydayforce | Minneapolis, MN, US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:00 PM | [Full Stack Developer](https://careers-steampunk.icims.com/jobs/10203/full-stack-developer/job) | Steampunk | McLean, VA, United States | 35 | rules: 5+ yrs exp; E-Verify; requires Java; asks for 5+ years of expe… |
 | 8:49 PM | [Back End Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201271371616_54&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 30 | rules: 4+ yrs exp; requires Java; needs: U.S. Citizenship is required |
