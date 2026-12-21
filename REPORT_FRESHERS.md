@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**352 jobs**, newest first. Updated Mon Dec 21, 11:31 AM CST from 17,065 company job boards and other sources.
+**351 jobs**, newest first. Updated Mon Dec 21, 11:55 AM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-320 repeat listings (same company and title in another place or on another source) are merged into one row.
+316 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,213 matching jobs that job sites and feeds listed this week, 1,114 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (10)](#sunday-dec-20-10) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (59)](#friday-dec-18-59) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (37)](#monday-dec-14-37)
+Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (10)](#sunday-dec-20-10) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (59)](#friday-dec-18-59) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (36)](#monday-dec-14-36)
 
 ## Monday, Dec 21 (26)
 
@@ -88,7 +86,7 @@ Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (10)](#sunday-dec-20-10) ·
 | 4:23 PM | [Associate Analyst – Enterprise Intelligence](https://jobs.smartrecruiters.com/INXInternationalInkCo/744000167972490-associate-analyst-enterprise-intelligence-) | INXInternationalInkCo | Schaumburg, IL, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:44 PM | [Embedded Security Operations Center Operator](https://jobs.smartrecruiters.com/SibyllineLtd/744000167967314-embedded-security-operations-center-operator) | SibyllineLtd | Santa Monica, CA, United States +1 more | 75 | 1+ yrs exp; repost |
 | 3:38 PM | [Software Engineer I, Product Engineering - Discovery & Recommendations](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | Twitch | San Francisco, CA | 85 | entry-level title; 1+ yrs exp |
-| 3:22 PM | [Test Center Administrator (Austin, TX - 12345 N Lamar Blvd)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27023) | Pearson | Austin, TX, United States +9 more (onsite) | 80 | 1+ yrs exp |
+| 3:22 PM | [Test Center Administrator (Austin, TX - 12345 N Lamar Blvd)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27023) | Pearson | Austin, TX, United States +8 more (onsite) | 80 | 1+ yrs exp |
 | 1:52 PM | [Software Engineer, Continuous Integration](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) | Roblox | San Mateo, CA, United States | 75 | 1+ yrs exp |
 | 1:45 PM | [Product Test Engineer I](https://job-boards.greenhouse.io/iconcareers/jobs/6301494004) | Iconcareers | Austin, Texas, United States | 75 | entry-level title |
 | 1:29 PM | [Software Engineer, Account Authentication](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) | Roblox | San Mateo, CA, United States | 75 | 1+ yrs exp |
@@ -208,7 +206,7 @@ Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (10)](#sunday-dec-20-10) ·
 | 9:58 AM | [Graduate - Space & Defense Field Application Engineer](https://infineon.eightfold.ai/careers/job/563808972491923) | Infineon | El Segundo, CA, US; Dallas, TX, US; And… (onsite) | 80 | entry-level title |
 | 9:55 AM (seen) | [early career id c enterprise systems engineer](https://careers-bnh.icims.com/jobs/27231/early-career-id%26c-enterprise-systems-engineer/job) | Beyond New Horizons |  | 55 | entry-level title; location unclear |
 | 8:55 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000267514852/Junior-Java-Developer-ID101083) | Agileengine | Boston, United States +22 more | 60 | entry-level title |
-| 8:52 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24711) | Conduent | El Paso, TX, United States +1 more (onsite) | 80 | entry-level title |
+| 8:52 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24711) | Conduent | El Paso, TX, United States (onsite) | 80 | entry-level title |
 | 6:24 AM | [Full Stack Engineer I](https://jobs.lever.co/jobgether/8b1c3c36-9f5e-480d-9673-a7b720c32b79) | Jobgether | US (remote) | 82 | entry-level title; 0-2 yrs exp |
 | 5:39 AM | [System Administrator, Bureau of IT Infrastructure and Support Services](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504961-system-administrator-bureau-of-it-infrastructure-and-support-services) | Cityofnewyork | Long Island City, NY, United States | 75 | entry level (from the text) |
 | 5:25 AM | [Systems Integration Specialist, Bureau of Bronx Neighborhood Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504736-systems-integration-specialist-bureau-of-bronx-neighborhood-health) | Cityofnewyork | New York City, NY, United States | 75 | entry level (from the text) |
@@ -360,7 +358,7 @@ Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (10)](#sunday-dec-20-10) ·
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (37)
+## Monday, Dec 14 (36)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -400,7 +398,6 @@ Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (10)](#sunday-dec-20-10) ·
 | 12:27 PM | [Refractory Support Specialist I](https://egmk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4666) | Egmk Fa Us6 Oraclecloud Com | Osceola, AR, United States (onsite) | 80 | entry-level title |
 | 12:14 PM | [Member Support Specialist](https://jobs.lever.co/jobgether/ce0de0ca-4b99-4e08-9c84-dca2ba64e7f9) | Jobgether | US (remote) | 72 | 1+ yrs exp |
 | 12:06 PM | [Technology Technician - Belleview Elementary School](https://enmv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1015116) | Enmv Fa Us2 Oraclecloud Com | CO, United States | 75 | 1+ yrs exp |
-| 11:48 AM | [Integrated Systems Technician Trainee](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5509963008) | VSC Fire & Security | Dallas, Texas, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1626)
 
