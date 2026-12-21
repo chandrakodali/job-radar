@@ -1,17 +1,23 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Mon Dec 21, 10:54 AM CST from 17,110 company job boards and other sources.
+**68 jobs**, newest first. Updated Mon Dec 21, 11:33 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-83 repeat listings (same company and title in another place or on another source) are merged into one row.
+85 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (12)](#monday-dec-14-12)
+Coverage check: of 4,003 matching jobs that job sites and feeds listed this week, 2,202 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (2)
+Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (7)](#monday-dec-14-7)
+
+## Monday, Dec 21 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:33 AM (seen) | [Jr. Software Engineer](https://app.dover.com/apply/ixopay/7226faa9-d1c6-40c1-962f-dcced66b1f6a) | Ixopay | United States (remote) | 52 | entry-level title; 1+ yrs exp; requires Java |
+| 10:57 AM | [Software Engineer FullStack Springbt Pr](https://softtek.eightfold.ai/careers/job/893399325601) | Softtek | MX (remote) | 42 | location unclear; requires Java |
+| 10:55 AM | [Software Engineer (Java/AWS/Kotlin)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814647) | JP Morgan Chase | NY, United States | 60 | 3+ yrs exp |
+| 10:45 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83428) | BNY | Lake Mary, FL, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 | 10:08 AM | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943) | JP Morgan Chase | Palo Alto, CA, United States; Tampa, FL… | 55 | 2+ yrs exp; requires Java |
 | 9:55 AM | [Software Engineer FullStack Azure Sr](https://softtek.eightfold.ai/careers/job/893399326799) | Softtek | MX (remote) | 32 | senior title, years not stated; location unclear; requires Java |
 
@@ -90,7 +96,7 @@ Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Fri 18 (20)](#friday-dec-18-20) · [
 | 7:10 AM | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobs.lever.co/jobgether/8c2b543b-d6ed-4e39-9497-9296343f81f8) | Jobgether | US (remote) | 57 | 3+ yrs exp |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
-## Monday, Dec 14 (12)
+## Monday, Dec 14 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -101,11 +107,6 @@ Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Fri 18 (20)](#friday-dec-18-20) · [
 | 1:43 PM | [Senior Software Engineer - Java/Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806411) | JP Morgan Chase | Jersey City, NJ, United States; Wilming… | 55 | senior title, years not stated |
 | 12:40 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353882) | Oracle | Seattle, WA, United States | 50 | 2+ yrs exp; requires Java |
 | 12:08 PM | [Software Engineer, Data Platform](https://jobs.lever.co/gridware/60d4ea34-08c4-43ef-8101-40137f2dc6e2) | Gridware | San Francisco, CA (hybrid) | 65 | 2+ yrs exp; requires Java |
-| date only | [Full Stack Developer](https://apply.workable.com/weekday-1/j/564E23B321/) | Weekday AI | United States (remote) | 47 | requires Java |
-| date only | [Java Applications Development](https://citi.eightfold.ai/careers/job/859037944001) | Citi | SG (hybrid) | 60 | 3+ yrs exp; location unclear |
-| date only | [Senior Software Engineer- Backend Java](https://paypal.eightfold.ai/careers/job/274923988960) | PayPal | Scottsdale, AZ, US (onsite) | 65 | 3+ yrs exp; senior title |
-| date only | [Software Engineer](https://paypal.eightfold.ai/careers/job/274923311654) | PayPal | Scottsdale, AZ, US (onsite) | 50 | 3+ yrs exp; requires Java |
-| date only | [Java Full Stack Developer - Dallas, TX](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27592) | Photon | United States | 65 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (83)
 
