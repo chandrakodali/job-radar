@@ -1,6 +1,6 @@
 # Auto Radar: latest matches
 
-Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Sun Dec 20, 06:10 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
@@ -8,9 +8,9 @@ Last new match: **Sun Dec 20, 06:10 PM EST**. Score is 0–100 and uses no AI: t
 
 Nothing posted in the last 24 hours.
 
-## Found in the last 60 days, posted earlier (2204)
+## Found in the last 60 days, posted earlier (2203)
 
-Showing the 400 best of 2204; the rest are in the full history file.
+Showing the 400 best of 2203; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -300,7 +300,7 @@ Showing the 400 best of 2204; the rest are in the full history file.
 | 76 | [Senior TCMS Engineer](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Hagerstown-Maryland-United-States/Senior-TCMS-Engineer_R0138265) | Hitachi | Hagerstown, Maryland, United States (onsite) | Oct 05 | Requirements engineering, C, Embedded software, C++, Simulink, Model-based design, MATLAB… | – | 5+ yrs; open 76 days |
 | 76 | [Bare Metal Embedded Firmware Engineer (C, Microcontrollers)](https://jobs.smartrecruiters.com/Wabtec/3743990015908316-bare-metal-embedded-firmware-engineer-c-microcontrollers-) | Wabtec | Salem, VA, United States | Oct 05 | Embedded software, MATLAB, C, CAN/CAN FD, C++, Unit testing, Jenkins/CI, Controls/algorit… | Device drivers/BSP, Hardware design (FPGA/PCB/analog), NI t… | 5+ yrs; open 76 days |
 | 76 | [Software Validation Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72173) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 06 | Functional safety, MATLAB, Requirements engineering, CAN/CAN FD, Embedded software, Autom… | HIL testing, Battery/BMS, Test automation scripting, LIN, S… | 2+ yrs; open 75 days |
-| 76 | [GNC Engineer II (Autonomy Solutions)  (Dallas/Ft Worth, TX or Tempe, …](https://jobs.dayforcehcm.com/en-US/kubota/candidateportal/jobs/13544) | Kubota | Tempe, AZ, US; Grapevine, TX, US | Oct 07 | Simulink, Model-based design, Auto code generation, Functional safety, MATLAB, Embedded s… | – | open 74 days |
+| 76 | [GNC Engineer II (Autonomy Solutions)  (Dallas/Ft Worth, TX or Tempe, …](https://jobs.dayforcehcm.com/en-US/kubota/candidateportal/jobs/13544) | Kubota | Tempe, AZ, US; Grapevine, TX, US | Oct 07 | Simulink, Model-based design, Auto code generation, Functional safety, MATLAB, Embedded s… | – | open 75 days |
 | 76 | [Embedded Firmware Specialist](https://eaton.eightfold.ai/careers/job/687239826309) | Eaton | Raleigh, NC, US (onsite) | Oct 21 | C, Embedded software, C++, Simulink, Stateflow, Requirements engineering, Auto code gener… | Hardware design (FPGA/PCB/analog), Inverter/power electroni… | 6+ yrs; open 60 days; sponsors visas |
 | 76 | [Senior Controls Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990016316437-senior-controls-engineer) | Wabtec | Erie, PA, United States (hybrid) | Oct 21 | Simulink, Model-based design, MATLAB, Controls/algorithms, Simulation and modeling, Vehic… | – | open 60 days |
 | 76 | [Senior Embedded Software Engineer](https://jobs.smartrecruiters.com/Intuitive/744000157451449-senior-embedded-software-engineer) | Intuitive Surgical | Sunnyvale, CA, United States | Oct 23 | C, CAN/CAN FD, Embedded software, SWC/RTE design, C++, Jenkins/CI, Python, Git, Software … | – | 6+ yrs (MS path) |
