@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Sun Dec 20, 10:25 PM CST from 17,110 company job boards and other sources.
+**55 jobs**, newest first. Updated Sun Dec 20, 11:02 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (11)](#monday-dec-14-11) · [Sun 13 (1)](#sunday-dec-13-1)
+Coverage check: of 944 matching jobs that job sites and feeds listed this week, 483 (51%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (11)](#monday-dec-14-11)
 
 ## Friday, Dec 18 (9)
 
@@ -87,12 +89,6 @@ Jump to: [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) ·
 | date only | [Senior Network Analyst](https://careers.acuityinc.com/job/Atlanta-Senior-Network-Analyst-GA-30309/1458571500/) | Acuity | Atlanta, GA, US | 65 | 4+ yrs exp; senior title; E-Verify |
 | date only | [Desktop & Network Support Specialist](https://uintahut.bamboohr.com/careers/311) | Uintahut | Vernal, Utah | 33 | 3+ yrs exp; network work in the text |
 | 10:37 AM | [Senior Cloud Network Engineer](https://jobs.workable.com/view/x16ueM6mTZjuzuePZfsejz/senior-cloud-network-engineer-in-bulverde-at-futurex) | Futurex | Bulverde, Texas (onsite) | 60 | senior title, years not stated |
-
-## Sunday, Dec 13 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Cisco Network Engineer](https://careers-alliedconsultants.icims.com/jobs/9348/cisco-network-engineer/job) | Allied Consultants, Inc. | Austin, TX, United States | 60 | staffing/consulting firm: verify it's real |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
