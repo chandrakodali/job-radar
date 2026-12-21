@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Mon Dec 21, 12:34 PM CST from 17,065 company job boards and other sources.
+**67 jobs**, newest first. Updated Mon Dec 21, 12:57 PM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-85 repeat listings (same company and title in another place or on another source) are merged into one row.
+80 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 4,034 matching jobs that job sites and feeds listed this week, 2,212 (54%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (6)](#monday-dec-14-6)
+Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (5)](#monday-dec-14-5)
 
 ## Monday, Dec 21 (7)
 
@@ -97,7 +95,7 @@ Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (20)](#friday-dec-18-20) · [
 | 7:10 AM | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobs.lever.co/jobgether/8c2b543b-d6ed-4e39-9497-9296343f81f8) | Jobgether | US (remote) | 57 | 3+ yrs exp |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
-## Monday, Dec 14 (6)
+## Monday, Dec 14 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -106,7 +104,6 @@ Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (20)](#friday-dec-18-20) · [
 | 2:31 PM | [Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477136?t=gh_src=&gh_jid=8477136) | Robinhood | Menlo Park, CA +1 more | 38 | 3+ yrs exp; requires Java |
 | 2:13 PM | [Hiring - SRE Engineer - DevOps with .Net or Java and (Python)](https://jobs.workable.com/view/kZQPAg6vzs4y84dYudLBX5/hiring---sre-engineer---devops-with-.net-or-java-and-(python)-in-irving-at-stradit) | StradIT | Irving, Texas (onsite) | 70 |  |
 | 1:43 PM | [Senior Software Engineer - Java/Python](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806411) | JP Morgan Chase | Jersey City, NJ, United States; Wilming… | 55 | senior title, years not stated |
-| 12:40 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353882) | Oracle | Seattle, WA, United States | 50 | 2+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (84)
 
