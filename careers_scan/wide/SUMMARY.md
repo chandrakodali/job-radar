@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-20.
+Updated 2026-12-21.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,11 +8,11 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 26127
-- 2: 143303
-- 3: 406535
-- 4: 119822
-- 5: 38927
+- 1: 26069
+- 2: 143323
+- 3: 406563
+- 4: 119829
+- 5: 38930
 - 9: 128998
 
 ## By category
@@ -20,29 +20,29 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - unknown: 128998
 - ats: 54130
 - blocked: 3828
-- careers_page_unclear: 377899
-- doc: 1573
-- email: 69303
+- careers_page_unclear: 377927
+- doc: 1572
+- email: 69289
 - external_board: 9570
-- form: 98554
+- form: 98531
 - js_only: 621
-- no_careers_page: 56122
+- no_careers_page: 56129
 - no_openings: 28636
-- robots_disallowed: 9766
-- unreachable: 24712
+- robots_disallowed: 9768
+- unreachable: 24713
 
 ## By us
 
 - unknown: 128998
-- non_us: 49454
-- unknown: 381602
-- us: 303658
+- non_us: 49458
+- unknown: 381601
+- us: 303655
 
 ## By via
 
 - unknown: 128998
-- archive: 59430
-- live: 675284
+- archive: 59085
+- live: 675629
 
 ## Tier 1 sites
 
@@ -100,6 +100,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Septic Service in Kansas City (honey-wagonkc.com)
+- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -164,7 +165,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 1Plan (1plan.com)
 - 1st Choice Beauty Supply - Beauty One Stop (1stchoicebeauty.com)
 - 1st4connect (1st4connect.com)
-- 1stopVAT (1stopvat.com)
 - 1Trooper (1trooper.com)
 - 1Win APK (1winapk.com)
 - 1xBet (1xbetcasinoca.com)
@@ -206,7 +206,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3 Bigs - (3bigs.com)
 - 3 Day Weekends 4 L 1 (mastercourseportal.wixsite.com)
 - 3 Percent Media (3percentmedia.com)
-- 3000 Miles to a Cure (3000milestoacure.com)
 - 300Feetout (300feetout.com)
 - 301 Moved Permanently (stars-edu.com)
 - 305Coders (305coders.com)
@@ -228,7 +227,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
-- 3D Architectural Visualization (yantramstudio.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
@@ -246,3 +244,5 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3IS, Inc. (3iscorp.com)
 - 3llideas.com (3llideas.com)
 - 3N&M INNOVATION (3nminnovation.com)
+- 3P Services: Join Our Global Team (3p-services.com)
+- 3P Technology (3ptechnology.com)
