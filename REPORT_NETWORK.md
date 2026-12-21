@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Mon Dec 21, 3:00 PM CST from 17,065 company job boards and other sources.
+**54 jobs**, newest first. Updated Mon Dec 21, 3:23 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,061 matching jobs that job sites and feeds listed this week, 555 (52%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (7)](#monday-dec-14-7)
+Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (6)](#monday-dec-14-6)
 
 ## Monday, Dec 21 (5)
 
@@ -83,7 +81,7 @@ Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 65 |  |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 85 | entry-level title; 2+ yrs exp |
 
-## Monday, Dec 14 (7)
+## Monday, Dec 14 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -93,7 +91,6 @@ Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 4:24 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731381) | Knight Federal Solutions Inc | Virginia Beach, VA, United States | 60 | 4+ yrs exp |
 | 3:38 PM | [Network Engineer 2 (Commerce IT)](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33812) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 50 | 3+ yrs exp |
 | 3:37 PM | [Network Engineer](https://jobs.ashbyhq.com/ReflexRobotics/a339dd2b-3fae-4406-aa57-bbf143c91989) | Reflex Robotics | NYC / SF (onsite) | 70 |  |
-| 3:07 PM | [Network Administrator](https://jobs.smartrecruiters.com/PublicStorage/744000167035810-network-administrator) | PublicStorage | Frisco, TX, United States | 55 | 3+ yrs exp; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
