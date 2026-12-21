@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**199 jobs**, newest first. Updated Mon Dec 21, 2:37 PM CST from 17,065 company job boards and other sources.
+**196 jobs**, newest first. Updated Mon Dec 21, 2:59 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 118 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,707 matching jobs that job sites and feeds listed this week, 1,041 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (23)](#monday-dec-21-23) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (13)](#monday-dec-14-13)
+Jump to: [Mon 21 (23)](#monday-dec-21-23) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (10)](#monday-dec-14-10)
 
 ## Monday, Dec 21 (23)
 
@@ -231,7 +229,7 @@ Jump to: [Mon 21 (23)](#monday-dec-21-23) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Monday, Dec 14 (13)
+## Monday, Dec 14 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -245,9 +243,6 @@ Jump to: [Mon 21 (23)](#monday-dec-21-23) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 3:33 PM | [Sr. AI Infrastructure/Platform Engineer](https://careers.rivian.com/jobs/41605?lang=en-us) | Rivian | Palo Alto, California; Irvine, Californ… | 55 | senior title, years not stated |
 | 3:10 PM | [Site Reliability Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4551918009) | Rothera | Chicago, IL, New York City, NY | 60 | 3+ yrs exp |
 | 3:07 PM | [Senior Software Engineer - Linux Platform Engineer (CoreAI)](https://microsoft.eightfold.ai/careers/job/1970393557072824) | Microsoft | Redmond, WA, US (onsite) | 65 | 4+ yrs exp; senior title |
-| 2:51 PM | [Associate Platform Engineer](https://www.bridgewaybentech.com/job-posting?gh_jid=8985797002) | Bridgeway | Remote (remote) | 77 | entry-level title; 1+ yrs exp; location unclear |
-| 2:45 PM | [Platform Engineer, Builder Experience](https://jobs.ashbyhq.com/oneapp/fbc0f334-5613-41fc-b5d7-87f2e5a20bee) | ONE Finance | United States (Remote) (remote) | 72 | 2+ yrs exp |
-| 2:42 PM | [Infrastructure Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210768519) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (323)
 
