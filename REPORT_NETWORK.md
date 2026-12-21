@@ -1,17 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Mon Dec 21, 10:18 AM CST from 17,110 company job boards and other sources.
+**54 jobs**, newest first. Updated Mon Dec 21, 11:02 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-18 repeat listings (same company and title in another place or on another source) are merged into one row.
+19 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (11)](#monday-dec-14-11)
+Coverage check: of 1,024 matching jobs that job sites and feeds listed this week, 531 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (1)
+Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (8)](#monday-dec-14-8)
+
+## Monday, Dec 21 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:22 AM | [Managed Services Consultant, Network Security](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168270943-managed-services-consultant-network-security) | CheckPointSoftwareTechnologie… | Dallas, TX, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship; network work in the text |
+| 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 80 | 2+ yrs exp |
 | 12:04 AM | [Senior .NET Engineer](https://jobs.lever.co/jobgether/b47ccff9-f394-447b-b968-00b366c1644e) | Jobgether | US (remote) | 57 | 3+ yrs exp; senior title |
 
 ## Friday, Dec 18 (9)
@@ -28,7 +32,7 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 7:37 AM | [Network Technician](https://jobs.smartrecruiters.com/Brightspeed/744000167886320-network-technician) | Brightspeed | Fayetteville, NC, United States | 60 | 3+ yrs exp |
 | 6:21 AM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167871259-network-engineer) | Jobs for Humanity | New York, NY, United States (remote) | 62 |  |
 
-## Thursday, Dec 17 (10)
+## Thursday, Dec 17 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -41,7 +45,6 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 1:41 PM | [Senior Infrastructure Engineer - Network & Cloud](https://jobs.workable.com/view/1YcZ6L1FFcW8zFgLDHme3d/hybrid-senior-infrastructure-engineer---network-%26-cloud-in-hillside-at-community-foodbank-of-new-jersey) | Community FoodBank of New Jer… | Hillside, New Jersey (hybrid) | 45 | senior title, years not stated; network work in the text |
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear; network work in the text |
 | 10:53 AM | [.NET Engineer](https://jobs.ashbyhq.com/leantechniques/a62643fe-2eff-4160-8529-4184c7e740e1) | Lean TECHniques | Remote (remote) | 62 |  |
-| 8:19 AM | [Managed Services Consultant, Network Security](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000167685689-managed-services-consultant-network-security) | CheckPointSoftwareTechnologie… | Dallas, TX, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship; network work in the text |
 
 ## Wednesday, Dec 16 (11)
 
@@ -78,7 +81,7 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 65 |  |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 85 | entry-level title; 2+ yrs exp |
 
-## Monday, Dec 14 (11)
+## Monday, Dec 14 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -90,9 +93,6 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 3:37 PM | [Network Engineer](https://jobs.ashbyhq.com/ReflexRobotics/a339dd2b-3fae-4406-aa57-bbf143c91989) | Reflex Robotics | NYC / SF (onsite) | 70 |  |
 | 3:07 PM | [Network Administrator](https://jobs.smartrecruiters.com/PublicStorage/744000167035810-network-administrator) | PublicStorage | Frisco, TX, United States | 55 | 3+ yrs exp; no future H-1B sponsorship |
 | 1:22 PM | [Network Engineer, Vanderbilt University San Francisco (VUSF)](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009253) | Vanderbilt University | San Francisco, CA, United States (onsite) | 70 | 3+ yrs exp; likely H-1B cap-exempt (verify) |
-| date only | [Senior Network Analyst](https://careers.acuityinc.com/job/Atlanta-Senior-Network-Analyst-GA-30309/1458571500/) | Acuity | Atlanta, GA, US | 65 | 4+ yrs exp; senior title; E-Verify |
-| date only | [Desktop & Network Support Specialist](https://uintahut.bamboohr.com/careers/311) | Uintahut | Vernal, Utah | 33 | 3+ yrs exp; network work in the text |
-| 10:37 AM | [Senior Cloud Network Engineer](https://jobs.workable.com/view/x16ueM6mTZjuzuePZfsejz/senior-cloud-network-engineer-in-bulverde-at-futurex) | Futurex | Bulverde, Texas (onsite) | 60 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
@@ -104,6 +104,8 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 | 3:16 PM | [NOC Analyst Tier I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2d1195d-4e18-4381-90b5-d30d98e6e78e&ccId=19000101_000001&jobId=9201614479644_16&lang=en_US) | D2D1195D 4E18 4381 90B5 D30D9… | Strongsville, OH | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | 2:41 PM | [Network/Data Engineer (ESB)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bcc3c190-c44a-462f-9df0-b0e3a9b6d1ab&ccId=19000101_000001&jobId=9202095181232_2&lang=en_US) | Bcc3C190 C44A 462F 9Df0 B0E3A… | Ft Gordon, GA | 30 | rules: 5+ yrs exp; network work in the text; needs: Security Clearance |
+| 10:09 AM | [Network & Security Engineer (Cisco)](https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/54828) | CSX | Jacksonville, FL, United States (onsite) | 35 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
+| 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/14026) | Jcb | San Antonio, TX, US | 25 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; network… |
 | 9:15 PM | [Network Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079632539_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
 | 2:02 PM (seen) | [Fort Worth TX United States Network Engineer Fort Worth TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Fort-Worth-TX-United-States-Network-Engineer-Fort-Worth-TX/3468) | Discovermgs Avature Net |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:23 PM | [Network Administrator - Ground System Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201276652950_16&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 53 | rules: 3+ yrs exp; needs: U.S. Citizenship is required |
@@ -186,8 +188,6 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 11:51 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/sphinxdefense/jobs/5510275008) | Sphinxdefense | Remote +1 more (remote) | 42 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
 | date only | [Senior Systems Engineer](https://careers.belden.com/job/Senior-Systems-Engineer/1458536300/) | Belden | US | 30 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 10:41 AM | [Carrier Systems Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25352) | Fortinet | Atlanta, GA, United States (remote) | 27 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
-| 10:12 AM | [Senior Network Engineer - Peering & Interconnection](https://jobs.ashbyhq.com/Vultr/2b4409db-22f7-4e13-955f-461681f50018) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:00 AM | [IT - Network and Unified Communications - Sr Network Engineer](https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/56265) | Golden1 | Sacramento, CA, US | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; network work in the text; needs: Security Clearance |
 | 11:00 PM | [Telecommunications Engineer Senior](https://careers-allnativegroup.icims.com/jobs/11135/telecommunications-engineer-senior/job) | All Native Group | Washington, DC, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
