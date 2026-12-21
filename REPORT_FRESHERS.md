@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**357 jobs**, newest first. Updated Mon Dec 21, 1:52 AM CST from 17,110 company job boards and other sources.
+**357 jobs**, newest first. Updated Mon Dec 21, 2:30 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 272 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,179 matching jobs that job sites and feeds listed this week, 1,102 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
 
@@ -405,13 +407,19 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1624)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1627)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| date only | [24695 - Experienced Software Tester (Sensors System)](https://careers.quality-ai.com/job/Petach-_-Tikva-24695-Experienced-Software-Tester-%28Sensors-System%29/62535344/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| date only | [24688 - Quality Automation Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24688-Quality-Automation-Engineer/62535844/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| 2:34 AM | [Test Engineer - Mid](https://jobs.lever.co/jobgether/e6288bb5-258d-476f-9690-3a4bb5e96bd3) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; needs: Public Trust clearance |
+| 2:31 AM | [Business Analyst - Mid (Conversion)](https://jobs.lever.co/jobgether/538efb03-4880-4e6d-a67a-eb28c120ac27) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: Public Trust clearance |
+| 2:30 AM | [#141589 - Zuora Billing & Integration Consultant (Salesforce Revenue …](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017554346--141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq-) | Lifted Solutions | Ohio City, OH, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 2:27 AM | [QA Analyst - Mid](https://jobs.lever.co/jobgether/c4d1d6cf-2e17-4ebd-9b7b-26e9e8740e6e) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; needs: Public Trust clearance |
 | 12:38 AM | [Software Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201087920744_12&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
 | 12:09 AM | [Software Engineer, Networking](https://jobs.lever.co/jobgether/4dc812ba-8533-450e-8141-07b86fe6cd27) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:08 AM | [Software Engineer](https://jobs.lever.co/jobgether/dc9db50c-aea3-478d-a9e0-c91755b4842c) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
@@ -805,11 +813,5 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 3:37 PM | [Technical Support Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ca7e295-e84e-4159-97f0-15fc2c9d3a2b&ccId=9200471107142_2&jobId=9205260178773_1055&lang=en_US) | 5Ca7E295 E84E 4159 97F0 15Fc2… | Olathe, KS | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:36 PM | [Systems Engineer - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7012185) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:34 PM | [AI Interactions Engineer, CX](https://boards.eu.greenhouse.io/nice/jobs/5082190101?gh_jid=5082190101) | NiCE | USA - Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:28 PM | [Computer System Quality Validation Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c889498a-a8c4-4c98-855a-fb5a6c8569cc&ccId=19000101_000001&jobId=9201484896874_1&lang=en_US) | C889498A A8C4 4C98 855A Fb5A6… | Philadelphia, PA | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:20 PM | [Training Security Specialist](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/176995) | Ekaw Fa Us2 Oraclecloud Com | Abilene, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:19 PM | [Security Engineer](https://jobs.ashbyhq.com/mercor/b8db5180-ea16-432b-a27c-35cf9554cb05) | Mercor | New York City +1 more (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:18 PM | [Service Desk Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201334978185_12&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
-| 3:14 PM | [End User Computing Analyst](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32447) | Ejvp Fa Us2 Oraclecloud Com | Tulsa, OK, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 3:10 PM | [Offensive Security Engineer, Agentic Tooling](https://jobs.ashbyhq.com/lumin-digital/ccfbe63d-dd07-4b1b-ad97-12efe91e7209) | Lumin Digital | Remote - United States (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
