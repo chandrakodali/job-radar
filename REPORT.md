@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**203 jobs**, newest first. Updated Sun Dec 20, 9:30 PM CST from 17,110 company job boards and other sources.
+**203 jobs**, newest first. Updated Sun Dec 20, 9:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 130 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,593 matching jobs that job sites and feeds listed this week, 994 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (3)](#sunday-dec-13-3)
 
@@ -251,7 +253,7 @@ Jump to: [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 11:00 PM | [Platform Engineer II-Security](https://careers-stifel.icims.com/jobs/13886/platform-engineer-ii-security/job) | Stifel | Memphis, TN, United States | 70 | 2+ yrs exp |
 | 11:00 PM | [Platform Engineer II-Cloud - Azure](https://careers-stifel.icims.com/jobs/13887/platform-engineer-ii-cloud---azure/job) | Stifel | Memphis, TN, United States | 70 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (341)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (337)
 
 <details><summary>Show</summary>
 
@@ -594,10 +596,6 @@ Jump to: [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 15 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
 | 4:18 PM | [Senior Systems Engineer (Linux / Virtualization)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201467148043_34&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 15 | rules: 5+ yrs exp; senior title; needs: U.S. citizenship required |
 | 12:56 PM | [Cloud Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4735826006?gh_jid=4735826006) | Accenture | Colorado Springs, CO | 43 | rules: no future H-1B sponsorship; needs: Security Clearance |
-| date only | [Network Engineer-Secret](https://sunayu.bamboohr.com/careers/468) | Sunayu | Washington, District of Columbia | 18 | rules: 5+ yrs exp; needs: Security Clearance |
-| 7:24 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1973c88d-268f-4770-b0d8-d417fd17e2e5&ccId=19000101_000001&jobId=9201175125188_1&lang=en_US) | 1973C88D 268F 4770 B0D8 D417F… | Bakersfield, CA | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| date only | [Cloud Data Engineer](https://p3it.bamboohr.com/careers/57) | P3It | Reston, Virginia | 30 | rules: 9+ yrs exp; needs: security clearance |
-| 6:36 AM | [Senior System Administrator](https://ehjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/fabCareers/job/3103) | Ehjd Fa Em2 Oraclecloud Com | United States | 13 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 
 </details>
 
