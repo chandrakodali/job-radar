@@ -34,15 +34,21 @@ Performance demo
 Jcode performance demonstration.
 Benchmarks
 RAM per additional session
-Headless 48× less RAM
-jcode 3.5 MB
-Claude Code 168.6 MB
-Interactive 20× less RAM
-jcode 10.4 MB
-Claude Code 212.7 MB
-Measured: jcode v0.92.14, Claude Code 2.1.267.
+Headless
+jcode local 0.67 MiB
+jcode serverless 0.44 MiB
+Claude Code 123.57 MiB
+Claude Code used 184× as much RAM as local jcode and 282× as much as serverless jcode.
+Interactive
+jcode local 7.21 MiB
+jcode serverless 7.81 MiB
+Claude Code 164.62 MiB
+Claude Code used 23× as much RAM as local jcode and 21× as much as serverless jcode.
+jcode (9e33c884f) and Claude Code 2.1.332 ran the same five turns with scripted replies and real tools. Serverless counts only RAM on your machine, not the gateway. Method and raw measurements .
+At startup, an extra jcode terminal uses 6.55 MiB (local) or 7.19 MiB (serverless).
 Show the full comparison Hide the full comparison
-Memory per additional session, all tools
+October 2026 tests with a different workload: jcode v0.92.14 and Claude Code 2.1.267.
+Memory per additional interactive session
 Tool
 Extra PSS
 Graph
@@ -235,7 +241,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-20 · today
+2026-12-20 · 1d ago
 Changes since v1.11.7
 Automatically listed from commit messages.
 commit Require transport evidence for checked cached prompts, not for context estimates
@@ -287,8 +293,57 @@ commit Embed reviewed CLI comparisons and refresh only opted-in stable Discord p
 commit Carry the scoped preview marker through both native serverless agent loops
 docs update weekly stars chart
 commit Let pinned todo hosts match the progress rail and counts to their chrome
+commit Persist enforced OpenAI login quotas and expose exact routing deadlines
+commit Keep serving login identity and quota reset dates through native provider errors
+commit Check implicit subscriptions against current quota and eligible pool members before sending
+commit Preflight hosted vault routes with persisted quota and honor provider reset times independently of retries
+commit Wait for the final serverless socket without blocking terminal input
+commit Isolate account routing fixtures from the TUI usage mirror and model metadata cache
+commit Retain quota deadlines during read-only refreshes and unconfirmed resets
+commit Limit concurrent hosted workers without capping a session’s worker history
+commit Scope local serverless relays to compatible authenticated sessions
+commit Share authenticated interactive daemons and confirm CLI model pins before dispatch
+commit Exercise shared serverless launches and crash recovery in offline PTYs
+commit Retain approved relay failover after a quota rejection without a serving receipt
+commit Keep confirmed hosted follow-up attachments in the local transcript without echoing media
+commit Sync a sanitized stopped-turn notice without advancing the transcript cursor
+commit Require explicit, current, idle phone consent to unpin a quota-rejected account
+commit Sync small validated videos alongside mobile transcript thumbnails
+commit Do not infer reload continuations from a terminally failed user turn
+commit Deliver bounded tool and prompt video attachments to opted-in mobile sessions
+commit Explain exact hosted quota errors when restoring TUI history
+commit Bind accepted manual fallback retries to the saved failed input
+commit Offer an explicit same-model retry when a pinned relay login is spent
+commit Bind managed sandbox authority to verified native serverless turns
+commit Negotiate managed sandbox access on enrolled native serverless turns
+commit Let serverless chats manage their own sandbox without device fallback
+commit Keep enrolled hosted chat available when the reverse device transport is offline
+commit Retire cold turn records and isolate sandbox releases between conversations
+commit Document explicit managed workspace selection and device-independent chat
+commit Separate sandbox-capable native clients from earlier interactive relay pools
+commit Measure fresh local and pooled serverless terminals in isolated Linux namespaces
+commit Avoid unused daemon broadcasts and grow diagnostic and compaction buffers on demand
+commit Release the local transcript after durable remote metadata updates
+commit Derive displayed selection rows on demand from retained styled spans
+commit Reuse identical immutable tool prefixes within local daemons
+commit Bound interactive worker pools and box cold CLI launch futures
+commit Share the discard-only event sink for live headless workers
+commit Release cached logical assistant rows on idle hibernation
+commit Share prompt and copy text across prepared frames, picker previews and badges
+commit Exercise scripted five-turn PSS with real tools and validated per-session histories
+commit Use shared handles in the observer ring while retaining owned event delivery
+commit Reuse the terminal diff baseline for spinner, animation and frozen frames
+commit Move raw selection rows into wrapped histories and release display-only table projections
+commit Retire SDK callbacks before acknowledging a session switch
+commit Publish paired Linux session PSS, raw role totals and reproduction steps
+commit Link directly to the session RAM chart below the demo videos
+test measure serialized 672-row phone publication over loopback
+perf batch up to 500 rows on the first local phone upload
+test return batched SQLite rows to the real Worker acceptance fixture
+commit Require a dedicated account-verified upgrade and explicit chat scope for mobile laptop shares
+commit Define bounded display-only workspace snapshots for hosted providers
 v1.11.7
-2026-12-19 · 1d ago
+2026-12-19 · 2d ago
 Release highlights.
 highlight Separate incomplete legacy sessions from priced telemetry and require transport evidence
 highlight Preserve missing lifecycle counters as NULL in D1 without changing response rollups

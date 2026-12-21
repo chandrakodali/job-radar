@@ -1,7 +1,7 @@
 Want to have an impact while having fun ?
 Your next adventure starts below!
 Countries
-All Countries 197
+All Countries 196
 India 15
 Kenya 13
 United Arab Emirates 12
@@ -13,9 +13,9 @@ Philippines 8
 Hong Kong 12
 Germany 10
 France 5
-Brazil 8
 United States 18
-Indonesia 17
+Brazil 8
+Indonesia 16
 Luxembourg 3
 Mexico 8
 Offices
@@ -27,8 +27,8 @@ All Departments 18
 Research & Development 1
 Direct Sales 4
 Finance 1
-Partnership Recruitment 4
 Direct Customer Success 3
+Partnership Recruitment 4
 Business Support 2
 Indirect Sales 1
 Marketing 1
@@ -36,7 +36,7 @@ Business Services 1
 Job position
 Filters
 All Countries
-197
+196
 India
 Kenya
 United Arab Emirates
@@ -48,8 +48,8 @@ Philippines
 Hong Kong
 Germany
 France
-Brazil
 United States
+Brazil
 Indonesia
 Luxembourg
 Mexico
@@ -60,8 +60,8 @@ All Departments
 Research & Development
 Direct Sales
 Finance
-Partnership Recruitment
 Direct Customer Success
+Partnership Recruitment
 Business Support
 Indirect Sales
 Marketing
@@ -80,20 +80,20 @@ spirit. To be successful, you will have solid solving problem skills.
 Account Executive, French
 Sales / Direct Sales
 Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations. Apply now!
-Account Executive
-Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
 GTM Account Executive, North America
+Our Sales Team is seeking an enthusiastic Account Executive to take charge of the entire sales cycle and analyze client business operations all across North America. Apply now!
+Account Executive
 Senior Accountant
 Administration / Finance
-Partner Account Executive, French
-Sales / Partnership Recruitment
-Develop, grow, and maintain our network of implementation partners in North America!
-Partner Account Executive, Dutch
 Customer Care Associate (Indirect)
 Sales / Direct Customer Success
 Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
 Customer Care Associate, French (Direct)
+Partner Account Executive, Dutch
+Sales / Partnership Recruitment
+Develop, grow, and maintain our network of implementation partners in North America!
 Customer Care Associate (Direct)
+Partner Account Executive, French
 Technical Support Specialist
 Services / Business Support
 Join our Technical Support Team! Empower customers to use all the features and functions of Odoo, become an apps expert (no programming skills needed), create solutions, and gather valuable feedback.

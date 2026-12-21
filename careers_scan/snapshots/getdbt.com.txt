@@ -48,13 +48,12 @@ USA - New York (dbt)
 Manager, Account Management
 Customer Support Department
 Senior Escalations Manager
-Escalation Manager
-Bengaluru, Karnataka, India, APAC
 Developer Experience Department
 Developer Experience Program Manager
 Remote, Any, United States, AMER
 Engineering Department
 Staff Site Reliability Engineer
+Bengaluru, Karnataka, India, APAC
 Principal Software Engineer, Data Lakes
 Remote, Germany, EMEA
 Staff Software Engineer
@@ -175,7 +174,7 @@ Senior Marketing Operations Manager
 Systems Engineering Department
 Senior Staff Systems Engineer, Data & Integrations
 Senior Systems Engineer, Data and Integrations
-Systems Engineer II - R&D Business Systems
+Systems Engineer II, R&D Business Systems
 Senior People Systems Engineer
 Senior Systems Engineer, Customer Support Systems
 Director, Systems Engineering

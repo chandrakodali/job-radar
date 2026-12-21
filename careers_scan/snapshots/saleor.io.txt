@@ -1,8 +1,8 @@
 Saleor Commerce Cloud
 API Calls Hourly
-896,090
+538,096
 24h peak
-987,766
+1,032,529
 Handling 1B+ requests a month
 Transacting 400k orders a month
 Open Source
@@ -16,15 +16,15 @@ Decomposable
 NEW
 Paper Storefront
 Latest Releases
-2 days ago 3.23.56
-13 days ago 3.22.78
+3 days ago 3.23.56
+14 days ago 3.22.78
 3 months ago 3.21.71
 Your store's vitals → Your store's vitals, now in Saleor →
 Cloud Activity Hourly
 API Calls
 Latest releases
-3.23.56 2 days ago
-3.22.78 13 days ago
+3.23.56 3 days ago
+3.22.78 14 days ago
 3.21.71 3 months ago
 Vision Three ways to build commerce →
 You sell. We make your ecommerce platform work.

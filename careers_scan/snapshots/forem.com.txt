@@ -14,75 +14,68 @@ Dec 20
 # productivity
 # mentalhealth
 # career
-27 reactions
-6 comments
+29 reactions
+17 comments
 3 min read
+A fake coding test got into 1Password. Here's how I open a stranger's repo now.
+Manthan Bhatt
+Dec 21
+# security
+# github
+# webdev
+3 reactions
+7 comments
+5 min read
 Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)
 Comments emphasize shipping ugly v1s fast
 Pratyush Ranjan Roul
 for Necoz
 # programming
 # tutorial
-50 reactions
-27 comments
+53 reactions
+35 comments
 2 min read
-“We Built a Microservice.” The Interviewer Asked, “Why?”
-Qavilo Career
-# microservices
-# systemdesign
-5 reactions
-1 comment
-8 min read
-Open Source Didn't Die in December. It Split Into Three. 🚪🚪🚪
-AheadKit
-# opensource
-Add Comment
-9 min read
-What production failure taught you the most in 2026?
-Kashif Manzer
-# devops
-Será que sou bom o suficiente?
-Bruno Andrade
-# beginners
-# motivation
-# braziliandevs
-How Developers Can Explain a Layoff in a Technical Interview
-Shyam
-# jobsearch
-# interview
-1 reaction
-5 min read
-How I built an AI product manager interview question drill on top of a portfolio rubric
-Jay
-# showdev
+Sorry to be that guy, but Software Engineering Is on Its Last Legs 😢
+Shuvo
 # ai
-# webdev
-6 min read
-CompTIA Security+ SY0-801 vs. SY0-701: Domain Weight Shifts, New AI/SSE Objectives, and a Practical Study Plan
-Jie Ying
-# security
-# comptia
-# cybersecurity
-AI Is Not Taking Every Job. It Is Taking the First Rung.
-Mohammad Hassan Amer
-# jobs
-I built a job board as an experiment for my friends — now opening it up for everyone (with a free MCP server)
-Chetan Saini
-# hiring
-# mcp
-Greenhouse job boards expose the application form of every job. Here is how to read it.
-Rowlinedata
-# python
-# api
-How to design a product that can grow itself 10x in year.
-Salem Evbogbai
-# productmanagement
-# leadership
-The product manager's checklist for launching a successful product
-The Support Ticket Skill AI Can't Do: Calming an Angry User
-Simant Dhakal
-# customersupport
+Add Comment
+Congratulations on inverting a binary tree on a whiteboard in 12 minutes. Now can you center a div or explain why prod is on fire?
+RIZWAN 2.0
+The Handoff Note: What to Write Before You Step Away From a Project
+Sumit Mishra
+# softwareengineering
+Building a jobs board people can trust: lessons from a small Gulf jobs site
+Rehman Ahmad Chaudhry
+# beginners
+2 comments
+10+ Years of Software Engineering: My Journey from Full-Stack Development to AI Engineering
+Hendra Nicholas
 4 min read
+AI freelancers earn 34% more per hour. Simple AI work earns 28% less.
+Phương
+# freelance
+You aren't a "10x Senior Engineer." You're just a middleman between a prompt box and a production outage.
+Should you put a photo on your resume?
+Templuno
+# resume
+# ats
+# jobsearch
+إيه اللي بيتغير لما تشتغل باسم مستعار بدل اسمك
+Sarah Samy
+# privacy
+# writing
+1 min read
+A vacant role costs more than the salary you think you are saving
+Osama Qotb
+# hiring
+# recruiting
+Your resume PDF might say "E D U C A T I O N" to a parser: 5 things we learned building a resume builder
+Sathish Ram
+# pdf
+Two weeks to learn a tool, without a course
+Deepak
+# learning
+# skills
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled

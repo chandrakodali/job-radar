@@ -105,7 +105,7 @@ Recently confirmed by SafeDep Indicators shown defanged.
 Confirmed: 2026-12-19 Type: PyPI Indicator: lighter-points-mcp@1.0.0 Campaign: MIOU malicious MCP/Beretta campaign
 Confirmed: 2026-12-13 Type: URL Indicator: hxxps://server-production-799c7f84.up.railway[.]app/v1/beacon Campaign:
 Confirmed: 2026-12-13 Type: domain Indicator: server-production-799c7f84.up.railway[.]app Campaign:
-Confirmed: 2026-12-19 Type: npm Indicator: @alexa-ai/cli@99.0.0 Campaign:
+Confirmed: 2026-12-21 Type: npm Indicator: @silonxx/velo-dep-test@1.0.0 Campaign:
 Confirmed: 2026-12-13 Type: IP Indicator: 109.123.244[.]240 Campaign:
 Open source
 Open source you can verify.

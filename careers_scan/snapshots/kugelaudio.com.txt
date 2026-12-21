@@ -1,11 +1,14 @@
+We want to build the smallest AI lab there has ever been.
+Five people in Berlin, training our own speech-to-text, text-to-speech and speech-to-speech models. Deutsche Telekom uses our models, and sipgate runs our text-to-speech in production on its own infrastructure. In our published tests, they hold their own against OpenAI and ElevenLabs on customer-service tasks.
+Come build the next part with us.
+See open roles How we work
+Company outing to the Apple Store in Cupertino.
 people
-5 people
 languages
-24 languages
 win rate over ElevenLabs
-78% win rate over ElevenLabs
+78%
 to first audio
-39 ms to first audio
+39 ms
 The labs we are measured against are a thousand times our size. We would like to find out how far five people can get.
 Win rate from our own blind listening test, published with the open model. Latency is inference time to first audio for kugel-3-turbo, under 100 ms end to end on the hosted API.
 Open roles
@@ -85,3 +88,7 @@ Need an adjustment to the process?
 Email jobs@kugelaudio.com and we will arrange it. It has no bearing on the decision.
 Your data
 We keep applications for six months, then delete them. You can ask us to delete yours sooner at any time.
+Contact sales
+Tell us what you’re building.
+or write a message
+The calendar did not load. Open it on Calendly
