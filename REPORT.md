@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**201 jobs**, newest first. Updated Mon Dec 21, 7:00 AM CST from 17,110 company job boards and other sources.
+**202 jobs**, newest first. Updated Mon Dec 21, 7:07 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 129 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (35)](#monday-dec-14-35)
+Coverage check: of 1,653 matching jobs that job sites and feeds listed this week, 1,022 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (2)
+Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (35)](#monday-dec-14-35)
+
+## Monday, Dec 21 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Level 3 Cloud Support Specialist Apprenticeship](https://lmpgroup.bamboohr.com/careers/5219) | Lmpgroup | Dereham, Norfolk | 60 | entry-level title; senior title, years not stated; location unclear |
 | 6:07 AM | [Site Reliability Engineer](https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Red Hat | USA Only (remote) | 62 |  |
 | 5:24 AM | [Senior Software Engineer, Agent Infrastructure](https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-agent-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | NVIDIA | USA Only (remote) | 47 | senior title, years not stated |
 
@@ -257,6 +260,7 @@ Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Sun 20 (4)](#sunday-dec-20-4) · [Sa
 |---|---|---|---|---:|---|
 | date only | [GP-P1-DevSecOps Engineer](https://atlas.bamboohr.com/careers/655) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [GP-P1-DevOps Engineer (Azure, Bicep and GitHub Actions)](https://atlas.bamboohr.com/careers/656) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 7:04 AM | [DevSecOps / Site Reliability Engineer (AWS)](https://jobs.lever.co/jobgether/3c2265f5-ae1b-419c-a950-880978e19340) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; needs: security clearance |
 | 4:47 AM | [Site Reliability Engineer - AWS & Observability](https://jobs.smartrecruiters.com/Miratech1/744000168205238-site-reliability-engineer-aws-observability) | Miratech1 | United States, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:57 AM | [Sr Full Stack Cloud Application AWS Developer](https://jobs.lever.co/jobgether/42e5e0cc-658b-4583-8584-2a4983b3026f) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; needs: Public Trust clearance |
 | 3:01 AM | [ML Ops Engineer - Senior](https://jobs.lever.co/jobgether/bc6c46a0-acd1-48de-b3b6-6e025fd41f5b) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
@@ -578,7 +582,6 @@ Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Sun 20 (4)](#sunday-dec-20-4) · [Sa
 | 8:18 AM | [Software Engineer II - Cloud Operations](https://job-boards.greenhouse.io/appian/jobs/8476867) | Appian | McLean, Virginia | 70 | rules: 1+ yrs exp; needs: Must be a US Person |
 | 8:16 AM | [Senior Software Engineer - Cloud Operations](https://job-boards.greenhouse.io/appian/jobs/8476860) | Appian | McLean, Virginia | 60 | rules: 3+ yrs exp; senior title; needs: Must be a US Person |
 | 7:58 AM | [Senior Infrastructure & Platform Engineer](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166952993-senior-infrastructure-platform-engineer) | ApexCleanEnergy | Charlottesville, VA, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 7:00 AM | [Senior AI Engineer II - Forward Deployment Engineer - Enterprise AI P…](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26014650) | Egug Fa Us2 Oraclecloud Com | Sunnyvale, CA, United States; New York,… (hybrid) | 25 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:00 AM | [IT - Network and Unified Communications - Sr Network Engineer](https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/56265) | Golden1 | Sacramento, CA, US | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; needs: Security Clearance |
 | 12:00 AM | [Enterprise System Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3820) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; needs: security clearance |
