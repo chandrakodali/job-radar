@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**352 jobs**, newest first. Updated Mon Dec 21, 12:32 PM CST from 17,065 company job boards and other sources.
+**351 jobs**, newest first. Updated Mon Dec 21, 12:55 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 317 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,213 matching jobs that job sites and feeds listed this week, 1,114 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (31)](#monday-dec-21-31) · [Sun 20 (10)](#sunday-dec-20-10) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (59)](#friday-dec-18-59) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (33)](#monday-dec-14-33)
+Jump to: [Mon 21 (31)](#monday-dec-21-31) · [Sun 20 (10)](#sunday-dec-20-10) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (59)](#friday-dec-18-59) · [Thu 17 (82)](#thursday-dec-17-82) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (32)](#monday-dec-14-32)
 
 ## Monday, Dec 21 (31)
 
@@ -364,7 +362,7 @@ Jump to: [Mon 21 (31)](#monday-dec-21-31) · [Sun 20 (10)](#sunday-dec-20-10) ·
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (33)
+## Monday, Dec 14 (32)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -400,7 +398,6 @@ Jump to: [Mon 21 (31)](#monday-dec-21-31) · [Sun 20 (10)](#sunday-dec-20-10) ·
 | 1:28 PM (seen) | [Site Reliability Engineer - Graduate (Video and Edge, Global Engineer…](https://lifeattiktok.com/search/7673612865722599733) | TikTok | Seattle, Washington, United States of A… | 60 | entry-level title |
 | 1:17 PM | [Associate Epic Applications Analyst](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206110) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:06 PM | [SOC Support Specialist- Pacific Time Zone](https://job-boards.greenhouse.io/huntress/jobs/8230131003) | Huntress | United States of America | 75 | entry level (from the text) |
-| 12:52 PM | [AI & Business Improvement Specialist](https://jobs.workable.com/view/wD1LdaAZqCnNEDtB8YfK9q/ai-%26-business-improvement-specialist-in-monona-at-dave-jones-llc) | Dave Jones LLC | Monona, Wisconsin (onsite) | 80 | entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1624)
 
