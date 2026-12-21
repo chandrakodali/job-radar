@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**199 jobs**, newest first. Updated Mon Dec 21, 2:07 PM CST from 17,065 company job boards and other sources.
+**198 jobs**, newest first. Updated Mon Dec 21, 2:29 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 118 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,707 matching jobs that job sites and feeds listed this week, 1,041 (60%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (21)](#monday-dec-21-21) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (15)](#monday-dec-14-15)
+Jump to: [Mon 21 (21)](#monday-dec-21-21) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (14)](#monday-dec-14-14)
 
 ## Monday, Dec 21 (21)
 
@@ -229,7 +227,7 @@ Jump to: [Mon 21 (21)](#monday-dec-21-21) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Monday, Dec 14 (15)
+## Monday, Dec 14 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -247,9 +245,8 @@ Jump to: [Mon 21 (21)](#monday-dec-21-21) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 2:45 PM | [Platform Engineer, Builder Experience](https://jobs.ashbyhq.com/oneapp/fbc0f334-5613-41fc-b5d7-87f2e5a20bee) | ONE Finance | United States (Remote) (remote) | 72 | 2+ yrs exp |
 | 2:42 PM | [Infrastructure Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210768519) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 2:37 PM (seen) | [Database Reliability Engineer ID99042](https://agileengine.zohorecruit.com/jobs/Careers/248544000267388336/Database-Reliability-Engineer-ID99042) | Agileengine | SAN JOSE PINULA, Guatemala | 50 |  |
-| 2:13 PM | [Hiring - SRE Engineer - DevOps with .Net or Java and (Python)](https://jobs.workable.com/view/k2D1gGWu2dKiCNup5NTfB3/hiring---sre-engineer---devops-with-.net-or-java-and-(python)-in-charlotte-at-stradit) | StradIT | Charlotte, North Carolina (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (328)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (325)
 
 <details><summary>Show</summary>
 
@@ -565,9 +562,6 @@ Jump to: [Mon 21 (21)](#monday-dec-21-21) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 2:22 PM | [Cloud Security Engineer](https://jobs.workable.com/view/hGqz8aNLC5YSwixnKSfigF/hybrid-cloud-security-engineer-in-suitland-at-ignite-it) | Ignite IT | Suitland, Maryland (hybrid) | 70 | rules: needs: US CITIZENSHIP REQUIRED |
 | 2:22 PM | [DevSecOps Engineer](https://job-boards.greenhouse.io/alpaca/jobs/6289969004) | Alpaca | Remote - Americas (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 2:21 PM | [AWS Data Engineer (DOL)](https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5510507008) | Horizon Industries | REMOTE (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 2:07 PM (seen) | [Configuration Management Supervisor](https://integr8staff.catsone.com/careers/43971-General/jobs/16881418-Configuration-Management-Supervisor/) | Integr8Staff |  | 35 | rules: needs: ITAR |
-| 1:54 PM | [Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/people-culture-talent/af814647-d15d-476e-88d6-c9bcae7877ce) | People Culture Talent | San Francisco, CA (onsite) | 45 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
-| date only | [Cloud Security Engineer](https://apply.workable.com/ignite-33/j/52F408FA58/) | Ignite 33 | Suitland, Maryland, United States | 45 | rules: 5+ yrs exp; needs: US CITIZENSHIP REQUIRED |
 | date only | [Senior Software Dev Engineer, AWS CloudWatch, AWS Observability Analy…](https://www.amazon.jobs/en/jobs/10628776/senior-software-dev-engineer-aws-cloudwatch-aws-observability-analytics) | Amazon Development Center U.S… | Bellevue, Washington, USA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Systems Development Engineer, Amazon Leo Government](https://www.amazon.jobs/en/jobs/10625956/systems-development-engineer-amazon-leo-government) | KGS LLC | Bellevue, Washington, USA | 65 | rules: needs: security clearance |
 | date only | [Cloud Engineer](https://invid.bamboohr.com/careers/328) | Invid | San Juan, PR | 65 | rules: needs: security clearance |
