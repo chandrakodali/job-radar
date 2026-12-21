@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**202 jobs**, newest first. Updated Mon Dec 21, 10:07 AM CST from 17,065 company job boards and other sources.
+**202 jobs**, newest first. Updated Mon Dec 21, 10:29 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-128 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,678 matching jobs that job sites and feeds listed this week, 1,031 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+126 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Mon 21 (8)](#monday-dec-21-8) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (31)](#monday-dec-14-31)
 
@@ -210,7 +208,7 @@ Jump to: [Mon 21 (8)](#monday-dec-21-8) · [Sun 20 (4)](#sunday-dec-20-4) · [Sa
 | 10:37 AM (seen) | [Azure DevOps Engineer](https://ats.rippling.com/cloud-synapps-inc/jobs/a8c4894d-a9ae-49a8-8304-5713dfe94e06) | Cloud SynApps | Vienna, VA (onsite) | 55 |  |
 | 10:09 AM | [Senior DevOps Engineer](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/230632) | Efet Fa Us2 Oraclecloud Com | Memphis, TN, United States; Dallas, TX,… (hybrid) | 60 | 3+ yrs exp; senior title |
 | 9:44 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/Solvd/9280a579-5801-40e6-8aa7-0f2f7eea8481) | Solvd | Argentina; Poland; Brazil; Georgia (remote) | 52 | senior title, years not stated |
-| 9:22 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215375) | DTCC | Dallas, TX, United States +1 more | 85 | entry-level title; 2+ yrs exp; senior title |
+| 9:22 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215375) | DTCC | Dallas, TX, United States | 85 | entry-level title; 2+ yrs exp; senior title |
 | 8:50 AM | [Senior Capacity Engineer](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761395005) | The New York Times | New York, NY | 45 | 3+ yrs exp; senior title |
 | 5:32 AM | [Infrastructure Procurement Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448046-infrastructure-procurement-analyst) | Cityofnewyork | Queens, NY, United States | 75 | 2+ yrs exp |
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
