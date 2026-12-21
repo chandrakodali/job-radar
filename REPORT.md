@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**190 jobs**, newest first. Updated Mon Dec 21, 5:29 PM CST from 17,110 company job boards and other sources.
+**190 jobs**, newest first. Updated Mon Dec 21, 5:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 117 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,731 matching jobs that job sites and feeds listed this week, 1,050 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (24)](#monday-dec-21-24) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (3)](#monday-dec-14-3)
 
@@ -238,7 +240,7 @@ Jump to: [Mon 21 (24)](#monday-dec-21-24) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 11:00 PM | [Azure Integration Support Engineer](https://careers-gotyto.icims.com/jobs/2558/azure-integration-support-engineer/job) | TALON | Remote, United States | 60 | 4+ yrs exp |
 | 5:52 PM | [IT Infrastructure Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d82e3db9-52eb-4596-91d7-6bde73ce34fa&ccId=19000101_000001&jobId=9201603537559_10&lang=en_US) | D82E3Db9 52Eb 4596 91D7 6Bde7… | Oconomowoc, WI | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (316)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (315)
 
 <details><summary>Show</summary>
 
@@ -276,6 +278,7 @@ Jump to: [Mon 21 (24)](#monday-dec-21-24) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | date only | [Configuration Management Engineer](https://appliedmaterials.eightfold.ai/careers/job/790320271029) | Appliedmaterials | Austin, TX, US; Santa Clara, CA, US (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Amazon Dedicated Cloud Engineer, ADC2S](https://www.amazon.jobs/en/jobs/10634794/amazon-dedicated-cloud-engineer-adc2s) | Amazon Development Center U.S… | Seattle, Washington, USA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | date only | [Senior Site Reliability Engineer - Storage](https://nvidia.eightfold.ai/careers/job/893399486260) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [Reliability Engineer Job](https://jobs.armstrong.com/job/Marietta-Reliability-Engineer-Job-PA-17547/1460553400/) | Armstrong World Industries | Marietta, Pennsylvania, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:50 AM | [Reliability Engineer II](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4737187006) | Advanced Technology Services | United States- Starkville, Mississippi | 45 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 9:57 AM | [Dir Observability & Cloud Operations](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20854) | ACI Worldwide | Norcross, GA, United States; Omaha, NE,… (hybrid) | 45 | rules: 10+ yrs exp; no future H-1B sponsorship; asks for 10+ years of… |
@@ -552,8 +555,6 @@ Jump to: [Mon 21 (24)](#monday-dec-21-24) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 10:15 PM | [Cyber Security Engineer (Linux & Cyber Tools Admin)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbbad159-1a5b-4cc6-9043-0682426bd7d2&ccId=19000101_000001&jobId=9201627681517_15&lang=en_US) | Fbbad159 1A5B 4Cc6 9043 06824… | Beltsville, MD | 33 | rules: 3+ yrs exp; needs: security clearance |
 | 7:46 PM | [Senior Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8235035003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 7:11 PM | [Senior Software Engineer - DevSecOps](https://job-boards.greenhouse.io/silvus/jobs/5506126008) | Silvus Technologies | Los Angeles | 45 | rules: 6+ yrs exp; senior title; needs: Must be a U.S. Citizen |
-| 5:12 PM | [Systems Engineer (Cloud)](https://job-boards.greenhouse.io/devtechnology/jobs/8985953002) | Dev Technology Group | Hybrid (hybrid) | 35 | rules: 6+ yrs exp; needs: public trust clearance |
-| date only | [Technical Configuration Management](https://appliedmaterials.eightfold.ai/careers/job/790319257859) | Appliedmaterials | Santa Clara, CA, US (onsite) | 35 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Cleared Linux System Engineer](https://apply.workable.com/prosync/j/647F36E67D/) | Prosync | Annapolis Junction, Maryland, United St… | 33 | rules: 4+ yrs exp; needs: active Top Secret |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 20 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
