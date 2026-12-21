@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Mon Dec 21, 8:27 AM CST from 17,110 company job boards and other sources.
+**56 jobs**, newest first. Updated Mon Dec 21, 9:03 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,024 matching jobs that job sites and feeds listed this week, 531 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (11)](#monday-dec-14-11)
 
@@ -94,12 +96,13 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | date only | [Desktop & Network Support Specialist](https://uintahut.bamboohr.com/careers/311) | Uintahut | Vernal, Utah | 33 | 3+ yrs exp; network work in the text |
 | 10:37 AM | [Senior Cloud Network Engineer](https://jobs.workable.com/view/x16ueM6mTZjuzuePZfsejz/senior-cloud-network-engineer-in-bulverde-at-futurex) | Futurex | Bulverde, Texas (onsite) | 60 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:41 PM | [Network/Data Engineer (ESB)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bcc3c190-c44a-462f-9df0-b0e3a9b6d1ab&ccId=19000101_000001&jobId=9202095181232_2&lang=en_US) | Bcc3C190 C44A 462F 9Df0 B0E3A… | Ft Gordon, GA | 30 | rules: 5+ yrs exp; network work in the text; needs: Security Clearance |
 | 9:15 PM | [Network Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079632539_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
 | 2:02 PM (seen) | [Fort Worth TX United States Network Engineer Fort Worth TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Fort-Worth-TX-United-States-Network-Engineer-Fort-Worth-TX/3468) | Discovermgs Avature Net |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:23 PM | [Network Administrator - Ground System Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201276652950_16&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 53 | rules: 3+ yrs exp; needs: U.S. Citizenship is required |
