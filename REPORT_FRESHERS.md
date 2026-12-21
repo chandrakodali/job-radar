@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**358 jobs**, newest first. Updated Sun Dec 20, 8:30 PM CST from 17,110 company job boards and other sources.
+**358 jobs**, newest first. Updated Sun Dec 20, 9:00 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 270 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,157 matching jobs that job sites and feeds listed this week, 1,094 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (8)](#sunday-dec-13-8)
 
@@ -417,6 +419,8 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 9:30 PM | [Software Tester](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201087920743_51&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 85 | rules: 1+ yrs exp; entry level (from the text); needs: Top Secret Cle… |
 | 9:22 PM | [Oracle Database Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079138862_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 45 | rules: 5+ yrs exp; needs: Top Secret Clearance |
 | 9:15 PM | [Network Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079632539_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
+| 8:47 PM | [Founding Backend & Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ee55ac66-7918-4ed9-942d-195782061fdd) | True Talent Solutions Partners | San Francisco (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 8:45 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/e379ca87-7724-4f71-bd6f-34ff852ec632) | True Talent Solutions Partners | Watertown (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 7:45 PM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/1b7f3fee-1b53-4dec-ad54-2a853462bbad) | True Talent Solutions Partners | Palo Alto (onsite) | 50 | rules: 7+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 7:19 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/88136072-40ec-43fa-b4e4-ca180c7a4a63) | True Talent Solutions Partners | San Francisco (onsite) | 45 | rules: 8+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 6:19 PM | [Mixed Reality Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079194625_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 75 | rules: 2+ yrs exp; needs: Secret Clearance |
@@ -470,7 +474,6 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 8:46 PM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/a72a07c4-8fcd-4ba7-829b-dbd95a2158b2) | True Talent Solutions Partners | Salt Lake City +1 more (onsite) | 45 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 8:45 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/f719b3a4-a9bb-4879-af85-39353504cc04) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 8:15 PM | [Founding ML Research Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2787d250-9ce4-4f8c-aa66-e1bf02e5171f) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 10+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
-| 7:46 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/354ba2fc-fec8-4c9b-8632-72dc991501fd) | True Talent Solutions Partners | Watertown (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 6:31 PM (seen) | [Test Engineer Advanced Metering Systems 3483](https://geniusroad.catsone.com/careers/41437-General/jobs/16882883-Test-Engineer--Advanced-Metering-Systems-3483/) | Geniusroad |  | 30 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 1:52 PM | [Engineer, QA](https://hcas.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/5136) | Hcas Fa Us1 Oraclecloud Com | Lewistown, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:53 AM | [Software Engineer, Security](https://jobs.ashbyhq.com/true-talent-solutions-partners/7852ad7d-2341-4f36-bed9-c7a093dd9fd6) | True Talent Solutions Partners | Remote (remote) | 30 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -604,7 +607,6 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 11:50 AM | [Founding Backend Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/3b345ff2-cd10-4774-bbd3-a745c9f27dd4) | True Talent Solutions Partners | San Francisco (onsite) | 38 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 11:47 AM | [Implementation Consultant](https://fortive.eightfold.ai/careers/job/893399412182) | Fortive | BR (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 11:46 AM | [Full Stack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/bced6403-e6aa-49e8-8a93-119c4feaa181) | True Talent Solutions Partners | San Francisco (onsite) | 43 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
-| 11:43 AM | [Founding Backend & Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/8c8db97a-61dd-42be-a010-91c0cb66fbff) | True Talent Solutions Partners | San Francisco (onsite) | 53 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:31 AM (seen) | [IT System Administrator](https://bettertalentinc.catsone.com/careers/113790-General/jobs/16882677-IT-System-Administrator/) | Bettertalentinc |  | 35 | rules: 3+ yrs exp; location unclear; staffing/consulting firm: verify… |
 | 11:30 AM | [Data Center Hardware Test Technician](https://job-boards.greenhouse.io/bpcs/jobs/8501291) | Blueprint Technologies | Redmond, WA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:14 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d9b2454b-33aa-41de-b184-3f1948a3d4c6) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
