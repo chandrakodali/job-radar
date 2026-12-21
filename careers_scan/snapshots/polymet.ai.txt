@@ -104,7 +104,7 @@ Start free. Pay for the credits you use, monthly or yearly.
 05.1–3 · free · pro · team
 Free
 Essential tools to start creating.
-500 monthly credits Fixed
+300 monthly credits Fixed
 Unlimited Collaborators
 Unlimited Projects
 Unlimited polymet.app Domains
@@ -127,7 +127,7 @@ Code Download (ZIP)
 GitHub Export & Sync
 Remove Polymet Badge
 Extra Credit Purchases
-Claude Fable 5.2
+Premium Models
 Templates Soon
 Email/Live Chat Support
 Team
@@ -171,7 +171,7 @@ Publish in seconds to a live link anyone can open, or to your own domain on Pro 
 Polymet has completed a SOC 2 Type II audit, and shares the report with Enterprise customers under NDA. Book a demo to ask for it.
 SSO and SAML are part of Enterprise, with audit logs and dedicated support.
 Security, privacy and terms are in the docs, at docs.polymet.ai.
-500 credits every 30 days, unlimited collaborators, projects and live links, design systems, the canvas, visual editing, Figma import and export, GitHub and ZIP import, and the Polymet MCP server.
+300 credits every 30 days, unlimited collaborators, projects and live links, design systems, the canvas, visual editing, Figma import and export, GitHub and ZIP import, and the Polymet MCP server.
 Credits pay for generations, by how complex each one is: a short edit costs little, a large build more. Pro and Team are priced by the credits you choose; unused plan credits stay spendable for 30 days after each renewal, and on a yearly plan they build up all year. Credit packs add more when you need them.
 Everything in Pro, plus controls for a team: roles, user limits, folders and usage logs. The Team card has the full list.
 Volume-based. Book a demo and we'll size it with you.

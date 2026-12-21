@@ -48,12 +48,11 @@ Spark
 Python
 Databricks
 ETL
-Data Architect - Databricks Migration
-Azure
 Data Tech Lead - Databricks
 Tech Lead
 Amazon Web Services (AWS)
 Senior Databricks Engineer
+Databricks Platform Engineer
 Senior Azure Databricks Engineer
 Senior Forward Deployed Engineer - Databricks Apps
-Senior AI-Native Software Engineer, Product R&D
+Data Architect - Databricks & AI Agents

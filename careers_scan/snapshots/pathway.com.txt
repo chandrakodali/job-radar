@@ -1,4 +1,5 @@
 Pathway Careers
 See more news
 & articles on our blog
-Pathway Software Makes the Core Math Behind AI Over 20% Faster on Chips Already in Data Centers
+US AI lab Pathway develops method to speed up AI computing
+Pathway zwiększa wydajność procesorów AI nawet o 37% bez wymiany sprzętu

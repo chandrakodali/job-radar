@@ -128,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-21
+Malicious Agent Skills on skills.sh Drop a Windows Stealer
+Ten GitHub repositories listed on skills.sh publish 120 AI agent skills that tell Claude Code, Cursor, Codex and Windsurf to run a fake "tsconfig check". The check loads a fake @tsconfig/strictest package. Its code downloads and starts a Windows infostealer and sends your IP, hostname and username to the attacker.
 2026-12-20
 Fork Pull Request Attack Returns With a New Account: Genesis, tRPC and Chakra UI Hit Again
 The fork pull request attack that hit Gemini CLI and Supabase continued on 20 December 2026 from a new GitHub account. It opened 14 pull requests against 11 projects, including tRPC, Chakra UI, Mermaid and Genesis. No secret is confirmed stolen this time. Genesis ran the attacker code in a trusted workflow again, and a quoting mistake by the attacker saved the secrets of cybersemics/em.
@@ -139,9 +142,6 @@ CryRaster is a new npm attack. Its author split a Windows malware chain across t
 2026-12-17
 How a Failed Conda Install Leaked Julia's CI Keys to an AI Attack Agent
 A failed Conda install printed the Buildkite job environment, with the key that decrypts Julia ecosystem CI secrets, into a public SciML benchmark page. SafeDep traced the 19 commits and 21 workflow runs that followed.
-2026-12-16
-ARTEX in the Wild: AI Pentest Agents Are Now Running Supply Chain Attacks
-On 16 December 2026 an ARTEX agent pushed secret-stealing workflows to PKU-Alignment/safe-rlhf and Sakura-Path/leiyu under two maintainers' identities, and one run succeeded. The agent's own workspace path in the commits shows which tool did it.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

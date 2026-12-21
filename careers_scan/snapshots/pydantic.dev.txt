@@ -17,8 +17,8 @@ Monthly downloads
 64k+
 GitHub stars
 Across our open-source projects
-Pydantic 29.9k
-Pydantic AI 21.7k
+Pydantic 30.0k
+Pydantic AI 21.8k
 Monty 9.3k
 Logfire 4.6k
 The Pydantic Open Source Fund

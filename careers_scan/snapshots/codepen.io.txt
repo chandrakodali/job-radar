@@ -1,11 +1,15 @@
 📝 Blog Post
-Chris’ Corner: Cross-Medium Aesthetics
-Destroy Any Website is a pretty good time. You get a little dude with futuristic weaponry and blast apart the page with physics and such attached to the visible DOM elements. I came across it with a “more fun than you think it’s going to be” style comment, and I must conquer. Somehow it seems […]
+Chris’ Corner: CodePen’s 2026
+We haven’t blasted it out too much yet, but: CodePen has an MCP. It’s our hosted server, so integrating it into whatever AI agent tool you use is pretty easy. When I’m adding a new MCP for any service, sometimes I’m lazy and I just point my agent at a URL like the one above […]
 Read More
-of the article "Chris’ Corner: Cross-Medium Aesthetics"
-December 14, 2026
+of the article "Chris’ Corner: CodePen’s 2026"
+December 21, 2026
 Chris Coyier
 Co-Founder
+Chris’ Corner: Cross-Medium Aesthetics
+Destroy Any Website is a pretty good time. You get a little dude with futuristic weaponry and blast apart the page with physics and such attached to the visible DOM elements. I came across it with a “more fun than you think it’s going to be” style comment, and I must conquer. Somehow it seems […]
+of the article "Chris’ Corner: Cross-Medium Aesthetics"
+December 14, 2026
 🎧 Podcast
 449: CSS Wrapped 2026 & CodePen with Bramus Van Damme
 Chris chats with Bramus Van Damme on the Chrome Dev Relations team about creating this year’s CSS Wrapped. Of course there are loads of demos in CSS Wrapped showcasing all sorts of amazing things the web can do now, and Bramus has them on CodePen. His work keeping everything in sync how he needs was […]
@@ -39,8 +43,4 @@ November 2, 2026
 CodePen has “feeds” for exploring content, like our Trending feed for showing off what’s popular lately all across CodePen, and our Following feed showing off the work of people you’ve chosen to follow on CodePen. Both of those require some fairly fancy technology to pull off! We’ve pulled this tech in-house, so we have more […]
 of the article "446: Our Next-Generation of Feeds is Here"
 October 30, 2026
-Chris’ Corner: We Heart CSS
-It warms my old heart to hear Jason Santa Maria wax poetic about modern CSS: CSS has exploded! Flexbox, grid, many kinds of viewport units, variables, and on and on. So many things we used to patch in to extend CSS or turn to Javascript for are now just part of the spec. The ease […]
-of the article "Chris’ Corner: We Heart CSS"
-October 21, 2026
 ← Older posts

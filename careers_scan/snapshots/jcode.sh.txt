@@ -35,17 +35,17 @@ Jcode performance demonstration.
 Benchmarks
 RAM per additional session
 Headless
-jcode local 0.67 MiB
-jcode serverless 0.44 MiB
+jcode local 0.62 MiB
+jcode serverless 0.48 MiB
 Claude Code 123.57 MiB
-Claude Code used 184× as much RAM as local jcode and 282× as much as serverless jcode.
+Claude Code used 198× as much RAM as local jcode and 260× as much as serverless jcode.
 Interactive
-jcode local 7.21 MiB
-jcode serverless 7.81 MiB
+jcode local 6.95 MiB
+jcode serverless 6.92 MiB
 Claude Code 164.62 MiB
-Claude Code used 23× as much RAM as local jcode and 21× as much as serverless jcode.
-jcode (9e33c884f) and Claude Code 2.1.332 ran the same five turns with scripted replies and real tools. Serverless counts only RAM on your machine, not the gateway. Method and raw measurements .
-At startup, an extra jcode terminal uses 6.55 MiB (local) or 7.19 MiB (serverless).
+Claude Code used 24× as much RAM as local jcode and 24× as much as serverless jcode.
+jcode (a0e9d2a13) and Claude Code 2.1.332 ran the same five turns with scripted replies and real tools. Serverless counts only RAM on your machine, not the gateway. Method and raw measurements .
+At startup, an extra jcode terminal uses 6.10 MiB (local) or 6.31 MiB (serverless).
 Show the full comparison Hide the full comparison
 October 2026 tests with a different workload: jcode v0.92.14 and Claude Code 2.1.267.
 Memory per additional interactive session
@@ -216,12 +216,12 @@ Default Python kernel entry point
 Default coding tools
 3,638
 gpt-5.6-sol code mode, local core (Linux)
-4,517
+4,474
 Default Linux session; tools in context up front, 11 more deferred
 4,982
 CLI build / Claude Sonnet / Linux bash
 Jcode, all loaded
-7,229
+7,186
 Same session after loading every deferred tool
 Claude Code : not measured. Third-party leaked source lacks a verified default build/profile and pinned schema serializer.
 Normalized native tool definitions only · o200k_base · no MCP server tools or provider framing · method · data

@@ -4,8 +4,6 @@ We have created a collaborative and inclusive environment that thrives on intell
 If you would like to be considered for a position at Origami Therapeutics, please submit your resume and cover letter to [email protected] .
 Warning : Undefined variable $default in /home/origam10/public_html/wp-content/plugins/divi-footer-editor/includes/functions.php on line 81
 Read More
-In case of sale of your personal information, you may opt out by using the link
-Do Not Sell My Personal Information
 Accept
 Necessary
 Always Active
@@ -18,7 +16,56 @@ Expiry
 1 year
 Type
 HTTP
+cf_clearance
+---
+session
+wpl_consent
+consent_version
+__cflb
+Session
+__cfruid
+__cf_bm
+_cfuvid
+__cfseq
+cf_ob_info
+cf_use_ob
+__cfwaitingroom
+cf_chl_rc_i
+cf_chl_rc_ni
+cf_chl_rc_m
+et-editing-post-*
+5 minutes
+et-editor-available-post-*
+30 minutes
+et-saved-post-*
+wordpress_logged_in_*
+session or 14 days with Remember Me
+wordpress_sec_*
+wp-postpass_*
+10 days
+wp-resetpass-*
+wordpress_rec_*
+session or login duration
 Marketing
 Analytics
+et_pb_ab_view_page_*
+et_pb_ab_read_page_*
+et_pb_ab_read_goal_*
+et_pb_ab_view_goal_*
+et_pb_ab_click_goal_*
+et_pb_ab_con_goal_*
+et_pb_ab_con_short_*
+et_pb_ab_shop_log
+et_pb_ab_shortcode_track_*
+et_pb_ab_comment_log_*
 Preferences
+et-pb-recent-items-*
+wp_lang
+wp-settings-*
+wp-settings-time-*
+comment_author_*
+comment_author_email_*
+comment_author_url_*
 Unclassified
+__sak
+www.google.com

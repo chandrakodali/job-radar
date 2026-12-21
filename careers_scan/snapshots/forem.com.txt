@@ -6,102 +6,102 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-5 tools that helped me stop reaching for my phone between builds
-Pickups per day beat total hours
-James Anderson
-Dec 20
-# discuss
-# productivity
-# mentalhealth
-# career
-29 reactions
-17 comments
-3 min read
-A fake coding test got into 1Password. Here's how I open a stranger's repo now.
-Manthan Bhatt
+We Understand Our Systems Less Than We Think
+kate astrid
 Dec 21
-# security
-# github
-# webdev
-3 reactions
-7 comments
-5 min read
-Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)
-Comments emphasize shipping ugly v1s fast
-Pratyush Ranjan Roul
-for Necoz
+# discuss
 # programming
-# tutorial
-53 reactions
-35 comments
-2 min read
-Sorry to be that guy, but Software Engineering Is on Its Last Legs 😢
-Shuvo
-# ai
-Add Comment
-Congratulations on inverting a binary tree on a whiteboard in 12 minutes. Now can you center a div or explain why prod is on fire?
-RIZWAN 2.0
-The Handoff Note: What to Write Before You Step Away From a Project
-Sumit Mishra
-# softwareengineering
-Building a jobs board people can trust: lessons from a small Gulf jobs site
-Rehman Ahmad Chaudhry
-# beginners
-2 comments
-10+ Years of Software Engineering: My Journey from Full-Stack Development to AI Engineering
-Hendra Nicholas
+# productivity
+# career
+7 reactions
+15 comments
 4 min read
-AI freelancers earn 34% more per hour. Simple AI work earns 28% less.
-Phương
-# freelance
-You aren't a "10x Senior Engineer." You're just a middleman between a prompt box and a production outage.
-Should you put a photo on your resume?
-Templuno
-# resume
-# ats
-# jobsearch
-إيه اللي بيتغير لما تشتغل باسم مستعار بدل اسمك
-Sarah Samy
-# privacy
-# writing
-1 min read
-A vacant role costs more than the salary you think you are saving
-Osama Qotb
+Why AI Matters — A Backend Engineer's View
+Rinshid K P
+# ai
+# backend
+# webdev
+Add Comment
+2 min read
+Shadow AI in a development team: how to keep your client's code out of the chat?
+Piotr Nalepa
+# security
+14 min read
+Recruiter jobs are up 24% while DEI is down 40% and HR is shrinking. Is hiring coming back?
+MobiusEngine Jobs
+# datascience
+How I Built My Own AI-Powered Cheat Sheet for Job Interviews
+Pavel AL
+# llm
+# opensource
+15 min read
+Structured interviews: why the best predictor of job performance is the most boring
+Bhavishya Singla
+# interview
 # hiring
-# recruiting
-Your resume PDF might say "E D U C A T I O N" to a parser: 5 things we learned building a resume builder
-Sathish Ram
-# pdf
-Two weeks to learn a tool, without a course
-Deepak
-# learning
-# skills
+# jobs
+6 min read
+How to Check If Your Resume Is ATS-Friendly Using Python and pdftotext
+The Solution Hub
+# python
+# beginners
+# tutorial
+7 min read
+Your Resume Got You the Interview. Can You Defend What’s on It?
+Emily Woods
+إزاي تسعّر أول شغلانة لعميل
+Sarah Samy
+# freelance
+# freelancing
+1 min read
+Why engineers burn out quietly even when nothing looks wrong on paper
+Kanishka Bedia
+# mentalhealth
+# burnout
+I turned 1,900 real interview reports into a Claude connector
+Adarsh Sharma
+# mcp
+3 min read
+How to write projects on your resume (with before and after examples)
+Utkarsh212
+# resume
+5 min read
+Put Your Portfolio Online Tonight: One HTML File, Free Hosting, No Build Tools
+Devraj Raisal
+# portfolio
+4,337 GitHub Contributions in 2026: What Consistent Building Actually Taught Me
+Desmond Aghughu
+# devjournal
+# github
+A realistic 30-day CySA+ study plan (30-60 min a day)
+Half-Open Notes
+# cybersecurity
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
-How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
+How to Become a Tech Conference Speaker (And Why You Might Regret It)
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Want to make DEV your full-time job? We're hiring a Community Manager!
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 The 2026 Software Engineer Job Market in 6 Numbers
-Google's New SDLC Whitepaper: From Vibe Coding to Agentic Engineering
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
+Frontend in the Age of AI
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
-How to Navigate Software Engineering in 2027
 Why Learn Rust in 2026? A Developer's Guide
-Frontend in the Age of AI
-A Late Interviewer: The 30-Minute Rule and What to Say
+How to Navigate Software Engineering in 2027
+Company career page scraper: every open job from any company, by name or domain
+The mental toll of working in tech
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

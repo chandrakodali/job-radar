@@ -63,18 +63,15 @@ Senior Software Engineer
 Software Development Engineer in Test II
 Staff Software Engineer, Full Stack
 Staff Software Engineer, Fusion Adapters
-Staff Software Engineer, Developer Productivity
 Staff Software Engineer, Infrastructure
-Senior Software Engineer, Developer Productivity
 Staff Software Engineer, dbt core
 Bangalore, India
-Senior Software Engineer, Metadata
-Ontario, Canada
 Senior Engineering Manager, dbt Engine
 Senior Staff Software Engineer
 Oakland, California, United States
 Senior Software Development Engineer in Test, Database Automation
 Senior Software Engineer, Orchestration
+Ontario, Canada
 Senior Staff Site Reliability Engineer
 Senior Software Development Engineer in Test
 Manager Software Engineering
@@ -109,7 +106,6 @@ Staff Web Designer (Hybrid)
 Senior Web Growth & Analytics Manager (Hrbrid)
 Product Department
 Product Manager, Integrations
-Staff Product Manager, Connectors
 Senior Product Design Manager
 Senior Product Manager, Orchestration
 Senior Product Manager, Adapters

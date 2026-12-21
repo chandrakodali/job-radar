@@ -4,22 +4,6 @@ See open positions
 Our company
 We are a modern, distributed, open source company. It is our mission to provide our users and customers with the means for data storage, access and communication under their control, protecting their privacy and security.
 We pursue a fully-open strategy, keeping internal communication to a minimum while aiming to work, discuss and develop in public. We are a thriving, quickly growing company with a solid customer base. An open source background or experience contributing to Nextcloud is a big plus for job applicants! Especially for developers we pursue a strong “hire from the community” strategy.
-Application FAQs
-All our open positions are listed on our careers page on JOIN . Choose the role that best matches your profile, click “Apply now” and upload your CV. Your application will go directly to our HR team for review.
-If you are interested in more than one position, there is no need to submit multiple applications. Simply let us know which roles you are interested in, and we will consider your application for all relevant positions.
-We encourage you to apply again if you have gained new skills or experience since your previous application, or if you find another role that better matches your profile.
-Thank you for your interest in Nextcloud! Our HR team reviews every application and will reach out if we need further information or if your profile is a good match for the role. Due to the volume of applications, we may not be able to respond to every applicant individually.
-Please include your CV in PDF format, highlighting your relevant skills and experience. You are also welcome to include a short note about yourself and why you would like to join Nextcloud. Feel free to include additional information such as your availability, preferred working hours and salary expectations.
-Diversity and inclusion are among our core values at Nextcloud. As we continue to grow, we value different backgrounds, experiences and perspectives. Our recruitment, employment and career development practices aim to ensure equal opportunities and an inclusive environment where individuality is respected.
-At Nextcloud, we do not accept unsolicited approaches from recruitment agencies, headhunters or outsourcing organizations. Please refrain from sending candidate profiles or other recruitment-related information, as these will not be considered.
-Nextcloud actively strives for diversity
-We would like to especially encourage applications by people from underrepresented groups in tech.
-As a very international, distributed company with employees in over 30 countries and on most continents, our company language is English, most of us work from home or a local co-working space and working hours are very flexible. We try to bring everyone in the company together for a week 2-3 times a year, with once being our yearly conference in Berlin. The teams also organize their own, separate meetings throughout the year as working together is fun and productive!
-We’re hiring!
-Work with people from around the world who share a passion for open source, privacy and digital freedom.
-Internship at Nextcloud
-At Nextcloud, we believe in providing opportunities for individuals to gain valuable skills and experience as they enter the workforce. Our internship program offers a diverse range of opportunities, not only in areas where we are currently hiring, but also in roles that may not currently have open positions.
-If you’re interested in an internship at Nextcloud, we encourage you to reach out to us with your areas of interest and the skills or education you bring to the table. We welcome applicants from all backgrounds, including recent graduates, career changers, and individuals who may have taken a break from working. Join our team and take the first step in building a great open source work experience.
 Benefits
 We’re a small company looking to change the world and you can change it with us.
 Remote first
@@ -32,6 +16,19 @@ Learn and grow
 With us, you can challenge yourself and grow steadily. We support you with regular feedback meetings and individual further training opportunities
 Technical excellence and ethics
 We provide future-proof technology as the basis for successful, secure digitization. We always focus on the needs of our customers and protecting the privacy of our users
+We’re hiring!
+Work with people from around the world who share a passion for open source, privacy and digital freedom.
+Nextcloud actively strives for diversity
+We would like to especially encourage applications by people from underrepresented groups in tech.
+As a very international, distributed company with employees in over 30 countries and on most continents, our company language is English, most of us work from home or a local co-working space and working hours are very flexible. We try to bring everyone in the company together for a week 2-3 times a year, with once being our yearly conference in Berlin. The teams also organize their own, separate meetings throughout the year as working together is fun and productive!
+Application FAQs
+All our open positions are listed on our careers page on JOIN . Choose the role that best matches your profile, click “Apply now” and upload your CV. Your application will go directly to our HR team for review.
+If you are interested in more than one position, there is no need to submit multiple applications. Simply let us know which roles you are interested in, and we will consider your application for all relevant positions.
+We encourage you to apply again if you have gained new skills or experience since your previous application, or if you find another role that better matches your profile.
+Thank you for your interest in Nextcloud! Our HR team reviews every application and will reach out if we need further information or if your profile is a good match for the role. Due to the volume of applications, we may not be able to respond to every applicant individually.
+Please include your CV in PDF format, highlighting your relevant skills and experience. You are also welcome to include a short note about yourself and why you would like to join Nextcloud. Feel free to include additional information such as your availability, preferred working hours and salary expectations.
+Diversity and inclusion are among our core values at Nextcloud. As we continue to grow, we value different backgrounds, experiences and perspectives. Our recruitment, employment and career development practices aim to ensure equal opportunities and an inclusive environment where individuality is respected.
+At Nextcloud, we do not accept unsolicited approaches from recruitment agencies, headhunters or outsourcing organizations. Please refrain from sending candidate profiles or other recruitment-related information, as these will not be considered.
 Do you have any questions?
 Contact us at jobs@nextcloud.com and tell us how we can help you!
 Contact us

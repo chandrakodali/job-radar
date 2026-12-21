@@ -2,7 +2,7 @@ Backed by Combinator (W23)
 Deterministic AI agents
 for finance workflows
 Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. Build it yourself, or have our team build it for you.
-Build a workflow
+Build a workflow Install in Claude (opens in a new tab)
 Deterministic AI agents, not black-box AI
 SOC 2 Type II certified · SOC 1 Type I certified
 Every run logged, with approvals
@@ -56,6 +56,7 @@ Ask you to trust that the right thing happened.
 Leaves you with proof that the right thing happened.
 See the full comparison
 Deployed in companies that get audited. Built by finance operators.
+Build a workflow
 Audit-ready by default
 Public-company controls
 A public company on Workday runs Loopfour with SOC 1 evidence captured on every workflow run. Loopfour is SOC 2 Type II certified. Loopfour is SOC 1 Type I certified.

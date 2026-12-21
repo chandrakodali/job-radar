@@ -20,6 +20,41 @@ HR/ Technical interview
 Final Interview
 Job offer
 Current Openings
+GTM Systems and Data Analyst (m/f/d) - Remote - Spain
+Published on: 2026-12-21 | Permanent
+About Ververica
+Ververica: Delivery Assurance for mission-critical real-time data. Global payments. Fraud detection. The infrastructure behind critical industries. The SLA has to hold. The window has to be met. Late is the same as never.
+Built by the original creators of Apache Flink®, Ververica combines enterprise-scale technology with 100% Flink compatibility, no lock-in, and direct access to the people who built the engine. Engineered in Europe. Sovereign by design.
+The role
+You work within Revenue Operations to run the systems, data and AI tooling behind Ververica's revenue engine. You keep HubSpot clean, keep the GTM tools connected to it, give Customer Success the health data and early warning flags it needs, and put AI and Claude to work so Sales, SDRs and Customer Success move faster.
+The role sits in the Revenue Excellence team and reports to Global Head of Revenue Excellence. They set priorities and own the HubSpot architecture. You execute the roadmap and handle day to day requests from Sales, SDRs, Marketing, Customer Success, Finance and Deal Desk.
+This is a hands on role with room to grow. As you prove yourself, you take ownership of more of the stack.
+What you will do
+Your time splits across five areas. You work from a shared roadmap and a request queue, with priorities set by your manager.
+HubSpot administration
+You run day to day HubSpot administration: users, teams, permissions, properties, pipelines and deal stages. You fix data quality issues, manage duplicates and keep parent and child company hierarchies correct. You make approved portal changes and document every one.
+GTM tool integration and automation
+You keep the GTM stack connected to HubSpot: Amplemarket, Reo.dev, and Zoom Revenue Accelerator, with billing data from Metronome and Suger. You monitor integrations, fix sync errors and flag field conflicts. You build workflows and automations that remove manual work from Sales, SDRs and Deal Desk.
+Reporting and analysis
+You maintain the dashboards for pipeline, sales hygiene and SDR performance. You pull and check the data behind the monthly exec forecast, quarterly reviews and town hall results. You answer ad hoc reporting requests with clear, checked numbers.
+Customer health and early warning
+You build and maintain the customer health score in HubSpot with Customer Success. It combines product usage and consumption from Metronome and Suger, support activity, engagement, call signals from Zoom Revenue Accelerator and contract and renewal dates. You set up early warning flags and alerts for falling usage, stalled engagement, open escalations and renewals at risk, so account owners act months before a renewal, not weeks. You report on retention, expansion signals and the accuracy of the score against what customers actually do.
+AI and Claude for GTM velocity
+You build, maintain and improve the Claude skills, connectors and agents the GTM team uses every day: account research, outreach drafting, deal reviews, forecasting and renewal preparation, connected to HubSpot, Amplemarket and Reo.dev. You run HubSpot’s AI features, including the Prospecting Agent, and keep their output grounded in clean CRM data. You drive adoption: onboarding new users, running short training sessions, collecting feedback and tracking usage, so AI tools become how the team works rather than something it tried once.
+What you will bring
+You have two to four years in Revenue Operations, Sales Operations or CRM administration, ideally at a B2B SaaS company. You have administered HubSpot hands on: workflows, properties, lists, reports and dashboards.
+You have worked with GTM tools connected to a CRM, such as Amplemarket, Reo.dev, ZoomInfo, Apollo or Clay. You have built simple integrations or automations with a no code tool such as Make, Zapier or n8n, and you use AI tools such as Claude in your daily work.
+You use AI tools such as Claude or ChatGPT hands on, beyond chat: you have connected them to business systems, written reusable prompts or skills, or automated a workflow with them, and you can show what it changed. You have worked with customer data such as usage, renewals or support activity, and ideally helped build a health score or churn alerts with a Customer Success team. You enjoy teaching colleagues new tools and getting them to stick.
+You understand the basics of SaaS revenue: ARR, ACV, bookings, renewals and pipeline. You are fluent in English; Spanish or German is a plus. You are organized, document what you do, and flag problems early.
+SQL, Python or JavaScript is a bonus, not a requirement. So is a HubSpot certification.
+What success looks like in year one
+By day 90 you run day to day HubSpot administration and the request queue without supervision. You know every connected tool and where its data lands.
+By month six you produce the data for the monthly exec forecast and the core dashboards on schedule, and integration errors are caught and fixed within a week. A first customer health score and early warning flags are live in HubSpot and reviewed with Customer Success every week. The core Claude workflows for account research, outreach and deal reviews are in daily use by Sales and SDRs.
+By month twelve duplicate and orphaned records are falling month on month, and you have delivered the automations agreed on the roadmap. Every renewal at risk is flagged at least 90 days before its date, and the health score is tested against actual renewals and churn. Most of the GTM team uses Claude every week, and you can show the time it saves. You are ready to own a defined part of the stack.
+Location and package
+The role is based in Barcelona, Spain, on a permanent full time contract. You work with a team spread across Germany, the UK and Spain, so you are comfortable working remotely with colleagues across time zones.
+The package includes a competitive base salary, with the range shared before the first interview, and an annual bonus. You get direct exposure to revenue leadership and a clear path to owning more of the GTM systems stack.
+Apply Now
 Working Student: Social Media & Video Creator (m/f/d) - Remote - Spain | On site
 Published on: 2026-12-07 | Intern
 ABOUT VERVERICA
@@ -58,13 +93,11 @@ Work from our Barcelona office alongside the marketing and sales teams
 A team that gives you room to experiment and learn fast
 HOW TO APPLY
 Apply through the link below and include a link to something you’ve made, on any platform and about any topic. We’d rather see your content than read your CV.
-Apply Now
 Senior Product Designer (m/f/d) - Remote - Poland
 Published on: 2026-11-27 | Permanent
 About us
 Ververica builds the real-time data streaming platform from the original creators of Apache Flink. Our customers run mission-critical pipelines on it, so our product is dense, technical and unforgiving of bad UX.
 We are AI-first in how we build: our engineers work with coding agents daily, our design system ships its own MCP server, and our guidelines are written to be read by humans and machines alike. We want a designer who works the same way.
-The role
 We are hiring a Senior Product Designer who designs AI-first products and ships design specs as working code. You own the experience of our data console, for processing and storing data and our customer-facing AI assistant, and you co-own the Stream Design System (SDS) with our frontend engineers.
 Your primary deliverable is not a static Figma file. It is a spec in Storybook, built with AI coding tools on top of SDS, that engineers can pick up and ship.
 Location : Remote
