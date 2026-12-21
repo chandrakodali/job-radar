@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2085 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2086 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,16 +8,16 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1105 jobs (53%) | 797 (38%) |
-| C++ | 943 jobs (45%) | 632 (30%) |
+| Embedded software | 1106 jobs (53%) | 798 (38%) |
+| C++ | 944 jobs (45%) | 633 (30%) |
 | Python | 818 jobs (39%) | 503 (24%) |
-| Controls/algorithms | 691 jobs (33%) | 325 (16%) |
+| Controls/algorithms | 692 jobs (33%) | 325 (16%) |
 | C | 689 jobs (33%) | 457 (22%) |
 | CAN/CAN FD | 581 jobs (28%) | 308 (15%) |
 | Functional safety | 526 jobs (25%) | 225 (11%) |
-| Requirements engineering | 474 jobs (23%) | 153 (7%) |
-| MATLAB | 461 jobs (22%) | 254 (12%) |
-| Simulink | 382 jobs (18%) | 202 (10%) |
+| Requirements engineering | 475 jobs (23%) | 154 (7%) |
+| MATLAB | 462 jobs (22%) | 255 (12%) |
+| Simulink | 383 jobs (18%) | 203 (10%) |
 | Requirements-based testing | 367 jobs (18%) | 53 (3%) |
 | Git | 348 jobs (17%) | 195 (9%) |
 | Automotive software | 342 jobs (16%) | 123 (6%) |
@@ -55,8 +55,8 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Powertrain/engine/transmission | 231 jobs (11%) | 115 (6%) |
 | Cybersecurity (ISO 21434) | 213 jobs (10%) | 76 (4%) |
 | Calibration (XCP/INCA/CANape) | 177 jobs (8%) | 109 (5%) |
-| LIN | 168 jobs (8%) | 73 (4%) |
+| LIN | 168 jobs (8%) | 73 (3%) |
 | Inverter/power electronics | 166 jobs (8%) | 99 (5%) |
-| UDS/diagnostics | 144 jobs (7%) | 71 (3%) |
+| UDS/diagnostics | 145 jobs (7%) | 71 (3%) |
 | Motor control | 143 jobs (7%) | 70 (3%) |
 | Automotive Ethernet/SOME-IP | 133 jobs (6%) | 64 (3%) |
