@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**358 jobs**, newest first. Updated Sun Dec 20, 8:07 PM CST from 17,110 company job boards and other sources.
+**358 jobs**, newest first. Updated Sun Dec 20, 8:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 270 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,157 matching jobs that job sites and feeds listed this week, 1,094 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (8)](#sunday-dec-13-8)
 
@@ -406,12 +408,13 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 9:23 PM (seen) | [Bilingual Helpdesk Associate](https://ats.rippling.com/linxup/jobs/15e4d249-211a-4332-9d0b-d463072cc46c) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
 | 9:23 PM (seen) | [Helpdesk Associate](https://ats.rippling.com/linxup/jobs/9c667745-de39-49a1-b40f-e17b7f3e7c64) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1656)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1657)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:38 AM | [Software Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201087920744_12&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
 | 9:30 PM | [Software Tester](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201087920743_51&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 85 | rules: 1+ yrs exp; entry level (from the text); needs: Top Secret Cle… |
 | 9:22 PM | [Oracle Database Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079138862_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 45 | rules: 5+ yrs exp; needs: Top Secret Clearance |
@@ -811,6 +814,5 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 3:00 PM | [Technical Support Analyst (Full Time)](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6095) | Erou Fa Us2 Oraclecloud Com | Fairfield, CA, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:56 PM | [Enterprise IT Engineer](https://jobs.ashbyhq.com/1x/37ebd7a4-b74f-4558-8c91-8c3a348041c3) | 1X | San Carlos, CA; Hayward, CA; San Carlos… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:56 PM | [BI and Business Applications Developer - 1755](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ef70ebea-8a68-404b-8a7a-79a43492bbd5&ccId=19000101_000001&jobId=9205847473916_252&lang=en_US) | Ef70Ebea 8A68 404B 8A7A 79A43… | Colorado Springs, CO | 60 | rules: 4+ yrs exp; needs: security clearance |
-| 2:53 PM | [Data Analyst](https://jobs.smartrecruiters.com/SOSi1/3743990017521066-data-analyst) | SOSi | Reston, VA, United States +1 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
