@@ -1,18 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**197 jobs**, newest first. Updated Mon Dec 21, 2:00 PM CST from 17,110 company job boards and other sources.
+**199 jobs**, newest first. Updated Mon Dec 21, 2:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 118 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (15)](#monday-dec-14-15)
+Coverage check: of 1,707 matching jobs that job sites and feeds listed this week, 1,041 (60%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (19)
+Jump to: [Mon 21 (21)](#monday-dec-21-21) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (15)](#monday-dec-14-15)
+
+## Monday, Dec 21 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:02 PM | [Head Observability & Events Platform Engineering](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168304837-head-observability-events-platform-engineering) | SAPITBusinessSysteme | Palo Alto, California, United States (hybrid) | 70 |  |
 | 12:50 PM | [Senior Software Platform Engineer, Apple Pay](https://jobs.apple.com/en-us/details/200679060/senior-software-platform-engineer-apple-pay) | Apple | United States of America | 55 | senior title, years not stated |
+| 12:22 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/monumentsoftwareinc/jobs/5333431007) | Monumentsoftwareinc | Remote (remote) | 52 | 4+ yrs exp; location unclear |
 | 12:13 PM | [Senior MLOps Engineer](https://johndeere.eightfold.ai/careers/job/137483078068) | John Deere | Santa Clara, CA, US (onsite) | 65 | 3+ yrs exp; senior title |
 | 12:11 PM | [Software Engineer II - AI Infrastructure](https://microsoft.eightfold.ai/careers/job/1970393557076034) | Microsoft | Redmond, WA, US (onsite) | 75 | 2+ yrs exp |
 | 11:40 AM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/b3e111e5-f7a7-4a69-bc42-2c8121edf3b7) | True Talent Solutions Partners | San Francisco (onsite) | 75 | 2+ yrs exp; staffing/consulting firm: verify it's real |
@@ -245,7 +249,7 @@ Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 2:37 PM (seen) | [Database Reliability Engineer ID99042](https://agileengine.zohorecruit.com/jobs/Careers/248544000267388336/Database-Reliability-Engineer-ID99042) | Agileengine | SAN JOSE PINULA, Guatemala | 50 |  |
 | 2:13 PM | [Hiring - SRE Engineer - DevOps with .Net or Java and (Python)](https://jobs.workable.com/view/k2D1gGWu2dKiCNup5NTfB3/hiring---sre-engineer---devops-with-.net-or-java-and-(python)-in-charlotte-at-stradit) | StradIT | Charlotte, North Carolina (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (325)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (328)
 
 <details><summary>Show</summary>
 
@@ -255,7 +259,10 @@ Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 | 3:53 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130616) | Oak Grove Technologies LLC | Butlerville, IN, United States | 40 | rules: senior title, years not stated; E-Verify; staffing/consulting … |
 | 3:53 PM | [Computer Systems Administrator I (Network and Computer Systems Admini…](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4203402) | Oak Grove Technologies LLC | Butlerville, IN, United States | 70 | rules: entry-level title; 2+ yrs exp; E-Verify; staffing/consulting f… |
+| 2:09 PM | [Senior Network Automation & Observability Engineer II](https://coreweave.com/careers/job?4737823006&board=coreweave&gh_jid=4737823006) | CoreWeave | Dallas, TX | 50 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
+| 2:00 PM | [Senior Reliability Engineer](https://job-boards.greenhouse.io/machindustries/jobs/4562411009) | Mach Industries | Huntington Beach, California, United St… | 45 | rules: 3+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
 | 1:39 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | 40 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
+| 1:34 PM | [Cloud Storage Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3023075) | ADT | Irving, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:03 PM | [Reliability Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017567136-reliability-engineer) | Wabtec | Greenville, SC, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 12:58 PM | [Production Support Engineer - Austin, TX](https://careers.formlabs.com/job/8506843/apply/?gh_jid=8506843) | Formlabs | Austin, Texas +7 more (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | 12:22 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/41964cba-08a3-4a29-8a4b-804f3e2fe09d) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
