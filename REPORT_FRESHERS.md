@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**357 jobs**, newest first. Updated Mon Dec 21, 2:54 AM CST from 17,110 company job boards and other sources.
+**357 jobs**, newest first. Updated Mon Dec 21, 3:32 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 272 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,179 matching jobs that job sites and feeds listed this week, 1,102 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
 
@@ -405,7 +407,7 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1627)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1634)
 
 <details><summary>Show</summary>
 
@@ -414,6 +416,13 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [24695 - Experienced Software Tester (Sensors System)](https://careers.quality-ai.com/job/Petach-_-Tikva-24695-Experienced-Software-Tester-%28Sensors-System%29/62535344/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [24688 - Quality Automation Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24688-Quality-Automation-Engineer/62535844/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| 3:32 AM | [ETL Data Analyst](https://jobs.lever.co/jobgether/eeeabc5e-46e9-42de-a14e-a3f48d720604) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 3:22 AM | [Mainframe Systems Programmer](https://jobs.lever.co/jobgether/96e5931c-2c1f-469a-aba3-843136a73399) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 3:14 AM | [EverHealth - Software Engineer](https://jobs.lever.co/jobgether/ad8c4b79-18bc-4367-a383-b322be9220f7) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 3:08 AM | [Solutions Engineer, AI Infrastructure](https://jobs.ashbyhq.com/NormalComputing/c1974eda-ca4c-4b59-b04d-dd493385cce7) | Normal Computing | Mountain View, CA (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 3:05 AM | [Integration Developer - Mid](https://jobs.lever.co/jobgether/8568bbc7-b8e0-4654-af04-58e68b2ffe7d) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust clearance |
+| 2:57 AM | [BMC Remedy/Helix Developer](https://jobs.lever.co/jobgether/663ed60f-bb1d-4a03-a8de-71e352e08c7d) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: security clearance |
+| 2:36 AM | [Information Technology Developer (Application Developer)](https://jobs.lever.co/jobgether/2479835f-67db-4ae9-8385-4b24c0b45bbe) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:34 AM | [Test Engineer - Mid](https://jobs.lever.co/jobgether/e6288bb5-258d-476f-9690-3a4bb5e96bd3) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; needs: Public Trust clearance |
 | 2:31 AM | [Business Analyst - Mid (Conversion)](https://jobs.lever.co/jobgether/538efb03-4880-4e6d-a67a-eb28c120ac27) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; needs: Public Trust clearance |
 | 2:30 AM | [#141589 - Zuora Billing & Integration Consultant (Salesforce Revenue …](https://jobs.smartrecruiters.com/LiftedanUpworkCompany/3743990017554346--141589-zuora-billing-integration-consultant-salesforce-revenue-cloud-cpq-) | Lifted Solutions | Ohio City, OH, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -804,12 +813,5 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 3:57 PM | [EPIC MYCHART SOLUTIONS DEVELOPER](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739892) | Cab4161A B9De 40E7 85E8 27920… | USA (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | 3:57 PM | [Infrastructure Specialist](https://eaton.eightfold.ai/careers/job/687240898200) | Eaton | Raleigh, NC, US +1 more (onsite) | 50 | rules: 5+ yrs exp; needs: must be a U.S. person |
 | 3:55 PM | [Systems Engineer, Mid-Market, Commercial](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5057351101) | Veeam Software | Remote, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:51 PM | [Business Analyst](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39392) | Chubb | Philadelphia, PA, United States | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| 3:48 PM | [Recovery Support Specialist (RSS) (Full Time, .9 Days)](https://job-boards.greenhouse.io/connectionshealthsolutions/jobs/4559208009) | Connectionshealthsolutions | Kirkland, Washington, United States | 45 | rules: 15+ yrs exp; asks for 15+ years of experience |
-| 3:48 PM | [IT Support Engineer (Hybrid)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=269ead05-4042-4cc5-b325-75a73a6e0439&ccId=19000101_000001&jobId=9207098239747_1&lang=en_US) | 269Ead05 4042 4Cc5 B325 75A73… | Henderson, NV | 68 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 3:41 PM | [Cybersecurity Platform Engineer](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000167761239-cybersecurity-platform-engineer) | JackLinksProteinSnacks | Minneapolis, MN, United States | 65 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
-| 3:37 PM | [Technical Support Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ca7e295-e84e-4159-97f0-15fc2c9d3a2b&ccId=9200471107142_2&jobId=9205260178773_1055&lang=en_US) | 5Ca7E295 E84E 4159 97F0 15Fc2… | Olathe, KS | 53 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:36 PM | [Systems Engineer - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7012185) | Wehrtyou | New York, NY, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:34 PM | [AI Interactions Engineer, CX](https://boards.eu.greenhouse.io/nice/jobs/5082190101?gh_jid=5082190101) | NiCE | USA - Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
