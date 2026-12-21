@@ -1,14 +1,16 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**357 jobs**, newest first. Updated Mon Dec 21, 4:53 AM CST from 17,110 company job boards and other sources.
+**358 jobs**, newest first. Updated Mon Dec 21, 5:30 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-272 repeat listings (same company and title in another place or on another source) are merged into one row.
+271 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
+Coverage check: of 2,190 matching jobs that job sites and feeds listed this week, 1,106 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (6)
+Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
+
+## Monday, Dec 21 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -16,6 +18,7 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | date only | [Engineer, Test Engineering](https://globalfoundries.eightfold.ai/careers/job/563980770478482) | Globalfoundries | SG (onsite) | 75 | entry level (from the text); location unclear |
 | date only | [Associate Engineer, Process Engineering](https://globalfoundries.eightfold.ai/careers/job/563980770478476) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
 | date only | [Junior Machine Learning Engineer](https://apply.workable.com/weekday-1/j/D276E439B7/) | Weekday AI | United States (remote) | 72 | entry-level title |
+| 5:08 AM | [Software Developer, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) | ION Group | Uniondale, New York (onsite) | 80 | entry level (from the text) |
 | 2:53 AM | [QUALITY ASSURANCE ASSISTANT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e73181dc-2638-4fbd-a793-f7c11c80e014&ccId=19000101_000001&jobId=9207794572170_19&lang=en_US) | E73181Dc 2638 4Fbd A793 F7C11… | North Aurora, IL | 85 | 1+ yrs exp; entry level (from the text) |
 | 12:31 AM | [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | Echo | San Francisco, CA | 75 | 1+ yrs exp |
 
@@ -405,7 +408,7 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1637)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1641)
 
 <details><summary>Show</summary>
 
@@ -414,6 +417,10 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [24695 - Experienced Software Tester (Sensors System)](https://careers.quality-ai.com/job/Petach-_-Tikva-24695-Experienced-Software-Tester-%28Sensors-System%29/62535344/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [24688 - Quality Automation Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24688-Quality-Automation-Engineer/62535844/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| date only | [Winter Seasonal Office Support Specialist I (Boston Region Headquarte…](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008Q5&lang=en) | Commonwealth of Massachusetts | Massachusetts-Boston | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 5:17 AM | [Test Technician](https://jobs.smartrecruiters.com/INFICON2/744000168210789-test-technician) | Inficon2 | East Syracuse, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:11 AM | [ERP Data Specialist](https://jobs.smartrecruiters.com/INFICON2/744000168208590-erp-data-specialist) | Inficon2 | East Syracuse, NY, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 4:47 AM | [Site Reliability Engineer - AWS & Observability](https://jobs.smartrecruiters.com/Miratech1/744000168205238-site-reliability-engineer-aws-observability) | Miratech1 | United States, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:30 AM | [Technical Support Specialist](https://jobs.lever.co/jobgether/6a3a9f45-7329-4fc1-8ce3-53478a36bbbc) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:23 AM | [Implementation Analyst](https://jobs.lever.co/jobgether/259f19ac-89e3-4623-b93e-95a328ecf253) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:03 AM | [Healthcare Solutions Liveo Product Specialist - Advanced Materials](https://jobs.lever.co/jobgether/93141b0d-2b7e-4dd9-a3dc-3a817d60dc86) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -807,9 +814,5 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 4:37 PM | [C/Linux Programmer Analyst](https://jobs.lever.co/jobgether/c32a9e4c-e4f6-44b0-bc32-c2d7fbe2cdb7) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:32 PM | [Application Developer (Java, C, SQL)](https://jobs.lever.co/jobgether/219cfa2f-204e-4ae8-bb0e-ca875bd7e36d) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 4:31 PM | [Regulatory Permitting and Technical Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad333ea2-8bdb-4f34-a4b4-928a2644de1c&ccId=19000101_000001&jobId=9207651087686_35&lang=en_US) | Ad333Ea2 8Bdb 4F34 A4B4 928A2… | Richland, WA | 45 | rules: 9+ yrs exp; needs: Public Trust clearance |
-| 4:14 PM | [AI Support Engineer, Ads - San Francisco](https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819) | OpenAI | San Francisco | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 4:13 PM | [Technical Support Analyst](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167764609-technical-support-analyst-) | Northwestern Medicine | Chicago, IL, United States +1 more (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 4:12 PM | [People Engineer (AI Engineer for HR)](https://jobs.ashbyhq.com/vClusterLabs/3e372ebf-b7d7-4bec-bf9c-3e77f049bbb0) | vCluster Labs | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:00 PM | [Security Engineer](http://block.xyz/careers/jobs/5503646008?gh_jid=5503646008) | Block | Salt Lake City, UT, United States of Am… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
