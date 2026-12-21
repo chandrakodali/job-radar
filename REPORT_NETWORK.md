@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Mon Dec 21, 3:23 PM CST from 17,110 company job boards and other sources.
+**52 jobs**, newest first. Updated Mon Dec 21, 4:00 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (6)](#monday-dec-14-6)
+Coverage check: of 1,061 matching jobs that job sites and feeds listed this week, 555 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (4)](#monday-dec-14-4)
 
 ## Monday, Dec 21 (5)
 
@@ -81,7 +83,7 @@ Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 65 |  |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 85 | entry-level title; 2+ yrs exp |
 
-## Monday, Dec 14 (6)
+## Monday, Dec 14 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -89,10 +91,8 @@ Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 11:00 PM | [LAN/WAN Engineer](https://careers-pgworks.icims.com/jobs/2259/lan-wan-engineer/job) | Philadelphia Gas Works | Philadelphia, PA, United States | 60 | 3+ yrs exp |
 | 7:48 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732525) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
 | 4:24 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4731381) | Knight Federal Solutions Inc | Virginia Beach, VA, United States | 60 | 4+ yrs exp |
-| 3:38 PM | [Network Engineer 2 (Commerce IT)](https://egoh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/33812) | Egoh Fa Us2 Oraclecloud Com | Durant, OK, United States | 50 | 3+ yrs exp |
-| 3:37 PM | [Network Engineer](https://jobs.ashbyhq.com/ReflexRobotics/a339dd2b-3fae-4406-aa57-bbf143c91989) | Reflex Robotics | NYC / SF (onsite) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
@@ -184,8 +184,6 @@ Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 9:20 AM | [Sr Network Security Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017453056-sr-network-security-engineer) | Wabtec | Pittsburgh, PA, United States (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:39 AM | [Network Engineer](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167206869-network-engineer-) | City of Philadelphia | Philadelphia, PA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:28 AM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06736) | Black Box | United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
-| 3:49 PM | [Senior Network Security Engineer](https://jobs.ashbyhq.com/onebrief/e615e258-e64d-4021-a3e2-6a802bad3607) | Onebrief | United States / Remote (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| date only | [Senior Systems Engineer](https://careers.belden.com/job/Senior-Systems-Engineer/1458536300/) | Belden | US | 30 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:00 AM | [IT - Network and Unified Communications - Sr Network Engineer](https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/56265) | Golden1 | Sacramento, CA, US | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
