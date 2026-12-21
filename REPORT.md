@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**202 jobs**, newest first. Updated Mon Dec 21, 7:30 AM CST from 17,110 company job boards and other sources.
+**203 jobs**, newest first. Updated Mon Dec 21, 7:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 129 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (35)](#monday-dec-14-35)
+Coverage check: of 1,653 matching jobs that job sites and feeds listed this week, 1,022 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (3)
+Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (35)](#monday-dec-14-35)
+
+## Monday, Dec 21 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Level 3 Cloud Support Specialist Apprenticeship](https://lmpgroup.bamboohr.com/careers/5219) | Lmpgroup | Dereham, Norfolk | 60 | entry-level title; senior title, years not stated; location unclear |
+| 7:17 AM | [System Administrator (IT & Security Operations)](https://jobs.ashbyhq.com/zeely/2c6e27dc-3156-4616-9200-40d55990cdb1) | Zeely | Remote | 45 | location unclear |
 | 6:07 AM | [Site Reliability Engineer](https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Red Hat | USA Only (remote) | 62 |  |
 | 5:24 AM | [Senior Software Engineer, Agent Infrastructure](https://weworkremotely.com/remote-jobs/nvidia-senior-software-engineer-agent-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | NVIDIA | USA Only (remote) | 47 | senior title, years not stated |
 
