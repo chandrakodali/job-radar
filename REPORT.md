@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**199 jobs**, newest first. Updated Mon Dec 21, 1:37 PM CST from 17,065 company job boards and other sources.
+**197 jobs**, newest first. Updated Mon Dec 21, 2:00 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-120 repeat listings (same company and title in another place or on another source) are merged into one row.
+118 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,704 matching jobs that job sites and feeds listed this week, 1,040 (61%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (17)](#monday-dec-14-17)
+Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (15)](#monday-dec-14-15)
 
 ## Monday, Dec 21 (19)
 
@@ -227,7 +225,7 @@ Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Monday, Dec 14 (17)
+## Monday, Dec 14 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -246,8 +244,6 @@ Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 2:42 PM | [Infrastructure Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210768519) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 2:37 PM (seen) | [Database Reliability Engineer ID99042](https://agileengine.zohorecruit.com/jobs/Careers/248544000267388336/Database-Reliability-Engineer-ID99042) | Agileengine | SAN JOSE PINULA, Guatemala | 50 |  |
 | 2:13 PM | [Hiring - SRE Engineer - DevOps with .Net or Java and (Python)](https://jobs.workable.com/view/k2D1gGWu2dKiCNup5NTfB3/hiring---sre-engineer---devops-with-.net-or-java-and-(python)-in-charlotte-at-stradit) | StradIT | Charlotte, North Carolina (onsite) | 70 |  |
-| 1:59 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/mesh/675f3c6a-5147-4f33-aa88-c15474069531) | Mesh | United States - Remote +1 more | 53 |  |
-| 1:52 PM | [Senior Cloud Traffic Engineer, Apple Pay](https://jobs.apple.com/en-us/details/200699585/senior-cloud-traffic-engineer-apple-pay) | Apple | United States of America | 55 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (325)
 
