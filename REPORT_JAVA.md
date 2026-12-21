@@ -1,14 +1,16 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Mon Dec 21, 2:24 AM CST from 17,110 company job boards and other sources.
+**69 jobs**, newest first. Updated Mon Dec 21, 3:01 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (19)](#friday-dec-18-19) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
+Coverage check: of 3,899 matching jobs that job sites and feeds listed this week, 2,168 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 18 (19)
+Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
+
+## Friday, Dec 18 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -27,6 +29,7 @@ Jump to: [Fri 18 (19)](#friday-dec-18-19) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | date only | [Software Engineer I, Product Engineering - Discovery & Recommendations](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) | Twitch Interactive, Inc. | San Francisco, California, USA | 63 | entry-level title; 1+ yrs exp; requires Java |
 | date only | [Software Development Engineer II, Business Data Technologies - Huron](https://www.amazon.jobs/en/jobs/10633461/software-development-engineer-ii-business-data-technologies-huron) | Amazon.com Services LLC | Detroit, Michigan, USA | 48 | 2+ yrs exp; requires Java |
 | 10:46 AM | [Sr Software Engineer I](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016018) | American Express | Atlanta, GA, United States; New York, N… (hybrid) | 55 | entry-level title; senior title, years not stated; requires Java |
+| 10:31 AM | [Software Engineer (Java Backend)](https://f24.jobs.personio.de/job/2943428) | F24 Jobs Personio De | Zagreb / HR | 53 | location unclear |
 | 9:46 AM | [Senior Platform Software Engineer – Oracle Health / US Citizens & Gre…](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354734) | Oracle | United States | 40 | 3+ yrs exp; senior title; requires Java |
 | 6:37 AM | [Remote Software Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | Jobs for Humanity | Denver, CO, United States (remote) | 47 | requires Java |
 | 3:00 AM | [Software Engineer](https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47424) | Ssc | Midvale, UT, US | 53 | 2+ yrs exp; requires Java |
@@ -101,12 +104,13 @@ Jump to: [Fri 18 (19)](#friday-dec-18-19) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 9:21 AM | [Software Engineer III (Java/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 9:16 AM | [Full Stack Software Engineer III - React/Typescript/Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (86)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (87)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:05 AM | [Integration Developer - Mid](https://jobs.lever.co/jobgether/8568bbc7-b8e0-4654-af04-58e68b2ffe7d) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: Public Trust clearance |
 | 2:06 PM (seen) | [Fort Worth TX United States IT Software Engineer Fort Worth TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Fort-Worth-TX-United-States-IT-Software-Engineer-Fort-Worth-TX/3466) | Discovermgs Avature Net |  | 15 | rules: 5+ yrs exp; requires Java; needs: MUST BE A US CITIZEN |
 | 2:06 PM (seen) | [Austin TX United States Senior Software Engineer Austin TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Austin-TX-United-States-Senior-Software-Engineer-Austin-TX/3439) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 2:06 PM (seen) | [San Jose CA United States Senior Software Engineer San Jose CA](https://discovermgs.avature.net/WorkMyWay/JobDetail/San-Jose-CA-United-States-Senior-Software-Engineer-San-Jose-CA/3438) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
