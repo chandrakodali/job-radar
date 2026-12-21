@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**361 jobs**, newest first. Updated Mon Dec 21, 5:17 PM CST from 17,065 company job boards and other sources.
+**354 jobs**, newest first. Updated Mon Dec 21, 5:40 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-336 repeat listings (same company and title in another place or on another source) are merged into one row.
+334 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,225 matching jobs that job sites and feeds listed this week, 1,118 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (51)](#monday-dec-21-51) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (21)](#monday-dec-14-21)
+Jump to: [Mon 21 (51)](#monday-dec-21-51) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (14)](#monday-dec-14-14)
 
 ## Monday, Dec 21 (51)
 
@@ -385,7 +383,7 @@ Jump to: [Mon 21 (51)](#monday-dec-21-51) · [Sun 20 (12)](#sunday-dec-20-12) ·
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (21)
+## Monday, Dec 14 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -403,15 +401,8 @@ Jump to: [Mon 21 (51)](#monday-dec-21-51) · [Sun 20 (12)](#sunday-dec-20-12) ·
 | 8:00 PM | [Quality Assurance Specialist-URM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=95b1fb83-92bd-4515-841c-8cadfdb3dc44&ccId=19000101_000001&jobId=9201259454208_35&lang=en_US) | 95B1Fb83 92Bd 4515 841C 8Cadf… | Remote, Remote | 75 | 1+ yrs exp |
 | 5:50 PM | [Test Engineer I, Structures Test](https://boards.greenhouse.io/vast/jobs/4736423006?gh_jid=4736423006) | VAST | Long Beach, California, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:40 PM | [Android Engineer, Crypto Core Trading](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | Robinhood | Menlo Park, CA | 75 | 1+ yrs exp |
-| 5:28 PM | [Merchandising Support Associate, Part Time - Fashion Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831542) | Ebwh Fa Us2 Oraclecloud Com | San Diego, CA, United States | 75 | entry-level title; repost |
-| 5:28 PM | [Vendor Stock Support Associate, Roosevelt Field - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831538) | Macy's | Garden City, NY, United States | 85 | entry-level title; 1+ yrs exp; repost |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Culver City Cen…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831473) | Macy's | Culver City, CA, United States | 75 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Southlake Mall …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831459) | Macy's | Morrow, GA, United States | 75 | entry-level title |
-| 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, Columbia Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831436) | Macy's | Columbia, SC, United States | 75 | entry-level title |
-| 5:23 PM | [Field Applications Engineer / Mid Market](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016650) | Texas Instruments | Waltham, MA, United States | 80 | 1+ yrs exp; entry level (from the text); no future H-1B sponsorship |
-| 5:17 PM | [Data Center Technicians](https://microsoft.eightfold.ai/careers/job/1970393557073070) | Microsoft | Cheyenne, WY, US (onsite) | 75 | 1+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1602)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1590)
 
 <details><summary>Show</summary>
 
