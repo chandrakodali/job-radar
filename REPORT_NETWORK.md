@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Mon Dec 21, 5:26 AM CST from 17,110 company job boards and other sources.
+**56 jobs**, newest first. Updated Mon Dec 21, 6:03 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,005 matching jobs that job sites and feeds listed this week, 519 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (10)](#thursday-dec-17-10) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (11)](#monday-dec-14-11)
 
@@ -94,7 +96,7 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | date only | [Desktop & Network Support Specialist](https://uintahut.bamboohr.com/careers/311) | Uintahut | Vernal, Utah | 33 | 3+ yrs exp; network work in the text |
 | 10:37 AM | [Senior Cloud Network Engineer](https://jobs.workable.com/view/x16ueM6mTZjuzuePZfsejz/senior-cloud-network-engineer-in-bulverde-at-futurex) | Futurex | Bulverde, Texas (onsite) | 60 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
@@ -184,7 +186,6 @@ Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 10:41 AM | [Carrier Systems Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25352) | Fortinet | Atlanta, GA, United States (remote) | 27 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 | 10:12 AM | [Senior Network Engineer - Peering & Interconnection](https://jobs.ashbyhq.com/Vultr/2b4409db-22f7-4e13-955f-461681f50018) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 5:42 AM | [Senior Network Infrastructure Engineer](https://jobs.lever.co/jobgether/6556fec5-974d-4ab4-83bb-395ff1ffeece) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 5:00 AM | [IT - Network and Unified Communications - Sr Network Engineer](https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/56265) | Golden1 | Sacramento, CA, US | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; network work in the text; needs: Security Clearance |
 | 11:00 PM | [Telecommunications Engineer Senior](https://careers-allnativegroup.icims.com/jobs/11135/telecommunications-engineer-senior/job) | All Native Group | Washington, DC, United States | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
