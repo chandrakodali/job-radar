@@ -1,14 +1,16 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**358 jobs**, newest first. Updated Mon Dec 21, 5:54 AM CST from 17,110 company job boards and other sources.
+**357 jobs**, newest first. Updated Mon Dec 21, 6:30 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 271 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
+Coverage check: of 2,190 matching jobs that job sites and feeds listed this week, 1,106 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (7)
+Jump to: [Mon 21 (8)](#monday-dec-21-8) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (56)](#monday-dec-14-56)
+
+## Monday, Dec 21 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -16,6 +18,7 @@ Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | date only | [Engineer, Test Engineering](https://globalfoundries.eightfold.ai/careers/job/563980770478482) | Globalfoundries | SG (onsite) | 75 | entry level (from the text); location unclear |
 | date only | [Associate Engineer, Process Engineering](https://globalfoundries.eightfold.ai/careers/job/563980770478476) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
 | date only | [Junior Machine Learning Engineer](https://apply.workable.com/weekday-1/j/D276E439B7/) | Weekday AI | United States (remote) | 72 | entry-level title |
+| 6:15 AM | [Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832370) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 5:08 AM | [Software Developer, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) | ION Group | Uniondale, New York (onsite) | 80 | entry level (from the text) |
 | 2:53 AM | [QUALITY ASSURANCE ASSISTANT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e73181dc-2638-4fbd-a793-f7c11c80e014&ccId=19000101_000001&jobId=9207794572170_19&lang=en_US) | E73181Dc 2638 4Fbd A793 F7C11… | North Aurora, IL | 85 | 1+ yrs exp; entry level (from the text) |
 | 12:31 AM | [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | Echo | San Francisco, CA | 75 | 1+ yrs exp |
@@ -343,7 +346,7 @@ Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (58)
+## Monday, Dec 14 (56)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -403,10 +406,8 @@ Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 8:32 AM | [Baseball Operations Associate Analyst](https://jobs.lever.co/sfgiants/63aa5938-8b11-4dd5-83cb-8163c278a854) | SF Giants | Papago, AZ (onsite) | 80 | entry-level title |
 | 8:31 AM | [AI Engineer](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124) | eClerx | New York, New York, United States | 85 | 0-2 yrs exp; entry level (from the text) |
 | 8:21 AM | [SecOps Engineer](https://jobs.ashbyhq.com/supabase/92ed13d7-60f9-47e4-b952-bceae9f74230) | Supabase | Remote, Global (remote) | 77 | entry level (from the text); location unclear; priority company |
-| 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
-| 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1641)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1644)
 
 <details><summary>Show</summary>
 
@@ -416,6 +417,11 @@ Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | date only | [24695 - Experienced Software Tester (Sensors System)](https://careers.quality-ai.com/job/Petach-_-Tikva-24695-Experienced-Software-Tester-%28Sensors-System%29/62535344/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [24688 - Quality Automation Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24688-Quality-Automation-Engineer/62535844/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Winter Seasonal Office Support Specialist I (Boston Region Headquarte…](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008Q5&lang=en) | Commonwealth of Massachusetts | Massachusetts-Boston | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| date only | [QA Engineer, AI Expert](https://apply.workable.com/weekday-1/j/6DED1441DC/) | Weekday AI | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Software Engineer, AI Expert](https://apply.workable.com/weekday-1/j/718F392348/) | Weekday AI | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Design Automation Engineer](https://nvidia.eightfold.ai/careers/job/893396868932) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [GP-P1-DevSecOps Engineer](https://atlas.bamboohr.com/careers/655) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [GP-P1-DevOps Engineer (Azure, Bicep and GitHub Actions)](https://atlas.bamboohr.com/careers/656) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:17 AM | [Test Technician](https://jobs.smartrecruiters.com/INFICON2/744000168210789-test-technician) | Inficon2 | East Syracuse, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:11 AM | [ERP Data Specialist](https://jobs.smartrecruiters.com/INFICON2/744000168208590-erp-data-specialist) | Inficon2 | East Syracuse, NY, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:47 AM | [Site Reliability Engineer - AWS & Observability](https://jobs.smartrecruiters.com/Miratech1/744000168205238-site-reliability-engineer-aws-observability) | Miratech1 | United States, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -807,10 +813,5 @@ Jump to: [Mon 21 (7)](#monday-dec-21-7) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 5:14 PM | [Assembly, Integration & Test (AI&T) Technician](https://boards.greenhouse.io/blacksky/jobs/8974609002?gh_jid=8974609002) | BlackSky | Tukwila, WA (onsite) | 80 | rules: 2+ yrs exp; needs: must be a U.S. citizen |
 | 4:56 PM | [Safety Basis Program Integration Engineer](https://job-boards.greenhouse.io/generalmatter/jobs/5512047008) | General Matter | Los Angeles, CA | 45 | rules: 6+ yrs exp; needs: security clearance |
 | 4:53 PM | [IT Procurement Specialist](https://jobs.lever.co/xsolla/e3e9ed3c-64be-40ae-97e8-fc3e39e0b10f) | Xsolla | Remote; Canada (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:44 PM | [Performance Test Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741329) | PhoenixTeam | Arlington, VA, United States | 60 | rules: 3+ yrs exp; needs: Public Trust clearance |
-| 4:38 PM | [Cybersecurity Analyst](https://jobs.lever.co/hermeus/052211c1-9a98-4d94-891a-23b120064cae) | Hermeus | Los Angeles, CA; Remote (hybrid) | 80 | rules: 1+ yrs exp; needs: Security Clearance |
-| 4:37 PM | [C/Linux Programmer Analyst](https://jobs.lever.co/jobgether/c32a9e4c-e4f6-44b0-bc32-c2d7fbe2cdb7) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 4:32 PM | [Application Developer (Java, C, SQL)](https://jobs.lever.co/jobgether/219cfa2f-204e-4ae8-bb0e-ca875bd7e36d) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 4:31 PM | [Regulatory Permitting and Technical Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ad333ea2-8bdb-4f34-a4b4-928a2644de1c&ccId=19000101_000001&jobId=9207651087686_35&lang=en_US) | Ad333Ea2 8Bdb 4F34 A4B4 928A2… | Richland, WA | 45 | rules: 9+ yrs exp; needs: Public Trust clearance |
 
 </details>
