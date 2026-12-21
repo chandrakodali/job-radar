@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**204 jobs**, newest first. Updated Sun Dec 20, 6:29 PM CST from 17,110 company job boards and other sources.
+**204 jobs**, newest first. Updated Sun Dec 20, 6:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-129 repeat listings (same company and title in another place or on another source) are merged into one row.
+130 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,576 matching jobs that job sites and feeds listed this week, 985 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (47)](#thursday-dec-17-47) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36) · [Sun 13 (3)](#sunday-dec-13-3)
 
@@ -87,6 +89,7 @@ Jump to: [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 12:26 PM | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200700587/embedded-software-infrastructure-engineer) | Apple | United States of America | 58 |  |
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear |
 | 12:15 PM | [Software Engineer - Infrastructure](https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05) | Moderntreasury | San Francisco; New York (hybrid) | 63 | 4+ yrs exp; E-Verify |
+| 11:48 AM | [Senior Cloud Engineer - Infrastructure](https://job-boards.greenhouse.io/3cloud/jobs/7731186002?gh_jid=7731186002) | 3Cloud | Remote - US +1 more (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
 | 11:46 AM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/dc38ead4-1663-4ccf-acc3-7fad9710b2bf) | True Talent Solutions Partners | Palo Alto (onsite) | 48 | 3+ yrs exp; staffing/consulting firm: verify it's real |
 | 11:40 AM | [Senior DevSecOps Engineer – Data Platform](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6291579004) | Marinomanagementllc | Westport, CT | 48 | senior title, years not stated |
 | 11:26 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e) | Factory | San Francisco, CA | 58 |  |
@@ -98,7 +101,6 @@ Jump to: [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 9:07 AM (seen) | [DevOps Engineer (Remote)](https://ats.rippling.com/smartsuite/jobs/82546a5e-4ec8-416b-a090-c37f97a2d55a) | Smartsuite | Overland Park, KS +1 more (onsite) | 55 |  |
 | 8:40 AM | [Senior Cloud Support Engineer I](https://jobs.smartrecruiters.com/MicroStrategy1/744000167689575-senior-cloud-support-engineer-i) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 70 | entry-level title; 3+ yrs exp; senior title |
 | 8:37 AM (seen) | [Revenue Cloud Developer ID102545](https://agileengine.zohorecruit.com/jobs/Careers/248544000267429811/Revenue-Cloud-Developer-ID102545) | Agileengine | SAN JOSE PINULA, Guatemala +23 more | 50 |  |
-| 8:19 AM | [Senior Cloud Engineer - Infrastructure](https://job-boards.greenhouse.io/3cloud/jobs/7731186002?gh_jid=7731186002) | 3Cloud | Remote - US (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
 | 7:52 AM | [IT Systems and Cloud Administrator](https://jobs.lever.co/jobgether/b31fc297-b89a-4b33-89a8-05d7eee92d15) | Jobgether | US (remote) | 57 | 3+ yrs exp |
 | 7:37 AM (seen) | [Enterprise Senior DevOps Engineer Linux Kubernetes Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16882128-Enterprise--Senior-DevOps-Engineer--Linux-Kubernetes-Python/) | Erias |  | 35 | senior title, years not stated; location unclear |
 | 7:37 AM (seen) | [Enterprise DevOps Engineer Linux Kubernetes Bash Docker](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16882121-Enterprise--DevOps-Engineer--Linux-Kubernetes-Bash-Docker/) | Erias |  | 45 | location unclear |
