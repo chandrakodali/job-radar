@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**358 jobs**, newest first. Updated Sun Dec 20, 8:07 PM CST from 17,065 company job boards and other sources.
+**358 jobs**, newest first. Updated Sun Dec 20, 8:30 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 270 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,157 matching jobs that job sites and feeds listed this week, 1,094 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (8)](#sunday-dec-13-8)
 
@@ -683,7 +681,7 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | date only | [Integration Engineer](https://servbeyond.bamboohr.com/careers/221) | Servbeyond | Baltimore, Maryland, United States | 38 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Solutions Engineer](https://energyworldnet.bamboohr.com/careers/236) | Energyworldnet | Westlake, Texas | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:57 AM | [Software Developer - L5](https://jobs.ashbyhq.com/ncontracts/0cfdb0ed-8581-45ff-ab9f-df55ff9d7425) | Ncontracts | Remote (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 10:37 AM | [Data Engineer](https://job-boards.greenhouse.io/bpcs/jobs/8501071) | Blueprint Technologies | Remote +2 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 10:37 AM | [Data Engineer](https://job-boards.greenhouse.io/bpcs/jobs/8501071) | Blueprint Technologies | Remote (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:26 AM | [Analytics and Digital Systems Engineer](https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114464) | Arconic | Lancaster, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:24 AM | [Red Hat OpenShift Cloud Platform Engineer](https://job-boards.greenhouse.io/d2consulting/jobs/5515112008) | D2Consulting | Springfield, VA | 40 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 10:21 AM | [Systems Engineer, Power & Battery](https://jobs.eu.lever.co/cirrus/dcbcd745-ac7d-429f-a33d-fcfb67dcfe87) | Cirrus Logic | Austin, Texas; Phoenix, Arizona (hybrid) | 45 | rules: 10+ yrs exp; no future H-1B sponsorship; asks for 10+ years of… |
