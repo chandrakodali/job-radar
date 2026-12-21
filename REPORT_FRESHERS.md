@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**354 jobs**, newest first. Updated Sun Dec 20, 11:23 PM CST from 17,110 company job boards and other sources.
+**355 jobs**, newest first. Updated Mon Dec 21, 12:01 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 272 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
+Coverage check: of 2,168 matching jobs that job sites and feeds listed this week, 1,098 (50%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
 
 ## Monday, Dec 21 (4)
 
@@ -17,10 +19,11 @@ Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (7)](#sunday-dec-20-7) · [Sa
 | date only | [Associate Engineer, Process Engineering](https://globalfoundries.eightfold.ai/careers/job/563980770478476) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
 | 2:53 AM | [QUALITY ASSURANCE ASSISTANT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e73181dc-2638-4fbd-a793-f7c11c80e014&ccId=19000101_000001&jobId=9207794572170_19&lang=en_US) | E73181Dc 2638 4Fbd A793 F7C11… | North Aurora, IL | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Sunday, Dec 20 (7)
+## Sunday, Dec 20 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Entry Level IT Help Desk Technician](https://jobs.dayforcehcm.com/en-US/internu/CANDIDATEPORTAL/jobs/1481) | Internu | Bryn Mawr, PA, US | 85 | entry-level title; 1+ yrs exp |
 | 5:27 PM | [Receiving Support Associate, Part Time - Palm Beach Gardens](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832472) | Ebwh Fa Us2 Oraclecloud Com | Palm Beach Gardens, FL, United States +… | 75 | entry-level title |
 | 2:00 PM (seen) | [Boulder CO United States Front End Associate Part Time Boulder CO](https://discovermgs.avature.net/WorkMyWay/JobDetail/Boulder-CO-United-States-Front-End-Associate-Part-Time-Boulder-CO/2425) | Discovermgs Avature Net |  | 60 | entry-level title |
 | 2:00 PM (seen) | [Technical Support Specialist](https://app.careerpuck.com/job-board/careerpucksandbox/job/GVCAhu4p) | Careerpucksandbox | San Francisco CA | 60 | 1+ yrs exp |
@@ -402,7 +405,7 @@ Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (7)](#sunday-dec-20-7) · [Sa
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1627)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1628)
 
 <details><summary>Show</summary>
 
@@ -410,6 +413,10 @@ Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (7)](#sunday-dec-20-7) · [Sa
 |---|---|---|---|---:|---|
 | date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:38 AM | [Software Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201087920744_12&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
+| 12:08 AM | [Software Engineer](https://jobs.lever.co/jobgether/dc9db50c-aea3-478d-a9e0-c91755b4842c) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 12:00 AM | [Tech/1st/Quality Engineer](https://jobs.dayforcehcm.com/en-US/gibbs/CANDIDATEPORTAL/jobs/34777) | Gibbs | Henderson, KY, US | 65 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
+| 11:41 PM | [Software Developer - L5](https://jobs.lever.co/jobgether/659c9a05-151d-4158-b2bc-4b62ba982b64) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 11:00 PM | [Technical Raw Material Developer- PPE](https://jobs.dayforcehcm.com/en-US/carhartt/candidateportal/jobs/7003) | Carhartt | Dearborn, MI, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:36 PM | [Regional Security Specialist](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/176083) | Securitas | Abilene, TX, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:30 PM | [Software Tester](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201087920743_51&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 85 | rules: 1+ yrs exp; entry level (from the text); needs: Top Secret Cle… |
 | 9:22 PM | [Oracle Database Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079138862_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 45 | rules: 5+ yrs exp; needs: Top Secret Clearance |
@@ -804,9 +811,5 @@ Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (7)](#sunday-dec-20-7) · [Sa
 | 3:14 PM | [End User Computing Analyst](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32447) | Ejvp Fa Us2 Oraclecloud Com | Tulsa, OK, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:10 PM | [Offensive Security Engineer, Agentic Tooling](https://jobs.ashbyhq.com/lumin-digital/ccfbe63d-dd07-4b1b-ad97-12efe91e7209) | Lumin Digital | Remote - United States (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:10 PM | [Offensive Security Engineer, Adversary Emulation](https://jobs.ashbyhq.com/lumin-digital/c686df46-af64-4ba5-98c6-2560eedf11cd) | Lumin Digital | Remote - United States (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:10 PM | [Security Software Engineer](https://jobs.ashbyhq.com/lumin-digital/47845da3-8251-47e4-84b4-c5aa2e711bf4) | Lumin Digital | Remote - United States (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:10 PM | [Business Systems Analyst, D365 F&O SCM](https://jobs.smartrecruiters.com/VuoriInc/744000167756810-business-systems-analyst-d365-f-o-scm) | VuoriInc | Carlsbad, CA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 3:00 PM | [Technical Support Analyst (Full Time)](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6095) | Erou Fa Us2 Oraclecloud Com | Fairfield, CA, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 2:56 PM | [Enterprise IT Engineer](https://jobs.ashbyhq.com/1x/37ebd7a4-b74f-4558-8c91-8c3a348041c3) | 1X | San Carlos, CA; Hayward, CA; San Carlos… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
