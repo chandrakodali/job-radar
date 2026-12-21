@@ -1,12 +1,20 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Mon Dec 21, 8:55 AM CST from 17,110 company job boards and other sources.
+**11 jobs**, newest first. Updated Mon Dec 21, 10:33 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (2)](#monday-dec-14-2)
+Coverage check: of 1,182 matching jobs that job sites and feeds listed this week, 649 (54%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (1)](#monday-dec-14-1)
+
+## Monday, Dec 21 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 9:45 AM | [Controls Engineer](https://kraftheinz.eightfold.ai/careers/job/1970324837664937) | Kraftheinz | Mason City, IA, US (onsite) | 65 | 1+ yrs exp; OT network work in the text |
 
 ## Friday, Dec 18 (2)
 
@@ -37,19 +45,20 @@ Jump to: [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [
 | 3:07 PM | [Operational Technology / Industrial Control System Security Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4734719006?gh_jid=4734719006) | Accenture | Bethesda, MD | 55 | no future H-1B sponsorship |
 | 12:04 PM | [Sr. Controls Engineer](https://kraftheinz.eightfold.ai/careers/job/1970324837662061) | Kraftheinz | VA,US (onsite) | 50 | 3+ yrs exp; senior title; OT network work in the text |
 
-## Monday, Dec 14 (2)
+## Monday, Dec 14 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Protection and Controls / SCADA  Engineer](https://careers.westinghousenuclear.com/WECTEC_Staffing/job/OTHER-Protection-and-Controls-SCADA-Engineer-MA-0/1458587100/) | Westinghouse Electric Company | OTHER, MA, United States | 60 | 3+ yrs exp |
-| 10:01 AM | [Associate OT Security Analyst](https://jobs.lever.co/jobgether/b7331f4c-878e-4f8c-ba5d-56b1c965d2da) | Jobgether | US (remote) | 67 | entry-level title; 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (21)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:53 PM | [Computer Systems Analyst OT II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4203685) | Oak Grove Technologies LLC | Butlerville, IN, United States | 70 | rules: 1+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
+| 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 | 1:51 PM | [Senior Cybersecurity Engineer, Operational Technology #5043](https://jobs.lever.co/grailbio/c3e8bd2a-fe9a-4054-8f8c-f541316ddfc1) | GRAIL | Durham, NC (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Industrial Security Analyst](https://spacedynamicslaboratory.applytojob.com/apply/2PvlOsXsjP/Industrial-Security-Analyst) | Space Dynamics Laboratory | Colorado Springs, CO | 45 | rules: 7+ yrs exp; needs: security clearance |
 | date only | [IT Infrastructure Engineer](https://apply.workable.com/terabase-energy/j/5E8EEB1087/) | Terabase | Berkeley, California, United States | 30 | rules: 7+ yrs exp; OT network work in the text; asks for 7+ years of … |
