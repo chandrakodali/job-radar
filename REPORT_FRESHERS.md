@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**358 jobs**, newest first. Updated Mon Dec 21, 2:31 PM CST from 17,065 company job boards and other sources.
+**356 jobs**, newest first. Updated Mon Dec 21, 2:55 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 332 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,225 matching jobs that job sites and feeds listed this week, 1,118 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (43)](#monday-dec-21-43) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (27)](#monday-dec-14-27)
+Jump to: [Mon 21 (43)](#monday-dec-21-43) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (25)](#monday-dec-14-25)
 
 ## Monday, Dec 21 (43)
 
@@ -376,7 +374,7 @@ Jump to: [Mon 21 (43)](#monday-dec-21-43) · [Sun 20 (12)](#sunday-dec-20-12) ·
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (27)
+## Monday, Dec 14 (25)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -405,8 +403,6 @@ Jump to: [Mon 21 (43)](#monday-dec-21-43) · [Sun 20 (12)](#sunday-dec-20-12) ·
 | 3:48 PM | [Associate Firmware Engineer](https://jobs.smartrecruiters.com/Keenfinity/744000167041429-associate-firmware-engineer) | Keenfinity | Fairport, NY, United States (hybrid) | 90 | entry-level title; 1+ yrs exp |
 | 3:42 PM | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | Databricks | United States (remote) | 72 | entry level (from the text) |
 | 3:26 PM | [Software Engineer](https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7) | Charta Health | San Francisco; New York City (onsite) | 80 | 0-2 yrs exp; repost |
-| 2:51 PM | [Associate Platform Engineer](https://www.bridgewaybentech.com/job-posting?gh_jid=8985797002) | Bridgeway | Remote (remote) | 77 | entry-level title; 1+ yrs exp; location unclear |
-| 2:33 PM | [Data Scientist Product, Corporate Strategy](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) | Robinhood | Menlo Park, CA | 68 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1608)
 
