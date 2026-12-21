@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**355 jobs**, newest first. Updated Mon Dec 21, 12:24 AM CST from 17,110 company job boards and other sources.
+**355 jobs**, newest first. Updated Mon Dec 21, 12:27 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 272 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,168 matching jobs that job sites and feeds listed this week, 1,098 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (8)](#sunday-dec-20-8) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58)
 
@@ -411,6 +413,7 @@ Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 |---|---|---|---|---:|---|
 | date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:38 AM | [Software Test Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201087920744_12&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
+| 12:09 AM | [Software Engineer, Networking](https://jobs.lever.co/jobgether/4dc812ba-8533-450e-8141-07b86fe6cd27) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:08 AM | [Software Engineer](https://jobs.lever.co/jobgether/dc9db50c-aea3-478d-a9e0-c91755b4842c) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 12:00 AM | [Tech/1st/Quality Engineer](https://jobs.dayforcehcm.com/en-US/gibbs/CANDIDATEPORTAL/jobs/34777) | Gibbs | Henderson, KY, US | 65 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 11:41 PM | [Software Developer - L5](https://jobs.lever.co/jobgether/659c9a05-151d-4158-b2bc-4b62ba982b64) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; asks for 12+ years of experience |
@@ -808,6 +811,5 @@ Jump to: [Mon 21 (4)](#monday-dec-21-4) · [Sun 20 (8)](#sunday-dec-20-8) · [Sa
 | 3:18 PM | [Service Desk Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201334978185_12&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 | 3:14 PM | [End User Computing Analyst](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32447) | Ejvp Fa Us2 Oraclecloud Com | Tulsa, OK, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:10 PM | [Offensive Security Engineer, Agentic Tooling](https://jobs.ashbyhq.com/lumin-digital/ccfbe63d-dd07-4b1b-ad97-12efe91e7209) | Lumin Digital | Remote - United States (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:10 PM | [Offensive Security Engineer, Adversary Emulation](https://jobs.ashbyhq.com/lumin-digital/c686df46-af64-4ba5-98c6-2560eedf11cd) | Lumin Digital | Remote - United States (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
