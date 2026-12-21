@@ -1,12 +1,14 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Sun Dec 20, 10:27 PM CST from 17,110 company job boards and other sources.
+**13 jobs**, newest first. Updated Mon Dec 21, 12:03 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (4)](#monday-dec-14-4) · [Sun 13 (1)](#sunday-dec-13-1)
+Coverage check: of 1,131 matching jobs that job sites and feeds listed this week, 622 (54%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2) · [Tue 15 (2)](#tuesday-dec-15-2) · [Mon 14 (4)](#monday-dec-14-4)
 
 ## Friday, Dec 18 (2)
 
@@ -45,12 +47,6 @@ Jump to: [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [
 | 10:01 AM | [Associate OT Security Analyst](https://jobs.lever.co/jobgether/b7331f4c-878e-4f8c-ba5d-56b1c965d2da) | Jobgether | US (remote) | 67 | entry-level title; 3+ yrs exp |
 | 1:00 AM | [Analyst, IT/OT Exposure Mgmt](https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8589) | Bwp | Houston, TX, US | 80 | 1+ yrs exp; E-Verify |
 | 1:00 AM | [Automation Engineer](https://jobs.dayforcehcm.com/en-US/kinetik/candidateportal/jobs/2338) | Kinetik | Midland, TX, US | 38 | OT network work in the text |
-
-## Sunday, Dec 13 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:24 PM | [Associate OT Security Analyst (US)](https://job-boards.greenhouse.io/dragos/jobs/5502454008) | Dragos | United States | 70 | entry-level title; 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
 
