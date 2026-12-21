@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Mon Dec 21, 9:01 AM CST from 17,065 company job boards and other sources.
+**67 jobs**, newest first. Updated Mon Dec 21, 9:25 AM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 89 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,987 matching jobs that job sites and feeds listed this week, 2,198 (55%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (14)](#monday-dec-14-14)
+Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18) · [Mon 14 (12)](#monday-dec-14-12)
 
 ## Friday, Dec 18 (20)
 
@@ -85,7 +83,7 @@ Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | 7:10 AM | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobs.lever.co/jobgether/8c2b543b-d6ed-4e39-9497-9296343f81f8) | Jobgether | US (remote) | 57 | 3+ yrs exp |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
-## Monday, Dec 14 (14)
+## Monday, Dec 14 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -101,8 +99,6 @@ Jump to: [Fri 18 (20)](#friday-dec-18-20) · [Thu 17 (5)](#thursday-dec-17-5) ·
 | date only | [Senior Software Engineer- Backend Java](https://paypal.eightfold.ai/careers/job/274923988960) | PayPal | Scottsdale, AZ, US (onsite) | 65 | 3+ yrs exp; senior title |
 | date only | [Software Engineer](https://paypal.eightfold.ai/careers/job/274923311654) | PayPal | Scottsdale, AZ, US (onsite) | 50 | 3+ yrs exp; requires Java |
 | date only | [Java Full Stack Developer - Dallas, TX](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27592) | Photon | United States | 65 |  |
-| 9:21 AM | [Software Engineer III (Java/React)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813242) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
-| 9:16 AM | [Full Stack Software Engineer III - React/Typescript/Java](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813248) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (85)
 
