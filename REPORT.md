@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**200 jobs**, newest first. Updated Mon Dec 21, 5:30 AM CST from 17,110 company job boards and other sources.
+**200 jobs**, newest first. Updated Mon Dec 21, 5:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 130 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,631 matching jobs that job sites and feeds listed this week, 1,014 (62%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36)
 
@@ -243,7 +245,7 @@ Jump to: [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 9:00 AM | [Power Platform DevOps Engineer](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6285236004) | Marinomanagementllc | Westport, CT | 65 |  |
 | 6:35 AM | [Software Engineer, Infrastructure (SF)](https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a) | General Medicine | San Francisco +1 more (hybrid) | 65 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (340)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (338)
 
 <details><summary>Show</summary>
 
@@ -329,6 +331,7 @@ Jump to: [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 3:59 PM | [IT Systems Engineer](https://jobs.ashbyhq.com/graymatter-robotics/02452707-28f3-4fb3-a61d-b9c8c371b1c6) | GrayMatter Robotics | Los Angeles - HQ (onsite) | 58 | rules: 2+ yrs exp; needs: ITAR |
 | 3:57 PM | [Senior AWS Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743103) | 6166Aed4 Af42 4762 99E4 5D67A… | USA | 45 | rules: 14+ yrs exp; senior title; needs: security clearance |
 | 3:51 PM | [Network Engineer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762479--network-engineer-associate-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 68 | rules: entry-level title; 0-2 yrs exp; adjacent title, little DevOps/… |
+| 3:43 PM | [Full stack Devops](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86168) | eClerx | United States | 33 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:36 PM | [Senior Network Engineer](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/706143) | HEXAWARE | United States | 23 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 2:33 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207705346479_230&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 2:09 PM | [Sr Embedded Linux Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4323337) | 333Acf0F A1A9 4185 A438 25640… | USA | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
@@ -570,9 +573,6 @@ Jump to: [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) ·
 | 8:16 AM | [Senior Software Engineer - Cloud Operations](https://job-boards.greenhouse.io/appian/jobs/8476860) | Appian | McLean, Virginia | 60 | rules: 3+ yrs exp; senior title; needs: Must be a US Person |
 | 7:58 AM | [Senior Infrastructure & Platform Engineer](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000166952993-senior-infrastructure-platform-engineer) | ApexCleanEnergy | Charlottesville, VA, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 7:00 AM | [Senior AI Engineer II - Forward Deployment Engineer - Enterprise AI P…](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/26014650) | Egug Fa Us2 Oraclecloud Com | Sunnyvale, CA, United States; New York,… (hybrid) | 25 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 5:42 AM | [Senior Network Infrastructure Engineer](https://jobs.lever.co/jobgether/6556fec5-974d-4ab4-83bb-395ff1ffeece) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 5:38 AM | [System Administrator](https://jobs.lever.co/jobgether/2adb77dd-6193-4297-aa4c-f9f42079ee21) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 5:25 AM | [Senior Platform Engineer](https://jobs.lever.co/jobgether/f712c83f-1f5c-4090-8074-555ce4aecfa2) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 5:00 AM | [IT - Network and Unified Communications - Sr Network Engineer](https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/56265) | Golden1 | Sacramento, CA, US | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; needs: Security Clearance |
 | 12:00 AM | [Enterprise System Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3820) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; needs: security clearance |
