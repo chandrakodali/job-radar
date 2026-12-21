@@ -1,12 +1,22 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**358 jobs**, newest first. Updated Sun Dec 20, 9:23 PM CST from 17,110 company job boards and other sources.
+**359 jobs**, newest first. Updated Sun Dec 20, 10:00 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-270 repeat listings (same company and title in another place or on another source) are merged into one row.
+272 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (8)](#sunday-dec-13-8)
+Coverage check: of 2,157 matching jobs that job sites and feeds listed this week, 1,094 (50%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 21 (3)](#monday-dec-21-3) · [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (60)](#friday-dec-18-60) · [Thu 17 (86)](#thursday-dec-17-86) · [Wed 16 (62)](#wednesday-dec-16-62) · [Tue 15 (70)](#tuesday-dec-15-70) · [Mon 14 (58)](#monday-dec-14-58) · [Sun 13 (6)](#sunday-dec-13-6)
+
+## Monday, Dec 21 (3)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Associate Engineer, Equipment Engineering](https://globalfoundries.eightfold.ai/careers/job/563980770478531) | Globalfoundries | SG (onsite) | 75 | entry-level title; location unclear |
+| date only | [Engineer, Test Engineering](https://globalfoundries.eightfold.ai/careers/job/563980770478482) | Globalfoundries | SG (onsite) | 75 | entry level (from the text); location unclear |
+| 2:53 AM | [QUALITY ASSURANCE ASSISTANT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e73181dc-2638-4fbd-a793-f7c11c80e014&ccId=19000101_000001&jobId=9207794572170_19&lang=en_US) | E73181Dc 2638 4Fbd A793 F7C11… | North Aurora, IL | 85 | 1+ yrs exp; entry level (from the text) |
 
 ## Sunday, Dec 20 (7)
 
@@ -393,7 +403,7 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 6:26 AM | [Support Stock Associate - Sandro, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_830529) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 6:25 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831324) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Sunday, Dec 13 (8)
+## Sunday, Dec 13 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -403,10 +413,8 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 11:00 PM | [Refrigeration (Cascade & Compound systems) Start Up Technician](https://careers-emcorgroup.icims.com/jobs/1429/refrigeration-%28cascade-%26-compound-systems%29-start-up-technician/job) | EMCOR Group | Raleigh, NC, United States (remote) | 72 | 0-2 yrs exp |
 | 10:25 PM (seen) | [Automation Support Engineer (Contractor)](https://app.careerpuck.com/job-board/color-health/job/bzc6WP68) | Color Health | South San Francisco, California | 60 | 1+ yrs exp |
 | 10:02 PM | [Automation Support Engineer (Contractor)](https://jobs.ashbyhq.com/color-health/ad9f1148-5ddd-4bf2-90fd-8b9bf612d035) | Color | South San Francisco, California | 75 | 1+ yrs exp |
-| 9:23 PM (seen) | [Bilingual Helpdesk Associate](https://ats.rippling.com/linxup/jobs/15e4d249-211a-4332-9d0b-d463072cc46c) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
-| 9:23 PM (seen) | [Helpdesk Associate](https://ats.rippling.com/linxup/jobs/9c667745-de39-49a1-b40f-e17b7f3e7c64) | Linxup | Chesterfield, MO (onsite) | 65 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1657)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1626)
 
 <details><summary>Show</summary>
 
@@ -611,8 +619,8 @@ Jump to: [Sun 20 (7)](#sunday-dec-20-7) · [Sat 19 (7)](#saturday-dec-19-7) · [
 | 11:03 AM | [Customer Solutions Specialist](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75293) | Hdox Fa Us6 Oraclecloud Com | Tampa, FL, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:03 AM | [Data Scientist](https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032671EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [Software Engineering Technical Leader - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031816EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [IT Field Technician - On Call - Callahan & Nassau County, FL](https://apply.workable.com/geeks-on-site/j/930049CDCD/) | Geeks On Site | Callahan, Florida, United States +58 mo… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Software Engineering Technical Leader - ThousandEyes (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031816EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2031577EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Development Engineer - Apache Flink Engineer, Amazon Managed…](https://www.amazon.jobs/en/jobs/10633727/software-development-engineer-apache-flink-engineer-amazon-managed-service-for-apache-flink) | Amazon.com Services LLC | Seattle, Washington, USA +2 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10633558/data-center-technician) | Amazon Data Services, Inc. | Louisa, Virginia, USA +2 more | 75 | rules: 1+ yrs exp; needs: Security Clearance |
