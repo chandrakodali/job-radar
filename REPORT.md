@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**200 jobs**, newest first. Updated Mon Dec 21, 12:37 PM CST from 17,065 company job boards and other sources.
+**199 jobs**, newest first. Updated Mon Dec 21, 1:00 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 120 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,701 matching jobs that job sites and feeds listed this week, 1,039 (61%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (17)](#monday-dec-21-17) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (21)](#monday-dec-14-21)
+Jump to: [Mon 21 (17)](#monday-dec-21-17) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (22)](#friday-dec-18-22) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (20)](#monday-dec-14-20)
 
 ## Monday, Dec 21 (17)
 
@@ -224,7 +222,7 @@ Jump to: [Mon 21 (17)](#monday-dec-21-17) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Monday, Dec 14 (21)
+## Monday, Dec 14 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -248,9 +246,8 @@ Jump to: [Mon 21 (17)](#monday-dec-21-17) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 1:24 PM | [Client Platform & M365 Systems Engineer, Ford Energy](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75173) | Ford Motor Company | Glendale, KY, United States (onsite) | 50 | 3+ yrs exp |
 | 1:24 PM | [Client Platform & M365 Systems Engineer, Ford Energy](https://ford.eightfold.ai/careers/job/563568454306953) | Ford | Glendale, KY, US (onsite) | 50 | 3+ yrs exp |
 | 1:07 PM (seen) | [Site Reliability Engineer - Graduate (Video and Edge, Global Engineer…](https://lifeattiktok.com/search/7673612865722599733) | TikTok | Seattle, Washington, United States of A… | 60 | entry-level title |
-| 12:59 PM | [Site Reliability Engineering](https://job-boards.greenhouse.io/geotab/jobs/5509295008) | Geotab | Atlanta, Georgia - USA | 65 | 3+ yrs exp; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (332)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (327)
 
 <details><summary>Show</summary>
 
@@ -565,8 +562,6 @@ Jump to: [Mon 21 (17)](#monday-dec-21-17) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 1:22 PM | [Network Engineer, Vanderbilt University San Francisco (VUSF)](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009253) | Vanderbilt University | San Francisco, CA, United States (onsite) | 55 | rules: 3+ yrs exp; likely H-1B cap-exempt (verify); adjacent title, l… |
 | 12:54 PM | [Enterprise Network Engineer](https://jobs.ashbyhq.com/Elveo/4958bbc0-f849-4700-8fc0-df66de17c4d0) | Elveo | Chantilly, VA (onsite) | 35 | rules: 5+ yrs exp; needs: ITAR |
 | 12:52 PM | [AWS Engineer / DevOps & Cloud Infrastructure](https://jobs.ashbyhq.com/Elveo/8290371b-7c78-4e12-ae79-5d72d720028e) | Elveo | Remote (remote) | 52 | rules: 4+ yrs exp; location unclear; needs: ITAR |
-| 12:35 PM | [DevSecOps Kubernetes Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4700503006?gh_jid=4700503006) | Accenture | Boston, MA | 50 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: active TS/SCI |
-| 11:51 AM | [Senior Network Engineer](https://job-boards.greenhouse.io/sphinxdefense/jobs/5510275008) | Sphinxdefense | Remote +1 more (remote) | 27 | rules: 10+ yrs exp; senior title; needs: TS/SCI clearance |
 | date only | [Full stack-Backend cloud developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-stack-Backend-cloud-developer-NY-10001/1466062433/) | Capgemini | New York, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Cloud Security Engineer](https://apply.workable.com/ignite-33/j/52F408FA58/) | Ignite 33 | Suitland, Maryland, United States | 45 | rules: 5+ yrs exp; needs: US CITIZENSHIP REQUIRED |
 | date only | [Senior Software Dev Engineer, AWS CloudWatch, AWS Observability Analy…](https://www.amazon.jobs/en/jobs/10628776/senior-software-dev-engineer-aws-cloudwatch-aws-observability-analytics) | Amazon Development Center U.S… | Bellevue, Washington, USA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
@@ -579,9 +574,6 @@ Jump to: [Mon 21 (17)](#monday-dec-21-17) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 5:00 AM | [IT - Network and Unified Communications - Sr Network Engineer](https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL/jobs/56265) | Golden1 | Sacramento, CA, US | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:00 AM | [Systems Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3816) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; needs: Security Clearance |
 | 12:00 AM | [Enterprise System Administrator](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3820) | Ait | Plano, TX, US | 30 | rules: 5+ yrs exp; needs: security clearance |
-| 11:00 PM | [System Administrator](https://everwatch-everwatchsolutions.icims.com/jobs/4231/system-administrator/job) | Everwatch | Augusta, GA, United States | 50 | rules: needs: TS/SCI clearance |
-| 11:00 PM | [System Administrator, Senior](https://everwatch-everwatchsolutions.icims.com/jobs/4230/system-administrator%2c-senior/job) | Everwatch | Annapolis Junction, MD, United States | 30 | rules: 15+ yrs exp; senior title; needs: TS/SCI clearance |
-| 11:00 PM | [Systems Administrator](https://careers-abacustech.icims.com/jobs/9445/systems-administrator/job) | Abacus Technology | San Antonio, TX, United States | 45 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | 11:00 PM | [Senior Database Platform Engineer- Remote within Ohio, Georgia or Tex…](https://jobs.dayforcehcm.com/en-US/oec/USCANDIDATEPORTAL/jobs/9164) | Oec | OH, US; TX, US | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 20 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:13 PM | [EHS System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=230bb7fd-ab8c-4843-9476-9297ca3947c7&ccId=19000101_000001&jobId=9207796462474_1&lang=en_US) | 230Bb7Fd Ab8C 4843 9476 9297C… | West Lafayette, IN | 35 | rules: adjacent title, little DevOps/cloud work in the text |
