@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**202 jobs**, newest first. Updated Mon Dec 21, 6:29 AM CST from 17,110 company job boards and other sources.
+**201 jobs**, newest first. Updated Mon Dec 21, 6:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-130 repeat listings (same company and title in another place or on another source) are merged into one row.
+129 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (36)](#monday-dec-14-36)
+Coverage check: of 1,650 matching jobs that job sites and feeds listed this week, 1,021 (61%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (43)](#tuesday-dec-15-43) · [Mon 14 (35)](#monday-dec-14-35)
 
 ## Monday, Dec 21 (2)
 
@@ -209,7 +211,7 @@ Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Sun 20 (4)](#sunday-dec-20-4) · [Sa
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Monday, Dec 14 (36)
+## Monday, Dec 14 (35)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -248,14 +250,15 @@ Jump to: [Mon 21 (2)](#monday-dec-21-2) · [Sun 20 (4)](#sunday-dec-20-4) · [Sa
 | 10:07 AM | [Senior Cloud Engineer](https://job-boards.greenhouse.io/successacademycharterschool/jobs/5509783008) | Successacademycharterschool | Success Academy Charter Schools | 60 | 3+ yrs exp; senior title |
 | 9:14 AM | [Senior Applied Scientist - CoreAI Foundry Observability](https://microsoft.eightfold.ai/careers/job/1970393557132608) | Microsoft | Redmond, WA, US (onsite) | 65 | 4+ yrs exp; senior title |
 | 9:00 AM | [Power Platform DevOps Engineer](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6285236004) | Marinomanagementllc | Westport, CT | 65 |  |
-| 6:35 AM | [Software Engineer, Infrastructure (SF)](https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a) | General Medicine | San Francisco +1 more (hybrid) | 65 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (338)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (340)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [GP-P1-DevSecOps Engineer](https://atlas.bamboohr.com/careers/655) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [GP-P1-DevOps Engineer (Azure, Bicep and GitHub Actions)](https://atlas.bamboohr.com/careers/656) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:47 AM | [Site Reliability Engineer - AWS & Observability](https://jobs.smartrecruiters.com/Miratech1/744000168205238-site-reliability-engineer-aws-observability) | Miratech1 | United States, US, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:57 AM | [Sr Full Stack Cloud Application AWS Developer](https://jobs.lever.co/jobgether/42e5e0cc-658b-4583-8584-2a4983b3026f) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; needs: Public Trust clearance |
 | 3:01 AM | [ML Ops Engineer - Senior](https://jobs.lever.co/jobgether/bc6c46a0-acd1-48de-b3b6-6e025fd41f5b) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; senior title; needs: Public Trust clearance |
