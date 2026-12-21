@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**199 jobs**, newest first. Updated Mon Dec 21, 1:29 PM CST from 17,110 company job boards and other sources.
+**199 jobs**, newest first. Updated Mon Dec 21, 1:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 120 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,704 matching jobs that job sites and feeds listed this week, 1,040 (61%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (17)](#monday-dec-14-17)
 
@@ -257,7 +259,9 @@ Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 | 3:53 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130616) | Oak Grove Technologies LLC | Butlerville, IN, United States | 40 | rules: senior title, years not stated; E-Verify; staffing/consulting … |
 | 3:53 PM | [Computer Systems Administrator I (Network and Computer Systems Admini…](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4203402) | Oak Grove Technologies LLC | Butlerville, IN, United States | 70 | rules: entry-level title; 2+ yrs exp; E-Verify; staffing/consulting f… |
+| 1:39 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | 40 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 1:03 PM | [Reliability Engineer](https://jobs.smartrecruiters.com/Wabtec/3743990017567136-reliability-engineer) | Wabtec | Greenville, SC, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 12:58 PM | [Production Support Engineer - Austin, TX](https://careers.formlabs.com/job/8506843/apply/?gh_jid=8506843) | Formlabs | Austin, Texas +7 more (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | 12:22 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/41964cba-08a3-4a29-8a4b-804f3e2fe09d) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:50 AM | [Application Deployment Engineer](https://job-boards.greenhouse.io/intradiem/jobs/4737805006) | Intradiem | Remote, US (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [GP-P1-DevSecOps Engineer](https://atlas.bamboohr.com/careers/655) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -430,7 +434,6 @@ Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 12:42 PM | [Core Infrastructure Engineer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352951) | Oracle | Nashville, TN, United States | 35 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 12:22 PM | [Application Support Engineer I](https://togetherwork.com/application/?gh_jid=8911634002) | Jackson River | Associations | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 12:20 PM | [Azure Cloud DevOps Engineer](https://jobs.workable.com/view/fMnXNa1yvFQXMF8yXVX5ut/hybrid-azure-cloud-devops-engineer-in-alexandria-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Alexandria, Virginia (hybrid) | 50 | rules: 5+ yrs exp; needs: security clearance |
-| 11:36 AM | [Production Support Engineer - Raleigh](https://careers.formlabs.com/job/8495411/apply/?gh_jid=8495411) | Formlabs | Raleigh, North Carolina +1 more | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Linux/AWS Systems Administrator 3/4 - Polygraph](https://ngc.eightfold.ai/careers/job/1340073408425) | Ngc | Linthicum Heights, MD, US; Morrisville,… (onsite) | 70 | rules: needs: SCI clearance |
 | date only | [Site Reliability Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032968EXTERNALENGLOBAL) | Cisco | Seattle, Washington, United States of A… | 40 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [DevSecOps Engineer](https://apply.workable.com/node/j/0B7EBC2B15/) | Node.Digital | Herndon, Virginia, United States | 65 | rules: needs: security clearance |
@@ -561,7 +564,6 @@ Jump to: [Mon 21 (19)](#monday-dec-21-19) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 2:21 PM | [AWS Data Engineer (DOL)](https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5510507008) | Horizon Industries | REMOTE (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:07 PM (seen) | [Configuration Management Supervisor](https://integr8staff.catsone.com/careers/43971-General/jobs/16881418-Configuration-Management-Supervisor/) | Integr8Staff |  | 35 | rules: needs: ITAR |
 | 1:54 PM | [Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/people-culture-talent/af814647-d15d-476e-88d6-c9bcae7877ce) | People Culture Talent | San Francisco, CA (onsite) | 45 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
-| 1:22 PM | [Network Engineer, Vanderbilt University San Francisco (VUSF)](https://ecsr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10009253) | Vanderbilt University | San Francisco, CA, United States (onsite) | 55 | rules: 3+ yrs exp; likely H-1B cap-exempt (verify); adjacent title, l… |
 | date only | [Cloud Security Engineer](https://apply.workable.com/ignite-33/j/52F408FA58/) | Ignite 33 | Suitland, Maryland, United States | 45 | rules: 5+ yrs exp; needs: US CITIZENSHIP REQUIRED |
 | date only | [Senior Software Dev Engineer, AWS CloudWatch, AWS Observability Analy…](https://www.amazon.jobs/en/jobs/10628776/senior-software-dev-engineer-aws-cloudwatch-aws-observability-analytics) | Amazon Development Center U.S… | Bellevue, Washington, USA | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Systems Development Engineer, Amazon Leo Government](https://www.amazon.jobs/en/jobs/10625956/systems-development-engineer-amazon-leo-government) | KGS LLC | Bellevue, Washington, USA | 65 | rules: needs: security clearance |
