@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**333 jobs**, newest first. Updated Tue Dec 22, 3:54 PM CST from 17,065 company job boards and other sources.
+**329 jobs**, newest first. Updated Tue Dec 22, 4:17 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 387 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,842 matching jobs that job sites and feeds listed this week, 905 (49%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (39)](#tuesday-dec-22-39) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (23)](#tuesday-dec-15-23)
+Jump to: [Tue 22 (39)](#tuesday-dec-22-39) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (19)](#tuesday-dec-15-19)
 
 ## Tuesday, Dec 22 (39)
 
@@ -355,7 +353,7 @@ Jump to: [Tue 22 (39)](#tuesday-dec-22-39) · [Mon 21 (56)](#monday-dec-21-56) �
 | 3:29 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fl…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831647) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Service Desk I Analyst](https://jobs.dayforcehcm.com/en-US/coctx/CANDIDATEPORTAL/jobs/4124) | Coctx | Carrollton, TX, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 15 (23)
+## Tuesday, Dec 15 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -378,12 +376,8 @@ Jump to: [Tue 22 (39)](#tuesday-dec-22-39) · [Mon 21 (56)](#monday-dec-21-56) �
 | 5:18 PM | [(2027) Machine Learning Engineer, Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Roblox | San Mateo, CA, United States | 75 | entry-level title |
 | 5:07 PM | [Microsoft Dynamics 365 Business Central Associate Consultant](https://job-boards.greenhouse.io/quisitivejobs/jobs/8489736) | Quisitivejobs | Remote (remote) | 72 | entry-level title; 1+ yrs exp; location unclear; no future H-1B spons… |
 | 5:04 PM | [GIS Specialist](https://ebtw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4223) | Ebtw Fa Us2 Oraclecloud Com | Carson City, NV, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 4:13 PM | [Client Systems Specialist](https://job-boards.greenhouse.io/accuweather/jobs/8489416) | AccuWeather | State College, PA | 85 | 1+ yrs exp; entry level (from the text) |
-| 4:12 PM | [Fragrance Product Developer](https://job-boards.greenhouse.io/drsquatch/jobs/6294059004) | Drsquatch | Marina del Rey, California, United Stat… | 75 | entry level (from the text) |
-| 4:01 PM | [Full Stack Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2b2a5668-937b-44ec-a477-89cd0fc7bb42&ccId=19000101_000001&jobId=9200882708241_3&lang=en_US) | 2B2A5668 937B 44Ec A477 89Cd0… | Boca Raton, FL | 75 | 1+ yrs exp |
-| 3:54 PM (seen) | [Customer Support Specialist Power Tools](https://integr8staff.catsone.com/careers/43971-General/jobs/16881821-Customer-Support-Specialist-Power-Tools/) | Integr8Staff |  | 60 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1536)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1513)
 
 <details><summary>Show</summary>
 
@@ -477,8 +471,8 @@ Jump to: [Tue 22 (39)](#tuesday-dec-22-39) · [Mon 21 (56)](#monday-dec-21-56) �
 | 11:14 AM | [QPU Software Engineer](https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008) | QuEra Computing | Boston, MA, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:12 AM | [IT Operations Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017588396-it-operations-engineer) | Harvard University | Cambridge, MA, United States (hybrid) | 80 | rules: 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
 | 11:03 AM | [Project Support Specialist](https://job-boards.greenhouse.io/jensenhughes/jobs/5517610008) | Jensenhughes | Columbia, Maryland, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Software Engineer](https://ngc.eightfold.ai/careers/job/1340076118027) | Ngc | Hollywood, MD, US +3 more (onsite) | 80 | rules: 2+ yrs exp; needs: Secret Clearance |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10635416/data-center-technician) | Amazon Data Services, Inc. | Clifton, Texas, USA +3 more | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
+| date only | [Software Engineer](https://ngc.eightfold.ai/careers/job/1340076118027) | Ngc | Hollywood, MD, US +2 more (onsite) | 80 | rules: 2+ yrs exp; needs: Secret Clearance |
 | date only | [Systems Engineer – On-Call I&T Support](https://ngc.eightfold.ai/careers/job/1340076116455) | Ngc | San Diego, CA, US +1 more (onsite) | 80 | rules: 2+ yrs exp; needs: Secret clearance |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2020606EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Robotics Data Engineer, Frontier AI & Robotics (FAR)](https://www.amazon.jobs/en/jobs/10635367/robotics-data-engineer-frontier-ai-robotics-far) | Amazon.com Services LLC | San Francisco, California, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
