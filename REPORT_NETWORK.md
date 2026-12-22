@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**48 jobs**, newest first. Updated Tue Dec 22, 1:18 AM CST from 17,110 company job boards and other sources.
+**48 jobs**, newest first. Updated Tue Dec 22, 2:04 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 998 matching jobs that job sites and feeds listed this week, 508 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (13)](#tuesday-dec-15-13)
 
@@ -81,13 +83,14 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 9:25 AM | [Network Associate](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000167246599-network-associate) | Wabash Valley Power Alliance | Indianapolis, IN, United States (hybrid) | 75 | entry-level title; 1+ yrs exp; network work in the text |
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Palo Alto Engineer](https://corningjobs.corning.com/job/Charlotte-Palo-Alto-Engineer-NC-28216/1460579900/) | Corning | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 5:45 PM | [Senior IT Network Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8241018003) | Rocket Lab USA | Long Beach, CA | 55 | rules: entry-level title; 9+ yrs exp; senior title; needs: must be a … |
 | 3:53 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130616) | Oak Grove Technologies LLC | Butlerville, IN, United States | 55 | rules: senior title, years not stated; E-Verify; staffing/consulting … |
 | 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
