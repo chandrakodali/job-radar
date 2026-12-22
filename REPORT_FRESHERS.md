@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**348 jobs**, newest first. Updated Tue Dec 22, 3:25 AM CST from 17,110 company job boards and other sources.
+**349 jobs**, newest first. Updated Tue Dec 22, 4:01 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 332 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (60)](#monday-dec-21-60) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (67)](#tuesday-dec-15-67)
+Coverage check: of 1,803 matching jobs that job sites and feeds listed this week, 893 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (2)
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (60)](#monday-dec-21-60) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (67)](#tuesday-dec-15-67)
+
+## Tuesday, Dec 22 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Test Technician (Swing)](https://apply.workable.com/vanguard-ems-inc/j/B0191080C6/) | Vanguard EMS | Beaverton, Oregon, United States | 75 | 1+ yrs exp |
+| date only | [Data Center Engineering Operations Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10635053/data-center-engineering-operations-technician-dcc-communities) | Amazon Data Services, Inc. | Clinton, Mississippi, USA | 75 | 1+ yrs exp |
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Monday, Dec 21 (60)
@@ -396,7 +399,7 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (60)](#monday-dec-21-60) · 
 | 5:00 AM | [Automation Engineer](https://jobs.dayforcehcm.com/en-US/cadry/CANDIDATEPORTAL/jobs/1933) | Cadry | Fresno, CA, US | 75 | entry level (from the text) |
 | 4:57 AM | [FinOps Associate](https://jobs.ashbyhq.com/pragmatike/40bb6d3e-3638-41ba-802d-bb4b9d864b1c) | Pragmatike | San Francisco (remote) | 72 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1582)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1584)
 
 <details><summary>Show</summary>
 
@@ -408,6 +411,9 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (60)](#monday-dec-21-60) · 
 | date only | [Expert Mulesoft Programmer Analyst - Propel](https://careers.pge.com/job/Oakland-Expert-Mulesoft-Programmer-Analyst-Propel-CA-94612/1460567100/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Business Developer, Business Strategy](https://www.amazon.jobs/en/jobs/10634976/business-developer-business-strategy) | Amazon.com Services LLC | Nashville, Tennessee, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Data Center Engineering Operations Technician, DCC](https://www.amazon.jobs/en/jobs/10635058/data-center-engineering-operations-technician-dcc) | Amazon Data Services, Inc. | Clinton, Mississippi, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 3:37 AM | [Product Technical Analyst](https://jobs.lever.co/jobgether/82d63af0-9f77-4a89-ab81-ea1438f7c77c) | Jobgether | New Mexico (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 3:27 AM | [Cloud Solution Architecture IC2](https://microsoft.eightfold.ai/careers/job/1970393557139349) | Microsoft | DE (onsite) | 75 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:22 AM | [Data Security Engineer #5072](https://jobs.lever.co/grailbio/dd7d6a80-9814-430e-a7ae-c05d26b19b41) | GRAIL | Sunnyvale, CA (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:52 PM | [Data Scientist, Identity](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) | OpenAI | San Francisco | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -799,8 +805,5 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (60)](#monday-dec-21-60) · 
 | 5:18 PM | [Spacecraft Systems Flight Safety Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8239291003?gh_jid=8239291003) | Varda Space | El Segundo, California, United States | 80 | rules: entry-level title; E-Verify; needs: ITAR |
 | 5:09 PM | [Engine Test Technician](https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10702) | Cva Fa Us1 Oraclecloud Com | Dallas, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:04 PM | [IT Field Service Technician](https://jobs.smartrecruiters.com/Eurofins/744000167975139-it-field-service-technician) | Eurofins | Lancaster, PA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 4:58 PM | [CMM Programmer (Onsite)](https://job-boards.greenhouse.io/axon/jobs/8239265003) | Axon | Mesa, Arizona, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:57 PM | [System Engineer](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7224) | Black Box | LAWRENCE, PA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 4:56 PM | [Database Engineer - Gaming Systems](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=346f5352-8215-418a-95b5-a67f6bba88ac&ccId=19000101_000001&jobId=9201044469058_2&lang=en_US) | 346F5352 8215 418A 95B5 A67F6… | Miami, FL | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
