@@ -13486,7 +13486,7 @@
   "workday:stoneridge|wd5|careers": 3,
   "workday:terex|wd1|terexcareers": 200,
   "workday:toyota|wd503|tmna": 101,
-  "workday:valeo|wd3|valeo_jobs": 61,
+  "workday:valeo|wd3|valeo_jobs": 20,
   "workday:woodward|wd5|woodward": 113
  },
  "fails": {
@@ -18035,7 +18035,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3032,
+ "found_cursor": 32,
  "last_digest": "2026-12-21",
  "missed_companies": {},
  "missing_once": {
@@ -26177,7 +26177,7 @@
   "workday:terex|wd1|terexcareers": "2026-12-19T22:34+00:00",
   "workday:toyota|wd503|tmna": "2026-12-15T18:12+00:00",
   "workday:upbound|wd501|Acima": "2026-11-20T20:40+00:00",
-  "workday:valeo|wd3|valeo_jobs": "2026-12-15T12:36+00:00",
+  "workday:valeo|wd3|valeo_jobs": "2026-12-22T03:16+00:00",
   "workday:wisk|wd108|Wisk_Careers": "2026-12-19T04:35+00:00",
   "workday:woodward|wd5|woodward": "2026-12-19T01:35+00:00",
   "zoho:agileengine": "2026-11-20T20:27+00:00",
@@ -89347,6 +89347,7 @@
   "workday:valeo|wd3|valeo_jobs:REQ2026082940": "2026-11-11",
   "workday:valeo|wd3|valeo_jobs:REQ2026083094": "2026-11-11",
   "workday:valeo|wd3|valeo_jobs:REQ2026083243": "2026-11-11",
+  "workday:valeo|wd3|valeo_jobs:REQ2026084826": "2026-12-22",
   "workday:valmont|wd1|ValmontCareers:R29313": "2026-11-13",
   "workday:vanguard|wd5|vanguard_external:183687": "2026-11-13",
   "workday:verizon|wd12|verizon-careers:R-1100573": "2026-11-12",
@@ -89395,7 +89396,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 43,
+ "term_cursor": 5,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
@@ -89637,10 +89638,10 @@
   "workday:toyota|wd503|tmna:10341655": 1,
   "workday:toyota|wd503|tmna:10341818": 1,
   "workday:valeo|wd3|valeo_jobs:REQ2026076831": 3,
-  "workday:valeo|wd3|valeo_jobs:REQ2026077336": 2,
+  "workday:valeo|wd3|valeo_jobs:REQ2026077336": 3,
   "workday:valeo|wd3|valeo_jobs:REQ2026080485": 3,
   "workday:valeo|wd3|valeo_jobs:REQ2026084757": 1,
-  "workday:valeo|wd3|valeo_jobs:REQ2026084826": 1
+  "workday:valeo|wd3|valeo_jobs:REQ2026085010": 1
  },
  "title_rules": "732b30d1a5a9",
  "version": 1
