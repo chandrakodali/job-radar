@@ -1,17 +1,26 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Mon Dec 21, 7:29 PM CST from 17,110 company job boards and other sources.
+**194 jobs**, newest first. Updated Mon Dec 21, 7:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 117 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (23)](#friday-dec-18-23) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (2)](#monday-dec-14-2)
+Coverage check: of 1,332 matching jobs that job sites and feeds listed this week, 786 (59%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 21 (26)
+Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (27)](#monday-dec-21-27) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42) · [Mon 14 (2)](#monday-dec-14-2)
+
+## Tuesday, Dec 22 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | 3+ yrs exp |
+
+## Monday, Dec 21 (27)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 7:05 PM | [Cloud Network Engineer II (Anchorage, Alaska)](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003818) | GCI | Anchorage, AK, United States | 55 | 4+ yrs exp |
 | 6:04 PM | [Mid Data Platform Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017575126-mid-data-platform-engineer) | SBTGlobalInc | Plano, TX, United States | 60 | 3+ yrs exp |
 | 6:01 PM | [PR Specialist, AI Infrastructure](https://job-boards.greenhouse.io/asteralabs/jobs/4765624005) | Astera Labs | San Jose, California, United States | 60 | 3+ yrs exp |
 | 4:55 PM | [Senior Software Engineer - SRE](https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb) | Materialsecurity | Remote (remote) | 52 | senior title, years not stated |
@@ -66,7 +75,7 @@ Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | date only | [Software Development Engineer, AmazonAPI Infrastructure](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) | Amazon.com Services LLC | Seattle, Washington, USA | 53 | 3+ yrs exp |
 | 2:00 AM | [IT Systems Engineer, Senior](https://careers.pge.com/job/Oakland-IT-Systems-Engineer%2C-Senior-CA-94612/1440217700/) | PG&E | Oakland, CA, United States | 45 | 3+ yrs exp; senior title |
 
-## Friday, Dec 18 (23)
+## Friday, Dec 18 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -89,6 +98,7 @@ Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 11:44 AM | [Senior Infrastructure Intelligence Analyst, Infrastructure Services](https://jobs.apple.com/en-us/details/200701006/senior-infrastructure-intelligence-analyst-infrastructure-services) | Apple | United States of America | 48 | senior title, years not stated |
 | 11:30 AM | [DevSecOps Engineer I](https://www.esri.com/careers/5316256007?gh_jid=5316256007) | Esri | Redlands, CA | 78 | entry-level title; 1+ yrs exp |
 | date only | [Machine Learning Infrastructure Engineer](https://apply.workable.com/raydar/j/5533B2020E/) | Raydar | San Francisco, California, United States | 58 |  |
+| date only | [Software Development Engineer, Global Connectivity Infrastructure Dev…](https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs) | Amazon Data Services, Inc. | Denver, Colorado, USA | 48 | 3+ yrs exp |
 | 9:55 AM | [Security Engineer, Platform](https://jobs.ashbyhq.com/resend/cde17f7c-4c70-435f-be38-ef5abe94ff22) | Resend | Americas (remote) | 55 |  |
 | 9:08 AM | [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575-systems-administrator) | Jobs for Humanity | Miami, FL, United States (remote) | 40 |  |
 | 2:00 AM | [Infrastructure Engineer II](https://jobs.mcdonalds.com/job/Chicago-Infrastructure-Engineer-II-IL-60607/1364405100/) | McDonald's | Chicago, IL, United States | 48 | 3+ yrs exp |
@@ -239,12 +249,15 @@ Jump to: [Mon 21 (26)](#monday-dec-21-26) · [Sun 20 (4)](#sunday-dec-20-4) · [
 | 11:00 PM | [System Administrator](https://careers-ita-intl.icims.com/jobs/4648/system-administrator/job) | ITA International | Newport News, VA, United States | 45 | 3+ yrs exp |
 | 11:00 PM | [Azure Integration Support Engineer](https://careers-gotyto.icims.com/jobs/2558/azure-integration-support-engineer/job) | TALON | Remote, United States | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (321)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Power Generation Fossil Reliability Engineer](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Power-Generation-Fossil-Reliability-Engineer-FL-33410/1460566600/) | NextEra Energy | Palm Beach Gardens, FL, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| date only | [Reliability Engineer, Reliability Lab Operations](https://globalfoundries.eightfold.ai/careers/job/563980770506088) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
+| date only | [Reliability Engineer, Power Development](https://globalfoundries.eightfold.ai/careers/job/563980770506124) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | 9:28 PM | [DevOps Engineer, AI Systems](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749225) | Command Post Technologies, In… | Orlando, FL, United States | 45 | rules: 5+ yrs exp; needs: Security clearance |
 | 6:08 PM | [Infrastructure Engineer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017575226--infrastructure-engineer-korean-bilingual-) | SBTGlobalInc | Auburn Hills, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:02 PM | [Senior Threat Intelligence Platform Engineer](https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296) | Coinbase | Remote - USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; asks for 5+ years of exper… |
