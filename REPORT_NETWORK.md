@@ -1,12 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Tue Dec 22, 8:27 AM CST from 17,110 company job boards and other sources.
+**48 jobs**, newest first. Updated Tue Dec 22, 9:04 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (12)](#tuesday-dec-15-12)
+Coverage check: of 1,037 matching jobs that job sites and feeds listed this week, 532 (51%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (12)](#tuesday-dec-15-12)
+
+## Tuesday, Dec 22 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 70 | location unclear; no future H-1B sponsorship; priority company |
 
 ## Monday, Dec 21 (6)
 
@@ -80,13 +88,14 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 10:03 AM | [Sr. Network Analyst](https://eohh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/429744) | Eohh Fa Us2 Oraclecloud Com | Houston, TX, United States | 70 | 2+ yrs exp; senior title |
 | 9:25 AM | [Network Associate](https://jobs.smartrecruiters.com/WabashValleyPowerAlliance/744000167246599-network-associate) | Wabash Valley Power Alliance | Indianapolis, IN, United States (hybrid) | 75 | entry-level title; 1+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Palo Alto Engineer](https://corningjobs.corning.com/job/Charlotte-Palo-Alto-Engineer-NC-28216/1460579900/) | Corning | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 9:04 AM (seen) | [Systems Administrator II SCA](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16883899-Systems-Administrator-II-SCA/) | Athenatechgrp |  | 25 | rules: location unclear; network work in the text; needs: security cl… |
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 5:45 PM | [Senior IT Network Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8241018003) | Rocket Lab USA | Long Beach, CA | 55 | rules: entry-level title; 9+ yrs exp; senior title; needs: must be a … |
 | 3:53 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130616) | Oak Grove Technologies LLC | Butlerville, IN, United States | 55 | rules: senior title, years not stated; E-Verify; staffing/consulting … |
