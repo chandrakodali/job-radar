@@ -8,27 +8,27 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1110 jobs (53%) | 802 (38%) |
-| C++ | 951 jobs (45%) | 639 (30%) |
-| Python | 826 jobs (39%) | 511 (24%) |
-| Controls/algorithms | 696 jobs (33%) | 328 (16%) |
+| Embedded software | 1111 jobs (53%) | 803 (38%) |
+| C++ | 952 jobs (45%) | 640 (31%) |
+| Python | 827 jobs (39%) | 512 (24%) |
+| Controls/algorithms | 695 jobs (33%) | 328 (16%) |
 | C | 693 jobs (33%) | 459 (22%) |
-| CAN/CAN FD | 585 jobs (28%) | 309 (15%) |
+| CAN/CAN FD | 586 jobs (28%) | 310 (15%) |
 | Functional safety | 528 jobs (25%) | 227 (11%) |
-| Requirements engineering | 476 jobs (23%) | 154 (7%) |
+| Requirements engineering | 475 jobs (23%) | 154 (7%) |
 | MATLAB | 463 jobs (22%) | 256 (12%) |
 | Simulink | 383 jobs (18%) | 203 (10%) |
-| Requirements-based testing | 368 jobs (18%) | 53 (3%) |
-| Git | 349 jobs (17%) | 196 (9%) |
+| Requirements-based testing | 369 jobs (18%) | 53 (3%) |
+| Git | 350 jobs (17%) | 197 (9%) |
 | Automotive software | 343 jobs (16%) | 123 (6%) |
-| Agile/Scrum/Jira | 326 jobs (16%) | 147 (7%) |
+| Agile/Scrum/Jira | 327 jobs (16%) | 148 (7%) |
 | Jenkins/CI | 321 jobs (15%) | 144 (7%) |
 | Code reviews | 303 jobs (14%) | 52 (2%) |
 | Software integration/build/release | 295 jobs (14%) | 123 (6%) |
 | ADAS | 279 jobs (13%) | 125 (6%) |
 | ISO 26262 | 279 jobs (13%) | 138 (7%) |
-| ECU software | 276 jobs (13%) | 89 (4%) |
-| SIL testing | 231 jobs (11%) | 63 (3%) |
+| ECU software | 277 jobs (13%) | 89 (4%) |
+| SIL testing | 232 jobs (11%) | 64 (3%) |
 | Model-based design | 158 jobs (8%) | 78 (4%) |
 | Vehicle dynamics/chassis | 155 jobs (7%) | 66 (3%) |
 | Simulation and modeling | 154 jobs (7%) | 34 (2%) |
@@ -40,17 +40,17 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| HIL testing | 541 jobs (26%) | 187 (9%) |
+| HIL testing | 542 jobs (26%) | 188 (9%) |
 | Hardware design (FPGA/PCB/analog) | 441 jobs (21%) | 243 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 394 jobs (19%) | 238 (11%) |
-| RTOS | 387 jobs (18%) | 242 (12%) |
-| Test automation scripting | 353 jobs (17%) | 141 (7%) |
+| RTOS | 388 jobs (19%) | 243 (12%) |
+| Test automation scripting | 354 jobs (17%) | 142 (7%) |
 | Microcontrollers | 334 jobs (16%) | 177 (8%) |
 | Device drivers/BSP | 326 jobs (16%) | 196 (9%) |
 | Vehicle/bench testing | 315 jobs (15%) | 91 (4%) |
 | Perception/computer vision | 241 jobs (11%) | 98 (5%) |
-| Multicore/concurrency | 239 jobs (11%) | 119 (6%) |
-| Vector CANoe/CANalyzer | 237 jobs (11%) | 125 (6%) |
+| Multicore/concurrency | 240 jobs (11%) | 120 (6%) |
+| Vector CANoe/CANalyzer | 238 jobs (11%) | 126 (6%) |
 | Embedded Linux/kernel | 233 jobs (11%) | 145 (7%) |
 | Powertrain/engine/transmission | 231 jobs (11%) | 115 (5%) |
 | Cybersecurity (ISO 21434) | 214 jobs (10%) | 76 (4%) |
