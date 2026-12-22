@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**189 jobs**, newest first. Updated Tue Dec 22, 1:07 PM CST from 17,065 company job boards and other sources.
+**188 jobs**, newest first. Updated Tue Dec 22, 1:30 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 119 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,478 matching jobs that job sites and feeds listed this week, 845 (57%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (21)](#tuesday-dec-15-21)
+Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (20)](#tuesday-dec-15-20)
 
 ## Tuesday, Dec 22 (18)
 
@@ -213,7 +211,7 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 3:07 AM (seen) | [Senior Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/o7jSAfwC) | Nutanix |  | 40 | 3+ yrs exp; senior title; location unclear |
 | 12:26 AM | [Site Reliability Engineer II](https://jobs.lever.co/jobgether/f6a9088f-314c-4606-8004-98388032f2c3) | Jobgether | US (remote) | 67 | 2+ yrs exp |
 
-## Tuesday, Dec 15 (21)
+## Tuesday, Dec 15 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -237,7 +235,6 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 2:23 PM | [Software Development Engineer II, DevX Kubernetes Platform as a Servi…](https://careers.cargurus.com/us/en/job/8331003?gh_jid=8331003) | Cargurus | Boston, Massachusetts, United States | 58 | 2+ yrs exp; repost |
 | 1:37 PM | [Senior Platform Engineer](https://jobs.ashbyhq.com/codes-health/9ad84e49-a1c4-4460-863c-afa9885b4f78) | Codes Health | New York (onsite) | 60 | senior title, years not stated |
 | 1:37 PM (seen) | [Senior IT Infrastructure Engineer](https://ats.rippling.com/lyte/jobs/4256a56e-7d09-4ad7-822d-0ca5da347a57) | Lyte AI | Sunnyvale, CA (onsite) | 45 | senior title, years not stated |
-| 1:09 PM | [Sr Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200698628/sr-network-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
 
