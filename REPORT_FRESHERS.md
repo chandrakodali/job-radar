@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**357 jobs**, newest first. Updated Mon Dec 21, 6:30 PM CST from 17,065 company job boards and other sources.
+**357 jobs**, newest first. Updated Mon Dec 21, 6:53 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-337 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,764 matching jobs that job sites and feeds listed this week, 882 (50%) were already found on the employers' own boards; the rest are listed from those sources.
+336 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (12)](#monday-dec-14-12)
 
@@ -376,7 +374,7 @@ Jump to: [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (12)](#sunday-dec-20-12) ·
 | date only | [Reliability Test Technician (Quality Assurance)](https://foxconnqedge.applytojob.com/apply/B2dM1Xnl4W/Reliability-Test-Technician-Quality-Assurance) | Foxconn | Houston, TX | 85 | 1+ yrs exp; entry level (from the text) |
 | date only | [New College Grad- IT Field Service Engineer](https://micron.eightfold.ai/careers/job/45944869) | Micron | Syracuse, NY, US; Clay, NY, US (onsite) | 80 | entry-level title |
 | date only | [Systems Software Engineer - New College Grad 2026](https://nvidia.eightfold.ai/careers/job/893395087798) | Nvidia | Hillsboro, OR, US (onsite) | 80 | entry-level title |
-| 10:59 AM | [Operational Support Associate (Tucson International Airport)](https://jobs.smartrecruiters.com/SIXT/744000167268099-operational-support-associate-tucson-international-airport-) | Sixt | Tucson, , United States +1 more | 75 | entry-level title |
+| 10:59 AM | [Operational Support Associate (Tucson International Airport)](https://jobs.smartrecruiters.com/SIXT/744000167268099-operational-support-associate-tucson-international-airport-) | Sixt | Tucson, , United States | 75 | entry-level title |
 | 10:25 AM | [Endpoint Security & Vulnerability Analyst](https://job-boards.greenhouse.io/fusionworldwide/jobs/8235819003) | Fusionworldwide | Boston, MA | 85 | 0-2 yrs exp; entry level (from the text) |
 | 10:15 AM | [Software Engineer I, Managed Identity](https://githubinc.jibeapply.com/jobs/9615?lang=en-us) | GitHub | United States | 85 | entry-level title; 1+ yrs exp |
 | 9:54 AM | [Database Specialist](https://jobs.smartrecruiters.com/TechSurSolutions/3743990017454366-database-specialist) | TechSurSolutions | Reston, VA, United States (hybrid) | 80 | 1+ yrs exp |
