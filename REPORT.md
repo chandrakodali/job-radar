@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**193 jobs**, newest first. Updated Mon Dec 21, 11:29 PM CST from 17,110 company job boards and other sources.
+**193 jobs**, newest first. Updated Mon Dec 21, 11:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 122 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,358 matching jobs that job sites and feeds listed this week, 796 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42)
 
@@ -289,6 +291,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | date only | [Senior Site Reliability Engineer - Storage](https://nvidia.eightfold.ai/careers/job/893399486260) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Reliability Engineer Job](https://jobs.armstrong.com/job/Marietta-Reliability-Engineer-Job-PA-17547/1460553400/) | Armstrong World Industries | Marietta, Pennsylvania, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [Linux Systems Administrator, Lab Infrastructure](https://nvidia.eightfold.ai/careers/job/893396981810) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Senior Build Systems and Infrastructure Engineer](https://nvidia.eightfold.ai/careers/job/893399493772) | Nvidia | Santa Clara, CA, US; Durham, NC, US; We… (onsite) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:50 AM | [Reliability Engineer II](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4737187006) | Advanced Technology Services | United States- Starkville, Mississippi | 45 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 9:57 AM | [Dir Observability & Cloud Operations](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20854) | ACI Worldwide | Norcross, GA, United States; Omaha, NE,… (hybrid) | 45 | rules: 10+ yrs exp; no future H-1B sponsorship; asks for 10+ years of… |
@@ -556,7 +559,6 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 4:57 AM | [FinOps Associate](https://jobs.ashbyhq.com/pragmatike/40bb6d3e-3638-41ba-802d-bb4b9d864b1c) | Pragmatike | San Francisco (remote) | 57 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
 | 12:05 AM | [Azure Cloud Engineer](https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
-| 11:42 PM | [Senior Google Cloud Data Engineer / Data Mapping Specialist](https://jobs.lever.co/jobgether/6782d56e-9f95-43e3-8f84-adc63c780842) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 11:00 PM | [Senior Asset & Configuration Management Analyst (REMOTE)](https://jobs.dayforcehcm.com/en-US/thg/allcareers/jobs/49556) | Thg | Worcester, MA, US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Systems Administrator](https://everwatch-everwatchsolutions.icims.com/jobs/4263/cloud-systems-administrator/job) | Everwatch | Annapolis Junction, MD, United States | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
 | 11:00 PM | [Site Reliability Engineer](https://careers-dminc.icims.com/jobs/29561/site-reliability-engineer/job) | DMI | Remote, United States | 65 | rules: needs: Secret Clearance |
