@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**40 jobs**, newest first. Updated Tue Dec 22, 4:00 PM CST from 17,110 company job boards and other sources.
+**41 jobs**, newest first. Updated Tue Dec 22, 4:34 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (1)](#tuesday-dec-15-1)
+Coverage check: of 1,090 matching jobs that job sites and feeds listed this week, 564 (51%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (1)](#tuesday-dec-15-1)
 
 ## Tuesday, Dec 22 (3)
 
@@ -16,11 +18,12 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (7)](#monday-dec-21-7) · [F
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | entry-level title; senior title, years not stated; network work in th… |
 | 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 70 | location unclear; no future H-1B sponsorship; priority company |
 
-## Monday, Dec 21 (7)
+## Monday, Dec 21 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Network Technician Field Operations](https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/36104) | Uniti | Tulsa, OK, US | 60 | 4+ yrs exp |
+| 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 85 | entry-level title; 1+ yrs exp |
 | 7:05 PM | [Cloud Network Engineer II (Anchorage, Alaska)](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003818) | GCI | Anchorage, AK, United States | 55 | 4+ yrs exp |
 | date only | [ALCS - Systems Administrator](https://impactcs.bamboohr.com/careers/182) | Impactcs | Madison, Wisconsin | 45 | 4+ yrs exp; network work in the text |
 | date only | [Network Support Spec/Bilingual, Network Support Spec/Bilingual, eero …](https://www.amazon.jobs/en/jobs/10634681/network-support-spec-bilingual-network-support-spec-bilingual-eero-cs) | Amazon.com Services LLC | Boise, Idaho, USA | 60 | 1+ yrs exp; network work in the text |
