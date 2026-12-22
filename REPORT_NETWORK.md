@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**42 jobs**, newest first. Updated Tue Dec 22, 2:26 PM CST from 17,110 company job boards and other sources.
+**43 jobs**, newest first. Updated Tue Dec 22, 3:03 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (4)](#tuesday-dec-15-4)
+Coverage check: of 1,073 matching jobs that job sites and feeds listed this week, 554 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (2)
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (4)](#tuesday-dec-15-4)
+
+## Tuesday, Dec 22 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:03 PM (seen) | [Network Analyst](https://emergitel.catsone.com/careers/7701-General/jobs/16884305-Network-Analyst-RQ00564/) | Emergitel |  | 45 | location unclear |
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | entry-level title; senior title, years not stated; network work in th… |
 | 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 70 | location unclear; no future H-1B sponsorship; priority company |
 
@@ -80,14 +83,18 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [F
 | 3:57 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017469256-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | 3+ yrs exp; repost |
 | 3:19 PM | [Server Administrator / IT Infrastructure Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017467494-server-administrator-it-infrastructure-engineer) | SBTGlobalInc | Savannah, GA, United States | 45 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (87)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:37 PM | [Senior Citrix Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752157) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
+| 8:33 PM | [Senior Windows Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752137) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 50 | rules: 3+ yrs exp; E-Verify; network work in the text; needs: Secret … |
 | 4:38 PM | [Mid-Level Systems Administrator #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201301701555_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
+| 2:36 PM | [IBM Z System Engineer - Network](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23901) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; network work in the text; asks for 8+ years of exp… |
+| 2:23 PM | [Network Administrator (Network Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752072) | Bb5Fb5F2 6241 4F11 99Fe 95346… | USA | 45 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 11:03 AM | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | Remote - United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Palo Alto Engineer](https://corningjobs.corning.com/job/Charlotte-Palo-Alto-Engineer-NC-28216/1460579900/) | Corning | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:23 AM | [Network Security Engineer](https://jobs.lever.co/jobgether/f26fe4a0-d8d3-4ded-8be3-8ab98f5cec53) | Jobgether | Chicago +2 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
