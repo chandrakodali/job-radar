@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Mon Dec 21, 5:46 PM CST from 17,110 company job boards and other sources.
+**51 jobs**, newest first. Updated Mon Dec 21, 6:31 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 959 matching jobs that job sites and feeds listed this week, 484 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (3)](#monday-dec-14-3)
 
@@ -89,7 +91,7 @@ Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 11:00 PM | [LAN/WAN Engineer](https://careers-pgworks.icims.com/jobs/2259/lan-wan-engineer/job) | Philadelphia Gas Works | Philadelphia, PA, United States | 60 | 3+ yrs exp |
 | 7:48 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732525) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
@@ -103,6 +105,7 @@ Jump to: [Mon 21 (5)](#monday-dec-21-5) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 1:39 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | 55 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 11:05 AM | [Network Security Engineer](https://gfiber.com/careers/job/?gh_jid=6303288004) | Googlefiber | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Target Digital Network Analyst (Multiple Levels)](https://jobs.jobvite.com/visionist/job/o7tfBfwa) | Visionist | Annapolis Junction, MD, United States | 75 | rules: 2+ yrs exp; needs: security clearance |
+| date only | [Linux Systems Administrator, Lab Infrastructure](https://nvidia.eightfold.ai/careers/job/893396981810) | Nvidia | Santa Clara, CA, US (onsite) | 23 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 10:09 AM | [Network & Security Engineer (Cisco)](https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers/job/54828) | CSX | Jacksonville, FL, United States (onsite) | 35 | rules: 10+ yrs exp; network work in the text; asks for 10+ years of e… |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/14026) | Jcb | San Antonio, TX, US | 25 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; network… |
 | 11:00 PM | [Unified Communications Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17582) | Kgs | Huntsville, AL, US | 75 | rules: 2+ yrs exp; needs: secret clearance |
