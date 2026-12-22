@@ -315,12 +315,17 @@ commit Explain exact hosted quota errors when restoring TUI history
 commit Bind accepted manual fallback retries to the saved failed input
 commit Offer an explicit same-model retry when a pinned relay login is spent
 commit Bind managed sandbox authority to verified native serverless turns
+commit Dispatch /model auto-account instead of selecting a model from the preview
+commit Keep new quota recovery clients off relays that ignore retry receipts
 commit Negotiate managed sandbox access on enrolled native serverless turns
+commit Do not infer a reload from an unacknowledged pinned relay prompt
 commit Let serverless chats manage their own sandbox without device fallback
 commit Keep enrolled hosted chat available when the reverse device transport is offline
 commit Retire cold turn records and isolate sandbox releases between conversations
 commit Document explicit managed workspace selection and device-independent chat
+commit Reconcile the scoped env sandbox publication with the shared checkout
 commit Separate sandbox-capable native clients from earlier interactive relay pools
+commit Integrate native sandbox relay discovery alongside current client compatibility
 commit Measure fresh local and pooled serverless terminals in isolated Linux namespaces
 commit Avoid unused daemon broadcasts and grow diagnostic and compaction buffers on demand
 commit Release the local transcript after durable remote metadata updates
@@ -332,16 +337,6 @@ commit Release cached logical assistant rows on idle hibernation
 commit Share prompt and copy text across prepared frames, picker previews and badges
 commit Exercise scripted five-turn PSS with real tools and validated per-session histories
 commit Use shared handles in the observer ring while retaining owned event delivery
-commit Reuse the terminal diff baseline for spinner, animation and frozen frames
-commit Move raw selection rows into wrapped histories and release display-only table projections
-commit Retire SDK callbacks before acknowledging a session switch
-commit Publish paired Linux session PSS, raw role totals and reproduction steps
-commit Link directly to the session RAM chart below the demo videos
-test measure serialized 672-row phone publication over loopback
-perf batch up to 500 rows on the first local phone upload
-test return batched SQLite rows to the real Worker acceptance fixture
-commit Require a dedicated account-verified upgrade and explicit chat scope for mobile laptop shares
-commit Define bounded display-only workspace snapshots for hosted providers
 v1.11.7
 2026-12-19 · 3d ago
 Release highlights.

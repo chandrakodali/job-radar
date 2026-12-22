@@ -1,465 +1,515 @@
 # Careers page changes
 
-Checked 2026-12-22 08:01 UTC: 1757 pages, 42 changed, 19 look like new postings.
-
-## [Anchore](https://anchore.com/careers/)
-
-- added: Data Vulnerability Engineer
-- added: Release Engineer
-
-## [Anjuna](https://www.anjuna.io/careers)
-
-- added: Business Systems Engineer, GTM & EngOps
-- added: United States; Pacific Time preferred
-- added: Run the systems behind our go-to-market work, from Webflow and HubSpot to Salesforce reports and automations, plus CI, IT and DevOps support. Use AI every day to automate and ship, reporting to the En
+Checked 2026-12-22 20:06 UTC: 1757 pages, 52 changed, 20 look like new postings.
 
 ## [Aspora](https://aspora.com/)
 
-- added: £1 = ₹118.09
-- added: INR 1,18,090 .00
-- added: Remitly gives ₹ 260.00 less
-- added: ₹1,18,090
-- added: + ₹1,18,090.00
-- added: ₹ 1,18,090.00
-- added: ₹ 1,17,830.00
-- added: ₹ 1,17,450.81
-- added: ₹ 1,17,320.00
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 22 Dec 2026, 7:57 AM UK time.
-- removed: £1 = ₹118.00
-- removed: INR 1,18,000 .00
-- removed: Remitly gives ₹ 360.00 less
-- removed: ₹1,18,000
-- removed: + ₹1,18,000.00
+- added: £1 = ₹118.65
+- added: INR 1,18,650 .00
+- added: Remitly gives ₹ 380.00 less
+- added: ₹1,18,650
+- added: + ₹1,18,650.00
+- added: ₹ 1,18,650.00
+- added: ₹ 1,18,270.00
+- added: ₹ 1,18,107.40
+- added: ₹ 1,17,940.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 22 Dec 2026, 8:02 PM UK time.
+- removed: £1 = ₹118.09
+- removed: INR 1,18,090 .00
+- removed: Remitly gives ₹ 260.00 less
+- removed: ₹1,18,090
+- removed: + ₹1,18,090.00
 
 ## [Cognizant](https://careers.cognizant.com/india-en/)
 
-- added: GM-IOA Delivery
-- added: SailPoint Developer
-- added: Technology & Engineering
-- added: Distinguished Frontier Engineer
-- removed: SPE-CX-Multi Channel Helpdesk
-- removed: Service Desk
-- removed: KOLKATA, West Bengal, India
-- removed: Sr. Developer
-- removed: Gen AI Architect
+- added: SPE-Accounts Payable
+- added: SME-Procurement
+- added: SPE-Default Servicing
+- added: SPE-CX-Multi Channel Helpdesk
+- added: BANGALORE, Karnataka, India
+- added: Team Manager
+- removed: GM-IOA Delivery
+- removed: SailPoint Developer
+- removed: Technology & Engineering
+- removed: Distinguished Frontier Engineer
+- removed: PE-Digital Content Services
 
 ## [dbt Labs](https://www.getdbt.com/about-us/careers)
 
-- added: Senior Analytics Engineer, R&D
-- added: Senior Principal AI Systems Architect
-- added: Senior Performance Marketing Manager
-- added: Senior Technical Paid Media Manager
-- removed: Sr. Analytics Engineer - R&D
-- removed: Sr. Principal AI Systems Architect
-
-## [Employment Hero](https://employmenthero.com/jobs/)
-
-- added: Laboratory Scientist – Analytical Chemistry
-- added: Racura Oncology
-- added: Wollongong, New South Wales
-- added: • A$100k – A$120k
-- added: Posted 19 hours ago
-- added: Aboriginal Health Worker-AOD & Child Protection
-- added: Eleanor Duncan Aboriginal Services
-- added: Central Coast, New South Wales
-- added: • A$38 – A$48
-- added: Industrial Electrician
-- added: Hy Gain Feeds Pty Ltd
-- added: Officer, Victoria 3809
-- added: 5+ years Experience
-- added: Administration Worker
-- added: Mardi, New South Wales 2259
-- removed: Partnerships Lead
-- removed: Queensland Ballet
-- removed: Brisbane, Queensland 4000
-- removed: Mid-level Senior
-- removed: Events & Volunteer Engagement Coordinator
-
-## [Etsy](https://careers.etsy.com/)
-
-- added: Senior Director, Associate General Counsel, Product
-- added: Legal Counsel
-- removed: Internal Audit, Senior Auditor
-- removed: Internal Audit
-
-## [Folo](https://folo.is/careers.html)
-
-- added: 65.7K
-- added: 63K
-- added: 67.4K
-- added: 63.1K
-- added: 64.7K
-- added: 62.2K
-- added: 61.8K
-- added: 61.6K
-- added: 61.9K
-- added: 64.5K
-- removed: 62.9K
-- removed: 67.2K
-- removed: 64.6K
-- removed: 65.4K
-- removed: 62.1K
+- added: USA - Austin
+- added: Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin
+- added: Marketing Engineer, Paid Media
+- added: Denver, Colorado, United States, AMER; USA - Austin
+- removed: USA - Austin (dbt)
+- removed: Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin (dbt)
+- removed: Denver, Colorado, United States, AMER; USA - Austin (dbt)
 
 ## [Forem](https://dev.to/t/career)
 
-- added: The worst advice juniors get is "just build something"
-- added: Real projects teach DNS and deployment
-- added: Maame Afua A. P. Fordjour
-- added: Dec 22
-- added: 73 reactions
-- added: 17 comments
-- added: Psychology explains why dev meetings go quiet
-- added: 16 reactions
-- added: 19 comments
-- added: ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers
-- added: Narasimma Radhakrishnan
-- added: # coding
-- added: # java
-- added: 5 reactions
-- added: Where My Direction Came From
-- removed: 7 reactions
-- removed: 15 comments
-- removed: Why AI Matters — A Backend Engineer's View
-- removed: Rinshid K P
-- removed: # backend
+- added: 83 reactions
+- added: 58 comments
+- added: 5 ways to practice a tech talk (or your next standup) before it counts
+- added: James Anderson
+- added: # webdev
+- added: 19 reactions
+- added: 3 comments
+- added: 2026: A Different Way to Measure Progress
+- added: Yonka Ivanova
+- added: # community
+- added: # personalgrowth
+- added: 2 reactions
+- added: How to Practice System Design Interviews
+- added: Jonathan Tsen
+- added: 6 min read
+- removed: 73 reactions
+- removed: 17 comments
+- removed: We Understand Our Systems Less Than We Think
+- removed: Psychology explains why dev meetings go quiet
+- removed: kate astrid
 
-## [Kake](https://kake.co/jobs)
+## [Jcode](https://jcode.sh/careers)
 
-- added: IT Security Manager - On-site - Mexico City
-- added: Security IAM
-- added: Senior QA Engineer - On-site - Mexico City
-- added: QA QA Automation Playwright Cypress Selenium
-- added: Senior iOS Engineer - On-site - Mexico City
-- added: Swift objective-C iOS SwiftUI
-- added: Senior Android Engineer - On-site - Mexico City
-- added: Kotlin Android Java Jetpack
-- added: Senior AI Engineer - On-site - Mexico City
-- added: Python PyTorch AI LLM
-- added: Senior Fullstack (Python/Go/React) Engineer - On-site - Mexico City
-- added: Python Golang React TypeScript
-- added: Senior Python Backend Engineer - On-site - Mexico City
-- added: Python Django Fast API Flask
-- added: Senior Office Manager - On-site - Mexico City
+- added: commit Dispatch /model auto-account instead of selecting a model from the preview
+- added: commit Keep new quota recovery clients off relays that ignore retry receipts
+- added: commit Do not infer a reload from an unacknowledged pinned relay prompt
+- added: commit Reconcile the scoped env sandbox publication with the shared checkout
+- added: commit Integrate native sandbox relay discovery alongside current client compatibility
+- removed: commit Reuse the terminal diff baseline for spinner, animation and frozen frames
+- removed: commit Move raw selection rows into wrapped histories and release display-only table projections
+- removed: commit Retire SDK callbacks before acknowledging a session switch
+- removed: commit Publish paired Linux session PSS, raw role totals and reproduction steps
+- removed: commit Link directly to the session RAM chart below the demo videos
 
-## [LegalOS](https://www.legalos.ai/career)
+## [Krave Mart](https://www.kravemart.com/careers/)
 
-- added: We’re looking for talented people
-- added: We are looking for bright, passionate interns to assist our legal, software development, and administrative teams.
-- added: Individuals who bring strategic thought leadership, enthusiasm, creativity and collaboration will find an exciting opportunity for professional and educational development in this role.
-- added: About Us Our Attorneys Careers Pricing Contact Us
-- added: O-1 Visa Cost H-1B Visa Cost L-1 Visa Cost TN Visa Cost E-2 Visa Cost E-3 Visa Cost EB-1A Cost EB-2 NIW Cost
-- added: LegalOS Inc. is not a law firm. The information and services presented are not legal advice and do not substitute the advice, guidance, or recommendation that a licensed immigration attorney can provi
-- removed: We’re looking for
-- removed: talented people
-- removed: We are look​ing for bright, passionate interns to assist our legal, software development, and administrative teams.
-- removed: Individuals who bring strategic thought leadership, enthusiasm, creativity and collaboration will find an exciting opportunity for professional and educational development in this role.​
-- removed: About Us Our Attorney Careers Pricing Contact Us
+- added: Manager - Internal Audit
+- added: Tax Manager
+- removed: Finance & ERP Specialist – Microsoft Dynamics
+- removed: - 10
+- removed: Growth Lead
+- removed: Lifecycle & Retention Lead
+- removed: - 5
+
+## [Leon & George](https://www.leonandgeorge.com/jobs)
+
+- added: Designed to Thrive
+- added: Beautiful Living Greenery for Homes and Offices
+- added: Shop Now
+- added: Shop by Category
+- added: Easy Care Plants
+- added: Interior Design Plants
+- added: Low Light Plants
+- added: Plant Gifts
+- added: Plants for Offices
+- added: Featured Collections
+- added: Easy-Care Indoor Plants
+- added: Extra Large Indoor Plants
+- added: Air-Purifying Plants
+- added: Pet Safe Plants
+- added: Certified Greenery
 
 ## [Luxoft](https://career.luxoft.com/)
 
-- added: Senior Java FullStack Developer (React)
-- added: Pune, India
-- added: Java Full Stack
-- added: Murex Environment Management Consultant
-- added: Bengaluru, India
-- added: Murex ECM
-- added: Senior BE (Backend) Developer
-- added: Kuala Lumpur, Malaysia
-- added: Java
-- added: Forward Deployed Engineer (FDE)
-- added: Software Engineering
-- added: Lead QA Engineer
-- added: Remote India, India
-- added: Automated Testing Java
-- removed: Remote Serbia, Serbia
-- removed: Remote Mexico, Mexico
-- removed: Remote Bulgaria, Bulgaria
-- removed: Remote Argentina, Argentina
-- removed: Senior Project/Program Manager
+- added: Junior PMA Specialist
+- added: Kyiv, Ukraine
+- added: PMA
+- added: Senior full stack developer
+- added: Remote Poland, Poland
+- added: Front-end React
+- added: Avaloq CAPI Developer
+- added: Avaloq
+- added: Senior Java Full Stack
+- added: Wroclaw, Poland
+- added: Forward Deployed Engineer
+- added: Zurich, Switzerland
+- removed: Senior Java FullStack Developer (React)
+- removed: Murex Environment Management Consultant
+- removed: Bengaluru, India
+- removed: Murex ECM
+- removed: Senior BE (Backend) Developer
 
-## [Ooak Data](https://ooakdata.com/careers)
+## [Muzz](https://muzz.com/us/en/careers/)
 
-- added: Growth Hacker, Data Sourcing
-- added: Sourcing
-- added: Paris, France
-- added: Head of Finance
-- added: Finance
-- added: Lead ML Engineer
-- added: Engineering
-- added: Lead Software Engineer
-- added: Senior Data Engineer
-- added: Senior DevOps Engineer
-- added: Senior Operations Manager
-- added: Operations
-- added: Senior Product Manager
-- added: Product
-- added: Senior Software Engineer
-- removed: Loading jobs...
+- added: Currently hiring 16 roles in engineering & marketing
+- added: Event Manager – Saudi Arabia
+- added: Freelance
+- added: Competitive
+- added: Riyadh/Jeddah
+- added: Senior Brand Marketing & Partnerships Manager – KSA
+- added: Competitive plus equity
+- added: Senior Social Media & Brand Marketing Manager – Morocco
+- added: Morocco (Casablanca / Rabat preferred) | Remote
+- removed: Currently hiring 13 roles in engineering & marketing
 
-## [Saleor](https://saleor.io/)
+## [ownCloud](https://owncloud.com/career/)
 
-- added: 501,839
-- added: 4 days ago 3.23.56
-- added: 15 days ago 3.22.78
-- added: 3.23.56 4 days ago
-- added: 3.22.78 15 days ago
-- removed: 971,965
-- removed: 3 days ago 3.23.56
-- removed: 14 days ago 3.22.78
-- removed: 3.23.56 3 days ago
-- removed: 3.22.78 14 days ago
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1797936782 uolcn 1797936782 wo@kr 1797936782 
+- added: Please send us your application via e-mail to moc.d 1797936782 uolcn 1797936782 wo@kr 1797936782 ow 1797936782 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1797847549 uolcn 1797847549 wo@kr 1797847549 
+- removed: Please send us your application via e-mail to moc.d 1797847549 uolcn 1797847549 wo@kr 1797847549 ow 1797847549 – We will get back to you as soon as possible.
 
-## [SerpApi](https://serpapi.com/careers)
+## [Petcube](https://petcube.com/careers/)
 
-- added: Head of Litigation
-- added: 260K – 310K a year + profit share
-- added: We are looking for a Head of Litigation to run our cases from the first demand letter through trial, settlement, or appeal. You'll join us as a full-time W-2 employee and work onsite at our Austin, TX
-- added: You will report directly to our CEO. You'll decide how to approach each case and work...
-- added: Commercial & Product Counsel
-- added: 185K – 235K a year + profit share
-- added: We are looking for a Commercial & Product Counsel to negotiate our contracts, advise our engineers on products, and protect our intellectual property. You'll join us as a full-time W-2 employee and wo
-- added: You will report to Finance.
-- added: We can offer a base salary...
-- added: Paralegal
-- added: 95K – 125K a year + profit share
-- added: We are looking for a Paralegal to manage our signed contracts, organize our legal documents, and track deadlines across SerpApi. You'll join us as a full-time W-2 employee and work fully onsite at our
-- added: You will report to Finance and support both lawyers. If a vendor contract ...
+- added: Marketing 2 positions
+- added: Senior User Acquisition Manager (Mobile, Subscription Apps) Ukraine, USA and worldwide UUaw
+- removed: Marketing 1 position
+
+## [SafeDep](https://safedep.io/)
+
+- added: 2026-12-22
+- added: Open Interpreter CI Attack Targets 22 Secrets in Three Repositories
+- added: On 22 December 2026, the KillianLucas account pushed secret-dumping workflows to three Open Interpreter repositories. All five runs succeeded, and one reached the production-release environment used f
+- added: pymilvus 3.0.6 Compromised on PyPI: 3.3M Monthly Downloads
+- added: The Python client for the Milvus vector database gets 3.3 million downloads a month. Version 3.0.6 on PyPI contains a credential stealer that starts on import. A bug crashes it before it sends any dat
+- removed: 2026-12-18
+- removed: CryRaster: A Four-Stage npm Attack That Drops a Windows RAT
+- removed: CryRaster is a new npm attack. Its author split a Windows malware chain across three packages that look harmless on their own. raster-svg hides an encrypted installer inside an SVG logo, and raster-de
+- removed: 2026-12-17
+- removed: How a Failed Conda Install Leaked Julia's CI Keys to an AI Attack Agent
+
+## [ScrapingBee](https://www.scrapingbee.com/scrapers/google-jobs-scraper-api/)
+
+- added: 41 min read
+- added: Google Custom Search JSON API Alternative: Migration Guide
+- added: The Google Custom Search JSON API shuts down on January 1, 2027. Keep most of your code with a tested, Custom Search-compatible adapter for ScrapingBee.
+- added: 22 December 2026
+- added: 21 min read
+- added: How Amazon Ergo vs Claude Opus Perform on Scraping Tasks
+- added: We ran Amazon Ergo and Claude Opus 5.5 on six scraping tasks. See success, cost per task, tool use, and planted-instruction results.
+- added: Ismail Ajagbe
+- added: 21 December 2026
+- removed: 17 min read
+- removed: Moli Headless Browser: Scraping With a Rust Browser for AI Agents
+- removed: The Moli headless browser is an open-source Rust browser for AI agents. Scrape with its CLI and Playwright, and handle the pages that block it.
+- removed: Kevin Meneses
+- removed: 14 December 2026
+
+## [Snowplow](https://snowplow.io/careers)
+
+- added: Log in Try for free Book a demo
+- added: Event Tracking Trackers for web, apps, servers and the CDN Event Studio The tracking plan your team owns Data Pipeline Every event validated and enriched as it arrives Identities One customer across d
+- added: Digital Analytics Sessions, users and conversions in your warehouse Ecommerce Analytics Carts, checkouts and revenue in your warehouse Agent Intelligence See the AI agents reading your site
+- added: Signals Live customer context for your apps and agents Event Forwarding Send events to your tools as they happen
+- added: Deployment options Self-hosted pipeline Security and compliance Sample data Developer Hub
+- added: Real-time personalization Context-aware AI agents Advanced analytics See all use cases Compare Snowplow
+- added: Media and entertainment Retail and ecommerce Games Software Financial services
+- added: Data engineering Software engineering Product Analytics Data science Marketing
+- added: Integrations Customers
+- added: Developer Hub Documentation Solution accelerators Sample data Snowplow on GitHub
+- added: Blog Reports and guides Webinars and videos Learning Center Demo videos Browse all resources
+- added: Customer support Find a partner Product releases
+- added: About us Careers Newsroom Contact us
+- added: Pricing Log in
+- added: Book a demo Try for free
+- removed: Log in
+- removed: Try for free
+- removed: Book a demo
+- removed: Event Tracking
+- removed: Trackers for web, apps, servers and the CDN
 
 ## [Swadesi Way](https://swadesiway.com/explore)
 
-- added: Showing 1–12 of 181 results
-- added: Organic Golden Custard Apple (Semi Ripe)
-- added: Price range: ₹180.00 through ₹340.00
-- added: Organic Golden Custard Apple (Semi Ripe) quantity
-- added: Organic Kiwi
-- added: Price range: ₹135.00 through ₹300.00
-- added: 12 pcs (600-720 gm)
-- added: 4 pcs (200-240 gm)
-- added: 8 pcs (400-480 gm)
-- added: Organic Kiwi quantity
-- added: Organic Desi Coriander (Dhaniya)
-- added: Organic Desi Coriander (Dhaniya) quantity
-- added: Desi Spinach (Palak) (with little holes & spots)
-- added: Price range: ₹30.00 through ₹55.00
-- added: Desi Spinach (Palak) (with little holes & spots) quantity
-- removed: Showing 1–12 of 184 results
-- removed: Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg
-- removed: ₹ 160.00
-- removed: Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg quantity
-- removed: Stone Ground Bansi Whole Wheat Flour quantity
+- added: Fresh Fruits (Delhi NCR)
+- added: Organic Pomegranate from Nashik
+- added: Price range: ₹200.00 through ₹750.00
+- added: Organic Pomegranate from Nashik quantity
+- added: Price range: ₹140.00 through ₹360.00
+- added: 12 pcs(840g)
+- added: 4 pcs (280g)
+- added: 8 pcs(560g)
+- added: Price range: ₹45.00 through ₹80.00
+- added: ₹ 20.00
+- added: Chinese Cabbage (1-1.5kg)
+- added: ₹ 160.00
+- added: 1 pc (1-1.5kg)
+- added: Chinese Cabbage (1-1.5kg) quantity
+- removed: Organic Malta
+- removed: Price range: ₹90.00 through ₹175.00
+- removed: Organic Malta quantity
+- removed: Price range: ₹135.00 through ₹300.00
+- removed: 12 pcs (600-720 gm)
+
+## [Tyk](https://tyk.io/tyk-current-vacancies/)
+
+- added: Platform
+- added: API Gateway REST, gRPC and WebSockets, open source at the core
+- added: MCP Gateway Introspect, design and aggregate tools for agents
+- added: AI Gateway Models, prompts, routing and guardrails
+- added: GraphQL Schema and field-level control
+- added: Event Gateway Kafka and async streams
+- added: API & MCP Design Introspect your APIs, then design tools agents understand
+- added: MCP Aggregation Many APIs and servers, one agent-ready toolset
+- added: Data Graph Compose your APIs into one graph
+- added: Streams Event integration
+- added: Catalogue and AI inventory APIs, MCP servers, agents and models, with risk and approval
+- added: Identity and access API auth, delegated agent identity and token exchange
+- added: Security and threat protection Validation, MCP tool filtering, prompt injection
+- added: Policies and traffic Rate limits, per-tool policies, model routing and failover
+- added: Data protection Response masking, two-way tool filters, PII redaction
+
+## [Unsiloed AI](https://www.unsiloed.ai/careers)
+
+- added: [ CAREERS ]
+- added: Open positions
+- added: Unsiloed AI is the unstructured data interface for LLMs and AI agents.
+- added: Open Positions [ 3 ]
+- added: 01 Founding Software Engineer - Backend and Infrastructure San Francisco In-office Apply now
+- added: 02 Founding ML Researcher San Francisco In-office Apply now
+- added: 03 Founding GTM Lead San Francisco In-office Apply now
+- removed: Turn your documents
+- removed: into
+- removed: AI-ready data.
+- removed: We turn PDFs, images, and spreadsheets into JSON and Markdown your LLMs and AI agents can reason over. Built on our proprietary dual-stream vision models.
+- removed: Built by a team from
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Awkward, grainy video of high school in 1989 is flooding Gen Xers with the happiest memories
-- added: American English includes one of the rarest sounds on Earth, but we use it all the time
-- added: Relationships
-- added: Motivation expert explains how two simple words can free you from taking things so personally
-- added: Life Hacks
-- added: How embracing the ‘Empty Boat Theory’ can help you keep anger and anxiety in check
-- added: Wholesome
-- added: A professor’s students gave him 152 pages of wisdom they’d learned from him. It’s a must-read.
-- added: Nature
-- added: 100 years ago, a rogue Washington geologist faced ridicule for his ‘catastrophic’ theory. He was right.
-- added: Annie Reneau & Upworthy Staff
-- added: Mom calls out Baby Boomer parents who ‘beg’ for grandchildren and then totally disappear
-- added: Tod Perry & Upworthy Staff
-- added: People Skills
-- added: Behavioral scientist shares 10 questions that will make people fall madly ‘in like’ with you
-- removed: Skills
-- removed: Damp clothes after a full cycle? An expert says the fix might already be in your dryer.
-- removed: Elementary school teacher defends “messy, wasteful” bouncing apple trend
-- removed: Pop Culture
-- removed: Their label offered INXS $1 million to scrap their ‘lightweight’ ‘Kick’ album. Their refusal made history.
+- added: Generations
+- added: Gen X mom reenacts ‘coming home from school in the 80s’ and it couldn’t be more perfect
+- added: Communications expert shares the number one small talk mistake people make and how to fix it
+- added: Identity
+- added: There’s a new personality type called the ‘otrovert’ and one major trait sets it apart
+- added: Communication
+- added: People swear by the unusual ‘Solid Snake’ conversation trend to conquer social anxiety
+- added: Science
+- added: Neuroscientist debunks the idea that living in the past is bad. It’s great for mental health.
+- added: Pop Culture
+- added: 7 idioms from other cultures that sound hilarious when translated into English
+- added: Heather Wake & Upworthy Staff
+- added: Millennials share their boomer parents’ 15 odd (and hilarious) habits they just don’t get
+- added: Gen X is redefining what retirement means: ‘We’re not afraid to blow up our lives.’
+- added: Pets
+- removed: Culture
+- removed: Awkward, grainy video of high school in 1989 is flooding Gen Xers with the happiest memories
+- removed: Education
+- removed: American English includes one of the rarest sounds on Earth, but we use it all the time
+- removed: Relationships
 
-## [Yassir](https://yassir.com/career/)
+## [Yummy Future](https://yummy-future.com/careers)
 
-- added: Juriste Mid/Senior – Corporate & Commercial Legal Counsel
-- added: Sécuriser les activités de Yassir et de ses filiales, principalement en matière contractuelle, commerciale et technologique, et assurer le suivi juridique administratif. Accompagner les directions opé
-- added: Finance and Legal
-- added: Finalité du poste
-- added: Missions et responsabilités
-- added: - Rédiger, analyser, réviser et négocier tout type de contrat
-- added: - Assurer la rédaction de contrats, notamment commerciaux, de partenariat, de sponsoring, de prestation de services, de sous-traitance, de licence et de cession de droits.
-- added: - Identifier et anticiper les risques juridiques et contractuels et proposer des solutions permettant de protéger les intérêts du groupe.
-- added: - Élaborer, actualiser et harmoniser les contrats types, les CGV et les CGU du groupe et de ses filiales.
-- added: - Assurer le suivi des engagements contractuels, des échéances, des
-- added: renouvellements, des avenants et des résiliations.
-- added: - Accompagner le lancement de nouveaux produits numériques, plateformes,
-- added: marketplaces et services de commerce électronique.
-- added: - Collaborer avec le DPO et les équipes IT sur les problématiques liées à la protection des données personnelles.
-- added: - Assurer le suivi des procédures auprès de l’INAPI
-- removed: Full-time Algeria (East)
-- removed: Sales Manager -Marketplace -
-- removed: Poste :
-- removed: En tant que Sales Manager – Marketplace, vous êtes le moteur de la croissance de l'offre sur notre plateforme. Vous pilotez la stratégie commerciale d'acquisition des vendeurs (sellers), encadrez l'éq
-- removed: Missions principales
+- added: 6 OPEN ROLES · PALO ALTO + CHAMPAIGN
+- added: HIRING NOW · PALO ALTO
+- added: while the robot grinds. Barista – Palo Alto
+- added: 170 University Ave. Run the counter while the robot grinds.
+- added: Free drinks and food Flexible schedule Paid training
+- added: See all 6 roles →
+- added: Find your role.
+- added: Other open roles (5)
+- added: In the stores
+- added: 3 open roles 2 open roles
+- added: Engineering & operations
+- added: 3 open roles
+- added: The role
+- added: No role fits? We’d still like to hear from you.
+- added: Send your application.
+- removed: Fleet 3 STORES · LIVE
+- removed: Hiring 6 OPEN ROLES
+- removed: Reviewed by A REAL PERSON
+- removed: Cities PALO ALTO · CHAMPAIGN
+- removed: Staff 60 · MOSTLY STUDENTS
 
 ## [Zidisha](https://www.zidisha.org/careers.html)
 
-- added: 43 % raised · $22 to go
-- added: 66 % raised · $19 to go
-- added: Hair salon
-- added: Solwezi, Zambia
-- added: By Violet Beauty
-- added: 0 % raised · $74 to go
-- added: Lydia's beauty shop
-- added: Kitale, Kenya
-- added: By Lydia Beauty
-- added: Growing my small retail shop
-- added: By Nancy Home Supplies
-- removed: 0 % raised · $39 to go
-- removed: 70 % raised · $19 to go
-- removed: Sharon cyber
-- removed: Malindi, Kenya
-- removed: By Sharon Cybercafe
+- added: 69 % raised · $12 to go
+- added: 16 % raised · $49 to go
+- added: 13 % raised · $64 to go
+- added: 9 % raised · $67 to go
+- added: 3 % raised · $124 to go
+- added: Selling pork products
+- added: Mazabuka, Zambia
+- added: By Martha Livestock
+- added: 3 % raised · $159 to go
+- removed: 43 % raised · $22 to go
+- removed: 66 % raised · $19 to go
+- removed: Hair salon
+- removed: Solwezi, Zambia
+- removed: By Violet Beauty
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-22T07:59:37.027Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-21T21:53:51.679Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-22T20:04:40.787Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-22T07:59:37.027Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: backup active directory
-- added: kubernetes backup
-- added: database backup
-- removed: red hat virtualization backup
-- removed: rubrik competitors
-- removed: commvault vs veeam
+- added: offsite backup solutions
+- added: enterprise backup software
+- added: rubrik vs veeam
+- removed: backup active directory
+- removed: kubernetes backup
+- removed: database backup
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-156800
-- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-92292
+- added: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-77319
+- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-156800
 
-## [Closure](https://www.closure-intel.com:443/careers) (minor change)
+## [Cozmo AI](https://www.hellocozmo.ai/restoration) (minor change)
 
-- added: Founding Forward-Deployed Engineer New York City (preferred) / Bay Area / Remote with regular travel Member of Technical Staff New York City (preferred) / Bay Area Founding AI Engineer New York City (
-- removed: Founding Forward-Deployed Engineer New York City (preferred) / Bay Area / Remote with regular travel Member of Technical Staff New York City (preferred) / Bay Area Founding AI Engineer New York City (
+- added: TPAs and Managed Repair Programs (MRPs) Restoration Networks Plumbing Customers Pricing Questions
+- added: Ask Cozmo Answers come from this website.
+- added: Hi. I answer questions about Cozmo from this website: pricing, the systems it works with, who it is for, security and booking a demo.
+- added: Want a person? Book a demo or send a question .
+- removed: TPAs and Managed Repair Programs (MRPs) Restoration Networks Plumbing Customers
+
+## [Craftwork](https://craftwork.com/company) (minor change)
+
+- added: Apply in Charlotte Apply in Raleigh
+- removed: Apply Now
+
+## [Cyble](https://cyble.com/customer-stories/) (minor change)
+
+- added: Download Now >
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% SIREN $0.0144 -28.33% ONDO $0.1511 -18.01% BTW $1.42 -15.60% AKE $0.0₃471 -14.67% KCS $2.43 -9.83% PONS $0.1344 -9.61% NEAR $2.09 -9.20% BEAT $0.0395 -8.74% WLFI $0.0₂600 -8.63% Z
-- removed: REF $0.2486 +353.53% SKYAI $0.0578 -47.50% SIREN $0.0144 -28.33% ONDO $0.1527 -20.39% BTW $1.61 -18.55% AKE $0.0₃471 -14.67% ALGO $0.0974 -11.42% KCS $2.43 -10.80% PONS $0.1396 -9.60% WLFI $0.0₂618 -8
+- added: REF $0.2486 +353.53% SKYAI $0.1198 +77.48% BTW $1.08 -34.54% SIREN $0.0144 -28.33% AKE $0.0₃471 -14.67% HASH $0.0₂571 -10.62% PONS $0.126 -9.94% LIT $2.20 -9.26% STABLE $0.0109 -8.84% ALGO $0.1063 +8.
+- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% ONDO $0.1511 -18.01% BTW $1.42 -15.60% AKE $0.0₃471 -14.67% KCS $2.43 -9.83% PONS $0.1344 -9.61% NEAR $2.09 -9.20% BEAT $0.0395 -8.74% WLFI $0.0₂600 -8.63% Z
 
-## [DNSimple](https://dnsimple.com/jobs) (minor change)
+## [Embedder](https://embedder.com/company) (minor change)
 
-- added: From HashiCorp Terraform to OpenTofu: 3,000+ resources, two migration paths.
-- added: Here's how, and what we learned
-- removed: We made our DNS servers faster with pure Erlang 12% less CPU per query, 14% more queries per second & gains shared upstream with Erlang/OTP
-- removed: Read how
+- added: Embedder is Supporting Infineon to Bring Agentic AI Software Migration and Development to AURIX™ RC1 → Embedder Integrates Perforce QAC to Check AI-Written Embedded Code Against MISRA C:2025 → Embedde
+- removed: Embedder Integrates Perforce QAC to Check AI-Written Embedded Code Against MISRA C:2025 → Embedded Computing Design names Embedder a Best in Show winner in the Dev Tools, Software & OS category at ele
 
 ## [Evrone](https://evrone.com/hiring) (minor change)
 
-- added: +49 176 24514399
-- added: Kemperplatz 1, 10785 Berlin
-- removed: +1 415 425 2526
-- removed: 44 Tehama St, San Francisco, CA 94105
+- added: +1 415 425 2526
+- added: 44 Tehama St, San Francisco, CA 94105
+- removed: +49 176 24514399
+- removed: Kemperplatz 1, 10785 Berlin
 
-## [Hubspot](https://www.hubspot.com/careers/jobs?hubs_signup-url=www.hubspot.com%2Fcareers%2Fremote&hubs_signup-cta=careers-location-hero&page=1) (minor change)
+## [FAL.AI](https://fal.ai/careers) (minor change)
 
-- added: 33 jobs found
-- added: Principal, Corporate Development
-- removed: 31 jobs found
-- removed: Principal Software Engineer- Data Infrastructure (SQL)
-- removed: Principal Machine Learning Engineer
+- added: Trust & Safety Careers Blog Changelog Legal Your Privacy Choices Plugins MCP Learn Contact Support
+- added: Black Forest Labs Google OpenAI xAI Alibaba Kling ByteDance ElevenLabs Meta
+- removed: Trust & Safety Careers Blog Changelog Legal Your Privacy Choices Plugins MCP Learn Get in touch
+- removed: Black Forest Labs Google OpenAI xAI Alibaba Kling ByteDance ElevenLabs
 
-## [Jcode](https://jcode.sh/careers) (minor change)
+## [Female Invest](https://www.femaleinvest.com/) (minor change)
 
-- added: 2026-12-20 · 2d ago
-- added: 2026-12-19 · 3d ago
-- removed: 2026-12-20 · 1d ago
-- removed: 2026-12-19 · 2d ago
+- added: Join the bootcamp
+- removed: Start for free
+
+## [Fire Engine Red](https://www.carnegiehighered.com/about/careers/) (minor change)
+
+- removed: Slate Communications Strategist
+- removed: Learn More : Slate Communications Strategist
+
+## [FIRST](https://firstdelivery.com/careers/) (minor change)
+
+- removed: and measure our ads. They only load if you accept.
+- removed: Only a few slots left
+
+## [Flock Safety](https://www.flocksafety.com/careers) (minor change)
+
+- added: December 22, 2026
+- added: Kansas Court Dismisses Challenge to Wichita License Plate Readers
+- added: Federal Court Dismisses Fourth Amendment Challenge to San Jose License Plate Readers
+- removed: December 17, 2026
+- removed: How Flock Built Leading Safety and Accountability Tools Into the Product
+- removed: December 16, 2026
+- removed: Updating Flock’s LPR and Video Audit Log Retention
+
+## [Folo](https://folo.is/careers.html) (minor change)
+
+- added: 65.5K
+- removed: 65.6K
+
+## [Go1](https://www.go1.com/company/careers) (minor change)
+
+- added: NEW OpenAI x Go1 Partnership - OpenAI Academy Content Now Available in Go1
+
+## [Kortix](https://kortix.com/careers) (minor change)
+
+- added: Open source · SOC 2 Type II verified · SOC 2 Type I · SAML SSO and SCIM · Any model, your keys
+- removed: Open source · SOC 2 Type I · SAML SSO and SCIM · Any model, your keys
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,898 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,885 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,936 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 38,898 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
-## [loopfour](https://loopfour.ai/careers) (minor change)
+## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: Your finance workflows.
-- added: Automated exactly your way.
-- added: Loopfour turns the processes your team runs every month into governed, auditable automation.
-- removed: Deterministic AI agents
-- removed: for finance workflows
-- removed: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. Build it yourself, or ha
+- added: The world’s information
+- removed: Find any information
+
+## [Lively, Inc.](https://livelyme.com/careers) (minor change)
+
+- added: Meet the Lively Marketplace: Discover more ways to make every healthcare dollar count.
+- added: Explore Now
+
+## [MarsBased](https://marsbased.com/jobs) (minor change)
+
+- added: 100% Remote €45-55K
+- removed: 100% Remote
+
+## [Medusa](https://medusajs.com/careers) (minor change)
+
+- added: Announcing Agent Environments: Build and test features with AI agents
+- removed: Announcing Medusa Security: Instant protection of your Medusa store
+
+## [Muse Group](https://www.mu.se/vacancies) (minor change)
+
+- added: Operational Accountant
 
 ## [Odoo](https://www.odoo.com/jobs) (minor change)
 
-- added: All Countries 191
-- added: Indonesia 15
-- added: 191
-- removed: All Countries 192
-- removed: Indonesia 16
-- removed: 192
-
-## [Ollie Order](https://ollieorder.com/) (minor change)
-
-- added: Most reviewed craft beverage management software and ERP as of December 22, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 21, 2026
+- added: All Countries 189
+- added: Belgium 46
+- added: Germany 9
+- added: 189
+- removed: All Countries 191
+- removed: Belgium 47
+- removed: Germany 10
+- removed: 191
 
 ## [Preseen](https://preseen.com/) (minor change)
 
-- added: 1st of 1,153
-- removed: 1st of 1,151
+- added: 1st of 1,154
+- removed: 1st of 1,153
 
-## [Rethoric](https://www.rethoric.com/careers) (minor change)
+## [Saleor](https://saleor.io/) (minor change)
 
-- added: Consulting Teams Platform Free tools Blog Sign in
-- removed: Consulting Platform Free tools Blog Sign in
+- added: 960,612
+- added: 967,078
+- removed: 501,839
+- removed: 1,033,922
 
-## [SafeDep](https://safedep.io/) (minor change)
+## [Stack Exchange](https://stackoverflow.co/company/careers) (minor change)
 
-- added: Confirmed: 2026-12-21 Type: PyPI Indicator: alkosw4r@1.0.0 Campaign:
-- added: Confirmed: 2026-12-21 Type: npm Indicator: baileys-2026@1.2.0 Campaign:
-- removed: Confirmed: 2026-12-19 Type: PyPI Indicator: lighter-points-mcp@1.0.0 Campaign: MIOU malicious MCP/Beretta campaign
-- removed: Confirmed: 2026-12-21 Type: npm Indicator: @silonxx/velo-dep-test@1.0.0 Campaign:
-
-## [Smmile Digital](https://www.smmile.com/contact-us-digital-marketing-agency-singapore/) (minor change)
-
-- added: Scam alert:
-- added: Fraudsters impersonate SMMILE with phishing emails, phone calls, and fake job offers. We never charge for hiring and never ask for passwords or payments by email.
-- added: Verify a message or report a scam.
-- removed: Beware of Fake Job Opportunities:
-- removed: Do NOT send them money. Be wary of scams and do not make payments for any hiring opportunities that claim to be from SMMILE.
-- removed: Report a scam or verify a job offer.
-
-## [Superagent](https://careers.superagent.sh/) (minor change)
-
-- added: Dec 21, 2026
-- added: Site Guard for AWS and Google Cloud
-- added: Protect web apps on AWS (ALB and CloudFront) and Google Cloud (Cloud Load Balancing) with Site Guard. Deploy inside your own cloud account via Terraform or CloudFormation with no cloud credentials or 
-- removed: Dec 14, 2026
-- removed: Site Guard for Vercel
-- removed: Catch AI hacking agents on your Vercel projects. Connect the Superagent Vercel integration, add Site Guard to your Next.js proxy, and block probing visitors without moving your DNS.
-
-## [Superb AI](https://careers.superb-ai.com/) (minor change)
-
-- removed: 수행 PM (서울, 1년 계약직)
+- added: December 22, 2026
+- added: Coding agents are giving everyone decision fatigue
+- added: With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?
+- removed: December 7, 2026
+- removed: AI won't replace project managers, but it is reshaping how work gets done
+- removed: Your friendly neighborhood TPM is evolving from a Gantt chart warrior to an AI-augmented systems architect.
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 40 subscribed today
-- removed: 36 subscribed today
+- added: 50 subscribed today
+- removed: 40 subscribed today
+
+## [Unkey](https://www.unkey.com/careers) (minor change)
+
+- removed: Think you’d be a good fit? Tell us what you’d like to work on.
+- removed: Get in touch
+
+## [Vendoo](https://vendoo.co/careers) (minor change)
+
+- added: 💜 Your head start on 2027: 10% OFF all yearly plans through Dec 31.
+- added: ⚡ Ends tonight: 10% OFF all yearly plans.
+- added: Get 10% OFF →
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19759 Stars
-- removed: 19751 Stars
+- added: 19770 Stars
+- removed: 19759 Stars
 
 ## [Vivo](https://vivo.gupy.io/) (minor change)
 
-- added: 80 jobs found for 0 filters applied
-- added: Brasília - DF
-- removed: 84 jobs found for 0 filters applied
-- removed: Job for Full-time employee: Analista Servico Cliente Pleno
-- removed: Belo Horizonte - MG and Hybrid
-
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
-
-- added: 250
-- removed: 206
+- added: 83 jobs found for 0 filters applied
+- removed: 80 jobs found for 0 filters applied
 
 ## Pages failing for 3+ checks
 
@@ -480,13 +530,12 @@ Checked 2026-12-22 08:01 UTC: 1757 pages, 42 changed, 19 look like new postings.
 - icepanel.io: no readable text (JavaScript page?)
 - darsel.tech: no readable text (JavaScript page?)
 - flightfox.com: failed (robots)
-- outtalent.com: no readable text (JavaScript page?)
 - palettelabs.com: failed (HTTP 404)
 - shardeum.org: failed (robots)
 - revoy.com: no readable text (JavaScript page?)
 - aiosmedical.notion.site: no readable text (JavaScript page?)
-- gojob.com: failed (redirects)
-- indeelabs.com: no readable text (JavaScript page?)
+- gojob.com: no readable text (JavaScript page?)
+- indeelabs.com: failed (ssl)
 - jetadmin.io: no readable text (JavaScript page?)
 - tagmango.com: no readable text (JavaScript page?)
 - zootools.co: no readable text (JavaScript page?)
@@ -495,6 +544,7 @@ Checked 2026-12-22 08:01 UTC: 1757 pages, 42 changed, 19 look like new postings.
 - alamisharia.co.id: failed (HTTP 403)
 - aren.com: no readable text (JavaScript page?)
 - bizmark.ai: failed (robots)
+- bulkmro.com: failed (timeout)
 - capgemini.com: no readable text (JavaScript page?)
 - chess.com: failed (HTTP 403)
 - cobbery.com: failed (HTTP 404)
@@ -581,6 +631,7 @@ Checked 2026-12-22 08:01 UTC: 1757 pages, 42 changed, 19 look like new postings.
 - democracy.earth: no readable text (JavaScript page?)
 - dench.com: no readable text (JavaScript page?)
 - deskpass.com: no readable text (JavaScript page?)
+- devspotlight.com: failed (HTTP 404)
 - digipals.app: failed (HTTP 404)
 - dimely.com: no readable text (JavaScript page?)
 - dinesafe.org: no readable text (JavaScript page?)
@@ -736,7 +787,7 @@ Checked 2026-12-22 08:01 UTC: 1757 pages, 42 changed, 19 look like new postings.
 - redbrickai.com: no readable text (JavaScript page?)
 - reducer.co.uk: no readable text (JavaScript page?)
 - usereframe.ai: no readable text (JavaScript page?)
-- rejoyhealth.com: failed (robots)
+- rejoyhealth.com: no readable text (JavaScript page?)
 - relvy.ai: no readable text (JavaScript page?)
 - rgilabs.com: no readable text (JavaScript page?)
 - rio.dev: no readable text (JavaScript page?)
@@ -756,6 +807,7 @@ Checked 2026-12-22 08:01 UTC: 1757 pages, 42 changed, 19 look like new postings.
 - saudara.ai: no readable text (JavaScript page?)
 - schemeflow.com: no readable text (JavaScript page?)
 - bespokesoftwaredevelopment.com: no readable text (JavaScript page?)
+- scrimba.com: no readable text (JavaScript page?)
 - sennu.ai: no readable text (JavaScript page?)
 - senso.ai: no readable text (JavaScript page?)
 - sequinai.com: no readable text (JavaScript page?)
@@ -777,6 +829,7 @@ Checked 2026-12-22 08:01 UTC: 1757 pages, 42 changed, 19 look like new postings.
 - superdesign.dev: no readable text (JavaScript page?)
 - superlog.sh: failed (HTTP 404)
 - sureformhq.com: no readable text (JavaScript page?)
+- surtrdefense.com: failed (HTTP 404)
 - swiggy.com: no readable text (JavaScript page?)
 - synaraops.com: no readable text (JavaScript page?)
 - synnada.ai: no readable text (JavaScript page?)

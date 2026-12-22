@@ -1,77 +1,32 @@
-Log in
-Try for free
-Book a demo
+Log in Try for free Book a demo
 Products
 Data foundation
-Event Tracking
-Trackers for web, apps, servers and the CDN
-Event Studio
-The tracking plan your team owns
-Data Pipeline
-Every event validated and enriched as it arrives
-Identities
-One customer across devices and logins
+Event Tracking Trackers for web, apps, servers and the CDN Event Studio The tracking plan your team owns Data Pipeline Every event validated and enriched as it arrives Identities One customer across devices and logins
 Analytics
-Digital Analytics
-Sessions, users and conversions in your warehouse
-Ecommerce Analytics
-Carts, checkouts and revenue in your warehouse
-Agent Intelligence
-See the AI agents reading your site
+Digital Analytics Sessions, users and conversions in your warehouse Ecommerce Analytics Carts, checkouts and revenue in your warehouse Agent Intelligence See the AI agents reading your site
 Real-time
-Signals
-Live customer context for your apps and agents
-Event Forwarding
-Send events to your tools as they happen
+Signals Live customer context for your apps and agents Event Forwarding Send events to your tools as they happen
 Explore
-Deployment options
-Self-hosted pipeline
-Security and compliance
-Sample data
-Developer Hub
+Deployment options Self-hosted pipeline Security and compliance Sample data Developer Hub
 Solutions
 Use cases
-Real-time personalization
-Context-aware AI agents
-Advanced analytics
-See all use cases
-Compare Snowplow
+Real-time personalization Context-aware AI agents Advanced analytics See all use cases Compare Snowplow
 Industries
-Media and entertainment
-Retail and ecommerce
-Games
-Software
-Financial services
+Media and entertainment Retail and ecommerce Games Software Financial services
 Teams
-Data engineering
-Software engineering
-Product
-Data science
-Marketing
-Integrations
-Customers
+Data engineering Software engineering Product Analytics Data science Marketing
+Integrations Customers
 Resources
 Build
-Documentation
-Solution accelerators
-Snowplow on GitHub
+Developer Hub Documentation Solution accelerators Sample data Snowplow on GitHub
 Learn
-Blog
-Reports and guides
-Webinars and videos
-Learning Center
-Demo videos
-Browse all resources
+Blog Reports and guides Webinars and videos Learning Center Demo videos Browse all resources
 Get help
-Customer support
-Find a partner
-Product releases
+Customer support Find a partner Product releases
 Company
-About us
-Careers
-Newsroom
-Contact us
-Pricing
+About us Careers Newsroom Contact us
+Pricing Log in
+Book a demo Try for free
 ~120 people a small team, so your work gets seen
 Our investors NEA, MMC and Atlantic Bridge
 London & Boston plus remote roles

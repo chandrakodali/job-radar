@@ -67,4 +67,4 @@ X @markokraemer
 LinkedIn linkedin.com/in/markokraemer
 Own your company’s AI. Start today, in our cloud or yours.
 Book a working session Sign up
-Open source · SOC 2 Type I · SAML SSO and SCIM · Any model, your keys
+Open source · SOC 2 Type II verified · SOC 2 Type I · SAML SSO and SCIM · Any model, your keys

@@ -1,7 +1,7 @@
 Products
 Cozmo Intake Cozmo Dispatch Cozmo Sketch Cozmo Estimation
 Businesses
-TPAs and Managed Repair Programs (MRPs) Restoration Networks Plumbing Customers
+TPAs and Managed Repair Programs (MRPs) Restoration Networks Plumbing Customers Pricing Questions
 Company
 About Us Industry Insights Company Updates Partner With Us Product Tutorials Book a demo
 Restoration Networks
@@ -61,3 +61,6 @@ See Cozmo Sketch
 Cozmo Estimation
 Draft line items for your estimator to review.
 See Cozmo Estimation
+Ask Cozmo Answers come from this website.
+Hi. I answer questions about Cozmo from this website: pricing, the systems it works with, who it is for, security and booking a demo.
+Want a person? Book a demo or send a question .

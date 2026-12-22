@@ -40,7 +40,7 @@ Senior Principal AI Systems Architect
 Principal Product Designer
 Customer Solutions Group Department
 Customer Solutions Architect (Austin)
-USA - Austin (dbt)
+USA - Austin
 Customer Solutions Architect (Denver)
 Denver, Colorado, United States, AMER
 Customer Solutions Architect (NYC)
@@ -85,7 +85,7 @@ USA - New York
 Principal Software Engineer
 Remote, Arizona, United States, AMER
 AI Technical Engineer
-Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin (dbt)
+Denver, Colorado, United States, AMER; Oakland, California, United States, AMER; USA - Austin
 Technical Program Manager, Reliability
 Finance Department
 Global Payroll Analyst
@@ -106,6 +106,7 @@ Staff Web Designer ( Hybrid)
 Staff Web Designer (Hybrid)
 Senior Web Growth & Analytics Manager (Hrbrid)
 Senior Technical Paid Media Manager
+Marketing Engineer, Paid Media
 Product Department
 Product Manager, Integrations
 Senior Product Design Manager
@@ -159,7 +160,7 @@ Sales/Business Development Team
 Sales Development Representative, Italian and Spanish Speaker
 IRL - Dublin (dbt)
 Manager, Business Development (Enterprise)
-Denver, Colorado, United States, AMER; USA - Austin (dbt)
+Denver, Colorado, United States, AMER; USA - Austin
 Business Development Rep, Commercial
 Sydney, New South Wales, Australia, APAC
 Sales Development Representative, Spanish Speaker

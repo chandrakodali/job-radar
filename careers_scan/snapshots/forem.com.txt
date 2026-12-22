@@ -13,78 +13,75 @@ Dec 22
 # discuss
 # beginners
 # career
-73 reactions
-17 comments
+83 reactions
+58 comments
 2 min read
-We Understand Our Systems Less Than We Think
-Psychology explains why dev meetings go quiet
-kate astrid
-Dec 21
-# programming
+5 ways to practice a tech talk (or your next standup) before it counts
+James Anderson
 # productivity
-16 reactions
-19 comments
-4 min read
-ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers
-Narasimma Radhakrishnan
-# coding
-# interview
-# java
-5 reactions
-Add Comment
-Where My Direction Came From
-Leopold Lemmermann
-# kubernetes
-# devops
-# learning
-3 Copy-Paste Late Invoice Email Templates (Plus How to Stop Late Payments for Good)
-박선영
-# freelancing
-# writing
-5 min read
-Writing design docs people actually read
-Bhavya Arora
-# documentation
-# engineering
-# python
-40 min read
-Design a URL Shortener: Two Servers Pick the Same Short Code. Which One Wins?
-Edwin Heredia
-# systemdesign
-# architecture
+# webdev
+19 reactions
+3 comments
 3 min read
-Open hackathons this week (Dec 22): biggest prizes, India picks, closing soon
-Shubham
-# hackathon
-Read it out loud: the edit your eyes cannot do
-Deepak
-# communication
-The first two weeks decide the project
-# freelance
-# business
-How to list volunteer work on a resume
-Templuno
-# resume
-# ats
-# jobsearch
-From 85+ Resume Scores to One-Click Applications: Meet JobPilot
-Aaryan sharma
-# automation
-# software
-1 min read
-Three hundred applications, four worth calling: the number your job ad is really producing
-Osama Qotb
-# hiring
-# recruiting
-I Gave an Agent One Mission: Find Me Stages. It Knocked on 1,042 Doors.
-Zohar Urian
+2026: A Different Way to Measure Progress
+Yonka Ivanova
+# community
+# learning
+# personalgrowth
+2 reactions
+Add Comment
+5 min read
+How to Practice System Design Interviews
+Jonathan Tsen
+# systemdesign
+# interview
+# architecture
+6 min read
+48% of software jobs in Europe are hybrid. In the US, it's 24%.
+MobiusEngine Jobs
+# programming
+# datascience
+5 React Native questions on React internals and performance I ask senior candidates, with follow-ups (2026, part 3)
+Rinav Rishan
+# reactnative
+# javascript
+7 min read
+2026: the crm, a framework, and a first real customer
+Chandraprakash Darji
 # ai
-# agents
-1 reaction
-The four things every fake job offer in India has in common
-Dinesh Kalia
-# india
-# security
+# startup
+2 comments
+Building Successful Products using excellent PM practices.
+Salem Evbogbai
+# productmanagement
+# leadership
+How to find new grad software engineer jobs in 2027: free sources compared, with counts
+Xingji Yan
+# jobsearch
+# github
+8 min read
+90 Days as a new Product Management Hire.
+Furniture, not Jenga: design so one vendor can't take down your stack
+Jason Spight
+# softwareengineering
+# codenewbie
+1 min read
+What 16 years of running one SaaS taught me
+Carey
+for FreshStore
+# saas
+4 min read
+Your first paycheck is a system, not a spending budget
+Nick Rio
+# money
+# personalfinance
+AI Engineer jobs in 2026: salary, skills and hiring
+Zorky
+# jobs
+# data
+10 min read
+8 Questions I Ask Before Writing Any Freelance Project Quote (Free 5-File Starter Pack)
+Ziad Taha
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -94,23 +91,23 @@ CyberArk certification changed on 10 November 2026: what Defender and Sentry can
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 The 2026 Software Engineer Job Market in 6 Numbers
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 A Simple Guide to Passing the Claude Certified Developer Exam
-What an Anthropic hiring manager stopped asking candidates to do
 Frontend in the Age of AI
+What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
 How to Navigate Software Engineering in 2027
 Company career page scraper: every open job from any company, by name or domain
-The mental toll of working in tech
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

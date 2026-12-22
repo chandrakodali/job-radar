@@ -262,20 +262,21 @@ Simply sign up for your free API key with 1000 free credits. Install our SDK, sp
 Can I integrate this with my recruitment database or ATS?
 Absolutely. Our API returns clean, structured JSON that can be easily integrated with any recruitment database, applicant tracking system, or business intelligence tool. The consistent data format makes integration straightforward for both technical and non-technical teams.
 Related Articles
+41 min read
+Google Custom Search JSON API Alternative: Migration Guide
+The Google Custom Search JSON API shuts down on January 1, 2027. Keep most of your code with a tested, Custom Search-compatible adapter for ScrapingBee.
+Satyam Tripathi
+22 December 2026
+21 min read
+How Amazon Ergo vs Claude Opus Perform on Scraping Tasks
+We ran Amazon Ergo and Claude Opus 5.5 on six scraping tasks. See success, cost per task, tool use, and planted-instruction results.
+Ismail Ajagbe
+21 December 2026
 37 min read
 Implementing Licensed Data Feeds With TollBit and Python
 Learn how to implement licensed data feeds with TollBit and Python, compare licenses, control acquisition costs, and integrate web scraping.
 Ilya Krukowski
 18 December 2026
-17 min read
-Moli Headless Browser: Scraping With a Rust Browser for AI Agents
-The Moli headless browser is an open-source Rust browser for AI agents. Scrape with its CLI and Playwright, and handle the pages that block it.
-Kevin Meneses
-14 December 2026
-ScrapingBee vs Firecrawl (2026): Features Compared
-ScrapingBee vs Firecrawl compared on data extraction, proxies, geotargeting, dedicated APIs, crawling, and test results on 17 popular targets.
-Satyam Tripathi
-10 December 2026
 Explore Web Scraping Blog
 All Available Scrapers
 Browse our complete collection of web scraping APIs
