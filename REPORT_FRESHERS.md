@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**336 jobs**, newest first. Updated Tue Dec 22, 12:30 PM CST from 17,065 company job boards and other sources.
+**334 jobs**, newest first. Updated Tue Dec 22, 12:53 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 367 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,829 matching jobs that job sites and feeds listed this week, 901 (49%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (27)](#tuesday-dec-22-27) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (35)](#tuesday-dec-15-35)
+Jump to: [Tue 22 (27)](#tuesday-dec-22-27) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (33)](#tuesday-dec-15-33)
 
 ## Tuesday, Dec 22 (27)
 
@@ -346,7 +344,7 @@ Jump to: [Tue 22 (27)](#tuesday-dec-22-27) · [Mon 21 (58)](#monday-dec-21-58) �
 | 3:29 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fl…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831647) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Service Desk I Analyst](https://jobs.dayforcehcm.com/en-US/coctx/CANDIDATEPORTAL/jobs/4124) | Coctx | Carrollton, TX, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 15 (35)
+## Tuesday, Dec 15 (33)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -383,8 +381,6 @@ Jump to: [Tue 22 (27)](#tuesday-dec-22-27) · [Mon 21 (58)](#monday-dec-21-58) �
 | 1:43 PM | [Generative AI Associate German Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554544009) | Innodata | Remote - United States (remote) | 72 | entry-level title |
 | 1:27 PM | [Generative AI Associate Chinese Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554539009) | Innodata | Remote - United States (remote) | 72 | entry-level title |
 | 1:11 PM | [Lab Support Technician](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76219) | Hdox Fa Us6 Oraclecloud Com | Westfield, IN, United States | 75 | entry level (from the text); repost |
-| 12:39 PM | [Business Intelligence Analyst](https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017461086-business-intelligence-analyst) | HenryFordHealth1 | Detroit, MI, United States (hybrid) | 90 | 0-2 yrs exp; entry level (from the text) |
-| 12:39 PM | [Implementation Analyst/Associate](https://jobs.ashbyhq.com/takt/09384e4a-73ee-4772-9d5c-af59972630fe) | Takt | Reston (onsite) | 90 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1574)
 
