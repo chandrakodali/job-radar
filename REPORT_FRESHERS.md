@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**335 jobs**, newest first. Updated Tue Dec 22, 5:00 PM CST from 17,065 company job boards and other sources.
+**329 jobs**, newest first. Updated Tue Dec 22, 5:24 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 398 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,856 matching jobs that job sites and feeds listed this week, 909 (48%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (44)](#tuesday-dec-22-44) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (19)](#tuesday-dec-15-19)
+Jump to: [Tue 22 (44)](#tuesday-dec-22-44) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (80)](#thursday-dec-17-80) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (13)](#tuesday-dec-15-13)
 
 ## Tuesday, Dec 22 (44)
 
@@ -361,7 +359,7 @@ Jump to: [Tue 22 (44)](#tuesday-dec-22-44) · [Mon 21 (57)](#monday-dec-21-57) �
 | 3:29 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fl…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831647) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Service Desk I Analyst](https://jobs.dayforcehcm.com/en-US/coctx/CANDIDATEPORTAL/jobs/4124) | Coctx | Carrollton, TX, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 15 (19)
+## Tuesday, Dec 15 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -378,12 +376,6 @@ Jump to: [Tue 22 (44)](#tuesday-dec-22-44) · [Mon 21 (57)](#monday-dec-21-57) �
 | 6:00 PM | [Test Administrator (Lexington, MA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26415) | Hccz Fa Em3 Oraclecloud Com | Lexington, MA, United States (onsite) | 80 | 1+ yrs exp |
 | 5:43 PM | [Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202085484088_4&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | US | 85 | 0-2 yrs exp; entry level (from the text) |
 | 5:32 PM | [Junior 3D Graphics Software Engineer - KS](https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a) | Shield | Overland Park, KS, US (onsite) | 68 | entry-level title |
-| 5:19 PM | [(2027) Engine Software Engineer, Early Career](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | Roblox | San Mateo, CA, United States | 75 | entry-level title |
-| 5:19 PM | [(2027) Frontend Software Engineer, Early Career](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | Roblox | San Mateo, CA, United States | 75 | entry-level title |
-| 5:18 PM | [(2027) Security Software Engineer, Early Career](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | Roblox | San Mateo, CA, United States | 75 | entry-level title |
-| 5:18 PM | [(2027) Machine Learning Engineer, Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Roblox | San Mateo, CA, United States | 75 | entry-level title |
-| 5:07 PM | [Microsoft Dynamics 365 Business Central Associate Consultant](https://job-boards.greenhouse.io/quisitivejobs/jobs/8489736) | Quisitivejobs | Remote (remote) | 72 | entry-level title; 1+ yrs exp; location unclear; no future H-1B spons… |
-| 5:04 PM | [GIS Specialist](https://ebtw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4223) | Ebtw Fa Us2 Oraclecloud Com | Carson City, NV, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1512)
 
