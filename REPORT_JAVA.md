@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**64 jobs**, newest first. Updated Tue Dec 22, 9:02 AM CST from 17,065 company job boards and other sources.
+**63 jobs**, newest first. Updated Tue Dec 22, 9:25 AM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-78 repeat listings (same company and title in another place or on another source) are merged into one row.
+71 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,346 matching jobs that job sites and feeds listed this week, 1,660 (49%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (14)](#tuesday-dec-15-14)
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (13)](#tuesday-dec-15-13)
 
 ## Tuesday, Dec 22 (3)
 
@@ -79,13 +77,13 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (12)](#monday-dec-21-12) · 
 | date only | [Full Stack Developer](https://careers.capgemini.com/job/New-York%2C-NY-Full-Stack-Developer-NY-10001/1466605633/) | Capgemini | New York, NY, United States | 45 | 3+ yrs exp; requires Java |
 | date only | [Software Engineer I](https://jobs.mcdonalds.com/job/Chicago-Software-Engineer-I-IL-60607/1459354800/) | McDonald's | Chicago, IL, United States | 60 | entry-level title; requires Java |
 | 10:30 AM | [Software Engineer II, Risk Engineering](https://job-boards.greenhouse.io/flex/jobs/4765102005) | Flex | Remote - Global (remote) | 37 | 4+ yrs exp; requires Java |
-| 9:45 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354147) | Oracle | Austin, TX, United States +1 more | 40 | 4+ yrs exp; senior title; requires Java |
+| 9:45 AM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354147) | Oracle | Austin, TX, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 9:26 AM | [Software Engineer](https://johndeere.eightfold.ai/careers/job/137484554624) | John Deere | Moline, IL, US (onsite) | 55 | requires Java; repost |
 | 9:01 AM (seen) | [HPC Senior Software Engineer Java Spring Boot Big Data](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881928-HPC--Senior-Software-Engineer--Java-Spring-Boot-Big-Data/) | Erias |  | 35 | senior title, years not stated; location unclear |
 | 8:56 AM | [Senior Software Engineer - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012970) | American Express | Phoenix, AZ, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 | 3:01 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143989) | IBM | New York, United States (hybrid) | 50 |  |
 
-## Tuesday, Dec 15 (14)
+## Tuesday, Dec 15 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -102,7 +100,6 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (12)](#monday-dec-21-12) · 
 | date only | [Java Software Engineer (Junior Level)](https://apply.workable.com/j-mack/j/998B336AFB/) | J Mack | United States (remote) | 82 | entry-level title; 1+ yrs exp |
 | date only | [Java Camunda BPM Developer](https://careers.capgemini.com/job/New-York%2C-NY-Java-Camunda-BPM-Developer-NY-10001/1466515533/) | Capgemini | New York, NY, United States | 65 |  |
 | 9:44 AM | [Java Software Engineer (Junior Level)](https://jobs.workable.com/view/jDz8LS5JmwJBXYnZXdhDyg/remote-java-software-engineer-(junior-level)-in-united-states-at-j-mack-technologies) | J-Mack Technologies | Remote, US (remote) | 72 | entry-level title |
-| 9:22 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215375) | DTCC | Dallas, TX, United States | 70 | entry-level title; 2+ yrs exp; senior title; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (75)
 
