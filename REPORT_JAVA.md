@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**64 jobs**, newest first. Updated Mon Dec 21, 7:26 PM CST from 17,110 company job boards and other sources.
+**64 jobs**, newest first. Updated Mon Dec 21, 8:02 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 80 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,191 matching jobs that job sites and feeds listed this week, 1,613 (50%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (18)](#tuesday-dec-15-18)
 
@@ -97,12 +99,13 @@ Jump to: [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (18)](#friday-dec-18-18) ·
 | 7:10 AM | [Software Engineer, Full-stack (React / TypeScript + Java)](https://jobs.lever.co/jobgether/8c2b543b-d6ed-4e39-9497-9296343f81f8) | Jobgether | US (remote) | 57 | 3+ yrs exp |
 | 12:05 AM | [Software Engineer - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4498) | City of Oklahoma City | Oklahoma  City, OK, United States | 45 | 3+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (76)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (77)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Expert Mulesoft Programmer Analyst - Propel](https://careers.pge.com/job/Oakland-Expert-Mulesoft-Programmer-Analyst-Propel-CA-94612/1460567100/) | PG&E | Oakland, CA, United States | 30 | rules: 7+ yrs exp; requires Java; asks for 7+ years of experience |
 | 2:00 PM | [Sr. Software Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000168304061-sr-software-engineer) | NBCUniversal | New York, NEW YORK, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 12:34 PM (seen) | [Enterprise Software Engineer Java Microservices Agentic AI](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16883432-Enterprise--Software-Engineer---Java-Microservices-Agentic-AI/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
 | date only | [Senior Java Developer](https://appliedmaterials.eightfold.ai/careers/job/790318896949) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
