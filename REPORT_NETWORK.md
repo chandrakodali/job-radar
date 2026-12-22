@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**43 jobs**, newest first. Updated Tue Dec 22, 1:27 PM CST from 17,110 company job boards and other sources.
+**43 jobs**, newest first. Updated Tue Dec 22, 2:03 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,073 matching jobs that job sites and feeds listed this week, 554 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (5)](#tuesday-dec-15-5)
 
@@ -81,12 +83,13 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [F
 | 3:19 PM | [Server Administrator / IT Infrastructure Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017467494-server-administrator-it-infrastructure-engineer) | SBTGlobalInc | Savannah, GA, United States | 45 | 3+ yrs exp; network work in the text |
 | 2:14 PM | [Systems Engineer, Datacenter Networking](https://jobs.ashbyhq.com/Etched/b3df12eb-21b0-4111-8c2b-983747fed89e) | Etched | San Jose (onsite) | 60 | E-Verify; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (87)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 50 | rules: 3+ yrs exp; E-Verify; network work in the text; needs: Secret … |
 | 4:38 PM | [Mid-Level Systems Administrator #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201301701555_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
 | 11:03 AM | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | Remote - United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Palo Alto Engineer](https://corningjobs.corning.com/job/Charlotte-Palo-Alto-Engineer-NC-28216/1460579900/) | Corning | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -167,12 +170,8 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [F
 | 11:00 PM | [Systems Engineer - Mid Level](https://hotjobs-teksynap.icims.com/jobs/11976/systems-engineer---mid-level/job) | UNAVAILABLE | Fort Bragg, NC, United States | 30 | rules: 7+ yrs exp; network work in the text; needs: Security Clearance |
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 50 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
 | 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) +1 more (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 7:53 PM | [System Administrator I - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 40 | rules: entry-level title; 5+ yrs exp; network work in the text; needs… |
-| 7:44 PM | [Network Engineer - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469755) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 45 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 48 | rules: no future H-1B sponsorship; needs: ITAR |
 | 6:09 PM | [Senior Network Engineer - Cloud Infrastructure & Zero Trust](https://jobs.workable.com/view/qZDd3SZezAzQsajB94SbdD/remote-senior-network-engineer---cloud-infrastructure-%26-zero-trust-in-washington-at-rcg) | RCG | Washington, District of Columbia (remot… (remote) | 52 | rules: senior title, years not stated; needs: Public Trust Clearance |
-| 2:00 PM (seen) | [Network Security Engineer II Remote](https://nssfed.catsone.com/careers/1396-General/jobs/16881725-Network-Security-Engineer-II-Remote/) | Nssfed |  | 25 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
-| 12:52 PM | [Infrastructure Engineer III - Network Engineering](https://hcal.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2398) | Subaru | Camden, NJ, United States | 50 | rules: 6+ yrs exp; senior title; E-Verify; asks for 6+ years of exper… |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 30 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
