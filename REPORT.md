@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**186 jobs**, newest first. Updated Tue Dec 22, 12:07 PM CST from 17,065 company job boards and other sources.
+**186 jobs**, newest first. Updated Tue Dec 22, 12:29 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 118 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,457 matching jobs that job sites and feeds listed this week, 835 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (13)](#tuesday-dec-22-13) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (22)](#tuesday-dec-15-22)
 
@@ -236,7 +234,7 @@ Jump to: [Tue 22 (13)](#tuesday-dec-22-13) · [Mon 21 (29)](#monday-dec-21-29) �
 | 1:09 PM | [Sr Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200698628/sr-network-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 | 12:37 PM (seen) | [Software Engineer, Observability](https://ats.rippling.com/expo/jobs/4a8c4434-b48e-4811-aee6-31bf960e5c7f) | Expo | Remote (United States) (remote) | 47 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (324)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (323)
 
 <details><summary>Show</summary>
 
@@ -551,7 +549,6 @@ Jump to: [Tue 22 (13)](#tuesday-dec-22-13) · [Mon 21 (29)](#monday-dec-21-29) �
 | 12:24 PM | [Senior Application Security Engineer](https://jobs.ashbyhq.com/onebrief/ac3c781c-bd1a-4879-adcb-74bfa1e6bd9e) | Onebrief | United States / Remote (remote) | 42 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 12:22 PM | [Cloud Security Engineer (5914)](https://www.smxtech.com/careers/?gh_jid=8235648003) | Smxtech | United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 12:16 PM | [Senior Site Reliability Engineer (Auth0)](https://www.okta.com/company/careers/job-listing/?gh_jid=8486261) | Okta | Bellevue, WA, United States; Chicago, I… | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 11:42 AM | [Endpoint Systems Administrator](https://epyz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21114) | Epyz Fa Us2 Oraclecloud Com | Jacksonville, FL, United States; Pensac… (hybrid) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Reliability Engineer](https://hp.eightfold.ai/careers/job/46048618) | Hp | Corvallis, OR, US (onsite) | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Sr AI Strategist, Frontier Services, Quick Deployment Engineering](https://www.amazon.jobs/en/jobs/10630181/sr-ai-strategist-frontier-services-quick-deployment-engineering) | Amazon Web Services, Inc. | Seattle, Washington, USA | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [DevOps Engineer](https://apply.workable.com/raydar/j/9153861F6D/) | Raydar | New York, New York, United States | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
