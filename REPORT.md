@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**193 jobs**, newest first. Updated Mon Dec 21, 11:00 PM CST from 17,110 company job boards and other sources.
+**193 jobs**, newest first. Updated Mon Dec 21, 11:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 122 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,358 matching jobs that job sites and feeds listed this week, 796 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42)
 
@@ -241,7 +243,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (320)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (319)
 
 <details><summary>Show</summary>
 
@@ -563,7 +565,6 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 10:15 PM | [Cyber Security Engineer (Linux & Cyber Tools Admin)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbbad159-1a5b-4cc6-9043-0682426bd7d2&ccId=19000101_000001&jobId=9201627681517_15&lang=en_US) | Fbbad159 1A5B 4Cc6 9043 06824… | Beltsville, MD | 33 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Cleared Linux System Engineer](https://apply.workable.com/prosync/j/647F36E67D/) | Prosync | Annapolis Junction, Maryland, United St… | 33 | rules: 4+ yrs exp; needs: active Top Secret |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 11:00 PM | [Senior Network Engineer - Digitech - Remote](https://jobs.dayforcehcm.com/en-US/sarnova/CANDIDATEPORTAL/jobs/2085) | Sarnova | US (remote) | 20 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:13 PM | [EHS System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=230bb7fd-ab8c-4843-9476-9297ca3947c7&ccId=19000101_000001&jobId=9207796462474_1&lang=en_US) | 230Bb7Fd Ab8C 4843 9476 9297C… | West Lafayette, IN | 35 | rules: adjacent title, little DevOps/cloud work in the text |
 | 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 15 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
 | 4:18 PM | [Senior Systems Engineer (Linux / Virtualization)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201467148043_34&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 15 | rules: 5+ yrs exp; senior title; needs: U.S. citizenship required |
