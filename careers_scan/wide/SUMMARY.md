@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-21.
+Updated 2026-12-22.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 26069
-- 2: 143323
-- 3: 406563
-- 4: 119829
-- 5: 38930
+- 1: 25982
+- 2: 143352
+- 3: 406601
+- 4: 119841
+- 5: 38938
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
-- ats: 54130
+- ats: 54135
 - blocked: 3828
-- careers_page_unclear: 377927
-- doc: 1572
-- email: 69289
-- external_board: 9570
-- form: 98531
+- careers_page_unclear: 377962
+- doc: 1571
+- email: 69260
+- external_board: 9571
+- form: 98503
 - js_only: 621
-- no_careers_page: 56129
-- no_openings: 28636
-- robots_disallowed: 9768
-- unreachable: 24713
+- no_careers_page: 56135
+- no_openings: 28639
+- robots_disallowed: 9774
+- unreachable: 24715
 
 ## By us
 
 - unknown: 128998
-- non_us: 49458
-- unknown: 381601
-- us: 303655
+- non_us: 49459
+- unknown: 381603
+- us: 303652
 
 ## By via
 
 - unknown: 128998
-- archive: 59085
-- live: 675629
+- archive: 58561
+- live: 676153
 
 ## Tier 1 sites
 
@@ -100,7 +100,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Septic Service in Kansas City (honey-wagonkc.com)
-- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -165,6 +164,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 1Plan (1plan.com)
 - 1st Choice Beauty Supply - Beauty One Stop (1stchoicebeauty.com)
 - 1st4connect (1st4connect.com)
+- 1stopVAT (1stopvat.com)
 - 1Trooper (1trooper.com)
 - 1Win APK (1winapk.com)
 - 1xBet (1xbetcasinoca.com)
