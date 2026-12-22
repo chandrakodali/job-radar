@@ -1,5 +1,5 @@
-We made our DNS servers faster with pure Erlang 12% less CPU per query, 14% more queries per second & gains shared upstream with Erlang/OTP
-Read how
+From HashiCorp Terraform to OpenTofu: 3,000+ resources, two migration paths.
+Here's how, and what we learned
 Work with us
 Fully remote
 We built DNSimple to be 100% remote from day one. Flexible schedules. No offices. Work where you want.

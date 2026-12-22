@@ -1,4 +1,4 @@
-Showing 1–12 of 184 results
+Showing 1–12 of 181 results
 Fruits & Veggies (Delhi NCR)
 Organic Strawberry
 ₹ 200.00
@@ -6,17 +6,23 @@ Add Item
 This product has multiple variants. The options may be chosen on the product page
 200 g
 Organic Strawberry quantity
-Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg
-₹ 160.00
-1 kg
-Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg quantity
 Organic Fuyu Persimmons (4pcs/ kg)
 ₹ 500.00
+1 kg
 Organic Fuyu Persimmons (4pcs/ kg) quantity
 Organic Malta
 Price range: ₹90.00 through ₹175.00
 500 g
 Organic Malta quantity
+Organic Golden Custard Apple (Semi Ripe)
+Price range: ₹180.00 through ₹340.00
+Organic Golden Custard Apple (Semi Ripe) quantity
+Organic Kiwi
+Price range: ₹135.00 through ₹300.00
+12 pcs (600-720 gm)
+4 pcs (200-240 gm)
+8 pcs (400-480 gm)
+Organic Kiwi quantity
 Organic Desi Amla
 ₹ 45.00
 250 g
@@ -41,9 +47,27 @@ Organic Lehsun/Garlic
 ₹ 40.00
 100 g
 Organic Lehsun/Garlic quantity
+Organic Desi Coriander (Dhaniya)
+₹ 25.00
+Organic Desi Coriander (Dhaniya) quantity
+Desi Spinach (Palak) (with little holes & spots)
+Price range: ₹30.00 through ₹55.00
+Desi Spinach (Palak) (with little holes & spots) quantity
+Organic Curry Leaves (Kadi Patta)
+₹ 30.00
+1 Bunch (10 twigs)
+Organic Curry Leaves (Kadi Patta) quantity
+Desi Methi Leaves (with holes & spots)
+Price range: ₹40.00 through ₹70.00
+Desi Methi Leaves (with holes & spots) quantity
+Desi Moringa Fresh Leaves
+Desi Moringa Fresh Leaves quantity
 Organic Kheera (Seedless Cucumber)
 Price range: ₹55.00 through ₹100.00
 Organic Kheera (Seedless Cucumber) quantity
+Desi Radish / Mooli
+Price range: ₹40.00 through ₹75.00
+Desi Radish / Mooli quantity
 Desi Lauki (Bottle Gourd)
 ₹ 50.00
 600 g
@@ -51,11 +75,19 @@ Desi Lauki (Bottle Gourd) quantity
 Organic Cabbage – Green
 ₹ 80.00
 Organic Cabbage - Green quantity
+Organic Cauliflower (Gobhi)
+Price range: ₹50.00 through ₹90.00
+Organic Cauliflower (Gobhi) quantity
 Organic French Beans
 Price range: ₹50.00 through ₹80.00
 Organic French Beans quantity
+Organic Mustard Leaves – Sarson Saag (with little holes & spots)
+Price range: ₹35.00 through ₹60.00
+Organic Mustard Leaves - Sarson Saag (with little holes & spots) quantity
 Organic Kumbhkat Lemon
 Organic Kumbhkat Lemon quantity
+Organic Beetroot
+Organic Beetroot quantity
 Organic Red Bell Pepper
 ₹ 120.00
 Organic Red Bell Pepper quantity
@@ -63,26 +95,60 @@ Organic Yellow Bell Pepper
 Organic Yellow Bell Pepper quantity
 Organic Big Round Brinjal
 Organic Big Round Brinjal quantity
+Organic Bok Choy (with little holes & spots)
+Organic Bok Choy (with little holes & spots) quantity
+Organic Brinjal – Small
+₹ 55.00
+Organic Brinjal - Small quantity
 Organic Broccoli
 Price range: ₹110.00 through ₹200.00
 Organic Broccoli quantity
+Organic Red Carrot
+Price range: ₹50.00 through ₹95.00
+Organic Red Carrot quantity
+Organic Celery
+Price range: ₹90.00 through ₹250.00
+750 g
+Organic Celery quantity
 Organic Green Peas – Matar
 Price range: ₹135.00 through ₹250.00
 Organic Green Peas - Matar quantity
+Organic Green Lettuce
+Price range: ₹60.00 through ₹110.00
+Organic Green Lettuce quantity
 Organic Iceberg Lettuce
 Price range: ₹170.00 through ₹330.00
 Organic Iceberg Lettuce quantity
+Desi Raw Papaya (Green)
+₹ 60.00
+Desi Raw Papaya (Green) quantity
 Organic Pudina / Mint Leaves
-₹ 25.00
 Organic Pudina / Mint Leaves quantity
+Organic Dill leaves
+Organic Dill leaves quantity
+Organic Sem Phali
+Organic Sem Phali quantity
+Organic Chappan Tinda
+Organic Chappan Tinda quantity
+Organic Bathua
+Organic Bathua quantity
+Desi Red Radish
+Price range: ₹55.00 through ₹90.00
+Desi Red Radish quantity
 Organic Raw Banana
-₹ 55.00
 Organic Raw Banana quantity
 Organic Desi Kachchi Haldi
 Organic Desi Kachchi Haldi quantity
+Organic Turnip
+Price range: ₹65.00 through ₹120.00
+Organic Turnip quantity
+Organic Zucchini Green
+Organic Zucchini Green quantity
 Newly Added
+Light Brown Sesame Seeds
+Price range: ₹70.00 through ₹120.00
+Light Brown Sesame Seeds quantity
 Bajra Whole
-Price range: ₹60.00 through ₹110.00
 Bajra Whole quantity
 Chingrihuli Red Rice
 Price range: ₹85.00 through ₹160.00
@@ -93,9 +159,6 @@ Kalabhat Black Rice quantity
 Kalonji
 Price range: ₹60.00 through ₹115.00
 Kalonji quantity
-Out of stock
-Light Brown Sesame Seeds
-Price range: ₹70.00 through ₹120.00
 Slow Chakki Aata
 Stone Ground Khapli Whole Wheat Flour
 Price range: ₹180.00 through ₹850.00
@@ -107,9 +170,6 @@ Stone Ground Lokwan Whole Wheat Flour quantity
 Stone Ground Sonamoti Whole Wheat Flour
 Price range: ₹145.00 through ₹690.00
 Stone Ground Sonamoti Whole Wheat Flour quantity
-Stone Ground Bansi Whole Wheat Flour
-Price range: ₹100.00 through ₹475.00
-Stone Ground Bansi Whole Wheat Flour quantity
 Stone Ground Whole Black Wheat Flour
 Price range: ₹75.00 through ₹135.00
 Stone Ground Whole Black Wheat Flour quantity
@@ -135,13 +195,17 @@ Price range: ₹100.00 through ₹185.00
 Sprouted Ragi Flour | Cold-pressed quantity
 Sprouted Bajra Flour | Cold-pressed
 Sprouted Bajra Flour | Cold-pressed quantity
+Barley Flour
+Price range: ₹60.00 through ₹200.00
+Barley Flour quantity
 Rice Flour
 Price range: ₹60.00 through ₹100.00
 Rice Flour quantity
+Out of stock
+Stone Ground Bansi Whole Wheat Flour
+Price range: ₹100.00 through ₹475.00
 Sprouted Ragi & Bajra Flour Combo | Cold-pressed
 Price range: ₹195.00 through ₹360.00
-Barley Flour
-Price range: ₹60.00 through ₹200.00
 Dals & Pulses
 Everyday Whole Pulses Pack
 Price range: ₹563.00 through ₹1,054.00
@@ -216,9 +280,6 @@ Bilona Desi Rathi Cow Ghee quantity
 Desi Rathi Cow Ghee | Cream Ghee
 Price range: ₹750.00 through ₹6,500.00
 Desi Rathi Cow Ghee | Cream Ghee quantity
-Bilona A2 Cow Ghee | Badri (Himalayan)
-Price range: ₹1,125.00 through ₹2,175.00
-Bilona A2 Cow Ghee | Badri (Himalayan) quantity
 Wood-Pressed Sesame Oil
 Price range: ₹305.00 through ₹2,850.00
 Wood-Pressed Sesame Oil quantity
@@ -231,6 +292,8 @@ Wood-Pressed Yellow Mustard Oil quantity
 Wood-Pressed Black Mustard Oil
 Price range: ₹200.00 through ₹1,825.00
 Wood-Pressed Black Mustard Oil quantity
+Bilona A2 Cow Ghee | Badri (Himalayan)
+Price range: ₹1,125.00 through ₹2,175.00
 Herbs & Seeds
 Moringa Leaves Powder
 Price range: ₹100.00 through ₹340.00
@@ -250,7 +313,6 @@ Flax Seeds
 Price range: ₹30.00 through ₹95.00
 Spices & Sweeteners
 Coriander Whole (Sabut Dhaniya)
-Price range: ₹50.00 through ₹90.00
 Coriander Whole (Sabut Dhaniya) quantity
 Daily Sabji Masala Pack
 Price range: ₹255.00 through ₹466.00
@@ -429,6 +491,3 @@ Price range: ₹1,230.00 through ₹2,328.00
 Uncategorized
 About Us
 Login
-Shop
-Chat
-Cart

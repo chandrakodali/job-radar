@@ -33,10 +33,10 @@ Remote, New York, United States, AMER
 Analytics Department
 Senior Product Analyst
 Oakland, California, United States, AMER
-Sr. Analytics Engineer - R&D
+Senior Analytics Engineer, R&D
 PHL - Remote
 Business Intelligence Department
-Sr. Principal AI Systems Architect
+Senior Principal AI Systems Architect
 Principal Product Designer
 Customer Solutions Group Department
 Customer Solutions Architect (Austin)
@@ -101,9 +101,11 @@ USA - Philadelphia (dbt)
 Marketing Department
 Marketing Strategy Insights Lead
 Lifecycle Marketing Manager
+Senior Performance Marketing Manager
 Staff Web Designer ( Hybrid)
 Staff Web Designer (Hybrid)
 Senior Web Growth & Analytics Manager (Hrbrid)
+Senior Technical Paid Media Manager
 Product Department
 Product Manager, Integrations
 Senior Product Design Manager

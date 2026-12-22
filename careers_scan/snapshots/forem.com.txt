@@ -6,76 +6,85 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
+The worst advice juniors get is "just build something"
+Real projects teach DNS and deployment
+Maame Afua A. P. Fordjour
+Dec 22
+# discuss
+# beginners
+# career
+73 reactions
+17 comments
+2 min read
 We Understand Our Systems Less Than We Think
+Psychology explains why dev meetings go quiet
 kate astrid
 Dec 21
-# discuss
 # programming
 # productivity
-# career
-7 reactions
-15 comments
+16 reactions
+19 comments
 4 min read
-Why AI Matters — A Backend Engineer's View
-Rinshid K P
-# ai
-# backend
-# webdev
-Add Comment
-2 min read
-Shadow AI in a development team: how to keep your client's code out of the chat?
-Piotr Nalepa
-# security
-14 min read
-Recruiter jobs are up 24% while DEI is down 40% and HR is shrinking. Is hiring coming back?
-MobiusEngine Jobs
-# datascience
-How I Built My Own AI-Powered Cheat Sheet for Job Interviews
-Pavel AL
-# llm
-# opensource
-15 min read
-Structured interviews: why the best predictor of job performance is the most boring
-Bhavishya Singla
+ACI Automation Chennai Interview Experience | Java Coding Round Questions for Freshers
+Narasimma Radhakrishnan
+# coding
 # interview
-# hiring
-# jobs
-6 min read
-How to Check If Your Resume Is ATS-Friendly Using Python and pdftotext
-The Solution Hub
-# python
-# beginners
-# tutorial
-7 min read
-Your Resume Got You the Interview. Can You Defend What’s on It?
-Emily Woods
-إزاي تسعّر أول شغلانة لعميل
-Sarah Samy
-# freelance
+# java
+5 reactions
+Add Comment
+Where My Direction Came From
+Leopold Lemmermann
+# kubernetes
+# devops
+# learning
+3 Copy-Paste Late Invoice Email Templates (Plus How to Stop Late Payments for Good)
+박선영
 # freelancing
-1 min read
-Why engineers burn out quietly even when nothing looks wrong on paper
-Kanishka Bedia
-# mentalhealth
-# burnout
-I turned 1,900 real interview reports into a Claude connector
-Adarsh Sharma
-# mcp
-3 min read
-How to write projects on your resume (with before and after examples)
-Utkarsh212
-# resume
+# writing
 5 min read
-Put Your Portfolio Online Tonight: One HTML File, Free Hosting, No Build Tools
-Devraj Raisal
-# portfolio
-4,337 GitHub Contributions in 2026: What Consistent Building Actually Taught Me
-Desmond Aghughu
-# devjournal
-# github
-A realistic 30-day CySA+ study plan (30-60 min a day)
-Half-Open Notes
-# cybersecurity
+Writing design docs people actually read
+Bhavya Arora
+# documentation
+# engineering
+# python
+40 min read
+Design a URL Shortener: Two Servers Pick the Same Short Code. Which One Wins?
+Edwin Heredia
+# systemdesign
+# architecture
+3 min read
+Open hackathons this week (Dec 22): biggest prizes, India picks, closing soon
+Shubham
+# hackathon
+Read it out loud: the edit your eyes cannot do
+Deepak
+# communication
+The first two weeks decide the project
+# freelance
+# business
+How to list volunteer work on a resume
+Templuno
+# resume
+# ats
+# jobsearch
+From 85+ Resume Scores to One-Click Applications: Meet JobPilot
+Aaryan sharma
+# automation
+# software
+1 min read
+Three hundred applications, four worth calling: the number your job ad is really producing
+Osama Qotb
+# hiring
+# recruiting
+I Gave an Agent One Mission: Find Me Stages. It Knocked on 1,042 Doors.
+Zohar Urian
+# ai
+# agents
+1 reaction
+The four things every fake job offer in India has in common
+Dinesh Kalia
+# india
+# security
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -83,12 +92,11 @@ Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Want to make DEV your full-time job? We're hiring a Community Manager!
-The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
-Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
-The Software Engineering Job Market, 2027 to 2031: What the Data Says
 The 2026 Software Engineer Job Market in 6 Numbers
+How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
+Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
+The Software Engineering Job Market, 2027 to 2031: What the Data Says
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
@@ -97,6 +105,7 @@ A Simple Guide to Passing the Claude Certified Developer Exam
 What an Anthropic hiring manager stopped asking candidates to do
 Frontend in the Age of AI
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
 How to Navigate Software Engineering in 2027

@@ -65,15 +65,15 @@ You get ongoing product and model updates backed by security research. Security 
 You do the work of a security company. Track research, update prompts and tests, and give agents past findings and decisions.
 Changelog
 View changelog
+Dec 21, 2026
+Site Guard for AWS and Google Cloud
+Protect web apps on AWS (ALB and CloudFront) and Google Cloud (Cloud Load Balancing) with Site Guard. Deploy inside your own cloud account via Terraform or CloudFormation with no cloud credentials or DNS changes.
 Dec 18, 2026
 Stronger repeat-attacker protection in Site Guard
 Site Guard now revokes browser passes immediately when an attacker hits a decoy again, keeps shared networks unblocked for regular visitors, manages its 5,000-IP block list automatically, and routes live site changes more safely.
 Dec 16, 2026
 Know when a PR finding is fixed
 Superagent now confirms when a later commit fixes a PR security finding, replies in the finding's thread with a machine-readable marker, and sends a pr_finding.fixed webhook, on GitHub and Bitbucket.
-Dec 14, 2026
-Site Guard for Vercel
-Catch AI hacking agents on your Vercel projects. Connect the Superagent Vercel integration, add Site Guard to your Next.js proxy, and block probing visitors without moving your DNS.
 Frequently asked questions
 How do I get started?
 Create an account, connect the software you want to protect, and choose your first security check. For repositories, install the Superagent Security GitHub App and select which repositories to connect. Read the setup guide .
