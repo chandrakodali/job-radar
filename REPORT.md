@@ -1,14 +1,16 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**177 jobs**, newest first. Updated Tue Dec 22, 4:29 PM CST from 17,110 company job boards and other sources.
+**178 jobs**, newest first. Updated Tue Dec 22, 4:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 116 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (21)](#tuesday-dec-22-21) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (7)](#tuesday-dec-15-7)
+Coverage check: of 1,500 matching jobs that job sites and feeds listed this week, 852 (56%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (21)
+Jump to: [Tue 22 (22)](#tuesday-dec-22-22) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (7)](#tuesday-dec-15-7)
+
+## Tuesday, Dec 22 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -26,6 +28,7 @@ Jump to: [Tue 22 (21)](#tuesday-dec-22-21) · [Mon 21 (29)](#monday-dec-21-29) �
 | date only | [CloudOps Engineer - Evinova](https://astrazeneca.eightfold.ai/careers/job/563877691725508) | Astrazeneca | Barcelona, CT, ES (onsite) | 65 | 3+ yrs exp |
 | date only | [Platform Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2026348EXTERNALENGLOBAL) | Cisco | Boston, Massachusetts, United States of… | 70 | 2+ yrs exp |
 | date only | [DevSecOps Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957915) | PayPal | GT (remote) | 67 | 1+ yrs exp; location unclear |
+| date only | [Systems Development Engineer, AWS Generative AI & ML Servers](https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers) | Amazon Data Services, Inc. | Seattle, Washington, USA | 75 | 2+ yrs exp |
 | 10:53 AM | [Infrastructure Engineer, Deskside Support](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965) | Howmet Aerospace | Barberton, OH, United States (onsite) | 80 | 2+ yrs exp |
 | 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | 4+ yrs exp |
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
@@ -225,7 +228,7 @@ Jump to: [Tue 22 (21)](#tuesday-dec-22-21) · [Mon 21 (29)](#monday-dec-21-29) �
 | 5:43 PM | [Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202085484088_4&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | US | 75 | 0-2 yrs exp |
 | 4:37 PM (seen) | [Network Engineer](https://ats.rippling.com/commandlink/jobs/bfecf844-dd8d-4702-b927-ca24d7689098) | Commandlink | Remote (United States) (remote) | 32 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (312)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (313)
 
 <details><summary>Show</summary>
 
@@ -279,6 +282,7 @@ Jump to: [Tue 22 (21)](#tuesday-dec-22-21) · [Mon 21 (29)](#monday-dec-21-29) �
 | 7:26 AM | [Senior Software Engineer, AI Platform and Infrastructure](https://jobs.lever.co/jobgether/ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:34 AM | [Site Reliability Engineer - AWS & Observability](https://jobs.lever.co/jobgether/83ac0fdb-9156-4360-899d-00922546b39e) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 9:55 PM | [IT Systems Administrator](https://ralliant.eightfold.ai/careers/job/1133915017803) | Ralliant | IN (remote) | 22 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 9:28 PM | [DevOps Engineer, AI Systems](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749225) | Command Post Technologies, In… | Orlando, FL, United States | 45 | rules: 5+ yrs exp; needs: Security clearance |
 | 7:49 PM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/d0cb53b6-d8a9-4707-b8a9-6b29c9bdc231) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
