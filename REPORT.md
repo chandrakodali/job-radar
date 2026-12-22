@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**191 jobs**, newest first. Updated Tue Dec 22, 1:59 AM CST from 17,110 company job boards and other sources.
+**191 jobs**, newest first. Updated Tue Dec 22, 2:07 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 122 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,382 matching jobs that job sites and feeds listed this week, 805 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (40)](#tuesday-dec-15-40)
 
@@ -239,7 +241,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 8:50 AM | [Senior Capacity Engineer](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761395005) | The New York Times | New York, NY | 45 | 3+ yrs exp; senior title |
 | 5:32 AM | [Infrastructure Procurement Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448046-infrastructure-procurement-analyst) | Cityofnewyork | Queens, NY, United States | 75 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (319)
 
 <details><summary>Show</summary>
 
@@ -248,6 +250,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | date only | [Power Generation Fossil Reliability Engineer](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Power-Generation-Fossil-Reliability-Engineer-FL-33410/1460566600/) | NextEra Energy | Palm Beach Gardens, FL, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Reliability Engineer, Reliability Lab Operations](https://globalfoundries.eightfold.ai/careers/job/563980770506088) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | date only | [Reliability Engineer, Power Development](https://globalfoundries.eightfold.ai/careers/job/563980770506124) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
+| 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 9:55 PM | [IT Systems Administrator](https://ralliant.eightfold.ai/careers/job/1133915017803) | Ralliant | IN (remote) | 22 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 9:28 PM | [DevOps Engineer, AI Systems](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749225) | Command Post Technologies, In… | Orlando, FL, United States | 45 | rules: 5+ yrs exp; needs: Security clearance |
 | 7:49 PM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/d0cb53b6-d8a9-4707-b8a9-6b29c9bdc231) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
