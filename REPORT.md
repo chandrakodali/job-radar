@@ -1,14 +1,16 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**184 jobs**, newest first. Updated Tue Dec 22, 3:00 PM CST from 17,110 company job boards and other sources.
+**185 jobs**, newest first. Updated Tue Dec 22, 3:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-113 repeat listings (same company and title in another place or on another source) are merged into one row.
+116 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (16)](#tuesday-dec-15-16)
+Coverage check: of 1,483 matching jobs that job sites and feeds listed this week, 846 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (18)
+Jump to: [Tue 22 (19)](#tuesday-dec-22-19) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (16)](#tuesday-dec-15-16)
+
+## Tuesday, Dec 22 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -23,6 +25,7 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | 3+ yrs exp |
 | date only | [CloudOps Engineer - Evinova](https://astrazeneca.eightfold.ai/careers/job/563877691725508) | Astrazeneca | Barcelona, CT, ES (onsite) | 65 | 3+ yrs exp |
 | date only | [Platform Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2026348EXTERNALENGLOBAL) | Cisco | Boston, Massachusetts, United States of… | 70 | 2+ yrs exp |
+| date only | [DevSecOps Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957915) | PayPal | GT (remote) | 67 | 1+ yrs exp; location unclear |
 | 10:53 AM | [Infrastructure Engineer, Deskside Support](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965) | Howmet Aerospace | Barberton, OH, United States (onsite) | 80 | 2+ yrs exp |
 | 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | 4+ yrs exp |
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
@@ -232,7 +235,7 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 3:19 PM | [Server Administrator / IT Infrastructure Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017467494-server-administrator-it-infrastructure-engineer) | SBTGlobalInc | Savannah, GA, United States | 60 | 3+ yrs exp |
 | 3:13 PM | [Software Engineer, Data Infrastructure & Distributed Systems](https://jobs.ashbyhq.com/DatologyAI/7a64144a-c612-4af8-bdf8-cdfff03240cc) | DatologyAI | San Mateo HQ (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (320)
 
 <details><summary>Show</summary>
 
@@ -246,6 +249,8 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 4:54 PM | [Engineering Analyst (System of Systems TDP/Reliability) #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201282582044_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:38 PM | [Mid-Level Systems Administrator #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201301701555_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 3+ yrs exp; needs: Security Clearance |
 | 4:13 PM | [Sr. Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9206022653330_43&lang=en_US) | 13506473 8528 417A B040 40786… | Colorado Springs, CO | 30 | rules: 7+ yrs exp; senior title; needs: TS clearance |
+| 2:38 PM | [IBM Z Storage Administrator](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23900) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 2:36 PM | [IBM Z System Engineer - Network](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23901) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:27 PM | [Cloud Engineer (Software Engineer - Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752100) | Bb5Fb5F2 6241 4F11 99Fe 95346… | USA | 55 | rules: senior title, years not stated; needs: Security Clearance |
 | 2:23 PM | [Network Administrator (Network Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752072) | Bb5Fb5F2 6241 4F11 99Fe 95346… | USA | 30 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 2:18 PM | [Senior DevOps Engineer](https://job-boards.greenhouse.io/hearst/jobs/4466242009) | Hearst | Los Angeles, CA, United States; New Yor… (remote) | 37 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
