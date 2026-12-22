@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**333 jobs**, newest first. Updated Tue Dec 22, 1:30 PM CST from 17,065 company job boards and other sources.
+**332 jobs**, newest first. Updated Tue Dec 22, 1:53 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 366 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,842 matching jobs that job sites and feeds listed this week, 905 (49%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (28)](#tuesday-dec-22-28) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (31)](#tuesday-dec-15-31)
+Jump to: [Tue 22 (28)](#tuesday-dec-22-28) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (30)](#tuesday-dec-15-30)
 
 ## Tuesday, Dec 22 (28)
 
@@ -347,7 +345,7 @@ Jump to: [Tue 22 (28)](#tuesday-dec-22-28) · [Mon 21 (58)](#monday-dec-21-58) �
 | 3:29 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fl…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831647) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Service Desk I Analyst](https://jobs.dayforcehcm.com/en-US/coctx/CANDIDATEPORTAL/jobs/4124) | Coctx | Carrollton, TX, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 15 (31)
+## Tuesday, Dec 15 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -381,7 +379,6 @@ Jump to: [Tue 22 (28)](#tuesday-dec-22-28) · [Mon 21 (58)](#monday-dec-21-58) �
 | 3:02 PM | [Technical Support Associate -(Monday - Friday 9am-6pm)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3fd9ccdd-18fd-4994-b2d1-404785913405&ccId=19000101_000001&jobId=9202091919453_57&lang=en_US) | 3Fd9Ccdd 18Fd 4994 B2D1 40478… | Sulphur Springs, TX | 75 | entry-level title |
 | 2:24 PM | [Service Desk Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fb1353af-9e76-4f22-b9b4-9f41eb6bc4fc&ccId=19000101_000001&jobId=9201814627499_1&lang=en_US) | Fb1353Af 9E76 4F22 B9B4 9F41E… | Cedar Rapids, IA | 85 | 1+ yrs exp; entry level (from the text) |
 | 2:12 PM | [Generative AI Associate Spanish Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4552159009) | Innodata | Remote - United States (remote) | 72 | entry-level title |
-| 1:43 PM | [Generative AI Associate German Speaking - Flexible Hours](https://job-boards.greenhouse.io/innodatainc/jobs/4554544009) | Innodata | Remote - United States (remote) | 72 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1556)
 
