@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**46 jobs**, newest first. Updated Tue Dec 22, 10:24 AM CST from 17,110 company job boards and other sources.
+**46 jobs**, newest first. Updated Tue Dec 22, 10:24 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,056 matching jobs that job sites and feeds listed this week, 544 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (10)](#tuesday-dec-15-10)
 
@@ -84,13 +86,14 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (6)](#monday-dec-21-6) · [F
 | 11:49 AM | [Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200684650/network-engineer-infrastructure-services) | Apple | United States of America | 65 |  |
 | 11:10 AM | [Connectivity Engineer 2](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12907) | Hologic | United States | 55 | 2+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Palo Alto Engineer](https://corningjobs.corning.com/job/Charlotte-Palo-Alto-Engineer-NC-28216/1460579900/) | Corning | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 10:23 AM | [Network Security Engineer](https://jobs.lever.co/jobgether/f26fe4a0-d8d3-4ded-8be3-8ab98f5cec53) | Jobgether | Chicago +2 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:02 AM | [Senior Azure Network Engineer – Palo Alto SME](https://jobs.lever.co/jobgether/903fde9d-dd95-402b-9d96-f69e4f457084) | Jobgether | Chicago +2 more (remote) | 42 | rules: 15+ yrs exp; senior title; needs: Secret clearance |
 | 9:04 AM (seen) | [Systems Administrator II SCA](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16883899-Systems-Administrator-II-SCA/) | Athenatechgrp |  | 25 | rules: location unclear; network work in the text; needs: security cl… |
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
