@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**186 jobs**, newest first. Updated Tue Dec 22, 2:07 PM CST from 17,065 company job boards and other sources.
+**185 jobs**, newest first. Updated Tue Dec 22, 2:29 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 113 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,481 matching jobs that job sites and feeds listed this week, 846 (57%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (18)](#tuesday-dec-15-18)
+Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (17)](#tuesday-dec-15-17)
 
 ## Tuesday, Dec 22 (18)
 
@@ -213,7 +211,7 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 3:07 AM (seen) | [Senior Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/o7jSAfwC) | Nutanix |  | 40 | 3+ yrs exp; senior title; location unclear |
 | 12:26 AM | [Site Reliability Engineer II](https://jobs.lever.co/jobgether/f6a9088f-314c-4606-8004-98388032f2c3) | Jobgether | US (remote) | 67 | 2+ yrs exp |
 
-## Tuesday, Dec 15 (18)
+## Tuesday, Dec 15 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -234,9 +232,8 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 3:19 PM | [Server Administrator / IT Infrastructure Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017467494-server-administrator-it-infrastructure-engineer) | SBTGlobalInc | Savannah, GA, United States | 60 | 3+ yrs exp |
 | 3:13 PM | [Software Engineer, Data Infrastructure & Distributed Systems](https://jobs.ashbyhq.com/DatologyAI/7a64144a-c612-4af8-bdf8-cdfff03240cc) | DatologyAI | San Mateo HQ (hybrid) | 70 |  |
 | 2:35 PM | [Systems Administrator](https://jobs.smartrecruiters.com/CharliesProduce1/3743990017465936-systems-administrator-) | CharliesProduce1 | Seattle, WA, United States | 50 | 3+ yrs exp; E-Verify; repost |
-| 2:23 PM | [Software Development Engineer II, DevX Kubernetes Platform as a Servi…](https://careers.cargurus.com/us/en/job/8331003?gh_jid=8331003) | Cargurus | Boston, Massachusetts, United States | 58 | 2+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (312)
 
 <details><summary>Show</summary>
 
@@ -526,8 +523,6 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
 | 8:23 PM | [Senior Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736231) | Eastern Shawnee Companies LLC | Fort Benning, GA, United States | 30 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) +1 more (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 7:53 PM | [System Administrator I - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736045) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 40 | rules: entry-level title; 5+ yrs exp; needs: TS/SCI clearance |
-| 7:44 PM | [Network Engineer - Cleared](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4469755) | 5Cc86A46 Fa67 4C3D 9618 44323… | Washington, DC, United States | 30 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 33 | rules: no future H-1B sponsorship; needs: ITAR |
 | 7:09 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000167329993-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:27 PM | [Sr. AI DevOps Developer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017472756-sr-ai-devops-developer-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
@@ -543,11 +538,7 @@ Jump to: [Tue 22 (18)](#tuesday-dec-22-18) · [Mon 21 (29)](#monday-dec-21-29) �
 | 2:47 PM | [Kubernetes Engineer - Onsite - Permanent Position](https://jobs.smartrecruiters.com/ArthurGrandTechnologiesInc/744000167303241-kubernetes-engineer-onsite-permanent-position) | Arthur Grand Technologies | New York, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:42 PM | [Cloud Services Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c98d0740-8bcb-4f11-a1be-405e80a1205b&ccId=19000101_000001&jobId=9205267466112_7&lang=en_US) | C98D0740 8Bcb 4F11 A1Be 405E8… | Dallas, TX | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:16 PM | [DevSecOps Engineer, Configuration and Release Management SME (Remote …](https://vetsez.breezy.hr/p/790f2d1ab60401-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity) | VetsEZ | Atlanta, GA (remote) | 52 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
-| 2:07 PM (seen) | [Logistician – IT Infrastructure Modernization](https://jobs.jobvite.com/actionet/job/ocSdBfwC) | ActioNet |  | 15 | rules: 10+ yrs exp; needs: security clearance |
-| 2:07 PM (seen) | [Logistician – IT Infrastructure Modernization](https://jobs.jobvite.com/actionet-review/job/ocSdBfwC) | Actionet Review |  | 15 | rules: 10+ yrs exp; needs: security clearance |
-| 2:01 PM | [Performance Qualification Engineer, PCC Release Engineering](https://jobs.apple.com/en-us/details/200699881/performance-qualification-engineer-pcc-release-engineering) | Apple | United States of America | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 1:59 PM | [Tier III DevOps Engineer](https://jobs.workable.com/view/d1JU6FP24zWhcfbkd4ybMF/tier-iii-devops-engineer-in-hill-air-force-base-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Hill Air Force Base, Utah (onsite) | 60 | rules: senior title, years not stated; needs: security clearance |
-| 12:53 PM | [Network Engineer](https://ford.eightfold.ai/careers/job/563568453346572) | Ford | Allen Park, MI, US (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 18 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevOps Engineer](https://apply.workable.com/raydar/j/9153861F6D/) | Raydar | New York, New York, United States | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; asks for 7+ years of e… |
 | date only | [Cluster Architecture and Deployment Engineer - DSX Delivery](https://nvidia.eightfold.ai/careers/job/893399327333) | Nvidia | Santa Clara, CA, US; Austin, TX, US; TX… (remote) | 15 | rules: 15+ yrs exp; asks for 15+ years of experience |
