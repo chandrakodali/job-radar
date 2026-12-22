@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Tue Dec 22, 04:01 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Tue Dec 22, 04:34 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (13)
 
@@ -22,9 +22,9 @@ Last new match: **Tue Dec 22, 04:01 AM EST**. Score is 0–100 and uses no AI: t
 | 56 | [Sr. Systems Software Verification Engineer](https://jobs.smartrecruiters.com/Intuitive/744000168326049-sr-systems-software-verification-engineer) | Intuitive Surgical | Sunnyvale, CA, United States | Dec 21 | MATLAB, Embedded software, Unit testing, Python | HIL testing | 8+ yrs |
 | 50 | [Triage Shift Lead](https://motional.com/open-positions/?gh_jid=8238992003#/8238992003) | Motional | Las Vegas, Nevada, United States | Dec 21 | Functional safety, ISO 26262, Python, Agile/Scrum/Jira | ROS, Perception/computer vision, Planning/localization | 4+ yrs; stretch: senior-level title; contract; E-Verify |
 
-## Found in the last 60 days, posted earlier (2206)
+## Found in the last 60 days, posted earlier (2207)
 
-Showing the 400 best of 2206; the rest are in the full history file.
+Showing the 400 best of 2207; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Showing the 400 best of 2206; the rest are in the full history file.
 | 87 | [Senior Software Engineer, ADAS Feature Integration](https://lucidmotors.com/careers/search/5216837007?gh_jid=5216837007) | Lucid Motors | Southfield, MI | Aug 26 | Functional safety, ADAS, SIL testing, C, Requirements engineering, C++, ECU software, Emb… | – | 5+ yrs; open 117 days |
 | 87 | [Vehicle Controls Engineer](https://jobs.paccar.com/job/Kirkland-Vehicle-Controls-Engineer-WA-98033/1455765133/) | PACCAR | Kirkland, WA, United States | Nov 08 | Simulink, ISO 26262, ASPICE, MATLAB, IBM DOORS/DNG, Requirements engineering, Agile/Scrum… | – | 1+ yrs; E-Verify |
 | 87 | [ADAS Surround View Camera Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74469) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Nov 20 | Simulink, Stateflow, Model-based design, ISO 26262, ADAS, MIL testing, SIL testing, Funct… | HIL testing, Powertrain/engine/transmission, Perception/com… | 3+ yrs; repost |
-| 86 | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9200931715942_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | Sep 16 | ISO 26262, Functional safety, Embedded software, C, CAN/CAN FD, Automotive software, Cont… | – | 2+ yrs; open 96 days |
+| 86 | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9200931715942_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | Sep 16 | ISO 26262, Functional safety, Embedded software, C, CAN/CAN FD, Automotive software, Cont… | – | 2+ yrs; open 97 days |
 | 86 | [ADAS Surround View Camera Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71436) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 01 | Simulink, Stateflow, Model-based design, ISO 26262, ADAS, MIL testing, SIL testing, Funct… | HIL testing, Powertrain/engine/transmission, Perception/com… | 3+ yrs; open 81 days |
 | 86 | [Functional Safety Engineer](https://jobs.paccar.com/job/Lewisville-Functional-Safety-Engineer-TX-75067/1458173333/) | PACCAR | Lewisville, TX, United States | Nov 16 | ISO 26262, Functional safety, Requirements engineering, IBM DOORS/DNG, ASPICE, Requiremen… | – | 2+ yrs; repost |
 | 86 | [ADAS/AD Algorithm Developer](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Troy-MI---USA/ADAS-AD-Algorithm-Developer_J000706407) | Aptiv | Troy, MI - USA | Nov 17 | Simulink, Stateflow, ASPICE, ADAS, MATLAB, Vehicle dynamics/chassis, Agile/Scrum/Jira | SOTIF (ISO 21448) | 2+ yrs |
