@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**63 jobs**, newest first. Updated Tue Dec 22, 8:26 AM CST from 17,110 company job boards and other sources.
+**64 jobs**, newest first. Updated Tue Dec 22, 9:02 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 78 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (14)](#tuesday-dec-15-14)
+Coverage check: of 3,346 matching jobs that job sites and feeds listed this week, 1,660 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (2)
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (18)](#friday-dec-18-18) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (14)](#tuesday-dec-15-14)
+
+## Tuesday, Dec 22 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Full Stack Java Software Engineer II- AWS/ React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814242) | JP Morgan Chase | Plano, TX, United States | 60 |  |
+| 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
 | 8:06 AM | [Fullstack Software Engineer](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9) | Lilt Corporate | Indianapolis, IN (hybrid) | 65 | 2+ yrs exp; requires Java |
 
 ## Monday, Dec 21 (12)
@@ -101,7 +104,7 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (12)](#monday-dec-21-12) · 
 | 9:44 AM | [Java Software Engineer (Junior Level)](https://jobs.workable.com/view/jDz8LS5JmwJBXYnZXdhDyg/remote-java-software-engineer-(junior-level)-in-united-states-at-j-mack-technologies) | J-Mack Technologies | Remote, US (remote) | 72 | entry-level title |
 | 9:22 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215375) | DTCC | Dallas, TX, United States | 70 | entry-level title; 2+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (76)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (75)
 
 <details><summary>Show</summary>
 
@@ -176,7 +179,6 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (12)](#monday-dec-21-12) · 
 | date only | [Software Engineer (req-333)](https://apply.workable.com/cathexis/j/848844F04C/) | Cathexis | Tysons, Virginia, United States | 45 | rules: 4+ yrs exp; requires Java; needs: SECRET clearance |
 | 10:58 AM | [Hiring - Senior Full Stack Java Developer / Kiro / Agentic AI Expert](https://jobs.workable.com/view/h3PhR7n85mwMZJujE4AK26/hybrid-hiring---senior-full-stack-java-developer-%7C-kiro-%2F-agentic-ai-expert-in-dallas-at-stradit) | StradIT | Dallas, Texas +1 more (hybrid) | 50 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 9:06 AM | [Sr Full Stack Java Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734420) | 333Acf0F A1A9 4185 A438 25640… | USA (remote) | 37 | rules: 8+ yrs exp; senior title; no future H-1B sponsorship; needs: s… |
-| 8:38 AM | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000167232899-senior-full-stack-java-engineer-cx-domain-) | Miratech1 | Atlanta, GA, United States +6 more (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:00 AM | [Sr Software Engineer](https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/3084) | Ibgllc | Greenwich, CT, US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 12:00 AM | [Applications Programmer Level II](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17317) | Kgs | Arlington, VA, US | 25 | rules: 5+ yrs exp; requires Java; needs: security clearance |
 | 12:00 AM | [Applications Programmer Level I](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17315) | Kgs | Arlington, VA, US | 60 | rules: 1+ yrs exp; requires Java; needs: security clearance |
