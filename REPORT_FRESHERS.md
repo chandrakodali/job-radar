@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**354 jobs**, newest first. Updated Mon Dec 21, 9:53 PM CST from 17,110 company job boards and other sources.
+**354 jobs**, newest first. Updated Mon Dec 21, 10:30 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 335 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,777 matching jobs that job sites and feeds listed this week, 885 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (7)](#monday-dec-14-7)
 
@@ -407,7 +409,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | 11:00 PM | [Test Pad Technician I](https://careers-nikkiso.icims.com/jobs/4436/test-pad-technician-i/job) | Nikkiso | North Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 11:00 PM | [IT Support Associate](https://jobs.dayforcehcm.com/en-US/voagny/CANDIDATEPORTAL/jobs/23371) | Voagny | New York, NY, US | 63 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1588)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1589)
 
 <details><summary>Show</summary>
 
@@ -418,7 +420,10 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | date only | [Software Development Engineer, Data Analytics Integration AI and Plat…](https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence) | Amazon Development Center U.S… | New York, New York, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Expert Mulesoft Programmer Analyst - Propel](https://careers.pge.com/job/Oakland-Expert-Mulesoft-Programmer-Analyst-Propel-CA-94612/1460567100/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 10:30 PM (seen) | [Security Engineer, Detection & Response - Global Security Organization](https://lifeattiktok.com/search/7694385468762229045) | TikTok | San Jose, California, United States of … | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 10:27 PM | [IT Support Specialist I](https://jobs.ashbyhq.com/aurora-operations-inc/fcb3a054-12de-4438-af1e-37758310293f) | Aurora Innovation | Pittsburgh, PA (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 9:56 PM | [Business Systems & Optimization Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747404) | Yanmar Compact Equipment Nort… | Acworth, GA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 9:55 PM | [IT Systems Administrator](https://ralliant.eightfold.ai/careers/job/1133915017803) | Tektronix | IN (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 9:32 PM | [Solutions Engineer](https://job-boards.greenhouse.io/cleargov/jobs/4563213009) | Cleargov | United States, Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:28 PM | [DevOps Engineer, AI Systems](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749225) | Command Post Technologies, In… | Orlando, FL, United States | 45 | rules: 5+ yrs exp; needs: Security clearance |
 | 8:27 PM | [CNC Tooling Customer Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a8133204-9791-41af-a5db-03f0ff4961b2&ccId=19000101_000001&jobId=9208111529408_172&lang=en_US) | A8133204 9791 41Af A5Db 03F0F… | Salt Lake City, UT; Richardson, TX; Ply… | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -810,8 +815,5 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | 4:41 PM | [Automated Test Software Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079129770_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
 | 4:38 PM | [Infrastructure Security Engineer](https://careers.upstart.com/jobs?gh_jid=8397860) | Upstart | United States / Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:37 PM | [Application Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079197713_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 75 | rules: 2+ yrs exp; needs: Secret Clearance |
-| 4:32 PM (seen) | [IT Business Systems Analyst - Livestock Procurement](https://jobs.jobvite.com/jbs/job/oGgfBfww) | JBS Foods | Greeley, Colorado | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:21 PM | [Data Engineer](https://jobs.ashbyhq.com/quindar/6710dedf-ddd0-4568-8e02-ca6739a48feb) | Quindar | Denver, CO; Seattle, WA; Washington, DC (hybrid) | 50 | rules: 7+ yrs exp; needs: security clearance |
-| 4:19 PM | [Silicon Front End CAD Verification Engineer](https://ericsson.eightfold.ai/careers/job/563121777481796) | Ericsson | Austin, TX, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
