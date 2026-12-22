@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**63 jobs**, newest first. Updated Tue Dec 22, 10:17 AM CST from 17,110 company job boards and other sources.
+**61 jobs**, newest first. Updated Tue Dec 22, 11:02 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-72 repeat listings (same company and title in another place or on another source) are merged into one row.
+74 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (17)](#friday-dec-18-17) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (12)](#tuesday-dec-15-12)
+Coverage check: of 3,370 matching jobs that job sites and feeds listed this week, 1,669 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (5)
+Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (17)](#friday-dec-18-17) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (9)](#tuesday-dec-15-9)
+
+## Tuesday, Dec 22 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:48 AM | [Senior Java Consultant](https://jobs.lever.co/jobgether/d11c9caf-3cfd-4f5b-a487-4ec14a7d92cb) | Jobgether | Atlanta +2 more (remote) | 52 | senior title, years not stated |
 | date only | [Full Stack Java Software Engineer II- AWS/ React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814242) | JP Morgan Chase | Plano, TX, United States | 60 |  |
 | date only | [Java Developer - Officer](https://citi.eightfold.ai/careers/job/859039769913) | Citi | Jersey City, NJ, US (hybrid) | 65 | 3+ yrs exp |
 | 9:42 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818865) | JP Morgan Chase | New York, NY, United States +1 more | 60 | 3+ yrs exp; senior title |
@@ -84,7 +87,7 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (12)](#monday-dec-21-12) · 
 | 8:56 AM | [Senior Software Engineer - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012970) | American Express | Phoenix, AZ, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 | 3:01 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143989) | IBM | New York, United States (hybrid) | 50 |  |
 
-## Tuesday, Dec 15 (12)
+## Tuesday, Dec 15 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -97,11 +100,8 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (12)](#monday-dec-21-12) · 
 | 2:38 PM | [Software Engineer 2, Atlas Growth Partner Integrations](https://www.mongodb.com/careers/job/?gh_jid=8383896) | MongoDB | New York City | 55 | 1+ yrs exp; requires Java |
 | 12:51 PM | [Software Engineer](https://mercadolibre.eightfold.ai/careers/job/46116761) | Mercadolibre | BR (onsite) | 38 | location unclear; requires Java |
 | 11:17 AM | [Software Engineer](https://trinet.eightfold.ai/careers/job/44419046) | Trinet | Atlanta, GA, US +1 more (onsite) | 65 | 0-2 yrs exp; requires Java |
-| date only | [JAVA - FHIR Developer](https://coventek.bamboohr.com/careers/721) | Coventek | Salt Lake City, Utah, United States | 60 | 3+ yrs exp |
-| date only | [Java Software Engineer (Junior Level)](https://apply.workable.com/j-mack/j/998B336AFB/) | J Mack | United States (remote) | 82 | entry-level title; 1+ yrs exp |
-| date only | [Java Camunda BPM Developer](https://careers.capgemini.com/job/New-York%2C-NY-Java-Camunda-BPM-Developer-NY-10001/1466515533/) | Capgemini | New York, NY, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (74)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (76)
 
 <details><summary>Show</summary>
 
@@ -109,12 +109,14 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (12)](#monday-dec-21-12) · 
 |---|---|---|---|---:|---|
 | date only | [Expert Mulesoft Programmer Analyst - Propel](https://careers.pge.com/job/Oakland-Expert-Mulesoft-Programmer-Analyst-Propel-CA-94612/1460567100/) | PG&E | Oakland, CA, United States | 30 | rules: 7+ yrs exp; requires Java; asks for 7+ years of experience |
 | date only | [Java Backend Developer](https://citi.eightfold.ai/careers/job/859039313278) | Citi | Jacksonville, FL, US (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 10:42 AM | [Asset & Wealth Management-Cloud Engineer - Software Engineer -Associa…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191876) | Goldman Sachs | Dallas, TX, United States | 40 | rules: entry-level title; 5+ yrs exp; requires Java; asks for 5+ year… |
+| 9:59 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000168567956-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
+| 9:13 AM | [Senior Software Engineer, Deploy Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8506755) | DoorDash | New York City, NY | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 2:00 PM | [Sr. Software Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000168304061-sr-software-engineer) | NBCUniversal | New York, NEW YORK, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 12:34 PM (seen) | [Enterprise Software Engineer Java Microservices Agentic AI](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16883432-Enterprise--Software-Engineer---Java-Microservices-Agentic-AI/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
 | date only | [Senior Java Developer](https://appliedmaterials.eightfold.ai/careers/job/790318896949) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Senior Software Engineer, AIOps and Observability](https://nvidia.eightfold.ai/careers/job/893396825392) | Nvidia | Santa Clara, CA, US (onsite) | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | date only | [Mid-Level Software Engineer](https://spacedynamicslaboratory.applytojob.com/apply/Z4fMjBQt1l/MidLevel-Software-Engineer) | Space Dynamics Laboratory | North Logan, UT | 30 | rules: 10+ yrs exp; requires Java; needs: security clearance |
-| 10:24 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000168272859-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 3:05 AM | [Integration Developer - Mid](https://jobs.lever.co/jobgether/8568bbc7-b8e0-4654-af04-58e68b2ffe7d) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: Public Trust clearance |
 | 2:06 PM (seen) | [Fort Worth TX United States IT Software Engineer Fort Worth TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Fort-Worth-TX-United-States-IT-Software-Engineer-Fort-Worth-TX/3466) | Discovermgs Avature Net |  | 15 | rules: 5+ yrs exp; requires Java; needs: MUST BE A US CITIZEN |
 | 2:06 PM (seen) | [Austin TX United States Senior Software Engineer Austin TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Austin-TX-United-States-Senior-Software-Engineer-Austin-TX/3439) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
