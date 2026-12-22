@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**46 jobs**, newest first. Updated Tue Dec 22, 10:47 AM CST from 17,110 company job boards and other sources.
+**46 jobs**, newest first. Updated Tue Dec 22, 11:03 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,056 matching jobs that job sites and feeds listed this week, 544 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (10)](#tuesday-dec-15-10)
 
@@ -84,12 +86,14 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (6)](#monday-dec-21-6) · [F
 | 11:49 AM | [Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200684650/network-engineer-infrastructure-services) | Apple | United States of America | 65 |  |
 | 11:10 AM | [Connectivity Engineer 2](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12907) | Hologic | United States | 55 | 2+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:38 PM | [Mid-Level Systems Administrator #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201301701555_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
+| 11:03 AM | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | Remote - United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Palo Alto Engineer](https://corningjobs.corning.com/job/Charlotte-Palo-Alto-Engineer-NC-28216/1460579900/) | Corning | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:23 AM | [Network Security Engineer](https://jobs.lever.co/jobgether/f26fe4a0-d8d3-4ded-8be3-8ab98f5cec53) | Jobgether | Chicago +2 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:02 AM | [Senior Azure Network Engineer – Palo Alto SME](https://jobs.lever.co/jobgether/903fde9d-dd95-402b-9d96-f69e4f457084) | Jobgether | Chicago +2 more (remote) | 42 | rules: 15+ yrs exp; senior title; needs: Secret clearance |
@@ -177,7 +181,6 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (6)](#monday-dec-21-6) · [F
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer I](https://tapengineering.applytojob.com/apply/TpbIJsrhkK/Network-Engineer-I) | TAP Engineering | Annapolis Junction, MD | 55 | rules: entry-level title; 7+ yrs exp; needs: TS/SCI clearance |
 | date only | [Systems Administrator I](https://tapengineering.applytojob.com/apply/Zqlc7EpMgQ/Systems-Administrator-I) | TAP Engineering | Annapolis Junction, MD | 40 | rules: entry-level title; 8+ yrs exp; network work in the text; needs… |
-| 10:56 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8487851?gh_jid=8487851) | Roblox | Ashburn, Virginia, United States | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 30 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
 | 4:18 PM | [Senior Systems Engineer (Linux / Virtualization)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201467148043_34&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 15 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
