@@ -1,14 +1,16 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**185 jobs**, newest first. Updated Tue Dec 22, 12:00 PM CST from 17,110 company job boards and other sources.
+**186 jobs**, newest first. Updated Tue Dec 22, 12:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 118 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (22)](#tuesday-dec-15-22)
+Coverage check: of 1,457 matching jobs that job sites and feeds listed this week, 835 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (12)
+Jump to: [Tue 22 (13)](#tuesday-dec-22-13) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (22)](#tuesday-dec-15-22)
+
+## Tuesday, Dec 22 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -17,6 +19,7 @@ Jump to: [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (29)](#monday-dec-21-29) �
 | 11:12 AM | [IT Operations Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017588396-it-operations-engineer) | Harvard University | Cambridge, MA, United States (hybrid) | 65 | 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt (verif… |
 | date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | 3+ yrs exp |
 | date only | [CloudOps Engineer - Evinova](https://astrazeneca.eightfold.ai/careers/job/563877691725508) | Astrazeneca | Barcelona, CT, ES (onsite) | 65 | 3+ yrs exp |
+| date only | [Platform Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2026348EXTERNALENGLOBAL) | Cisco | Boston, Massachusetts, United States of… | 70 | 2+ yrs exp |
 | 10:53 AM | [Infrastructure Engineer, Deskside Support](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965) | Howmet Aerospace | Barberton, OH, United States (onsite) | 80 | 2+ yrs exp |
 | 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | 4+ yrs exp |
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
@@ -233,16 +236,18 @@ Jump to: [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (29)](#monday-dec-21-29) �
 | 1:09 PM | [Sr Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200698628/sr-network-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 | 12:37 PM (seen) | [Software Engineer, Observability](https://ats.rippling.com/expo/jobs/4a8c4434-b48e-4811-aee6-31bf960e5c7f) | Expo | Remote (United States) (remote) | 47 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (321)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (324)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:00 PM | [Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749196) | Athenix Cyber & SIGINT Soluti… | Reston, VA, United States | 65 | rules: needs: Active TS/SCI |
 | 4:54 PM | [Engineering Analyst (System of Systems TDP/Reliability) #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201282582044_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:38 PM | [Mid-Level Systems Administrator #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201301701555_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 3+ yrs exp; needs: Security Clearance |
 | 4:13 PM | [Sr. Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9206022653330_43&lang=en_US) | 13506473 8528 417A B040 40786… | Colorado Springs, CO | 30 | rules: 7+ yrs exp; senior title; needs: TS clearance |
 | 12:48 PM | [Platform Reliability Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749975) | Fermi America | Dallas, TX, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | rules: entry-level title; senior title, years not stated; adjacent ti… |
 | 11:38 AM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/0d833c40-e5ec-47f9-88a9-0d6f3de592b2) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 5+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 11:14 AM | [Field / Deployment Engineer](https://jobs.ashbyhq.com/Clera/3977f7dd-bb7c-4f79-843d-5ef35d9a3679) | Clera | San Francisco (onsite) | 35 | rules: 10+ yrs exp; needs: U.S. citizenship required |
 | 11:03 AM | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | Remote - United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
@@ -254,6 +259,7 @@ Jump to: [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (29)](#monday-dec-21-29) �
 | date only | [SiPh Package Reliability Engineer](https://globalfoundries.eightfold.ai/careers/job/563980770987133) | Globalfoundries | Malta, NY, US (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevOps Engineer (Level 2 or 3)](https://ngc.eightfold.ai/careers/job/1340076113150) | Ngc | San Antonio, TX, US (onsite) | 65 | rules: needs: Top Secret clearance |
 | date only | [Senior FC Verification and Simulation Infrastructure Engineer](https://nvidia.eightfold.ai/careers/job/893399517490) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [Cloud Services Software Engineer](https://nvidia.eightfold.ai/careers/job/893398251501) | Nvidia | Santa Clara, CA, US; WA,US; CA,US; Redm… (remote) | 37 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:42 AM | [Asset & Wealth Management-Cloud Engineer - Software Engineer -Associa…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191876) | Goldman Sachs | Dallas, TX, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 10:41 AM | [Platform Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575262-platform-engineering-expert) | SAPITBusinessSysteme | Herndon, VA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
 | 10:39 AM | [DevOps Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575534-devops-engineering-expert) | SAPITBusinessSysteme | Herndon, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
