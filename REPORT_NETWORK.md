@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Tue Dec 22, 1:03 PM CST from 17,065 company job boards and other sources.
+**43 jobs**, newest first. Updated Tue Dec 22, 1:27 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,073 matching jobs that job sites and feeds listed this week, 554 (51%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (6)](#tuesday-dec-15-6)
+Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (5)](#tuesday-dec-15-5)
 
 ## Tuesday, Dec 22 (2)
 
@@ -73,7 +71,7 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [F
 | 9:59 AM | [Network Tech - Onsite](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173802) | Community Health Systems | Powell, TN, United States; Knoxville, T… | 60 | 2+ yrs exp; network work in the text |
 | 8:46 AM | [Jr. Network Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004) | Two Six Technologies | Tysons, Virginia | 75 | entry-level title |
 
-## Tuesday, Dec 15 (6)
+## Tuesday, Dec 15 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -82,7 +80,6 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (7)](#monday-dec-21-7) · [F
 | 3:57 PM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017469256-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | 3+ yrs exp; repost |
 | 3:19 PM | [Server Administrator / IT Infrastructure Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017467494-server-administrator-it-infrastructure-engineer) | SBTGlobalInc | Savannah, GA, United States | 45 | 3+ yrs exp; network work in the text |
 | 2:14 PM | [Systems Engineer, Datacenter Networking](https://jobs.ashbyhq.com/Etched/b3df12eb-21b0-4111-8c2b-983747fed89e) | Etched | San Jose (onsite) | 60 | E-Verify; network work in the text |
-| 1:09 PM | [Sr Network Engineer, Infrastructure Services](https://jobs.apple.com/en-us/details/200698628/sr-network-engineer-infrastructure-services) | Apple | United States of America | 55 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
