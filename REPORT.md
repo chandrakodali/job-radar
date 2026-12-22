@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**193 jobs**, newest first. Updated Tue Dec 22, 12:07 AM CST from 17,065 company job boards and other sources.
+**193 jobs**, newest first. Updated Tue Dec 22, 12:29 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 122 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,361 matching jobs that job sites and feeds listed this week, 797 (58%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (42)](#tuesday-dec-15-42)
 
@@ -243,7 +241,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 1:29 AM | [Senior Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486996) | Reddit | Remote - United States (remote) | 52 | senior title, years not stated |
 | 1:29 AM | [Machine Learning Platform Engineer](https://job-boards.greenhouse.io/reddit/jobs/8486997) | Reddit | Remote - United States (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (319)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
 
 <details><summary>Show</summary>
 
@@ -557,7 +555,6 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 6:39 AM | [Network Engineer](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000167206869-network-engineer-) | City of Philadelphia | Philadelphia, PA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 4:57 AM | [FinOps Associate](https://jobs.ashbyhq.com/pragmatike/40bb6d3e-3638-41ba-802d-bb4b9d864b1c) | Pragmatike | San Francisco (remote) | 57 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
-| 12:05 AM | [Azure Cloud Engineer](https://jobs.lever.co/jobgether/03e74f6d-4d83-4a53-81e2-2f2902f63ab0) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
 | 11:00 PM | [Senior Asset & Configuration Management Analyst (REMOTE)](https://jobs.dayforcehcm.com/en-US/thg/allcareers/jobs/49556) | Thg | Worcester, MA, US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Systems Administrator](https://everwatch-everwatchsolutions.icims.com/jobs/4263/cloud-systems-administrator/job) | Everwatch | Annapolis Junction, MD, United States | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
