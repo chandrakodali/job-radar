@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**59 jobs**, newest first. Updated Tue Dec 22, 4:55 PM CST from 17,110 company job boards and other sources.
+**59 jobs**, newest first. Updated Tue Dec 22, 5:31 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 102 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 3,442 matching jobs that job sites and feeds listed this week, 1,690 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (5)](#tuesday-dec-15-5)
 
@@ -103,6 +105,7 @@ Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) �
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:38 PM | [Senior Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693824) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 8+ yrs exp; senior title; requires Java; needs: U.S. Citizensh… |
 | 4:34 PM | [Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693818) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 9+ yrs exp; requires Java; needs: U.S. Citizenship is required |
 | 2:01 PM (seen) | [Enterprise Software Engineer Java REGEX Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16884285-Enterprise--Software-Engineer--Java-REGEX-Python/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
 | 12:58 PM | [Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Remote, US (Anywhere in the World) (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
@@ -174,7 +177,6 @@ Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) �
 | 1:06 AM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_73&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 8+ yrs exp; senior title; needs: TS/SCI clearance |
 | 12:13 AM | [Senior Software Engineer - Cryptography](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_41&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; needs: TS/SCI cleara… |
 | 7:58 PM | [Full Stack Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736708006?gh_jid=4736708006) | Accenture | Chantilly, VA; Herndon, VA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
-| 5:14 PM | [Senior Software Engineer, Matchmaking](https://careers.roblox.com/jobs/8443488?gh_jid=8443488) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 10:58 AM | [Hiring - Senior Full Stack Java Developer / Kiro / Agentic AI Expert](https://jobs.workable.com/view/ghudSV1cCBszLyvmu8jAkv/hybrid-hiring---senior-full-stack-java-developer-%7C-kiro-%2F-agentic-ai-expert-in-jersey-city-at-stradit) | StradIT | Jersey City, New Jersey (hybrid) | 43 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 2:09 PM | [Senior Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118) | Robinhood | Menlo Park, CA | 23 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 8:49 PM | [Back End Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201271371616_54&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 30 | rules: 4+ yrs exp; requires Java; needs: U.S. Citizenship is required |
