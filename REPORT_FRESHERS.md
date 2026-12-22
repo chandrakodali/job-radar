@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**354 jobs**, newest first. Updated Mon Dec 21, 10:30 PM CST from 17,065 company job boards and other sources.
+**354 jobs**, newest first. Updated Mon Dec 21, 10:53 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-335 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,777 matching jobs that job sites and feeds listed this week, 885 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+333 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (7)](#monday-dec-14-7)
 
@@ -47,7 +45,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | 1:09 PM | [Building Products Test Technician](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16130) | Intertek | West Palm Beach, FL, United States | 75 | entry level (from the text) |
 | 1:02 PM | [Legal and Compliance Support Associate](https://johndeere.eightfold.ai/careers/job/137485169918) | John Deere | Newmarket, ON, CA (onsite) | 80 | entry-level title |
 | 12:50 PM | [Software Engineer - December 2026 Graduates](https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f) | Meow | New York City (onsite) | 75 | entry-level title; no future H-1B sponsorship; repost |
-| 12:35 PM | [Test Center Administrator - Westlake, OH](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27026) | Pearson | Westlake, OH, United States +9 more (onsite) | 80 | 1+ yrs exp |
+| 12:35 PM | [Test Center Administrator - Westlake, OH](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27026) | Pearson | Westlake, OH, United States +8 more (onsite) | 80 | 1+ yrs exp |
 | 12:32 PM (seen) | [Entry level Hardware Developer - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=149759) | IBM | Austin, United States (hybrid) | 65 | entry-level title; repost |
 | 12:32 PM (seen) | [Entry Level Hardware Developer 2027 -Poughkeepsie, NY](https://careers.ibm.com/careers/JobDetail?jobId=138602) | IBM | Poughkeepsie, United States (hybrid) | 65 | entry-level title |
 | 11:31 AM (seen) | [Jr. Software Engineer](https://app.dover.com/apply/ixopay/7226faa9-d1c6-40c1-962f-dcced66b1f6a) | Ixopay | United States (remote) | 67 | entry-level title; 1+ yrs exp |
