@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**52 jobs**, newest first. Updated Mon Dec 21, 7:33 PM CST from 17,065 company job boards and other sources.
+**51 jobs**, newest first. Updated Mon Dec 21, 7:56 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 959 matching jobs that job sites and feeds listed this week, 484 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (3)](#monday-dec-14-3)
+Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (14)](#tuesday-dec-15-14) · [Mon 14 (2)](#monday-dec-14-2)
 
 ## Monday, Dec 21 (6)
 
@@ -84,13 +82,12 @@ Jump to: [Mon 21 (6)](#monday-dec-21-6) · [Fri 18 (9)](#friday-dec-18-9) · [Th
 | 5:35 AM | [Network Administrator](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017448206-network-administrator) | Cityofnewyork | New York City, NY, United States | 65 |  |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 85 | entry-level title; 2+ yrs exp |
 
-## Monday, Dec 14 (3)
+## Monday, Dec 14 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Network Technician](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17300) | Kgs | Durham, NC, US | 65 |  |
 | 11:00 PM | [LAN/WAN Engineer](https://careers-pgworks.icims.com/jobs/2259/lan-wan-engineer/job) | Philadelphia Gas Works | Philadelphia, PA, United States | 60 | 3+ yrs exp |
-| 7:48 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732525) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
