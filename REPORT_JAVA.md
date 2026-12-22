@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**61 jobs**, newest first. Updated Tue Dec 22, 11:02 AM CST from 17,065 company job boards and other sources.
+**60 jobs**, newest first. Updated Tue Dec 22, 11:25 AM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-74 repeat listings (same company and title in another place or on another source) are merged into one row.
+73 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 3,370 matching jobs that job sites and feeds listed this week, 1,669 (49%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (17)](#friday-dec-18-17) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (9)](#tuesday-dec-15-9)
+Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (12)](#monday-dec-21-12) · [Fri 18 (17)](#friday-dec-18-17) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (12)](#wednesday-dec-16-12) · [Tue 15 (8)](#tuesday-dec-15-8)
 
 ## Tuesday, Dec 22 (6)
 
@@ -87,7 +85,7 @@ Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (12)](#monday-dec-21-12) · 
 | 8:56 AM | [Senior Software Engineer - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012970) | American Express | Phoenix, AZ, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 | 3:01 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143989) | IBM | New York, United States (hybrid) | 50 |  |
 
-## Tuesday, Dec 15 (9)
+## Tuesday, Dec 15 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -99,7 +97,6 @@ Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (12)](#monday-dec-21-12) · 
 | 3:23 PM | [Backend Engineer](https://job-boards.greenhouse.io/cssmerge/jobs/8987543002) | Atoms | Mountain View, CA | 50 | requires Java |
 | 2:38 PM | [Software Engineer 2, Atlas Growth Partner Integrations](https://www.mongodb.com/careers/job/?gh_jid=8383896) | MongoDB | New York City | 55 | 1+ yrs exp; requires Java |
 | 12:51 PM | [Software Engineer](https://mercadolibre.eightfold.ai/careers/job/46116761) | Mercadolibre | BR (onsite) | 38 | location unclear; requires Java |
-| 11:17 AM | [Software Engineer](https://trinet.eightfold.ai/careers/job/44419046) | Trinet | Atlanta, GA, US +1 more (onsite) | 65 | 0-2 yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (76)
 
