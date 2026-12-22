@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**348 jobs**, newest first. Updated Tue Dec 22, 2:24 AM CST from 17,110 company job boards and other sources.
+**348 jobs**, newest first. Updated Tue Dec 22, 3:02 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 332 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,790 matching jobs that job sites and feeds listed this week, 889 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (60)](#monday-dec-21-60) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (67)](#tuesday-dec-15-67)
 
@@ -408,6 +410,8 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (60)](#monday-dec-21-60) · 
 | date only | [Expert Mulesoft Programmer Analyst - Propel](https://careers.pge.com/job/Oakland-Expert-Mulesoft-Programmer-Analyst-Propel-CA-94612/1460567100/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Business Developer, Business Strategy](https://www.amazon.jobs/en/jobs/10634976/business-developer-business-strategy) | Amazon.com Services LLC | Nashville, Tennessee, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:22 AM | [Data Security Engineer #5072](https://jobs.lever.co/grailbio/dd7d6a80-9814-430e-a7ae-c05d26b19b41) | GRAIL | Sunnyvale, CA (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:52 PM | [Data Scientist, Identity](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) | OpenAI | San Francisco | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:30 PM (seen) | [Security Engineer, Detection & Response - Global Security Organization](https://lifeattiktok.com/search/7694385468762229045) | TikTok | San Jose, California, United States of … | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:27 PM | [IT Support Specialist I](https://jobs.ashbyhq.com/aurora-operations-inc/fcb3a054-12de-4438-af1e-37758310293f) | Aurora Innovation | Pittsburgh, PA (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
@@ -800,7 +804,5 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (60)](#monday-dec-21-60) · 
 | 4:58 PM | [CMM Programmer (Onsite)](https://job-boards.greenhouse.io/axon/jobs/8239265003) | Axon | Mesa, Arizona, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:57 PM | [System Engineer](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7224) | Black Box | LAWRENCE, PA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 4:56 PM | [Database Engineer - Gaming Systems](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=346f5352-8215-418a-95b5-a67f6bba88ac&ccId=19000101_000001&jobId=9201044469058_2&lang=en_US) | 346F5352 8215 418A 95B5 A67F6… | Miami, FL | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:55 PM | [Solutions Engineer, Atlanta](https://jobs.ashbyhq.com/cogent-security/a4d8dc43-0c50-4975-aedb-7f5edca83b5a) | Cogent Security | Remote, US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 4:41 PM | [Automated Test Software Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079129770_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
 
 </details>
