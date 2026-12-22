@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Tue Dec 22, 10:30 AM CST from 17,110 company job boards and other sources.
+**194 jobs**, newest first. Updated Tue Dec 22, 10:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 119 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,451 matching jobs that job sites and feeds listed this week, 833 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (8)](#tuesday-dec-22-8) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (36)](#tuesday-dec-15-36)
 
@@ -242,7 +244,7 @@ Jump to: [Tue 22 (8)](#tuesday-dec-22-8) · [Mon 21 (28)](#monday-dec-21-28) · 
 | date only | [Forward Deployed Engineer, Forward Deployment Engineering](https://www.amazon.jobs/en/jobs/10630346/forward-deployed-engineer-forward-deployment-engineering) | Amazon Web Services, Inc. | Boston, Massachusetts, USA | 45 | 3+ yrs exp |
 | 10:37 AM (seen) | [Azure DevOps Engineer](https://ats.rippling.com/cloud-synapps-inc/jobs/a8c4894d-a9ae-49a8-8304-5713dfe94e06) | Cloud SynApps | Vienna, VA (onsite) | 55 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (316)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (320)
 
 <details><summary>Show</summary>
 
@@ -253,6 +255,10 @@ Jump to: [Tue 22 (8)](#tuesday-dec-22-8) · [Mon 21 (28)](#monday-dec-21-28) · 
 | date only | [Reliability Engineer, Reliability Lab Operations](https://globalfoundries.eightfold.ai/careers/job/563980770506088) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | date only | [Reliability Engineer, Power Development](https://globalfoundries.eightfold.ai/careers/job/563980770506124) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | date only | [IT Systems Engineer](https://apply.workable.com/infotrack-us/j/BE8E14A11C/) | Infotrack Us | New York, New York, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 10:41 AM | [Platform Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575262-platform-engineering-expert) | SAPITBusinessSysteme | Herndon, VA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
+| 10:39 AM | [DevOps Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575534-devops-engineering-expert) | SAPITBusinessSysteme | Herndon, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
+| 10:38 AM | [Application Deployment Engineer](https://jobs.lever.co/jobgether/25d981a5-7ca2-447d-8674-3847b82f3310) | Jobgether | Atlanta +2 more (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 10:36 AM | [Senior DevOps Engineering Specialist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575239-senior-devops-engineering-specialist) | SAPITBusinessSysteme | Herndon, Virginia, United States | 55 | rules: 3+ yrs exp; senior title; no future H-1B sponsorship; needs: T… |
 | 10:02 AM | [Senior Azure Network Engineer – Palo Alto SME](https://jobs.lever.co/jobgether/903fde9d-dd95-402b-9d96-f69e4f457084) | Jobgether | Chicago +2 more (remote) | 42 | rules: 15+ yrs exp; senior title; needs: Secret clearance |
 | 10:02 AM | [System Administrator II (Portland, OR)](https://job-boards.greenhouse.io/its/jobs/8241630003) | Its | Portland, Oregon (onsite) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:37 AM (seen) | [Systems Administrator II SCA](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16883899-Systems-Administrator-II-SCA/) | Athenatechgrp |  | 25 | rules: location unclear; needs: security clearance |
