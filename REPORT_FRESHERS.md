@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**358 jobs**, newest first. Updated Mon Dec 21, 8:30 PM CST from 17,065 company job boards and other sources.
+**357 jobs**, newest first. Updated Mon Dec 21, 8:53 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 336 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,764 matching jobs that job sites and feeds listed this week, 882 (50%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (11)](#monday-dec-14-11)
+Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (10)](#monday-dec-14-10)
 
 ## Tuesday, Dec 22 (1)
 
@@ -397,7 +395,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (11)
+## Monday, Dec 14 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -411,9 +409,8 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | 9:49 PM | [Climate Systems Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ef151114-5523-48ba-af3a-461ac40c9a09&ccId=19000101_000001&jobId=9201039889130_116&lang=en_US) | Ef151114 5523 48Ba Af3A 461Ac… | Macon, GA +1 more | 85 | 1+ yrs exp; entry level (from the text) |
 | 9:37 PM | [Associate GIS Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=42fd26ad-e4b4-4804-a562-05d80fb5eda2&ccId=19000101_000001&jobId=9201343033116_12&lang=en_US) | 42Fd26Ad E4B4 4804 A562 05D80… | Ramsey, MN | 75 | entry-level title |
 | 9:26 PM | [Business Analyst](https://job-boards.greenhouse.io/evydtech/jobs/6292518004) | Evydtech | Jerudong, Brunei | 70 | 1+ yrs exp; location unclear |
-| 8:38 PM | [Copy of Engineering Test Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4732845) | EPC POWER CORP. | Fountain Inn, SC, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1598)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1594)
 
 <details><summary>Show</summary>
 
