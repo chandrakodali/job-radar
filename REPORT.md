@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**179 jobs**, newest first. Updated Tue Dec 22, 5:37 PM CST from 17,065 company job boards and other sources.
+**178 jobs**, newest first. Updated Tue Dec 22, 5:59 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 116 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,504 matching jobs that job sites and feeds listed this week, 852 (56%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (6)](#tuesday-dec-15-6)
+Jump to: [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (5)](#tuesday-dec-15-5)
 
 ## Tuesday, Dec 22 (24)
 
@@ -218,7 +216,7 @@ Jump to: [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) �
 | 3:07 AM (seen) | [Senior Technical Support Engineer (SRE)](https://jobs.jobvite.com/nutanix/job/o7jSAfwC) | Nutanix |  | 40 | 3+ yrs exp; senior title; location unclear |
 | 12:26 AM | [Site Reliability Engineer II](https://jobs.lever.co/jobgether/f6a9088f-314c-4606-8004-98388032f2c3) | Jobgether | US (remote) | 67 | 2+ yrs exp |
 
-## Tuesday, Dec 15 (6)
+## Tuesday, Dec 15 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -227,7 +225,6 @@ Jump to: [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) �
 | 7:44 PM | [Data Platform Engineer](https://job-boards.greenhouse.io/layerhealth/jobs/5512248008) | Layer Health | Boston, Massachusetts, United States, N… | 60 | 3+ yrs exp |
 | 7:42 PM | [Forward Deployed Engineer, Infrastructure](https://jobs.ashbyhq.com/Harmonic/fa042545-7707-46c1-a58d-0a1b6c96e767) | Harmonic | Palo Alto | 75 | 1+ yrs exp |
 | 7:38 PM | [Data Platform Engineer](https://jobs.ashbyhq.com/Harmonic/7a0ce18d-efe8-44b9-aa8b-26c34722d08e) | Harmonic | Palo Alto | 60 | 4+ yrs exp |
-| 5:43 PM | [Cloud Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202085484088_4&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | US | 75 | 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (312)
 
