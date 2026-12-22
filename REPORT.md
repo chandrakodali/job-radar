@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**194 jobs**, newest first. Updated Tue Dec 22, 8:30 AM CST from 17,110 company job boards and other sources.
+**194 jobs**, newest first. Updated Tue Dec 22, 8:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 122 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,429 matching jobs that job sites and feeds listed this week, 823 (57%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (46)](#thursday-dec-17-46) · [Wed 16 (35)](#wednesday-dec-16-35) · [Tue 15 (39)](#tuesday-dec-15-39)
 
@@ -242,7 +244,7 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 9:44 AM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/Solvd/9280a579-5801-40e6-8aa7-0f2f7eea8481) | Solvd | Argentina; Poland; Brazil; Georgia (remote) | 52 | senior title, years not stated |
 | 8:50 AM | [Senior Capacity Engineer](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761395005) | The New York Times | New York, NY | 45 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (318)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (316)
 
 <details><summary>Show</summary>
 
@@ -252,6 +254,7 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (28)](#monday-dec-21-28) · 
 | date only | [Power Generation Fossil Reliability Engineer](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Power-Generation-Fossil-Reliability-Engineer-FL-33410/1460566600/) | NextEra Energy | Palm Beach Gardens, FL, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Reliability Engineer, Reliability Lab Operations](https://globalfoundries.eightfold.ai/careers/job/563980770506088) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | date only | [Reliability Engineer, Power Development](https://globalfoundries.eightfold.ai/careers/job/563980770506124) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
+| 8:37 AM (seen) | [Systems Administrator II SCA](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16883899-Systems-Administrator-II-SCA/) | Athenatechgrp |  | 25 | rules: location unclear; needs: security clearance |
 | 7:26 AM | [Senior Software Engineer, AI Platform and Infrastructure](https://jobs.lever.co/jobgether/ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 4:34 AM | [Site Reliability Engineer - AWS & Observability](https://jobs.lever.co/jobgether/83ac0fdb-9156-4360-899d-00922546b39e) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
@@ -416,6 +419,7 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 10:49 AM | [AI Platform Engineer](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) | Rivet Industries | Los Angeles, CA; Washington, DC; Bellev… (onsite) | 43 | rules: 8+ yrs exp; needs: security clearance |
 | 10:26 AM | [System Administrator 2-IT](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330) | Oracle | Kansas City, MO, United States | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:05 AM | [Systems Administrator](https://ironbow-com.sandbox.hs-sites.com/job-details?gh_jid=5324495007) | Ironbowtechnologies | Macdill AFB, Florida, United States | 50 | rules: needs: Active TS/SCI |
+| 8:23 AM | [Network and Infrastructure Engineer](https://job-boards.greenhouse.io/coreone/jobs/8986666002) | Coreone | Sterling, VA | 48 | rules: 3+ yrs exp; needs: Secret clearance |
 | 7:37 AM (seen) | [Enterprise Cloud Software Engineer AWS Python Java](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881937-Enterprise--Cloud-Software-Engineer--AWS-Python-Java/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
 | 7:37 AM (seen) | [Enterprise Software Engineer Python Kubernetes REST](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16838537-Enterprise--Software-Engineer--Python-Kubernetes-REST/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
 | 7:37 AM (seen) | [Enterprise DevOps Engineer AWS Python Git](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16835583-Enterprise--DevOps-Engineer--AWS-Python-Git/) | Erias |  | 45 | rules: 3+ yrs exp; needs: Security clearance |
@@ -522,7 +526,6 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 2:16 PM | [DevSecOps Engineer, Configuration and Release Management SME (Remote …](https://vetsez.breezy.hr/p/790f2d1ab60401-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity) | VetsEZ | Atlanta, GA (remote) | 52 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
 | 2:07 PM (seen) | [Logistician – IT Infrastructure Modernization](https://jobs.jobvite.com/actionet/job/ocSdBfwC) | ActioNet |  | 15 | rules: 10+ yrs exp; needs: security clearance |
 | 2:07 PM (seen) | [Logistician – IT Infrastructure Modernization](https://jobs.jobvite.com/actionet-review/job/ocSdBfwC) | Actionet Review |  | 15 | rules: 10+ yrs exp; needs: security clearance |
-| 2:02 PM | [CAD Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83dc9318-3388-4a8d-a7f8-86616a806a8b&ccId=19000101_000001&jobId=9201327721987_7&lang=en_US) | 83Dc9318 3388 4A8D A7F8 86616… | Rockville, MD | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 2:01 PM | [Performance Qualification Engineer, PCC Release Engineering](https://jobs.apple.com/en-us/details/200699881/performance-qualification-engineer-pcc-release-engineering) | Apple | United States of America | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 1:59 PM | [Tier III DevOps Engineer](https://jobs.workable.com/view/d1JU6FP24zWhcfbkd4ybMF/tier-iii-devops-engineer-in-hill-air-force-base-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Hill Air Force Base, Utah (onsite) | 60 | rules: senior title, years not stated; needs: security clearance |
 | 1:37 PM (seen) | [Linux Administrator Remote](https://nssfed.catsone.com/careers/1396-General/jobs/16881739-Linux-Administrator-Remote/) | Nssfed |  | 15 | rules: 6+ yrs exp; needs: U.S. citizenship is required |
@@ -539,7 +542,6 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 11:51 AM | [Senior Machine Learning Platform Engineer](https://jobs.lever.co/jobgether/591065a8-da69-42fb-a506-1ecbff97d0f7) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:42 AM | [Endpoint Systems Administrator](https://epyz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21114) | Epyz Fa Us2 Oraclecloud Com | Jacksonville, FL, United States; Pensac… (hybrid) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:01 AM | [Sr. Site Reliability Engineer](https://jobs.ashbyhq.com/meridianlink/f3de6ecb-b3b7-48b6-b061-b4f9255ba0bd) | Meridian Link | US Remote (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| date only | [Sr. Quality & Reliability Engineer, Annapurna Labs](https://www.amazon.jobs/en/jobs/10629325/sr-quality-reliability-engineer-annapurna-labs) | Annapurna Labs (U.S.) Inc. | Austin, Texas, USA | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | date only | [Senior Reliability Engineer](https://jobs.halliburton.com/job/Senior-Reliability-Engineer-TX/1458756100/) | Halliburton | TX, United States | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | date only | [DevSecOps Engineer (AWS, Kubernetes)](https://apply.workable.com/opendatajobs/j/AF674F1323/) | Opendatajobs | Washington, District of Columbia, Unite… | 65 | rules: needs: requires United States citizenship |
 | date only | [Senior DevSecOps Engineer - Security Remediation & Platform Security](https://careers.quality-ai.com/job/Buenos-Aires-Senior-DevSecOps-Engineer-Security-Remediation-&-Platform-Security-C1057AAE/62375844/) | Qualitest |  | 40 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
@@ -554,8 +556,6 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (28)](#monday-dec-21-28) · 
 | 10:56 AM | [Senior Network Engineer, Backbone/ Edge Network](https://careers.roblox.com/jobs/8487851?gh_jid=8487851) | Roblox | Ashburn, Virginia, United States | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 10:28 AM | [Junior Cloud Administrator](https://boards.greenhouse.io/accenturefederalservices/jobs/4735726006?gh_jid=4735726006) | Accenture | Hill AFB, UT | 75 | rules: entry-level title; 2+ yrs exp; no future H-1B sponsorship; nee… |
 | 9:28 AM | [Cloud Systems Administrator 2](https://jobs.gem.com/the-swift-group/am9icG9zdDrBEqQPeZ1YpCXyqyj0z0H5) | The Swift Group | Annapolis Junction, MD; Hanover, MD (onsite) | 45 | rules: 7+ yrs exp; needs: Security Clearance |
-| 8:18 AM | [Windows System Administrator (Remote Opportunity)](https://vetsez.breezy.hr/p/333a816e1f4901-windows-system-administrator-remote-opportunity) | VetsEZ | Atlanta, GA | 45 | rules: no future H-1B sponsorship; needs: Public Trust clearance |
-| 8:00 AM | [Energy and Reliability Engineer](https://eaton.eightfold.ai/careers/job/687240740063) | Eaton | Syracuse, NY, US; Highland, IL, US; TIM… (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:00 AM | [Wireless Network Engineer, Jr](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32855) | Asrcfh | San Antonio, TX, US | 70 | rules: entry-level title; 2+ yrs exp; adjacent title, little DevOps/c… |
 | 11:00 PM | [Senior Asset & Configuration Management Analyst (REMOTE)](https://jobs.dayforcehcm.com/en-US/thg/allcareers/jobs/49556) | Thg | Worcester, MA, US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Cloud Systems Administrator](https://everwatch-everwatchsolutions.icims.com/jobs/4263/cloud-systems-administrator/job) | Everwatch | Annapolis Junction, MD, United States | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
