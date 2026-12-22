@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**354 jobs**, newest first. Updated Mon Dec 21, 10:53 PM CST from 17,110 company job boards and other sources.
+**349 jobs**, newest first. Updated Mon Dec 21, 11:30 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 333 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69) · [Mon 14 (7)](#monday-dec-14-7)
+Coverage check: of 1,777 matching jobs that job sites and feeds listed this week, 885 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (60)](#monday-dec-21-60) · [Sun 20 (12)](#sunday-dec-20-12) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (58)](#friday-dec-18-58) · [Thu 17 (81)](#thursday-dec-17-81) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (69)](#tuesday-dec-15-69)
 
 ## Tuesday, Dec 22 (1)
 
@@ -14,10 +16,11 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 |---|---|---|---|---:|---|
 | date only | [Test Technician (Swing)](https://apply.workable.com/vanguard-ems-inc/j/B0191080C6/) | Vanguard EMS | Beaverton, Oregon, United States | 75 | 1+ yrs exp |
 
-## Monday, Dec 21 (58)
+## Monday, Dec 21 (60)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:08 PM | [Public Health Training/Technical Assistance Associate](https://jobs.lever.co/jobgether/8da679a8-78ac-49c9-bd70-8e25ae987e3a) | Jobgether | Massachusetts (remote) | 72 | entry-level title |
 | 7:27 PM | [Patient Support Associate](https://www.appliedvr.io/careers/5517880008?gh_jid=5517880008) | Appliedvr | Remote (remote) | 82 | entry-level title; 1+ yrs exp |
 | 6:18 PM | [Software Engineer](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) | January | New York City (hybrid) | 90 | 1+ yrs exp; entry level (from the text) |
 | 5:54 PM | [Information Security Eng 1](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379795) | Epej Fa Us2 Oraclecloud Com | Riverton, UT, United States (hybrid) | 80 | entry-level title |
@@ -61,6 +64,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | date only | [System Development Engineer I, Central Infrastructure Analytics Team …](https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat) | Amazon Data Services, Inc. | Seattle, Washington, USA | 85 | entry-level title; 1+ yrs exp |
 | date only | [AI Data Collection Associate](https://truckingpeople.applytojob.com/apply/Cqtp71SmmC/AI-Data-Collection-Associate) | TRUCKING PEOPLE | San Francisco, CA | 70 | entry-level title; no future H-1B sponsorship |
 | date only | [Customer Support Associate](https://bellwether.bamboohr.com/careers/269) | Bellwether | Berkeley, California | 75 | entry-level title |
+| date only | [System Software Engineer - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399494207) | Nvidia | Santa Clara, CA, US (onsite) | 73 | entry-level title |
 | 10:56 AM | [Software Engineer Web Microsoft Jr](https://softtek.eightfold.ai/careers/job/893399358463) | Softtek | MX (onsite) | 75 | entry-level title; location unclear |
 | 10:51 AM | [Engineering - Cloud Solutions - Cloud Migration Engineer - Software E…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191633) | Goldman Sachs | Seattle, WA, United States | 75 | entry-level title |
 | 9:45 AM | [Application Scientist Analytical Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000168263929-application-scientist-analytical-instrumentation) | Anton Paar | Vernon Hills - Illinois, IL, United Sta… | 85 | 1+ yrs exp; entry level (from the text) |
@@ -395,19 +399,7 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | 12:00 AM | [Software Engineer](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3505) | Akamai Technologies | United States (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 12:00 AM | [System Specialist I - BAS](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/9984) | Htseng | Houston, TX, US | 85 | entry-level title; 1+ yrs exp |
 
-## Monday, Dec 14 (7)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Automation Engineer](https://careers-aaalife.icims.com/jobs/2413/automation-engineer/job) | AAA Life Insurance Company | Livonia, MI, United States (remote) | 72 | 1+ yrs exp |
-| 11:00 PM | [Biller/Coder - Admin/Billing](https://careers-primehealthcare.icims.com/jobs/296826/biller-coder---admin-billing/job) | Prime Healthcare | Bloomington, IN, United States | 75 | 1+ yrs exp |
-| 11:00 PM | [IT Technician](https://pillarcareers-beitzelpillar.icims.com/jobs/4255/it-technician/job) | Pillar Innovations | Bowling Green, OH, United States; Toled… | 85 | 1+ yrs exp; entry level (from the text) |
-| 11:00 PM | [Perioperative Support Associate I Full-Time Days](https://careers-baptisthealthal.icims.com/jobs/346618/perioperative-support-associate-i-full-time-days/job) | Baptist Health | ALABASTER, AL, United States | 75 | entry-level title |
-| 11:00 PM | [Cash Application Specialist](https://jobs.dayforcehcm.com/en-US/corpay/candidateportal/jobs/58092) | Corpay | St. Charles, IL, US | 75 | 1+ yrs exp |
-| 11:00 PM | [Test Pad Technician I](https://careers-nikkiso.icims.com/jobs/4436/test-pad-technician-i/job) | Nikkiso | North Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [IT Support Associate](https://jobs.dayforcehcm.com/en-US/voagny/CANDIDATEPORTAL/jobs/23371) | Voagny | New York, NY, US | 63 | entry-level title |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1589)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1591)
 
 <details><summary>Show</summary>
 
@@ -418,6 +410,8 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | date only | [Software Development Engineer, Data Analytics Integration AI and Plat…](https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence) | Amazon Development Center U.S… | New York, New York, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Expert Mulesoft Programmer Analyst - Propel](https://careers.pge.com/job/Oakland-Expert-Mulesoft-Programmer-Analyst-Propel-CA-94612/1460567100/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Business Developer, Business Strategy](https://www.amazon.jobs/en/jobs/10634976/business-developer-business-strategy) | Amazon.com Services LLC | Nashville, Tennessee, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 10:52 PM | [Data Scientist, Identity](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) | OpenAI | San Francisco | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 10:30 PM (seen) | [Security Engineer, Detection & Response - Global Security Organization](https://lifeattiktok.com/search/7694385468762229045) | TikTok | San Jose, California, United States of … | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:27 PM | [IT Support Specialist I](https://jobs.ashbyhq.com/aurora-operations-inc/fcb3a054-12de-4438-af1e-37758310293f) | Aurora Innovation | Pittsburgh, PA (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 9:56 PM | [Business Systems & Optimization Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4747404) | Yanmar Compact Equipment Nort… | Acworth, GA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -811,7 +805,5 @@ Jump to: [Tue 22 (1)](#tuesday-dec-22-1) · [Mon 21 (58)](#monday-dec-21-58) · 
 | 4:56 PM | [Database Engineer - Gaming Systems](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=346f5352-8215-418a-95b5-a67f6bba88ac&ccId=19000101_000001&jobId=9201044469058_2&lang=en_US) | 346F5352 8215 418A 95B5 A67F6… | Miami, FL | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:55 PM | [Solutions Engineer, Atlanta](https://jobs.ashbyhq.com/cogent-security/a4d8dc43-0c50-4975-aedb-7f5edca83b5a) | Cogent Security | Remote, US (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 4:41 PM | [Automated Test Software Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079129770_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
-| 4:38 PM | [Infrastructure Security Engineer](https://careers.upstart.com/jobs?gh_jid=8397860) | Upstart | United States / Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 4:37 PM | [Application Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201079197713_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 75 | rules: 2+ yrs exp; needs: Secret Clearance |
 
 </details>
