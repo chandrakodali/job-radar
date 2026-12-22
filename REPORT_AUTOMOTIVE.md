@@ -1,10 +1,10 @@
 # Auto Radar: latest matches
 
-Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Tue Dec 22, 04:34 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Tue Dec 22, 05:22 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (13)
+## Posted in the last 24 hours (14)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Last new match: **Tue Dec 22, 04:34 AM EST**. Score is 0–100 and uses no AI: t
 | 78 | [Senior Systems Integration Engineer](https://jobs.ashbyhq.com/rivianvw.tech/338ec5c7-04d3-4e10-9b96-5b27e71a71cb) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Dec 22 | SIL testing, CAN/CAN FD, Embedded software, C++, ECU software, Requirements-based testing… | HIL testing, Vector CANoe/CANalyzer, RTOS, Unit test tools … | 1+ yrs (MS path) |
 | 77 | [Software Engineer, Motion Control](https://careers.withwaymo.com/jobs?gh_jid=8504748) | Waymo | Mountain View, CA, USA | Dec 21 | Functional safety, Embedded software, C++, Controls/algorithms, Code reviews, Vehicle dyn… | HIL testing, State estimation (Kalman) | 4+ yrs |
 | 69 | [Firmware Engineer](https://job-boards.greenhouse.io/figureai/jobs/4737891006) | Figure | San Jose, CA | Dec 21 | CAN/CAN FD, C, C++, Jenkins/CI, Python, Software integration/build/release, Agile/Scrum/J… | Device drivers/BSP, Battery/BMS, RTOS, Debugging hardware (… | 5+ yrs |
+| 68 | [Functional Safety Engineer](https://jobs.ashbyhq.com/hive-autonomy/23c07c19-6311-4897-a87f-818514e1788b) | Hive Autonomy | Austin, Texas; London (hybrid) | Dec 22 | Functional safety | – |  |
 | 66 | [Staff Systems Integration Engineer - IVI Software](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75750) | Ford Motor Company | Long Beach, CA, United States (hybrid) | Dec 21 | ECU software, Embedded software, Jenkins/CI, Controls/algorithms, Git | HIL testing, Android Automotive, Test automation scripting | 5+ yrs; stretch: senior-level title; sponsors visas |
 | 66 | [Validation Performance Analyst](https://motional.com/open-positions/?gh_jid=8238937003#/8238937003) | Motional | Las Vegas, Nevada, United States | Dec 21 | Functional safety, Requirements engineering, ISO 26262, Automotive software, V-model, Git… | – | 2+ yrs; contract; E-Verify |
 | 66 | [Staff Test Engineer, Thermal Control Systems](https://boards.greenhouse.io/vast/jobs/4737807006?gh_jid=4737807006) | VAST | Long Beach, California, United States | Dec 21 | Requirements engineering, Controls/algorithms, Requirements-based testing | Test automation scripting | 5+ yrs; stretch: senior-level title |
