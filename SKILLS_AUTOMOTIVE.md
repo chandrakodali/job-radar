@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2103 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2104 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -9,9 +9,9 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | Embedded software | 1113 jobs (53%) | 803 (38%) |
-| C++ | 957 jobs (46%) | 644 (31%) |
-| Python | 830 jobs (39%) | 515 (24%) |
-| Controls/algorithms | 697 jobs (33%) | 331 (16%) |
+| C++ | 957 jobs (45%) | 644 (31%) |
+| Python | 831 jobs (39%) | 516 (25%) |
+| Controls/algorithms | 698 jobs (33%) | 332 (16%) |
 | C | 696 jobs (33%) | 462 (22%) |
 | CAN/CAN FD | 587 jobs (28%) | 311 (15%) |
 | Functional safety | 528 jobs (25%) | 228 (11%) |
@@ -46,7 +46,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | RTOS | 389 jobs (18%) | 243 (12%) |
 | Test automation scripting | 356 jobs (17%) | 143 (7%) |
 | Microcontrollers | 335 jobs (16%) | 178 (8%) |
-| Device drivers/BSP | 326 jobs (16%) | 196 (9%) |
+| Device drivers/BSP | 326 jobs (15%) | 196 (9%) |
 | Vehicle/bench testing | 317 jobs (15%) | 93 (4%) |
 | Multicore/concurrency | 241 jobs (11%) | 121 (6%) |
 | Perception/computer vision | 241 jobs (11%) | 98 (5%) |
