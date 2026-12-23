@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-22.
+Updated 2026-12-23.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 25982
-- 2: 143352
-- 3: 406601
-- 4: 119841
-- 5: 38938
+- 1: 25658
+- 2: 143388
+- 3: 406876
+- 4: 119850
+- 5: 38942
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
-- ats: 54135
+- ats: 54138
 - blocked: 3828
-- careers_page_unclear: 377962
+- careers_page_unclear: 378230
 - doc: 1571
-- email: 69260
+- email: 69138
 - external_board: 9571
-- form: 98503
+- form: 98337
 - js_only: 621
-- no_careers_page: 56135
-- no_openings: 28639
-- robots_disallowed: 9774
-- unreachable: 24715
+- no_careers_page: 56141
+- no_openings: 28646
+- robots_disallowed: 9776
+- unreachable: 24717
 
 ## By us
 
 - unknown: 128998
-- non_us: 49459
-- unknown: 381603
-- us: 303652
+- non_us: 49462
+- unknown: 381710
+- us: 303542
 
 ## By via
 
 - unknown: 128998
-- archive: 58561
-- live: 676153
+- archive: 59156
+- live: 675558
 
 ## Tier 1 sites
 
@@ -110,7 +110,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
 - (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
-- - Call us: 021 120 33 32 (neocruit.com)
 - - Katikies Hotels Greece (katikies.com)
 - - Top Shelf Electric - (topshelfelectric.com)
 - -CUSTOMER VALUE- (rtizen.com)
@@ -120,7 +119,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - ... And We Were Heard (andwewereheard.org)
 - .:: RnD4U ::. Ideas become reality (rnd4u.com)
 - .::. PowerWeb IT (powerwebit.com)
-- .::WELCOME TO TANA SYSTEMS::. (tanasystems.com)
 - .:Concept Team (theconceptteam.com)
 - .Guide (job.guide)
 - .JUWI.com (juwi.com)
@@ -227,6 +225,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
+- 3D Architectural Visualization (yantramstudio.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
@@ -246,3 +245,4 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3N&M INNOVATION (3nminnovation.com)
 - 3P Services: Join Our Global Team (3p-services.com)
 - 3P Technology (3ptechnology.com)
+- 3PL Systems (3plsystems.com)
