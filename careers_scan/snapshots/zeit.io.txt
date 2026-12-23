@@ -1,6 +1,6 @@
 All articles
 Topics
-E-invoicing 22 ZUGFeRD 18 XRechnung 13 Time tracking 17 Accounting 37 Controlling 5 Self-billing 6 Security 5
+E-invoicing 22 ZUGFeRD 18 XRechnung 13 Time tracking 18 Accounting 37 Controlling 5 Self-billing 6 Security 5
 Subscribe to the newsletter
 Once or twice a month: new features, important changes and reading on time tracking and e-invoicing.
 Try ZEIT.IO for free
@@ -9,6 +9,8 @@ Start for free
 Blog - Latest articles on time tracking & e-invoices
 For agencies, consultancies and freelancers: guides and background on time tracking, e-invoicing, self-billing and project controlling – and what is changing in ZEIT.IO right now.
 Subscribe to new articles in your feed reader: RSS feed , Atom feed or JSON Feed .
+Guides
+Product updates
 Start here
 ZUGFeRD 2.6 is here: what changes for your e-invoices
 ZUGFeRD 2.6 (Factur-X 1.10) is backward compatible but brings new code lists and validation rules. Outdated software can reject correct invoices. ZEIT.IO already checks against 2.6 and issues e-invoices that meet the new rules.

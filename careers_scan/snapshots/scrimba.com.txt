@@ -1,3 +1,7 @@
+Annual and quarterly plans
+🎆 End of Year Sale! New Year, New Skills
+Save 35%
+Dismiss
 Become a Better Dev
 We teach you the essential skills to succeed as a dev in the AI age.
 Try it for free
@@ -63,9 +67,9 @@ Algorithms 61 lessons Advanced Duration
 4.7 hrs
 Build a solid foundation in data structures and algorithms, the key to efficient code and technical interviews. Learn Big O, recursion, sorting, searching, stacks, queues, trees, and graphs, with tons of challenges.
 Learn Python
-Python 4 modules Beginner Duration
-6 hrs
-Discover Python, one of the most in-demand programming languages, from the ground up, building four real projects along the way: an expense-splitting app, a word-scramble game, and a karaoke queue manager.
+Python 5 modules Beginner Duration
+7.4 hrs
+Discover Python, one of the most in-demand programming languages, from the ground up by building five real projects, from an expense-splitting app to a space travel calculator.
 Learn SQL
 Fullstack 50 lessons Beginner Duration
 3.5 hrs

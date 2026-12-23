@@ -13,100 +13,97 @@ Dec 22
 # discuss
 # beginners
 # career
-101 reactions
-76 comments
+128 reactions
+90 comments
 2 min read
-What the Hack? Students on What They Really Learn at Hackathons
-MLH Team
-for Major League Hacking (MLH)
-# hackathon
-5 reactions
-1 comment
-1 min read
-Rebuilding Engineering Culture from the Ground Up: Moving Beyond Surface-Level AI
-Debashish Ghosal
+How to Stop Proving the Wrong Bug Theory
+Wason's 1960 puzzle explains confirmation bias
+kate astrid
 Dec 23
-# ai
-# productivity
-10 reactions
-8 min read
-Why staff go back to Excel after you ship the new system
-Muhammadamin
-# webdev
-# ux
-Add Comment
-3 min read
-I manage 120 vehicles by day. At night I built 3 free tools
-Catalin Costache
-# showdev
-# saas
-How to Scrape Just Join IT Jobs with Python (Salary Data)
-John Philip
-# tutorial
-# webscraping
-# python
-How to pay for a Claude certification exam from Pakistan
-Abdullah Moazzam
-# claude
-# certification
-# pakistan
-7 min read
-A clean GitHub README template for backend engineers
-Rasesh Nagendra
-# github
-# backend
-How to list a degree you did not finish on a resume
-Templuno
-# resume
-# ats
-# jobsearch
-4 min read
-Fractional CTO vs a Technical Partner: Who Decides, and Who Ships
-Somnath Khadanga
-# startup
-# leadership
-The Same 100 Auto-Applications: €8.99, $39.99, or $99 Upfront
-Work Cheatkey
-12 min read
-How to scrape Greenhouse, Lever, Ashby and Workday jobs (with salaries), no login needed
-Monta S
-# api
-Prompts are not magic words: write instructions your team can reuse
-Ayesha
-UPI Hit 824 Million Payments a Day — The Tech Behind It, Explained
-Skills 101
 # programming
-# interview
+# productivity
+9 reactions
+8 comments
 6 min read
-I Tried to Land Freelance Work on 3 Major Platforms. Here's What Actually Blocks New Accounts.
+5 ways to practice a tech talk (or your next standup) before it counts
+Comments highlight the pain of starting
+James Anderson
+# webdev
+35 reactions
+22 comments
+3 min read
+Is AI Taking Developer Jobs? I Analyzed 15,572 Tech Roles
+Muhammad Ali (Nerdjfpb)
+# ai
+1 reaction
+2 comments
+11 min read
+Be Honest: How Much of Your Code Did You Actually Write This Week?
+Mourya Vamsi Modugula
+Add Comment
+When the Software Engineers Exit the Team
+Doug Arcuri
+# management
+# leadership
+4 min read
+A 20-minute pre-quote audit for AI-built web apps: 6 checks before naming a fix
+AI App Rescue by Sara
+# debugging
+Half of job posts come down within 29 days. If it's over a year old, it almost never closes
+MobiusEngine Jobs
+# datascience
+My Freelance Account Got Permanently Banned in Five Days. Here's What the Terms Actually Say.
 Kai Zhou
 # freelance
+Are online certificates worth it? Only if you can show what you did with one
+Bhavishya Singla
+# learning
+# jobs
+7 min read
+Show DEV: I built a free job search that hides expired ads and ranks openings by fit
+Jobfinch
+# showdev
+1 min read
+The Contact Info Was Behind a Paywall. I Found It on the Company Website Instead.
+# opensource
+Could You Pass an AI Driver's Test?
+Tre G. III
+I read the application forms of 570 tech jobs. Only 7 require a cover letter.
+Rowlinedata
+# data
+# python
+# hiring
+You say every project in tech is part of the learning journey, so why ignore a beginner’s small project?
+Overcoming the fear of sharing tiny wins
+Sᴛᴀʀ⭐
+for Necoz
+31 reactions
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
+CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 How to Become a Tech Conference Speaker (And Why You Might Regret It)
-CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 The 2026 Software Engineer Job Market in 6 Numbers
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
-The Software Engineering Job Market, 2027 to 2031: What the Data Says
 The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
+The Software Engineering Job Market, 2027 to 2031: What the Data Says
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
-AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-A Simple Guide to Passing the Claude Certified Developer Exam
 Frontend in the Age of AI
-What an Anthropic hiring manager stopped asking candidates to do
-Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
+AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
+What an Anthropic hiring manager stopped asking candidates to do
+Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
+Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
 Why Learn Rust in 2026? A Developer's Guide
 How to Navigate Software Engineering in 2027
-Company career page scraper: every open job from any company, by name or domain
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+30 System Design Questions for Frontend & Fullstack Interviews
+The mental toll of working in tech
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

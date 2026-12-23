@@ -6,15 +6,15 @@ GraphQL Schema and field-level control
 Event Gateway Kafka and async streams
 API & MCP Design Introspect your APIs, then design tools agents understand
 MCP Aggregation Many APIs and servers, one agent-ready toolset
-Data Graph Compose your APIs into one graph
+Universal Data Graph Compose your APIs into one graph
 Streams Event integration
-Catalogue and AI inventory APIs, MCP servers, agents and models, with risk and approval
+Catalog and AI inventory APIs, MCP servers, agents and models, with risk and approval
 Identity and access API auth, delegated agent identity and token exchange
 Security and threat protection Validation, MCP tool filtering, prompt injection
 Policies and traffic Rate limits, per-tool policies, model routing and failover
 Data protection Response masking, two-way tool filters, PII redaction
 Usage and cost limits Quotas, per-agent call limits, token budgets
-Portal and chat APIs, MCP tools and models in one catalogue
+Portal and chat APIs, MCP tools and models in one catalog
 Monetisation Plans, usage and billing
 Plugins and marketplaces Extend the request path, share policy packs
 Audit trail Prompts, tool calls and API traffic in one record
@@ -31,7 +31,7 @@ Banking & Financial Services Travel & Hospitality Telecommunications Government 
 Ecosystem
 OpenAPI OpenTelemetry GraphQL Open Source Kubernetes
 Compare Tyk vs.
-API gateway MCP gateway Kong API MCP Apigee API MCP Gravitee API MCP MuleSoft API MCP WSO2 API MCP
+API Gateway MCP Gateway Kong API MCP Apigee API MCP Gravitee API MCP MuleSoft API MCP WSO2 API MCP
 Tyk Performance Benchmarks
 Customers
 Customer stories

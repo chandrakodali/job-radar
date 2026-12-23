@@ -8,24 +8,38 @@ we encourage you to apply regardless as we've always got things cooking!
 Loading jobs…
 Enter the skill(s) that fit your interests and background
 AI helps our recruiting team assess and prioritize applications. Our team makes the final hiring decisions. How we use AI in recruiting
-IT Security Manager - On-site - Mexico City
-Security IAM
-Senior QA Engineer - On-site - Mexico City
-QA QA Automation Playwright Cypress Selenium
-Senior iOS Engineer - On-site - Mexico City
-Swift objective-C iOS SwiftUI
-Senior Android Engineer - On-site - Mexico City
-Kotlin Android Java Jetpack
-Senior AI Engineer - On-site - Mexico City
-Python PyTorch AI LLM
+Senior Mobile (React Native) Engineer
+Timezone: GMT-5
+React Native Mobile
 Senior Fullstack (Python/Go/React) Engineer - On-site - Mexico City
 Python Golang React TypeScript
 Senior Python Backend Engineer - On-site - Mexico City
 Python Django Fast API Flask
+IT Security Manager - On-site - Mexico City
+Security IAM
 Senior Office Manager - On-site - Mexico City
+Senior QA Engineer - On-site - Mexico City
+QA QA Automation Playwright Cypress Selenium
+Senior AI Engineer - On-site - Mexico City
+Python PyTorch AI LLM
+Physicist with Python Proficiency - AI Trainer
+Physic Python AI Agents Physics
+Mathematician with Python Proficiency - AI Trainer
+Mathematics Python AI Agents
+Electrical Engineer with Python Proficiency - AI Trainer
+Electrical Engineering Python AI Agents
+Civil Engineer with Python Proficiency - AI Trainer
+Civil Engineering Python AI Agents Civil Engineer
+Chemist with Python Proficiency - AI Trainer
+python AI Engineer chemistry
+Biologist with Python Proficiency - AI Trainer
+Biology Python AI Agents
+Senior iOS Engineer - On-site - Mexico City
+Swift objective-C iOS SwiftUI
+Senior Android Engineer - On-site - Mexico City
+Kotlin Android Java Jetpack
 Senior Backend (.Net) Engineer
 Forward Deployed Engineer
-Timezone: GMT-5
 LLM Engineering AI Python Cloud Network
 Senior Roku Engineer
 Roku
@@ -106,8 +120,6 @@ Finance & Accounting Manager (Operations + FP&A)
 AP/AR Forecasting Finance & Accounting Manager (Operations + FP&A)
 Senior AI Architect
 AI Agents Python Docker Kubernetes RAG
-Electrical Engineer with Python Proficiency - AI Trainer
-Electrical Engineering Python AI Agents
 Senior Software Engineer
 Python Fast API TypeScript React Docker PostgreSQL Apache Kafka Redis terminalbench
 Technical Lead / Founding Engineering Lead
@@ -115,18 +127,8 @@ Timezone: GMT-4
 Python TypeScript Go Shopify Principal Architect
 Senior Python Engineer
 Python PostgreSQL Fast API
-Physicist with Python Proficiency - AI Trainer
-Physic Python AI Agents Physics
 Senior Software Engineer - LLM Trainer
 LLM Engineering AI Agents SQL Python Terminal Bench
-Mathematician with Python Proficiency - AI Trainer
-Mathematics Python AI Agents
-Civil Engineer with Python Proficiency - AI Trainer
-Civil Engineering Python AI Agents Civil Engineer
-Chemist with Python Proficiency - AI Trainer
-python AI Engineer chemistry
-Biologist with Python Proficiency - AI Trainer
-Biology Python AI Agents
 Senior DevOps Engineer
 DevOps CI/CD Cloud Network Docker Kubernetes Infrastructure AWS Azure GCP
 Node.js TypeScript Python GCP LLM

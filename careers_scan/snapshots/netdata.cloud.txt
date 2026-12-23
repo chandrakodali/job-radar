@@ -396,6 +396,8 @@ Evidence-based answers
 Engineering Insights & Product Updates
 Deep dives into monitoring, infrastructure, and what's new in Netdata.
 Dec 2026
+JVM Monitoring on Linux Without a Java …
+Netdata now monitors the Java applications on …
 How Netdata's AI Finds the Root Cause in …
 TL;DR
 Netdata does root cause analysis …
@@ -404,8 +406,6 @@ Netdata Dashboard Features: What Is …
 Netdata was born open source, and its core …
 Distributed Tracing In Netdata: …
 Back in 2020, when we laid out where Netdata …
-Who Built This Dashboard, and Are They …
-You have lived it, no? When production is …
 Explore all articles
 Never Fight Fires Alone
 Docs, community, and expert help—pick your path to resolution.
@@ -655,15 +655,15 @@ Respectful Culture
 No toxic talent. No office politics. Engineering-led decisions. Assume positive intent. Adults treating adults with respect.
 Meaningful Impact
 Code used by millions. Enterprise customers worldwide. Solve real infrastructure problems. See your work matter immediately.
+December 23, 2026
+JVM Monitoring on Linux Without a Java Agent
+Netdata now charts heap, garbage collection, threads and restarts for HotSpot JVMs on Linux, with no JMX, Java agent, profiler or restart.
 December 14, 2026
 How Netdata's AI Finds the Root Cause in Millions of Metrics
 Netdata's ML finds incident windows without alerts and gives AI the few hundred metrics that matter. Tested on 50 production incidents: 99.78% accurate.
 October 13, 2026
 Netdata Dashboard Features: What Is Free, Open Source and Paid
 The Netdata Agent is open source and the dashboard is free to use with it. What each plan includes, per product, and why teams choose a paid plan.
-October 5, 2026
-Distributed Tracing In Netdata: OpenTelemetry Traces
-Netdata now ingests OpenTelemetry traces over OTLP on the same Agent that collects your metrics and logs. Spans are stored and indexed on your own infrastructure and explored in the new Traces tab in Netdata Cloud.
 Frequently Asked Questions
 Is Netdata really remote-first?
 Yes. We’re a distributed team across multiple timezones. Remote isn’t a pandemic policy - it’s our architectural DNA. We communicate asynchronously, work autonomously, and respect timezones. No mandatory office hours, no ‘return to office’ risk.

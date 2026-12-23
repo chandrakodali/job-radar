@@ -113,7 +113,6 @@ Senior Product Design Manager
 Senior Product Manager, Orchestration
 Senior Product Manager, Adapters
 Staff Product Manager, Databases
-Staff Technical Writer
 Senior Product Designer
 Staff Product Operations Manager
 Senior Product Operations Manager
@@ -161,8 +160,6 @@ Sales Development Representative, Italian and Spanish Speaker
 IRL - Dublin (dbt)
 Manager, Business Development (Enterprise)
 Denver, Colorado, United States, AMER; USA - Austin
-Business Development Rep, Commercial
-Sydney, New South Wales, Australia, APAC
 Sales Development Representative, Spanish Speaker
 Manager, Business Development (Commercial)
 Strategy & Operations Department

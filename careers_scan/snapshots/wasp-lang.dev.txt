@@ -2,11 +2,11 @@ Wasp 1.0 is coming: follow our progress along →
 Move fast and understand things.
 Wasp is a batteries-included web framework with a Spec - describe your full-stack web app in TypeScript , instead of assembling it piece by piece. Auth, RPC, APIs, jobs, email, WebSockets, and more. React & Node.js. Deploy anywhere.
 Get Started Documentation
-1 import { app , page , query , route } from "@wasp.sh/spec" ;
+1 import { app , page , query , route } from "@wasp/spec" ;
 2 import { MainPage } from "./src/MainPage" with { type : "ref" } ;
 3 import { getTasks } from "./src/tasks" with { type : "ref" } ;
 5 export default app ( {
-6 wasp : { version : "^0.24.0" } ,
+6 wasp : { version : "^0.27.0" } ,
 7 title : "ToDo App" ,
 8 auth : { // Full-stack auth out-of-the-box.
 9 userEntity : "User" ,
@@ -35,7 +35,7 @@ Get Started Documentation
 13 ) ;
 14 }
 1 import { type GetTasks } from "wasp/server/operations" ;
-2 import { HttpError } from "wasp/server" ;
+2 import { HttpError } from "wasp/errors" ;
 3 import { Task } from "wasp/entities" ;
 5 export const getTasks : GetTasks < void , Task [ ] > = async (
 6 _args ,
@@ -95,14 +95,14 @@ create · build · deploy
 ... see all in the docs
 Define your app via a specialized full-stack logic layer in TypeScript, using high-level terms like app , route , page , ... . Think framework config, but taken to a whole new level.
 main.wasp.ts
-1 import { app , job , page , query , route } from "@wasp.sh/spec" ;
+1 import { app , job , page , query , route } from "@wasp/spec" ;
 3 import { AdminDashboard } from "./src/admin/Dashboard" with { type : "ref" } ;
 4 import { dailyDigest , getMetrics } from "./src/admin/ops" with { type : "ref" } ;
 5 import { HomePage } from "./src/pages/Home" with { type : "ref" } ;
 7 export default app ( {
 8 name : "todoApp" ,
 9 title : "ToDo App" ,
-10 wasp : { version : "^0.24.0" } ,
+10 wasp : { version : "^0.27.0" } ,
 11 head : [ "<link rel='icon' href='/favicon.ico' />" ] ,
 12 auth : {
 13 userEntity : "User" ,
@@ -168,8 +168,7 @@ src/task/operations.ts
 2 export const countTasks : CountTasks < void , number > =
 3 async ( _args , ctx ) => ctx . entities . Task . count ( ) ;
 shell
-1 $ wasp db start db
-2 $ wasp db migrate-dev | wasp db studio | wasp db seed
+1 $ wasp db migrate-dev | wasp db studio | wasp db seed
 Define functions on the server, call them from the client. No need for REST / GQL / ... . Fully typed and reactive. Powered by TanStack Query.
 3 query ( countTasks , { entities : [ "Task" ] } )
 4 ]
@@ -311,13 +310,12 @@ src/user/Stats.tsx
 8 return < button onClick = { load } > Load stats </ button > ;
 A single CLI to manage your whole app lifecycle.
 1 $ wasp new my-app # scaffold a new full-stack app
-2 $ wasp start # run client + server in dev
-3 $ wasp start db # spin up a local dev database
+2 $ wasp dev # run client + server in dev
+3 $ wasp db start # spin up a local dev database
 4 $ wasp db migrate-dev # run migrations, and more under `wasp db ...`
 5 $ wasp studio # visualize your app's structure
-6 $ wasp test client # run your tests
-7 $ wasp build # generate production-ready code
-8 $ wasp deploy # ship it to your provider
+6 $ wasp build # generate production-ready code
+7 $ wasp deploy # ship it to your provider
 // ai
 Perfect for AI, by design
 By making Wasp as easy as possible for humans (opinionated, high-level, batteries-included) we made it the ideal framework for AI too.

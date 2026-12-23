@@ -12,6 +12,7 @@ One call at a time
 Actors queue calls by default, so you can update state without locks.
 Built-in WebSockets
 Stream a reply or broadcast a change to everyone connected to the same Actor.
+Agents
 Host the harness outside the sandbox.
 A Durable Actor runs the agent loop and saves the conversation, plan, and approvals. Start a sandbox only when the agent needs to run code.
 Cloud coding agents
@@ -32,6 +33,7 @@ Each counter is a Durable Actor with a unique ID and its own count. Increment al
 Live demo · Counts are saved on Terse. Reload to check. Can’t reach the actor. Retry to get the saved count.
 actors. Counter . get ( "alpha" ) Idle
 count = 0
+Self-host
 Deploy your first Actor.
 Give each agent an ID. Save its next step with @Persisted so it can pick up where it left off, even after a restart.
 Get started View on GitHub
