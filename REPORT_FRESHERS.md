@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**314 jobs**, newest first. Updated Wed Dec 23, 5:52 AM CST from 17,065 company job boards and other sources.
+**313 jobs**, newest first. Updated Wed Dec 23, 6:20 AM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 387 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,401 matching jobs that job sites and feeds listed this week, 622 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (54)](#friday-dec-18-54) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (57)](#wednesday-dec-16-57)
+Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (54)](#friday-dec-18-54) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (56)](#wednesday-dec-16-56)
 
 ## Wednesday, Dec 23 (3)
 
@@ -302,7 +300,7 @@ Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (57)
+## Wednesday, Dec 16 (56)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -362,9 +360,8 @@ Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 8:46 AM | [Jr. Network Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004) | Two Six Technologies | Tysons, Virginia | 75 | entry-level title |
 | 8:40 AM | [Job Developer](https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/103872) | Eckb Fa Us2 Oraclecloud Com | Staten Island, NY, United States (onsite) | 80 | 1+ yrs exp |
 | 8:01 AM | [Test Engineer](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/2507417) | Hctz Fa Us2 Oraclecloud Com | Mountain Top, PA, United States | 75 | entry level (from the text) |
-| 6:09 AM | [Merchandising Support Associate - Mens, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831557) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1514)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1512)
 
 <details><summary>Show</summary>
 
