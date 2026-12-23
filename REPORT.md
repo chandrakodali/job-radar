@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**169 jobs**, newest first. Updated Wed Dec 23, 12:37 PM CST from 17,065 company job boards and other sources.
+**169 jobs**, newest first. Updated Wed Dec 23, 1:00 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,282 matching jobs that job sites and feeds listed this week, 669 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (19)](#wednesday-dec-23-19) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (12)](#wednesday-dec-16-12)
 
@@ -219,7 +217,7 @@ Jump to: [Wed 23 (19)](#wednesday-dec-23-19) · [Tue 22 (24)](#tuesday-dec-22-24
 | 2:19 PM | [Azure Senior Developer – Cleared (Polygraph)](https://jobs.lever.co/truetandem/a2454241-6a92-477f-b75c-322cfaf6980c) | Truetandem | Reston, VA (hybrid) | 60 | senior title, years not stated |
 | 1:15 PM | [DevOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5327273007) | Scout Motors | Charlotte, North Carolina, United States | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (322)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (321)
 
 <details><summary>Show</summary>
 
@@ -498,7 +496,6 @@ Jump to: [Wed 23 (19)](#wednesday-dec-23-19) · [Tue 22 (24)](#tuesday-dec-22-24
 | 7:21 PM | [workfront system administrator](https://starbucks.eightfold.ai/careers/job/481082193963) | Starbucks | Seattle, WA, US (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 6:53 PM | [Network Administrator III](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003750) | GCI | United States | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 6:43 PM | [Network Engineer - Enterprise & Lab Infrastructure](https://jobs.workable.com/view/4sAbgph9HriyHqkwwrvmMp/network-engineer---enterprise-%26-lab-infrastructure-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
-| 6:39 PM | [Database/Web System Administrator - DARPA PSS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734326) | Accora | Arlington, VA, United States | 35 | rules: 8+ yrs exp; E-Verify; needs: Security Clearance |
 | 6:38 PM | [Linux System Administrator/Platform Engineer 3065-51](https://jobs.workable.com/view/7vcMKAMZx7iw4i5q6Le8oL/linux-system-administrator%2Fplatform-engineer-3065-51-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
 | 6:35 PM | [Windows System Administrator 3065-50](https://jobs.workable.com/view/e4aUvgwq6c8Hk4cskYHDye/windows-system-administrator-3065-50-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 55 | rules: needs: Security Clearance |
 | 5:31 PM | [AI deployment engineer (West)](https://jobs.ashbyhq.com/WRITER/f46621ab-1532-402f-9cd6-96b03f9eaec5) | Writer | San Francisco, CA; Seattle, WA +1 more (hybrid) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
