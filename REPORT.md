@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**172 jobs**, newest first. Updated Wed Dec 23, 3:29 PM CST from 17,110 company job boards and other sources.
+**172 jobs**, newest first. Updated Wed Dec 23, 3:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,310 matching jobs that job sites and feeds listed this week, 677 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (24)](#wednesday-dec-23-24) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (9)](#wednesday-dec-16-9)
 
@@ -220,7 +222,7 @@ Jump to: [Wed 23 (24)](#wednesday-dec-23-24) · [Tue 22 (24)](#tuesday-dec-22-24
 | 4:55 PM | [Senior DevOps Engineer - (US Night Shift 10pm - 6am)](https://boards.eu.greenhouse.io/nice/jobs/5079824101?gh_jid=5079824101) | NiCE | USA - Remote (remote) | 57 | 4+ yrs exp; senior title |
 | 3:54 PM | [Senior Platform Operations Coordinator, Ads Marketplace](https://job-boards.greenhouse.io/life360/jobs/8989640002) | Life360 | Remote, USA (remote) | 72 | 2+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (309)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (308)
 
 <details><summary>Show</summary>
 
@@ -233,6 +235,7 @@ Jump to: [Wed 23 (24)](#wednesday-dec-23-24) · [Tue 22 (24)](#tuesday-dec-22-24
 | 4:42 PM | [Windows Systems Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201338049236_52&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Pocatello, ID | 30 | rules: 5+ yrs exp; needs: Secret clearance |
 | 4:28 PM | [SYSTEM ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207709090943_76&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA | 60 | rules: 2+ yrs exp; needs: security clearance |
 | 3:28 PM | [Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae877bf9-e66d-4400-a6e8-8cfb2dc974a7&ccId=19000101_000001&jobId=9202641498717_76&lang=en_US) | Ae877Bf9 E66D 4400 A6E8 8Cfb2… | Bloomington, IL | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 3:16 PM | [NLM DevSecOps / Platform Engineer - CI/CD, DataOps & DevEx](https://jobs.workable.com/view/ebBA8ai89EeAs1Sj564xSk/hybrid-nlm-devsecops-%2F-platform-engineer---ci%2Fcd%2C-dataops-%26-devex-in-bethesda-at-ripple-effect) | Ripple Effect | Bethesda, Maryland (hybrid) | 50 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | 2:54 PM | [Optical Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753348) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 30 | rules: 10+ yrs exp; needs: Security Clearance |
 | 2:20 PM | [Senior IT Systems Engineer, AI & Automation](https://jobs.ashbyhq.com/voleon/100efb93-0b3e-43fb-991a-3ebe8374b443) | The Voleon Group | Remote, United States; New York City, N… (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:15 PM | [Senior Infrastructure Engineer](https://www.epirusinc.com/open-roles?gh_jid=6282576004) | Epirus | Torrance, California, United States | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
@@ -515,9 +518,7 @@ Jump to: [Wed 23 (24)](#wednesday-dec-23-24) · [Tue 22 (24)](#tuesday-dec-22-24
 | 4:17 PM | [Application Security Engineer](https://jobs.ashbyhq.com/Replicant/4dd8de62-b91c-4901-a383-674fd483c9c9) | Replicant | United States; Canada (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 4:07 PM (seen) | [Build Reliability Engineer (All Levels)](https://impulsespace.pinpointhq.com/en/postings/7b4fd1d2-757d-4214-ae01-4b6faa44ca32) | Impulse Space | Redondo Beach (onsite) | 55 | rules: needs: ITAR |
 | 3:40 PM | [DevOps Engineer](https://jobs.smartrecruiters.com/SOSi1/3743990017496516-devops-engineer) | SOSi | Chantilly, VA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 3:15 PM | [UNIX/Windows System Administrator](https://job-boards.greenhouse.io/d2consulting/jobs/5513091008) | D2Consulting | Aurora, CO | 25 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 3:11 PM | [EHR Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9f6d3bd7-0fad-4912-9947-0228e2258e8a&ccId=19000101_000003&jobId=9201035568686_63&lang=en_US) | 9F6D3Bd7 0Fad 4912 9947 0228E… | FL | 43 | rules: 2+ yrs exp; location unclear; adjacent title, little DevOps/cl… |
-| date only | [Senior Supplier Quality Engineer, (Infrastructure Reliability & Quali…](https://www.amazon.jobs/en/jobs/10631433/senior-supplier-quality-engineer-infrastructure-reliability-quality-engineer) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [IT Systems Administrator III](https://innoflightinc.applytojob.com/apply/QpLI1Xb4mA/IT-Systems-Administrator-III) | Innoflight LLC | San Diego, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: S… |
 | date only | [Production Engineer I](https://jobs.jobvite.com/edgeautonomy-careers/job/oGueBfwJ) | Redwire Defense Tech | San Luis Obispo, California, United Sta… | 70 | rules: entry-level title; 0-2 yrs exp; needs: security clearance |
 | date only | [NPC 2nd shift Build Engineer(E3)- Heterogenous Integration](https://appliedmaterials.eightfold.ai/careers/job/790319408370) | Appliedmaterials | Austin, TX, US (onsite) | 50 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
