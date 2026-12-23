@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**39 jobs**, newest first. Updated Wed Dec 23, 1:49 PM CST from 17,110 company job boards and other sources.
+**38 jobs**, newest first. Updated Wed Dec 23, 2:32 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (5)](#wednesday-dec-16-5)
+Coverage check: of 1,082 matching jobs that job sites and feeds listed this week, 564 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (5)](#wednesday-dec-16-5)
 
 ## Wednesday, Dec 23 (1)
 
@@ -53,11 +55,10 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 7:37 AM | [Network Technician](https://jobs.smartrecruiters.com/Brightspeed/744000167886320-network-technician) | Brightspeed | Fayetteville, NC, United States | 60 | 3+ yrs exp |
 | 6:21 AM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167871259-network-engineer) | Jobs for Humanity | New York, NY, United States (remote) | 62 |  |
 
-## Thursday, Dec 17 (9)
+## Thursday, Dec 17 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 11:25 PM | [Systems Engineer, Mid-Market, Commercial](https://jobs.lever.co/jobgether/a72139f7-4d5d-42b9-b618-8d94cd5f54f9) | Jobgether | US (remote) | 42 | 3+ yrs exp; network work in the text |
 | 5:17 PM | [Senior Network Reliability Engineer - Physical](https://careers.roblox.com/jobs/8440680?gh_jid=8440680) | Roblox | San Mateo, CA, United States | 55 | senior title, years not stated |
 | 3:51 PM | [Network Engineer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762479--network-engineer-associate-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 90 | entry-level title; 0-2 yrs exp |
 | 2:18 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429956_278&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | Indianapolis, IN; IN | 38 | 3+ yrs exp; network work in the text |
@@ -77,12 +78,13 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 4:01 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06742) | Black Box | United States | 85 | entry-level title; 2+ yrs exp |
 | 2:57 PM | [Network Configuration Analyst](https://jobs.workable.com/view/5E747uvPiVauD27vddnnUW/network-configuration-analyst-in-lyndhurst-at-honest-networks) | Honest Networks | Lyndhurst, New Jersey (onsite) | 55 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (87)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:42 PM | [Senior Network Transport Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206022671739_77&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 5:09 PM | [Network Engineer - Optical Transport](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753916) | FiberLight LLC | Allen, TX, United States | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 4:28 PM | [SYSTEM ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207709090943_76&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA | 60 | rules: 2+ yrs exp; network work in the text; needs: security clearance |
 | 2:54 PM | [Optical Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753348) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 45 | rules: 10+ yrs exp; needs: Security Clearance |
@@ -90,6 +92,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 9:02 AM | [Resident Network Engineer](https://jobs.ashbyhq.com/Vultr/1d505fc8-4688-4fd1-949e-9896c6a499ac) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:35 AM | [Network Engineer](https://jobs.workable.com/view/nwAz5rSqScLSgnRvLcWU9A/hybrid-network-engineer-in-florida-at-qode) | Qode | Florida, Florida (hybrid) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Network Engineer Senior II](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33226) | Asrcfh | Aberdeen Proving Ground, MD, US | 40 | rules: 9+ yrs exp; senior title; needs: Secret clearance |
+| 11:00 PM | [NOC Technician I, II, or Sr](https://jobs.dayforcehcm.com/en-US/shentel/CANDIDATEPORTAL/jobs/20287) | Shentel | Winchester, VA, US; York, PA, US; Roano… | 55 | rules: entry-level title; 5+ yrs exp; senior title; asks for 5+ years… |
 | 8:37 PM | [Senior Citrix Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752157) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:33 PM | [Senior Windows Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752137) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 50 | rules: 3+ yrs exp; E-Verify; network work in the text; needs: Secret … |
@@ -156,20 +159,13 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 6:43 PM | [Network Engineer - Enterprise & Lab Infrastructure](https://jobs.workable.com/view/4sAbgph9HriyHqkwwrvmMp/network-engineer---enterprise-%26-lab-infrastructure-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
 | 4:28 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/terrapowerllc/jobs/4555555009) | Terrapowerllc | Bellevue, Washington, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:12 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/mettel/jobs/4736919006) | MetTel | Holmdel, New Jersey, United States | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 1:57 PM | [Jr. IT Systems Administrator](https://job-boards.greenhouse.io/coreone/jobs/8989378002) | Coreone | Sterling, VA | 55 | rules: entry-level title; 3+ yrs exp; network work in the text; needs… |
-| 1:40 PM | [Network Security Analyst / C-UAS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736377) | E926C1C8 23Ba 4Afe 9A02 2F0F8… | USA | 65 | rules: needs: Security Clearance |
-| 1:26 PM | [Mid-Level Network Administrator](https://jobs.workable.com/view/12XZSScFQDfJjnThFBx93h/mid-level-network-administrator-in-hill-air-force-base-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Hill Air Force Base, Utah (onsite) | 70 | rules: needs: security clearance |
 | date only | [Network Engineer](https://rpigroup.applytojob.com/apply/gVPqpcMH0w/Network-Engineer) | RPI Group Inc | Jacksonville, NC | 45 | rules: 5+ yrs exp; needs: security clearance |
 | date only | [IT Systems Administrator III](https://innoflightinc.applytojob.com/apply/QpLI1Xb4mA/IT-Systems-Administrator-III) | Innoflight LLC | San Diego, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | date only | [Network Automation Engineer](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=108117&lang=en) | Lawrence Berkeley National La… |  | 50 | rules: 8+ yrs exp; likely H-1B cap-exempt (verify); asks for 8+ years… |
 | date only | [Network Dev Engineer III - AMZ10617085](https://www.amazon.jobs/en/jobs/10631409/network-dev-engineer-iii-amz10617085) | Amazon Data Services, Inc. | Arlington, Virginia, USA | 23 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
-| 12:00 AM | [Network Engineer Level III](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17418) | Kgs | Arlington, VA, US | 45 | rules: 10+ yrs exp; senior title; needs: security clearance |
-| 12:00 AM | [Network Engineer Level II](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17415) | Kgs | Arlington, VA, US | 40 | rules: 5+ yrs exp; needs: security clearance |
-| 12:00 AM | [Network Administrator Level II](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17412) | Kgs | Arlington, VA, US | 40 | rules: 5+ yrs exp; needs: security clearance |
-| 12:00 AM | [Voice Systems Engineer Level III – Interconnect Specialist](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17406) | Kgs | Arlington, VA, US | 30 | rules: 10+ yrs exp; senior title; network work in the text; needs: se… |
 | 12:00 AM | [Voice Network Engineer Level III](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17468) | Kgs | Arlington, VA, US | 45 | rules: 10+ yrs exp; senior title; needs: security clearance |
+| 12:00 AM | [Voice Systems Engineer Level III – Network Specialist](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17456) | Kgs | Arlington, VA, US | 45 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 12:00 AM | [Telephony Systems Engineer Level III](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17454) | Kgs | Arlington, VA, US | 30 | rules: 10+ yrs exp; senior title; network work in the text; needs: se… |
-| 11:00 PM | [Systems Engineer - Mid Level](https://hotjobs-teksynap.icims.com/jobs/11976/systems-engineer---mid-level/job) | UNAVAILABLE | Fort Bragg, NC, United States | 30 | rules: 7+ yrs exp; network work in the text; needs: Security Clearance |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 48 | rules: no future H-1B sponsorship; needs: ITAR |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
