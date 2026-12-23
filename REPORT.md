@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**173 jobs**, newest first. Updated Wed Dec 23, 4:59 AM CST from 17,110 company job boards and other sources.
+**173 jobs**, newest first. Updated Wed Dec 23, 5:07 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 115 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,217 matching jobs that job sites and feeds listed this week, 652 (53%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (32)](#wednesday-dec-16-32)
 
@@ -221,7 +223,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (25)](#tuesday-dec-22-25) 
 | 8:20 AM | [Customer Reliability Engineer - Pipeline](https://jobs.smartrecruiters.com/SmithsGroup2/744000167442369-customer-reliability-engineer-pipeline-) | Smiths Detection Group | Pasadena, TX, United States | 80 | 2+ yrs exp; sponsors visas |
 | 5:07 AM | [Senior Software Engineer, AI SRE](https://jobs.gem.com/bigpanda/am9icG9zdDrPJzjVu5nLg7vnF0CdeAQJ) | Bigpanda | Remote - USA; United States (remote) | 57 | senior title, years not stated; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (308)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (309)
 
 <details><summary>Show</summary>
 
@@ -231,6 +233,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (25)](#tuesday-dec-22-25) 
 | date only | [Software Engineer - DevOps](https://ngc.eightfold.ai/careers/job/1340075847888) | Ngc | San Diego, CA, US; El Segundo, CA, US +… (onsite) | 80 | rules: 2+ yrs exp; needs: Top Secret Clearance |
 | date only | [Cloud Forensic Analyst - Incident Response (AWS / Azure / GCP)](https://apply.workable.com/tomorrow-hire/j/0FB7D32FF5/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://apply.workable.com/tomorrow-hire/j/38BF729544/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
+| 5:00 AM | [Senior Cloud Operations Engineer](https://jobs.lever.co/jobgether/76c0b674-6462-4be2-85aa-e2c0edc34943) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:21 AM | [DevOps and Security Engineer](https://job-boards.greenhouse.io/instead/jobs/8242293003) | Instead | San Francisco | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 10:34 PM | [Software Engineering, Platform & DevSecOps - Future Opportunities](https://jobs.lever.co/agile-defense/99792757-d826-4839-9804-5c122653057d) | Agile Defense | Tampa, FL; Hurlburt Field, FL; Homestea… (onsite) | 70 | rules: needs: Security clearance |
 | 8:38 PM | [Senior UNIX System Engineer (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752123) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
