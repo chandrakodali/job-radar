@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**41 jobs**, newest first. Updated Wed Dec 23, 10:25 AM CST from 17,110 company job boards and other sources.
+**38 jobs**, newest first. Updated Wed Dec 23, 11:02 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 23 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (8)](#wednesday-dec-16-8)
+Coverage check: of 1,064 matching jobs that job sites and feeds listed this week, 555 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (5)](#wednesday-dec-16-5)
 
 ## Tuesday, Dec 22 (7)
 
@@ -61,7 +63,7 @@ Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear; network work in the text |
 | 10:53 AM | [.NET Engineer](https://jobs.ashbyhq.com/leantechniques/a62643fe-2eff-4160-8529-4184c7e740e1) | Lean TECHniques | Remote (remote) | 62 |  |
 
-## Wednesday, Dec 16 (8)
+## Wednesday, Dec 16 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -70,16 +72,15 @@ Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | 9:45 PM | [Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d78f952e-d034-4077-9a68-c93dee92e3f7&ccId=19000101_000001&jobId=9201271609429_124&lang=en_US) | D78F952E D034 4077 9A68 C93De… |  | 48 | 4+ yrs exp; location unclear; E-Verify |
 | 4:01 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06742) | Black Box | United States | 85 | entry-level title; 2+ yrs exp |
 | 2:57 PM | [Network Configuration Analyst](https://jobs.workable.com/view/5E747uvPiVauD27vddnnUW/network-configuration-analyst-in-lyndhurst-at-honest-networks) | Honest Networks | Lyndhurst, New Jersey (onsite) | 55 | network work in the text |
-| date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/9D68144750/) | Thrive 7 | United States (remote) | 42 | 3+ yrs exp; network work in the text |
-| date only | [Network Engineer](https://apply.workable.com/pavago/j/52C4B7CE16/) | Pavago | United States (remote) | 57 | 3+ yrs exp |
-| date only | [Network Security Operations Engineer](https://www.careers.zurich.com/job/Ciudad-de-M%C3%A9xico-Toreo-Network-Security-Operations-Engineer/1380373057/) | Zurich Insurance |  | 55 | 2+ yrs exp; location unclear; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:09 PM | [Network Engineer - Optical Transport](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753916) | FiberLight LLC | Allen, TX, United States | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
+| 4:28 PM | [SYSTEM ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207709090943_76&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA | 60 | rules: 2+ yrs exp; network work in the text; needs: security clearance |
 | 2:54 PM | [Optical Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753348) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 45 | rules: 10+ yrs exp; needs: Security Clearance |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/D0B05A8A94/) | qode.world | Florida, Florida, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 9:02 AM | [Resident Network Engineer](https://jobs.ashbyhq.com/Vultr/1d505fc8-4688-4fd1-949e-9896c6a499ac) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
