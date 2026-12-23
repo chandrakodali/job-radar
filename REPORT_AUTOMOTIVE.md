@@ -1,16 +1,15 @@
 # Auto Radar: latest matches
 
-Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Tue Dec 22, 08:26 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (9)
+## Posted in the last 24 hours (8)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
 | 80 | [Basic Software Architecture Engineer](https://careers.stellantis.com/job/24340741/basic-software-architecture-engineer-auburn-hills-mi/) | Stellantis | Auburn Hills, MI, US | Dec 22 | AUTOSAR Classic, DaVinci Developer/Configurator, MISRA C, Functional safety, C, Embedded … | BSW/MCAL configuration, dSPACE, Multicore/concurrency, Debu… | 5+ yrs |
 | 70 | [Senior Software Architect - ADAS Compute Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168633770-senior-software-architect-adas-compute-platform) | Bosch | Plymouth, MI, United States (hybrid) | Dec 22 | ADAS, ISO 26262, Embedded software, SIL testing, Functional safety, ASPICE, SWC/RTE desig… | Embedded Linux/kernel, RTOS, QNX, Multicore/concurrency | 8+ yrs; stretch: senior-level title |
-| 68 | [Functional Safety Engineer](https://jobs.ashbyhq.com/hive-autonomy/23c07c19-6311-4897-a87f-818514e1788b) | Hive Autonomy | Austin, Texas; London (hybrid) | Dec 22 | Functional safety | – |  |
 | 67 | [Robotics Software Engineer - Guidance & Controls](https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9) | Saronic | Austin, TX (onsite) | Dec 22 | MATLAB, SIL testing, C, CAN/CAN FD, C++, Controls/algorithms, Vehicle dynamics/chassis, S… | Embedded Linux/kernel, Planning/localization, Rust, Multico… | 8+ yrs |
 | 64 | [Senior Real-Time Software Developer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008163) | Emerson Electric | Round Rock, TX, United States (hybrid) | Dec 22 | Auto code generation, Embedded software, C++, Controls/algorithms, Unit testing, Git, Cod… | HIL testing, Device drivers/BSP, RTOS, Test automation scri… | 3+ yrs (MS path); contract; no visa sponsorship |
 | 61 | [Embedded Software Engineer](https://jobs.smartrecruiters.com/Keenfinity/744000168601110-embedded-software-engineer) | Keenfinity | Lancaster, PA, United States (hybrid) | Dec 22 | Embedded software, Code reviews, C++, Jenkins/CI, Git, Software integration/build/release… | – | 6+ yrs |
@@ -18,9 +17,9 @@ Last new match: **Tue Dec 22, 08:26 PM EST**. Score is 0–100 and uses no AI: t
 | 51 | [Contact Durability Engineer](https://careers.stellantis.com/job/24342552/contact-durability-engineer-chelsea-mi/) | Stellantis | Chelsea, MI, US | Dec 22 | Automotive software | Powertrain/engine/transmission |  |
 | 49 | [Senior Software Development Engineer- Connected Vehicle Data Platforms](https://careers.stellantis.com/job/24340740/senior-software-development-engineer-connected-vehicle-data-platforms-auburn-hills-mi/) | Stellantis | Auburn Hills, MI, US | Dec 22 | AUTOSAR Classic, CAN/CAN FD, Code reviews | Embedded Linux/kernel, Automotive Ethernet/SOME-IP, QNX, Ja… | 8+ yrs |
 
-## Found in the last 60 days, posted earlier (2225)
+## Found in the last 60 days, posted earlier (2226)
 
-Showing the 400 best of 2225; the rest are in the full history file.
+Showing the 400 best of 2226; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
