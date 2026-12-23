@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**300 jobs**, newest first. Updated Wed Dec 23, 1:00 PM CST from 17,065 company job boards and other sources.
+**299 jobs**, newest first. Updated Wed Dec 23, 1:23 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 325 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,427 matching jobs that job sites and feeds listed this week, 630 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (30)](#wednesday-dec-23-30) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (21)](#wednesday-dec-16-21)
+Jump to: [Wed 23 (30)](#wednesday-dec-23-30) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (20)](#wednesday-dec-16-20)
 
 ## Wednesday, Dec 23 (30)
 
@@ -324,7 +322,7 @@ Jump to: [Wed 23 (30)](#wednesday-dec-23-30) · [Tue 22 (47)](#tuesday-dec-22-47
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (21)
+## Wednesday, Dec 16 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -348,7 +346,6 @@ Jump to: [Wed 23 (30)](#wednesday-dec-23-30) · [Tue 22 (47)](#tuesday-dec-22-47
 | 2:42 PM | [Junior Frontend Engineer (Only Open in Myrtle Beach)](https://transperfect.com/o/junior-frontend-engineer-only-open-in-myrtle-beach-1) | Tgs | Myrtle Beach, South Carolina, United St… (hybrid) | 80 | entry-level title |
 | 2:00 PM | [Quality Assurance Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4737481) | Corvant | Douglasville, GA, United States +2 more | 75 | 1+ yrs exp |
 | 1:56 PM (seen) | [Data Scientist, Algorithms - Integrity & Identity](https://app.careerpuck.com/job-board/lyft/job/Rp6sH_P3) | Lyft | San Francisco, CA | 60 | 1+ yrs exp; repost |
-| 1:08 PM | [System Engineer- Vehicle Cockpit Unit](https://jobs.smartrecruiters.com/BoschGroup/744000167508509-system-engineer-vehicle-cockpit-unit-) | Robert Bosch Venture Capital | Plymouth, MI, United States (hybrid) | 80 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1495)
 
