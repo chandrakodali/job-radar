@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**173 jobs**, newest first. Updated Wed Dec 23, 5:07 AM CST from 17,065 company job boards and other sources.
+**172 jobs**, newest first. Updated Wed Dec 23, 5:29 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 115 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,217 matching jobs that job sites and feeds listed this week, 652 (53%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (32)](#wednesday-dec-16-32)
+Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (31)](#wednesday-dec-16-31)
 
 ## Wednesday, Dec 23 (1)
 
@@ -186,7 +184,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (25)](#tuesday-dec-22-25) 
 | 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 | 1:56 AM | [7695 - Senior Analyst MLOps](https://softtek.eightfold.ai/careers/job/893399349274) | Softtek | ES (onsite) | 55 | senior title, years not stated; location unclear |
 
-## Wednesday, Dec 16 (32)
+## Wednesday, Dec 16 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -221,7 +219,6 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (25)](#tuesday-dec-22-25) 
 | 9:34 AM | [Sr System Analyst- SRE & Automation Engineer](https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1033/job/1000648) | Consolidated Edison | New York, NY, United States | 60 | 4+ yrs exp; senior title |
 | 8:46 AM | [Jr. Network Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004) | Two Six Technologies | Tysons, Virginia | 60 | entry-level title |
 | 8:20 AM | [Customer Reliability Engineer - Pipeline](https://jobs.smartrecruiters.com/SmithsGroup2/744000167442369-customer-reliability-engineer-pipeline-) | Smiths Detection Group | Pasadena, TX, United States | 80 | 2+ yrs exp; sponsors visas |
-| 5:07 AM | [Senior Software Engineer, AI SRE](https://jobs.gem.com/bigpanda/am9icG9zdDrPJzjVu5nLg7vnF0CdeAQJ) | Bigpanda | Remote - USA; United States (remote) | 57 | senior title, years not stated; E-Verify |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (309)
 
