@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**170 jobs**, newest first. Updated Wed Dec 23, 12:07 PM CST from 17,065 company job boards and other sources.
+**169 jobs**, newest first. Updated Wed Dec 23, 12:29 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 109 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,268 matching jobs that job sites and feeds listed this week, 664 (52%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (14)](#wednesday-dec-16-14)
+Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (13)](#wednesday-dec-16-13)
 
 ## Wednesday, Dec 23 (17)
 
@@ -201,7 +199,7 @@ Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24
 | 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 | 1:56 AM | [7695 - Senior Analyst MLOps](https://softtek.eightfold.ai/careers/job/893399349274) | Softtek | ES (onsite) | 55 | senior title, years not stated; location unclear |
 
-## Wednesday, Dec 16 (14)
+## Wednesday, Dec 16 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -218,7 +216,6 @@ Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24
 | 2:19 PM | [Azure Senior Developer – Cleared (Polygraph)](https://jobs.lever.co/truetandem/a2454241-6a92-477f-b75c-322cfaf6980c) | Truetandem | Reston, VA (hybrid) | 60 | senior title, years not stated |
 | 1:15 PM | [DevOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5327273007) | Scout Motors | Charlotte, North Carolina, United States | 60 | 4+ yrs exp |
 | 12:31 PM | [Hybrid Cloud Analyst](https://boards.greenhouse.io/tegnainc/jobs/5319170007?gh_jid=5319170007) | Tegnainc | Any TEGNA Station Location | 60 | 3+ yrs exp |
-| 12:29 PM | [ASE Observability Engineer](https://jobs.apple.com/en-us/details/200699911/ase-observability-engineer) | Apple | United States of America | 65 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (321)
 
