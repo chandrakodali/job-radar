@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**302 jobs**, newest first. Updated Wed Dec 23, 4:30 PM CST from 17,065 company job boards and other sources.
+**301 jobs**, newest first. Updated Wed Dec 23, 4:53 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 318 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,440 matching jobs that job sites and feeds listed this week, 634 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (10)](#wednesday-dec-16-10)
+Jump to: [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (9)](#wednesday-dec-16-9)
 
 ## Wednesday, Dec 23 (40)
 
@@ -337,7 +335,7 @@ Jump to: [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (48)](#tuesday-dec-22-48
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (10)
+## Wednesday, Dec 16 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -350,7 +348,6 @@ Jump to: [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (48)](#tuesday-dec-22-48
 | 5:26 PM | [Administrative Support Team Associate, Bay Plaza - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831855) | Macy's | Bronx, NY, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Manhasset](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831793) | Macy's | Manhasset, NY, United States | 75 | entry-level title; repost |
 | 5:26 PM | [Seasonal Fulfillment and Receiving Support Associate, Woodlands Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831788) | Macy's | The Woodlands, TX, United States | 75 | entry-level title; repost |
-| 4:42 PM | [Entry Level Business Analyst](https://jobs.smartrecruiters.com/NationalSoftwareManagement1/744000167532259-entry-level-business-analyst) | National Software Management | Jersey City, NJ, United States (remote) | 72 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1457)
 
