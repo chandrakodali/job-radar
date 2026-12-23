@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**314 jobs**, newest first. Updated Wed Dec 23, 7:23 AM CST from 17,110 company job boards and other sources.
+**314 jobs**, newest first. Updated Wed Dec 23, 8:00 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 405 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,414 matching jobs that job sites and feeds listed this week, 626 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (55)](#wednesday-dec-16-55)
 
@@ -362,12 +364,14 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 8:40 AM | [Job Developer](https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/103872) | Eckb Fa Us2 Oraclecloud Com | Staten Island, NY, United States (onsite) | 80 | 1+ yrs exp |
 | 8:01 AM | [Test Engineer](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/2507417) | Hctz Fa Us2 Oraclecloud Com | Mountain Top, PA, United States | 75 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1511)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1515)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:46 PM | [Test Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae877bf9-e66d-4400-a6e8-8cfb2dc974a7&ccId=19000101_000001&jobId=9202641613564_90&lang=en_US) | Ae877Bf9 E66D 4400 A6E8 8Cfb2… |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 1:35 PM | [Business Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201722603996_131&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | Columbus, OH; OH | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10634172/data-center-technician) | Amazon Data Services, Inc. | Sparks, Nevada, USA +4 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Engineer - DevOps](https://ngc.eightfold.ai/careers/job/1340075847888) | Ngc | San Diego, CA, US; El Segundo, CA, US +… (onsite) | 80 | rules: 2+ yrs exp; needs: Top Secret Clearance |
 | date only | [Data Center Operations Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10634166/data-center-operations-technician-dcc-communities) | Amazon Data Services, Inc. | Sparks, Nevada, USA +2 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -383,6 +387,14 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Web Developer (Short Term)](https://apply.workable.com/tomorrow-hire/j/F4677D37EF/) | Tomorrow Hire | Richmond, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | date only | [Platform Engineer](https://milltech.bamboohr.com/careers/201) | Milltech | Remote | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [Salesforce Developer](https://coventek.bamboohr.com/careers/725) | Coventek | Taylorsville, Utah | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Registry Oncology Data Specialist](https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/54899) | UW Health | Madison, WI, United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Software Controls and Algorithm Engineer](https://apply.workable.com/new-flyer/j/58CB9F1F25/) | New Flyer | Auburn Hills, Michigan, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Network Engineer](https://apply.workable.com/qodeworld/j/D0B05A8A94/) | qode.world | Florida, Florida, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| date only | [Salesforce System Developer & Administrator](https://mhicareers.com/job/Lake-Mary-Salesforce-System-Developer-&-Administrator-FL-32746/1469066233/) | Primetals Technologies | Lake Mary, FL, United States | 45 | rules: 10+ yrs exp; asks for 10+ years of experience |
+| 7:59 AM | [Software Engineer, Digital Operations](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4551535009) | Betatechnologiesinc | South Burlington, Vermont, United States | 50 | rules: 6+ yrs exp; E-Verify; needs: ITAR |
+| 7:44 AM | [Associate Banker - Media, Communications & Digital Infrastructure – A…](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819236) | JP Morgan Chase | NY, United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
+| 7:44 AM | [Biometric and Identity Vetting Specialist](https://jobs.lever.co/jobgether/abed0030-99b8-4076-a6e6-9d74b7fecc59) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: security clearance |
+| 7:42 AM | [CSFE Instructional Developer for Seabee Engineering Aide (EA)](https://jobs.lever.co/jobgether/3504a699-1b0f-4a05-97b4-1c2cdb5f8d6e) | Jobgether | US (remote) | 42 | rules: 15+ yrs exp; needs: U.S. citizenship is required |
 | 6:58 AM | [Operations Technology Engineer](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/121273) | Howmet Aerospace | Whitehall, MI, United States (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:49 AM | [Master Data / Product Change Analyst](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/13523) | Hcjy Fa Us2 Oraclecloud Com | Fareham, Hampshire, United Kingdom; Vic… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:31 AM | [Master Data / Product Change Analyst](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13524) | Cooper Companies | Fareham, Hampshire, United Kingdom; Jua… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -758,15 +770,5 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 11:50 AM | [Application Deployment Engineer](https://job-boards.greenhouse.io/intradiem/jobs/4737805006) | Intradiem | Remote, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:44 AM | [Founding Full-Stack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/18c98d33-9dfd-45db-b3b8-d566be8d07d2) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 10+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
 | 11:40 AM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/b3e111e5-f7a7-4a69-bc42-2c8121edf3b7) | True Talent Solutions Partners | San Francisco (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
-| 11:39 AM | [Inpatient Medical Coder (Freelance)](https://jobs.ashbyhq.com/beparallel/a4b3a8fc-5cb2-4227-b9b9-cc467d2cb4ad) | Beparallel | New York (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 11:37 AM | [Data and Quality Analyst](https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/103855) | Eckb Fa Us2 Oraclecloud Com | Augusta, ME, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:31 AM (seen) | [Asset Technology Field Technician 1](https://holtgrp.pinpointhq.com/en/postings/0e60732b-2afc-4992-ac87-b5104d1f7399) | Holtgrp | Georgetown (onsite) | 60 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
-| 11:31 AM (seen) | [Overhead Cantenary Systems Engineer (OCS)](https://stacywitbeck.pinpointhq.com/en/postings/cf00ab2a-2048-47ab-bcef-355116c0f21d) | Stacywitbeck | MRS-- Headquarters +4 more (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:28 AM | [System Integration Specialist](https://jobs.smartrecruiters.com/SOSi1/3743990017563936-system-integration-specialist) | SOSi | Doral, FL, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:22 AM | [Software Engineer, Identity Resolution](https://jobs.ashbyhq.com/verisoul/a9c92b0d-233c-4cb5-a433-4c85e51ac883) | Verisoul | Austin (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 11:22 AM | [Technical Consultant](https://job-boards.greenhouse.io/boxinc/jobs/8505653) | Box | New York, NY, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:16 AM | [USA Workplace Security Operations](https://www.okta.com/company/careers/job-listing/?gh_jid=8502571) | Okta | San Francisco, CA, United States; Washi… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 11:05 AM | [Network Security Engineer](https://gfiber.com/careers/job/?gh_jid=6303288004) | Googlefiber | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:03 AM | [Security Software Engineer, Application Security](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399979) | Peloton | New York, New York (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
