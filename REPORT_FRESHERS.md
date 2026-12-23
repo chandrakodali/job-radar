@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**313 jobs**, newest first. Updated Wed Dec 23, 10:00 AM CST from 17,065 company job boards and other sources.
+**313 jobs**, newest first. Updated Wed Dec 23, 10:23 AM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-402 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,414 matching jobs that job sites and feeds listed this week, 626 (44%) were already found on the employers' own boards; the rest are listed from those sources.
+400 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Wed 23 (12)](#wednesday-dec-23-12) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (50)](#wednesday-dec-16-50)
 
@@ -41,7 +39,7 @@ Jump to: [Wed 23 (12)](#wednesday-dec-23-12) · [Tue 22 (47)](#tuesday-dec-22-47
 | 3:18 PM | [Fleet Support Administrator (Denver Int Airport)](https://jobs.smartrecruiters.com/SIXT/744000168618889-fleet-support-administrator-denver-int-airport-) | Sixt | Denver, , United States +1 more | 75 | 1+ yrs exp |
 | 2:20 PM | [Security Associate](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28594) | Efuq Fa Us6 Oraclecloud Com | Myrtle Beach, SC, United States +2 more (onsite) | 80 | entry-level title; repost |
 | 1:50 PM | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | Shield | San Diego, CA, US; Arlington, VA, US | 75 | entry-level title |
-| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +8 more (onsite) | 80 | 1+ yrs exp |
+| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +7 more (onsite) | 80 | 1+ yrs exp |
 | 11:46 AM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad422f1a-ff3a-488c-b2e7-550ae6053883) | True Talent Solutions Partners | San Francisco (onsite) | 75 | 0-2 yrs exp; staffing/consulting firm: verify it's real |
 | 11:07 AM | [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Clera | Remote (United States) (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | date only | [Test Technician (Swing)](https://apply.workable.com/vanguard-ems-inc/j/B0191080C6/) | Vanguard EMS | Beaverton, Oregon, United States | 75 | 1+ yrs exp |
