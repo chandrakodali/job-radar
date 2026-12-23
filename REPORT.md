@@ -1,22 +1,26 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**177 jobs**, newest first. Updated Wed Dec 23, 10:29 AM CST from 17,110 company job boards and other sources.
+**178 jobs**, newest first. Updated Wed Dec 23, 10:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-109 repeat listings (same company and title in another place or on another source) are merged into one row.
+110 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (11)](#wednesday-dec-23-11) · [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (26)](#wednesday-dec-16-26)
+Coverage check: of 1,262 matching jobs that job sites and feeds listed this week, 664 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 23 (11)
+Jump to: [Wed 23 (13)](#wednesday-dec-23-13) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (26)](#wednesday-dec-16-26)
+
+## Wednesday, Dec 23 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628463/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Dallas, Texas, USA +1 more | 60 | 3+ yrs exp |
 | date only | [Database Reliability Engineer (ElasticSearch/OpenSearch)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030728EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 55 | 3+ yrs exp |
 | date only | [Platform Engineer](https://milltech.bamboohr.com/careers/201) | Milltech | Remote | 70 | 2+ yrs exp; location unclear |
 | date only | [Junior Platform Engineer](https://milltech.bamboohr.com/careers/202) | Milltech | Remote | 80 | entry-level title; 0-2 yrs exp; location unclear |
 | date only | [DevOps Engineer](https://careers.quality-ai.com/job/Bucharest-DevOps-Engineer/62625544/) | Qualitest |  | 60 | location unclear |
 | date only | [Site Reliability Engineer – Caching Platforms, Vice-President / Alpha…](https://morganstanley.eightfold.ai/careers/job/549801797735) | Morganstanley | Alpharetta, GA, US (onsite) | 65 | no future H-1B sponsorship |
+| date only | [Platform Engineer](https://apply.workable.com/raydar/j/1F193E0B95/) | Raydar | San Francisco, California, United States | 65 |  |
 | 8:28 AM | [Customer Reliability Engineer](https://jobs.ashbyhq.com/Vultr/32789093-2cfc-4a66-a657-3e28bb21c9d3) | Vultr | Remote - United States (remote) | 57 | 4+ yrs exp |
 | 8:21 AM | [Senior AI Cloud Engineer](https://jobs.workable.com/view/hLtnECVd6yGVP2AXAZb4oS/remote-senior-ai-cloud-engineer-in-united-states-at-prominence-advisors) | Prominence Advisors | Remote, US (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
 | 7:14 AM | [Senior Automation Engineer, IT](https://jobs.lever.co/jobgether/6d9b1903-9774-4aca-a363-8a0d1949d71a) | Jobgether | US (remote) | 37 | senior title, years not stated |
@@ -24,7 +28,7 @@ Jump to: [Wed 23 (11)](#wednesday-dec-23-11) · [Tue 22 (25)](#tuesday-dec-22-25
 | 5:50 AM | [Forward Deployed Engineer - Infrastructure](https://jobs.ashbyhq.com/thought-machine/971d2ef1-63f8-4c80-86bb-594f4a1110d3) | Thought Machine | United States, New York, New York City (hybrid) | 70 |  |
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 
-## Tuesday, Dec 22 (25)
+## Tuesday, Dec 22 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -45,7 +49,6 @@ Jump to: [Wed 23 (11)](#wednesday-dec-23-11) · [Tue 22 (25)](#tuesday-dec-22-25
 | date only | [Platform Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2026348EXTERNALENGLOBAL) | Cisco | Boston, Massachusetts, United States of… | 70 | 2+ yrs exp |
 | date only | [DevSecOps Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957915) | PayPal | GT (remote) | 67 | 1+ yrs exp; location unclear |
 | date only | [Systems Development Engineer, AWS Generative AI & ML Servers](https://www.amazon.jobs/en/jobs/10635481/systems-development-engineer-aws-generative-ai-ml-servers) | Amazon Data Services, Inc. | Seattle, Washington, USA | 75 | 2+ yrs exp |
-| date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628464/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Denver, Colorado, USA | 60 | 3+ yrs exp |
 | 10:53 AM | [Infrastructure Engineer, Deskside Support](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965) | Howmet Aerospace | Barberton, OH, United States (onsite) | 80 | 2+ yrs exp |
 | 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | 4+ yrs exp |
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
@@ -225,7 +228,7 @@ Jump to: [Wed 23 (11)](#wednesday-dec-23-11) · [Tue 22 (25)](#tuesday-dec-22-25
 | 10:45 AM | [DevOps Track Sr.Engineer](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/719443) | HEXAWARE | United States | 55 | senior title, years not stated |
 | 10:37 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/215376) | Ebxr Fa Us2 Oraclecloud Com | TX, United States | 60 | entry-level title; senior title, years not stated; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (314)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (316)
 
 <details><summary>Show</summary>
 
@@ -238,6 +241,8 @@ Jump to: [Wed 23 (11)](#wednesday-dec-23-11) · [Tue 22 (25)](#tuesday-dec-22-25
 | date only | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://apply.workable.com/tomorrow-hire/j/38BF729544/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/D0B05A8A94/) | qode.world | Florida, Florida, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Reliability Engineer](https://jobs.cmc.com/job/Jacksonville-Reliability-Engineer-FL-32234/1460981400/) | Commercial Metals | Jacksonville, FL, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| date only | [Senior Infrastructure Engineer](https://apply.workable.com/raydar/j/198FAE6B84/) | Raydar | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 10:24 AM | [Senior Linux System Engineer](https://job-boards.greenhouse.io/gallup/jobs/4552479009) | Gallup | Omaha Riverfront | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:12 AM | [SAP NS2 Digital Adoption Platform DevOps Specialist - Active TS SCI P…](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168781259-sap-ns2-digital-adoption-platform-devops-specialist-active-ts-sci-polygraph-) | SAPITBusinessSysteme | Herndon, Herndon, United States | 65 | rules: needs: Active TS |
 | 9:24 AM | [Platform Engineer](https://jobs.lever.co/jobgether/cf312b5d-0506-4470-b2cf-b577b14466da) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:10 AM | [Senior Cloud Security Engineer](https://jobs.ashbyhq.com/temporal/40ec7dd8-4b94-43da-b0aa-03af1fc7751c) | Temporal | United States (Remote) (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
