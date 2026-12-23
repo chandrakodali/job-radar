@@ -1,14 +1,16 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**178 jobs**, newest first. Updated Wed Dec 23, 7:30 AM CST from 17,110 company job boards and other sources.
+**179 jobs**, newest first. Updated Wed Dec 23, 7:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 115 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (31)](#wednesday-dec-16-31)
+Coverage check: of 1,238 matching jobs that job sites and feeds listed this week, 658 (53%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 23 (7)
+Jump to: [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (31)](#wednesday-dec-16-31)
+
+## Wednesday, Dec 23 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -17,6 +19,7 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (25)](#tuesday-dec-22-25) 
 | date only | [Junior Platform Engineer](https://milltech.bamboohr.com/careers/202) | Milltech | Remote | 80 | entry-level title; 0-2 yrs exp; location unclear |
 | date only | [DevOps Engineer](https://careers.quality-ai.com/job/Bucharest-DevOps-Engineer/62625544/) | Qualitest |  | 60 | location unclear |
 | 7:14 AM | [Senior Automation Engineer, IT](https://jobs.lever.co/jobgether/6d9b1903-9774-4aca-a363-8a0d1949d71a) | Jobgether | US (remote) | 37 | senior title, years not stated |
+| 6:55 AM | [Applied AI/ML, Python, Cloud- Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819477) | JP Morgan Chase | Jersey City, NJ, United States | 70 | 2+ yrs exp |
 | 5:50 AM | [Forward Deployed Engineer - Infrastructure](https://jobs.ashbyhq.com/thought-machine/971d2ef1-63f8-4c80-86bb-594f4a1110d3) | Thought Machine | United States, New York, New York City (hybrid) | 70 |  |
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 
@@ -226,7 +229,7 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (25)](#tuesday-dec-22-25) 
 | 8:46 AM | [Jr. Network Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004) | Two Six Technologies | Tysons, Virginia | 60 | entry-level title |
 | 8:20 AM | [Customer Reliability Engineer - Pipeline](https://jobs.smartrecruiters.com/SmithsGroup2/744000167442369-customer-reliability-engineer-pipeline-) | Smiths Detection Group | Pasadena, TX, United States | 80 | 2+ yrs exp; sponsors visas |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (311)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (312)
 
 <details><summary>Show</summary>
 
@@ -236,6 +239,7 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (25)](#tuesday-dec-22-25) 
 | date only | [Software Engineer - DevOps](https://ngc.eightfold.ai/careers/job/1340075847888) | Ngc | San Diego, CA, US; El Segundo, CA, US +… (onsite) | 80 | rules: 2+ yrs exp; needs: Top Secret Clearance |
 | date only | [Cloud Forensic Analyst - Incident Response (AWS / Azure / GCP)](https://apply.workable.com/tomorrow-hire/j/0FB7D32FF5/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://apply.workable.com/tomorrow-hire/j/38BF729544/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
+| date only | [Network Engineer](https://apply.workable.com/qodeworld/j/D0B05A8A94/) | qode.world | Florida, Florida, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 5:46 AM | [Senior Cisco UC Infrastructure Engineer](https://jobs.lever.co/jobgether/eb05f44d-b044-4e9c-b1b7-4e118eb78984) | Jobgether | US (remote) | 52 | rules: senior title, years not stated; needs: Public Trust clearance |
 | 5:23 AM | [IT AUTOMATION AND MONITORING ENGINEER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603132-it-automation-and-monitoring-engineer) | Cityofnewyork | New York City, NY, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 5:00 AM | [Senior Cloud Operations Engineer](https://jobs.lever.co/jobgether/76c0b674-6462-4be2-85aa-e2c0edc34943) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
