@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**51 jobs**, newest first. Updated Wed Dec 23, 11:55 AM CST from 17,110 company job boards and other sources.
+**50 jobs**, newest first. Updated Wed Dec 23, 12:32 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-93 repeat listings (same company and title in another place or on another source) are merged into one row.
+92 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (4)](#wednesday-dec-16-4)
+Coverage check: of 2,778 matching jobs that job sites and feeds listed this week, 1,217 (43%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (3)](#wednesday-dec-16-3)
 
 ## Wednesday, Dec 23 (3)
 
@@ -80,16 +82,15 @@ Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (12)](#tuesday-dec-22-12) 
 | 7:17 AM (seen) | [Enterprise Senior Software Engineer Java Spring AWS](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881952-Enterprise--Senior-Software-Engineer--Java-Spring-AWS/) | Erias |  | 35 | senior title, years not stated; location unclear |
 | 7:17 AM (seen) | [Enterprise Software Engineer React Java UIUX](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881691-Enterprise--Software-Engineer--React-Java-UIUX/) | Erias |  | 45 | location unclear |
 
-## Wednesday, Dec 16 (4)
+## Wednesday, Dec 16 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:36 PM | [Senior Cloud Applications Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8485649) | Pure Storage | Santa Clara, California | 40 | senior title, years not stated; requires Java |
 | 2:05 PM | [Backend Engineer](https://jobs.workable.com/view/mbzP3L3H51NoVkpvKfTFVF/remote-backend-engineer-in-united-states-at-prointegrate) | Prointegrate | Remote, US (remote) | 47 | requires Java |
 | 1:17 PM | [Software Engineer 2 - Engineering Systems](https://microsoft.eightfold.ai/careers/job/1970393557139031) | Microsoft | Redmond, WA, US (onsite) | 60 | 2+ yrs exp; requires Java |
-| 12:00 PM | [GBM - Public Dept-New York-Associate-Software Engineering](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191547) | Goldman Sachs | New York, NY, United States | 60 | entry-level title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (72)
 
 <details><summary>Show</summary>
 
@@ -97,6 +98,7 @@ Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (12)](#tuesday-dec-22-12) 
 |---|---|---|---|---:|---|
 | 11:10 AM | [Full Stack Engineer](https://jobs.ashbyhq.com/allwyn-corp/2e684096-0742-450a-9c9e-2b58c498532b) | Allwyn Corp | Allwyn US- Remote (remote) | 27 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
 | date only | [Full Stack/Backend Developer](https://apply.workable.com/saalex/j/670F783B3B/) | Saalex | Reston, Virginia, United States +2 more | 50 | rules: requires Java; needs: Security Clearance |
+| date only | [Senior Full Stack Developer](https://citi.eightfold.ai/careers/job/859039503145) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 9:04 AM | [Senior Software Developer - 301716](https://jobs.workable.com/view/jeng5DtAPiNx4R4nfKnV48/remote-senior-software-developer---301716-in-st.-louis-at-delaware-nation-industries) | Delaware Nation Industries | St. Louis, Missouri (remote) (remote) | 37 | rules: senior title, years not stated; requires Java; needs: Public T… |
 | 8:36 AM | [Java Application Security Engineer](https://job-boards.greenhouse.io/assystinc/jobs/4566948009) | ASSYST | Washington D.C. (Remote) (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 8:34 AM | [Software Engineer – Angular III](https://hudsonmanpower.recruitee.com/o/software-engineer-angular-iii) | Hudsonmanpower | Cincinnati, Ohio, United States; Frisco… | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
@@ -162,8 +164,6 @@ Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (12)](#tuesday-dec-22-12) 
 | 1:20 PM | [Senior Full Stack Software Engineer](https://ford.eightfold.ai/careers/job/563568454307672) | Ford | Dearborn, MI, US (onsite) | 35 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 12:59 PM | [Software Integration Engineer](https://job-boards.greenhouse.io/verifone/jobs/8236883003) | Verifone | Atlanta, Georgia, United States | 30 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
 | 12:40 PM | [Senior Software Engineer](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27766) | Photon | United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 12:35 PM | [Senior Software Engineer](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs) | Collaboration.Ai | Remote, US (Anywhere in the World) (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; needs: DoD clearance |
-| 11:41 AM | [Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84934) | BNY | New York, NY, United States; Pittsburgh… | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | date only | [Senior API Automation Engineer](https://careers.capgemini.com/job/Chicago%2C-IL-Senior-API-Automation-Engineer-IL-60290/1466998333/) | Capgemini | Chicago, IL, United States | 30 | rules: 8+ yrs exp; senior title; requires Java; asks for 8+ years of … |
 | 10:58 AM | [Hiring - Senior Full Stack Java Developer / Kiro / Agentic AI Expert](https://jobs.workable.com/view/ghudSV1cCBszLyvmu8jAkv/hybrid-hiring---senior-full-stack-java-developer-%7C-kiro-%2F-agentic-ai-expert-in-jersey-city-at-stradit) | StradIT | Jersey City, New Jersey (hybrid) | 43 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 2:09 PM | [Senior Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118) | Robinhood | Menlo Park, CA | 23 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
