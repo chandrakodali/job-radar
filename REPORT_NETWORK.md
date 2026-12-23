@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**39 jobs**, newest first. Updated Wed Dec 23, 12:24 PM CST from 17,110 company job boards and other sources.
+**39 jobs**, newest first. Updated Wed Dec 23, 1:03 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 23 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,064 matching jobs that job sites and feeds listed this week, 555 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (5)](#wednesday-dec-16-5)
 
@@ -77,7 +79,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 4:01 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06742) | Black Box | United States | 85 | entry-level title; 2+ yrs exp |
 | 2:57 PM | [Network Configuration Analyst](https://jobs.workable.com/view/5E747uvPiVauD27vddnnUW/network-configuration-analyst-in-lyndhurst-at-honest-networks) | Honest Networks | Lyndhurst, New Jersey (onsite) | 55 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (94)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
 
 <details><summary>Show</summary>
 
@@ -170,7 +172,6 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 12:00 AM | [Voice Systems Engineer Level III – Interconnect Specialist](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17406) | Kgs | Arlington, VA, US | 30 | rules: 10+ yrs exp; senior title; network work in the text; needs: se… |
 | 12:00 AM | [Voice Network Engineer Level III](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17468) | Kgs | Arlington, VA, US | 45 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 12:00 AM | [Telephony Systems Engineer Level III](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17454) | Kgs | Arlington, VA, US | 30 | rules: 10+ yrs exp; senior title; network work in the text; needs: se… |
-| 11:00 PM | [Sr. Network Engineer](https://jobs-nffinc.icims.com/jobs/3541/sr.-network-engineer/job) | NFF Inc | Washington, DC, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Systems Engineer - Mid Level](https://hotjobs-teksynap.icims.com/jobs/11976/systems-engineer---mid-level/job) | UNAVAILABLE | Fort Bragg, NC, United States | 30 | rules: 7+ yrs exp; network work in the text; needs: Security Clearance |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 48 | rules: no future H-1B sponsorship; needs: ITAR |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
