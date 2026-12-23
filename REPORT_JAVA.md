@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Tue Dec 22, 7:31 PM CST from 17,065 company job boards and other sources.
+**56 jobs**, newest first. Updated Tue Dec 22, 7:54 PM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 102 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,562 matching jobs that job sites and feeds listed this week, 1,155 (45%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (3)](#tuesday-dec-15-3)
+Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (2)](#tuesday-dec-15-2)
 
 ## Tuesday, Dec 22 (11)
 
@@ -89,13 +87,12 @@ Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) �
 | 8:56 AM | [Senior Software Engineer - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012970) | American Express | Phoenix, AZ, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 | 3:01 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143989) | IBM | New York, United States (hybrid) | 50 |  |
 
-## Tuesday, Dec 15 (3)
+## Tuesday, Dec 15 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Senior Java Developer](https://careers-alliedconsultants.icims.com/jobs/9481/senior-java-developer/job) | Allied Consultants, Inc. | Austin, TX, United States | 50 | senior title, years not stated; staffing/consulting firm: verify it's… |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/20238/senior-software-engineer/job) | Cotiviti | Remote, United States | 45 | 4+ yrs exp; senior title; requires Java; repost |
-| 7:44 PM | [Data Platform Engineer](https://job-boards.greenhouse.io/layerhealth/jobs/5512248008) | Layer Health | Boston, Massachusetts, United States, N… | 45 | 3+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
 
