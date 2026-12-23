@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**176 jobs**, newest first. Updated Tue Dec 22, 7:59 PM CST from 17,110 company job boards and other sources.
+**176 jobs**, newest first. Updated Tue Dec 22, 8:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 115 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,145 matching jobs that job sites and feeds listed this week, 635 (55%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (34)](#wednesday-dec-16-34) · [Tue 15 (2)](#tuesday-dec-15-2)
 
@@ -224,7 +226,7 @@ Jump to: [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) �
 | 11:00 PM | [DevOps Engineer](https://careers-arcwoodenviro.icims.com/jobs/2818/devops-engineer/job) | Arcwood Environmental, LLC | Indianapolis, IN, United States | 60 | 4+ yrs exp |
 | 9:28 PM | [Project Mgmt Support/Infrastructure & Cloud Ops Programmatic SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205273383727_161&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… |  | 65 | location unclear; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (310)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (311)
 
 <details><summary>Show</summary>
 
@@ -237,6 +239,7 @@ Jump to: [Tue 22 (25)](#tuesday-dec-22-25) · [Mon 21 (29)](#monday-dec-21-29) �
 | 8:37 PM | [Senior Citrix Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752157) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 8:35 PM | [Senior Storage Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752147) | CompQsoft, Inc. | Radford, VA, United States | 45 | rules: 3+ yrs exp; senior title; needs: Security Clearance |
 | 8:33 PM | [Senior Windows Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752137) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
+| 8:02 PM | [Sr. Quality Assurance & Reliability Engineer](https://jobs.ashbyhq.com/reliable-robotics/07243e65-78c0-44d3-b180-662ec4a58ba4) | Reliable Robotics | Mountain View, CA | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:45 PM | [Senior IT Ops Engineer, Endpoints](https://job-boards.greenhouse.io/discord/jobs/8989106002) | Discord | San Francisco Bay Area | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:04 PM | [Senior Hardware Reliability Engineer](https://wing.com/careers/8991995002?gh_jid=8991995002) | Wing | Palo Alto, California | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 6:00 PM | [Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749196) | Athenix Cyber & SIGINT Soluti… | Reston, VA, United States | 65 | rules: needs: Active TS/SCI |
