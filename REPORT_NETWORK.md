@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**42 jobs**, newest first. Updated Wed Dec 23, 9:02 AM CST from 17,065 company job boards and other sources.
+**42 jobs**, newest first. Updated Wed Dec 23, 9:25 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 24 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,047 matching jobs that job sites and feeds listed this week, 546 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (9)](#wednesday-dec-16-9)
 
@@ -77,7 +75,7 @@ Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | date only | [Network Security Operations Engineer](https://www.careers.zurich.com/job/Ciudad-de-M%C3%A9xico-Toreo-Network-Security-Operations-Engineer/1380373057/) | Zurich Insurance |  | 55 | 2+ yrs exp; location unclear; network work in the text |
 | 9:59 AM | [Network Tech - Onsite](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173802) | Community Health Systems | Powell, TN, United States; Knoxville, T… | 60 | 2+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
 
 <details><summary>Show</summary>
 
@@ -161,7 +159,6 @@ Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | date only | [IT Systems Administrator III](https://innoflightinc.applytojob.com/apply/QpLI1Xb4mA/IT-Systems-Administrator-III) | Innoflight LLC | San Diego, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | date only | [Network Automation Engineer](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=108117&lang=en) | Lawrence Berkeley National La… |  | 50 | rules: 8+ yrs exp; likely H-1B cap-exempt (verify); asks for 8+ years… |
 | date only | [Network Dev Engineer III - AMZ10617085](https://www.amazon.jobs/en/jobs/10631409/network-dev-engineer-iii-amz10617085) | Amazon Data Services, Inc. | Arlington, Virginia, USA | 23 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
-| 8:45 AM | [Subject Matter Expert Infrastructure Engineer](https://jobs.lever.co/redhorsecorp/cdd5c5ab-a58a-45a5-8140-ede1ed4bd94f) | Redhorse | Herndon, VA (onsite) | 55 | rules: network work in the text; needs: security clearance |
 | 12:00 AM | [Network Engineer Level III](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17418) | Kgs | Arlington, VA, US | 45 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 12:00 AM | [Network Engineer Level II](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17415) | Kgs | Arlington, VA, US | 40 | rules: 5+ yrs exp; needs: security clearance |
 | 12:00 AM | [Network Administrator Level II](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17412) | Kgs | Arlington, VA, US | 40 | rules: 5+ yrs exp; needs: security clearance |
