@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**322 jobs**, newest first. Updated Tue Dec 22, 9:20 PM CST from 17,110 company job boards and other sources.
+**322 jobs**, newest first. Updated Tue Dec 22, 10:00 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-392 repeat listings (same company and title in another place or on another source) are merged into one row.
+393 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,360 matching jobs that job sites and feeds listed this week, 612 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (5)](#tuesday-dec-15-5)
 
@@ -18,6 +20,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:22 PM | [Administrative Support Associate](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202934) | Northwell Health | Valley Stream, Nassau, United States +5… | 85 | entry-level title; 0-2 yrs exp |
 | 8:50 PM | [QA Receiving Inspector I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8fc55aea-97a2-4103-914f-6a4acdee552c&ccId=19000101_000001&jobId=9207763870968_107&lang=en_US) | 8Fc55Aea 97A2 4103 914F 6A4Ac… | Fairfield, CA | 85 | entry-level title; 1+ yrs exp |
 | 5:28 PM | [Receiving Support Associate, Part Time - Willowbrook](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832831) | Ebwh Fa Us2 Oraclecloud Com | Wayne, NJ, United States +3 more | 75 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, South Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832795) | Macy's | Miami Beach, FL, United States | 75 | entry-level title; repost |
@@ -29,7 +32,6 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 1:50 PM | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | Shield | San Diego, CA, US; Arlington, VA, US | 75 | entry-level title |
 | 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +8 more (onsite) | 80 | 1+ yrs exp |
 | 11:46 AM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad422f1a-ff3a-488c-b2e7-550ae6053883) | True Talent Solutions Partners | San Francisco (onsite) | 75 | 0-2 yrs exp; staffing/consulting firm: verify it's real |
-| 11:26 AM | [Administrative Support Associate](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/195902) | Northwell Health | Whitestone, Queens, United States +4 mo… | 85 | entry-level title; 0-2 yrs exp |
 | 11:07 AM | [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Clera | Remote (United States) (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | date only | [Test Technician (Swing)](https://apply.workable.com/vanguard-ems-inc/j/B0191080C6/) | Vanguard EMS | Beaverton, Oregon, United States | 75 | 1+ yrs exp |
 | date only | [Data Center Engineering Operations Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10635053/data-center-engineering-operations-technician-dcc-communities) | Amazon Data Services, Inc. | Clinton, Mississippi, USA | 75 | 1+ yrs exp |
@@ -375,7 +377,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 11:00 PM | [Peer Support Specialist](https://careers-primehealthcare.icims.com/jobs/297140/peer-support-specialist/job) | Prime Healthcare | Chula Vista, CA, United States | 75 | 1+ yrs exp |
 | 10:01 PM | [Software Engineer I  - React](https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95) | Lean TECHniques | Remote (remote) | 82 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1508)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1510)
 
 <details><summary>Show</summary>
 
@@ -389,6 +391,8 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://apply.workable.com/tomorrow-hire/j/38BF729544/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [CMMS Engineer, Amazon Dedicated Cloud](https://www.amazon.jobs/en/jobs/10636292/cmms-engineer-amazon-dedicated-cloud) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 10:46 PM | [Asset Data Specialist I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02307472-7039-4ed3-bacb-7c30eec440ed&ccId=19000101_000001&jobId=9206196287788_39&lang=en_US) | 02307472 7039 4Ed3 Bacb 7C30E… | FORT SMITH, AR; LITTLE ROCK, AR | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 9:25 PM | [Software Engineer, Membership Experience](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) | Chime | San Francisco, CA, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 9:11 PM | [Security Engineer, Public Sector](https://jobs.ashbyhq.com/Serval/f812e0b8-e69e-4bd3-985c-fb0745c9ac64) | Serval | San Francisco (onsite) | 50 | rules: 5+ yrs exp; needs: TS/SCI clearance |
 | 8:22 PM | [Founding Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2c730932-e8c1-48c5-859c-379ae87407a7) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 3+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 8:14 PM | [Cybersecurity Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752030) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
 | 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
@@ -779,7 +783,5 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Software Engineer, AWS and Python](https://apply.workable.com/opendatajobs/j/4A2571EE92/) | Opendatajobs | Washington, District of Columbia, Unite… (remote) | 57 | rules: 4+ yrs exp; needs: requires United States citizenship |
 | date only | [Supply Chain Business Analyst](https://apply.workable.com/new-flyer/j/E3D7A72E65/) | New Flyer | Crookston, Minnesota, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Stability Data Scientist](https://haleon.eightfold.ai/careers/job/563705893199486) | Haleon | Richmond, VA, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [OUSW Data Analyst](https://apply.workable.com/cathexis/j/DCE4EA1D56/) | Cathexis | Washington, Virginia, United States | 45 | rules: 8+ yrs exp; needs: security clearance |
-| date only | [DHTS Application Analyst - Epic Application Support, Ophthalmology De…](https://careers.duke.edu/job/Durham-DHTS-Application-Analyst-Epic-Application-Support%2C-Ophthalmology-Dept-NC-27705/1460321300/) | Duke University | Durham, NC, United States | 50 | rules: 5+ yrs exp; likely H-1B cap-exempt (verify); asks for 5+ years… |
 
 </details>
