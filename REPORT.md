@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**171 jobs**, newest first. Updated Wed Dec 23, 4:00 PM CST from 17,110 company job boards and other sources.
+**171 jobs**, newest first. Updated Wed Dec 23, 4:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,312 matching jobs that job sites and feeds listed this week, 677 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (24)](#wednesday-dec-23-24) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (8)](#wednesday-dec-16-8)
 
@@ -219,12 +221,13 @@ Jump to: [Wed 23 (24)](#wednesday-dec-23-24) · [Tue 22 (24)](#tuesday-dec-22-24
 | 5:24 PM | [System Administrator / IT Operations](https://boards.greenhouse.io/applovin/jobs/4723134006?gh_jid=4723134006) | AppLovin | Palo Alto, CA | 50 |  |
 | 4:55 PM | [Senior DevOps Engineer - (US Night Shift 10pm - 6am)](https://boards.eu.greenhouse.io/nice/jobs/5079824101?gh_jid=5079824101) | NiCE | USA - Remote (remote) | 57 | 4+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (308)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (305)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 5:09 PM | [Network Engineer - Optical Transport](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753916) | FiberLight LLC | Allen, TX, United States | 30 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 5:04 PM | [Configuration Management & ISSO Specialist JM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206066993757_120&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Tampa, FL; Hurlburt Field, FL | 45 | rules: 3+ yrs exp; needs: Security clearance |
 | 4:58 PM | [2D & 3D Geospatial Production Engineer-Sr](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206066993757_90&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL; Fort Campbell, KY | 30 | rules: 8+ yrs exp; senior title; needs: Security clearance |
@@ -513,11 +516,7 @@ Jump to: [Wed 23 (24)](#wednesday-dec-23-24) · [Tue 22 (24)](#tuesday-dec-22-24
 | 4:51 PM | [Senior Quantum Systems Operations Engineer](https://microsoft.eightfold.ai/careers/job/1970393557133878) | Microsoft | Redmond, WA, US (onsite) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 4:28 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/terrapowerllc/jobs/4555555009) | Terrapowerllc | Bellevue, Washington, United States | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:17 PM | [Application Security Engineer](https://jobs.ashbyhq.com/Replicant/4dd8de62-b91c-4901-a383-674fd483c9c9) | Replicant | United States; Canada (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 4:07 PM (seen) | [Build Reliability Engineer (All Levels)](https://impulsespace.pinpointhq.com/en/postings/7b4fd1d2-757d-4214-ae01-4b6faa44ca32) | Impulse Space | Redondo Beach (onsite) | 55 | rules: needs: ITAR |
-| 3:40 PM | [DevOps Engineer](https://jobs.smartrecruiters.com/SOSi1/3743990017496516-devops-engineer) | SOSi | Chantilly, VA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:11 PM | [EHR Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9f6d3bd7-0fad-4912-9947-0228e2258e8a&ccId=19000101_000003&jobId=9201035568686_63&lang=en_US) | 9F6D3Bd7 0Fad 4912 9947 0228E… | FL | 43 | rules: 2+ yrs exp; location unclear; adjacent title, little DevOps/cl… |
-| date only | [IT Systems Administrator III](https://innoflightinc.applytojob.com/apply/QpLI1Xb4mA/IT-Systems-Administrator-III) | Innoflight LLC | San Diego, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: S… |
-| date only | [Production Engineer I](https://jobs.jobvite.com/edgeautonomy-careers/job/oGueBfwJ) | Redwire Defense Tech | San Luis Obispo, California, United Sta… | 70 | rules: entry-level title; 0-2 yrs exp; needs: security clearance |
 | date only | [NPC 2nd shift Build Engineer(E3)- Heterogenous Integration](https://appliedmaterials.eightfold.ai/careers/job/790319408370) | Appliedmaterials | Austin, TX, US (onsite) | 50 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior Linux Kernel Engineer](https://nvidia.eightfold.ai/careers/job/893399358469) | Nvidia | Santa Clara, CA, US (onsite) | 23 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Tech Ops Engineer II - AMZ10590901](https://www.amazon.jobs/en/jobs/10631407/tech-ops-engineer-ii-amz10590901) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 43 | rules: 1+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
