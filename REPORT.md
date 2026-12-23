@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**169 jobs**, newest first. Updated Wed Dec 23, 1:29 PM CST from 17,110 company job boards and other sources.
+**170 jobs**, newest first. Updated Wed Dec 23, 1:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (20)](#wednesday-dec-23-20) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (11)](#wednesday-dec-16-11)
+Coverage check: of 1,286 matching jobs that job sites and feeds listed this week, 669 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 23 (20)
+Jump to: [Wed 23 (21)](#wednesday-dec-23-21) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (11)](#wednesday-dec-16-11)
+
+## Wednesday, Dec 23 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:15 PM | [senior application developer, FinOps Platform & Cloud Cost Insights (…](https://starbucks.eightfold.ai/careers/job/481082556519) | Starbucks | Seattle, WA, US (onsite) | 50 | 4+ yrs exp; senior title |
 | 12:49 PM | [Platform Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4567488009) | Rothera | Chicago, IL, New York City, NY | 60 | 3+ yrs exp |
 | 12:26 PM | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308-customer-reliability-engineer-or-technical-specialist-entry-level-) | Smiths Detection Group | Pasadena, TX, United States +1 more | 80 | entry-level title; sponsors visas; repost |
 | 12:20 PM | [Site Reliability Engineer II](https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992) | Pinecone | New York City (hybrid) | 65 |  |
@@ -217,7 +220,7 @@ Jump to: [Wed 23 (20)](#wednesday-dec-23-20) · [Tue 22 (24)](#tuesday-dec-22-24
 | 3:06 PM | [Senior Platform Engineer](https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8477651) | Recursionpharmaceuticals | Salt Lake City, Utah; Toronto, Ontario | 55 | senior title, years not stated |
 | 2:19 PM | [Azure Senior Developer – Cleared (Polygraph)](https://jobs.lever.co/truetandem/a2454241-6a92-477f-b75c-322cfaf6980c) | Truetandem | Reston, VA (hybrid) | 60 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (321)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (320)
 
 <details><summary>Show</summary>
 
@@ -518,7 +521,6 @@ Jump to: [Wed 23 (20)](#wednesday-dec-23-20) · [Tue 22 (24)](#tuesday-dec-22-24
 | 2:20 PM | [DevSecOps Engineer](https://boards.greenhouse.io/aloyoga/jobs/6279325004?gh_jid=6279325004) | Aloyoga | Beverly Hills LAND, Beverly Hills, CA (… | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 2:19 PM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/numeral/85397912-3c70-4384-bd24-34c3f4dc2cbf) | Numeral | San Francisco (HQ) (hybrid) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:57 PM | [Jr. IT Systems Administrator](https://job-boards.greenhouse.io/coreone/jobs/8989378002) | Coreone | Sterling, VA | 55 | rules: entry-level title; 3+ yrs exp; needs: SECRET Clearance |
-| 12:20 PM | [Azure Cloud DevOps Engineer](https://jobs.workable.com/view/fMnXNa1yvFQXMF8yXVX5ut/hybrid-azure-cloud-devops-engineer-in-alexandria-at-systems-engineering-solutions-corporation) | Systems Engineering Solutions… | Alexandria, Virginia (hybrid) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | date only | [Sr. Systems Engineer, Requirements and Configuration Management, Dire…](https://www.amazon.jobs/en/jobs/10630129/sr-systems-engineer-requirements-and-configuration-management-direct-to-device-amazon-leo) | Amazon Kuiper Manufacturing E… | Austin, Texas, USA | 30 | rules: 7+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [Senior Software Engineer, Agent Infrastructure](https://nvidia.eightfold.ai/careers/job/893399356023) | Nvidia | CA,US (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [System Administrator](https://apply.workable.com/aretum/j/1E1D0417D5/) | Aretum | Melbourne, Florida, United States | 30 | rules: 8+ yrs exp; needs: Public Trust Clearance |
