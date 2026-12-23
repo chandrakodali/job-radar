@@ -1,18 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**42 jobs**, newest first. Updated Tue Dec 22, 6:56 PM CST from 17,110 company job boards and other sources.
+**43 jobs**, newest first. Updated Tue Dec 22, 7:33 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11)
+Coverage check: of 978 matching jobs that job sites and feeds listed this week, 506 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (5)
+Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11)
+
+## Tuesday, Dec 22 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:50 PM | [IT Infrastructure Engineer](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5518804008) | Denverbroncosteamllc | Englewood, CO | 45 | 3+ yrs exp; network work in the text |
+| 5:37 PM | [Network Engineer](https://jobs.workable.com/view/aMTrwzpEifcGdf8U7sXyHg/hybrid-network-engineer-in-san-diego-at-san-diego-county-regional-airport-authority) | San Diego County Regional Air… | San Diego, California (hybrid) | 70 |  |
 | 3:03 PM (seen) | [Network Analyst](https://emergitel.catsone.com/careers/7701-General/jobs/16884305-Network-Analyst-RQ00564/) | Emergitel |  | 45 | location unclear |
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | entry-level title; senior title, years not stated; network work in th… |
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 53 | 3+ yrs exp |
@@ -165,7 +168,7 @@ Jump to: [Tue 22 (5)](#tuesday-dec-22-5) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | 11:00 PM | [Sr. Network Engineer](https://jobs-nffinc.icims.com/jobs/3541/sr.-network-engineer/job) | NFF Inc | Washington, DC, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Systems Engineer - Mid Level](https://hotjobs-teksynap.icims.com/jobs/11976/systems-engineer---mid-level/job) | UNAVAILABLE | Fort Bragg, NC, United States | 30 | rules: 7+ yrs exp; network work in the text; needs: Security Clearance |
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 50 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
-| 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) +1 more (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 48 | rules: no future H-1B sponsorship; needs: ITAR |
 | 6:09 PM | [Senior Network Engineer - Cloud Infrastructure & Zero Trust](https://jobs.workable.com/view/qZDd3SZezAzQsajB94SbdD/remote-senior-network-engineer---cloud-infrastructure-%26-zero-trust-in-washington-at-rcg) | RCG | Washington, District of Columbia (remot… (remote) | 52 | rules: senior title, years not stated; needs: Public Trust Clearance |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
