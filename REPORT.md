@@ -1,17 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**169 jobs**, newest first. Updated Wed Dec 23, 12:29 PM CST from 17,110 company job boards and other sources.
+**169 jobs**, newest first. Updated Wed Dec 23, 12:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-109 repeat listings (same company and title in another place or on another source) are merged into one row.
+110 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (45)](#thursday-dec-17-45) · [Wed 16 (13)](#wednesday-dec-16-13)
+Coverage check: of 1,282 matching jobs that job sites and feeds listed this week, 669 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 23 (17)
+Jump to: [Wed 23 (19)](#wednesday-dec-23-19) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (4)](#sunday-dec-20-4) · [Sat 19 (13)](#saturday-dec-19-13) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (12)](#wednesday-dec-16-12)
+
+## Wednesday, Dec 23 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:26 PM | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308-customer-reliability-engineer-or-technical-specialist-entry-level-) | Smiths Detection Group | Pasadena, TX, United States +1 more | 80 | entry-level title; sponsors visas; repost |
+| 12:20 PM | [Site Reliability Engineer II](https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992) | Pinecone | New York City (hybrid) | 65 |  |
 | 11:28 AM | [Software Engineer II - Observability Engineer](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815992) | JP Morgan Chase | Tampa, FL, United States; Chicago, IL, … | 55 | 3+ yrs exp |
 | 11:17 AM | [IT Systems Administrator](https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c) | OpenArt AI | San Carlos, California, USA (hybrid) | 50 | 3+ yrs exp |
 | 11:15 AM | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/938fe799-b37d-42cb-9552-fb978f6fcf6c) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas; repost |
@@ -149,7 +153,7 @@ Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24
 | 2:00 AM | [Infrastructure Engineer II](https://jobs.mcdonalds.com/job/Chicago-Infrastructure-Engineer-II-IL-60607/1364405100/) | McDonald's | Chicago, IL, United States | 48 | 3+ yrs exp |
 | 1:30 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e) | Composio | San Francisco (onsite) | 63 |  |
 
-## Thursday, Dec 17 (45)
+## Thursday, Dec 17 (44)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -158,7 +162,6 @@ Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24
 | 6:18 PM | [DevOps Engineer](https://job-boards.greenhouse.io/clockworksystems/jobs/6299524004) | Clockwork Systems | On Site, Palo Alto, California | 68 | 2+ yrs exp |
 | 6:09 PM | [Platform Supply Planner, Cloud Infrastructure Business Operations](https://jobs.apple.com/en-us/details/200701342/platform-supply-planner-cloud-infrastructure-business-operations) | Apple | United States of America | 58 |  |
 | 5:17 PM | [Senior Network Reliability Engineer - Cloud Networking](https://careers.roblox.com/jobs/8440680?gh_jid=8440680) | Roblox | San Mateo, CA, United States | 53 | 4+ yrs exp; senior title |
-| 4:10 PM | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobs.smartrecruiters.com/SmithsGroup2/744000167764269-customer-reliability-engineer-or-technical-specialist-entry-level-) | Smiths Detection Group | Pasadena, TX, United States +1 more | 68 | entry-level title |
 | 3:50 PM | [Client Platform Engineer](https://job-boards.greenhouse.io/gusto/jobs/8193619) | Gusto | Denver, CO - Hybrid (hybrid) | 63 |  |
 | 3:41 PM | [Cybersecurity Platform Engineer](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000167761239-cybersecurity-platform-engineer) | JackLinksProteinSnacks | Minneapolis, MN, United States | 58 | 4+ yrs exp; E-Verify |
 | 3:19 PM | [Sr. Android Software Engineer - Infrastructure](https://jobs.smartrecruiters.com/LinkedIn3/744000167759069-sr-android-software-engineer-infrastructure) | LinkedIn | Mountain View, CA, United States (hybrid) | 78 | 2+ yrs exp; senior title; E-Verify |
@@ -199,7 +202,7 @@ Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24
 | 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 | 1:56 AM | [7695 - Senior Analyst MLOps](https://softtek.eightfold.ai/careers/job/893399349274) | Softtek | ES (onsite) | 55 | senior title, years not stated; location unclear |
 
-## Wednesday, Dec 16 (13)
+## Wednesday, Dec 16 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -215,9 +218,8 @@ Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24
 | 3:06 PM | [Senior Platform Engineer](https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8477651) | Recursionpharmaceuticals | Salt Lake City, Utah; Toronto, Ontario | 55 | senior title, years not stated |
 | 2:19 PM | [Azure Senior Developer – Cleared (Polygraph)](https://jobs.lever.co/truetandem/a2454241-6a92-477f-b75c-322cfaf6980c) | Truetandem | Reston, VA (hybrid) | 60 | senior title, years not stated |
 | 1:15 PM | [DevOps Engineer](https://job-boards.greenhouse.io/scoutmotors/jobs/5327273007) | Scout Motors | Charlotte, North Carolina, United States | 60 | 4+ yrs exp |
-| 12:31 PM | [Hybrid Cloud Analyst](https://boards.greenhouse.io/tegnainc/jobs/5319170007?gh_jid=5319170007) | Tegnainc | Any TEGNA Station Location | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (321)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (322)
 
 <details><summary>Show</summary>
 
@@ -246,6 +248,7 @@ Jump to: [Wed 23 (17)](#wednesday-dec-23-17) · [Tue 22 (24)](#tuesday-dec-22-24
 | date only | [Reliability Engineer](https://jobs.cmc.com/job/Jacksonville-Reliability-Engineer-FL-32234/1460981400/) | Commercial Metals | Jacksonville, FL, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior Infrastructure Engineer](https://apply.workable.com/raydar/j/198FAE6B84/) | Raydar | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Ch…](https://www.amazon.jobs/en/jobs/10636723/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Delivery Consultant - DevOps, AWS Professional Services](https://www.amazon.jobs/en/jobs/10636751/delivery-consultant-devops-aws-professional-services) | Amazon Web Services, Inc. | New York, New York, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:24 AM | [Senior Linux System Engineer](https://job-boards.greenhouse.io/gallup/jobs/4552479009) | Gallup | Omaha Riverfront | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:12 AM | [SAP NS2 Digital Adoption Platform DevOps Specialist - Active TS SCI P…](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168781259-sap-ns2-digital-adoption-platform-devops-specialist-active-ts-sci-polygraph-) | SAPITBusinessSysteme | Herndon, Herndon, United States | 65 | rules: needs: Active TS |
 | 9:24 AM | [Platform Engineer](https://jobs.lever.co/jobgether/cf312b5d-0506-4470-b2cf-b577b14466da) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
