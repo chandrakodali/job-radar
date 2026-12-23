@@ -1,20 +1,23 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**43 jobs**, newest first. Updated Tue Dec 22, 7:57 PM CST from 17,110 company job boards and other sources.
+**43 jobs**, newest first. Updated Tue Dec 22, 8:32 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-18 repeat listings (same company and title in another place or on another source) are merged into one row.
+24 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (11)](#wednesday-dec-16-11)
+Coverage check: of 978 matching jobs that job sites and feeds listed this week, 506 (51%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (6)
+Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (10)](#wednesday-dec-16-10)
+
+## Tuesday, Dec 22 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:50 PM | [IT Infrastructure Engineer](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5518804008) | Denverbroncosteamllc | Englewood, CO | 45 | 3+ yrs exp; network work in the text |
 | 5:37 PM | [Network Engineer](https://jobs.workable.com/view/aMTrwzpEifcGdf8U7sXyHg/hybrid-network-engineer-in-san-diego-at-san-diego-county-regional-airport-authority) | San Diego County Regional Air… | San Diego, California (hybrid) | 70 |  |
 | 3:03 PM (seen) | [Network Analyst](https://emergitel.catsone.com/careers/7701-General/jobs/16884305-Network-Analyst-RQ00564/) | Emergitel |  | 45 | location unclear |
+| 2:21 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355180) | Oracle | Nashville, TN, United States | 50 | senior title, years not stated; repost |
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | entry-level title; senior title, years not stated; network work in th… |
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 53 | 3+ yrs exp |
 | 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 70 | location unclear; no future H-1B sponsorship; priority company |
@@ -60,7 +63,7 @@ Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear; network work in the text |
 | 10:53 AM | [.NET Engineer](https://jobs.ashbyhq.com/leantechniques/a62643fe-2eff-4160-8529-4184c7e740e1) | Lean TECHniques | Remote (remote) | 62 |  |
 
-## Wednesday, Dec 16 (11)
+## Wednesday, Dec 16 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -69,14 +72,13 @@ Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | 9:45 PM | [Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d78f952e-d034-4077-9a68-c93dee92e3f7&ccId=19000101_000001&jobId=9201271609429_124&lang=en_US) | D78F952E D034 4077 9A68 C93De… |  | 48 | 4+ yrs exp; location unclear; E-Verify |
 | 4:01 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06742) | Black Box | United States | 85 | entry-level title; 2+ yrs exp |
 | 2:57 PM | [Network Configuration Analyst](https://jobs.workable.com/view/5E747uvPiVauD27vddnnUW/network-configuration-analyst-in-lyndhurst-at-honest-networks) | Honest Networks | Lyndhurst, New Jersey (onsite) | 55 | network work in the text |
-| 1:34 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350090) | Oracle | Nashville, TN, United States | 50 | senior title, years not stated |
 | date only | [Systems Administrator](https://apply.workable.com/thrive-7/j/9D68144750/) | Thrive 7 | United States (remote) | 42 | 3+ yrs exp; network work in the text |
 | date only | [Network Engineer](https://apply.workable.com/pavago/j/52C4B7CE16/) | Pavago | United States (remote) | 57 | 3+ yrs exp |
 | date only | [Network Security Operations Engineer](https://www.careers.zurich.com/job/Ciudad-de-M%C3%A9xico-Toreo-Network-Security-Operations-Engineer/1380373057/) | Zurich Insurance |  | 55 | 2+ yrs exp; location unclear; network work in the text |
 | 9:59 AM | [Network Tech - Onsite](https://fa-evxo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/173802) | Community Health Systems | Powell, TN, United States; Knoxville, T… | 60 | 2+ yrs exp; network work in the text |
 | 8:46 AM | [Jr. Network Administrator](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6291828004) | Two Six Technologies | Tysons, Virginia | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (91)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (90)
 
 <details><summary>Show</summary>
 
@@ -168,7 +170,6 @@ Jump to: [Tue 22 (6)](#tuesday-dec-22-6) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | 8:25 PM | [Network Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736709006?gh_jid=4736709006) | Accenture | San Diego, CA | 50 | rules: 4+ yrs exp; no future H-1B sponsorship; needs: Security cleara… |
 | 8:07 PM | [Senior DevOps Network Engineer - Operations](https://www.five9.com/about/careers/job-detail?gh_jid=6294551004) | Five9 | Irving, TX (Hybrid) (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 48 | rules: no future H-1B sponsorship; needs: ITAR |
-| 6:09 PM | [Senior Network Engineer - Cloud Infrastructure & Zero Trust](https://jobs.workable.com/view/qZDd3SZezAzQsajB94SbdD/remote-senior-network-engineer---cloud-infrastructure-%26-zero-trust-in-washington-at-rcg) | RCG | Washington, District of Columbia (remot… (remote) | 52 | rules: senior title, years not stated; needs: Public Trust Clearance |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:12 PM | [Senior Network Engineer – Cisco & SD-WAN](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7f9a5f9-d10d-44a2-ad0b-6594efa98468&ccId=19000101_000001&jobId=9202675991578_198&lang=en_US) | F7F9A5F9 D10D 44A2 Ad0B 6594E… | Livermore, CA | 30 | rules: 6+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
