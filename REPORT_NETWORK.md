@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**37 jobs**, newest first. Updated Wed Dec 23, 3:56 PM CST from 17,110 company job boards and other sources.
+**36 jobs**, newest first. Updated Wed Dec 23, 4:32 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (4)](#wednesday-dec-16-4)
+Coverage check: of 1,082 matching jobs that job sites and feeds listed this week, 564 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (3)](#wednesday-dec-16-3)
 
 ## Wednesday, Dec 23 (1)
 
@@ -66,21 +68,22 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear; network work in the text |
 | 10:53 AM | [.NET Engineer](https://jobs.ashbyhq.com/leantechniques/a62643fe-2eff-4160-8529-4184c7e740e1) | Lean TECHniques | Remote (remote) | 62 |  |
 
-## Wednesday, Dec 16 (4)
+## Wednesday, Dec 16 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Network Analyst NOC](https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/36078) | Uniti | Mobile, AL, US | 65 |  |
 | 11:00 PM | [IT Administrator](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32349) | Medplast | Laconia, NH, US | 45 | 4+ yrs exp; network work in the text |
 | 9:45 PM | [Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d78f952e-d034-4077-9a68-c93dee92e3f7&ccId=19000101_000001&jobId=9201271609429_124&lang=en_US) | D78F952E D034 4077 9A68 C93De… |  | 48 | 4+ yrs exp; location unclear; E-Verify |
-| 4:01 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06742) | Black Box | United States | 85 | entry-level title; 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (81)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (82)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| 9:37 PM | [Connectivity Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128174846_5&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 12+ yrs exp; senior title; network work in the text; asks for … |
 | 7:42 PM | [Senior Network Transport Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206022671739_77&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 5:09 PM | [Network Engineer - Optical Transport](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753916) | FiberLight LLC | Allen, TX, United States | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 4:28 PM | [SYSTEM ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207709090943_76&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA | 60 | rules: 2+ yrs exp; network work in the text; needs: security clearance |
@@ -154,7 +157,6 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 6:43 PM | [Network Engineer - Enterprise & Lab Infrastructure](https://jobs.workable.com/view/4sAbgph9HriyHqkwwrvmMp/network-engineer---enterprise-%26-lab-infrastructure-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
 | 4:28 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/terrapowerllc/jobs/4555555009) | Terrapowerllc | Bellevue, Washington, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:12 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/mettel/jobs/4736919006) | MetTel | Holmdel, New Jersey, United States | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| date only | [IT Systems Administrator III](https://innoflightinc.applytojob.com/apply/QpLI1Xb4mA/IT-Systems-Administrator-III) | Innoflight LLC | San Diego, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | date only | [Network Automation Engineer](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=108117&lang=en) | Lawrence Berkeley National La… |  | 50 | rules: 8+ yrs exp; likely H-1B cap-exempt (verify); asks for 8+ years… |
 | date only | [Network Dev Engineer III - AMZ10617085](https://www.amazon.jobs/en/jobs/10631409/network-dev-engineer-iii-amz10617085) | Amazon Data Services, Inc. | Arlington, Virginia, USA | 23 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 48 | rules: no future H-1B sponsorship; needs: ITAR |
