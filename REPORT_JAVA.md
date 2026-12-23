@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Wed Dec 23, 7:57 AM CST from 17,110 company job boards and other sources.
+**54 jobs**, newest first. Updated Wed Dec 23, 8:32 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 102 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,712 matching jobs that job sites and feeds listed this week, 1,196 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (10)](#wednesday-dec-16-10)
 
@@ -87,12 +89,13 @@ Jump to: [Tue 22 (12)](#tuesday-dec-22-12) · [Mon 21 (11)](#monday-dec-21-11) �
 | 9:01 AM (seen) | [HPC Senior Software Engineer Java Spring Boot Big Data](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881928-HPC--Senior-Software-Engineer--Java-Spring-Boot-Big-Data/) | Erias |  | 35 | senior title, years not stated; location unclear |
 | 8:56 AM | [Senior Software Engineer - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012970) | American Express | Phoenix, AZ, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (72)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:34 AM | [Software Engineer – Angular III](https://hudsonmanpower.recruitee.com/o/software-engineer-angular-iii) | Hudsonmanpower | Cincinnati, Ohio, United States; Frisco… | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 4:38 PM | [Senior Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693824) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 8+ yrs exp; senior title; requires Java; needs: U.S. Citizensh… |
 | 4:34 PM | [Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693818) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 9+ yrs exp; requires Java; needs: U.S. Citizenship is required |
 | 2:01 PM (seen) | [Enterprise Software Engineer Java REGEX Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16884285-Enterprise--Software-Engineer--Java-REGEX-Python/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
