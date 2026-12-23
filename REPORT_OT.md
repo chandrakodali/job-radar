@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Wed Dec 23, 7:26 AM CST from 17,110 company job boards and other sources.
+**11 jobs**, newest first. Updated Wed Dec 23, 9:03 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 888 matching jobs that job sites and feeds listed this week, 437 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2)
 
@@ -44,12 +46,13 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [F
 | 4:38 PM | [SCADA and Controls Engineer](https://job-boards.greenhouse.io/clearwayjobs/jobs/5322182007) | Clearway Energy | Scottsdale, Arizona, United States | 65 |  |
 | date only | [Controls Engineer](https://apply.workable.com/is-international-services/j/727FBF8631/) | Is International Services | Alpharetta, Georgia, United States | 60 | 2+ yrs exp; OT network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (18)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:35 AM | [Network Engineer](https://jobs.workable.com/view/nwAz5rSqScLSgnRvLcWU9A/hybrid-network-engineer-in-florida-at-qode) | Qode | Florida, Florida (hybrid) | 35 | rules: 8+ yrs exp; OT network work in the text; asks for 8+ years of … |
 | date only | [Industrial Security Analyst - Level 3](https://ngc.eightfold.ai/careers/job/1340076109529) | Ngc | Englewood, CO, US (onsite) | 65 | rules: 3+ yrs exp; senior title; needs: security clearance |
 | 3:53 PM | [Computer Systems Analyst OT II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4203685) | Oak Grove Technologies LLC | Butlerville, IN, United States | 70 | rules: 1+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 | 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
