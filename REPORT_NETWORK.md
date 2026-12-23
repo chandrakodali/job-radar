@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**39 jobs**, newest first. Updated Wed Dec 23, 1:03 PM CST from 17,065 company job boards and other sources.
+**39 jobs**, newest first. Updated Wed Dec 23, 1:26 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 23 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,064 matching jobs that job sites and feeds listed this week, 555 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (5)](#wednesday-dec-16-5)
 
@@ -79,7 +77,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 4:01 PM | [Network Technician I](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/06742) | Black Box | United States | 85 | entry-level title; 2+ yrs exp |
 | 2:57 PM | [Network Configuration Analyst](https://jobs.workable.com/view/5E747uvPiVauD27vddnnUW/network-configuration-analyst-in-lyndhurst-at-honest-networks) | Honest Networks | Lyndhurst, New Jersey (onsite) | 55 | network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (93)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (92)
 
 <details><summary>Show</summary>
 
@@ -161,7 +159,6 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 1:57 PM | [Jr. IT Systems Administrator](https://job-boards.greenhouse.io/coreone/jobs/8989378002) | Coreone | Sterling, VA | 55 | rules: entry-level title; 3+ yrs exp; network work in the text; needs… |
 | 1:40 PM | [Network Security Analyst / C-UAS](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4736377) | E926C1C8 23Ba 4Afe 9A02 2F0F8… | USA | 65 | rules: needs: Security Clearance |
 | 1:26 PM | [Mid-Level Network Administrator](https://jobs.workable.com/view/12XZSScFQDfJjnThFBx93h/mid-level-network-administrator-in-hill-air-force-base-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Hill Air Force Base, Utah (onsite) | 70 | rules: needs: security clearance |
-| 1:17 PM | [Senior Unified Communications Engineer](https://jobs.smartrecruiters.com/StanfordMedicineChildrensHealth/3743990017491311-senior-unified-communications-engineer) | StanfordMedicineChildrensHeal… | PALO ALTO, CA, United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Network Engineer](https://rpigroup.applytojob.com/apply/gVPqpcMH0w/Network-Engineer) | RPI Group Inc | Jacksonville, NC | 45 | rules: 5+ yrs exp; needs: security clearance |
 | date only | [IT Systems Administrator III](https://innoflightinc.applytojob.com/apply/QpLI1Xb4mA/IT-Systems-Administrator-III) | Innoflight LLC | San Diego, CA | 25 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; network … |
 | date only | [Network Automation Engineer](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=108117&lang=en) | Lawrence Berkeley National La… |  | 50 | rules: 8+ yrs exp; likely H-1B cap-exempt (verify); asks for 8+ years… |
