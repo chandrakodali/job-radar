@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**313 jobs**, newest first. Updated Wed Dec 23, 5:24 AM CST from 17,110 company job boards and other sources.
+**314 jobs**, newest first. Updated Wed Dec 23, 5:52 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 387 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (54)](#friday-dec-18-54) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (57)](#wednesday-dec-16-57)
+Coverage check: of 1,401 matching jobs that job sites and feeds listed this week, 622 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 23 (2)
+Jump to: [Wed 23 (3)](#wednesday-dec-23-3) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (54)](#friday-dec-18-54) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (57)](#wednesday-dec-16-57)
+
+## Wednesday, Dec 23 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Forensic Regulatory Data Analyst](https://apply.workable.com/utilisave-llc-1/j/007648F7EF/) | UtiliSave | New York, New York, United States +1 mo… (remote) | 72 | 1+ yrs exp |
+| date only | [Junior Platform Engineer](https://milltech.bamboohr.com/careers/202) | Milltech | Remote | 80 | entry-level title; 0-2 yrs exp; location unclear |
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6805) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 
 ## Tuesday, Dec 22 (47)
@@ -361,7 +364,7 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 8:01 AM | [Test Engineer](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/2507417) | Hctz Fa Us2 Oraclecloud Com | Mountain Top, PA, United States | 75 | entry level (from the text) |
 | 6:09 AM | [Merchandising Support Associate - Mens, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831557) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1514)
 
 <details><summary>Show</summary>
 
@@ -377,6 +380,12 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Database Reliability Engineer (ElasticSearch/OpenSearch)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030728EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Data Engineer](https://dth.avature.net/en_US/careers/JobDetail/Data-Engineer/27811) | Delta Global Technology Hub |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Machine Learning Engineer, AI Expert](https://apply.workable.com/weekday-1/j/19922D85BD/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Web Developer (Short Term)](https://apply.workable.com/tomorrow-hire/j/F4677D37EF/) | Tomorrow Hire | Richmond, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
+| date only | [Platform Engineer](https://milltech.bamboohr.com/careers/201) | Milltech | Remote | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 5:49 AM | [Master Data / Product Change Analyst](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/13523) | Hcjy Fa Us2 Oraclecloud Com | Fareham, Hampshire, United Kingdom; Vic… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:31 AM | [Master Data / Product Change Analyst](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13524) | Cooper Companies | Fareham, Hampshire, United Kingdom; Jua… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:26 AM | [Information Security Engineer / GRC](https://jobs.ashbyhq.com/ARQ/8c65ba98-0c57-4cbc-b5d5-7258308d0342) | ARQ | London; Mexico City; Buenos Aires; São … (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:23 AM | [IT AUTOMATION AND MONITORING ENGINEER](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017603132-it-automation-and-monitoring-engineer) | Cityofnewyork | New York City, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 4:48 AM | [Junior AI Automation Engineer](https://jobs.smartrecruiters.com/Miratech1/744000168718519-junior-ai-automation-engineer) | Miratech1 | Canada, US, United States (remote) | 67 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
 | 4:31 AM | [Software Engineer, AI Expert](https://jobs.lever.co/jobgether/37923be6-7a34-4ae1-a193-21733188ca0a) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:00 AM | [Systems Engineer](https://jobs.lever.co/jobgether/ea55252a-bb43-4722-8a22-b5224503197a) | Jobgether | Ohio (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -479,7 +488,6 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 12:30 PM (seen) | [Software Engineer Avionics Display Applications](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16884231-Software-Engineer--Avionics-Display-Applications/) | Realtime |  | 25 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 12:30 PM (seen) | [Software Engineer Aircraft Surveillance Systems](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16884226-Software-Engineer--Aircraft-Surveillance-Systems/) | Realtime |  | 25 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 12:15 PM | [Mid-Level Software Engineer](https://jobs.ashbyhq.com/Clera/fde68494-614d-4ec3-adfd-c2b8d541b351) | Clera | United States (Remote) +1 more (remote) | 42 | rules: 5+ yrs exp; needs: Must be a US citizen |
-| 12:12 PM | [Master Data/Product Change Analyst (12 Month Contract)](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13526) | Cooper Companies | Juana Diaz, Puerto Rico; Victor, NY, Un… (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:10 PM | [Systems Administrator](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4565994009) | IEM | Jacksonville, Florida, United States; U… (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:10 PM | [MTS, Technical Support](https://eidg.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/3239) | Eidg Fa Us6 Oraclecloud Com | Fremont, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 12:08 PM | [Quality Assurance Analyst](https://jobs.smartrecruiters.com/SOSi1/3743990017590166-quality-assurance-analyst) | SOSi | Fort Belvoir, VA, United States | 45 | rules: 5+ yrs exp; needs: security clearance |
@@ -762,10 +770,5 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 11:03 AM | [Security Software Engineer, Application Security](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399979) | Peloton | New York, New York (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:03 AM | [Financial Systems & Controls Consultant](https://jobs.lever.co/protective/858b068c-e381-4cd3-98e0-a8d54ede47d2) | Protective Life | Birmingham, AL (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:01 AM | [AI Infrastructure Engineer](https://jobs.ashbyhq.com/playerzero/388aec5c-6b3b-43d9-9bf0-0eb98d78f3da) | Playerzero | San Francisco (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [IT Field Technician - On Call - Greater Cleveland & Cuyahoga County, …](https://apply.workable.com/geeks-on-site/j/929DEDB8C8/) | Geeks On Site | Cleveland, Ohio, United States +41 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| date only | [Software Development Engineer, Ads AI Core Infra](https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra) | Amazon.com Services LLC | Seattle, Washington, USA +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [24695 - Experienced Software Tester (Sensors System)](https://careers.quality-ai.com/job/Petach-_-Tikva-24695-Experienced-Software-Tester-%28Sensors-System%29/62535344/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
-| date only | [24688 - Quality Automation Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24688-Quality-Automation-Engineer/62535844/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 
 </details>
