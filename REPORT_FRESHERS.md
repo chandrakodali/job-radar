@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**311 jobs**, newest first. Updated Wed Dec 23, 9:00 AM CST from 17,065 company job boards and other sources.
+**309 jobs**, newest first. Updated Wed Dec 23, 9:23 AM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-399 repeat listings (same company and title in another place or on another source) are merged into one row.
+398 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,414 matching jobs that job sites and feeds listed this week, 626 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (52)](#wednesday-dec-16-52)
+Jump to: [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (50)](#wednesday-dec-16-50)
 
 ## Wednesday, Dec 23 (8)
 
@@ -304,7 +302,7 @@ Jump to: [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (52)
+## Wednesday, Dec 16 (50)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -358,8 +356,6 @@ Jump to: [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [IT Data Engineer I (AI/LLM's)](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM's%29-GA-31999/1459299500/) | Aflac | GA, United States | 70 | entry-level title; 0-2 yrs exp |
 | 10:44 AM | [Customer Support Engineer](https://jobs.ashbyhq.com/codat/68160f0e-b0f7-4e98-9996-fa740ad133dd) | Codat | New York (hybrid) | 68 | 1+ yrs exp |
 | 10:38 AM | [Data Analyst](https://job-boards.greenhouse.io/strivehealth/jobs/4736662006) | Strivehealth | Denver, CO (hybrid) | 75 | 1+ yrs exp; no future H-1B sponsorship |
-| 9:23 AM | [Associate Platform Specialist, Apple Ads](https://jobs.apple.com/en-us/details/200689535/associate-platform-specialist-apple-ads) | Apple | United States of America | 75 | entry-level title |
-| 9:23 AM | [Full Stack Software Workflow Engineer (PHP)](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69247) | Hdox Fa Us6 Oraclecloud Com | Marlborough, MA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1517)
 
