@@ -1,12 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**38 jobs**, newest first. Updated Wed Dec 23, 11:26 AM CST from 17,110 company job boards and other sources.
+**39 jobs**, newest first. Updated Wed Dec 23, 12:01 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 23 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (5)](#wednesday-dec-16-5)
+Coverage check: of 1,064 matching jobs that job sites and feeds listed this week, 555 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (9)](#thursday-dec-17-9) · [Wed 16 (5)](#wednesday-dec-16-5)
+
+## Wednesday, Dec 23 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 11:17 AM | [IT Systems Administrator](https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c) | OpenArt AI | San Carlos, California, USA (hybrid) | 50 | 3+ yrs exp; network work in the text |
 
 ## Tuesday, Dec 22 (7)
 
@@ -83,6 +91,7 @@ Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/D0B05A8A94/) | qode.world | Florida, Florida, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 9:02 AM | [Resident Network Engineer](https://jobs.ashbyhq.com/Vultr/1d505fc8-4688-4fd1-949e-9896c6a499ac) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:35 AM | [Network Engineer](https://jobs.workable.com/view/nwAz5rSqScLSgnRvLcWU9A/hybrid-network-engineer-in-florida-at-qode) | Qode | Florida, Florida (hybrid) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 11:00 PM | [Network Engineer Senior II](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33226) | Asrcfh | Aberdeen Proving Ground, MD, US | 40 | rules: 9+ yrs exp; senior title; needs: Secret clearance |
 | 8:37 PM | [Senior Citrix Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752157) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:33 PM | [Senior Windows Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752137) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 50 | rules: 3+ yrs exp; E-Verify; network work in the text; needs: Secret … |
@@ -147,7 +156,6 @@ Jump to: [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [F
 | 8:09 PM | [Network Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739342) | CompQsoft, Inc. | KITTERY, ME, United States (remote) | 62 | rules: needs: ts   Clearance |
 | 6:53 PM | [Network Administrator III](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003750) | GCI | United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 6:43 PM | [Network Engineer - Enterprise & Lab Infrastructure](https://jobs.workable.com/view/4sAbgph9HriyHqkwwrvmMp/network-engineer---enterprise-%26-lab-infrastructure-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
-| 5:10 PM | [SR. SYSTEMS ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207651338357_104&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Ventura, CA | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
 | 4:28 PM | [Senior Network Engineer](https://job-boards.greenhouse.io/terrapowerllc/jobs/4555555009) | Terrapowerllc | Bellevue, Washington, United States | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 4:12 PM | [Senior Network Security Engineer](https://job-boards.greenhouse.io/mettel/jobs/4736919006) | MetTel | Holmdel, New Jersey, United States | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 1:57 PM | [Jr. IT Systems Administrator](https://job-boards.greenhouse.io/coreone/jobs/8989378002) | Coreone | Sterling, VA | 55 | rules: entry-level title; 3+ yrs exp; network work in the text; needs… |
