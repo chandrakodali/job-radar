@@ -167,20 +167,23 @@ See all writing
 December 8, 2026 Don’t Judge a Benchmark by its Cover: We Found 51 Defects in BEAM
 December 6, 2026 We built a memory plugin for Antigravity (sharp recall, light on tokens)
 November 25, 2026 We cracked open ChatGPT's memory and built a plugin that makes it insane
-YOUR PRIVACY
-Keep it essential, or choose what you’re comfortable sharing. The site works either way.
 Essential
 Always on
-Remember your privacy choices and keep the site secure. These don’t require consent.
+Keep the site secure and remember your choices.
 Site analytics
+See which pages people visit and how well they work.
+Details
+PostHog
 Page views, clicks, and performance help us improve the site. No session recordings.
-PostHog · Storage details
 Ads & referrals
+Measure ads and referrals. Ad partners may personalize ads based on your visits.
+Reddit Pixel · Google Ads · Dub
 Measure Reddit and Google Ads campaigns and credit partners for referrals. Reddit and Google may use visit data to personalise ads.
-Reddit Pixel · Google Ads · Dub · Storage details
 Company insights
+Use your IP address to see which company may be visiting.
+Snitcher
 Snitcher uses your IP address, page visits, and device information to identify the business visiting us.
-Snitcher · Storage details
 Browser/device identifier: up to 1 year. Visit session: 30 minutes after activity. Privacy details
 Embedded content
-YouTube · Vimeo · X · Anthropic · Storage details
+Show videos, posts and interactive content from other sites.
+YouTube · Vimeo · X · Anthropic

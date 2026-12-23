@@ -42,12 +42,12 @@ Submit your resume and tell us what you're looking for. We'll keep your informat
 LATEST BLOGS
 Find Out What's Happening At Improving
 Want to learn what it's like to work for Improving? Discover some of our blogs that showcase the company culture.
+Lessons Learned on the Journey from AI Prototype to Production
+An AI prototype that works isn't a production system. Three lessons on governed data, batch processing and why specialization doesn't always mean more agents.
 Evaluation Harness Design: How to Measure Whether Your AI Outputs Are Actually Good
 An LLM evaluation framework gives you proof of AI quality. See the four artifacts to ask any GenAI vendor for, and the question that exposes weak testing.
 How to Build an Enterprise AI Chatbot That Actually Solves Problems
 AI chatbot development services should catch wrong answers before customers do. See how three reasoning tracks and smart handoffs make enterprise bots safer.
-Designing Reliable Hybrid AI Architecture for Enterprises
-Learn how to build a hybrid AI architecture with enterprise AI governance and audit trails that explain any output without re-running the model.
 FAQS
 Popular Questions About Working at Improving
 Still have questions about working at Improving? Below, we answer some of the most common inquiries we receive. If you still can't find what you’re looking for, feel free to reach out using the form below and our team will be happy to help.

@@ -34,7 +34,7 @@ Developers
 API reference Changelog Community Documentation Build with AI agents For AI agents
 Company
 Resources
-The future of AI billing Launch weeks The monetization academy Billing glossary Blog Knowledge base Stripe fee calculator
+The future of AI billing Launch weeks The monetization academy Billing glossary The Collection Blog Knowledge base Stripe fee calculator
 Connect
 GitHub LinkedIn Slack Youtube X (Twitter)
 All systems normal

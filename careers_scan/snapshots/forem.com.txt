@@ -13,75 +13,74 @@ Dec 22
 # discuss
 # beginners
 # career
-83 reactions
-58 comments
+101 reactions
+76 comments
 2 min read
-5 ways to practice a tech talk (or your next standup) before it counts
-James Anderson
-# productivity
-# webdev
-19 reactions
-3 comments
-3 min read
-2026: A Different Way to Measure Progress
-Yonka Ivanova
-# community
-# learning
-# personalgrowth
-2 reactions
-Add Comment
-5 min read
-How to Practice System Design Interviews
-Jonathan Tsen
-# systemdesign
-# interview
-# architecture
-6 min read
-48% of software jobs in Europe are hybrid. In the US, it's 24%.
-MobiusEngine Jobs
-# programming
-# datascience
-5 React Native questions on React internals and performance I ask senior candidates, with follow-ups (2026, part 3)
-Rinav Rishan
-# reactnative
-# javascript
-7 min read
-2026: the crm, a framework, and a first real customer
-Chandraprakash Darji
-# ai
-# startup
-2 comments
-Building Successful Products using excellent PM practices.
-Salem Evbogbai
-# productmanagement
-# leadership
-How to find new grad software engineer jobs in 2027: free sources compared, with counts
-Xingji Yan
-# jobsearch
-# github
-8 min read
-90 Days as a new Product Management Hire.
-Furniture, not Jenga: design so one vendor can't take down your stack
-Jason Spight
-# softwareengineering
-# codenewbie
+What the Hack? Students on What They Really Learn at Hackathons
+MLH Team
+for Major League Hacking (MLH)
+# hackathon
+5 reactions
+1 comment
 1 min read
-What 16 years of running one SaaS taught me
-Carey
-for FreshStore
+Rebuilding Engineering Culture from the Ground Up: Moving Beyond Surface-Level AI
+Debashish Ghosal
+Dec 23
+# ai
+# productivity
+10 reactions
+8 min read
+Why staff go back to Excel after you ship the new system
+Muhammadamin
+# webdev
+# ux
+Add Comment
+3 min read
+I manage 120 vehicles by day. At night I built 3 free tools
+Catalin Costache
+# showdev
 # saas
+How to Scrape Just Join IT Jobs with Python (Salary Data)
+John Philip
+# tutorial
+# webscraping
+# python
+How to pay for a Claude certification exam from Pakistan
+Abdullah Moazzam
+# claude
+# certification
+# pakistan
+7 min read
+A clean GitHub README template for backend engineers
+Rasesh Nagendra
+# github
+# backend
+How to list a degree you did not finish on a resume
+Templuno
+# resume
+# ats
+# jobsearch
 4 min read
-Your first paycheck is a system, not a spending budget
-Nick Rio
-# money
-# personalfinance
-AI Engineer jobs in 2026: salary, skills and hiring
-Zorky
-# jobs
-# data
-10 min read
-8 Questions I Ask Before Writing Any Freelance Project Quote (Free 5-File Starter Pack)
-Ziad Taha
+Fractional CTO vs a Technical Partner: Who Decides, and Who Ships
+Somnath Khadanga
+# startup
+# leadership
+The Same 100 Auto-Applications: €8.99, $39.99, or $99 Upfront
+Work Cheatkey
+12 min read
+How to scrape Greenhouse, Lever, Ashby and Workday jobs (with salaries), no login needed
+Monta S
+# api
+Prompts are not magic words: write instructions your team can reuse
+Ayesha
+UPI Hit 824 Million Payments a Day — The Tech Behind It, Explained
+Skills 101
+# programming
+# interview
+6 min read
+I Tried to Land Freelance Work on 3 Major Platforms. Here's What Actually Blocks New Accounts.
+Kai Zhou
+# freelance
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled

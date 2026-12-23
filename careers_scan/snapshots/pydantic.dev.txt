@@ -19,7 +19,7 @@ GitHub stars
 Across our open-source projects
 Pydantic 30.0k
 Pydantic AI 21.8k
-Monty 9.3k
+Monty 9.4k
 Logfire 4.6k
 The Pydantic Open Source Fund
 For too long the open source ecosystem has been taken for granted. We're proud to be part of the movement to change that. Pydantic is a member
