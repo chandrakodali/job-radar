@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**317 jobs**, newest first. Updated Tue Dec 22, 11:23 PM CST from 17,110 company job boards and other sources.
+**318 jobs**, newest first. Updated Wed Dec 23, 12:00 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 393 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61)
+Coverage check: of 1,374 matching jobs that job sites and feeds listed this week, 616 (44%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (62)](#wednesday-dec-16-62)
 
 ## Wednesday, Dec 23 (1)
 
@@ -299,7 +301,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (61)
+## Wednesday, Dec 16 (62)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -351,6 +353,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Applied AI Engineer (Forward Deployed)](https://apply.workable.com/jeffreym-consulting/j/992F511F7E/) | JeffreyM Consulting | San Francisco, California, United States | 70 | 1+ yrs exp; staffing/consulting firm: verify it's real |
 | date only | [Growth & Creative Rotational Program](https://bookofthemonth.applytojob.com/apply/ZbhZHbAxQC/Growth-Creative-Rotational-Program) | Book of the Month | New York, NY | 75 | entry-level title |
 | date only | [Security Engineer I, RTA Security Engineering](https://www.amazon.jobs/en/jobs/10631544/security-engineer-i-rta-security-engineering) | Amazon.com Services LLC | Seattle, Washington, USA | 75 | entry-level title |
+| date only | [IT Data Engineer I (AI/LLM's)](https://careers.aflac.com/job/IT-Data-Engineer-I-%28AILLM's%29-GA-31999/1459299500/) | Aflac | GA, United States | 70 | entry-level title; 0-2 yrs exp |
 | 10:44 AM | [Customer Support Engineer](https://jobs.ashbyhq.com/codat/68160f0e-b0f7-4e98-9996-fa740ad133dd) | Codat | New York (hybrid) | 68 | 1+ yrs exp |
 | 10:38 AM | [Data Analyst](https://job-boards.greenhouse.io/strivehealth/jobs/4736662006) | Strivehealth | Denver, CO (hybrid) | 75 | 1+ yrs exp; no future H-1B sponsorship |
 | 9:23 AM | [Associate Platform Specialist, Apple Ads](https://jobs.apple.com/en-us/details/200689535/associate-platform-specialist-apple-ads) | Apple | United States of America | 75 | entry-level title |
@@ -378,6 +381,8 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Cloud Forensic Investigator - Digital Forensics & Incident Response (…](https://apply.workable.com/tomorrow-hire/j/4E8C5849DA/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://apply.workable.com/tomorrow-hire/j/38BF729544/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [CMMS Engineer, Amazon Dedicated Cloud](https://www.amazon.jobs/en/jobs/10636292/cmms-engineer-amazon-dedicated-cloud) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
+| date only | [Database Reliability Engineer (ElasticSearch/OpenSearch)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030728EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 11:38 PM | [Software Engineer](https://jobs.ashbyhq.com/nowadays/05f3b81e-a218-4904-b18d-73d2267a84b6) | Nowadays | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:46 PM | [Asset Data Specialist I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02307472-7039-4ed3-bacb-7c30eec440ed&ccId=19000101_000001&jobId=9206196287788_39&lang=en_US) | 02307472 7039 4Ed3 Bacb 7C30E… | FORT SMITH, AR; LITTLE ROCK, AR | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 9:25 PM | [Software Engineer, Membership Experience](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) | Chime | San Francisco, CA, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 9:11 PM | [Security Engineer, Public Sector](https://jobs.ashbyhq.com/Serval/f812e0b8-e69e-4bd3-985c-fb0745c9ac64) | Serval | San Francisco (onsite) | 50 | rules: 5+ yrs exp; needs: TS/SCI clearance |
@@ -769,7 +774,5 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Junior Systems Analyst](https://apply.workable.com/cathexis/j/DABD25C360/) | Cathexis | Arlington, Virginia, United States | 85 | rules: entry-level title; 1+ yrs exp; needs: Secret clearance |
 | date only | [IT Specialist / Deskside Support Engineer](https://apply.workable.com/ignite-33/j/437DAB05C3/) | Ignite 33 | Washington, District of Columbia, Unite… | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Engineer, AWS and Python](https://apply.workable.com/opendatajobs/j/4A2571EE92/) | Opendatajobs | Washington, District of Columbia, Unite… (remote) | 57 | rules: 4+ yrs exp; needs: requires United States citizenship |
-| date only | [Supply Chain Business Analyst](https://apply.workable.com/new-flyer/j/E3D7A72E65/) | New Flyer | Crookston, Minnesota, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Stability Data Scientist](https://haleon.eightfold.ai/careers/job/563705893199486) | Haleon | Richmond, VA, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
