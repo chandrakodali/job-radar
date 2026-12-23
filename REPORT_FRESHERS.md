@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**306 jobs**, newest first. Updated Wed Dec 23, 12:00 PM CST from 17,065 company job boards and other sources.
+**300 jobs**, newest first. Updated Wed Dec 23, 12:23 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-333 repeat listings (same company and title in another place or on another source) are merged into one row.
+332 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,427 matching jobs that job sites and feeds listed this week, 630 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (77)](#thursday-dec-17-77) · [Wed 16 (30)](#wednesday-dec-16-30)
+Jump to: [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (77)](#thursday-dec-17-77) · [Wed 16 (24)](#wednesday-dec-16-24)
 
 ## Wednesday, Dec 23 (26)
 
@@ -321,7 +319,7 @@ Jump to: [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (47)](#tuesday-dec-22-47
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (30)
+## Wednesday, Dec 16 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -349,12 +347,6 @@ Jump to: [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (47)](#tuesday-dec-22-47
 | 12:57 PM | [AI Data Engineer Associate](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116544) | Grant Thornton | Edison, NJ, United States; Atlanta, GA,… | 90 | entry-level title; 1+ yrs exp; sponsors visas |
 | 12:47 PM | [Mammography Van Imaging Support Specialist (Per Diem, Day)](https://erou.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5742) | Erou Fa Us2 Oraclecloud Com | Fairfield, CA, United States (onsite) | 80 | 1+ yrs exp |
 | 12:29 PM | [Rotational Development Program - Systems Engineer - PS](https://jobs.smartrecruiters.com/BoschGroup/744000167502279-rotational-development-program-systems-engineer-ps) | Robert Bosch Venture Capital | Farmington Hills, MI, United States | 80 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
-| 12:21 PM | [Associate Solutions Engineer](https://job-boards.greenhouse.io/boxinc/jobs/8486389) | Box | New York, NY, United States | 85 | entry-level title; 1+ yrs exp |
-| 12:16 PM | [Junior Salesforce Developer](https://jobs.workable.com/view/iePjzmGMsp4YBhmcN3pLZR/remote-junior-salesforce-developer-in-denver-at-ace-it-careers) | Ace IT Careers | Denver, Colorado (remote) (remote) | 82 | entry-level title; 1+ yrs exp |
-| 12:13 PM | [Software Engineer New Grad, Machine Learning Platform - Quora (Remote)](https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0) | Quora | Remote - Multiple Locations; United Sta… (remote) | 72 | entry-level title |
-| 12:10 PM | [QA Tester - Manual, Automation & AI-Assisted Testing](https://jobs.workable.com/view/7UopwUAWaf97jN6SjH7YR2/remote-qa-tester---manual%2C-automation-%26-ai-assisted-testing-in-denver-at-ace-it-careers) | Ace IT Careers | Denver, Colorado (remote) (remote) | 72 | 1+ yrs exp |
-| 12:05 PM | [Junior API & Database Tester](https://jobs.workable.com/view/63PDNvjNoWEQHfdF1onU1n/remote-junior-api-%26-database-tester-in-wilmington-at-ace-it-careers) | Ace IT Careers | Wilmington, Delaware (remote) (remote) | 72 | entry-level title |
-| 12:00 PM | [GBM - Public Dept-New York-Associate-Software Engineering](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191547) | Goldman Sachs | New York, NY, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1491)
 
