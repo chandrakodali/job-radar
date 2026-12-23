@@ -1,14 +1,13 @@
 # Auto Radar: latest matches
 
-Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Tue Dec 22, 08:26 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (10)
+## Posted in the last 24 hours (9)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
-| 84 | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | Dec 22 | ISO 26262, MISRA C, Functional safety, C, CAN/CAN FD, C++, Git, Python | Embedded Linux/kernel, ROS, Multicore/concurrency, GPU/CUDA | 3+ yrs |
 | 80 | [Basic Software Architecture Engineer](https://careers.stellantis.com/job/24340741/basic-software-architecture-engineer-auburn-hills-mi/) | Stellantis | Auburn Hills, MI, US | Dec 22 | AUTOSAR Classic, DaVinci Developer/Configurator, MISRA C, Functional safety, C, Embedded … | BSW/MCAL configuration, dSPACE, Multicore/concurrency, Debu… | 5+ yrs |
 | 70 | [Senior Software Architect - ADAS Compute Platform](https://jobs.smartrecruiters.com/BoschGroup/744000168633770-senior-software-architect-adas-compute-platform) | Bosch | Plymouth, MI, United States (hybrid) | Dec 22 | ADAS, ISO 26262, Embedded software, SIL testing, Functional safety, ASPICE, SWC/RTE desig… | Embedded Linux/kernel, RTOS, QNX, Multicore/concurrency | 8+ yrs; stretch: senior-level title |
 | 68 | [Functional Safety Engineer](https://jobs.ashbyhq.com/hive-autonomy/23c07c19-6311-4897-a87f-818514e1788b) | Hive Autonomy | Austin, Texas; London (hybrid) | Dec 22 | Functional safety | – |  |
@@ -19,9 +18,9 @@ Last new match: **Tue Dec 22, 08:26 PM EST**. Score is 0–100 and uses no AI: t
 | 51 | [Contact Durability Engineer](https://careers.stellantis.com/job/24342552/contact-durability-engineer-chelsea-mi/) | Stellantis | Chelsea, MI, US | Dec 22 | Automotive software | Powertrain/engine/transmission |  |
 | 49 | [Senior Software Development Engineer- Connected Vehicle Data Platforms](https://careers.stellantis.com/job/24340740/senior-software-development-engineer-connected-vehicle-data-platforms-auburn-hills-mi/) | Stellantis | Auburn Hills, MI, US | Dec 22 | AUTOSAR Classic, CAN/CAN FD, Code reviews | Embedded Linux/kernel, Automotive Ethernet/SOME-IP, QNX, Ja… | 8+ yrs |
 
-## Found in the last 60 days, posted earlier (2224)
+## Found in the last 60 days, posted earlier (2225)
 
-Showing the 400 best of 2224; the rest are in the full history file.
+Showing the 400 best of 2225; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -37,7 +36,7 @@ Showing the 400 best of 2224; the rest are in the full history file.
 | 87 | [Senior Software Engineer, ADAS Feature Integration](https://lucidmotors.com/careers/search/5216837007?gh_jid=5216837007) | Lucid Motors | Southfield, MI | Aug 26 | Functional safety, ADAS, SIL testing, C, Requirements engineering, C++, ECU software, Emb… | – | 5+ yrs; open 118 days |
 | 87 | [Vehicle Controls Engineer](https://jobs.paccar.com/job/Kirkland-Vehicle-Controls-Engineer-WA-98033/1455765133/) | PACCAR | Kirkland, WA, United States | Nov 08 | Simulink, ISO 26262, ASPICE, MATLAB, IBM DOORS/DNG, Requirements engineering, Agile/Scrum… | – | 1+ yrs; E-Verify |
 | 87 | [ADAS Surround View Camera Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74469) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Nov 20 | Simulink, Stateflow, Model-based design, ISO 26262, ADAS, MIL testing, SIL testing, Funct… | HIL testing, Powertrain/engine/transmission, Perception/com… | 3+ yrs; repost |
-| 86 | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9200931715942_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | Sep 16 | ISO 26262, Functional safety, Embedded software, C, CAN/CAN FD, Automotive software, Cont… | – | 2+ yrs; open 97 days |
+| 86 | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9200931715942_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… | Kansas City, KS | Sep 16 | ISO 26262, Functional safety, Embedded software, C, CAN/CAN FD, Automotive software, Cont… | – | 2+ yrs; open 98 days |
 | 86 | [ADAS Surround View Camera Feature Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/71436) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 01 | Simulink, Stateflow, Model-based design, ISO 26262, ADAS, MIL testing, SIL testing, Funct… | HIL testing, Powertrain/engine/transmission, Perception/com… | 3+ yrs; open 82 days |
 | 86 | [Functional Safety Engineer](https://jobs.paccar.com/job/Lewisville-Functional-Safety-Engineer-TX-75067/1458173333/) | PACCAR | Lewisville, TX, United States | Nov 16 | ISO 26262, Functional safety, Requirements engineering, IBM DOORS/DNG, ASPICE, Requiremen… | – | 2+ yrs; repost |
 | 86 | [ADAS/AD Algorithm Developer](https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Troy-MI---USA/ADAS-AD-Algorithm-Developer_J000706407) | Aptiv | Troy, MI - USA | Nov 17 | Simulink, Stateflow, ASPICE, ADAS, MATLAB, Vehicle dynamics/chassis, Agile/Scrum/Jira | SOTIF (ISO 21448) | 2+ yrs |
@@ -72,6 +71,7 @@ Showing the 400 best of 2224; the rest are in the full history file.
 | 84 | [Senior Software Developer in Test](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75374) | Ford Motor Company | Palo Alto, CA, United States (hybrid) | Dec 14 | ISO 26262, SIL testing, C, CAN/CAN FD, Embedded software, SWC/RTE design, C++, Unit testi… | HIL testing, Hardware design (FPGA/PCB/analog), Battery/BMS… | 3+ yrs; sponsors visas |
 | 84 | [Associate Vehicle Controls Engineer](https://jobs.paccar.com/job/Kirkland-Associate-Vehicle-Controls-Engineer-WA-98033/1466553033/) | PACCAR | Kirkland, WA, United States | Dec 14 | Simulink, ASPICE, MATLAB, IBM DOORS/DNG, ADAS, V-model, Software integration/build/releas… | – | 0+ yrs; entry-level title; E-Verify |
 | 84 | [Vehicle Controls Systems Engineer I](https://careers.honda.com/us/en/job/AHMAHMUS13716EXTERNALENUS) | Honda | 21001 State Route 739, Raymond, Ohio, U… | Dec 17 | ISO 26262, Functional safety, EPS/steering, Requirements engineering, CAN/CAN FD, ECU sof… | Microcontrollers | 2+ yrs; entry-level title |
+| 84 | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | Dec 22 | ISO 26262, MISRA C, Functional safety, C, CAN/CAN FD, C++, Git, Python | Embedded Linux/kernel, ROS, Multicore/concurrency, GPU/CUDA | 3+ yrs |
 | 83 | [Embedded Software Engineer, Drive-By-Wire](https://boards.greenhouse.io/gatikaiinc/jobs/4708700006?gh_jid=4708700006) | Gatik | Santa Clara, CA | Aug 26 | Simulink, AUTOSAR Classic, Steer-by-wire, MISRA C, ADAS, MATLAB, Functional safety, C, CA… | Automotive Ethernet/SOME-IP, Vector CANoe/CANalyzer, Calibr… | 2+ yrs; open 118 days; E-Verify |
 | 83 | [Software Controls and Algorithm Engineer](https://apply.workable.com/new-flyer/j/58CB9F1F25/) | New Flyer | Auburn Hills, Michigan, United States | Sep 16 | Simulink, Stateflow, Model-based design, Auto code generation, SIL testing, ASPICE, MATLA… | HIL testing, Device drivers/BSP, dSPACE, Vector CANoe/CANal… | 5+ yrs; open 97 days |
 | 83 | [ADAS FuSA Software Developer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73135) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Oct 20 | Functional safety, ADAS, Simulink, Model-based design, ISO 26262, MIL testing, SIL testin… | HIL testing, Vector CANoe/CANalyzer, Calibration (XCP/INCA/… | 6+ yrs; open 63 days |
@@ -424,7 +424,6 @@ Showing the 400 best of 2224; the rest are in the full history file.
 | 74 | [Embedded Software Engineer](http://jobportal.websterandwebster.com/careers/26517-General--On-WW-website/jobs/16740971-Embedded-Software-Engineer/) | Websterandwebster |  | Nov 14 | ISO 26262, Functional safety, C, Embedded software, C++ | Device drivers/BSP, Embedded Linux/kernel, RTOS, Debugging … |  |
 | 74 | [Control Systems Engineer, Advanced Controls and Integration](https://jobs.lever.co/thea.energy/880c534f-1816-452f-a2e1-a9df1138202d) | Thea Energy | Kearny, NJ (onsite) | Jun 21 | Simulink, MATLAB, Controls/algorithms, Simulation and modeling, Python, Git | – | 2+ yrs; open 149 days |
 | 74 | [Field Application Engineer (PTV)](https://apply.workable.com/vectornorthamerica/j/A1221A51A6/) | Vector North America | Novi, Michigan, United States | Jul 08 | Simulink, AUTOSAR Classic, MIL testing, SIL testing, MATLAB, CAN/CAN FD, ECU software, Em… | HIL testing, NI tools (LabVIEW/TestStand/VeriStand), Vector… | 3+ yrs; open 149 days |
-| 74 | [Senior Embedded Controls Engineer – Scanning Systems](https://jobs.lever.co/aeva/288aa800-56ed-4538-9f2b-ec7d50dbf932) | Aeva | Mountain View, CA (onsite) | Aug 11 | Embedded software, MATLAB, C, Controls/algorithms, Vehicle dynamics/chassis, Python | Motor control, Microcontrollers | 3+ yrs; open 133 days |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1342 in the last 60 days)
 
