@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**315 jobs**, newest first. Updated Wed Dec 23, 4:23 AM CST from 17,110 company job boards and other sources.
+**314 jobs**, newest first. Updated Wed Dec 23, 5:00 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-389 repeat listings (same company and title in another place or on another source) are merged into one row.
+388 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (54)](#friday-dec-18-54) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (59)](#wednesday-dec-16-59)
+Coverage check: of 1,401 matching jobs that job sites and feeds listed this week, 622 (44%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (54)](#friday-dec-18-54) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (58)](#wednesday-dec-16-58)
 
 ## Wednesday, Dec 23 (2)
 
@@ -292,14 +294,14 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 6:24 AM | [Full Stack Engineer I](https://jobs.lever.co/jobgether/8b1c3c36-9f5e-480d-9673-a7b720c32b79) | Jobgether | US (remote) | 82 | entry-level title; 0-2 yrs exp |
 | 5:39 AM | [System Administrator, Bureau of IT Infrastructure and Support Services](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504961-system-administrator-bureau-of-it-infrastructure-and-support-services) | Cityofnewyork | Long Island City, NY, United States | 75 | entry level (from the text) |
 | 5:25 AM | [Systems Integration Specialist, Bureau of Bronx Neighborhood Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504736-systems-integration-specialist-bureau-of-bronx-neighborhood-health) | Cityofnewyork | New York City, NY, United States | 75 | entry level (from the text) |
-| 5:00 AM | [Support Specialist - Mollie Maison](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16441) | Pplco | Los Angeles, CA, US; Los Angeles, CA, U… | 75 | 1+ yrs exp |
+| 5:00 AM | [Support Specialist - Mollie Maison](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16441) | Pplco | Los Angeles, CA, US; Los Angeles, CA, US | 75 | 1+ yrs exp |
 | 3:24 AM | [Seasonal Fulfillment and Receiving Support Associate, Coronado Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831932) | Macy's | Albuquerque, NM, United States | 75 | entry-level title |
 | 2:00 AM | [Quality Assurance - Associate QA Engineer](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43298) | Chromalloy | Newnan, GA, US | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Junior Systems Analyst](https://jobs.dayforcehcm.com/en-US/pca/CANDIDATEPORTAL/jobs/65972) | Pca | Lake Forest, IL, US | 75 | entry-level title |
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (59)
+## Wednesday, Dec 16 (58)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -361,9 +363,8 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 8:01 AM | [Test Engineer](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/2507417) | Hctz Fa Us2 Oraclecloud Com | Mountain Top, PA, United States | 75 | entry level (from the text) |
 | 6:09 AM | [Merchandising Support Associate - Mens, Full Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_831557) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 5:11 AM | [Security Analyst](https://job-boards.eu.greenhouse.io/ebury/jobs/5078359101) | Ebury | Málaga | 70 | 1+ yrs exp; location unclear |
-| 5:00 AM | [IT Service Desk Specialist $26.75 per hour](https://jobs.dayforcehcm.com/en-US/commercecasino/CANDIDATEPORTAL/jobs/1874) | Commercecasino | Commerce, CA, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1506)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
 
 <details><summary>Show</summary>
 
@@ -378,6 +379,9 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [CMMS Engineer, Amazon Dedicated Cloud](https://www.amazon.jobs/en/jobs/10636292/cmms-engineer-amazon-dedicated-cloud) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Database Reliability Engineer (ElasticSearch/OpenSearch)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030728EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Data Engineer](https://dth.avature.net/en_US/careers/JobDetail/Data-Engineer/27811) | Delta Global Technology Hub |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| date only | [Machine Learning Engineer, AI Expert](https://apply.workable.com/weekday-1/j/19922D85BD/) | Weekday AI | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 4:48 AM | [Junior AI Automation Engineer](https://jobs.smartrecruiters.com/Miratech1/744000168718519-junior-ai-automation-engineer) | Miratech1 | Canada, US, United States (remote) | 67 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
+| 4:31 AM | [Software Engineer, AI Expert](https://jobs.lever.co/jobgether/37923be6-7a34-4ae1-a193-21733188ca0a) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:00 AM | [Systems Engineer](https://jobs.lever.co/jobgether/ea55252a-bb43-4722-8a22-b5224503197a) | Jobgether | Ohio (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:21 AM | [DevOps and Security Engineer](https://job-boards.greenhouse.io/instead/jobs/8242293003) | Instead | San Francisco | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 11:38 PM | [Software Engineer](https://jobs.ashbyhq.com/nowadays/05f3b81e-a218-4904-b18d-73d2267a84b6) | Nowadays | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -404,6 +408,7 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 5:47 PM | [People Technology and Integrations Analyst](https://jobs.ashbyhq.com/designworkstalent/a2f2fbd8-1ce1-4de3-b593-b48e108bfac0) | Designworkstalent | Bellevue (hybrid) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 5:28 PM | [Systems Safety Specialist](https://wing.com/careers/8991999002?gh_jid=8991999002) | Wing | Palo Alto, California | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 5:00 PM | [Analytics Engineer, Platforms Data Science](https://boards.greenhouse.io/robinhood/jobs/8502582?t=gh_src=&gh_jid=8502582) | Robinhood | Menlo Park, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:00 PM | [Inspection Systems Engineer](https://jobs.dayforcehcm.com/en-US/ndtglobal/NDTGLOBAL/jobs/14433) | Ndtglobal | Houston, TX, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:58 PM | [Mid-Level Software Engineer #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201140832683_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Ridgecrest, CA | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 4:57 PM | [Quality Data Technician](https://ralliant.eightfold.ai/careers/job/1133917555398) | Tektronix | Chandler, AZ, US (onsite) | 65 | rules: 3+ yrs exp; needs: U.S. citizenship is required |
 | 4:57 PM | [Quality Data Technician](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11601) | Ralliant | Chandler, AZ, United States (onsite) | 65 | rules: 3+ yrs exp; needs: U.S. citizenship is required |
@@ -765,9 +770,5 @@ Jump to: [Wed 23 (2)](#wednesday-dec-23-2) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Software QA Engineer Hybrid](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034027EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [24695 - Experienced Software Tester (Sensors System)](https://careers.quality-ai.com/job/Petach-_-Tikva-24695-Experienced-Software-Tester-%28Sensors-System%29/62535344/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | date only | [24688 - Quality Automation Engineer](https://careers.quality-ai.com/job/Petach-_-Tikva-24688-Quality-Automation-Engineer/62535844/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
-| date only | [Winter Seasonal Office Support Specialist I (Boston Region Headquarte…](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008Q5&lang=en) | Commonwealth of Massachusetts | Massachusetts-Boston | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
-| date only | [QA Engineer, AI Expert](https://apply.workable.com/weekday-1/j/6DED1441DC/) | Weekday AI | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Software Engineer, AI Expert](https://apply.workable.com/weekday-1/j/718F392348/) | Weekday AI | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Design Automation Engineer](https://nvidia.eightfold.ai/careers/job/893396868932) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
