@@ -1,17 +1,20 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**10 jobs**, newest first. Updated Tue Dec 22, 4:23 PM CST from 17,110 company job boards and other sources.
+**11 jobs**, newest first. Updated Tue Dec 22, 6:03 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2)
+Coverage check: of 827 matching jobs that job sites and feeds listed this week, 413 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 22 (2)
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (3)](#thursday-dec-17-3) · [Wed 16 (2)](#wednesday-dec-16-2)
+
+## Tuesday, Dec 22 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:01 PM | [ICS/OT Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4738323006?gh_jid=4738323006) | Accenture | Washington, DC | 55 | no future H-1B sponsorship |
 | date only | [Sr SCADA & Controls Power Generation Engineer](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Sr-SCADA-&-Controls-Power-Generation-Engineer-FL-33410/1460844500/) | NextEra Energy | Palm Beach Gardens, FL, United States | 55 | senior title, years not stated |
 | 10:31 AM | [Sr. OT Security Analyst](https://jobs.smartrecruiters.com/Carlisle/3743990017586875-sr-ot-security-analyst-) | Carlisle | Remote, U.S.A, , United States (remote) | 57 | 3+ yrs exp; senior title |
 
@@ -43,7 +46,7 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (1)](#monday-dec-21-1) · [F
 | 4:38 PM | [SCADA and Controls Engineer](https://job-boards.greenhouse.io/clearwayjobs/jobs/5322182007) | Clearway Energy | Scottsdale, Arizona, United States | 65 |  |
 | date only | [Controls Engineer](https://apply.workable.com/is-international-services/j/727FBF8631/) | Is International Services | Alpharetta, Georgia, United States | 60 | 2+ yrs exp; OT network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (18)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (17)
 
 <details><summary>Show</summary>
 
@@ -64,7 +67,6 @@ Jump to: [Tue 22 (2)](#tuesday-dec-22-2) · [Mon 21 (1)](#monday-dec-21-1) · [F
 | date only | [US IT & OT Engineer](https://apply.workable.com/allspace/j/9C997373EF/) | Allspace | Muscle Shoals, Alabama, United States +… | 65 | rules: needs: security clearance |
 | date only | [Network Engineer](https://rpigroup.applytojob.com/apply/gVPqpcMH0w/Network-Engineer) | RPI Group Inc | Jacksonville, NC | 30 | rules: 5+ yrs exp; OT network work in the text; needs: security clear… |
 | 11:00 PM | [Sr. Network Engineer](https://jobs-nffinc.icims.com/jobs/3541/sr.-network-engineer/job) | NFF Inc | Washington, DC, United States | 30 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
-| 4:47 PM | [Senior SCADA & OT Engineer](https://job-boards.greenhouse.io/ninedotholdingsinc/jobs/4764902005) | Ninedotholdingsinc | Brooklyn, NY | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 9:35 PM | [Process Control Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbce9f8a-eda6-490c-a9d2-d5eb40c08080&ccId=19000101_000001&jobId=9202083408398_31&lang=en_US) | Bbce9F8A Eda6 490C A9D2 D5Eb4… |  | 13 | rules: 5+ yrs exp; location unclear; OT network work in the text; ask… |
 | date only | [Sr. Pharmacy Systems Engineer, Pharmacy Engineering Services](https://www.amazon.jobs/en/jobs/10628189/sr-pharmacy-systems-engineer-pharmacy-engineering-services) | PillPack, LLC | Seattle, Washington, USA | 18 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 
