@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**323 jobs**, newest first. Updated Tue Dec 22, 8:23 PM CST from 17,110 company job boards and other sources.
+**322 jobs**, newest first. Updated Tue Dec 22, 8:57 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-393 repeat listings (same company and title in another place or on another source) are merged into one row.
+392 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (6)](#tuesday-dec-15-6)
+Coverage check: of 1,360 matching jobs that job sites and feeds listed this week, 612 (45%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (55)](#friday-dec-18-55) · [Thu 17 (78)](#thursday-dec-17-78) · [Wed 16 (61)](#wednesday-dec-16-61) · [Tue 15 (5)](#tuesday-dec-15-5)
 
 ## Wednesday, Dec 23 (1)
 
@@ -365,7 +367,7 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 3:29 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fl…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831647) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Service Desk I Analyst](https://jobs.dayforcehcm.com/en-US/coctx/CANDIDATEPORTAL/jobs/4124) | Coctx | Carrollton, TX, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 15 (6)
+## Tuesday, Dec 15 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -374,9 +376,8 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | 11:00 PM | [PEER SUPPORT SERVICES - Certified Peer Specialist](https://jobs.dayforcehcm.com/en-US/bhs/CANDIDATEPORTAL/jobs/8703) | Bhs | VALDOSTA, GA, US | 75 | 1+ yrs exp |
 | 11:00 PM | [Peer Support Specialist](https://careers-primehealthcare.icims.com/jobs/297140/peer-support-specialist/job) | Prime Healthcare | Chula Vista, CA, United States | 75 | 1+ yrs exp |
 | 10:01 PM | [Software Engineer I  - React](https://jobs.ashbyhq.com/leantechniques/0cd3a861-10d8-47cf-895c-201d42c9cc95) | Lean TECHniques | Remote (remote) | 82 | entry-level title; 1+ yrs exp |
-| 8:53 PM | [Test Center Administrator (Medford, OR)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27002) | Hccz Fa Em3 Oraclecloud Com | Medford, OR, United States (onsite) | 80 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1509)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1508)
 
 <details><summary>Show</summary>
 
@@ -388,7 +389,9 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Cloud Forensic Analyst - Incident Response (AWS / Azure / GCP)](https://apply.workable.com/tomorrow-hire/j/0FB7D32FF5/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [Cloud Forensic Investigator - Digital Forensics & Incident Response (…](https://apply.workable.com/tomorrow-hire/j/4E8C5849DA/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://apply.workable.com/tomorrow-hire/j/38BF729544/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
+| date only | [CMMS Engineer, Amazon Dedicated Cloud](https://www.amazon.jobs/en/jobs/10636292/cmms-engineer-amazon-dedicated-cloud) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 10:46 PM | [Asset Data Specialist I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02307472-7039-4ed3-bacb-7c30eec440ed&ccId=19000101_000001&jobId=9206196287788_39&lang=en_US) | 02307472 7039 4Ed3 Bacb 7C30E… | FORT SMITH, AR; LITTLE ROCK, AR | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 8:22 PM | [Founding Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2c730932-e8c1-48c5-859c-379ae87407a7) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 3+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 8:14 PM | [Cybersecurity Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752030) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
 | 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
 | 7:55 PM | [Mulesoft Integration Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4738156006?gh_jid=4738156006) | Accenture | Washington, DC | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
@@ -780,7 +783,5 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (47)](#tuesday-dec-22-47) 
 | date only | [Stability Data Scientist](https://haleon.eightfold.ai/careers/job/563705893199486) | Haleon | Richmond, VA, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [OUSW Data Analyst](https://apply.workable.com/cathexis/j/DCE4EA1D56/) | Cathexis | Washington, Virginia, United States | 45 | rules: 8+ yrs exp; needs: security clearance |
 | date only | [DHTS Application Analyst - Epic Application Support, Ophthalmology De…](https://careers.duke.edu/job/Durham-DHTS-Application-Analyst-Epic-Application-Support%2C-Ophthalmology-Dept-NC-27705/1460321300/) | Duke University | Durham, NC, United States | 50 | rules: 5+ yrs exp; likely H-1B cap-exempt (verify); asks for 5+ years… |
-| date only | [Associate Analyst – Retirement Plans (Hybrid)](https://careers.united.com/us/en/job/UAIUADUSWHQ00026859EXTERNALENUS) | United Airlines | Chicago, Illinois, United States of Ame… | 70 | rules: entry-level title; no future H-1B sponsorship; needs: ITAR |
-| date only | [Data Center Network Deploy Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10634403/data-center-network-deploy-technician-dcc-communities) | Amazon Data Services, Inc. | Manassas, Virginia, USA | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 
 </details>
