@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**58 jobs**, newest first. Updated Tue Dec 22, 6:54 PM CST from 17,110 company job boards and other sources.
+**57 jobs**, newest first. Updated Tue Dec 22, 7:31 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 102 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (4)](#tuesday-dec-15-4)
+Coverage check: of 2,562 matching jobs that job sites and feeds listed this week, 1,155 (45%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (11)](#wednesday-dec-16-11) · [Tue 15 (3)](#tuesday-dec-15-3)
 
 ## Tuesday, Dec 22 (11)
 
@@ -87,16 +89,15 @@ Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) �
 | 8:56 AM | [Senior Software Engineer - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012970) | American Express | Phoenix, AZ, United States (hybrid) | 45 | senior title, years not stated; requires Java |
 | 3:01 AM (seen) | [Application Developer-Java & Web Technologies](https://careers.ibm.com/careers/JobDetail?jobId=143989) | IBM | New York, United States (hybrid) | 50 |  |
 
-## Tuesday, Dec 15 (4)
+## Tuesday, Dec 15 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Senior Java Developer](https://careers-alliedconsultants.icims.com/jobs/9481/senior-java-developer/job) | Allied Consultants, Inc. | Austin, TX, United States | 50 | senior title, years not stated; staffing/consulting firm: verify it's… |
 | 11:00 PM | [Senior Software Engineer](https://careers-cotiviti.icims.com/jobs/20238/senior-software-engineer/job) | Cotiviti | Remote, United States | 45 | 4+ yrs exp; senior title; requires Java; repost |
 | 7:44 PM | [Data Platform Engineer](https://job-boards.greenhouse.io/layerhealth/jobs/5512248008) | Layer Health | Boston, Massachusetts, United States, N… | 45 | 3+ yrs exp; requires Java |
-| 7:24 PM | [Delivery Driver(08902) - 1348 suite 103 Java Lane](https://jobs.smartrecruiters.com/Dominos/744000167343448-delivery-driver-08902-1348-suite-103-java-lane) | Domino's | Burlington, NC, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (75)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
 
 <details><summary>Show</summary>
 
@@ -171,8 +172,6 @@ Jump to: [Tue 22 (11)](#tuesday-dec-22-11) · [Mon 21 (11)](#monday-dec-21-11) �
 | 9:21 AM | [Full Stack Engineer](https://boards.greenhouse.io/capitaltg/jobs/5328544007?gh_jid=5328544007) | Capitaltg | Remote (US) (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: Public Trust clearance |
 | 9:05 AM | [Software Engineer II - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015083) | American Express | Sunrise, FL, United States (hybrid) | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 9:04 AM | [Software Engineer III - Enterprise Architecture](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26015081) | Egug Fa Us2 Oraclecloud Com | Sunrise, FL, United States (hybrid) | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 1:06 AM | [Senior Java Software Engineer - Kubernetes](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_73&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 45 | rules: 8+ yrs exp; senior title; needs: TS/SCI clearance |
-| 12:13 AM | [Senior Software Engineer - Cryptography](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_41&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… | Annapolis Junction, MD | 30 | rules: 12+ yrs exp; senior title; requires Java; needs: TS/SCI cleara… |
 | 7:58 PM | [Full Stack Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4736708006?gh_jid=4736708006) | Accenture | Chantilly, VA; Herndon, VA | 35 | rules: 4+ yrs exp; no future H-1B sponsorship; requires Java; needs: … |
 | 10:58 AM | [Hiring - Senior Full Stack Java Developer / Kiro / Agentic AI Expert](https://jobs.workable.com/view/ghudSV1cCBszLyvmu8jAkv/hybrid-hiring---senior-full-stack-java-developer-%7C-kiro-%2F-agentic-ai-expert-in-jersey-city-at-stradit) | StradIT | Jersey City, New Jersey (hybrid) | 43 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 2:09 PM | [Senior Software Engineer](https://boards.greenhouse.io/robinhood/jobs/8477118?t=gh_src=&gh_jid=8477118) | Robinhood | Menlo Park, CA | 23 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
