@@ -1,10 +1,10 @@
 # Auto Radar: latest matches
 
-Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Wed Dec 23, 02:03 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
-## Posted in the last 24 hours (11)
+## Posted in the last 24 hours (10)
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -16,13 +16,12 @@ Last new match: **Wed Dec 23, 02:03 PM EST**. Score is 0–100 and uses no AI: t
 | 67 | [Robotics Software Engineer - Guidance & Controls](https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9) | Saronic | Austin, TX (onsite) | Dec 22 | MATLAB, SIL testing, C, CAN/CAN FD, C++, Controls/algorithms, Vehicle dynamics/chassis, S… | Embedded Linux/kernel, Planning/localization, Rust, Multico… | 8+ yrs |
 | 64 | [Senior Real-Time Software Developer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008163) | Emerson Electric | Round Rock, TX, United States (hybrid) | Dec 22 | Auto code generation, Embedded software, C++, Controls/algorithms, Unit testing, Git, Cod… | HIL testing, Device drivers/BSP, RTOS, Test automation scri… | 3+ yrs (MS path); contract; no visa sponsorship |
 | 64 | [Embedded Software Test Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016104) | Emerson Electric | Shakopee, MN, United States (hybrid) | Dec 23 | Requirements engineering, Embedded software, Jenkins/CI, Python, Code reviews | HIL testing, Aerospace/industrial safety (DO-178C/IEC 61508… | 2+ yrs; contract; no visa sponsorship |
-| 61 | [Embedded Software Engineer](https://jobs.smartrecruiters.com/Keenfinity/744000168601110-embedded-software-engineer) | Keenfinity | Lancaster, PA, United States (hybrid) | Dec 22 | Embedded software, Code reviews, C++, Jenkins/CI, Git, Software integration/build/release… | – | 6+ yrs |
 | 55 | [Software Engineer, Control, Positioning and Embedded Systems (AI Task…](https://jobs.ashbyhq.com/g2i/23be637b-73ef-41c7-8637-5fece11237e6) | G2I | Remote (remote) | Dec 23 | Embedded software, Python | – | location unclear; contract |
 | 54 | [Embedded Electrical Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5335452007) | ALTEN Technology USA | Wilmington, MA | Dec 22 | Embedded software, Controls/algorithms | Device drivers/BSP, Embedded Linux/kernel | 3+ yrs |
 
-## Found in the last 60 days, posted earlier (2228)
+## Found in the last 60 days, posted earlier (2229)
 
-Showing the 400 best of 2228; the rest are in the full history file.
+Showing the 400 best of 2229; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -182,7 +181,7 @@ Showing the 400 best of 2228; the rest are in the full history file.
 | 79 | [Sr. Embedded Software Engineer, Lighting](https://jobs.ashbyhq.com/rivianvw.tech/76d2e015-18e8-440f-a441-e4f70cee36dd) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Jul 31 | SIL testing, Requirements engineering, C, CAN/CAN FD, Embedded software, Controls/algorit… | Vector CANoe/CANalyzer, Calibration (XCP/INCA/CANape), Micr… | 5+ yrs; open 144 days |
 | 79 | [Sr. Thermal Controls Test & Integration](https://jobs.ashbyhq.com/rivianvw.tech/8f67ba4f-3893-46d5-a80b-2ea25209be8f) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Jul 31 | SIL testing, Requirements engineering, C, C++, ECU software, Embedded software, Unit test… | HIL testing, Vector CANoe/CANalyzer, Calibration (XCP/INCA/… | 3+ yrs; open 144 days |
 | 79 | [Software Customer Resident Engineer](https://careers.bose.com/us/en/job/BCRBCSUSR29154EXTERNALENUS) | Bose | Bloomfield Hills, Michigan, United Stat… | Sep 02 | ASPICE, Functional safety, ECU software, Embedded software, Requirements engineering, Aut… | Vehicle/bench testing | 5+ yrs; open 111 days |
-| 79 | [Product Development Engineer-Advanced Steering Systems Mechatronics](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/70140) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Sep 28 | EPS/steering, Simulink, Model-based design, ISO 26262, Steer-by-wire, Functional safety, … | HIL testing, Hardware design (FPGA/PCB/analog), dSPACE, NI … | 5+ yrs; open 85 days |
+| 79 | [Product Development Engineer-Advanced Steering Systems Mechatronics](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/70140) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Sep 28 | EPS/steering, Simulink, Model-based design, ISO 26262, Steer-by-wire, Functional safety, … | HIL testing, Hardware design (FPGA/PCB/analog), dSPACE, NI … | 5+ yrs; open 86 days |
 | 79 | [Embedded Software Engineer](https://jobs.smartrecruiters.com/Intuitive/744000152736095-embedded-software-engineer) | Intuitive Surgical | Sunnyvale, CA, United States | Sep 30 | Functional safety, C, Embedded software, C++, SWC/RTE design, Jenkins/CI, Code reviews, S… | Embedded Linux/kernel, Hardware design (FPGA/PCB/analog), M… | 4+ yrs (MS path); open 84 days |
 | 79 | [Senior Firmware Engineer – Hands](https://boards.greenhouse.io/apptronik/jobs/6216205004?gh_jid=6216205004) | Apptronik | Austin, TX | Oct 02 | Simulink, Model-based design, ISO 26262, Auto code generation, SIL testing, MISRA C, Func… | – | 5+ yrs; open 81 days |
 | 79 | [Body Controls & Test Engineer](https://jobs.ashbyhq.com/rivianvw.tech/0b49e208-bbf2-4ff3-a46d-47aa4617f453) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | Oct 06 | SIL testing, Requirements engineering, CAN/CAN FD, Controls/algorithms, SWC/RTE design, U… | Vector CANoe/CANalyzer, Calibration (XCP/INCA/CANape), LIN | 5+ yrs; open 77 days |
