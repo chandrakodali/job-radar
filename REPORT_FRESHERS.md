@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**300 jobs**, newest first. Updated Wed Dec 23, 8:23 PM CST from 17,110 company job boards and other sources.
+**300 jobs**, newest first. Updated Wed Dec 23, 9:00 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 310 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 867 matching jobs that job sites and feeds listed this week, 307 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (44)](#wednesday-dec-23-44) · [Tue 22 (49)](#tuesday-dec-22-49) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (3)](#wednesday-dec-16-3)
 
@@ -348,12 +350,14 @@ Jump to: [Wed 23 (44)](#wednesday-dec-23-44) · [Tue 22 (49)](#tuesday-dec-22-49
 | 11:00 PM | [Solutions Engineer](https://jobs.dayforcehcm.com/en-US/nss/NEDERMAN/jobs/3933) | Nss | Charlotte, NC, US | 85 | 0-2 yrs exp; entry level (from the text) |
 | 9:32 PM | [Helpdesk Journeyman 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9206018571538_53&lang=en_US) | 13506473 8528 417A B040 40786… | Vandenberg, CA | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1433)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1424)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Development Engineer, Leo Telemetry Platform](https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
+| date only | [Software Dev Engineer, Amazon Leo  AI Foundations](https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | 11:25 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201903456476_5&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Boulder, CO | 60 | rules: 3+ yrs exp; needs: TS/SCI Clearance |
 | 10:29 PM | [Systems Engineer I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128174846_41&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 55 | rules: entry-level title; 7+ yrs exp; asks for 7+ years of experience |
 | 10:14 PM | [Coder](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b3bc545f-6177-4880-8881-2ac6904aec6b&ccId=19000101_000001&jobId=9201880325834_70&lang=en_US) | B3Bc545F 6177 4880 8881 2Ac69… |  | 40 | rules: 10+ yrs exp; location unclear; asks for 10+ years of experience |
@@ -361,6 +365,8 @@ Jump to: [Wed 23 (44)](#wednesday-dec-23-44) · [Tue 22 (49)](#tuesday-dec-22-49
 | 9:23 PM | [Quality Assurance Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=58758dfc-14f0-4c27-ab28-426c1122d8c0&ccId=19000101_000001&jobId=9201101644466_8&lang=en_US) | 58758Dfc 14F0 4C27 Ab28 426C1… | US; MN | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:13 PM | [Endpoint Automation Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755223) | Choice Bank | Golden Valley, MN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:42 PM | [Technology Field Technician-Regular](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750579) | Wheeler Machinery Co | Salt Lake City, UT, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 8:27 PM | [Security Engineer, Platform Security](https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61) | Aaru | NYC (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:12 PM | [Environmental Test Engineer, Avionics](https://jobs.lever.co/furientis/33ff0526-dd30-43f3-9171-8e4dfc297426) | Furientis | Los Angeles, CA (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:39 PM | [Data Analyst,  Editorial &  Merchandising Strategy](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02835ad7-1b2e-4eb2-9773-3454d03b1a3e&ccId=19000101_000001&jobId=9201174024552_107&lang=en_US) | 02835Ad7 1B2E 4Eb2 9773 3454D… | Cerritos, CA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:27 PM | [Flight Safety Systems Engineer](https://jobs.lever.co/furientis/09dd0a3f-26e8-40fc-8679-a97d9f0c0866) | Furientis | Los Angeles, CA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | 6:49 PM | [Sensor Development Test Engineer](https://boards.greenhouse.io/vast/jobs/4738576006?gh_jid=4738576006) | VAST | Long Beach, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -750,9 +756,5 @@ Jump to: [Wed 23 (44)](#wednesday-dec-23-44) · [Tue 22 (49)](#tuesday-dec-22-49
 | 8:06 AM | [Fullstack Software Engineer](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9) | Lilt Corporate | Indianapolis, IN (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:53 AM | [IT Service Desk Agent](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6304123004) | Morganmorganjobsapplynow | Longwood, Florida, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | 7:45 AM | [Cyber Security Analyst](https://jobs.lever.co/jobgether/cd8ca2da-3645-4e90-992e-fd2cad1683fa) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; needs: Public Trust clearance |
-| 7:39 AM | [Test Engineer](https://jobs.smartrecruiters.com/Aumovio/744000168528014-test-engineer-) | Aumovio | New Braunfels, TX, United States | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
-| 7:39 AM | [Cardiology Medical Coder Certified](https://jobs.lever.co/jobgether/170744c9-6c6e-44a2-be00-5dbcc4687326) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 7:36 AM | [Health Curriculum Developer](https://jobs.lever.co/jobgether/206814d2-b081-4df8-9a43-b1c0dc084fe4) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 7:34 AM | [Solutions Consultant - SAP](https://jobs.lever.co/jobgether/fcee16f4-5ca1-444d-82fe-85e45182dcda) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
