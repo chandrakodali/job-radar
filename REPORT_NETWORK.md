@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**35 jobs**, newest first. Updated Wed Dec 23, 10:57 PM CST from 17,110 company job boards and other sources.
+**33 jobs**, newest first. Updated Wed Dec 23, 11:33 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (8)](#thursday-dec-17-8) · [Wed 16 (2)](#wednesday-dec-16-2)
+Coverage check: of 991 matching jobs that job sites and feeds listed this week, 526 (53%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (8)](#thursday-dec-17-8)
 
 ## Wednesday, Dec 23 (1)
 
@@ -65,13 +67,6 @@ Jump to: [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) ·
 | 1:41 PM | [Senior Infrastructure Engineer - Network & Cloud](https://jobs.workable.com/view/1YcZ6L1FFcW8zFgLDHme3d/hybrid-senior-infrastructure-engineer---network-%26-cloud-in-hillside-at-community-foodbank-of-new-jersey) | Community FoodBank of New Jer… | Hillside, New Jersey (hybrid) | 45 | senior title, years not stated; network work in the text |
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear; network work in the text |
 | 10:53 AM | [.NET Engineer](https://jobs.ashbyhq.com/leantechniques/a62643fe-2eff-4160-8529-4184c7e740e1) | Lean TECHniques | Remote (remote) | 62 |  |
-
-## Wednesday, Dec 16 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Network Analyst NOC](https://jobs.dayforcehcm.com/en-US/uniti/CANDIDATEPORTAL/jobs/36078) | Uniti | Mobile, AL, US | 65 |  |
-| 11:00 PM | [IT Administrator](https://jobs.dayforcehcm.com/en-US/medplast/CANDIDATEPORTAL/jobs/32349) | Medplast | Laconia, NH, US | 45 | 4+ yrs exp; network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (78)
 
