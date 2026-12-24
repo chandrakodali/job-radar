@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**258 jobs**, newest first. Updated Thu Dec 24, 1:31 PM CST from 17,065 company job boards and other sources.
+**257 jobs**, newest first. Updated Thu Dec 24, 1:54 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 284 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 931 matching jobs that job sites and feeds listed this week, 327 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (33)](#thursday-dec-17-33)
+Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (32)](#thursday-dec-17-32)
 
 ## Thursday, Dec 24 (10)
 
@@ -270,7 +268,7 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (33)
+## Thursday, Dec 17 (32)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -306,9 +304,8 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 | 2:33 PM | [Client Data Analyst I](https://eczy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/47134) | Acosta Group | Bentonville, AR, United States (hybrid) | 80 | entry-level title |
 | 1:56 PM | [ADAS Systems Engineer](https://ford.eightfold.ai/careers/job/563568454414771) | Ford | Dearborn, MI, US (onsite) | 80 | entry level (from the text) |
 | 1:56 PM | [ADAS Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75943) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 80 | entry level (from the text) |
-| 1:34 PM | [Solution Engineering Analyst (Dec 2026 Grads)](https://job-boards.greenhouse.io/appian/jobs/8458492) | Appian | McLean, Virginia | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1335)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1332)
 
 <details><summary>Show</summary>
 
