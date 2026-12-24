@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**146 jobs**, newest first. Updated Thu Dec 24, 10:29 AM CST from 17,110 company job boards and other sources.
+**145 jobs**, newest first. Updated Thu Dec 24, 10:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 54 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (23)](#thursday-dec-17-23)
+Coverage check: of 1,104 matching jobs that job sites and feeds listed this week, 470 (42%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (22)](#thursday-dec-17-22)
 
 ## Thursday, Dec 24 (4)
 
@@ -166,7 +168,7 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 2:00 AM | [Infrastructure Engineer II](https://jobs.mcdonalds.com/job/Chicago-Infrastructure-Engineer-II-IL-60607/1364405100/) | McDonald's | Chicago, IL, United States | 48 | 3+ yrs exp |
 | 1:30 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e) | Composio | San Francisco (onsite) | 63 |  |
 
-## Thursday, Dec 17 (23)
+## Thursday, Dec 17 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -192,9 +194,8 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 11:40 AM | [Senior DevSecOps Engineer – Data Platform](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6291579004) | Marinomanagementllc | Westport, CT | 48 | senior title, years not stated |
 | 11:26 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e) | Factory | San Francisco, CA | 58 |  |
 | date only | [Senior SRE/XRE Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034316EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 70 | 1+ yrs exp; senior title |
-| 10:37 AM (seen) | [Cloud Program Support Specialist](https://ats.rippling.com/hunterstrategy/jobs/5c84e63d-8a7a-455d-a780-7af6f650c175) | Hunter Strategy | Washington, DC (onsite) | 55 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (292)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
 
 <details><summary>Show</summary>
 
@@ -473,7 +474,6 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25)
 | date only | [Technical Operations Engineer](https://apply.workable.com/chooch/j/AC3C1C7171/) | Chooch | San Mateo, California, United States | 48 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:50 AM | [Senior Cloud Security Engineer](https://job-boards.greenhouse.io/betterhelpcom/jobs/5513763008) | BetterHelp | US - Remote (remote) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 10:49 AM | [AI Platform Engineer](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) | Rivet Industries | Los Angeles, CA; Washington, DC; Bellev… (onsite) | 43 | rules: 8+ yrs exp; needs: security clearance |
-| 10:26 AM | [System Administrator 2-IT](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330) | Oracle | Kansas City, MO, United States | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 8:23 AM | [Network and Infrastructure Engineer](https://job-boards.greenhouse.io/coreone/jobs/8986666002) | Coreone | Sterling, VA | 48 | rules: 3+ yrs exp; needs: Secret clearance |
 | 12:00 AM | [Cloud Security Analyst II](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/35003) | Brs | San Antonio, TX, US | 60 | rules: needs: TS/SCI clearance |
 | 12:00 AM | [Cloud Security Analyst I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34997) | Brs | San Antonio, TX, US | 75 | rules: entry-level title; needs: TS/SCI clearance |
