@@ -1,14 +1,25 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**293 jobs**, newest first. Updated Thu Dec 24, 12:24 AM CST from 17,110 company job boards and other sources.
+**294 jobs**, newest first. Updated Thu Dec 24, 1:00 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-309 repeat listings (same company and title in another place or on another source) are merged into one row.
+319 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (73)](#thursday-dec-17-73)
+Coverage check: of 880 matching jobs that job sites and feeds listed this week, 311 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 23 (43)
+Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (73)](#thursday-dec-17-73)
+
+## Thursday, Dec 24 (4)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10637203/data-center-technician) | Amazon Data Services, Inc. | Sparks, Nevada, USA +3 more | 75 | 1+ yrs exp; repost |
+| date only | [Data Center Operations Technician](https://www.amazon.jobs/en/jobs/10637196/data-center-operations-technician) | Amazon Data Services, Inc. | Sparks, Nevada, USA +1 more | 75 | 1+ yrs exp |
+| date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10637205/data-center-technician-night-role) | Amazon Data Services, Inc. | Sparks, Nevada, USA | 75 | 1+ yrs exp; repost |
+| 12:46 AM | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503) | Jobgether | New York, NY (remote) | 72 | 1+ yrs exp |
+
+## Wednesday, Dec 23 (41)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -28,10 +39,8 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 11:30 AM | [Machine Learning Engineer, Features: New Grad (2027)](https://job-boards.greenhouse.io/cognitiv/jobs/4567394009) | Cognitiv | San Mateo | 75 | entry-level title |
 | 11:24 AM | [Associate Analyst - Master Data Digital](https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/37131) | Eklm Fa Us2 Oraclecloud Com | Saint Louis, MO, United States (onsite) | 90 | entry-level title; 1+ yrs exp |
 | 11:13 AM | [Machine Learning Engineer, Features (Ad Tech)](https://job-boards.greenhouse.io/cognitiv/jobs/4567157009) | Cognitiv | San Mateo | 75 | 1+ yrs exp |
-| date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10635306/data-center-technician) | Amazon Data Services, Inc. | Sparks, Nevada, USA +3 more | 75 | 1+ yrs exp |
 | date only | [Forensic Regulatory Data Analyst](https://apply.workable.com/utilisave-llc-1/j/007648F7EF/) | UtiliSave | New York, New York, United States +1 mo… (remote) | 72 | 1+ yrs exp |
 | date only | [Junior Platform Engineer](https://milltech.bamboohr.com/careers/202) | Milltech | Remote | 80 | entry-level title; 0-2 yrs exp; location unclear |
-| date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10635304/data-center-technician-night-role) | Amazon Data Services, Inc. | Sparks, Nevada, USA | 75 | 1+ yrs exp |
 | date only | [Support Specialist l Regional-Full Time (Caesars Atlantic City/CES)](https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/93297) | Caesars Entertainment | Atlantic City, NJ, United States (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 | date only | [Associate Solutions Engineer (Full Time) – United States](https://careers.cisco.com/global/en/job/CISCISGLOBAL2035502EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 75 | entry-level title |
 | date only | [Network Deploy Technician, Global Network Delivery](https://www.amazon.jobs/en/jobs/10636715/network-deploy-technician-global-network-delivery) | Amazon Data Services, Inc. | Jeffersonville, Ohio, USA | 70 | 1+ yrs exp; no future H-1B sponsorship |
@@ -56,7 +65,7 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6805) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12130) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 22 (49)
+## Tuesday, Dec 22 (48)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -78,7 +87,6 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | date only | [Test Technician (Swing)](https://apply.workable.com/vanguard-ems-inc/j/B0191080C6/) | Vanguard EMS | Beaverton, Oregon, United States | 75 | 1+ yrs exp |
 | date only | [Data Center Engineering Operations Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10635053/data-center-engineering-operations-technician-dcc-communities) | Amazon Data Services, Inc. | Clinton, Mississippi, USA | 75 | 1+ yrs exp |
 | date only | [Business Systems and Tools Specialist - Early Career Leadership Devel…](https://careers.westinghousenuclear.com/job/Cranberry-Township-Business-Systems-and-Tools-Specialist-Early-Career-Leadership-Development-Program-PA-16066/1460643100/) | Westinghouse Electric Company | Cranberry Township, PA, United States | 85 | entry-level title; 0-2 yrs exp |
-| date only | [Data Center Operations Technician](https://www.amazon.jobs/en/jobs/10635188/data-center-operations-technician) | Amazon Data Services, Inc. | New Florence, Missouri, USA | 75 | 1+ yrs exp |
 | date only | [Security and Derivatives Associate Analyst](https://citi.eightfold.ai/careers/job/859039723510) | Citi | Tampa, FL, US (hybrid) | 90 | entry-level title; 0-2 yrs exp |
 | date only | [Quality Assurance Associate](https://bimeda.bamboohr.com/careers/727) | Bimeda | Le Sueur, Minnesota | 85 | entry-level title; 1+ yrs exp |
 | date only | [Data Scientist](https://paypal.eightfold.ai/careers/job/274924214078) | PayPal | Chicago, IL, US; San Jose, CA, US (onsite) | 90 | 1+ yrs exp; entry level (from the text); repost |
@@ -336,7 +344,7 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 3:24 AM | [Seasonal Fulfillment and Receiving Support Associate, Coronado Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_831932) | Macy's | Albuquerque, NM, United States | 75 | entry-level title |
 | 2:00 AM | [Quality Assurance - Associate QA Engineer](https://jobs.dayforcehcm.com/en-US/chromalloy/CANDIDATEPORTAL/jobs/43298) | Chromalloy | Newnan, GA, US | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1418)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1416)
 
 <details><summary>Show</summary>
 
@@ -344,6 +352,10 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer, Leo Telemetry Platform](https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Software Dev Engineer, Amazon Leo  AI Foundations](https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
+| 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 12:41 AM | [EMS Application Developer (Gridgeo & RTOC)](https://jobs.lever.co/jobgether/f4894e1f-f07a-48ff-9406-af706ac7858c) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 12:39 AM | [Cloud Forensic Investigator - Digital Forensics & Incident Response (…](https://jobs.lever.co/jobgether/21e5abad-8e6c-45a6-a310-6e7a52d08d3f) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
+| 12:14 AM | [ETL Developer](https://jobs.lever.co/jobgether/ff81233e-7abf-416c-b62d-bf18d5f37e18) | Jobgether | Atlanta (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 11:45 PM | [Systems Architecture & Integration Engineer](https://jobs.lever.co/jobgether/59808114-8231-4b3f-9c19-4f68e325e21f) | Jobgether | San Francisco Bay Area (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 11:25 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c6af4c44-fb18-4561-9bb3-9eb4a6ca21d7&ccId=19000101_000001&jobId=9201903456476_5&lang=en_US) | C6Af4C44 Fb18 4561 9Bb3 9Eb4A… | Boulder, CO | 60 | rules: 3+ yrs exp; needs: TS/SCI Clearance |
 | 11:00 PM | [Quality Assurance Coordinator](https://jobs.dayforcehcm.com/en-US/voagny/CANDIDATEPORTAL/jobs/23440) | Voagny | The Bronx, NY, US +1 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -738,9 +750,5 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 9:57 AM | [Business Analyst  - Bilingual Korean Required](https://jobs.smartrecruiters.com/SyncreonConsulting/744000168567359-business-analyst-bilingual-korean-required) | Syncreon Consulting | Plano, TX, United States | 40 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 9:53 AM | [Fivetran Developer / Data Integration Engineer / Raritan, NJ (Hybrid)…](https://jobs.smartrecruiters.com/TMSLLC/744000168562704-fivetran-developer-data-integration-engineer-raritan-nj-hybrid-12-months) | Tmsllc | Raritan, NJ, United States (hybrid) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 9:50 AM | [Business Analyst](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86207) | eClerx | Raleigh, North Carolina, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:48 AM | [Archibus Developer 823](https://job-boards.greenhouse.io/freedomconsulting/jobs/5333545007) | Freedom Technology Solutions … | Annapolis Junction, MD | 50 | rules: 6+ yrs exp; E-Verify; asks for 6+ years of experience |
-| 9:46 AM | [Solutions Consultant, Emerging Enterprise - West](https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae) | Amplitude | San Francisco ; Seattle; Remote - Color… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 9:44 AM | [Model Validation Engineer - System Engineering](https://www.quest-defense.com/careers/life-at-quest-defense/current-opportunities/?gh_jid=5283724007) | Questdefensesystemssolutionsi… | Fullerton, CA | 45 | rules: 5+ yrs exp; needs: must be U.S. citizen |
-| 9:42 AM | [Data Center Technician](https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/37130) | Eklm Fa Us2 Oraclecloud Com | Stafford, VA, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
