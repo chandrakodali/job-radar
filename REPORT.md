@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**156 jobs**, newest first. Updated Thu Dec 24, 7:29 AM CST from 17,110 company job boards and other sources.
+**150 jobs**, newest first. Updated Thu Dec 24, 7:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-103 repeat listings (same company and title in another place or on another source) are merged into one row.
+102 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (36)](#thursday-dec-17-36)
+Coverage check: of 1,072 matching jobs that job sites and feeds listed this week, 459 (42%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (30)](#thursday-dec-17-30)
 
 ## Thursday, Dec 24 (1)
 
@@ -163,7 +165,7 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 2:00 AM | [Infrastructure Engineer II](https://jobs.mcdonalds.com/job/Chicago-Infrastructure-Engineer-II-IL-60607/1364405100/) | McDonald's | Chicago, IL, United States | 48 | 3+ yrs exp |
 | 1:30 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e) | Composio | San Francisco (onsite) | 63 |  |
 
-## Thursday, Dec 17 (36)
+## Thursday, Dec 17 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -197,14 +199,8 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 8:40 AM | [Senior Cloud Support Engineer I](https://jobs.smartrecruiters.com/MicroStrategy1/744000167689575-senior-cloud-support-engineer-i) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 70 | entry-level title; 3+ yrs exp; senior title |
 | 8:37 AM (seen) | [Revenue Cloud Developer ID102545](https://agileengine.zohorecruit.com/jobs/Careers/248544000267429811/Revenue-Cloud-Developer-ID102545) | Agileengine | SAN JOSE PINULA, Guatemala +23 more | 50 |  |
 | 7:52 AM | [IT Systems and Cloud Administrator](https://jobs.lever.co/jobgether/b31fc297-b89a-4b33-89a8-05d7eee92d15) | Jobgether | US (remote) | 57 | 3+ yrs exp |
-| 7:37 AM (seen) | [Enterprise Senior DevOps Engineer Linux Kubernetes Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16882128-Enterprise--Senior-DevOps-Engineer--Linux-Kubernetes-Python/) | Erias |  | 35 | senior title, years not stated; location unclear |
-| 7:37 AM (seen) | [Enterprise DevOps Engineer Linux Kubernetes Bash Docker](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16882121-Enterprise--DevOps-Engineer--Linux-Kubernetes-Bash-Docker/) | Erias |  | 45 | location unclear |
-| 7:37 AM (seen) | [Enterprise Software Engineer DevOps AWS Linux](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881994-Enterprise--Software-Engineer--DevOps-AWS-Linux/) | Erias |  | 45 | location unclear |
-| 7:37 AM (seen) | [Enterprise System Administrator Unix Windows Troubleshoot](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881989-Enterprise--System-Administrator--Unix-Windows-Troubleshoot/) | Erias |  | 30 | location unclear |
-| 7:37 AM (seen) | [Enterprise Senior DevOps Engineer Kubernetes Ansible GitLab](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881688-Enterprise--Senior-DevOps-Engineer--Kubernetes-Ansible-GitLab/) | Erias |  | 35 | senior title, years not stated; location unclear |
-| 7:37 AM (seen) | [Enterprise Senior DevOps Engineer AWS Terraform Kubernetes](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881676-Enterprise--Senior-DevOps-Engineer--AWS-Terraform-Kubernetes/) | Erias |  | 35 | senior title, years not stated; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (295)
 
 <details><summary>Show</summary>
 
@@ -488,9 +484,6 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 10:26 AM | [System Administrator 2-IT](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330) | Oracle | Kansas City, MO, United States | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:05 AM | [Systems Administrator](https://ironbow-com.sandbox.hs-sites.com/job-details?gh_jid=5324495007) | Ironbowtechnologies | Macdill AFB, Florida, United States | 50 | rules: needs: Active TS/SCI |
 | 8:23 AM | [Network and Infrastructure Engineer](https://job-boards.greenhouse.io/coreone/jobs/8986666002) | Coreone | Sterling, VA | 48 | rules: 3+ yrs exp; needs: Secret clearance |
-| 7:37 AM (seen) | [Enterprise Cloud Software Engineer AWS Python Java](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881937-Enterprise--Cloud-Software-Engineer--AWS-Python-Java/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
-| 7:37 AM (seen) | [Enterprise Software Engineer Python Kubernetes REST](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16838537-Enterprise--Software-Engineer--Python-Kubernetes-REST/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
-| 7:37 AM (seen) | [Enterprise DevOps Engineer AWS Python Git](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16835583-Enterprise--DevOps-Engineer--AWS-Python-Git/) | Erias |  | 45 | rules: 3+ yrs exp; needs: Security clearance |
 | 12:00 AM | [Cloud Security Analyst II](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/35003) | Brs | San Antonio, TX, US | 60 | rules: needs: TS/SCI clearance |
 | 12:00 AM | [Cloud Security Analyst I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34997) | Brs | San Antonio, TX, US | 75 | rules: entry-level title; needs: TS/SCI clearance |
 | 12:00 AM | [Cloud Automation Engineer Sr, Event Platform](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105990) | Mydayforce | US | 45 | rules: 5+ yrs exp; senior title; needs: security clearance |
