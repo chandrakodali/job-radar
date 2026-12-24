@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**50 jobs**, newest first. Updated Wed Dec 23, 6:01 PM CST from 17,065 company job boards and other sources.
+**50 jobs**, newest first. Updated Wed Dec 23, 6:24 PM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 104 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,075 matching jobs that job sites and feeds listed this week, 832 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5) · [Wed 16 (1)](#wednesday-dec-16-1)
 
@@ -90,7 +88,7 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) 
 |---|---|---|---|---:|---|
 | 7:36 PM | [Senior Cloud Applications Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8485649) | Pure Storage | Santa Clara, California | 40 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (62)
 
 <details><summary>Show</summary>
 
@@ -157,9 +155,6 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) 
 | date only | [Full Stack Software Engineer](https://trinityesllc.applytojob.com/apply/Qsh9rQhay7/Full-Stack-Software-Engineer) | Trinity ES LLC | Gaithersburg, MD +2 more | 43 | rules: requires Java; needs: SCI clearance |
 | 8:42 AM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/344195) | Oracle | Nashville, TN, United States | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 7:17 AM (seen) | [Enterprise Cloud Software Engineer AWS Python Java](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881937-Enterprise--Cloud-Software-Engineer--AWS-Python-Java/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
-| 6:07 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017498786-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:00 PM | [Sr. Java/Python Full Stack Developer- Bilingual Korean/ English](https://jobs.smartrecruiters.com/WJCompany/744000167537929-sr-java-python-full-stack-developer-bilingual-korean-english) | Woongjin | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
-| 5:47 PM | [Senior Full Stack Software Engineer](https://jobs.ashbyhq.com/union-tech/2aad34d8-1219-44eb-8ad4-f0a499a4f82e) | Union Tech | Dallas, TX +1 more (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 8:49 PM | [Back End Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201271371616_54&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 30 | rules: 4+ yrs exp; requires Java; needs: U.S. Citizenship is required |
 
 </details>
