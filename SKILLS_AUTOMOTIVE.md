@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2134 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2133 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -14,18 +14,18 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Controls/algorithms | 708 jobs (33%) | 339 (16%) |
 | C | 702 jobs (33%) | 467 (22%) |
 | CAN/CAN FD | 599 jobs (28%) | 317 (15%) |
-| Functional safety | 535 jobs (25%) | 230 (11%) |
-| Requirements engineering | 485 jobs (23%) | 155 (7%) |
+| Functional safety | 534 jobs (25%) | 229 (11%) |
+| Requirements engineering | 484 jobs (23%) | 154 (7%) |
 | MATLAB | 475 jobs (22%) | 265 (12%) |
 | Simulink | 389 jobs (18%) | 208 (10%) |
 | Requirements-based testing | 375 jobs (18%) | 55 (3%) |
-| Git | 352 jobs (16%) | 199 (9%) |
-| Automotive software | 349 jobs (16%) | 128 (6%) |
+| Git | 352 jobs (17%) | 199 (9%) |
+| Automotive software | 348 jobs (16%) | 127 (6%) |
 | Agile/Scrum/Jira | 333 jobs (16%) | 150 (7%) |
 | Jenkins/CI | 327 jobs (15%) | 148 (7%) |
 | Code reviews | 312 jobs (15%) | 53 (2%) |
-| Software integration/build/release | 296 jobs (14%) | 124 (6%) |
-| ISO 26262 | 283 jobs (13%) | 138 (6%) |
+| Software integration/build/release | 295 jobs (14%) | 123 (6%) |
+| ISO 26262 | 282 jobs (13%) | 137 (6%) |
 | ECU software | 281 jobs (13%) | 90 (4%) |
 | ADAS | 280 jobs (13%) | 127 (6%) |
 | SIL testing | 238 jobs (11%) | 65 (3%) |
@@ -53,7 +53,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Vector CANoe/CANalyzer | 241 jobs (11%) | 127 (6%) |
 | Embedded Linux/kernel | 239 jobs (11%) | 150 (7%) |
 | Powertrain/engine/transmission | 238 jobs (11%) | 121 (6%) |
-| Cybersecurity (ISO 21434) | 216 jobs (10%) | 77 (4%) |
+| Cybersecurity (ISO 21434) | 215 jobs (10%) | 76 (4%) |
 | Calibration (XCP/INCA/CANape) | 181 jobs (8%) | 111 (5%) |
 | LIN | 174 jobs (8%) | 75 (4%) |
 | Inverter/power electronics | 172 jobs (8%) | 101 (5%) |
