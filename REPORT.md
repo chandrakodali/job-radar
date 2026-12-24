@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**146 jobs**, newest first. Updated Thu Dec 24, 9:37 AM CST from 17,065 company job boards and other sources.
+**146 jobs**, newest first. Updated Thu Dec 24, 10:00 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 55 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,099 matching jobs that job sites and feeds listed this week, 469 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (24)](#thursday-dec-17-24)
 
@@ -196,7 +194,7 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 10:37 AM (seen) | [Cloud Program Support Specialist](https://ats.rippling.com/hunterstrategy/jobs/5c84e63d-8a7a-455d-a780-7af6f650c175) | Hunter Strategy | Washington, DC (onsite) | 55 |  |
 | 10:21 AM | [The Core Engineering, Dallas, Associate, SRE](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785) | Goldman Sachs | Dallas, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (294)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (293)
 
 <details><summary>Show</summary>
 
@@ -460,7 +458,6 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 12:29 PM | [Senior Security Engineer I, Cloud and Identity](https://job-boards.greenhouse.io/opploans/jobs/8232636003) | Opploans | United States | 48 | rules: entry-level title; 8+ yrs exp; senior title; asks for 8+ years… |
 | 11:53 AM | [Cloud Security Engineer](https://job-boards.greenhouse.io/lightspeeddms/jobs/5513860008) | Lightspeeddms | South Jordan, UT | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:48 AM | [Application and Cloud Security Engineer](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764911005) | Re:Build Manufacturing | United States - Remote (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Senior DevOps Engineer](https://pemcco.bamboohr.com/careers/306) | Pemcco | Washington, District of Columbia | 45 | rules: 10+ yrs exp; senior title; needs: Security Clearance |
 | date only | [Network Engineer III](https://apply.workable.com/prosync/j/3BFB7D1CDD/) | Prosync | Columbia, Maryland, United States | 18 | rules: 12+ yrs exp; senior title; needs: active Top Secret |
 | date only | [System Administrator III](https://apply.workable.com/prosync/j/370258C957/) | Prosync | Annapolis Junction, Maryland, United St… | 18 | rules: 15+ yrs exp; senior title; needs: active Top Secret |
 | date only | [1812 - Site Reliability Engineer (SRE)](https://apply.workable.com/sigmadefense/j/46FCE7BA2C/) | Sigma Defense | San Diego, California, United States | 48 | rules: 3+ yrs exp; needs: security clearance |
