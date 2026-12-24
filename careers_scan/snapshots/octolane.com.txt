@@ -1,2 +1,12 @@
-Careers
-Open roles coming soon. Until then, write to us at [email protected] .
+Updated December 2026
+Open roles
+Every role is full-time and in person in San Francisco, and pays $180K to $250K plus 0.4% to 1.0% equity. We do not sponsor US visas.
+Member of Technical Staff, AI Agents Build the agents that run a CRM on their own.
+San Francisco
+Member of Technical Staff, Applied AI Make our AI measurably more accurate, and cheaper to run, every week.
+AI Engineer, Context and Memory Turn messy emails, calls and meetings into CRM data people can trust.
+Member of Technical Staff, Infrastructure Keep an AI-native CRM fast, correct and always in sync.
+Why join now
+You will be one of the first engineers and own a core system from design to production.
+You will work directly with both founders, One and Rafi, and talk to customers.
+The team is small, so your work reaches customers quickly.

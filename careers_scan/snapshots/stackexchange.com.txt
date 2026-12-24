@@ -55,13 +55,13 @@ We care deeply for our employees and provide paid time off to encourage their vo
 And much more such as Summer Fridays, a Calm subscription, and others!
 Our knowledge, shared
 Visit the blog Visit resource center
+December 24, 2026
+Agents on a leash: Agentic AI remains mostly single-agent and monitored at work
+AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey
+Read article
 December 23, 2026
 Mind the gap: Closing the AI trust gap for developers
 Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line.
-Read article
 December 22, 2026
 Coding agents are giving everyone decision fatigue
 With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?
-December 11, 2026
-Dispatches from O'Reilly: The interfaces are arriving
-What agent interoperability standards change.

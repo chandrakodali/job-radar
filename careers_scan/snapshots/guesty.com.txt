@@ -3,7 +3,7 @@ Join our global team
 We’re building the future of short-term rentals. Help us revolutionize property management technology by joining our team of innovators.
 See open roles
 Find your role at Guesty
-43 open positions
+44 open positions
 Sales
 Business Development Representative
 Canada
@@ -22,11 +22,13 @@ Customer Experience
 CX Automations and Projects Lead
 Philippines- Cebu
 Philippines - Manila
+Engineering
+Director of Engineering
+Israel
 Marketing
 Email & Lifecycle Operations Manager (Hubspot)
 Enterprise Success Team Lead
 Global Marketing Events Manager
-Israel
 Head of AI Transformation
 Head of CX Operations
 Data & Information Systems
@@ -50,7 +52,6 @@ Professional Services
 Professional Services Consultant
 Portugal
 Sales Training Specialist
-Engineering
 Senior AI Platform Engineer
 Senior Software Engineer
 Shield Operations Manager

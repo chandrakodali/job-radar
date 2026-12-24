@@ -2,24 +2,24 @@ Help us shape the next generation of AI
 Open roles
 Join the team
 Pick a role to read the full description and apply.
-Growth Hacker, Data Sourcing
-Sourcing
-Paris, France
-Head of Finance
-Finance
-Head of Product
-Product
-Lead ML Engineer
 Engineering
+Lead ML Engineer
+Paris, France
 Lead Software Engineer
 Senior Data Engineer
 Senior DevOps Engineer
-Senior Operations Manager
-Operations
-Senior Product Manager
 Senior Software Engineer
-Senior Technical Recruiter
+Finance
+Head of Finance
+Operations
+Senior Operations Manager
 People
+Senior Technical Recruiter
+Product
+Head of Product
+Senior Product Manager
+Sourcing
+Growth Hacker, Data Sourcing
 Key benefits
 Competitive package
 Competitive pay, with equity on top. You help build the company, you own a piece of it.
@@ -33,17 +33,15 @@ Daily meals
 Swile card in France.
 Interview process
 How we hire
-Five steps, one decision. We keep the process short and tell you where you stand at every step.
-Intro call
-Thirty minutes with a founder. What you have built, what we are building, whether it is a fit.
-Technical deep-dive
+Four steps, one decision. We keep the process short and tell you where you stand at every step.
+Intro call with recruiter
+What you have built, what we are building, whether it is a fit.
+Technical deep dive with the hiring manager
 A conversation about a hard problem from your past work, in depth.
-Work trial or take-home
-A scoped piece of real work on real data, paid. We review it together.
-Team conversation
+Case study
+A scoped problem, close to the real work. We review it together.
+Final fit interview
 Meet the people you would work with, ask them anything.
-Decision
-A written offer with the range, equity and start date, or a clear no with reasons.
 Don't see your role?
 We are always looking for exceptional people. Tell us what you would build here.
 Write to careers@ooakdata.com

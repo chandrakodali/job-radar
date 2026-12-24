@@ -94,11 +94,18 @@ Augustinas Naina
 Senior Data Engineer at Telia
 Augustinas is a Senior Data Engineer at the Scandinavian telecom company Telia. With over 8 years of Python experience and previous roles at Gjensidige, PwC, Ignitis, and other leading companies, he has worked across data and software engineering. At Turing College, he emphasises project structure, code readability, and quality, helping learners develop the habits of writing clean, reliable, and professional code.
 See all Data Analytics Senior Team Leads
-Build on your experience. Broaden your opportunities.
-We don’t make empty job promises. Instead, we focus on what actually works: real-world skills, a self-paced career module, and a strong portfolio that shows employers what you can do.
-Self-paced career module: job search strategy, CV and LinkedIn
-HR and technical mock interviews
-Career Guidance Hub and career support chat
+Career support for your next role
+Build your job search around your experience and your new data skills. Data Analytics includes a self-paced Career Module, the Career Guidance Hub with resources on topics from networking to job offers, and a support chat for your career questions.
+Plan your job search
+Choose the roles you want and build a strategy around them. Analyse job postings to see which skills employers ask for.
+Prepare your applications
+Set up your LinkedIn profile and write a CV tailored to your target roles, with cover letter guidance where it applies.
+Practise for interviews
+Complete the Career Module with two mock interviews: an HR interview followed by a technical interview.
+All in all, it is a top-notch material, and the best support you could get short of actually being offered a job in tech.
+Yvette Dezső
+Data Analytics learner, on the Career Module
+Our students were hired by:
 Graduates across all our programmes and countries
 A unique learning experience powered by technology
 Online learning is tough when you’re left on your own. That’s why we built Intra, our learning platform that combines the best of both worlds: human support and smart structure. We’ve also built adaptive AI features that personalise your learning even further, so your journey adjusts closely to your pace, needs, and progress.

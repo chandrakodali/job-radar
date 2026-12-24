@@ -7,7 +7,7 @@ Digital Analytics Sessions, users and conversions in your warehouse Ecommerce An
 Real-time
 Signals Live customer context for your apps and agents Event Forwarding Send events to your tools as they happen
 Explore
-Deployment options Self-hosted pipeline Security and compliance Sample data Developer Hub
+Deployment options Security and compliance Sample data Developer Hub
 Solutions
 Use cases
 Real-time personalization Context-aware AI agents Advanced analytics See all use cases Compare Snowplow

@@ -13,7 +13,7 @@ Marketplace Management
 Junior Event Manager
 Warehouse and Logistics
 Teamlead Lagerlogistik | E-Commerce
-JOB OFFERS: 12
+JOB OFFERS: 11
 Looking for a job
 Job Level
 Department
@@ -24,6 +24,7 @@ Remote
 Darmstadt
 Düsseldorf
 Berlin
+Level: Career Starter
 Bönen
 Partner Manager | International
 Customer Service
@@ -35,8 +36,6 @@ Senior DevOps Engineer | Data Platform
 (Senior) Sales Manager | Dutch Market
 Initiativ
 Initiativbewerbung / Speculative application
-Internationalization
-(Senior) Business Analyst International
 Load more jobs
 Note for recruitment agencies: Due to our existing resources and partnerships, we kindly ask you to refrain from sending us enquiries about further partnerships. #CreateTransparency
 Job Alert
@@ -103,10 +102,11 @@ Click a tile to learn more about our tech and non-tech teams and get a look behi
 3 open jobs
 Product
 Online Marketing
-1 open job
+Internationalization
 Legal, Risk & Compliance
 Direct Sales
 Finance
+1 open job
 2 open jobs
 Human Resources
 Fulfillment

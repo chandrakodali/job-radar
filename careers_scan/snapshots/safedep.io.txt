@@ -1,4 +1,4 @@
-New Blog: Fork Pull Requests Stole Gemini CLI's API Key and Ran Code in Supabase, MUI and Six More 19 Dec 2026
+New Blog: Eclipse Temurin JDK Metadata Signing Key and Infrastructure Secrets Leaked 24 Dec 2026
 For hands-on security engineering teams
 Stop malicious packages before they run
 On developer machines, AI coding agents, code repositories, CI/CD. Everywhere 3rd party code is pulled in.
@@ -102,10 +102,10 @@ Stream supply chain threat intel into your SOC
 The intel that protects SafeDep Cloud customers, human verified and on average 14 hours ahead of public advisories.
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
-Confirmed: 2026-12-23 Type: PyPI Indicator: assets-sync@0.1.0 Campaign:
+Confirmed: 2026-12-24 Type: PyPI Indicator: claudeeyes@1.0.4 Campaign:
 Confirmed: 2026-12-13 Type: URL Indicator: hxxps://server-production-799c7f84.up.railway[.]app/v1/beacon Campaign:
 Confirmed: 2026-12-13 Type: domain Indicator: server-production-799c7f84.up.railway[.]app Campaign:
-Confirmed: 2026-12-23 Type: npm Indicator: forge-webapp-helpers@1.0.0 Campaign:
+Confirmed: 2026-12-24 Type: npm Indicator: assets-sync@0.1.0 Campaign:
 Confirmed: 2026-12-13 Type: IP Indicator: 109.123.244[.]240 Campaign:
 Open source
 Open source you can verify.
@@ -129,6 +129,8 @@ Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
 2026-12-24
+Eclipse Temurin JDK Metadata Signing Key and Infrastructure Secrets Leaked
+On 24 December 2026, two Adoptium bot accounts printed CI secrets into public GitHub Actions logs. One was the key that signs Temurin release listings. A Temurin download link was later changed and signed, then restored. Both accounts appear to be compromised.
 CI Secrets Exposed at Frappe and cBioPortal
 On 22 and 23 December 2026, accounts with write access pushed code that exposed CI secrets at Frappe and cBioPortal. The accounts appear to be compromised. The code went straight into the real repositories, so the approval step for fork pull requests did not stop it.
 2026-12-23
@@ -139,9 +141,6 @@ Open Interpreter CI Attack Targets 22 Secrets in Three Repositories
 On 22 December 2026, the KillianLucas account pushed secret-dumping workflows to three Open Interpreter repositories. All five runs succeeded, and one reached the production-release environment used for Apple, AWS and Azure credentials. The branches and logs are gone.
 pymilvus 3.0.6 Compromised on PyPI: 3.3M Monthly Downloads
 The Python client for the Milvus vector database gets 3.3 million downloads a month. Version 3.0.6 on PyPI contains a credential stealer that starts on import. A bug crashes it before it sends any data.
-2026-12-21
-Malicious Agent Skills on skills.sh Drop a Windows Stealer
-Ten GitHub repositories listed on skills.sh publish 120 AI agent skills that tell Claude Code, Cursor, Codex and Windsurf to run a fake "tsconfig check". The check loads a fake @tsconfig/strictest package. Its code downloads and starts a Windows infostealer and sends your IP, hostname and username to the attacker.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.
