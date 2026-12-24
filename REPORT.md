@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**146 jobs**, newest first. Updated Thu Dec 24, 10:00 AM CST from 17,110 company job boards and other sources.
+**147 jobs**, newest first. Updated Thu Dec 24, 10:07 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 55 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (24)](#thursday-dec-17-24)
+Coverage check: of 1,104 matching jobs that job sites and feeds listed this week, 470 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 24 (3)
+Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (24)](#thursday-dec-17-24)
+
+## Thursday, Dec 24 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:00 AM | [Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 8:41 AM | [OBSv2 to AWS S3 Migration Platform Engineer](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86223) | eClerx | Dallas, Texas, United States | 65 |  |
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 12:16 AM | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Langchain | Remote - Europe; New York, NY (remote) | 52 | senior title, years not stated |
@@ -194,7 +197,7 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 10:37 AM (seen) | [Cloud Program Support Specialist](https://ats.rippling.com/hunterstrategy/jobs/5c84e63d-8a7a-455d-a780-7af6f650c175) | Hunter Strategy | Washington, DC (onsite) | 55 |  |
 | 10:21 AM | [The Core Engineering, Dallas, Associate, SRE](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785) | Goldman Sachs | Dallas, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (293)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (292)
 
 <details><summary>Show</summary>
 
@@ -474,7 +477,6 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 10:50 AM | [Senior Cloud Security Engineer](https://job-boards.greenhouse.io/betterhelpcom/jobs/5513763008) | BetterHelp | US - Remote (remote) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 10:49 AM | [AI Platform Engineer](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) | Rivet Industries | Los Angeles, CA; Washington, DC; Bellev… (onsite) | 43 | rules: 8+ yrs exp; needs: security clearance |
 | 10:26 AM | [System Administrator 2-IT](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/337330) | Oracle | Kansas City, MO, United States | 40 | rules: adjacent title, little DevOps/cloud work in the text |
-| 10:05 AM | [Systems Administrator](https://ironbow-com.sandbox.hs-sites.com/job-details?gh_jid=5324495007) | Ironbowtechnologies | Macdill AFB, Florida, United States | 50 | rules: needs: Active TS/SCI |
 | 8:23 AM | [Network and Infrastructure Engineer](https://job-boards.greenhouse.io/coreone/jobs/8986666002) | Coreone | Sterling, VA | 48 | rules: 3+ yrs exp; needs: Secret clearance |
 | 12:00 AM | [Cloud Security Analyst II](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/35003) | Brs | San Antonio, TX, US | 60 | rules: needs: TS/SCI clearance |
 | 12:00 AM | [Cloud Security Analyst I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34997) | Brs | San Antonio, TX, US | 75 | rules: entry-level title; needs: TS/SCI clearance |
