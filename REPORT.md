@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**165 jobs**, newest first. Updated Wed Dec 23, 8:59 PM CST from 17,110 company job boards and other sources.
+**165 jobs**, newest first. Updated Wed Dec 23, 9:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 968 matching jobs that job sites and feeds listed this week, 426 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (2)](#wednesday-dec-16-2)
 
@@ -213,7 +215,7 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 11:52 PM | [Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354525) | Oracle | Nashville, TN, United States; United St… | 55 | 4+ yrs exp |
 | 9:45 PM | [Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d78f952e-d034-4077-9a68-c93dee92e3f7&ccId=19000101_000001&jobId=9201271609429_124&lang=en_US) | D78F952E D034 4077 9A68 C93De… |  | 33 | 4+ yrs exp; location unclear; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (299)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
 
 <details><summary>Show</summary>
 
@@ -499,7 +501,6 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 6:37 AM (seen) | [Enterprise DevOps Engineer Kubernetes AWS Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16861444-Enterprise--DevOps-Engineer--Kubernetes-AWS-Python/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
 | 6:11 AM | [Systems Administrator - Operations](https://hardrockdigital.recruitee.com/o/systems-administrator-operations) | Hard Rock Digital | Hollywood, Florida, United States; Las … (hybrid) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:14 AM | [Senior FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740406) | QBE Global LLC | Washington D.C., DC, United States | 30 | rules: 10+ yrs exp; senior title; needs: Secret clearance |
-| 3:09 AM | [FinOps Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4740405) | QBE Global LLC | Washington D.C., DC, United States | 30 | rules: 5+ yrs exp; needs: Secret clearance |
 | 12:47 AM | [Sr. Network Engineer](https://jobs.lever.co/jobgether/32b008c6-9818-42fe-8411-fb5053c7df75) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:00 AM | [Cloud Security Analyst II](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/35003) | Brs | San Antonio, TX, US | 60 | rules: needs: TS/SCI clearance |
 | 12:00 AM | [Cloud Security Analyst I](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/34997) | Brs | San Antonio, TX, US | 75 | rules: entry-level title; needs: TS/SCI clearance |
