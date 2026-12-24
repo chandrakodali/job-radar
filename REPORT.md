@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**132 jobs**, newest first. Updated Thu Dec 24, 2:59 PM CST from 17,110 company job boards and other sources.
+**133 jobs**, newest first. Updated Thu Dec 24, 3:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 52 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (8)](#thursday-dec-17-8)
+Coverage check: of 1,156 matching jobs that job sites and feeds listed this week, 483 (41%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (8)](#thursday-dec-17-8)
 
 ## Thursday, Dec 24 (5)
 
@@ -18,11 +20,12 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 12:16 AM | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Langchain | Remote - Europe; New York, NY (remote) | 52 | senior title, years not stated |
 
-## Wednesday, Dec 23 (25)
+## Wednesday, Dec 23 (26)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:34 PM | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | Tailscale | Remote (United States) (remote) | 72 | priority company |
+| 3:20 PM | [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484) | eBay | US Only (remote) | 37 | senior title, years not stated |
 | 1:15 PM | [senior application developer, FinOps Platform & Cloud Cost Insights (…](https://starbucks.eightfold.ai/careers/job/481082556519) | Starbucks | Seattle, WA, US (onsite) | 50 | 4+ yrs exp; senior title |
 | 12:49 PM | [Platform Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4567488009) | Rothera | Chicago, IL, New York City, NY | 60 | 3+ yrs exp |
 | 12:26 PM | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308-customer-reliability-engineer-or-technical-specialist-entry-level-) | Smiths Detection Group | Pasadena, TX, United States | 80 | entry-level title; sponsors visas; repost |
@@ -180,7 +183,7 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 3:41 PM | [Cybersecurity Platform Engineer](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000167761239-cybersecurity-platform-engineer) | JackLinksProteinSnacks | Minneapolis, MN, United States | 58 | 4+ yrs exp; E-Verify |
 | 3:19 PM | [Sr. Android Software Engineer - Infrastructure](https://jobs.smartrecruiters.com/LinkedIn3/744000167759069-sr-android-software-engineer-infrastructure) | LinkedIn | Mountain View, CA, United States (hybrid) | 78 | 2+ yrs exp; senior title; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (296)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (295)
 
 <details><summary>Show</summary>
 
@@ -216,6 +219,7 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 3:28 PM | [Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae877bf9-e66d-4400-a6e8-8cfb2dc974a7&ccId=19000101_000001&jobId=9202641498717_76&lang=en_US) | Ae877Bf9 E66D 4400 A6E8 8Cfb2… | Bloomington, IL | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:16 PM | [NLM DevSecOps / Platform Engineer - CI/CD, DataOps & DevEx](https://jobs.workable.com/view/ebBA8ai89EeAs1Sj564xSk/hybrid-nlm-devsecops-%2F-platform-engineer---ci%2Fcd%2C-dataops-%26-devex-in-bethesda-at-ripple-effect) | Ripple Effect | Bethesda, Maryland (hybrid) | 50 | rules: 9+ yrs exp; asks for 9+ years of experience |
 | 2:54 PM | [Optical Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753348) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 30 | rules: 10+ yrs exp; needs: Security Clearance |
+| 2:40 PM | [IBM z/OS Systems Administrator](https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482) | Unisys | US Only (remote) | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 2:20 PM | [Senior IT Systems Engineer, AI & Automation](https://jobs.ashbyhq.com/voleon/100efb93-0b3e-43fb-991a-3ebe8374b443) | The Voleon Group | Remote, United States; New York City, N… (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:15 PM | [Senior Infrastructure Engineer](https://www.epirusinc.com/open-roles?gh_jid=6282576004) | Epirus | Torrance, California, United States | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
 | 1:36 PM | [Systems Administrator](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/79155) | Staples | Richmond Hill, ON, Canada | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -427,8 +431,6 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 11:00 PM | [Senior DevSecOps / Site Reliability Engineer (AWS)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbbad159-1a5b-4cc6-9043-0682426bd7d2&ccId=19000101_000001&jobId=9201630993377_88&lang=en_US) | Fbbad159 1A5B 4Cc6 9043 06824… | US | 38 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 9:52 PM | [AWS Cloud Engineer](https://jobs.lever.co/jobgether/caa49779-0934-421c-ad43-fd7196d49800) | Jobgether | US (remote) | 35 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 8:45 PM | [Senior DevOps Engineer - Cloud & Automation (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_149&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 6+ yrs exp; senior title; needs: TS/SCI clearance |
-| 8:37 PM | [DevOps Engineer - Cloud & Automation (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252921_17&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 60 | rules: 4+ yrs exp; needs: TS/SCI clearance |
-| 8:31 PM | [DevOps Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9201839929592_1&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 7+ yrs exp; needs: TS/SCI clearance |
 | 6:24 PM | [Senior Spacecraft Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8238339003?gh_jid=8238339003) | Varda Space | El Segundo, California, United States | 53 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 5:49 PM | [Senior System Administrator](https://job-boards.greenhouse.io/inversionspace/jobs/4765630005) | Inversion Space | Playa Vista, California, United States | 28 | rules: 5+ yrs exp; senior title; E-Verify; needs: Top Secret Clearance |
 | 5:15 PM | [Senior Storage Engineer](https://job-boards.greenhouse.io/generalmatter/jobs/5514052008) | General Matter | Los Angeles, CA | 23 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
@@ -485,4 +487,4 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 
 </details>
 
-Sources: Remote jobs from [We Work Remotely](https://weworkremotely.com).
+Sources: Remote jobs from [Remote OK](https://remoteok.com) · Remote jobs from [We Work Remotely](https://weworkremotely.com).
