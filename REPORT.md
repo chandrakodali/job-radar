@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**134 jobs**, newest first. Updated Thu Dec 24, 1:59 PM CST from 17,110 company job boards and other sources.
+**134 jobs**, newest first. Updated Thu Dec 24, 2:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 52 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,146 matching jobs that job sites and feeds listed this week, 482 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (10)](#thursday-dec-17-10)
 
@@ -182,7 +184,7 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 2:18 PM | [System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429956_278&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | Indianapolis, IN; IN | 38 | 3+ yrs exp |
 | 2:10 PM | [IT Systems Engineer](https://jobs.ashbyhq.com/ekarobotics/285e2126-4d34-4f4e-9ae0-38e5ae001fb9) | Ekarobotics | Boston Area (onsite) | 43 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (299)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
 
 <details><summary>Show</summary>
 
@@ -446,7 +448,6 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 3:51 PM | [Network Engineer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762479--network-engineer-associate-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 68 | rules: entry-level title; 0-2 yrs exp; adjacent title, little DevOps/… |
 | 3:43 PM | [Full stack Devops](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86168) | eClerx | United States | 33 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:36 PM | [Senior Network Engineer](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/706143) | HEXAWARE | United States | 23 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 2:09 PM | [Sr Embedded Linux Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4323337) | 333Acf0F A1A9 4185 A438 25640… | USA | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
 | 2:03 PM | [Senior Network Engineer SME](https://mtsi-va.eightfold.ai/careers/job/1133917556415) | Mtsi Va | Huntsville, AL, US (onsite) | 28 | rules: 12+ yrs exp; senior title; needs: Security Clearance |
 | 1:52 PM | [Reliability Engineer](https://jobs.ashbyhq.com/rivianvw.tech/058166ca-bd65-42d6-9971-8da85de578bc) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | 48 | rules: adjacent title, little DevOps/cloud work in the text |
 | 1:33 PM | [Senior Systems Administrator](https://job-boards.greenhouse.io/bottomlinetechnologies/jobs/8988718002) | Bottom Line | Portsmouth, NH | 23 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
