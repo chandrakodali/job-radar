@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**289 jobs**, newest first. Updated Thu Dec 24, 5:53 AM CST from 17,110 company job boards and other sources.
+**288 jobs**, newest first. Updated Thu Dec 24, 6:30 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 318 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (68)](#thursday-dec-17-68)
+Coverage check: of 905 matching jobs that job sites and feeds listed this week, 319 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (67)](#thursday-dec-17-67)
 
 ## Thursday, Dec 24 (4)
 
@@ -264,7 +266,7 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (68)
+## Thursday, Dec 17 (67)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -335,9 +337,8 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 9:55 AM (seen) | [early career id c enterprise systems engineer](https://careers-bnh.icims.com/jobs/27231/early-career-id%26c-enterprise-systems-engineer/job) | Beyond New Horizons |  | 55 | entry-level title; location unclear |
 | 8:55 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000267514852/Junior-Java-Developer-ID101083) | Agileengine | Boston, United States +22 more | 60 | entry-level title |
 | 8:52 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24711) | Conduent | El Paso, TX, United States (onsite) | 80 | entry-level title |
-| 6:24 AM | [Full Stack Engineer I](https://jobs.lever.co/jobgether/8b1c3c36-9f5e-480d-9673-a7b720c32b79) | Jobgether | US (remote) | 82 | entry-level title; 0-2 yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1420)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1413)
 
 <details><summary>Show</summary>
 
@@ -735,6 +736,7 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [IT Comm Field Specialist (Cottonwood)](https://careers.aps.com/job/COTTONWOOD-IT-Comm-Field-Specialist-%28Cottonwood%29-AZ-86326-4507/1460866300/) | Arizona Public Service | COTTONWOOD, AZ, United States | 58 | rules: 3+ yrs exp; E-Verify; needs: ITAR |
 | date only | [Data & Knowledge Engineer](https://jungheinrich.bamboohr.com/careers/185) | Jungheinrich | Zagreb | 48 | rules: 4+ yrs exp; location unclear; asks for 4+ years of experience |
 | date only | [Data Scientist](https://jungheinrich.bamboohr.com/careers/187) | Jungheinrich | Zagreb | 48 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
+| date only | [Security Analyst](https://arctiq.bamboohr.com/careers/385) | Arctiq | Duluth, Georgia | 53 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:54 AM | [Security Software Engineer, Application Security](https://jobs.lever.co/jobgether/420a674a-d195-40ee-80ac-010bf2e2f827) | Jobgether | New York, NY (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:53 AM | [Infrastructure Engineer, Deskside Support](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965) | Howmet Aerospace | Barberton, OH, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:51 AM | [LVA Application Engineer](https://eaton.eightfold.ai/careers/job/687240850792) | Eaton | Asheville, NC, US (onsite) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
@@ -742,6 +744,5 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 10:45 AM | [Cybersecurity Analyst - A&A](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750822) | 6166Aed4 Af42 4762 99E4 5D67A… | USA | 45 | rules: 10+ yrs exp; needs: Secret Clearance |
 | 10:41 AM | [Platform Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575262-platform-engineering-expert) | SAPITBusinessSysteme | Herndon, VA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
 | 10:39 AM | [Snowflake Data Engineer](https://jobs.lever.co/bold-orange/187d856b-a86c-4cb9-9763-cefe867dc87c) | Bold Orange | Minneapolis, MN - Open to candidates ou… (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 10:39 AM | [DevOps Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575534-devops-engineering-expert) | SAPITBusinessSysteme | Herndon, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
 
 </details>
