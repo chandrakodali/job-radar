@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**133 jobs**, newest first. Updated Thu Dec 24, 3:07 PM CST from 17,065 company job boards and other sources.
+**132 jobs**, newest first. Updated Thu Dec 24, 3:29 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 52 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,156 matching jobs that job sites and feeds listed this week, 483 (41%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (8)](#thursday-dec-17-8)
+Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (7)](#thursday-dec-17-7)
 
 ## Thursday, Dec 24 (5)
 
@@ -170,7 +168,7 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 2:00 AM | [Infrastructure Engineer II](https://jobs.mcdonalds.com/job/Chicago-Infrastructure-Engineer-II-IL-60607/1364405100/) | McDonald's | Chicago, IL, United States | 48 | 3+ yrs exp |
 | 1:30 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e) | Composio | San Francisco (onsite) | 63 |  |
 
-## Thursday, Dec 17 (8)
+## Thursday, Dec 17 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -181,7 +179,6 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 5:17 PM | [Senior Network Reliability Engineer - Cloud Networking](https://careers.roblox.com/jobs/8440680?gh_jid=8440680) | Roblox | San Mateo, CA, United States | 53 | 4+ yrs exp; senior title |
 | 3:50 PM | [Client Platform Engineer](https://job-boards.greenhouse.io/gusto/jobs/8193619) | Gusto | Denver, CO - Hybrid (hybrid) | 63 |  |
 | 3:41 PM | [Cybersecurity Platform Engineer](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000167761239-cybersecurity-platform-engineer) | JackLinksProteinSnacks | Minneapolis, MN, United States | 58 | 4+ yrs exp; E-Verify |
-| 3:19 PM | [Sr. Android Software Engineer - Infrastructure](https://jobs.smartrecruiters.com/LinkedIn3/744000167759069-sr-android-software-engineer-infrastructure) | LinkedIn | Mountain View, CA, United States (hybrid) | 78 | 2+ yrs exp; senior title; E-Verify |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (295)
 
