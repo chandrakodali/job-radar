@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**292 jobs**, newest first. Updated Thu Dec 24, 4:55 AM CST from 17,110 company job boards and other sources.
+**290 jobs**, newest first. Updated Thu Dec 24, 5:30 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 318 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (71)](#thursday-dec-17-71)
+Coverage check: of 893 matching jobs that job sites and feeds listed this week, 315 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (69)](#thursday-dec-17-69)
 
 ## Thursday, Dec 24 (4)
 
@@ -264,7 +266,7 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (71)
+## Thursday, Dec 17 (69)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -337,10 +339,8 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 8:52 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24711) | Conduent | El Paso, TX, United States (onsite) | 80 | entry-level title |
 | 6:24 AM | [Full Stack Engineer I](https://jobs.lever.co/jobgether/8b1c3c36-9f5e-480d-9673-a7b720c32b79) | Jobgether | US (remote) | 82 | entry-level title; 0-2 yrs exp |
 | 5:39 AM | [System Administrator, Bureau of IT Infrastructure and Support Services](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504961-system-administrator-bureau-of-it-infrastructure-and-support-services) | Cityofnewyork | Long Island City, NY, United States | 75 | entry level (from the text) |
-| 5:25 AM | [Systems Integration Specialist, Bureau of Bronx Neighborhood Health](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504736-systems-integration-specialist-bureau-of-bronx-neighborhood-health) | Cityofnewyork | New York City, NY, United States | 75 | entry level (from the text) |
-| 5:00 AM | [Support Specialist - Mollie Maison](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16441) | Pplco | Los Angeles, CA, US; Los Angeles, CA, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1417)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1420)
 
 <details><summary>Show</summary>
 
@@ -352,6 +352,10 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [Data Scientist, AI Expert](https://apply.workable.com/weekday-1/j/4731B5EFC9/) | Weekday AI | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [System Analyst](https://www.careers.zurich.com/job/Shen-Zhen-System-Analyst/1381006257/) | Zurich Insurance |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:35 AM | [Helpdesk Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619761-helpdesk-analyst) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:35 AM | [Desktop Support Technician](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619771-desktop-support-technician) | Cityofnewyork | Queens, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 5:35 AM | [GIS SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619845-gis-specialist) | Cityofnewyork | Brooklyn, NY, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
+| 5:32 AM | [Quality Assurance Tester](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619616-quality-assurance-tester) | Cityofnewyork | Corona, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 2:28 AM | [Inpatient Coder](https://jobs.lever.co/jobgether/281782a1-7f89-44f7-8380-85854ddeb45c) | Jobgether | Louisiana (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 2:21 AM | [AI Engineer](https://jobs.lever.co/jobgether/38237c38-9ac2-4407-b3e3-efdb669ee0f3) | Jobgether | South Carolina (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 2:14 AM | [Advisor .NET Full Stack Developer (C#, ASP.NET, SQL)](https://jobs.lever.co/jobgether/d51e6c14-1f2f-47d9-b27e-7f9cca580ee0) | Jobgether | US (remote) | 42 | rules: 9+ yrs exp; asks for 9+ years of experience |
@@ -742,9 +746,5 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 10:41 AM | [Platform Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575262-platform-engineering-expert) | SAPITBusinessSysteme | Herndon, VA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
 | 10:39 AM | [Snowflake Data Engineer](https://jobs.lever.co/bold-orange/187d856b-a86c-4cb9-9763-cefe867dc87c) | Bold Orange | Minneapolis, MN - Open to candidates ou… (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:39 AM | [DevOps Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575534-devops-engineering-expert) | SAPITBusinessSysteme | Herndon, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
-| 10:38 AM | [Application Deployment Engineer](https://jobs.lever.co/jobgether/25d981a5-7ca2-447d-8674-3847b82f3310) | Jobgether | Atlanta +2 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 10:36 AM | [ServiceNow Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750705) | Acf48Bde 2D03 4E3A A134 0E58B… | USA | 45 | rules: 5+ yrs exp; needs: security clearance |
-| 10:28 AM | [CNO Software Developer](https://jobs.lever.co/synergyecp/243c38ca-87ec-4bc5-87f2-6f0119bb7fcf) | Synergy ECP | Annapolis Junction, MD (onsite) | 50 | rules: 5+ yrs exp; needs: CLEARANCE REQUIRED |
-| 10:25 AM | [Implementation Specialist](https://jobs.lever.co/jobgether/08367729-35a0-4e1c-b584-4b7828a3eac2) | Jobgether | Chicago +2 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
