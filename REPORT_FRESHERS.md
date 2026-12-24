@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**239 jobs**, newest first. Updated Thu Dec 24, 4:31 PM CST from 17,065 company job boards.
+**238 jobs**, newest first. Updated Thu Dec 24, 4:54 PM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 278 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 944 matching jobs that job sites and feeds listed this week, 331 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (15)](#thursday-dec-17-15)
+Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (14)](#thursday-dec-17-14)
 
 ## Thursday, Dec 24 (10)
 
@@ -269,7 +267,7 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (15)
+## Thursday, Dec 17 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -287,9 +285,8 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 | 5:25 PM | [Vendor Stock Support Associate, South Beach - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832045) | Macy's | Miami Beach, FL, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 5:25 PM | [Seasonal Receiving Support Associate, Part Time - Soho](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832026) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 5:14 PM | [Associate Engineer, Transmission Lines](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6ffcba5f-6d8c-4cb6-9e30-fca03a0212ca&ccId=19000101_000001&jobId=9207650940067_97&lang=en_US) | 6Ffcba5F 6D8C 4Cb6 9E30 Fca03… | Tampa, FL | 78 | entry-level title; 1+ yrs exp |
-| 4:50 PM | [Generalist- Associate Consultant](https://proxima.teamtailor.com/jobs/8907454-generalist-associate-consultant) | Proxima | Chicago, United States | 78 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1327)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1325)
 
 <details><summary>Show</summary>
 
