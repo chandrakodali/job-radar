@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**34 jobs**, newest first. Updated Thu Dec 24, 8:26 AM CST from 17,110 company job boards and other sources.
+**34 jobs**, newest first. Updated Thu Dec 24, 9:02 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,042 matching jobs that job sites and feeds listed this week, 553 (53%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (8)](#thursday-dec-17-8)
 
@@ -72,7 +74,7 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear; network work in the text |
 | 10:53 AM | [.NET Engineer](https://jobs.ashbyhq.com/leantechniques/a62643fe-2eff-4160-8529-4184c7e740e1) | Lean TECHniques | Remote (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (74)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (73)
 
 <details><summary>Show</summary>
 
@@ -142,7 +144,6 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | date only | [Clearable Network Infrastructure Engineer I, Amazon Dedicated Cloud (…](https://www.amazon.jobs/en/jobs/10632587/clearable-network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Broomfield, Colorado, USA | 63 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | date only | [Systems Administrator](https://alogent.bamboohr.com/careers/704) | Alogent | Peachtree Corners, Georgia | 18 | rules: 5+ yrs exp; no future H-1B sponsorship; network work in the te… |
 | date only | [System Engineer (Sr. Network Engineer/CCNP), DP-03-0081](https://jobs.jobvite.com/cyberbatinc/job/ojNeBfwF) | Cyber B.A.T. Inc | Maryland, Maryland, United States | 33 | rules: 5+ yrs exp; senior title; needs: TS/SCI clearance |
-| 8:23 AM | [Systems Engineer](https://job-boards.greenhouse.io/coreone/jobs/8986666002) | Coreone | Sterling, VA | 60 | rules: 2+ yrs exp; network work in the text; needs: Secret clearance |
 | 3:00 AM | [Sr. Telecommunications Engineer (100% Remote)](https://jobs.dayforcehcm.com/en-US/clearcaptions/CANDIDATEPORTAL/jobs/10523) | Clearcaptions |  (remote) | 22 | rules: 7+ yrs exp; senior title; location unclear; network work in th… |
 | 11:00 PM | [NOC Technician Tier 3](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17497) | Kgs | Washington, DC, US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 11:00 PM | [Systems Engineer](https://jobs.dayforcehcm.com/en-US/ait/candidateportal/jobs/3830) | Ait | Plano, TX, US | 30 | rules: 10+ yrs exp; network work in the text; needs: Security Clearan… |
