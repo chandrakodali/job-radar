@@ -1,12 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**8 jobs**, newest first. Updated Thu Dec 24, 2:23 PM CST from 17,110 company job boards and other sources.
+**7 jobs**, newest first. Updated Thu Dec 24, 3:42 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-3 repeat listings (same company and title in another place or on another source) are merged into one row.
+Coverage check: of 795 matching jobs that job sites and feeds listed this week, 384 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (2)](#thursday-dec-17-2)
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2) · [Thu 17 (1)](#thursday-dec-17-1)
 
 ## Tuesday, Dec 22 (3)
 
@@ -29,12 +29,11 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [F
 | 11:45 AM | [IT Infrastructure Engineer](https://jobs.workable.com/view/pBrSAQmF1Vtb9xJhdb7jjg/hybrid-it-infrastructure-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (hybrid) | 55 | OT network work in the text |
 | 7:00 AM | [Operations Engineer - OT Advanced Operations](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105369) | FirstEnergy | Greensburg, PA, United States; Reading,… | 60 | no future H-1B sponsorship |
 
-## Thursday, Dec 17 (2)
+## Thursday, Dec 17 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:04 PM | [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) | Anthropic | Remote-Friendly (Travel Required), Unit… (remote) | 62 |  |
-| 2:23 PM | [SCADA Engineer II, III, Sr.](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/23282) | Emje Fa Us6 Oraclecloud Com | Glen Ellyn, IL, United States | 45 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (11)
 
