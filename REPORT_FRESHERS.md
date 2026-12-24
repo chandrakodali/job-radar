@@ -1,14 +1,16 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**259 jobs**, newest first. Updated Thu Dec 24, 12:55 PM CST from 17,110 company job boards and other sources.
+**258 jobs**, newest first. Updated Thu Dec 24, 1:31 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 284 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (35)](#thursday-dec-17-35)
+Coverage check: of 931 matching jobs that job sites and feeds listed this week, 327 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 24 (9)
+Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (33)](#thursday-dec-17-33)
+
+## Thursday, Dec 24 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -19,6 +21,7 @@ Jump to: [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | PayPal | GT (remote) | 77 | 1+ yrs exp; entry level (from the text); location unclear; repost |
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10637205/data-center-technician-night-role) | Amazon Data Services, Inc. | Sparks, Nevada, USA | 75 | 1+ yrs exp; repost |
 | date only | [Mobile Health Technician](https://bodyspec.applytojob.com/apply/b1uR1lgWKa/Mobile-Health-Technician) | BodySpec | Seattle, WA | 75 | entry level (from the text) |
+| date only | [Software Development Engineer, Machine Learning/Automated Reasoning, …](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | Amazon.com Services LLC | Seattle, Washington, USA | 75 | entry-level title |
 | 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 | 12:46 AM | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503) | Jobgether | New York, NY (remote) | 72 | 1+ yrs exp |
 
@@ -267,7 +270,7 @@ Jump to: [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (35)
+## Thursday, Dec 17 (33)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -304,22 +307,22 @@ Jump to: [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 1:56 PM | [ADAS Systems Engineer](https://ford.eightfold.ai/careers/job/563568454414771) | Ford | Dearborn, MI, US (onsite) | 80 | entry level (from the text) |
 | 1:56 PM | [ADAS Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75943) | Ford Motor Company | Dearborn, MI, United States (hybrid) | 80 | entry level (from the text) |
 | 1:34 PM | [Solution Engineering Analyst (Dec 2026 Grads)](https://job-boards.greenhouse.io/appian/jobs/8458492) | Appian | McLean, Virginia | 75 | entry-level title |
-| 1:27 PM | [Associate AI Software Engineer](https://job-boards.greenhouse.io/evio/jobs/4765515005) | Evio | Remote, United States (remote) | 72 | entry-level title |
-| 1:16 PM | [Jr. Pension Implementation Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d040d9-afa5-44d0-b712-2aa98296db42&ccId=19000101_000001&jobId=9202703840483_67&lang=en_US) | 77D040D9 Afa5 44D0 B712 2Aa98… | New York, NY | 85 | entry-level title; 0-2 yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1337)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1335)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:03 PM | [System Engineer - Production Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9205280882442_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 1:09 PM | [Systems Engineer](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4549152009) | Voyager Technologies | Littleton, CO | 75 | rules: 1+ yrs exp; needs: ITAR |
 | 12:26 PM | [Space Systems Flight Safety Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8242981003?gh_jid=8242981003) | Varda Space | El Segundo, California, United States | 80 | rules: entry-level title; E-Verify; needs: ITAR |
 | 11:51 AM | [Full Stack Developer - Intermediate - MARFORRES](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756108) | 33704Aa8 8475 45E8 B8A8 55E4D… | USA (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | 11:47 AM | [Computer Vision ML / Research Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/4104ca5f-7fbc-42ea-8083-808dff75d78a) | True Talent Solutions Partners | San Francisco (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:13 AM | [Founding Data Engineer](https://jobs.ashbyhq.com/Clera/d2a93ead-adb7-431d-a1c4-4c1c48237655) | Clera | San Francisco (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:02 AM | [QA Engineer](https://jobs.ashbyhq.com/Clera/61a36f28-da94-4389-971a-9d63ae7c569a) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Development Engineer, Leo Telemetry Platform](https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
+| date only | [IT Field Technician (On-Call) - Arlington Heights, Northwest Chicago …](https://apply.workable.com/geeks-on-site/j/0C290D48BF/) | Geeks On Site | Arlington Heights, Illinois, United Sta… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Dev Engineer, Amazon Leo  AI Foundations](https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Python Test Analyst](https://careers.quality-ai.com/job/Bangalore-Python-Test-Analyst-560045/62648344/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Data Scientist, AI Expert](https://apply.workable.com/weekday-1/j/4731B5EFC9/) | Weekday AI | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -711,7 +714,5 @@ Jump to: [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [QA Analyst (Associate Technician Factory Quality)](https://jobdetails.nestle.com/job/Fairburn-QA-Analyst-%28Associate-Technician-Factory-Quality%29-GA-30213/1468836233/) | Nestle | Fairburn, GA, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Photonic Test Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2008454EXTERNALENGLOBAL) | Cisco | Carlsbad, California, United States of … | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Technical Regulations & Standards Engineer](https://careers.tranetechnologies.com/global/en/job/TRTEGLOBALJR21805EXTERNALENGLOBAL) | Trane Technologies | Jacksonville, Florida, United States of… | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Thrust Vector Control Systems Integration and Component Development H…](https://jbssolutions.bamboohr.com/careers/169) | Jbssolutions | Huntsville, Alabama | 50 | rules: 5+ yrs exp; E-Verify; needs: must be a US citizen |
-| date only | [Full Stack Developer](https://careers.united.com/us/en/job/UAIUADUSWHQ00027120EXTERNALENUS) | United Airlines | Chicago, Illinois, United States of Ame… | 60 | rules: 3+ yrs exp; needs: ITAR |
 
 </details>
