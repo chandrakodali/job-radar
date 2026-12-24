@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**237 jobs**, newest first. Updated Thu Dec 24, 5:17 PM CST from 17,065 company job boards.
+**235 jobs**, newest first. Updated Thu Dec 24, 5:40 PM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-278 repeat listings (same company and title in another place or on another source) are merged into one row.
+271 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 944 matching jobs that job sites and feeds listed this week, 331 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (13)](#thursday-dec-17-13)
+Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (11)](#thursday-dec-17-11)
 
 ## Thursday, Dec 24 (10)
 
@@ -86,7 +84,7 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 | 3:18 PM | [Fleet Support Administrator (Denver Int Airport)](https://jobs.smartrecruiters.com/SIXT/744000168618889-fleet-support-administrator-denver-int-airport-) | Sixt | Denver, , United States | 75 | 1+ yrs exp |
 | 2:20 PM | [Security Associate](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28594) | Efuq Fa Us6 Oraclecloud Com | Myrtle Beach, SC, United States +1 more (onsite) | 80 | entry-level title; repost |
 | 1:50 PM | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | Shield | San Diego, CA, US; Arlington, VA, US | 75 | entry-level title |
-| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +5 more (onsite) | 80 | 1+ yrs exp |
+| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +4 more (onsite) | 80 | 1+ yrs exp |
 | 11:51 AM | [Security Analyst](https://jobs.lever.co/thinkahead/423034b4-f106-45f0-a823-27a10c70e646) | AHEAD | United States (remote) | 65 | 1+ yrs exp |
 | 11:46 AM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad422f1a-ff3a-488c-b2e7-550ae6053883) | True Talent Solutions Partners | San Francisco (onsite) | 75 | 0-2 yrs exp; staffing/consulting firm: verify it's real |
 | 11:07 AM | [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Clera | Remote (United States) (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
@@ -204,7 +202,7 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 5:28 PM | [Seasonal Customer Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832297) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States +4 more | 75 | entry-level title; repost |
+| 5:28 PM | [Seasonal Customer Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832297) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 75 | entry-level title; repost |
 | 5:27 PM | [Seasonal Administrative Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832289) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 85 | entry-level title; 1+ yrs exp |
 | 11:48 AM | [Machine Learning Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4bf7b11-dd7a-411d-9fc6-d4f80170736b) | True Talent Solutions Partners | Seattle (onsite) | 73 | 1+ yrs exp; sponsors visas; staffing/consulting firm: verify it's real |
 | 11:03 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/507d65f9-1bd4-4447-b595-804892ef9572) | Clera | San Francisco (onsite) | 85 | entry level (from the text); sponsors visas; repost |
@@ -269,7 +267,7 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (13)
+## Thursday, Dec 17 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -284,10 +282,8 @@ Jump to: [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (41)](#wednesday-dec-23-4
 | 6:54 PM | [Data Annotation Analyst](https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480) | Adaptive Security | NYC (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
 | 6:41 PM | [AI Analyst](https://jobs.ashbyhq.com/kin/f3ee1362-49aa-4edb-a99a-a9efb7bcdfbc) | Kin | Remote (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
 | 5:52 PM | [Automation Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d02e29a8-b93c-4ecd-8ce0-5f59b91c0c41&ccId=19000101_000001&jobId=9205275828698_283&lang=en_US) | D02E29A8 B93C 4Ecd 8Ce0 5F59B… | Rancho Cucamonga, CA | 68 | 1+ yrs exp |
-| 5:25 PM | [Vendor Stock Support Associate, South Beach - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832045) | Macy's | Miami Beach, FL, United States | 85 | entry-level title; 1+ yrs exp; repost |
-| 5:25 PM | [Seasonal Receiving Support Associate, Part Time - Soho](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832026) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1328)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1325)
 
 <details><summary>Show</summary>
 
