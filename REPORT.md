@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**166 jobs**, newest first. Updated Wed Dec 23, 7:29 PM CST from 17,110 company job boards and other sources.
+**165 jobs**, newest first. Updated Wed Dec 23, 7:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (3)](#wednesday-dec-16-3)
+Coverage check: of 961 matching jobs that job sites and feeds listed this week, 426 (44%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (2)](#wednesday-dec-16-2)
 
 ## Wednesday, Dec 23 (25)
 
@@ -206,15 +208,14 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 | 1:56 AM | [7695 - Senior Analyst MLOps](https://softtek.eightfold.ai/careers/job/893399349274) | Softtek | ES (onsite) | 55 | senior title, years not stated; location unclear |
 
-## Wednesday, Dec 16 (3)
+## Wednesday, Dec 16 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:52 PM | [Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354525) | Oracle | Nashville, TN, United States; United St… | 55 | 4+ yrs exp |
 | 9:45 PM | [Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d78f952e-d034-4077-9a68-c93dee92e3f7&ccId=19000101_000001&jobId=9201271609429_124&lang=en_US) | D78F952E D034 4077 9A68 C93De… |  | 33 | 4+ yrs exp; location unclear; E-Verify |
-| 7:36 PM | [Senior Cloud Applications Engineer](https://job-boards.greenhouse.io/purestorage/jobs/8485649) | Pure Storage | Santa Clara, California | 55 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (302)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (299)
 
 <details><summary>Show</summary>
 
@@ -506,9 +507,6 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 12:00 AM | [Cloud Automation Engineer Sr, Event Platform](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105990) | Mydayforce | US | 45 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 8:26 PM | [Supply Chain Contract Administrator, Capital Infrastructure Projects](https://jobs.lever.co/xcimer/3003de96-4e36-4118-ac79-87a4e61fb1ad) | Xcimer Energy | Denver, CO (onsite) | 43 | rules: 8+ yrs exp; needs: Must be a U.S. citizen |
 | 7:21 PM | [workfront system administrator](https://starbucks.eightfold.ai/careers/job/481082193963) | Starbucks | Seattle, WA, US (onsite) | 50 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 6:43 PM | [Network Engineer - Enterprise & Lab Infrastructure](https://jobs.workable.com/view/4sAbgph9HriyHqkwwrvmMp/network-engineer---enterprise-%26-lab-infrastructure-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
-| 6:38 PM | [Linux System Administrator/Platform Engineer 3065-51](https://jobs.workable.com/view/7vcMKAMZx7iw4i5q6Le8oL/linux-system-administrator%2Fplatform-engineer-3065-51-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 70 | rules: needs: Security Clearance |
-| 6:35 PM | [Windows System Administrator 3065-50](https://jobs.workable.com/view/e4aUvgwq6c8Hk4cskYHDye/windows-system-administrator-3065-50-in-dahlgren-at-delaware-nation-industries) | Delaware Nation Industries | Dahlgren, Virginia (onsite) | 55 | rules: needs: Security Clearance |
 | 3:11 PM | [EHR Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9f6d3bd7-0fad-4912-9947-0228e2258e8a&ccId=19000101_000003&jobId=9201035568686_63&lang=en_US) | 9F6D3Bd7 0Fad 4912 9947 0228E… | FL | 43 | rules: 2+ yrs exp; location unclear; adjacent title, little DevOps/cl… |
 | date only | [Tech Ops Engineer II - AMZ10590901](https://www.amazon.jobs/en/jobs/10631407/tech-ops-engineer-ii-amz10590901) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 43 | rules: 1+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Systems Administrator (HRIS)](https://jobs.dayforcehcm.com/en-US/ssagroup/CANDIDATEPORTAL/jobs/57030) | Ssagroup | Denver, CO, US | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
