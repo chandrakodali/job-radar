@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**165 jobs**, newest first. Updated Wed Dec 23, 8:29 PM CST from 17,110 company job boards and other sources.
+**165 jobs**, newest first. Updated Wed Dec 23, 8:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 963 matching jobs that job sites and feeds listed this week, 426 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (2)](#wednesday-dec-16-2)
 
@@ -213,13 +215,14 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 11:52 PM | [Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354525) | Oracle | Nashville, TN, United States; United St… | 55 | 4+ yrs exp |
 | 9:45 PM | [Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d78f952e-d034-4077-9a68-c93dee92e3f7&ccId=19000101_000001&jobId=9201271609429_124&lang=en_US) | D78F952E D034 4077 9A68 C93De… |  | 33 | 4+ yrs exp; location unclear; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (299)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| 8:27 PM | [Security Engineer, Platform Security](https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61) | Aaru | NYC (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:57 PM | [(LA) Field Deployment Engineer, Shipyard Automation](https://jobs.ashbyhq.com/Relling/f66018df-371d-42ac-9c0c-5946f6348a24) | Relling | Louisiana | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:09 PM | [Network Engineer - Optical Transport](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753916) | FiberLight LLC | Allen, TX, United States | 30 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 5:08 PM | [IT Operations Engineer](https://job-boards.greenhouse.io/assemblyai/jobs/4766950005) | Assemblyai | San Francisco | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
