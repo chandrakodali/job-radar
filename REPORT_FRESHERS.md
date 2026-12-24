@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**300 jobs**, newest first. Updated Wed Dec 23, 6:30 PM CST from 17,065 company job boards and other sources.
+**299 jobs**, newest first. Updated Wed Dec 23, 6:53 PM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 310 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 854 matching jobs that job sites and feeds listed this week, 303 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (4)](#wednesday-dec-16-4)
+Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (3)](#wednesday-dec-16-3)
 
 ## Wednesday, Dec 23 (43)
 
@@ -341,14 +339,13 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 12:00 AM | [Produce Quality Assurance Clerk](https://jobs.dayforcehcm.com/en-US/bekco/CANDIDATEPORTAL/jobs/39725) | Bekco | Alachua, FL, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Client Support Specialist](https://jobs.dayforcehcm.com/en-US/leadsonline/CANDIDATEPORTAL/jobs/1059) | Leadsonline | Plano, TX, US | 63 | 1+ yrs exp |
 
-## Wednesday, Dec 16 (4)
+## Wednesday, Dec 16 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:06 PM | [Software Engineer (Full-Stack)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d4789783-b8a6-4dcb-84c5-16ccea1661ff&ccId=19000101_000001&jobId=9201039882448_152&lang=en_US) | D4789783 B8A6 4Dcb 84C5 16Cce… | New York, NY | 75 | 1+ yrs exp |
 | 11:00 PM | [Solutions Engineer](https://jobs.dayforcehcm.com/en-US/nss/NEDERMAN/jobs/3933) | Nss | Charlotte, NC, US | 85 | 0-2 yrs exp; entry level (from the text) |
 | 9:32 PM | [Helpdesk Journeyman 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9206018571538_53&lang=en_US) | 13506473 8528 417A B040 40786… | Vandenberg, CA | 85 | entry-level title; 1+ yrs exp |
-| 6:53 PM | [Autonomous Vehicle Rider Support Specialist](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306481) | Uber | Phoenix, AZ, United States | 85 | 1+ yrs exp; entry level (from the text) |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1437)
 
