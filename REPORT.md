@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**163 jobs**, newest first. Updated Thu Dec 24, 2:29 AM CST from 17,110 company job boards and other sources.
+**163 jobs**, newest first. Updated Thu Dec 24, 2:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 105 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,018 matching jobs that job sites and feeds listed this week, 442 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (43)](#thursday-dec-17-43)
 
@@ -211,13 +213,14 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 5:20 AM | [Cybersecurity Engineer (Cloud Security)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504656-cybersecurity-engineer-cloud-security-) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 | 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (299)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 40 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 2:37 AM | [Network Engineer II](https://jobs.lever.co/jobgether/348f2de0-3166-4a5b-a529-9393636f626c) | Jobgether | US (remote) | 22 | rules: 8+ yrs exp; needs: Public Trust clearance |
 | 1:08 AM | [Senior Cloud Resilience Engineer](https://jobs.lever.co/jobgether/060fd683-fff5-45c8-9ef8-8f7fde18f1bd) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:07 PM | [Senior Cloud Security Engineer (Wiz)](https://jobs.lever.co/jobgether/46713d48-c865-49a6-ab7d-e839c80ff23f) | Jobgether | US +1 more (remote) | 42 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
