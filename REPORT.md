@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**149 jobs**, newest first. Updated Thu Dec 24, 9:07 AM CST from 17,065 company job boards and other sources.
+**146 jobs**, newest first. Updated Thu Dec 24, 9:29 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-65 repeat listings (same company and title in another place or on another source) are merged into one row.
+55 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,083 matching jobs that job sites and feeds listed this week, 461 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (27)](#thursday-dec-17-27)
+Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (24)](#thursday-dec-17-24)
 
 ## Thursday, Dec 24 (3)
 
@@ -167,7 +165,7 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 2:00 AM | [Infrastructure Engineer II](https://jobs.mcdonalds.com/job/Chicago-Infrastructure-Engineer-II-IL-60607/1364405100/) | McDonald's | Chicago, IL, United States | 48 | 3+ yrs exp |
 | 1:30 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e) | Composio | San Francisco (onsite) | 63 |  |
 
-## Thursday, Dec 17 (27)
+## Thursday, Dec 17 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -195,11 +193,8 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | date only | [Senior SRE/XRE Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034316EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 70 | 1+ yrs exp; senior title |
 | 10:37 AM (seen) | [Cloud Program Support Specialist](https://ats.rippling.com/hunterstrategy/jobs/5c84e63d-8a7a-455d-a780-7af6f650c175) | Hunter Strategy | Washington, DC (onsite) | 55 |  |
 | 10:21 AM | [The Core Engineering, Dallas, Associate, SRE](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785) | Goldman Sachs | Dallas, TX, United States | 75 | entry-level title |
-| 9:21 AM | [Wealth Infrastructure Specialist – Business Analyst](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/50680) | Citizens Financial Group | United States | 70 | 2+ yrs exp; no future H-1B sponsorship |
-| 9:07 AM (seen) | [DevOps Engineer (Remote)](https://ats.rippling.com/smartsuite/jobs/82546a5e-4ec8-416b-a090-c37f97a2d55a) | Smartsuite | Overland Park, KS +1 more (onsite) | 55 |  |
-| 9:07 AM (seen) | [MLOps Engineer ID72409](https://agileengine.zohorecruit.com/jobs/Careers/248544000267513922/MLOps-Engineer-ID72409) | Agileengine | Miami, United States +9 more | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (294)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (293)
 
 <details><summary>Show</summary>
 
@@ -454,7 +449,6 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 3:51 PM | [Network Engineer Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167762479--network-engineer-associate-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 68 | rules: entry-level title; 0-2 yrs exp; adjacent title, little DevOps/… |
 | 3:43 PM | [Full stack Devops](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86168) | eClerx | United States | 33 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:36 PM | [Senior Network Engineer](https://fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/706143) | HEXAWARE | United States | 23 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
-| 2:33 PM | [IT Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f12410a-92c0-4ebf-9502-83d8de618b14&ccId=19000101_000001&jobId=9207705346479_230&lang=en_US) | 1F12410A 92C0 4Ebf 9502 83D8D… | Gallatin, TN | 30 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 2:09 PM | [Sr Embedded Linux Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4323337) | 333Acf0F A1A9 4185 A438 25640… | USA | 35 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
 | 2:03 PM | [Senior Network Engineer SME](https://mtsi-va.eightfold.ai/careers/job/1133917556415) | Mtsi Va | Huntsville, AL, US (onsite) | 28 | rules: 12+ yrs exp; senior title; needs: Security Clearance |
 | 1:52 PM | [Reliability Engineer](https://jobs.ashbyhq.com/rivianvw.tech/058166ca-bd65-42d6-9971-8da85de578bc) | Rivian and Volkswagen Group T… | Irvine, California (hybrid) | 48 | rules: adjacent title, little DevOps/cloud work in the text |
