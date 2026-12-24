@@ -1,12 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**47 jobs**, newest first. Updated Thu Dec 24, 8:25 AM CST from 17,110 company job boards and other sources.
+**45 jobs**, newest first. Updated Thu Dec 24, 9:01 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-104 repeat listings (same company and title in another place or on another source) are merged into one row.
+87 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (3)](#thursday-dec-17-3)
+Coverage check: of 2,253 matching jobs that job sites and feeds listed this week, 890 (39%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (1)](#thursday-dec-17-1)
+
+## Thursday, Dec 24 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
 ## Wednesday, Dec 23 (7)
 
@@ -20,7 +28,7 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) 
 | 9:58 AM | [Senior Software Engineer - Java (ENS/Portal) (All Genders)](https://f24.jobs.personio.de/job/2949708) | F24 Jobs Personio De | Zagreb / HR | 50 | senior title, years not stated; location unclear |
 | 9:07 AM | [Full Stack Developer](https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece) | Jobgether | US (remote) | 47 | requires Java |
 
-## Tuesday, Dec 22 (10)
+## Tuesday, Dec 22 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -29,7 +37,6 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) 
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033185EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | 3+ yrs exp; requires Java |
 | date only | [Full Stack Java Software Engineer II- AWS/ React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814242) | JP Morgan Chase | Plano, TX, United States | 60 |  |
 | date only | [Java Developer - Officer](https://citi.eightfold.ai/careers/job/859039769913) | Citi | Jersey City, NJ, US (hybrid) | 65 | 3+ yrs exp |
-| date only | [Java Backend Engineer - Frameworks](https://paypal.eightfold.ai/careers/job/274923957914) | PayPal | GT (remote) | 67 | 1+ yrs exp; location unclear |
 | date only | [Arquiteto de Software - JAVA E/OU PHP](https://spassu.zohorecruit.com/jobs/Careers/678402000032972335/Arquiteto-de-Software-JAVA-E-OU-PHP) | Spassu |  (remote) | 50 | location unclear |
 | 9:42 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818865) | JP Morgan Chase | New York, NY, United States +1 more | 60 | 3+ yrs exp; senior title |
 | 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
@@ -72,13 +79,11 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) 
 | 3:00 AM | [Software Engineer](https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47424) | Ssc | Midvale, UT, US | 53 | 2+ yrs exp; requires Java |
 | 2:00 AM | [Senior Software Engineer - Java/ SQL](https://jobs.grainger.com/job/CHICAGO-Senior-Software-Engineer-Java-SQL-IL-60654-4203/1416875700/) | W.W. Grainger | CHICAGO, IL, United States | 55 | 3+ yrs exp; senior title; no future H-1B sponsorship |
 
-## Thursday, Dec 17 (3)
+## Thursday, Dec 17 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 1:49 PM | [Full Stack Developer, Java](https://jobs.workable.com/view/edWjdxAXNnosViFjWrdCyB/remote-full-stack-developer%2C-java-in-washington-at-northramp-llc) | Northramp LLC | Washington, District of Columbia (remot… (remote) | 55 |  |
-| 8:31 AM | [Software Engineer - Connectivity Platform and Product](https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b) | Palantir | New York, NY (hybrid) | 50 | 4+ yrs exp; requires Java |
-| 8:30 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000267513842/Junior-Java-Developer-ID101083) | Agileengine | Houston, United States +22 more | 60 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (62)
 
