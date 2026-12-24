@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**132 jobs**, newest first. Updated Thu Dec 24, 3:29 PM CST from 17,110 company job boards and other sources.
+**132 jobs**, newest first. Updated Thu Dec 24, 3:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 52 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,171 matching jobs that job sites and feeds listed this week, 490 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (7)](#thursday-dec-17-7)
 
@@ -180,7 +182,7 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 3:50 PM | [Client Platform Engineer](https://job-boards.greenhouse.io/gusto/jobs/8193619) | Gusto | Denver, CO - Hybrid (hybrid) | 63 |  |
 | 3:41 PM | [Cybersecurity Platform Engineer](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000167761239-cybersecurity-platform-engineer) | JackLinksProteinSnacks | Minneapolis, MN, United States | 58 | 4+ yrs exp; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (295)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (294)
 
 <details><summary>Show</summary>
 
@@ -427,7 +429,6 @@ Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 11:00 PM | [Network & Infrastructure Engineering (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17550) | Kgs | Washington, DC, US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust clearance |
 | 11:00 PM | [Senior DevSecOps / Site Reliability Engineer (AWS)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbbad159-1a5b-4cc6-9043-0682426bd7d2&ccId=19000101_000001&jobId=9201630993377_88&lang=en_US) | Fbbad159 1A5B 4Cc6 9043 06824… | US | 38 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 9:52 PM | [AWS Cloud Engineer](https://jobs.lever.co/jobgether/caa49779-0934-421c-ad43-fd7196d49800) | Jobgether | US (remote) | 35 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| 8:45 PM | [Senior DevOps Engineer - Cloud & Automation (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c0f07f7-5d5e-40a8-8e01-433d1c743d19&ccId=19000101_000001&jobId=9205260252920_149&lang=en_US) | 6C0F07F7 5D5E 40A8 8E01 433D1… |  | 45 | rules: 6+ yrs exp; senior title; needs: TS/SCI clearance |
 | 6:24 PM | [Senior Spacecraft Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8238339003?gh_jid=8238339003) | Varda Space | El Segundo, California, United States | 53 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 5:49 PM | [Senior System Administrator](https://job-boards.greenhouse.io/inversionspace/jobs/4765630005) | Inversion Space | Playa Vista, California, United States | 28 | rules: 5+ yrs exp; senior title; E-Verify; needs: Top Secret Clearance |
 | 5:15 PM | [Senior Storage Engineer](https://job-boards.greenhouse.io/generalmatter/jobs/5514052008) | General Matter | Los Angeles, CA | 23 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
