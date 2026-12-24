@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**299 jobs**, newest first. Updated Wed Dec 23, 6:53 PM CST from 17,110 company job boards and other sources.
+**300 jobs**, newest first. Updated Wed Dec 23, 6:55 PM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 310 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (3)](#wednesday-dec-16-3)
+Coverage check: of 854 matching jobs that job sites and feeds listed this week, 303 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 23 (43)
+Jump to: [Wed 23 (44)](#wednesday-dec-23-44) · [Tue 22 (49)](#tuesday-dec-22-49) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (76)](#thursday-dec-17-76) · [Wed 16 (3)](#wednesday-dec-16-3)
+
+## Wednesday, Dec 23 (44)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:20 PM | [Customer Support Specialist I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56dad57d-81b7-4889-9f75-7ef29807fa05&ccId=19000101_000001&jobId=9201517499649_3&lang=en_US) | 56Dad57D 81B7 4889 9F75 7Ef29… | TX +1 more | 80 | entry-level title; 0-2 yrs exp; location unclear |
+| 6:35 PM | [Software Developer (C#/.Net)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) | Emerson Electric | Round Rock, TX, United States (hybrid) | 85 | 0-2 yrs exp; entry level (from the text); no future H-1B sponsorship |
 | 6:00 PM | [Technology Support Specialist I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752841) | Wheeler Machinery Co | Salt Lake City, UT, United States | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Town Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832984) | Macy's | Kennesaw, GA, United States | 75 | entry-level title |
 | 4:54 PM | [Automation Field Service Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f9540e8-3f3b-44e3-8943-a43fd7951cc2&ccId=19000101_000001&jobId=9201332155645_266&lang=en_US) | 0F9540E8 3F3B 44E3 8943 A43Fd… | Elk Grove Village, IL | 75 | 1+ yrs exp |
@@ -347,7 +350,7 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 11:00 PM | [Solutions Engineer](https://jobs.dayforcehcm.com/en-US/nss/NEDERMAN/jobs/3933) | Nss | Charlotte, NC, US | 85 | 0-2 yrs exp; entry level (from the text) |
 | 9:32 PM | [Helpdesk Journeyman 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9206018571538_53&lang=en_US) | 13506473 8528 417A B040 40786… | Vandenberg, CA | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1437)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1439)
 
 <details><summary>Show</summary>
 
@@ -361,7 +364,9 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 9:13 PM | [Endpoint Automation Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755223) | Choice Bank | Golden Valley, MN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:42 PM | [Technology Field Technician-Regular](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750579) | Wheeler Machinery Co | Salt Lake City, UT, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:39 PM | [Data Analyst,  Editorial &  Merchandising Strategy](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02835ad7-1b2e-4eb2-9773-3454d03b1a3e&ccId=19000101_000001&jobId=9201174024552_107&lang=en_US) | 02835Ad7 1B2E 4Eb2 9773 3454D… | Cerritos, CA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 6:49 PM | [Sensor Development Test Engineer](https://boards.greenhouse.io/vast/jobs/4738576006?gh_jid=4738576006) | VAST | Long Beach, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:39 PM | [Engineering Applications Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=47265edf-244d-45d7-ad34-fc81d446a318&ccId=19000101_000001&jobId=9201948582125_99&lang=en_US) | 47265Edf 244D 45D7 Ad34 Fc81D… | Greenville, SC; Mayfield Heights, OH | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 6:37 PM | [Security Operations (SecOps) Engineer](https://jobs.ashbyhq.com/code-metal/287c0012-44c8-42a5-87b3-019a552537ca) | Code Metal | Boston Hub (hybrid) | 65 | rules: 4+ yrs exp; needs: Secret clearance |
 | 6:18 PM | [React Native Front End Engineer](https://jobs.gem.com/bilt/am9icG9zdDrxlej4UATze85TW3TJQcbc) | Bilt | New York (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 6:17 PM | [GEOINT Quality Assurance, Test & Evaluation Engineer JM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206066993757_150&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL | 45 | rules: 5+ yrs exp; needs: Security clearance |
 | 6:06 PM | [Legal Technology Engineer (Integrations, Automation & AI)](https://job-boards.greenhouse.io/chaosindustries/jobs/5336443007) | CHAOS Industries | Washington, District of Columbia, Unite… | 45 | rules: 6+ yrs exp; needs: Must be a U.S. Person |
@@ -751,7 +756,5 @@ Jump to: [Wed 23 (43)](#wednesday-dec-23-43) · [Tue 22 (49)](#tuesday-dec-22-49
 | 7:34 AM | [Solutions Consultant - SAP](https://jobs.lever.co/jobgether/fcee16f4-5ca1-444d-82fe-85e45182dcda) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:30 AM | [React Web Application Developer](https://jobs.lever.co/jobgether/c6ecaabd-5bde-4838-8f36-5bdb06ae4431) | Jobgether | Colorado (remote) | 57 | rules: 3+ yrs exp; needs: Public Trust clearance |
 | 7:19 AM | [Release of Information Quality Assurance Review Specialist I](https://jobs.lever.co/jobgether/7714fbfb-b5e3-4e27-a1d3-76e863a565b5) | Jobgether | US (remote) | 82 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
-| 7:13 AM | [Platform Security Engineer](https://jobs.lever.co/jobgether/18ffc670-90e7-4f8a-b7f1-c081dbf22e5a) | Jobgether | US (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 7:13 AM | [Palantir Foundry/Vantage Developer](https://jobs.lever.co/jobgether/b67b7057-5f31-4707-89b9-a39aee683762) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; needs: security clearance |
 
 </details>
