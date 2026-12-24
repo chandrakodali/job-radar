@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**164 jobs**, newest first. Updated Wed Dec 23, 11:37 PM CST from 17,065 company job boards and other sources.
+**163 jobs**, newest first. Updated Wed Dec 23, 11:59 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-110 repeat listings (same company and title in another place or on another source) are merged into one row.
+105 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 992 matching jobs that job sites and feeds listed this week, 434 (43%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (1)](#wednesday-dec-16-1)
+Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44)
 
 ## Wednesday, Dec 23 (25)
 
@@ -207,12 +205,6 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 5:20 AM | [Cybersecurity Engineer (Cloud Security)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017504656-cybersecurity-engineer-cloud-security-) | Cityofnewyork | New York City, NY, United States | 65 | 4+ yrs exp; E-Verify |
 | 4:17 AM | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Mistral AI | Paris; New York; Montreal; Austin; Toro… (remote) | 62 |  |
 | 1:56 AM | [7695 - Senior Analyst MLOps](https://softtek.eightfold.ai/careers/job/893399349274) | Softtek | ES (onsite) | 55 | senior title, years not stated; location unclear |
-
-## Wednesday, Dec 16 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:52 PM | [Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354525) | Oracle | Nashville, TN, United States; United St… | 55 | 4+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
 
