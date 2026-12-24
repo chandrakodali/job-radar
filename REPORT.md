@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**165 jobs**, newest first. Updated Wed Dec 23, 9:29 PM CST from 17,110 company job boards and other sources.
+**165 jobs**, newest first. Updated Wed Dec 23, 9:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 110 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 985 matching jobs that job sites and feeds listed this week, 434 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (44)](#thursday-dec-17-44) · [Wed 16 (2)](#wednesday-dec-16-2)
 
@@ -213,7 +215,7 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 11:52 PM | [Site Reliability Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354525) | Oracle | Nashville, TN, United States; United St… | 55 | 4+ yrs exp |
 | 9:45 PM | [Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d78f952e-d034-4077-9a68-c93dee92e3f7&ccId=19000101_000001&jobId=9201271609429_124&lang=en_US) | D78F952E D034 4077 9A68 C93De… |  | 33 | 4+ yrs exp; location unclear; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (298)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (299)
 
 <details><summary>Show</summary>
 
@@ -400,6 +402,7 @@ Jump to: [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24
 | 12:00 AM | [Information Technology - Azure Administrator 130-2069](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6783) | Ccok | Tulsa, OK, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:23 PM | [Network Administrator - Ground System Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201276652950_16&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 38 | rules: 3+ yrs exp; needs: U.S. Citizenship is required |
 | 9:09 PM | [AI Services Deployment Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c4000cb1-a39c-438d-94c7-ba150b897644&ccId=19000101_000001&jobId=9201648734009_2&lang=en_US) | C4000Cb1 A39C 438D 94C7 Ba150… | US; Cary, NC | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:01 PM | [Data Engineer - Java Fullstack & Cloud Database Engineering](https://careers.capgemini.com/job/New-York-Data-Engineer-Java-Fullstack-&-Cloud-Database-Engineering/1459447233/) | Capgemini | New York, United States | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 8:00 PM | [Industrial Methods & Production Support Engineer](https://careers.capgemini.com/job/Industrial-Methods-&-Production-Support-Engineer/1369281433/) | Capgemini | MA | 38 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | 7:59 PM | [Plant Reliability Engineer](https://job-boards.greenhouse.io/kairospower/jobs/6288901004) | Kairos Power | Albuquerque, NM | 65 | rules: 2+ yrs exp; E-Verify; adjacent title, little DevOps/cloud work… |
 | 7:48 PM | [Systems Administrator – Senior (Windows) - CCSA](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744904) | NEMEAN SOLUTIONS LLC | Arlington, VA, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
