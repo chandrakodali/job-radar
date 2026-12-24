@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**146 jobs**, newest first. Updated Thu Dec 24, 9:29 AM CST from 17,110 company job boards and other sources.
+**146 jobs**, newest first. Updated Thu Dec 24, 9:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 55 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,099 matching jobs that job sites and feeds listed this week, 469 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (24)](#thursday-dec-17-24)
 
@@ -194,12 +196,13 @@ Jump to: [Thu 24 (3)](#thursday-dec-24-3) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 10:37 AM (seen) | [Cloud Program Support Specialist](https://ats.rippling.com/hunterstrategy/jobs/5c84e63d-8a7a-455d-a780-7af6f650c175) | Hunter Strategy | Washington, DC (onsite) | 55 |  |
 | 10:21 AM | [The Core Engineering, Dallas, Associate, SRE](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785) | Goldman Sachs | Dallas, TX, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (293)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (294)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:17 AM | [Senior Specialist, Cloud Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27077) | Pearson | United States (hybrid) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 40 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:40 AM | [Senior Systems Engineer - FinOps](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141503) | Marriott International | Bethesda, MD, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:37 AM | [Network Engineer II](https://jobs.lever.co/jobgether/348f2de0-3166-4a5b-a529-9393636f626c) | Jobgether | US (remote) | 22 | rules: 8+ yrs exp; needs: Public Trust clearance |
