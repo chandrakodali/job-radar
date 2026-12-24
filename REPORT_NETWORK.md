@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**33 jobs**, newest first. Updated Thu Dec 24, 12:57 PM CST from 17,110 company job boards and other sources.
+**33 jobs**, newest first. Updated Thu Dec 24, 1:34 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 16 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,055 matching jobs that job sites and feeds listed this week, 558 (52%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9) · [Thu 17 (6)](#thursday-dec-17-6)
 
@@ -71,12 +73,13 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 1:56 PM | [Network Support Engineer (Switches & APs)](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22529) | Fortinet | Sunnyvale, CA, United States | 60 | no future H-1B sponsorship |
 | 1:41 PM | [Senior Infrastructure Engineer - Network & Cloud](https://jobs.workable.com/view/1YcZ6L1FFcW8zFgLDHme3d/hybrid-senior-infrastructure-engineer---network-%26-cloud-in-hillside-at-community-foodbank-of-new-jersey) | Community FoodBank of New Jer… | Hillside, New Jersey (hybrid) | 45 | senior title, years not stated; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (70)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (71)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:45 PM | [Network Administrator / Engineer (5931)](https://www.smxtech.com/careers/?gh_jid=8241735003) | Smxtech | Patuxent River, MD | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; needs: Clearance requi… |
 | 2:37 AM | [Network Engineer II](https://jobs.lever.co/jobgether/348f2de0-3166-4a5b-a529-9393636f626c) | Jobgether | US (remote) | 37 | rules: 8+ yrs exp; needs: Public Trust clearance |
 | 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 9:37 PM | [Connectivity Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128174846_5&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 12+ yrs exp; senior title; network work in the text; asks for … |
