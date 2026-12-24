@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**145 jobs**, newest first. Updated Thu Dec 24, 10:37 AM CST from 17,065 company job boards and other sources.
+**144 jobs**, newest first. Updated Thu Dec 24, 11:00 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-54 repeat listings (same company and title in another place or on another source) are merged into one row.
+53 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,104 matching jobs that job sites and feeds listed this week, 470 (42%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (22)](#thursday-dec-17-22)
+Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (21)](#thursday-dec-17-21)
 
 ## Thursday, Dec 24 (4)
 
@@ -168,7 +166,7 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 2:00 AM | [Infrastructure Engineer II](https://jobs.mcdonalds.com/job/Chicago-Infrastructure-Engineer-II-IL-60607/1364405100/) | McDonald's | Chicago, IL, United States | 48 | 3+ yrs exp |
 | 1:30 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/composio/bfb59e2d-a92c-46e9-8d67-3a09208a7e5e) | Composio | San Francisco (onsite) | 63 |  |
 
-## Thursday, Dec 17 (22)
+## Thursday, Dec 17 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -186,14 +184,13 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 1:26 PM | [Platform Engineer - Security (Platform Architecture Team)](https://jobs.apple.com/en-us/details/200701105/platform-engineer-security-platform-architecture-team) | Apple | United States of America | 58 |  |
 | 1:23 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/tempo-xyz/507099e8-0ed9-40ed-8db8-96980f367a4f) | Tempo Xyz | New York, San Francisco; USA (Remote) (hybrid) | 63 |  |
 | 1:19 PM | [Software Engineer, Distributed Systems Reliability](https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23) | OpenAI | Seattle; San Francisco; Mountain View (onsite) | 63 |  |
-| date only | [DevOps / Cloud Engineer](https://apply.workable.com/chooch/j/BFE69A503F/) | Chooch | United States +1 more (remote) | 45 | 3+ yrs exp |
+| 12:58 PM | [DevOps / Cloud Engineer](https://jobs.workable.com/view/vWqoSAVNiVy9Z8rcZB3ihq/remote-devops-%2F-cloud-engineer-in-united-states-at-chooch) | Chooch | Remote, US (remote) | 50 | 3+ yrs exp |
 | 12:26 PM | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200700587/embedded-software-infrastructure-engineer) | Apple | United States of America | 58 |  |
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear |
 | 12:15 PM | [Software Engineer - Infrastructure](https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05) | Moderntreasury | San Francisco; New York (hybrid) | 63 | 4+ yrs exp; E-Verify |
 | 11:48 AM | [Senior Cloud Engineer](https://jobs.workable.com/view/fat2p9DezQjfCfxd5Lu4w6/remote-senior-cloud-engineer-in-united-states-at-jolera) | Jolera | Remote, US (remote) | 40 | senior title, years not stated |
 | 11:40 AM | [Senior DevSecOps Engineer – Data Platform](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6291579004) | Marinomanagementllc | Westport, CT | 48 | senior title, years not stated |
 | 11:26 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e) | Factory | San Francisco, CA | 58 |  |
-| date only | [Senior SRE/XRE Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034316EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 70 | 1+ yrs exp; senior title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
 
