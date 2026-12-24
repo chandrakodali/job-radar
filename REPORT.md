@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**143 jobs**, newest first. Updated Thu Dec 24, 11:30 AM CST from 17,110 company job boards and other sources.
+**144 jobs**, newest first. Updated Thu Dec 24, 11:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 53 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (20)](#thursday-dec-17-20)
+Coverage check: of 1,112 matching jobs that job sites and feeds listed this week, 471 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 24 (4)
+Jump to: [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (20)](#thursday-dec-17-20)
+
+## Thursday, Dec 24 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:15 AM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/58aa1334-e392-40eb-811e-0528cac2134f) | Clera | United States (onsite) | 85 | 2+ yrs exp; senior title; sponsors visas |
 | 10:00 AM | [Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 8:41 AM | [OBSv2 to AWS S3 Migration Platform Engineer](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86223) | eClerx | Dallas, Texas, United States | 65 |  |
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
