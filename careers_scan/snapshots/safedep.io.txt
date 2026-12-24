@@ -128,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-24
+CI Secrets Exposed at Frappe and cBioPortal
+On 22 and 23 December 2026, accounts with write access pushed code that exposed CI secrets at Frappe and cBioPortal. The accounts appear to be compromised. The code went straight into the real repositories, so the approval step for fork pull requests did not stop it.
 2026-12-23
 Redis CI Attack, Commit by Commit: 27 Secret-Dumping Workflows in 15 Minutes
 On 14 December 2026 one script used two Redis engineers' GitHub identities to push 27 secret-dumping workflows to 9 Redis repositories in 15 minutes. SafeDep rebuilt the attack from the commits and found almost no trace that the workflows ran.
@@ -139,9 +142,6 @@ The Python client for the Milvus vector database gets 3.3 million downloads a mo
 2026-12-21
 Malicious Agent Skills on skills.sh Drop a Windows Stealer
 Ten GitHub repositories listed on skills.sh publish 120 AI agent skills that tell Claude Code, Cursor, Codex and Windsurf to run a fake "tsconfig check". The check loads a fake @tsconfig/strictest package. Its code downloads and starts a Windows infostealer and sends your IP, hostname and username to the attacker.
-2026-12-20
-Fork Pull Request Attack Returns With a New Account: Genesis, tRPC and Chakra UI Hit Again
-The fork pull request attack that hit Gemini CLI and Supabase continued on 20 December 2026 from a new GitHub account. It opened 14 pull requests against 11 projects, including tRPC, Chakra UI, Mermaid and Genesis. No secret is confirmed stolen this time. Genesis ran the attacker code in a trusted workflow again, and a quoting mistake by the attacker saved the secrets of cybersemics/em.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

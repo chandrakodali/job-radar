@@ -2,9 +2,20 @@ Whitelab Genomics
 Careers
 Scroll
 Be part of a team where Care is at the heart of everything, and Teamwork, Communication and a Can-Do attitude are recognized as the foundations of Excellence. Applying these five values every day, we strive to make groundbreaking advancements in medicine and transform the future of healthcare.
-A Culture Powered by Our Core Values
-At WhiteLab, we believe that exceptional work starts with a supportive and collaborative environment. We’re on a mission, and we need driven professionals who are ready to push boundaries and thrive in the vibrant energy of a startup. If you’re someone who thinks differently, adapts quickly, and is fueled by the challenge of solving complex problems, you might be exactly who we’re looking for .
-Our job offers
+Why WhiteLab?
+We're building a future where a genomic medicine can be designed for any patient, for any disease, anywhere in the world.
+Genomic medicine has the power to treat diseases once considered untreatable. Turning that promise into treatments patients can access means solving challenging problems at every step, from understanding which cells to target, to designing the payloads and vectors that reach them, to manufacturing them at scale.
+With ALFRED, our AI platform, we rationally design the building blocks of genomic medicines, and then we validate our designs experimentally and in vivo .
+We do this as one global team, in a place where high standards and high empathy coexist. Here, business development joins scientific meetings and marketing supports technical presentations. Finance & corporate development turn scientific milestones into funding for the next ones, and the people team recruits for expertise and values, then supports each career from onboarding to promotion. Every role is treated as essential.
+If you're curious, rigorous, and generous with what you know, you already work the way we do.
+We call each other GEMS (Genomic Engineering Mavericks and Superhumans), and you might be our next one.
+Our Job Offers
+Our Team, By the Numbers
+55% Women
+43% Men
+2% Non-binary
+25+ Nationalities
+Approximately half our team holds a PhD or PharmD
 Global Benefits
 Flexible hybrid work policy
 International work environment with a diverse team of over 25 nationalities
@@ -12,12 +23,8 @@ Opportunities to attend top global industry events and conferences (VivaTech, AI
 Learning & Development - regular scientific trainings, project management workshops, Lunch & Learn sessions, and more
 Comprehensive health coverage
 More benefits
-Our Team, By the Numbers
-55% Women
-43% Men
-2% Non-binary
-25+ Nationalities
-Approximately half our team holds a PhD or PharmD
+A Culture Powered by Our Core Values
+At WhiteLab, we believe that exceptional work starts with a supportive and collaborative environment. We’re on a mission, and we need driven professionals who are ready to push boundaries and thrive in the vibrant energy of a startup. If you’re someone who thinks differently, adapts quickly, and is fueled by the challenge of solving complex problems, you might be exactly who we’re looking for .
 CARE
 Our Work is Built Upon a Foundation of Care
 It's at the core of our operations, deeply embedded in our pursuit of better genomic medicines. Our team embodies this value through genuine concern for colleagues and collaborators, fostering a culture of empathy and mutual support.
@@ -33,4 +40,4 @@ Our can-do attitude fosters resilience, creativity, and a solution-oriented mind
 EXCELLENCE
 We Are Committed to Excellence in Every Endeavor
 Our pursuit of excellence drives us to surpass our high standards, innovate, and continuously improve, ensuring the highest quality in our products and services.
-Discover our Team 00:25
+Discover our Mission 02:03

@@ -1,8 +1,8 @@
-NEW Take the Ontology Masterclass! Read or watch →
-Context Graphs Ontologies Enterprise AI Engineering
-High-performance enterprise AI, precision-tuned.
-Off-the-shelf RAG and prompt wrappers break in production. We partner with enterprise teams to architect, tune, and govern high-performance AI solutions using TrustGraph's context graph and ontology hypergraph tools—unifying your domain knowledge, business logic, prompts, and policies in one controllable 4D context store.
-Book an Architecture Review Explore Open-Source Runtime
+NEW Download the latest ontology case study: Ontologies Do Not Make AI Gold
+AI Infrastructure Ontologies Enterprise AI Engineering
+Enterprise AI infrastructure, precision-tuned.
+An ontology won't magically turn messy enterprise data into AI gold. Moving from a nimble demo to production ROI takes more than a schema: it takes governed pipelines, versioned logic, and repeatable infrastructure. TrustGraph unifies your ontology, business logic, prompts, and policies on one controllable infrastructure layer built for real scale, and our engineers work with your team to put it into production.
+Bring Us One Problem Explore Open-Source Runtime
 Or test the tooling in the hosted Playground
 Built on open standards you own:
 Apache 2.0
@@ -12,111 +12,113 @@ SHACL-AF
 PROV-O
 SPARQL 1.1
 MCP
-Ontology : one named graph across every layer Hyperedge : one relationship, many graphs
-One tuning control plane: versioned ontologies, prompts, logic, and policies working in concert.
+Agents & applications MCP · REST · SPARQL 1.1
+Policy & governance SHACL-AF on every query
+Business logic & prompts Versioned · instant rollback
+Ontology What your data means
+Knowledge & lineage PROV-O back to every source
+Data pipelines & storage Documents · structured data · images
+Deploy · Monitor · Audit
+The ontology is one layer. Production takes the whole stack.
 01 The performance gap
 Why enterprise AI stalls after the prototype.
-Standard LLM pipelines trap AI in flat retrieval, missing context, and brittle prompt files with no ontology behind them. When accuracy drifts, latency spikes, or compliance blocks deployment, teams are stuck guessing which prompt tweak broke production—or forced into rigid, proprietary vendor platforms that lock up their domain model.
+Demos are easy. Repeatability is hard. A small, nimble prototype can produce impressive one-off results, then collapse under enterprise volume, team handoffs, change management, and ongoing maintenance.
+The “secret sauce” shrinks at scale. Past the proof of concept, the ontology is only one piece. Sourcing, data stores, pipelines, compute, governance, and operations determine whether the system delivers ROI.
 Standard AI · Flat RAG
+Fragile prototypes: one-off demos that depend on hero engineers and fail to scale
 Unstructured vector chunks, no domain rules
 Prompts, business logic, and IAM scattered across codebases
 High latency, hallucination drift, no root-cause trace
 Locked into opaque heuristics or vendor black boxes
-Hypergraph-Tuned AI · TrustGraph
+Production AI Infrastructure · TrustGraph
+Repeatable enterprise scale: governed infrastructure that lowers cost per workload and delivers measurable ROI
 Ontology-grounded context with strict domain constraints
-Prompts, process flows, and policies versioned as live named graphs
-Sub-50ms decision scoring and guided multi-hop traversal
+Prompts, process flows, and policies versioned and governed in one place
+Sub-50ms decision scoring and guided multi-hop retrieval
 Full PROV-O lineage on portable W3C standards you own
-02 The context & ontology control plane
-Precision tuning across every dimension of your AI.
-Flat knowledge graphs only connect triples (subject, predicate, object). TrustGraph's hypergraph adds a 4th dimension—named graphs—plus RDF-star statements. That gives our engineers surgical control to tune accuracy, speed, and governance independently without rebuilding your stack.
-Flat graph 3D · S · P · O
-Prompts (files)
-Logic (code)
-Policies (IAM)
-Versions (manual)
-Triples say what is connected. Time, logic, prompts and governance live somewhere else, disconnected.
-TrustGraph hypergraph 4D · S · P · O · Graph
-urn:graph:policy SHACL-AF governance · remote retrieval
-urn:graph:logic Business logic · process flows · prompts
-urn:graph:ontology Versioned OWL schemas
-urn:graph:knowledge Extracted & remote entities
-urn:graph:source PROV-O document lineage
-Every named graph is a composable dimension, versioned and governed, with edges that cross boundaries in one store.
-Comparison. A flat graph stores subject, predicate, object triples on a single plane, with prompts, logic, policies and versions held outside it. TrustGraph stores quads that add a named graph, stacking policy, logic, ontology, knowledge and source graphs as dimensions linked by cross-dimensional edges.
-Zero-downtime A/B tuning & versioning
-Isolate ontologies, prompts, and logic in separate named graphs. Benchmark new versions against production baselines, compare accuracy side-by-side, and roll back instantly.
-Executable business logic & process flows
-Move fragile orchestration out of scattered scripts. Encode operational rules and decision flows directly in the hypergraph so agents execute your logic deterministically.
-Guided traversal & sub-50ms scoring
-Replace noisy vector dumps with Guided Graph Traversal, auto-trained Cloze Classification, and ~35 ms Decision Scoring to cut token bloat and accelerate inference.
-Policy-governed retrieval & full lineage
-Enforce SHACL-AF policies on every live remote fetch (Allowed, Filtered, or Violation) and trace any output end-to-end with one SPARQL query.
-Trace across the 4th dimension
-urn:graph:retrieval (active)
-urn:graph:policy ALLOWED / FILTERED (active)
-urn:graph:logic (inactive)
-urn:graph:ontology (inactive)
-urn:graph:knowledge (active)
-urn:graph:source (inactive)
-# Cross-dimensional trace in a single store
-GRAPH <urn:graph:retrieval> {
-:Answer-42 prov:wasDerivedFrom :RemoteFetch-9 ;
-tg:usedProcessFlow <urn:graph:flow:approval-v2> ;
-tg:governedBy <urn:graph:policy:eu-finance> .
-GRAPH <urn:graph:policy:eu-finance> {
-:RemoteFetch-9 tg:verdict tg:Filtered .
-Every live remote fetch is judged Allowed, Filtered or Violation before an agent sees it.
+02 The production infrastructure
+Everything your ontology needs to run in production.
+An ontology defines what your data means, but meaning alone doesn't run in production. TrustGraph treats your ontology as one layer of a complete AI infrastructure, connected directly to source lineage, operational logic, and live policy enforcement.
+Without those other layers, an ontology is a static diagram on a whiteboard. You can build them yourself, or start with them already working together.
+What production AI needs: building it yourself compared with TrustGraph
+Layer
+Build it yourself
+With TrustGraph
+Data pipelines
+Custom ingestion code for every source and format
+Ingestion for documents, structured data and images
+Storage
+Separate databases to select, integrate and operate
+Integrated knowledge and vector storage
+Ontology
+A schema file with nothing enforcing it
+OWL ontologies that guide and check extraction
+Logic & prompts
+Scattered across codebases and teams
+Versioned together, with side-by-side tests and rollback
+Policy
+Access rules rebuilt in each application
+SHACL-AF policies enforced on every query
+Lineage & audit
+Logs pieced together after an incident
+PROV-O lineage from every answer to its source
+Operations
+Deployment and monitoring assembled by hand
+Docker or Kubernetes, with Prometheus and Grafana dashboards
+Speed & cost
+Guided retrieval & sub-50ms scoring
+Replace noisy vector dumps with guided retrieval, auto-trained Cloze Classification, and ~35 ms Decision Scoring to cut token spend and speed up inference.
+Risk & compliance
+Policy enforcement & full audit trail
+Enforce SHACL-AF policies on every query (Allowed, Filtered, or Violation) and trace any answer back to its source with PROV-O, so risk and audit teams can check it.
 TrustGraph is the one you own.
 Your ontology and the knowledge built on it are standard W3C data, not rows in a vendor's object model. Move them to any RDF store, any cloud or any model, with no lock-in.
 03 How we work
-A bespoke AI engineering shop, not another SaaS seat.
-High-stakes enterprise AI cannot be solved with a generic self-serve dashboard. Our principal engineers embed with your team to engineer the ontology and context graph for your exact domain, data, and latency targets—delivering a production system you fully own.
+Start with one problem, not a platform tour.
+You don't need to learn our technology to find out whether it helps. Bring us a problem your business already feels, and our engineers will show you a working answer to it. If an ontology won't fix it, we'll say so.
 01 · Step
-Performance Audit & Baseline
-We profile your current AI pipelines, measure hallucination rates, token overhead, and latency bottlenecks, and define hard production SLAs.
+Tell us the problem
+Describe one thing that's costing you time, money or trust, in plain business terms. You don't need an ontology, a spec or an AI strategy.
 02 · Step
-Ontology & Hypergraph Architecture
-We model the core entities, domain constraints, and decision rules your system actually needs—starting small for fast value.
+See it solved
+We show you a working example built around that problem, using three tools or fewer. If TrustGraph isn't the right fix, we'll tell you.
 03 · Step
-Iterative Hypergraph Tuning
-Using TrustGraph's named-graph versioning, guided traversal, and decision scoring, we tune retrieval precision, prompt logic, and inference speed against real test suites.
-04 · Step
-Production Handoff & Governance
-We deploy into your cloud, on-prem, or air-gapped environment with SHACL-AF policy controls, PROV-O audit trails, and zero vendor lock-in.
-Book an Architecture Review See how we tune
+Put it to work
+If it's worth solving, we prove it on your data, then run it in your cloud, on-prem or air-gapped. Then you pick the next problem.
+Problems we can start with
+“We can't trust the answers our AI gives.”
+What you'll see: The same question answered from facts checked against your definitions, with the source behind every answer.
+OntologyRAG
+Source lineage
+“We can't control what our AI agents see.”
+What you'll see: Two people ask the same question. Each gets only what policy allows, and every decision is on record.
+Access policies
+Audit trail
+“Our pilot works, but it's too slow and costly to roll out.”
+What you'll see: A routine decision scored in about 35 ms, instead of waiting on a full LLM call every time.
+Decision Scoring
+Guided retrieval
+Bring Us One Problem See the infrastructure
 04 Engagements
-Start where you are. Scale what works.
-Every engagement is scoped to your domain, data and targets. Begin with an ontology workshop or a focused proof of concept, or bring us in to design and deliver a full enterprise context graph and AI system.
-01 · Discover
-Ontology Workshops
-Hands-on sessions with your domain experts and engineers to model the entities, relationships and rules your AI actually needs, starting from one high-value question.
+Solve one problem. Scale what works.
+Prove it on one problem, then scale it across the business. A proof of concept is a starting point, not the finish line: it runs on the same infrastructure you'd use in production, so what works can keep growing.
+01 · Prove
+Proof of Concept
+Not a throwaway sandbox demo. We model the part of your business the problem touches, then solve it on your real data inside production-grade infrastructure, against agreed targets, so you don't hit a wall when it's time to scale.
 You leave with
-A starter OWL ontology for your domain
-Mapped data sources and gaps
-A prioritized list of AI questions to ground
-Discuss this engagement
-02 · Plan
-AI Transformation Strategy
-An engineering-led assessment of where context graphs and ontologies will move accuracy, latency and governance across your AI portfolio, and where they won't.
-Current-state audit of AI pipelines
-Target context architecture
-A sequenced, measurable roadmap
-03 · Prove
-Use Case Proof of Concept
-Prove value on your real data. We take one use case from ontology to a working, ontology-grounded AI system measured against agreed accuracy and latency targets.
-A working context graph on your data
+A working, governed AI system on your data
 Benchmarks against your current baseline
 A go / no-go production plan
-04 · Scale
+Discuss this engagement
+02 · Scale
 Enterprise Deployments
-Production rollout in your cloud, on-prem or air-gapped environment, with SHACL-AF policy controls, PROV-O audit trails, monitoring and handoff to your team.
+Building industrial-grade AI infrastructure from scratch takes major capital investment, specialized engineers and months of operational overhead. TrustGraph is that infrastructure, pre-built: skip the multi-month buildout and put your budget into high-value use cases, in your cloud, on-prem or air-gapped, with policy controls, audit trails and handoff to your team.
 Hardened, governed production deployment
 Policy and provenance controls in place
 Runbooks and team enablement
-05 · Build
+03 · Build
 Custom Solutions
-Bespoke, high-performance AI systems engineered end to end on TrustGraph's ontology hypergraph: custom ontologies, tuned retrieval, decision scoring and agent workflows built for your hardest problems.
+Bespoke, high-performance AI systems engineered end to end on TrustGraph's infrastructure: custom ontologies, tuned retrieval, decision scoring and agent workflows built for your hardest problems.
 A system built around your domain and SLAs
 Iterative tuning against real test suites
 Everything on open standards you own
@@ -142,10 +144,9 @@ Knowledge source
 All data: documents, structured data and images
 Mostly warehouse tables
 Access control
-SHACL-AF policies on every graph query
+SHACL-AF policies on every query
 Platform permissions
-Audit trail
-PROV-O in queryable named graphs
+Queryable PROV-O records
 Platform logs
 Models
 All major LLM APIs, or self-hosted open models
@@ -162,6 +163,7 @@ OWL / RDFS what things mean
 RDF (+ RDF-star) how knowledge is stored
 07 Proven in high-stakes domains
 Engineered where accuracy and speed are non-negotiable.
+In a low-stakes experiment, 65–70% accuracy can feel good enough. In enterprise production, customers and stakeholders have real recourse: contracts, SLAs, regulatory audits, legal liability, and brand trust. When an AI system hallucinates a policy or goes down, the enterprise pays for it in tribunals, fines, and customer churn.
 FIBO
 Financial services
 Tune counterparty, contract, and obligation extraction against FIBO constraints—eliminating ambiguous entity resolution and delivering audit-ready lineage.
@@ -170,7 +172,7 @@ Pharmacovigilance
 Link adverse-event reports to products and clinical evidence with deterministic policy filtering and traceable source chunks.
 Explore Threat-intel ontology
 Threat intelligence
-Unify live log, event, and threat feeds in a single policy-governed hypergraph with low-latency decision scoring for analyst triage.
+Unify live log, event, and threat feeds on one policy-governed infrastructure with low-latency decision scoring for analyst triage.
 Explore W3C SSN/SOSA
 Sensor & industrial intelligence
 Ground operational agents on real-time sensor observations and physical constraints without drowning LLMs in raw telemetry.
@@ -179,12 +181,11 @@ Explore
 What's new in 2.10
 SHACL-AF policy filtering
 Guided Graph Traversal
-Decision Scoring
 Cloze Classification
 Full changelog
 09 For your engineering team
 Inspectable, open-source tooling under the hood.
-Prefer to evaluate the runtime before engaging our solutions team? Our core hypergraph engine is Apache 2.0. Spin up a local stack in minutes across any cloud, LLM API, or self-hosted model.
+Prefer to evaluate the runtime before engaging our solutions team? Our core runtime is Apache 2.0. Spin up a local stack in minutes across any cloud, LLM API, or self-hosted model.
 Hosted LLMs
 Anthropic OpenAI Google Mistral
 Open models
@@ -202,41 +203,41 @@ $ npx @trustgraph/config
 Run the wizard, then follow the generated INSTALLATION.md . Prefer a browser? The configuration terminal builds the same bundle. CLI docs
 Quickstart Configuration terminal GitHub
 Extract : OntologyRAG docs
-Ground : Context Graph docs
+Ground : Lineage docs
 Govern : SHACL-AF Policies docs
 Nothing to install Request access to the hosted Playground
 10 FAQ
 Context, ontologies & AI, answered
 More in the glossary and guides .
 What is TrustGraph?
-TrustGraph is a high-performance enterprise AI solutions company backed by our open-source ontology hypergraph tooling. We partner with engineering and domain teams to tune, optimize, and govern production AI systems—delivering deterministic accuracy, low-latency decisioning, and full provenance without vendor lock-in.
+TrustGraph is open source AI infrastructure for the enterprise. It brings data pipelines, ontologies, business logic, policy enforcement and audit trails together in one Apache 2.0 runtime that you own and can run anywhere, without vendor lock-in. The engineers who build it also work with enterprise teams to tune it, govern it and run it in production.
 What is an ontology for AI?
 An ontology is a formal model of a domain: the classes of things that exist, the relationships between them, and the constraints that must hold. For AI, the ontology tells models and agents what your data means, so extraction, retrieval and reasoning follow your business definitions instead of statistical guesses. TrustGraph uses W3C OWL and RDFS ontologies to guide extraction and to check domain, range and subclass constraints.
+Will an ontology alone fix our enterprise AI?
+No. An ontology is not a silver bullet that automatically turns messy data into reliable AI. Think of it as the recipe: it defines your domain concepts, relationships and constraints so models stop guessing. Getting real ROI in production requires everything around that recipe: data ingestion pipelines, storage, versioning, policy enforcement, audit trails and repeatable operations. TrustGraph provides that complete infrastructure so your ontology actually scales.
 What is context engineering?
-Context engineering is the practice of deciding exactly what information an LLM or AI agent sees at each step: which facts, rules, prompts and sources, in what structure, under which access policies. Good context engineering replaces dumping vector chunks into a prompt with retrieving precise, ontology-grounded context from a context graph, which improves accuracy, cuts token cost and makes every answer traceable.
-Why do AI agents need ontologies and context graphs?
-Without an ontology, agents work from loose text chunks with no shared definitions, which causes ambiguous entities, hallucinated relationships and answers no one can audit. An ontology defines what things mean; a context graph connects your entities, rules and evidence under that ontology. Together they give agents precise, governed context, with PROV-O lineage from every answer back to its source.
+Context engineering is the practice of deciding exactly what information an LLM or AI agent sees at each step: which facts, rules, prompts and sources, in what structure, under which access policies. Good context engineering replaces dumping vector chunks into a prompt with retrieving precise, ontology-grounded context, which improves accuracy, cuts token cost and makes every answer traceable.
+Why do AI agents need an ontology?
+Without an ontology, agents work from loose text chunks with no shared definitions, which causes ambiguous entities, hallucinated relationships and answers no one can audit. An ontology gives every agent the same definitions, relationships and constraints to work from. It is necessary for high-precision AI, but not sufficient: it still needs production pipelines, policy enforcement, lineage and operations around it.
 What is OntologyRAG?
-OntologyRAG is ontology-grounded retrieval-augmented generation. Instead of retrieving loose text chunks, TrustGraph extracts triples that match your ontology, validates them against domain, range and subclass constraints, stores them in a context graph, and retrieves that structured, policy-filtered context for the LLM.
-What is a hypergraph?
-A standard knowledge graph stores triples: subject, predicate, object. A hypergraph goes further, letting a single relationship connect many nodes and span many graphs at once. TrustGraph adds a 4th element to every statement, the named graph, and supports RDF-star statements about statements. That means your ontology, business logic, agents, policies and remote data sources live as separate, versionable named graphs in one store, and relationships cross between them, so a single query can trace an answer through every layer.
+OntologyRAG is ontology-grounded retrieval-augmented generation. Instead of retrieving loose text chunks, TrustGraph extracts triples that match your ontology, validates them against domain, range and subclass constraints, stores them with their source lineage, and retrieves that structured, policy-filtered context for the LLM.
+What does TrustGraph's AI infrastructure include?
+Data ingestion pipelines, knowledge and vector storage, ontology-guided extraction, versioned business logic and prompts, SHACL-AF policy enforcement, PROV-O audit trails, agent access through MCP, REST and SPARQL, and monitoring. It runs on Docker or Kubernetes in your cloud, on-prem or air-gapped, with any major LLM API or self-hosted open models.
 How is this different from Palantir's Ontology?
 Palantir's Ontology is proprietary and lives inside Foundry. TrustGraph uses W3C standards, is Apache 2.0, and runs anywhere; you can export your ontology and knowledge as Turtle.
 Do I need an existing ontology?
-No. Start with a handful of classes for one question, or begin with schema-free GraphRAG and add an ontology later.
-What is a context graph?
-A context graph connects business entities, relationships and evidence so AI agents retrieve knowledge with its full meaning and its source. TrustGraph builds context graphs, the technique Thoughtworks' Technology Radar recommends assessing for agentic AI.
+No. Start with a handful of classes for one question, or begin without one and add it later.
 How is this different from AI guardrails?
-Guardrails filter what a model says after it has seen the data. TrustGraph's SHACL-AF policies filter what an agent or user can see in the first place: every graph query is evaluated node by node and each result is Allowed, Filtered or a Violation, with the evaluation recorded.
+Guardrails filter what a model says after it has seen the data. TrustGraph's SHACL-AF policies filter what an agent or user can see in the first place: every query is evaluated node by node and each result is Allowed, Filtered or a Violation, with the evaluation recorded.
 Which standards does TrustGraph use?
 W3C RDF (with RDF-star), OWL, SHACL-AF, PROV-O and SPARQL 1.1, plus MCP for agent access. Your ontologies, policies and provenance stay portable with no lock-in.
 Is TrustGraph open source?
-Yes—our core hypergraph runtime is Apache 2.0 so you always own your stack and domain model. Our business model is engineering high-performance enterprise solutions: custom ontology modeling, AI performance tuning, enterprise governance add-ons (KBAC/IAM, attestation, temporal knowledge management), and production deployment support.
+Yes—our core runtime is Apache 2.0 so you always own your stack and domain model. Our business model is engineering high-performance enterprise solutions: custom ontology modeling, AI performance tuning, enterprise governance add-ons (KBAC/IAM, attestation, temporal knowledge management), and production deployment support.
 How do you engage with enterprise teams?
-We operate as a specialized AI engineering partner. Most engagements start with a focused Architecture & Tuning Review around one high-value bottleneck, followed by a scoped tuning sprint to hit measurable accuracy, latency, and governance targets on your real data.
-Can you optimize our existing LLM or RAG stack without a full rebuild?
-Yes. TrustGraph integrates via MCP, REST, and SPARQL 1.1 alongside your existing models, vector stores, and clouds. We typically layer our ontology hypergraph into your highest-impact workflows first to fix retrieval drift, latency, and governance gaps.
+We start with one problem. You tell us what's costing you time, money or trust, and we show you a working example that addresses it, using as few tools as possible. If it's worth solving, we prove it on your data against agreed targets, then help you run it in production.
+Can you work with our existing AI stack?
+Yes, without a full rebuild. TrustGraph integrates via MCP, REST, and SPARQL 1.1 alongside your existing models, vector stores, and clouds. We typically layer our infrastructure into your highest-impact workflows first to fix retrieval drift, latency, and governance gaps.
 11 Start a conversation
-Bring us your hardest enterprise AI bottleneck.
-Schedule a direct technical scoping session with our principal engineers—no slideware, no commodity SaaS pitch.
-Book an Architecture Review Star on GitHub
+What's the one problem you'd fix first?
+Tell us what it is, and our engineers will show you a working way to solve it. No slides, no feature tour.
+Bring Us One Problem Star on GitHub

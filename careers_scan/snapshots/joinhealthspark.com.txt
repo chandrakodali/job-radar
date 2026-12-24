@@ -7,7 +7,7 @@ Everything you need to run your PT practice
 Online booking Patients book online with their coverage already checked Insurance verification Know if a patient is covered before you schedule Patient portal Patients can manage visits, update their card, and message you All-in-one EHR Every patient, visit, and note in one place AI scribe The note is written by the time the visit ends iPhone and Android app Run your day from your phone In-network billing We deal with the insurance companies for you Out-of-network billing Patients get reimbursed without the superbill Medicare compliance We keep track of what Medicare requires
 From first visit to payment, all in one place
 Our team does your billing ⁠
-We set up your ERA and EFT, submit your in-network and out-of-network claims, and handle denials. We collect copays and coinsurance, and match every payment to its visit.
+We help you set up ERA and EFT, submit your in-network and out-of-network claims, and handle denials. We collect copays and coinsurance, and match every payment to its visit.
 A modern website that gets your practice found ⁠
 We build it for you and do the SEO, so you show up when patients search Google or ask AI for a physical therapist nearby.
 Online booking with insurance verified ⁠

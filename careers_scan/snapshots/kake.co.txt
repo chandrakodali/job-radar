@@ -8,6 +8,9 @@ we encourage you to apply regardless as we've always got things cooking!
 Loading jobs…
 Enter the skill(s) that fit your interests and background
 AI helps our recruiting team assess and prioritize applications. Our team makes the final hiring decisions. How we use AI in recruiting
+Senior Mechanical Engineer (CAD / Simulation)
+Senior Electrical Engineer (Hardware / Power)
+Senior Chip Design Engineer (RTL / Physical Design)
 Senior Mobile (React Native) Engineer
 Timezone: GMT-5
 React Native Mobile

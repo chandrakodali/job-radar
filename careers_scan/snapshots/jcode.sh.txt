@@ -216,12 +216,12 @@ Default Python kernel entry point
 Default coding tools
 3,638
 gpt-5.6-sol code mode, local core (Linux)
-4,474
+4,480
 Default Linux session; tools in context up front, 11 more deferred
 4,982
 CLI build / Claude Sonnet / Linux bash
 Jcode, all loaded
-7,186
+7,192
 Same session after loading every deferred tool
 Claude Code : not measured. Third-party leaked source lacks a verified default build/profile and pinned schema serializer.
 Normalized native tool definitions only · o200k_base · no MCP server tools or provider framing · method · data
@@ -241,7 +241,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-20 · 3d ago
+2026-12-20 · 4d ago
 Changes since v1.11.7
 Automatically listed from commit messages.
 commit Require transport evidence for checked cached prompts, not for context estimates
@@ -338,7 +338,7 @@ commit Share prompt and copy text across prepared frames, picker previews and ba
 commit Exercise scripted five-turn PSS with real tools and validated per-session histories
 commit Use shared handles in the observer ring while retaining owned event delivery
 v1.11.7
-2026-12-19 · 4d ago
+2026-12-19 · 5d ago
 Release highlights.
 highlight Separate incomplete legacy sessions from priced telemetry and require transport evidence
 highlight Preserve missing lifecycle counters as NULL in D1 without changing response rollups

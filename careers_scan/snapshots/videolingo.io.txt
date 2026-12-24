@@ -1,22 +1,21 @@
 Connecting the World Frame by Frame
 AI-powered Cinema-grade Bilingual Subtitles & Dubbing Generation
 free trial for 15 mins video
-Precise Translation, Thoughtful Dubbing VideoLingo Makes Videos More Personal
+Subtitles and dubbing in one pass A distinct voice for each speaker
 Cultural Localization
 Deliver translations with the authentic expressions and cultural nuances.
 Domain Expertise
 Accurately translate field-specific terminology to maintain professional.
 Enhanced Readability
 Single-line subtitles with precise timing and proper segmentation.
-Natural Voice Synthesis
-Intelligent dubbing with the original's emotional tone and speaking style.
-Streamlined Processing
-Fast and efficient pipeline for content transformation.
-Just a few clicks to get started!
-Global Accessibility
-Support 8+ languages to facilitate global knowledge exchange.
+Keep each speaker’s voice
+With Pro, clone each speaker’s voice with permission so listeners can follow the conversation in another language.
+Choose your audio mix
+Replace dialogue while keeping music and effects, or let the original voice fade under the dub during interviews.
+Match the pace of the scene
+VideoLingo measures each spoken line, uses pauses and shortens long translations to fit the scene.
 Knowledge Knows No Bounds 🌱
-19787 Stars
+19793 Stars
 People ❤️ VideoLingo
 Amazing bilingual subtitles quality, perfectly capturing technical details in my programming tutorials
 David Miller

@@ -7,6 +7,8 @@ Sourcing
 Paris, France
 Head of Finance
 Finance
+Head of Product
+Product
 Lead ML Engineer
 Engineering
 Lead Software Engineer
@@ -15,7 +17,6 @@ Senior DevOps Engineer
 Senior Operations Manager
 Operations
 Senior Product Manager
-Product
 Senior Software Engineer
 Senior Technical Recruiter
 People
