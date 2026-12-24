@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Wed Dec 23, 08:00 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Thu Dec 24, 06:20 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (14)
 
@@ -23,9 +23,9 @@ Last new match: **Wed Dec 23, 08:00 PM EST**. Score is 0–100 and uses no AI: t
 | 50 | [Analog & Embedded Hardware Design Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016119) | Emerson Electric | Shakopee, MN, United States (hybrid) | Dec 23 | Functional safety, CAN/CAN FD, Code reviews | Hardware design (FPGA/PCB/analog), Cybersecurity (ISO 21434… | 0+ yrs; contract; no visa sponsorship |
 | 49 | [Robotics Software Engineer - Network](https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b) | Saronic | Austin, TX (onsite) | Dec 23 | C, C++, Code reviews | Rust, Multicore/concurrency | 8+ yrs |
 
-## Found in the last 60 days, posted earlier (2235)
+## Found in the last 60 days, posted earlier (2237)
 
-Showing the 400 best of 2235; the rest are in the full history file.
+Showing the 400 best of 2237; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -430,7 +430,7 @@ Showing the 400 best of 2235; the rest are in the full history file.
 | 74 | [Embedded Software Engineer](http://jobportal.websterandwebster.com/careers/26517-General--On-WW-website/jobs/16740971-Embedded-Software-Engineer/) | Websterandwebster |  | Nov 14 | ISO 26262, Functional safety, C, Embedded software, C++ | Device drivers/BSP, Embedded Linux/kernel, RTOS, Debugging … |  |
 | 74 | [Control Systems Engineer, Advanced Controls and Integration](https://jobs.lever.co/thea.energy/880c534f-1816-452f-a2e1-a9df1138202d) | Thea Energy | Kearny, NJ (onsite) | Jun 21 | Simulink, MATLAB, Controls/algorithms, Simulation and modeling, Python, Git | – | 2+ yrs; open 149 days |
 
-## Hidden from alerts: clearance/citizenship or rejected by the AI check (1352 in the last 60 days)
+## Hidden from alerts: clearance/citizenship or rejected by the AI check (1357 in the last 60 days)
 
 Jobs that need a security clearance, US citizenship or ITAR status, jobs asking for 10+ years of experience, jobs whose text names none of the resume's tools, and jobs the AI check of the full description against the resume judged a different kind of job. The reason is in the Notes column. Listed so nothing is dropped silently.
 
@@ -466,6 +466,7 @@ Jobs that need a security clearance, US citizenship or ITAR status, jobs asking 
 | 80 | [Realtime Controls Software Engineer](https://jobs.lever.co/cfsenergy/5aeb4472-1124-474a-a61e-997c74b16e45) | Commonwealth Fusion Systems | Devens, MA (hybrid) | Nov 12 |  | – | AI: needs clearance/citizenship (Strong MBD and controls background, … |
 | 80 | [Firmware Systems Engineer ll/lll](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=343417&lang=en) | Textron | US-Massachusetts-Wilmington | Nov 17 | Model-based design, Requirements engineering, IBM DOORS/DNG, Requirements-based testing | – | rules: 2+ yrs; needs: Security Clearance |
 | 80 | [Firmware Systems Engineer ll/lll](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=343420&lang=en) | Textron | US-Maryland-Hunt Valley | Nov 17 | Model-based design, Requirements engineering, IBM DOORS/DNG, Requirements-based testing | – | rules: 2+ yrs; needs: Security Clearance |
+| 80 | [Embedded Software Engineer, Microcontrollers](https://moog.wd5.myworkdayjobs.com/MOOG_External_Career_Site/job/Phoenix-AZ/Embedded-Software-Engineer--Microcontrollers_R-26-21870) | Moog | Phoenix, AZ (onsite) | Dec 14 | C, CAN/CAN FD, Embedded software, Static analysis (QAC/Coverity/Klocwork), Requirements e… | HIL testing, Microcontrollers, RTOS | rules: 2+ yrs; needs: must be U.S. persons |
 | 80 | [Ship Control Systems Engineer](https://careers-gdeb.icims.com/jobs/20829/ship-control-systems-engineer/job) | General Dynamics | New London, CT, United States | Dec 15 | Requirements engineering, Simulink, Steer-by-wire, Controls/algorithms, Requirements-base… | – | rules: 0+ yrs; needs: security clearance |
 | 79 | [Embedded Controls Engineer - PCS (Power Conversion System)](https://jobs.ashbyhq.com/Antares/f1d980c0-d598-456b-8bdd-d1d95ec09863) | Antares Nuclear | Los Angeles | Sep 11 |  | – | rules: tools: Simulink, Stateflow, Embedded Coder, Model-based design… |
 | 79 | [Modeling and Simulation Engineer (Onsite)](https://job-boards.greenhouse.io/tenet3/jobs/8936677002) | Tenet3 | Tullahoma, Tennessee, United States | Nov 12 | Simulink, Model-based design, MATLAB, Requirements engineering, Controls/algorithms, Git,… | – | rules: needs: Security Clearance |
@@ -535,4 +536,3 @@ Jobs that need a security clearance, US citizenship or ITAR status, jobs asking 
 | 72 | [Senior Software Engineer - Aerospace Controls](https://rollsroyce.wd3.myworkdayjobs.com/professional/job/Washington-DC-RRNA-Headquarters/Senior-Software-Engineer---Aerospace-Controls_JR6162262) | Rolls-Royce | Washington D.C. RRNA Headquarters; Work… | Nov 09 |  | – | rules: tools: Simulink, Model-based design, Embedded software, Contro… |
 | 72 | [Senior Embedded Software Engineer (Minimum $10k Sign-On Bonus)](https://jobs.l3harris.com/job/Camden-Senior-Embedded-Software-Engineer-%28Minimum-%2410k-Sign-On-Bonus%29-NJ-08103/1439864300/) | L3Harris Technologies | Camden, NJ, United States | Nov 12 | Embedded software, Requirements engineering, C, C++, Requirements-based testing, Code rev… | Device drivers/BSP, Aerospace/industrial safety (DO-178C/IE… | rules: 6+ yrs; needs: Secret clearance |
 | 72 | [Senior GNC Engineer](https://job-boards.greenhouse.io/vardaspace/jobs/8203807003) | Varda Space | El Segundo, California, United States | Nov 13 | Functional safety, Simulink, MATLAB, C++, Controls/algorithms, Python | – | rules: 3+ yrs (PhD path); E-Verify; needs: ITAR |
-| 72 | [Electrical Engineer (Senior/Staff), Avionics](https://job-boards.greenhouse.io/trueanomalyinc/jobs/5295961007) | True Anomaly | Denver, CO; Long Beach, CA | Nov 16 | EPS/steering, MIL testing, Functional safety, MATLAB, Requirements engineering, CAN/CAN F… | Hardware design (FPGA/PCB/analog), Motor control, Battery/B… | rules: 5+ yrs; stretch: senior-level title; needs: SCI clearance |

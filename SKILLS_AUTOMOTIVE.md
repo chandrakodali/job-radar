@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2131 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2133 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,17 +8,17 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1128 jobs (53%) | 817 (38%) |
+| Embedded software | 1129 jobs (53%) | 818 (38%) |
 | C++ | 968 jobs (45%) | 655 (31%) |
-| Python | 841 jobs (39%) | 522 (24%) |
+| Python | 842 jobs (39%) | 523 (25%) |
 | Controls/algorithms | 708 jobs (33%) | 339 (16%) |
-| C | 700 jobs (33%) | 466 (22%) |
+| C | 701 jobs (33%) | 466 (22%) |
 | CAN/CAN FD | 599 jobs (28%) | 317 (15%) |
 | Functional safety | 535 jobs (25%) | 230 (11%) |
 | Requirements engineering | 485 jobs (23%) | 155 (7%) |
 | MATLAB | 475 jobs (22%) | 265 (12%) |
 | Simulink | 389 jobs (18%) | 208 (10%) |
-| Requirements-based testing | 374 jobs (18%) | 55 (3%) |
+| Requirements-based testing | 375 jobs (18%) | 55 (3%) |
 | Git | 351 jobs (16%) | 198 (9%) |
 | Automotive software | 349 jobs (16%) | 128 (6%) |
 | Agile/Scrum/Jira | 333 jobs (16%) | 150 (7%) |
@@ -41,10 +41,10 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | HIL testing | 556 jobs (26%) | 194 (9%) |
-| Hardware design (FPGA/PCB/analog) | 445 jobs (21%) | 247 (12%) |
+| Hardware design (FPGA/PCB/analog) | 446 jobs (21%) | 248 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 401 jobs (19%) | 242 (11%) |
-| RTOS | 392 jobs (18%) | 245 (11%) |
-| Test automation scripting | 363 jobs (17%) | 144 (7%) |
+| RTOS | 393 jobs (18%) | 246 (12%) |
+| Test automation scripting | 364 jobs (17%) | 145 (7%) |
 | Microcontrollers | 338 jobs (16%) | 181 (8%) |
 | Device drivers/BSP | 330 jobs (15%) | 199 (9%) |
 | Vehicle/bench testing | 326 jobs (15%) | 94 (4%) |
