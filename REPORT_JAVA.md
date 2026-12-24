@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**49 jobs**, newest first. Updated Wed Dec 23, 10:56 PM CST from 17,110 company job boards and other sources.
+**49 jobs**, newest first. Updated Wed Dec 23, 11:31 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 104 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,144 matching jobs that job sites and feeds listed this week, 855 (39%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16) · [Thu 17 (5)](#thursday-dec-17-5)
 
@@ -82,7 +84,7 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) 
 | 7:17 AM (seen) | [Enterprise Senior Software Engineer Java Spring AWS](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881952-Enterprise--Senior-Software-Engineer--Java-Spring-AWS/) | Erias |  | 35 | senior title, years not stated; location unclear |
 | 7:17 AM (seen) | [Enterprise Software Engineer React Java UIUX](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16881691-Enterprise--Software-Engineer--React-Java-UIUX/) | Erias |  | 45 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (63)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (62)
 
 <details><summary>Show</summary>
 
@@ -142,7 +144,6 @@ Jump to: [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (10)](#tuesday-dec-22-10) 
 | 3:38 PM | [Senior Software Engineer](https://job-boards.greenhouse.io/natera/jobs/6261266004) | Natera | US Remote (remote) | 20 | rules: 7+ yrs exp; senior title; requires Java; asks for 7+ years of … |
 | 12:25 PM | [Software Engineer](https://ford.eightfold.ai/careers/job/563568454416480) | Ford | Dearborn, MI, US (onsite) | 28 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 12:25 PM | [Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75945) | Ford Motor Company | Dearborn, MI, United States (remote) | 20 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
-| date only | [Software Dev Engineer III, Amazon Interactive Video Service (IVS)](https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs) | Amazon Data Services, Inc. | San Francisco, California, USA | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Cleared Software Engineer](https://apply.workable.com/prosync/j/D446E1B2E9/) | Prosync | Annapolis Junction, Maryland, United St… | 38 | rules: 4+ yrs exp; requires Java; needs: active Top Secret |
 | date only | [Software Engineer II](https://apply.workable.com/prosync/j/160FD86496/) | Prosync | Annapolis Junction, Maryland, United St… | 18 | rules: 14+ yrs exp; requires Java; needs: active Top Secret |
 | date only | [Software Developer (Backend Focus)](https://jobs.jobvite.com/visionist/job/o9CeBfwk) | Visionist | Columbia, MD, United States | 38 | rules: 4+ yrs exp; requires Java; needs: security clearance |
