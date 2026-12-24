@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**131 jobs**, newest first. Updated Thu Dec 24, 4:37 PM CST from 17,065 company job boards and other sources.
+**131 jobs**, newest first. Updated Thu Dec 24, 4:59 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 51 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,176 matching jobs that job sites and feeds listed this week, 491 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (5)](#thursday-dec-17-5)
 
@@ -181,7 +179,7 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 6:09 PM | [Platform Supply Planner, Cloud Infrastructure Business Operations](https://jobs.apple.com/en-us/details/200701342/platform-supply-planner-cloud-infrastructure-business-operations) | Apple | United States of America | 58 |  |
 | 5:17 PM | [Senior Network Reliability Engineer - Cloud Networking](https://careers.roblox.com/jobs/8440680?gh_jid=8440680) | Roblox | San Mateo, CA, United States | 53 | 4+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (293)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (292)
 
 <details><summary>Show</summary>
 
@@ -465,7 +463,6 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 10:50 AM | [Senior Cloud Security Engineer](https://job-boards.greenhouse.io/betterhelpcom/jobs/5513763008) | BetterHelp | US - Remote (remote) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 10:49 AM | [AI Platform Engineer](https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be) | Rivet Industries | Los Angeles, CA; Washington, DC; Bellev… (onsite) | 43 | rules: 8+ yrs exp; needs: security clearance |
 | 8:23 AM | [Network and Infrastructure Engineer](https://job-boards.greenhouse.io/coreone/jobs/8986666002) | Coreone | Sterling, VA | 48 | rules: 3+ yrs exp; needs: Secret clearance |
-| 12:00 AM | [Cloud Automation Engineer Sr, Event Platform](https://jobs.dayforcehcm.com/en-US/mydayforce/alljobs/jobs/105990) | Mydayforce | US | 45 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 8:26 PM | [Supply Chain Contract Administrator, Capital Infrastructure Projects](https://jobs.lever.co/xcimer/3003de96-4e36-4118-ac79-87a4e61fb1ad) | Xcimer Energy | Denver, CO (onsite) | 43 | rules: 8+ yrs exp; needs: Must be a U.S. citizen |
 | 3:11 PM | [EHR Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9f6d3bd7-0fad-4912-9947-0228e2258e8a&ccId=19000101_000003&jobId=9201035568686_63&lang=en_US) | 9F6D3Bd7 0Fad 4912 9947 0228E… | FL | 43 | rules: 2+ yrs exp; location unclear; adjacent title, little DevOps/cl… |
 | date only | [Tech Ops Engineer II - AMZ10590901](https://www.amazon.jobs/en/jobs/10631407/tech-ops-engineer-ii-amz10590901) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 43 | rules: 1+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
