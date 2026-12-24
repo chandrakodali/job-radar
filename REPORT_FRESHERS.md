@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**286 jobs**, newest first. Updated Thu Dec 24, 9:53 AM CST from 17,110 company job boards and other sources.
+**281 jobs**, newest first. Updated Thu Dec 24, 10:32 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-303 repeat listings (same company and title in another place or on another source) are merged into one row.
+302 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (65)](#thursday-dec-17-65)
+Coverage check: of 918 matching jobs that job sites and feeds listed this week, 323 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (60)](#thursday-dec-17-60)
 
 ## Thursday, Dec 24 (6)
 
@@ -264,7 +266,7 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (65)
+## Thursday, Dec 17 (60)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -328,13 +330,8 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [Healthcare Field Implementation Specialist](https://apply.workable.com/chooch/j/D2F004D9B2/) | Chooch | San Francisco, California, United States | 73 | 0-2 yrs exp; entry level (from the text) |
 | 10:57 AM | [Junior Regional IT Support Analyst](https://jobs.smartrecruiters.com/UmdaschGroup/744000167725069-junior-regional-it-support-analyst) | UmdaschGroup | Kenilworth, NJ, United States (hybrid) | 90 | entry-level title; 1+ yrs exp; repost |
 | 10:44 AM | [Associate Analyst, Provider Configuration](https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040416) | Molina Healthcare | United States | 85 | entry-level title; 1+ yrs exp |
-| 10:28 AM | [Intermediate GIS Analyst](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101336) | WSP | Anchorage, AK, United States | 75 | 1+ yrs exp |
-| 10:27 AM | [Data Scientist](https://jobs.ashbyhq.com/aurora-operations-inc/434dbfb2-9933-4cbd-a9dc-ef8350dc2544) | Aurora Innovation | Pittsburgh, PA; Dallas, TX (hybrid) | 80 | 1+ yrs exp |
-| 10:21 AM | [The Core Engineering, Dallas, Associate, SRE](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189785) | Goldman Sachs | Dallas, TX, United States | 75 | entry-level title |
-| 9:58 AM | [Graduate - Space & Defense Field Application Engineer](https://infineon.eightfold.ai/careers/job/563808972491923) | Infineon | El Segundo, CA, US; Dallas, TX, US; And… (onsite) | 80 | entry-level title |
-| 9:55 AM (seen) | [early career id c enterprise systems engineer](https://careers-bnh.icims.com/jobs/27231/early-career-id%26c-enterprise-systems-engineer/job) | Beyond New Horizons |  | 55 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1368)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1349)
 
 <details><summary>Show</summary>
 
@@ -345,6 +342,9 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [Python Test Analyst](https://careers.quality-ai.com/job/Bangalore-Python-Test-Analyst-560045/62648344/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Data Scientist, AI Expert](https://apply.workable.com/weekday-1/j/4731B5EFC9/) | Weekday AI | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [System Analyst](https://www.careers.zurich.com/job/Shen-Zhen-System-Analyst/1381006257/) | Zurich Insurance |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
+| 10:13 AM | [Business Analyst- Order to Cash-Fusion Invoicing](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353191) | Oracle | Nashville, TN, United States; United St… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 9:56 AM | [Support Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000168905959-support-engineer) | NBCUniversal | Stamford, Connecticut, United States (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 9:55 AM | [Harvard Training Portal Business Analyst (One year term)](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017621576-harvard-training-portal-business-analyst-one-year-term-) | Harvard University | Cambridge, MA, United States (hybrid) | 80 | rules: 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
 | 8:30 AM (seen) | [Responsible AI Governance & Evaluation  Specialist](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000OL&lang=en) | UT Southwestern Medical Center | Texas-Dallas-5323 Harry Hines Blvd | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:05 AM | [Full Stack Software Engineer I, Partner Portal & Admin](https://job-boards.greenhouse.io/axon/jobs/8242783003) | Axon | New York-Office(27th St) | 70 | rules: entry-level title; 4+ yrs exp; asks for 4+ years of experience |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -737,8 +737,5 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [Data Scientist](https://jungheinrich.bamboohr.com/careers/187) | Jungheinrich | Zagreb | 48 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Security Analyst](https://arctiq.bamboohr.com/careers/385) | Arctiq | Duluth, Georgia | 53 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:54 AM | [Security Software Engineer, Application Security](https://jobs.lever.co/jobgether/420a674a-d195-40ee-80ac-010bf2e2f827) | Jobgether | New York, NY (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 10:53 AM | [Infrastructure Engineer, Deskside Support](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965) | Howmet Aerospace | Barberton, OH, United States (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 10:51 AM | [LVA Application Engineer](https://eaton.eightfold.ai/careers/job/687240850792) | Eaton | Asheville, NC, US (onsite) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 
 </details>
