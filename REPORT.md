@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**150 jobs**, newest first. Updated Thu Dec 24, 8:07 AM CST from 17,065 company job boards and other sources.
+**150 jobs**, newest first. Updated Thu Dec 24, 8:29 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-102 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,076 matching jobs that job sites and feeds listed this week, 460 (42%) were already found on the employers' own boards; the rest are listed from those sources.
+88 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (25)](#wednesday-dec-23-25) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (29)](#thursday-dec-17-29)
 
@@ -188,7 +186,7 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 12:26 PM | [Embedded Software Infrastructure Engineer](https://jobs.apple.com/en-us/details/200700587/embedded-software-infrastructure-engineer) | Apple | United States of America | 58 |  |
 | 12:20 PM | [System Administrator // Fishers, IN // Onsite](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201716429960_171&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | IN | 28 | 3+ yrs exp; location unclear |
 | 12:15 PM | [Software Engineer - Infrastructure](https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05) | Moderntreasury | San Francisco; New York (hybrid) | 63 | 4+ yrs exp; E-Verify |
-| 11:48 AM | [Senior Cloud Engineer - Infrastructure](https://job-boards.greenhouse.io/3cloud/jobs/7731186002?gh_jid=7731186002) | 3Cloud | Remote - US +1 more (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
+| 11:48 AM | [Senior Cloud Engineer](https://jobs.workable.com/view/fat2p9DezQjfCfxd5Lu4w6/remote-senior-cloud-engineer-in-united-states-at-jolera) | Jolera | Remote, US (remote) | 40 | senior title, years not stated |
 | 11:40 AM | [Senior DevSecOps Engineer – Data Platform](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6291579004) | Marinomanagementllc | Westport, CT | 48 | senior title, years not stated |
 | 11:26 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e) | Factory | San Francisco, CA | 58 |  |
 | date only | [Senior SRE/XRE Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034316EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 70 | 1+ yrs exp; senior title |
@@ -198,9 +196,9 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 9:07 AM (seen) | [MLOps Engineer ID72409](https://agileengine.zohorecruit.com/jobs/Careers/248544000267513922/MLOps-Engineer-ID72409) | Agileengine | Miami, United States +22 more | 50 |  |
 | 9:07 AM (seen) | [DevOps Engineer (Remote)](https://ats.rippling.com/smartsuite/jobs/82546a5e-4ec8-416b-a090-c37f97a2d55a) | Smartsuite | Overland Park, KS +1 more (onsite) | 55 |  |
 | 8:40 AM | [Senior Cloud Support Engineer I](https://jobs.smartrecruiters.com/MicroStrategy1/744000167689575-senior-cloud-support-engineer-i) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 70 | entry-level title; 3+ yrs exp; senior title |
-| 8:37 AM (seen) | [Revenue Cloud Developer ID102545](https://agileengine.zohorecruit.com/jobs/Careers/248544000267429811/Revenue-Cloud-Developer-ID102545) | Agileengine | SAN JOSE PINULA, Guatemala +23 more | 50 |  |
+| 8:37 AM (seen) | [Revenue Cloud Developer ID102545](https://agileengine.zohorecruit.com/jobs/Careers/248544000267429811/Revenue-Cloud-Developer-ID102545) | Agileengine | SAN JOSE PINULA, Guatemala +10 more | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (295)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (294)
 
 <details><summary>Show</summary>
 
@@ -464,7 +462,6 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (25)](#wednesday-dec-23-25)
 | 12:29 PM | [Senior Security Engineer I, Cloud and Identity](https://job-boards.greenhouse.io/opploans/jobs/8232636003) | Opploans | United States | 48 | rules: entry-level title; 8+ yrs exp; senior title; asks for 8+ years… |
 | 11:53 AM | [Cloud Security Engineer](https://job-boards.greenhouse.io/lightspeeddms/jobs/5513860008) | Lightspeeddms | South Jordan, UT | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:48 AM | [Application and Cloud Security Engineer](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764911005) | Re:Build Manufacturing | United States - Remote (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Senior Network Engineer](https://haasf1team.bamboohr.com/careers/957) | Haasf1Team | Banbury, Oxfordshire | 25 | rules: 7+ yrs exp; senior title; location unclear; asks for 7+ years … |
 | date only | [Senior DevOps Engineer](https://pemcco.bamboohr.com/careers/306) | Pemcco | Washington, District of Columbia | 45 | rules: 10+ yrs exp; senior title; needs: Security Clearance |
 | date only | [Network Engineer III](https://apply.workable.com/prosync/j/3BFB7D1CDD/) | Prosync | Columbia, Maryland, United States | 18 | rules: 12+ yrs exp; senior title; needs: active Top Secret |
 | date only | [System Administrator III](https://apply.workable.com/prosync/j/370258C957/) | Prosync | Annapolis Junction, Maryland, United St… | 18 | rules: 15+ yrs exp; senior title; needs: active Top Secret |
