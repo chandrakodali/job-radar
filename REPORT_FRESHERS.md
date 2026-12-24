@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**288 jobs**, newest first. Updated Thu Dec 24, 7:55 AM CST from 17,110 company job boards and other sources.
+**288 jobs**, newest first. Updated Thu Dec 24, 8:30 AM CST from 17,065 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-318 repeat listings (same company and title in another place or on another source) are merged into one row.
+316 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 905 matching jobs that job sites and feeds listed this week, 319 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (48)](#tuesday-dec-22-48) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (53)](#friday-dec-18-53) · [Thu 17 (67)](#thursday-dec-17-67)
 
@@ -336,7 +338,7 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 8:55 AM (seen) | [Junior Java Developer ID101083](https://agileengine.zohorecruit.com/jobs/Careers/248544000267514852/Junior-Java-Developer-ID101083) | Agileengine | Boston, United States +22 more | 60 | entry-level title |
 | 8:52 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24711) | Conduent | El Paso, TX, United States (onsite) | 80 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1395)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1397)
 
 <details><summary>Show</summary>
 
@@ -347,6 +349,8 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | date only | [Python Test Analyst](https://careers.quality-ai.com/job/Bangalore-Python-Test-Analyst-560045/62648344/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Data Scientist, AI Expert](https://apply.workable.com/weekday-1/j/4731B5EFC9/) | Weekday AI | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [System Analyst](https://www.careers.zurich.com/job/Shen-Zhen-System-Analyst/1381006257/) | Zurich Insurance |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
+| 8:30 AM (seen) | [Responsible AI Governance & Evaluation  Specialist](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000OL&lang=en) | UT Southwestern Medical Center | Texas-Dallas-5323 Harry Hines Blvd | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:05 AM | [Full Stack Software Engineer I, Partner Portal & Admin](https://job-boards.greenhouse.io/axon/jobs/8242783003) | Axon | New York-Office(27th St) | 70 | rules: entry-level title; 4+ yrs exp; asks for 4+ years of experience |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:35 AM | [Helpdesk Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619761-helpdesk-analyst) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:35 AM | [Desktop Support Technician](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619771-desktop-support-technician) | Cityofnewyork | Queens, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -740,7 +744,5 @@ Jump to: [Thu 24 (4)](#thursday-dec-24-4) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 10:51 AM | [LVA Application Engineer](https://eaton.eightfold.ai/careers/job/687240850792) | Eaton | Asheville, NC, US (onsite) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:45 AM | [Cybersecurity Analyst - A&A](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750822) | 6166Aed4 Af42 4762 99E4 5D67A… | USA | 45 | rules: 10+ yrs exp; needs: Secret Clearance |
-| 10:41 AM | [Platform Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575262-platform-engineering-expert) | SAPITBusinessSysteme | Herndon, VA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
-| 10:39 AM | [Snowflake Data Engineer](https://jobs.lever.co/bold-orange/187d856b-a86c-4cb9-9763-cefe867dc87c) | Bold Orange | Minneapolis, MN - Open to candidates ou… (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
