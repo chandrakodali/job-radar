@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**262 jobs**, newest first. Updated Thu Dec 24, 11:28 AM CST from 17,065 company job boards and other sources.
+**259 jobs**, newest first. Updated Thu Dec 24, 11:51 AM CST from 17,110 company job boards and other sources.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 282 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 918 matching jobs that job sites and feeds listed this week, 323 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (41)](#thursday-dec-17-41)
+Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (47)](#tuesday-dec-22-47) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (38)](#thursday-dec-17-38)
 
 ## Thursday, Dec 24 (6)
 
@@ -266,7 +264,7 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (41)
+## Thursday, Dec 17 (38)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -308,9 +306,6 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (41)](#wednesday-dec-23-41)
 | 12:55 PM | [Junior Developer](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855) | EXL | United States | 85 | entry-level title; 0-2 yrs exp |
 | 12:41 PM | [Business Analyst](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-26654) | WSP | Houston, TX, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 12:30 PM | [Customer Support Associate, Healthcare Navigation](https://www.rightwayhealthcare.com/jobs?gh_jid=8238010003) | Rightwayhealthcare | Denver, CO | 75 | entry-level title |
-| 11:50 AM | [Security Engineer](https://jobs.ashbyhq.com/Mastra/240b10d9-566a-4d43-9589-80e93c9dc2a9) | Mastra | Remote | 70 | entry level (from the text); location unclear |
-| 11:37 AM | [Software Solutions Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b36498ee-631d-4759-ad9a-ab2e7db055f7&ccId=19000101_000001&jobId=9205299798929_340&lang=en_US) | B36498Ee 631D 4759 Ad9A Ab2E7… | Kennesaw, GA | 63 | 1+ yrs exp |
-| 11:35 AM | [Gallery Housekeeping Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42419) | RH | Seattle, WA, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1337)
 
