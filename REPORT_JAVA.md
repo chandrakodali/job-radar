@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**42 jobs**, newest first. Updated Fri Dec 25, 3:24 AM CST from 17,110 company job boards and other sources.
+**43 jobs**, newest first. Updated Fri Dec 25, 4:02 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 92 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (14)](#friday-dec-18-14)
+Coverage check: of 2,051 matching jobs that job sites and feeds listed this week, 753 (36%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (14)](#friday-dec-18-14)
 
 ## Thursday, Dec 24 (1)
 
@@ -14,12 +16,13 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) �
 |---|---|---|---|---:|---|
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
-## Wednesday, Dec 23 (7)
+## Wednesday, Dec 23 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:08 PM | [Software Engineer III- Mainframe](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812298) | JP Morgan Chase | Jersey City, NJ, United States | 45 | 3+ yrs exp; senior title; requires Java |
 | 2:51 PM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355380) | Oracle | Austin, TX, United States | 40 | 4+ yrs exp; senior title; requires Java |
+| 1:59 PM | [Senior Softwareentwickler Java Backend (d/m/w) / Health IT / Hannover…](https://magrathea.jobs.personio.de/job/2949982) | Magrathea Jobs Personio De | Hannover | 43 | senior title, years not stated; location unclear |
 | 1:38 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355370) | Oracle | Austin, TX, United States | 40 | requires Java |
 | 11:16 AM | [Sr Software Engineer II - Digital Banking](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018295) | American Express | Phoenix, AZ, United States (hybrid) | 40 | senior title, years not stated; requires Java |
 | date only | [Full Stack Developer](https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/) | neurohire.ai | United States (remote) | 57 | 0-2 yrs exp; requires Java |
