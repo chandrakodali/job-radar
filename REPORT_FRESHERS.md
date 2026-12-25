@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**227 jobs**, newest first. Updated Fri Dec 25, 4:24 AM CST from 17,110 company job boards.
+**228 jobs**, newest first. Updated Fri Dec 25, 5:00 AM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-256 repeat listings (same company and title in another place or on another source) are merged into one row.
+254 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (48)](#friday-dec-18-48)
+Coverage check: of 656 matching jobs that job sites and feeds listed this week, 179 (27%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 25 (1)
+Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (48)](#friday-dec-18-48)
+
+## Friday, Dec 25 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:00 AM (seen) | [Data Entry Administrator](https://team-up.zohorecruit.com/jobs/Careers/616278000024686111/Data-Entry-Administrator) | Team Up |  (remote) | 52 | entry-level title; location unclear |
 | 3:29 AM | [Administrative Support Team Associate, Crossgates - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833162) | Macy's | Albany, NY, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Thursday, Dec 24 (12)
@@ -275,12 +278,13 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (12)](#thursday-dec-24-12) ·
 | 7:21 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) | BNY | Jersey City, NJ, United States | 85 | entry-level title; 0-2 yrs exp |
 | 7:20 AM | [Logistics Support Associate - Overnight, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832050) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1166)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1167)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:04 AM | [Data Scientist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017623916-data-scientist) | Cityofnewyork | New York City, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:00 AM | [Software Engineering - Delphi Software Engineer 132-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6816) | Ccok | Tulsa, OK, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:24 PM | [AI Research Scientist, Adaptive Intelligence](https://jobs.ashbyhq.com/true-talent-solutions-partners/4df4dbcc-7ea4-4618-9f13-9a152d331511) | True Talent Solutions Partners | San Mateo (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 7:48 PM | [Quality Assurance / Performance Improvement (QA/PI) Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756266) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
@@ -680,6 +684,5 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (12)](#thursday-dec-24-12) ·
 | date only | [Cloud Infra Solutions Engineer](https://appliedmaterials.eightfold.ai/careers/job/790320300624) | Appliedmaterials | Santa Clara, CA, US (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Software Engineer (Aerodynamics)](https://haasf1team.bamboohr.com/careers/963) | Haasf1Team | Maranello, Modena | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Systems Engineer – On-Call I&T Support](https://ngc.eightfold.ai/careers/job/1340076116455) | Ngc | San Diego, CA, US (onsite) | 80 | rules: 2+ yrs exp; needs: Secret clearance |
-| date only | [Cloud Services Software Engineer](https://nvidia.eightfold.ai/careers/job/893398251501) | Nvidia | Santa Clara, CA, US; WA,US; CA,US; Redm… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
