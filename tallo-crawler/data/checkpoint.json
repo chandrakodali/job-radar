@@ -18,18 +18,6 @@
   "core_remaining": 0,
   "pending": [
     {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/al/phenix-city",
-      "label": "Phenix City",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/az/luke-air-force-base",
-      "label": "Luke Air Force Base",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
       "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/ca/coalinga",
       "label": "Coalinga",
       "count": 1,
