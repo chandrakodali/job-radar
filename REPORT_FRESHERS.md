@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**203 jobs**, newest first. Updated Fri Dec 25, 12:24 PM CST from 17,110 company job boards.
+**202 jobs**, newest first. Updated Fri Dec 25, 1:01 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 240 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (22)](#friday-dec-18-22)
+Coverage check: of 695 matching jobs that job sites and feeds listed this week, 194 (27%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (21)](#friday-dec-18-21)
 
 ## Friday, Dec 25 (5)
 
@@ -224,7 +226,7 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Friday, Dec 18 (22)
+## Friday, Dec 18 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -249,9 +251,8 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 1:23 PM | [Data Scientist – Process Intelligence Analytics](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788270) | JP Morgan Chase | Plano, TX, United States; Columbus, OH,… | 75 | 1+ yrs exp |
 | 1:14 PM | [Associate Specialist, Distribution Quality Assurance](https://jobs.smartrecruiters.com/AbbVie/3743990017542986-associate-specialist-distribution-quality-assurance) | AbbVie | North Chicago, IL, United States | 85 | entry-level title; 0-2 yrs exp |
 | 1:13 PM | [Software Engineer — New Grad](https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc) | Hedge | San Francisco - In Office (onsite) | 80 | entry-level title |
-| 12:31 PM (seen) | [Entry Level Hardware Developer 2027 -New York](https://careers.ibm.com/careers/JobDetail?jobId=131201) | IBM | Multiple Cities (hybrid) | 65 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1102)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1072)
 
 <details><summary>Show</summary>
 
@@ -415,9 +416,9 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 11:10 AM | [Full Stack Engineer](https://jobs.ashbyhq.com/allwyn-corp/2e684096-0742-450a-9c9e-2b58c498532b) | Allwyn Corp | Allwyn US- Remote (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:05 AM | [HRIS Technical Administrator](https://jobs.lever.co/cagents/a878a9d7-d426-4d90-9f40-3ae1101382f7) | Cagents | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 AM (seen) | [Communications Security Support Specialist](https://chenegamios.catsone.com/careers/82175-Chenega-Systems/jobs/16884464-Communications-Security-Support-Specialist/) | Chenegamios |  | 35 | rules: 5+ yrs exp; E-Verify; needs: TS/SCI clearance |
-| date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10634172/data-center-technician) | Amazon Data Services, Inc. | Sparks, Nevada, USA +2 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Engineering Technical Leader](https://careers.cisco.com/global/en/job/CISCISGLOBAL2024745EXTERNALENGLOBAL) | Cisco | Boulder, Colorado, United States of Ame… | 38 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Data Center Operations Technician, DCC Communities](https://www.amazon.jobs/en/jobs/10634166/data-center-operations-technician-dcc-communities) | Amazon Data Services, Inc. | Sparks, Nevada, USA +2 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10634172/data-center-technician) | Amazon Data Services, Inc. | Sparks, Nevada, USA +1 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Engineer - DevOps](https://ngc.eightfold.ai/careers/job/1340075847888) | Ngc | San Diego, CA, US; El Segundo, CA, US +… (onsite) | 80 | rules: 2+ yrs exp; needs: Top Secret Clearance |
 | date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628463/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Dallas, Texas, USA +2 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Firmware Regression Engineer](https://nvidia.eightfold.ai/careers/job/893399469571) | Nvidia | Rawabi; Hebron; Nablus (onsite) | 75 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
@@ -476,7 +477,7 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 9:14 AM | [Roblox Developer](https://jobs.lever.co/jobgether/14967e7b-8f80-48a2-961a-f9c8dc94e635) | Jobgether | San Francisco Bay Area (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 9:05 AM | [AI-powered Business Process Consultant](https://jobs.lever.co/jobgether/e4c0c726-eaa4-40e9-bb28-a866ab200b61) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:02 AM | [Resident Network Engineer](https://jobs.ashbyhq.com/Vultr/1d505fc8-4688-4fd1-949e-9896c6a499ac) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:00 AM (seen) | [Community Support Specialist - Substance Use Recovery](https://compasshealthnetwork.pinpointhq.com/en/postings/9ffdfef5-9824-48f9-a38d-1b3c5342ee30) | Compasshealthnetwork | Columbia - Berrywood Drive +2 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 9:00 AM (seen) | [Community Support Specialist - Substance Use Recovery](https://compasshealthnetwork.pinpointhq.com/en/postings/9ffdfef5-9824-48f9-a38d-1b3c5342ee30) | Compasshealthnetwork | Columbia - Berrywood Drive +1 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 8:56 AM | [AI Product Support Specialist, SW Region](https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374) | Snowflake | US-FL-Remote (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 8:55 AM | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | Schonfeld | New York, New York, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 8:55 AM | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | Schonfeld | New York, New York, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
