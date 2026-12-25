@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**234 jobs**, newest first. Updated Thu Dec 24, 8:57 PM CST from 17,110 company job boards.
+**233 jobs**, newest first. Updated Thu Dec 24, 9:30 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-263 repeat listings (same company and title in another place or on another source) are merged into one row.
+261 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (4)](#thursday-dec-17-4)
+Coverage check: of 630 matching jobs that job sites and feeds listed this week, 169 (26%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (3)](#thursday-dec-17-3)
 
 ## Thursday, Dec 24 (12)
 
@@ -273,16 +275,15 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (4)
+## Thursday, Dec 17 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:55 PM | [Computer Repair Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743440) | Riverside Technologies Inc | N Sioux City, SD, United States | 75 | 1+ yrs exp |
 | 11:00 PM | [Associate Data Analyst](https://jobs.dayforcehcm.com/en-US/thg/allcareers/jobs/49676) | Thg | Worcester, MA, US | 85 | entry-level title; 0-2 yrs exp |
 | 11:00 PM | [Community Support Services Engagement Specialist](https://jobs.dayforcehcm.com/en-US/voagny/CANDIDATEPORTAL/jobs/23393) | Voagny | Hopelawn, NJ, US | 78 | 1+ yrs exp; entry level (from the text) |
-| 9:01 PM (seen) | [System Engineer I Field Service Technician Full-Time Houston,        …](https://jobs.jobvite.com/deximaging-internal/job/obGeBfwq) | Deximaging Internal | Field Service Technician | 55 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1218)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1185)
 
 <details><summary>Show</summary>
 
@@ -496,7 +497,7 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 9:14 AM | [Roblox Developer](https://jobs.lever.co/jobgether/14967e7b-8f80-48a2-961a-f9c8dc94e635) | Jobgether | San Francisco Bay Area (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 9:05 AM | [AI-powered Business Process Consultant](https://jobs.lever.co/jobgether/e4c0c726-eaa4-40e9-bb28-a866ab200b61) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:02 AM | [Resident Network Engineer](https://jobs.ashbyhq.com/Vultr/1d505fc8-4688-4fd1-949e-9896c6a499ac) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:00 AM (seen) | [Community Support Specialist - Substance Use Recovery](https://compasshealthnetwork.pinpointhq.com/en/postings/9ffdfef5-9824-48f9-a38d-1b3c5342ee30) | Compasshealthnetwork | Columbia - Berrywood Drive +5 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 9:00 AM (seen) | [Community Support Specialist - Substance Use Recovery](https://compasshealthnetwork.pinpointhq.com/en/postings/9ffdfef5-9824-48f9-a38d-1b3c5342ee30) | Compasshealthnetwork | Columbia - Berrywood Drive +4 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 8:56 AM | [AI Product Support Specialist, SW Region](https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374) | Snowflake | US-FL-Remote (remote) | 42 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 8:55 AM | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | Schonfeld | New York, New York, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 8:55 AM | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | Schonfeld | New York, New York, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
