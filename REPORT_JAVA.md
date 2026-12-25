@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**42 jobs**, newest first. Updated Fri Dec 25, 9:25 AM CST from 17,110 company job boards and other sources.
+**42 jobs**, newest first. Updated Fri Dec 25, 10:03 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-92 repeat listings (same company and title in another place or on another source) are merged into one row.
+86 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,117 matching jobs that job sites and feeds listed this week, 772 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (13)](#friday-dec-18-13)
 
@@ -47,7 +49,7 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 |---|---|---|---|---:|---|
 | 5:07 PM | [Sr Software Engineer (Fullstack Java), eBusiness Services](https://jobs.apple.com/en-us/details/200695836/sr-software-engineer-fullstack-java-ebusiness-services) | Apple | United States of America | 55 | senior title, years not stated |
 | 4:12 PM | [Senior Java Consultant](https://ensono.com/company/careers/jobs-board/?gh_jid=4765358005) | Ensono | Remote - United States (remote) | 52 | senior title, years not stated |
-| 2:56 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342769) | Oracle | Nashville, TN, United States +1 more | 35 | senior title, years not stated; requires Java |
+| 2:56 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342769) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 | 11:59 AM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557140515) | Microsoft | Redmond, WA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java; repost |
 | 11:33 AM (seen) | [Jr. Software Engineer](https://app.dover.com/apply/ixopay/7226faa9-d1c6-40c1-962f-dcced66b1f6a) | Ixopay | United States (remote) | 52 | entry-level title; 1+ yrs exp; requires Java |
 | date only | [System Software Engineer - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399494207) | Nvidia | Santa Clara, CA, US (onsite) | 43 | requires Java |
