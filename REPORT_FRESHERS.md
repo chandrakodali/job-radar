@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**235 jobs**, newest first. Updated Thu Dec 24, 6:54 PM CST from 17,110 company job boards.
+**232 jobs**, newest first. Updated Thu Dec 24, 7:30 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-270 repeat listings (same company and title in another place or on another source) are merged into one row.
+265 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (9)](#thursday-dec-17-9)
+Coverage check: of 617 matching jobs that job sites and feeds listed this week, 164 (26%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (7)](#saturday-dec-19-7) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (6)](#thursday-dec-17-6)
 
 ## Thursday, Dec 24 (12)
 
@@ -269,7 +271,7 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (9)
+## Thursday, Dec 17 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -279,11 +281,8 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 9:01 PM (seen) | [System Engineer I Field Service Technician Full-Time Houston,        …](https://jobs.jobvite.com/deximaging-internal/job/obGeBfwq) | Deximaging Internal | Field Service Technician | 55 | entry-level title; location unclear |
 | 8:01 PM (seen) | [Associate SOC Analyst](https://jobs.jobvite.com/tylertech/job/o7F9Bfwg) | Tyler Technologies | 3 Locations | 65 | entry-level title; 0-2 yrs exp; location unclear |
 | 8:01 PM (seen) | [GIS Specialist 1](https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26143152&lang=en) | State of Montana | Helena | 60 | entry-level title; E-Verify; no future H-1B sponsorship |
-| 7:30 PM | [Information Security Assistant - Volunteer Services](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/479319) | Evac Fa Us2 Oraclecloud Com | Apple Valley, CA, United States (onsite) | 80 | entry level (from the text) |
-| 7:00 PM | [Graduate Engineer](https://jobs.dayforcehcm.com/en-US/canalriver/candidateportal/jobs/5875) | Canalriver | Newark-on-Trent, England, GB; Burnley, … | 75 | entry-level title |
-| 6:54 PM | [Data Annotation Analyst](https://jobs.ashbyhq.com/adaptivesecurity/257a3f53-f799-434c-a1c6-a8d9b7e2d480) | Adaptive Security | NYC (onsite) | 90 | 0-2 yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1325)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1327)
 
 <details><summary>Show</summary>
 
@@ -311,6 +310,9 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | date only | [Associate Cybersecurity Analyst - Roy Utah](https://ngc.eightfold.ai/careers/job/1340076123574) | Ngc | Roy, UT, US (onsite) | 60 | rules: entry-level title; 6+ yrs exp; needs: security clearance |
 | date only | [Junior Software QA Tester - Contingent](https://apply.workable.com/aretum/j/28FBA4E8D6/) | Aretum | McLean, Virginia, United States (remote) | 67 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | date only | [Solutions Engineer, APO - Federal](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034702EXTERNALENGLOBAL) | Cisco | Herndon, Virginia, United States of Ame… | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
+| date only | [Application Developer (Reverse Engineer)*](https://jobs.jobvite.com/visionist/job/o4ggBfwV) | Visionist | Laurel, MD, United States | 38 | rules: 6+ yrs exp; needs: security clearance |
+| date only | [Applied AI Engineer](https://jobs.jobvite.com/visionist/job/o7ggBfwY) | Visionist | Columbia, MD, United States | 53 | rules: 4+ yrs exp; needs: security clearance |
+| date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o5ggBfwW) | Visionist | Columbia, MD, United States; Laurel, MD… | 38 | rules: 6+ yrs exp; needs: security clearance |
 | 10:57 AM | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://jobs.lever.co/jobgether/70946be4-8859-4c9b-aab2-25a15ecd00e4) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:48 AM | [DevOps/Data Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336720007?gh_jid=5336720007) | Capitaltg | Remote (remote) | 42 | rules: 6+ yrs exp; needs: Public Trust clearance |
 | 10:39 AM | [Cybersecurity Engineer](https://job-boards.greenhouse.io/kiniksapharmaceuticals/jobs/4568616009) | Kiniksapharmaceuticals | Lexington, MA | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -686,8 +688,5 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | date only | [Cloud Services Software Engineer](https://nvidia.eightfold.ai/careers/job/893398251501) | Nvidia | Santa Clara, CA, US; WA,US; CA,US; Redm… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Engineer, Runtime (JIT/VM)](https://apply.workable.com/anza-xyz/j/FDA69F7312/) | Anza Xyz | New York, New York, United States +1 mo… (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Quality Assurance Engineer I, Global Logistics Tech, Quality Assurance](https://www.amazon.jobs/en/jobs/10635771/quality-assurance-engineer-i-global-logistics-tech-quality-assurance) | Amazon.com Services LLC | Bellevue, Washington, USA | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
-| date only | [Platform Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2026348EXTERNALENGLOBAL) | Cisco | Boston, Massachusetts, United States of… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Application Support Analyst](https://citi.eightfold.ai/careers/job/859039331659) | Citi | Mississauga, ON, CA (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| date only | [Application Support Intermediate Analyst](https://citi.eightfold.ai/careers/job/859039331532) | Citi | Mississauga, ON, CA (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
