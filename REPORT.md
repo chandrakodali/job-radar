@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**114 jobs**, newest first. Updated Fri Dec 25, 1:59 PM CST from 17,110 company job boards and other sources.
+**114 jobs**, newest first. Updated Fri Dec 25, 2:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 34 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,265 matching jobs that job sites and feeds listed this week, 452 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (12)](#friday-dec-18-12)
 
@@ -162,7 +164,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 3:04 PM | [Cloud Financial Analyst (FinOps)](https://job-boards.greenhouse.io/acquia/jobs/8488139) | Acquia | Remote-United-States (remote) | 50 | 3+ yrs exp |
 | 2:58 PM | [Senior Software Engineer, Core Infrastructure - Nashville](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351325) | Oracle | Nashville, TN, United States | 48 | 4+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (289)
 
 <details><summary>Show</summary>
 
@@ -368,7 +370,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 8:01 PM | [Data Engineer - Java Fullstack & Cloud Database Engineering](https://careers.capgemini.com/job/New-York-Data-Engineer-Java-Fullstack-&-Cloud-Database-Engineering/1459447233/) | Capgemini | New York, United States | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 8:00 PM | [Industrial Methods & Production Support Engineer](https://careers.capgemini.com/job/Industrial-Methods-&-Production-Support-Engineer/1369281433/) | Capgemini | MA | 38 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | 7:59 PM | [Plant Reliability Engineer](https://job-boards.greenhouse.io/kairospower/jobs/6288901004) | Kairos Power | Albuquerque, NM | 65 | rules: 2+ yrs exp; E-Verify; adjacent title, little DevOps/cloud work… |
-| 7:48 PM | [Systems Administrator – Senior (Windows) - CCSA](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4744904) | NEMEAN SOLUTIONS LLC | Arlington, VA, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:17 PM | [Software Engineer, Infrastructure, Public Sector](https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a) | Serval | San Francisco (onsite) | 58 | rules: 4+ yrs exp; needs: TS/SCI clearance |
 | 3:55 PM | [Azure Cloud Security Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5515800008) | Lightfeatheriollc | Washington, DC | 53 | rules: 3+ yrs exp; needs: security clearance |
 | 3:54 PM | [Senior Azure Cloud Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5515797008) | Lightfeatheriollc | Washington, DC | 38 | rules: 5+ yrs exp; senior title; needs: security clearance |
@@ -405,7 +406,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 1:00 AM | [AI Platform Engineer](https://jobs.dayforcehcm.com/en-US/devry/candidateportal/jobs/15781) | Devry | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:35 PM | [Data Platform Engineer](https://jobs.lever.co/jobgether/6693a24b-f1f9-4136-bdbd-abd6b2c1d8ff) | Jobgether | US (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:08 PM | [DevSecOps / Site Reliability Engineer (AWS)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbbad159-1a5b-4cc6-9043-0682426bd7d2&ccId=19000101_000001&jobId=9201629695631_58&lang=en_US) | Fbbad159 1A5B 4Cc6 9043 06824… | US | 53 | rules: 3+ yrs exp; needs: security clearance |
-| 11:00 PM | [Network & Infrastructure Engineering (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17550) | Kgs | Washington, DC, US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust clearance |
 | 11:00 PM | [Senior DevSecOps / Site Reliability Engineer (AWS)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbbad159-1a5b-4cc6-9043-0682426bd7d2&ccId=19000101_000001&jobId=9201630993377_88&lang=en_US) | Fbbad159 1A5B 4Cc6 9043 06824… | US | 38 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 9:52 PM | [AWS Cloud Engineer](https://jobs.lever.co/jobgether/caa49779-0934-421c-ad43-fd7196d49800) | Jobgether | US (remote) | 35 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 6:24 PM | [Senior Spacecraft Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8238339003?gh_jid=8238339003) | Varda Space | El Segundo, California, United States | 53 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
