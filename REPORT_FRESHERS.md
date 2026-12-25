@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**233 jobs**, newest first. Updated Thu Dec 24, 10:55 PM CST from 17,110 company job boards.
+**231 jobs**, newest first. Updated Thu Dec 24, 11:30 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-261 repeat listings (same company and title in another place or on another source) are merged into one row.
+260 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (3)](#thursday-dec-17-3)
+Coverage check: of 630 matching jobs that job sites and feeds listed this week, 169 (26%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (52)](#friday-dec-18-52) · [Thu 17 (1)](#thursday-dec-17-1)
 
 ## Thursday, Dec 24 (12)
 
@@ -188,9 +190,9 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
-| 11:00 PM | [Community Hab Skill Developer - per diem; 3161-504-H](https://jobs.dayforcehcm.com/en-US/ccbq/CANDIDATEPORTAL/jobs/31731) | Ccbq | Queens, NY, US | 85 | 1+ yrs exp; entry level (from the text) |
 | 11:00 PM | [Entry Level IT Help Desk Technician](https://jobs.dayforcehcm.com/en-US/internu/CANDIDATEPORTAL/jobs/1481) | Internu | Bryn Mawr, PA, US | 85 | entry-level title; 1+ yrs exp |
 | 11:00 PM | [Security Specialist I](https://jobs.dayforcehcm.com/en-US/mymilacron/CANDIDATEPORTAL/jobs/3785) | Mymilacron | Batavia, OH, US | 75 | entry-level title |
+| 11:00 PM | [Community Hab Skill Developer - per diem; 3161-504-H](https://jobs.dayforcehcm.com/en-US/ccbq/CANDIDATEPORTAL/jobs/31731) | Ccbq | Queens, NY, US | 85 | 1+ yrs exp; entry level (from the text) |
 | 11:00 PM | [Information Security Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1389) | Gmppu | Concord, NC, US | 75 | entry-level title |
 | 11:00 PM | [Certified Coder - Marshall Ob-Gyn](https://jobs.dayforcehcm.com/en-US/marshallhealth/CANDIDATEPORTAL/jobs/12807) | Marshallhealth | Huntington, WV, US | 75 | 1+ yrs exp |
 | 2:00 PM (seen) | [Boulder CO United States Front End Associate Part Time Boulder CO](https://discovermgs.avature.net/WorkMyWay/JobDetail/Boulder-CO-United-States-Front-End-Associate-Part-Time-Boulder-CO/2425) | Discovermgs Avature Net |  | 60 | entry-level title |
@@ -273,15 +275,13 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 | 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
-## Thursday, Dec 17 (3)
+## Thursday, Dec 17 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:55 PM | [Computer Repair Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4743440) | Riverside Technologies Inc | N Sioux City, SD, United States | 75 | 1+ yrs exp |
-| 11:00 PM | [Associate Data Analyst](https://jobs.dayforcehcm.com/en-US/thg/allcareers/jobs/49676) | Thg | Worcester, MA, US | 85 | entry-level title; 0-2 yrs exp |
-| 11:00 PM | [Community Support Services Engagement Specialist](https://jobs.dayforcehcm.com/en-US/voagny/CANDIDATEPORTAL/jobs/23393) | Voagny | Hopelawn, NJ, US | 78 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1182)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1172)
 
 <details><summary>Show</summary>
 
