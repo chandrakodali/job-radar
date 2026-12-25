@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**108 jobs**, newest first. Updated Fri Dec 25, 4:29 PM CST from 17,110 company job boards and other sources.
+**109 jobs**, newest first. Updated Fri Dec 25, 4:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 23 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (6)](#friday-dec-18-6)
+Coverage check: of 1,300 matching jobs that job sites and feeds listed this week, 466 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 25 (1)
+Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (6)](#friday-dec-18-6)
+
+## Friday, Dec 25 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior DevOps/OpenShift Engineer– Remote position for a U.S Citizen w…](https://jobs.jobvite.com/calnet/job/oLhgBfwD) | CALNET Inc. | North Capital Region, Virginia, United … | 55 | senior title, years not stated |
 | 10:25 AM | [Infrastructure Engineer, Hardware](https://job-boards.greenhouse.io/riverai/jobs/4568832009) | Riverai | Palo Alto, CA; Austin, TX | 65 |  |
 
 ## Thursday, Dec 24 (6)
