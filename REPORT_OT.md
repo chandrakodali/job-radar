@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**6 jobs**, newest first. Updated Fri Dec 25, 3:27 AM CST from 17,110 company job boards and other sources.
+**6 jobs**, newest first. Updated Fri Dec 25, 5:04 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 713 matching jobs that job sites and feeds listed this week, 350 (49%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2)
 
@@ -27,7 +29,7 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [F
 | 11:45 AM | [IT Infrastructure Engineer](https://jobs.workable.com/view/pBrSAQmF1Vtb9xJhdb7jjg/hybrid-it-infrastructure-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (hybrid) | 55 | OT network work in the text |
 | 7:00 AM | [Operations Engineer - OT Advanced Operations](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105369) | FirstEnergy | Greensburg, PA, United States; Reading,… | 60 | no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (10)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (9)
 
 <details><summary>Show</summary>
 
@@ -40,7 +42,6 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [F
 | 1:51 PM | [Senior Cybersecurity Engineer, Operational Technology #5043](https://jobs.lever.co/grailbio/c3e8bd2a-fe9a-4054-8f8c-f541316ddfc1) | GRAIL | Durham, NC (hybrid) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Industrial Security Analyst](https://spacedynamicslaboratory.applytojob.com/apply/2PvlOsXsjP/Industrial-Security-Analyst) | Space Dynamics Laboratory | Colorado Springs, CO | 45 | rules: 7+ yrs exp; needs: security clearance |
 | date only | [IT Infrastructure Engineer](https://apply.workable.com/terabase-energy/j/5E8EEB1087/) | Terabase | Berkeley, California, United States | 30 | rules: 7+ yrs exp; OT network work in the text; asks for 7+ years of … |
-| 5:24 PM | [Field Controls Engineer](https://jobs.ashbyhq.com/xnrgy-climate-systems/af8939da-abf8-4d04-ade9-f3b5dd4b3ac9) | Xnrgy Climate Systems | Mesa (onsite) | 35 | rules: 7+ yrs exp; OT network work in the text; asks for 7+ years of … |
 | 9:35 PM | [Process Control Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbce9f8a-eda6-490c-a9d2-d5eb40c08080&ccId=19000101_000001&jobId=9202083408398_31&lang=en_US) | Bbce9F8A Eda6 490C A9D2 D5Eb4… |  | 13 | rules: 5+ yrs exp; location unclear; OT network work in the text; ask… |
 | date only | [Sr. Pharmacy Systems Engineer, Pharmacy Engineering Services](https://www.amazon.jobs/en/jobs/10628189/sr-pharmacy-systems-engineer-pharmacy-engineering-services) | PillPack, LLC | Seattle, Washington, USA | 18 | rules: 5+ yrs exp; senior title; OT network work in the text; asks fo… |
 
