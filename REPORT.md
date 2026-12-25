@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**128 jobs**, newest first. Updated Thu Dec 24, 7:30 PM CST from 17,110 company job boards and other sources.
+**128 jobs**, newest first. Updated Thu Dec 24, 7:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 37 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,004 matching jobs that job sites and feeds listed this week, 360 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (24)](#friday-dec-18-24) · [Thu 17 (2)](#thursday-dec-17-2)
 
@@ -176,7 +178,7 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 11:37 PM | [Senior Security Consultant - DevSecOps & Security Automation](https://jobs.lever.co/jobgether/b06f52ec-fa88-4c08-8736-e68074a053ae) | Jobgether | US (remote) | 45 | senior title, years not stated |
 | 11:00 PM | [DevOps Engineer](https://jobs.dayforcehcm.com/en-US/crisis24/CANDIDATEPORTAL/jobs/25974) | Crisis24 | Annapolis, MD, US | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (292)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (293)
 
 <details><summary>Show</summary>
 
@@ -187,6 +189,7 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 12:45 PM | [Network Administrator / Engineer (5931)](https://www.smxtech.com/careers/?gh_jid=8241735003) | Smxtech | Patuxent River, MD | 25 | rules: 7+ yrs exp; no future H-1B sponsorship; needs: Clearance requi… |
 | 12:44 PM | [Windows Systems Administrator (5925)](https://www.smxtech.com/careers/?gh_jid=8241547003) | Smxtech | Patuxent River, MD | 25 | rules: 7+ yrs exp; no future H-1B sponsorship; needs: Top Secret clea… |
 | 11:00 AM | [Senior Azure Enablement Engineer](https://jobs.lever.co/jobgether/10651847-2432-4ed9-8f37-0f5533b3deea) | Jobgether | Maryland (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
+| date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o5ggBfwW) | Visionist | Columbia, MD, United States; Laurel, MD… | 38 | rules: 6+ yrs exp; needs: security clearance |
 | 10:57 AM | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://jobs.lever.co/jobgether/70946be4-8859-4c9b-aab2-25a15ecd00e4) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:48 AM | [DevOps/Data Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336720007?gh_jid=5336720007) | Capitaltg | Remote (remote) | 42 | rules: 6+ yrs exp; needs: Public Trust clearance |
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
