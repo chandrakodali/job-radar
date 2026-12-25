@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**25 jobs**, newest first. Updated Fri Dec 25, 9:26 AM CST from 17,110 company job boards and other sources.
+**24 jobs**, newest first. Updated Fri Dec 25, 9:53 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (7)](#friday-dec-18-7)
+Coverage check: of 1,030 matching jobs that job sites and feeds listed this week, 542 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (6)](#friday-dec-18-6)
 
 ## Thursday, Dec 24 (2)
 
@@ -46,7 +48,7 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 80 | 2+ yrs exp |
 | 12:04 AM | [Senior .NET Engineer](https://jobs.lever.co/jobgether/b47ccff9-f394-447b-b968-00b366c1644e) | Jobgether | US (remote) | 57 | 3+ yrs exp; senior title |
 
-## Friday, Dec 18 (7)
+## Friday, Dec 18 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -56,9 +58,8 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 2:44 PM | [Senior .NET Engineer](https://jobs.ashbyhq.com/leantechniques/03f7276c-7814-40a5-bb0a-78b8b518c248) | Lean TECHniques | Remote (remote) | 52 | senior title, years not stated |
 | 11:45 AM | [IT Infrastructure Engineer](https://jobs.workable.com/view/pBrSAQmF1Vtb9xJhdb7jjg/hybrid-it-infrastructure-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (hybrid) | 55 | network work in the text |
 | date only | [EPMS Systems Engineer I](https://apply.workable.com/albireo-energy/j/F2A213A3E4/) | Albireo Energy | Edison, New Jersey, United States +1 mo… | 53 | entry-level title; network work in the text |
-| 9:34 AM (seen) | [Network Support Engineer](https://brainsworkgroup.catsone.com/careers/9549-General/jobs/16828322-Network-Support-Engineer/) | Brainsworkgroup |  | 60 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (54)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (53)
 
 <details><summary>Show</summary>
 
@@ -107,7 +108,6 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 2:02 PM (seen) | [Fort Worth TX United States Network Engineer Fort Worth TX](https://discovermgs.avature.net/WorkMyWay/JobDetail/Fort-Worth-TX-United-States-Network-Engineer-Fort-Worth-TX/3468) | Discovermgs Avature Net |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:23 PM | [Network Administrator - Ground System Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201276652950_16&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 53 | rules: 3+ yrs exp; needs: U.S. Citizenship is required |
 | 12:14 PM | [Systems Engineer III](https://job-boards.greenhouse.io/astronicscorporation/jobs/4560245009) | Astronics | Kent, Washington, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
-| date only | [Senior Network Administrator](https://foxconnggroup.applytojob.com/apply/Ymiv6NkdA6/Senior-Network-Administrator) | Foxconn Industrial Internet | Houston, TX | 50 | rules: 10+ yrs exp; senior title; E-Verify; asks for 10+ years of exp… |
 | date only | [IT Infrastructure Engineer](https://apply.workable.com/terabase-energy/j/5E8EEB1087/) | Terabase | Berkeley, California, United States | 30 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
 | date only | [Systems Engineer](https://careers.belden.com/job/Systems-Engineer/1459984700/) | Belden | US | 60 | rules: 2+ yrs exp; network work in the text; needs: security clearance |
 | date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 28 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
