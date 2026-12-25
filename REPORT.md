@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**117 jobs**, newest first. Updated Fri Dec 25, 12:29 PM CST from 17,110 company job boards and other sources.
+**116 jobs**, newest first. Updated Fri Dec 25, 12:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 35 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (15)](#friday-dec-18-15)
+Coverage check: of 1,246 matching jobs that job sites and feeds listed this week, 446 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (14)](#friday-dec-18-14)
 
 ## Friday, Dec 25 (1)
 
@@ -145,7 +147,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | date only | [Sr. Specialist Partner Prgm Platform Operations](https://jobs.adidas-group.com/job/Gurgaon-Sr_-Specialist-Partner-Prgm-Platform-Operations-HR/1467159433/) | Adidas |  | 43 | 4+ yrs exp; senior title; location unclear |
 | 2:00 AM | [IT Systems Engineer, Senior](https://careers.pge.com/job/Oakland-IT-Systems-Engineer%2C-Senior-CA-94612/1440217700/) | PG&E | Oakland, CA, United States | 45 | 3+ yrs exp; senior title |
 
-## Friday, Dec 18 (15)
+## Friday, Dec 18 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -163,7 +165,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 2:58 PM | [Senior Software Engineer, Core Infrastructure - Nashville](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351325) | Oracle | Nashville, TN, United States | 48 | 4+ yrs exp; senior title |
 | 1:56 PM | [Apple Ads - Platform Operations Business Specialist](https://jobs.apple.com/en-us/details/200698239/apple-ads-platform-operations-business-specialist) | Apple | United States of America | 58 |  |
 | 1:13 PM | [Senior ML Platform Engineer](https://jobs.ashbyhq.com/virtahealth/b12de2a7-74e2-4e45-afa7-7517f4b9a40d) | Virtahealth | Remote; San Francisco, CA; Seattle, WA;… (remote) | 45 | senior title, years not stated |
-| 12:36 PM | [Site Reliability Engineer (Palo Alto)](https://jobs.ashbyhq.com/volta/a9543e8b-7007-4e01-a054-669ff381d46a) | Volta | Palo Alto, CA (hybrid) | 63 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
 
