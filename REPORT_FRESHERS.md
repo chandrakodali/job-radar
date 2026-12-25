@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**228 jobs**, newest first. Updated Fri Dec 25, 5:00 AM CST from 17,065 company job boards.
+**228 jobs**, newest first. Updated Fri Dec 25, 5:23 AM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 254 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 656 matching jobs that job sites and feeds listed this week, 179 (27%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (48)](#friday-dec-18-48)
 
@@ -278,7 +276,7 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (12)](#thursday-dec-24-12) ·
 | 7:21 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84367) | BNY | Jersey City, NJ, United States | 85 | entry-level title; 0-2 yrs exp |
 | 7:20 AM | [Logistics Support Associate - Overnight, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832050) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1167)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1166)
 
 <details><summary>Show</summary>
 
