@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**114 jobs**, newest first. Updated Fri Dec 25, 2:29 PM CST from 17,110 company job boards and other sources.
+**114 jobs**, newest first. Updated Fri Dec 25, 2:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 34 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,265 matching jobs that job sites and feeds listed this week, 452 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (12)](#friday-dec-18-12)
 
@@ -162,7 +164,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 3:04 PM | [Cloud Financial Analyst (FinOps)](https://job-boards.greenhouse.io/acquia/jobs/8488139) | Acquia | Remote-United-States (remote) | 50 | 3+ yrs exp |
 | 2:58 PM | [Senior Software Engineer, Core Infrastructure - Nashville](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351325) | Oracle | Nashville, TN, United States | 48 | 4+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (289)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (288)
 
 <details><summary>Show</summary>
 
@@ -376,7 +378,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 3:26 PM | [Senior Security Engineer, Proactive Security - Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8502159) | DoorDash | United States - Remote (remote) | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 3:17 PM | [Copy of Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965099-copy-of-copy-of-network-engineer) | Jobs for Humanity | Miami, FL, United States (remote) | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 3:16 PM | [Copy of Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167965029-copy-of-network-engineer) | Jobs for Humanity | Los Angeles, CA, United States (remote) | 40 | rules: adjacent title, little DevOps/cloud work in the text |
-| 2:36 PM | [Azure Virtual Desktop (AVD) Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3766528) | 4754Fdfb Ff65 491C 812A B0Fe7… | USA (remote) | 42 | rules: 7+ yrs exp; needs: Security Clearance |
 | 2:33 PM | [Senior DevSecOps Engineer](https://jobs.ashbyhq.com/ellipsis-health/78e32d78-1d61-4d88-afee-9ac93d1bfbf6) | Ellipsis Health | San Francisco - Hybrid (hybrid) | 43 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:03 PM | [Senior Data Platform Engineer II (Snowflake)](https://jobs.lever.co/aledade/797e906f-de6b-4f7b-b9f1-c1a5b26f6397) | Aledade | Remote, United States (remote) | 30 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 1:57 PM | [ISSO -Sys Admin](https://jobs.lever.co/redhorsecorp/1f76c646-fb03-4a4a-bf47-2d5a007525bd) | Redhorse | Gainesville, VA (hybrid) | 43 | rules: 3+ yrs exp; needs: security clearance |
