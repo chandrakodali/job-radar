@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**208 jobs**, newest first. Updated Fri Dec 25, 11:25 AM CST from 17,110 company job boards.
+**205 jobs**, newest first. Updated Fri Dec 25, 12:01 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-242 repeat listings (same company and title in another place or on another source) are merged into one row.
+240 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (27)](#friday-dec-18-27)
+Coverage check: of 682 matching jobs that job sites and feeds listed this week, 189 (27%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (24)](#friday-dec-18-24)
 
 ## Friday, Dec 25 (5)
 
@@ -94,7 +96,7 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 3:18 PM | [Fleet Support Administrator (Denver Int Airport)](https://jobs.smartrecruiters.com/SIXT/744000168618889-fleet-support-administrator-denver-int-airport-) | Sixt | Denver, , United States | 75 | 1+ yrs exp |
 | 2:20 PM | [Security Associate](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28594) | Efuq Fa Us6 Oraclecloud Com | Myrtle Beach, SC, United States (onsite) | 80 | entry-level title; repost |
 | 1:50 PM | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | Shield | San Diego, CA, US; Arlington, VA, US | 75 | entry-level title |
-| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +3 more (onsite) | 80 | 1+ yrs exp |
+| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +2 more (onsite) | 80 | 1+ yrs exp |
 | 11:51 AM | [Security Analyst](https://jobs.lever.co/thinkahead/423034b4-f106-45f0-a823-27a10c70e646) | AHEAD | United States (remote) | 65 | 1+ yrs exp |
 | 11:46 AM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad422f1a-ff3a-488c-b2e7-550ae6053883) | True Talent Solutions Partners | San Francisco (onsite) | 75 | 0-2 yrs exp; staffing/consulting firm: verify it's real |
 | 11:07 AM | [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Clera | Remote (United States) (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
@@ -224,7 +226,7 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Friday, Dec 18 (27)
+## Friday, Dec 18 (24)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -252,16 +254,17 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 12:31 PM (seen) | [Entry Level Hardware Developer 2027 -New York](https://careers.ibm.com/careers/JobDetail?jobId=131201) | IBM | Multiple Cities (hybrid) | 65 | entry-level title |
 | 12:17 PM | [Jr. Infrastructure Engineer- Bilingual (Korean/ English)](https://jobs.smartrecruiters.com/WJCompany/744000167944764-jr-infrastructure-engineer-bilingual-korean-english-) | Woongjin | Auburn Hills, MI, United States | 75 | entry-level title |
 | 12:11 PM | [Technical Analyst Associate](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167945184-technical-analyst-associate-) | Northwestern Medicine | Chicago, IL, United States (hybrid) | 90 | entry-level title; 0-2 yrs exp |
-| 11:47 AM | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | Anthropic | San Francisco, CA | 75 | entry-level title |
-| 11:30 AM | [DevSecOps Engineer I](https://www.esri.com/careers/5316256007?gh_jid=5316256007) | Esri | Redlands, CA | 85 | entry-level title; 1+ yrs exp |
-| 11:28 AM | [Systems Test Engineer I](https://jobs.ashbyhq.com/aurora-operations-inc/c21e036b-8e48-4882-8951-92c19122d39f) | Aurora Innovation | Pittsburgh, PA (hybrid) | 90 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1122)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1102)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:59 AM | [Building Automation Programmer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4c4e624-93d5-4bc6-9e10-e9faac3ecaf1) | True Talent Solutions Partners | Westmont (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
+| 11:52 AM | [Founding Backend Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/484d9991-dafc-4325-ba67-24da5624ec20) | True Talent Solutions Partners | San Francisco (onsite) | 45 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
+| 11:21 AM | [Data Scientist](https://jobs.ashbyhq.com/Clera/9a033205-5355-4454-9efc-4ab474d024d9) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:15 AM | [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/b664fc79-f503-4ab0-88aa-3a6368f7ecb2) | Clera | United States (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 11:02 AM | [Mid-Level AI Engineer](https://jobs.ashbyhq.com/Clera/62c0acf7-266d-484e-9725-39eae0623089) | Clera | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:16 AM | [People Systems Administrator](https://careers.nebius.com/?gh_jid=5073258101) | Nebius | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:32 AM | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624216-data-support-specialist) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
@@ -658,9 +661,5 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | date only | [Java Developer - Officer](https://citi.eightfold.ai/careers/job/859039769913) | Citi | Jersey City, NJ, US (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Engineer](https://careers.capgemini.com/job/Atlanta-Software-Engineer-GA-30301/1468715333/) | Capgemini | Atlanta, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2020606EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| date only | [AI Ops Engineer](https://idplans1.bamboohr.com/careers/328) | Idplans1 | Tampa, Florida | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Training and Technical Assistance Specialist (Victim Services)](https://jobs.jobvite.com/arc-aspicio/job/o7MfBfwt) | Arc Aspicio | Washington, District Of Columbia, Unite… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| date only | [US Air Force Solutions Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034313EXTERNALENGLOBAL) | Cisco | Herndon, Virginia, United States of Ame… | 45 | rules: 7+ yrs exp; needs: security clearance |
-| date only | [HITL System Design Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125773EXTERNALENGLOBAL) | Quest Global | Erie, Pennsylvania, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
