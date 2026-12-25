@@ -13,71 +13,69 @@ Dec 22
 # discuss
 # beginners
 # career
-153 reactions
-138 comments
+156 reactions
+151 comments
 2 min read
-I'm Exhausted.
-The heavy mental toll of the modern tech landscape
-Ender Ahmet Yurt
-Dec 24
-# mentalhealth
-# ai
-15 reactions
-18 comments
-Fast Food Exists. We Still Learn to Cook. So Why Does AI Make Us Afraid to Learn Anything?
-TAGBA G-Josaphat E.
-# learning
-1 reaction
-1 comment
-3 min read
-The Course Correction Playbook: Rescuing Stalled AI Initiatives Before the Board Pulls the Plug
-Debashish Ghosal
+You Reviewed 800 Lines in 4 Minutes. The Diff Is the Wrong Unit 👀
+AheadKit
 Dec 25
-# productivity
-Add Comment
-8 min read
-AI in Action: One Product Engineer in India, Running a Whole Desk With One AI Agent
-Pranav Vishwakarma
-# webdev
-How to find a team for a hackathon when you're on your own
-Harshith Sastry
-# hackathon
-Onboarding is the only project every company runs once and never reviews
-Osama Qotb
-How to find open source projects that are officially looking for a new maintainer
-ARUNNS1
-# opensource
-# jenkins
-Grokking the Behavioral Interview Review
-Coding Bootcamp Guides
-# interview
-# softskills
-6 min read
-How we built candidate search without a matching algorithm
-Mwala Mulenga
-# hiring
-# postgres
-# rails
-An LLM shouldn't grade your code just by reading it
-32bitengineer
-# python
-No Job Experience Yet? Write Your Projects Like Real Work on Your CV
-Easy CV BD
-I built a 3cm coach that hints before it answers: mock interview practice, hint first
-bao ai
-# codinginterview
-# dsa
 # programming
-1 min read
-Log the Human: A Small Design Pattern for AI Products
-Tarik Sansal
-# productdesign
-# machinelearning
-The Client-Safe Invoice Summary vs the Internal Ledger: One Record, Two Audiences
-박선영
-# freelancing
+# productivity
+1 reaction
+Add Comment
+9 min read
+Keep Your Identity Small: Hacker Spirit in the Post-AI Era
+Perrin Yong
+# ai
+15 min read
+How to Answer "Tell Me About a Time You Resolved a Conflict on Your Team" in an EM Interview
+RainbowRoadPrep
+# engineeringmanager
+# interview
+# leadership
+4 min read
+The outage I'm grateful for
+Kashif Manzer
+# devops
+3 min read
+Germany Tech Hiring Report: 9,167 Open Roles, €86.7k Median Salary and a Market That Is Becoming More Selective
+Farida Osman
+# hiring
+# salary
+6 min read
+I checked 299 active YC startups (1–50 people) — 1,155+ in my open dataset still have no careers page
+Saixb
 # startup
-7 min read
+# opensource
+Storymapping Products People Love - A case study
+Salem Evbogbai
+# productmanagement
+Querying 1,067 Live Remote LLM Coding-Eval & Agent-Benchmarking Contracts via JSON, RSS, or Zero-Auth MCP (Q1 2027)
+AITraining.jobs
+# machinelearning
+Stop spending an hour tailoring every resume
+Sarah Mitchell
+# jobs
+# resume
+A CV that sounds generated gets skipped in 7.4 seconds
+UfooAI
+What Production Bug Humbled You After You Thought You Were Senior?
+Devrim Ozcay | ProdRescue
+I passed a free Microsoft Applied Skills lab at exactly 70% — the timer is the real test
+Medavarapu Saathvik
+# microsoft
+# githubcopilot
+1 min read
+Trust Without Showing Your ID Card: A Bug Hunter Reads Society Protocol
+Wita Rostiyani
+# web3
+# security
+# blockchain
+5 min read
+STAR Answers for "Tell Me About a Failure" Questions: 10 Fictional Examples + a 60-Second Spoken Practice Drill
+CareerSoulmate
+# jobsearch
+18 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled

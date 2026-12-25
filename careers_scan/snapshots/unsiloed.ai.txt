@@ -9,7 +9,5 @@ without calling API endpoints directly.
 [ CAREERS ]
 Open positions
 Unsiloed AI is the unstructured data interface for LLMs and AI agents.
-Open Positions [ 3 ]
-01 Founding Software Engineer - Backend and Infrastructure San Francisco In-office Apply now
-02 Founding ML Researcher San Francisco In-office Apply now
-03 Founding GTM Lead San Francisco In-office Apply now
+No open positions right now
+We’re always interested in exceptional people. Drop us a note at careers@unsiloed.ai .

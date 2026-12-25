@@ -1,6 +1,6 @@
 Careers at Vesence
 We are long humans.
-See open roles 11 roles in San Francisco and Stockholm
+See open roles 7 roles in San Francisco, Stockholm and London
 I . Why we build
 We live in an age of infinite leverage.
 We believe humans will direct hundreds of agents each.
@@ -36,47 +36,35 @@ The best work comes from people who move between disciplines. A love of art, lit
 We are former AI engineers , musicians and athletes , lawyers and management consultants , building the future of work.
 VI . Open roles
 Come build it with us.
-11 roles across go-to-market, engineering and operations, in Stockholm and San Francisco. We're early, and everyone who joins now shapes what Vesence becomes.
+7 roles across go-to-market and engineering , in San Francisco, Stockholm and London . We're early, and everyone who joins now shapes what Vesence becomes.
 San Francisco
-United States · 4 roles
+United States · 2 roles
 Founding GTM
 Open the US market. Bring Vesence to investors, law firms and enterprises, from the first conversation to a firm-wide rollout.
 Go-to-market
 Apply for Founding GTM in San Francisco
-Founding BDR
-Start the conversations that open new US accounts, and write the playbook for finding the firms that need Vesence most.
-Apply for Founding BDR in San Francisco
-Growth Engineer
-Build how people find, try and adopt Vesence: the website, sign-up and onboarding, and the experiments that show what works.
-Apply for Growth Engineer in San Francisco
 Intern
 Work beside the founding team as we open the US market: research the firms we sell to, help run outreach and events, and see a startup from the inside.
 Apply for Intern in San Francisco
 Stockholm
-Sweden · 7 roles
+Sweden · 3 roles
 GTM
 Lead go-to-market across the Nordics and Europe: build the team, own the pipeline and the playbook, and turn first customers into firm-wide rollouts.
 Apply for GTM in Stockholm
 BDR
 Find the firms across the Nordics and Europe that need Vesence most, and open the conversations that turn them into customers.
 Apply for BDR in Stockholm
-Founding GTM Finance
-Lead our work with banks and investment firms, from the first meeting to rollout, and shape how Vesence serves finance teams.
-Apply for Founding GTM Finance in Stockholm
-Customer Success
-Turn first users into firm-wide adoption. Onboard new teams, shape rollouts around their work, and bring what you learn back to the product.
-Apply for Customer Success in Stockholm
 Member of Technical Staff
 Build Vesence end to end: the agents, the desktop they work in, and the review that makes their work easy to judge.
 Engineering
 Apply for Member of Technical Staff in Stockholm
-Head of Marketing
-Own how Vesence shows up in the world, from brand and launches to films, content and events.
-Apply for Head of Marketing in Stockholm
-Founder’s Associate
-Work directly with the founders on whatever matters most that week, from hiring and fundraising to deals and launches.
-Operations
-Apply for Founder’s Associate in Stockholm
+London
+United Kingdom · 2 roles
+Open the UK market. Bring Vesence to London’s law firms and enterprises, from the first conversation to a firm-wide rollout.
+Apply for Founding GTM in London
+Founding GTM Finance
+Lead our work with banks and investment firms, from the first meeting to rollout, and shape how Vesence serves finance teams.
+Apply for Founding GTM Finance in London
 VII . How to apply
 No forms. Just write to us.
 Choose a role
