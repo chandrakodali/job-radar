@@ -1,10 +1,12 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**6 jobs**, newest first. Updated Fri Dec 25, 5:26 AM CST from 17,110 company job boards and other sources.
+**5 jobs**, newest first. Updated Fri Dec 25, 7:04 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (2)](#friday-dec-18-2)
+Coverage check: of 721 matching jobs that job sites and feeds listed this week, 352 (48%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [Fri 18 (1)](#friday-dec-18-1)
 
 ## Tuesday, Dec 22 (3)
 
@@ -20,12 +22,11 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1) · [F
 |---|---|---|---|---:|---|
 | 9:45 AM | [Controls Engineer](https://kraftheinz.eightfold.ai/careers/job/1970324837664937) | Kraftheinz | Mason City, IA, US (onsite) | 65 | 1+ yrs exp; OT network work in the text |
 
-## Friday, Dec 18 (2)
+## Friday, Dec 18 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:45 AM | [IT Infrastructure Engineer](https://jobs.workable.com/view/pBrSAQmF1Vtb9xJhdb7jjg/hybrid-it-infrastructure-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (hybrid) | 55 | OT network work in the text |
-| 7:00 AM | [Operations Engineer - OT Advanced Operations](https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers/job/105369) | FirstEnergy | Greensburg, PA, United States; Reading,… | 60 | no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (9)
 
