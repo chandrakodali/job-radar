@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**122 jobs**, newest first. Updated Fri Dec 25, 10:00 AM CST from 17,110 company job boards and other sources.
+**122 jobs**, newest first. Updated Fri Dec 25, 10:07 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 36 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,211 matching jobs that job sites and feeds listed this week, 432 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (20)](#friday-dec-18-20)
 
@@ -165,7 +167,7 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26)
 | date only | [Machine Learning Infrastructure Engineer](https://apply.workable.com/raydar/j/5533B2020E/) | Raydar | San Francisco, California, United States | 58 |  |
 | date only | [Software Development Engineer, Global Connectivity Infrastructure Dev…](https://www.amazon.jobs/en/jobs/10633494/software-development-engineer-global-connectivity-infrastructure-development-devlabs) | Amazon Data Services, Inc. | Denver, Colorado, USA | 48 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (292)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
 
 <details><summary>Show</summary>
 
@@ -406,7 +408,6 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 5:07 AM | [Senior DevOps Engineer, Infrastructure](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529006-senior-devops-engineer-infrastructure) | Cityofnewyork | Brooklyn, NY, United States | 43 | rules: 6+ yrs exp; senior title; E-Verify; asks for 6+ years of exper… |
 | 1:08 AM | [Senior FinOps Analyst](https://jobs.lever.co/jobgether/50752ee7-44e9-4c5d-8c0a-25ba4378593c) | Jobgether | US (remote) | 20 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 1:00 AM | [AI Platform Engineer](https://jobs.dayforcehcm.com/en-US/devry/candidateportal/jobs/15781) | Devry | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:00 AM | [Senior Cloud Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/32998) | Asrcfh | Washington, DC, US | 45 | rules: 5+ yrs exp; senior title; needs: Secret Clearance |
 | 11:35 PM | [Data Platform Engineer](https://jobs.lever.co/jobgether/6693a24b-f1f9-4136-bdbd-abd6b2c1d8ff) | Jobgether | US (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:08 PM | [DevSecOps / Site Reliability Engineer (AWS)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbbad159-1a5b-4cc6-9043-0682426bd7d2&ccId=19000101_000001&jobId=9201629695631_58&lang=en_US) | Fbbad159 1A5B 4Cc6 9043 06824… | US | 53 | rules: 3+ yrs exp; needs: security clearance |
 | 11:00 PM | [Network & Infrastructure Engineering (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17550) | Kgs | Washington, DC, US (remote) | 42 | rules: 10+ yrs exp; needs: Public Trust clearance |
