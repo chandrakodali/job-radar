@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**195 jobs**, newest first. Updated Fri Dec 25, 3:39 PM CST from 17,065 company job boards.
+**194 jobs**, newest first. Updated Fri Dec 25, 4:02 PM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 238 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 695 matching jobs that job sites and feeds listed this week, 194 (27%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (14)](#friday-dec-18-14)
+Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (13)](#friday-dec-18-13)
 
 ## Friday, Dec 25 (5)
 
@@ -226,7 +224,7 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Friday, Dec 18 (14)
+## Friday, Dec 18 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -243,7 +241,6 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 5:21 PM | [Software Engineer, Data Platform](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | Benchling | San Francisco, CA (hybrid) | 80 | 1+ yrs exp |
 | 4:44 PM | [Inventory and Data Entry Associate](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/32336) | Ejvp Fa Us2 Oraclecloud Com | Catoosa, OK, United States (onsite) | 80 | entry-level title |
 | 4:23 PM | [Associate Analyst – Enterprise Intelligence](https://jobs.smartrecruiters.com/INXInternationalInkCo/744000167972490-associate-analyst-enterprise-intelligence-) | INXInternationalInkCo | Schaumburg, IL, United States | 85 | entry-level title; 1+ yrs exp |
-| 3:44 PM | [Embedded Security Operations Center Operator](https://jobs.smartrecruiters.com/SibyllineLtd/744000167967314-embedded-security-operations-center-operator) | SibyllineLtd | Santa Monica, CA, United States | 75 | 1+ yrs exp; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1022)
 
