@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**121 jobs**, newest first. Updated Fri Dec 25, 11:30 AM CST from 17,110 company job boards and other sources.
+**119 jobs**, newest first. Updated Fri Dec 25, 11:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 35 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (18)](#friday-dec-18-18)
+Coverage check: of 1,223 matching jobs that job sites and feeds listed this week, 435 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (17)](#friday-dec-18-17)
 
 ## Friday, Dec 25 (1)
 
@@ -85,7 +87,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 50 | 3+ yrs exp |
 
-## Monday, Dec 21 (29)
+## Monday, Dec 21 (28)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -101,7 +103,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 12:22 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/monumentsoftwareinc/jobs/5333431007) | Monumentsoftwareinc | Remote (remote) | 52 | 4+ yrs exp; location unclear |
 | 12:13 PM | [Senior MLOps Engineer](https://johndeere.eightfold.ai/careers/job/137483078068) | John Deere | Santa Clara, CA, US (onsite) | 65 | 3+ yrs exp; senior title |
 | 12:11 PM | [Software Engineer II - AI Infrastructure](https://microsoft.eightfold.ai/careers/job/1970393557076034) | Microsoft | Redmond, WA, US (onsite) | 75 | 2+ yrs exp |
-| 11:40 AM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/b3e111e5-f7a7-4a69-bc42-2c8121edf3b7) | True Talent Solutions Partners | San Francisco (onsite) | 75 | 2+ yrs exp; staffing/consulting firm: verify it's real |
 | 11:01 AM | [AI Infrastructure Engineer](https://jobs.ashbyhq.com/playerzero/388aec5c-6b3b-43d9-9bf0-0eb98d78f3da) | Playerzero | San Francisco (hybrid) | 65 | 3+ yrs exp |
 | date only | [Level 3 Cloud Support Specialist Apprenticeship](https://lmpgroup.bamboohr.com/careers/5219) | Lmpgroup | Dereham, Norfolk | 60 | entry-level title; senior title, years not stated; location unclear |
 | date only | [ALCS - Systems Administrator](https://impactcs.bamboohr.com/careers/182) | Impactcs | Madison, Wisconsin | 45 | 4+ yrs exp |
@@ -146,7 +147,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | date only | [Sr. Specialist Partner Prgm Platform Operations](https://jobs.adidas-group.com/job/Gurgaon-Sr_-Specialist-Partner-Prgm-Platform-Operations-HR/1467159433/) | Adidas |  | 43 | 4+ yrs exp; senior title; location unclear |
 | 2:00 AM | [IT Systems Engineer, Senior](https://careers.pge.com/job/Oakland-IT-Systems-Engineer%2C-Senior-CA-94612/1440217700/) | PG&E | Oakland, CA, United States | 45 | 3+ yrs exp; senior title |
 
-## Friday, Dec 18 (18)
+## Friday, Dec 18 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -167,7 +168,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 12:36 PM | [Site Reliability Engineer (Palo Alto)](https://jobs.ashbyhq.com/volta/a9543e8b-7007-4e01-a054-669ff381d46a) | Volta | Palo Alto, CA (hybrid) | 63 |  |
 | 12:17 PM | [Jr. Infrastructure Engineer- Bilingual (Korean/ English)](https://jobs.smartrecruiters.com/WJCompany/744000167944764-jr-infrastructure-engineer-bilingual-korean-english-) | Woongjin | Auburn Hills, MI, United States | 68 | entry-level title |
 | 11:44 AM | [Senior Infrastructure Intelligence Analyst, Infrastructure Services](https://jobs.apple.com/en-us/details/200701006/senior-infrastructure-intelligence-analyst-infrastructure-services) | Apple | United States of America | 48 | senior title, years not stated |
-| 11:30 AM | [DevSecOps Engineer I](https://www.esri.com/careers/5316256007?gh_jid=5316256007) | Esri | Redlands, CA | 78 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (291)
 
