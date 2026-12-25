@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**34 jobs**, newest first. Updated Fri Dec 25, 11:26 AM CST from 17,110 company job boards and other sources.
+**34 jobs**, newest first. Updated Fri Dec 25, 12:02 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-78 repeat listings (same company and title in another place or on another source) are merged into one row.
+77 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,147 matching jobs that job sites and feeds listed this week, 781 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (5)](#friday-dec-18-5)
 
@@ -37,7 +39,7 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | date only | [Java Developer - Officer](https://citi.eightfold.ai/careers/job/859039769913) | Citi | Jersey City, NJ, US (hybrid) | 65 | 3+ yrs exp |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033185EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | 3+ yrs exp; requires Java |
 | date only | [Arquiteto de Software - JAVA E/OU PHP](https://spassu.zohorecruit.com/jobs/Careers/678402000032972335/Arquiteto-de-Software-JAVA-E-OU-PHP) | Spassu |  (remote) | 50 | location unclear |
-| 9:42 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818865) | JP Morgan Chase | New York, NY, United States +1 more | 60 | 3+ yrs exp; senior title |
+| 9:42 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818865) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
 | 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
 | 8:06 AM | [Fullstack Software Engineer](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9) | Lilt Corporate | Indianapolis, IN (hybrid) | 65 | 2+ yrs exp; requires Java |
 
@@ -67,12 +69,13 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | 2:58 PM | [Senior Software Engineer, Core Infrastructure - Nashville](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351325) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 1:38 PM | [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017575) | American Express | Phoenix, AZ, United States (hybrid) | 45 | 4+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (64)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:39 AM | [Senior Software Engineer, Autonomous Systems](https://jobs.ashbyhq.com/true-talent-solutions-partners/3b3ec2cb-bba0-42fc-b314-2273151acf77) | True Talent Solutions Partners | Palo Alto; New York; Denver; Seattle (onsite) | 30 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | date only | [Senior Java Microservices Engineer - (Payments)](https://citi.eightfold.ai/careers/job/859039346894) | Citi | Jersey City, NJ, US; Tampa, FL, US (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o5ggBfwW) | Visionist | Columbia, MD, United States; Laurel, MD… | 23 | rules: 6+ yrs exp; requires Java; needs: security clearance |
 | 9:20 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Coupa | USA Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
