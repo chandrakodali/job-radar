@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Thu Dec 24, 7:25 PM CST from 17,110 company job boards and other sources.
+**44 jobs**, newest first. Updated Thu Dec 24, 8:01 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 92 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,949 matching jobs that job sites and feeds listed this week, 725 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16)
 
@@ -77,13 +79,14 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) �
 | 3:00 AM | [Software Engineer](https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47424) | Ssc | Midvale, UT, US | 53 | 2+ yrs exp; requires Java |
 | 2:00 AM | [Senior Software Engineer - Java/ SQL](https://jobs.grainger.com/job/CHICAGO-Senior-Software-Engineer-Java-SQL-IL-60654-4203/1416875700/) | W.W. Grainger | CHICAGO, IL, United States | 55 | 3+ yrs exp; senior title; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (64)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Java Microservices Engineer - (Payments)](https://citi.eightfold.ai/careers/job/859039346894) | Citi | Jersey City, NJ, US; Tampa, FL, US (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o5ggBfwW) | Visionist | Columbia, MD, United States; Laurel, MD… | 23 | rules: 6+ yrs exp; requires Java; needs: security clearance |
 | 9:20 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Coupa | USA Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:41 AM | [EMS Application Developer (Gridgeo & RTOC)](https://jobs.lever.co/jobgether/f4894e1f-f07a-48ff-9406-af706ac7858c) | Jobgether | US (remote) | 27 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
 | 6:35 PM | [Sr. Full Stack Developer](https://jobs.smartrecruiters.com/WJCompany/744000168821157-sr-full-stack-developer) | Woongjin | Plano, TX, United States | 30 | rules: 9+ yrs exp; senior title; requires Java; asks for 9+ years of … |
