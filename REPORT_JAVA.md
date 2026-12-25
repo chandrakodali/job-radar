@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**29 jobs**, newest first. Updated Fri Dec 25, 4:03 PM CST from 17,065 company job boards and other sources.
+**29 jobs**, newest first. Updated Fri Dec 25, 4:26 PM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,183 matching jobs that job sites and feeds listed this week, 791 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
 
