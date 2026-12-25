@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**230 jobs**, newest first. Updated Fri Dec 25, 12:30 AM CST from 17,065 company job boards.
+**229 jobs**, newest first. Updated Fri Dec 25, 12:53 AM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-258 repeat listings (same company and title in another place or on another source) are merged into one row.
+257 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 643 matching jobs that job sites and feeds listed this week, 174 (27%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (52)](#friday-dec-18-52)
+Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (51)](#friday-dec-18-51)
 
 ## Thursday, Dec 24 (12)
 
@@ -119,7 +117,7 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 5:05 AM | [Desktop Support Technician](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017579946-desktop-support-technician) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 5:01 AM (seen) | [Register Your Interest - Accenture's Undergraduate & Graduate Program…](https://accenture.pinpointhq.com/en/postings/054f2860-7401-49f9-8794-6b379f43868c) | Accenture | Multiple cities (onsite) | 60 | entry-level title; location unclear |
 | 5:00 AM | [Overnight Support Specialist - Kensington Campus (Sunday - Thursday, …](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16507) | Pplco | Lancaster, CA, US; Lancaster, CA, US; L… | 85 | entry-level title; 1+ yrs exp |
-| 4:59 AM | [Data Center Technician (shift)](https://microsoft.eightfold.ai/careers/job/1970393557146555) | Microsoft | Middenmeer, NH, NL +1 more (onsite) | 80 | entry level (from the text) |
+| 4:59 AM | [Data Center Technician (shift)](https://microsoft.eightfold.ai/careers/job/1970393557146555) | Microsoft | Middenmeer, NH, NL (onsite) | 80 | entry level (from the text) |
 | 4:37 AM | [Product Support Technician](https://job-boards.greenhouse.io/catapultsports/jobs/8485755) | Catapult | Wilmington, MA | 75 | 1+ yrs exp |
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
@@ -218,7 +216,7 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Friday, Dec 18 (52)
+## Friday, Dec 18 (51)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -273,7 +271,6 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 1:28 AM | [Accelerator Software Engineer, Diagnostics and Debug](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b) | Etched | San Jose (onsite) | 85 | 1+ yrs exp; E-Verify |
 | 1:06 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24731) | Egua Fa Us2 Oraclecloud Com | El Paso, TX, United States (onsite) | 80 | entry-level title; repost |
 | 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
-| 12:50 AM | [Field Application Specialist Process Instrumentation](https://jobs.smartrecruiters.com/AntonPaar1/744000167811500-field-application-specialist-process-instrumentation) | Anton Paar | Chicago, IL, United States (remote) | 82 | 1+ yrs exp; entry level (from the text); repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1168)
 
