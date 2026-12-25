@@ -9,7 +9,7 @@ GBP .00
 £1 = ₹118.93
 They receive
 INR 1,18,930 .00
-Remitly gives ₹ 400.00 less
+Remitly gives ₹ 320.00 less
 Zero fee transfers*
 2 million+ users have trusted us
 with their finances
@@ -64,12 +64,12 @@ in minutes.
 recipient gets on £1,000
 ₹ 1,18,930.00
 Remitly
-₹ 1,18,530.00
+₹ 1,18,610.00
 Wise
-₹ 1,18,226.79
+₹ 1,18,276.53
 Skrill
-₹ 1,18,170.00
-Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 24 Dec 2026, 7:41 PM UK time.
+₹ 1,18,140.00
+Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 25 Dec 2026, 8:07 AM UK time.
 Save · NRI Banking
 An Indian bank account
 that lives where you do

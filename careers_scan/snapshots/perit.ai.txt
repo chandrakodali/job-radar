@@ -1,9 +1,9 @@
 Open roles
 21 roles open right now.
-Every listing shows the pay the posting carries, before you click. 925 people have applied across these postings so far.
+Each listing shows the pay from its posting. 925 people have applied so far.
 Word alignment
 German Freelance AI Data Annotator (Alignment)
-Align every spoken word in German audio to its exact place in the transcript. Work any hours, from anywhere.
+Align every word in German audio with the transcript. Work any hours.
 Pay
 $130
 Type
@@ -15,98 +15,98 @@ Posted
 Apply View role
 Transcription
 German Freelance AI Data Annotator (Transcription)
-Transcribe and check German audio against the guideline. Work any hours, from anywhere.
+Transcribe and check German audio. Work any hours.
 $60
 Switzerland · Austria (Remote)
 24 Sept 2026
 French Freelance AI Data Annotator (Alignment)
-Align every spoken word in French audio to its exact place in the transcript. Work any hours, from anywhere.
+Align every word in French audio with the transcript. Work any hours.
 Rate on application
 French Freelance AI Data Annotator (Transcription)
-Transcribe and check French audio against the guideline. Work any hours, from anywhere.
+Transcribe and check French audio. Work any hours.
 Italian Freelance AI Data Annotator (Alignment)
-Align every spoken word in Italian audio to its exact place in the transcript. Work any hours, from anywhere.
+Align every word in Italian audio with the transcript. Work any hours.
 $80
 Italian Freelance AI Data Annotator (Transcription)
-Transcribe and check Italian audio against the guideline. Work any hours, from anywhere.
+Transcribe and check Italian audio. Work any hours.
 $30
 Spanish Freelance AI Data Annotator (Alignment)
-Align every spoken word in Spanish audio to its exact place in the transcript. Work any hours, from anywhere.
+Align every word in Spanish audio with the transcript. Work any hours.
 $100
 Spanish Freelance AI Data Annotator (Transcription)
-Transcribe and check Spanish audio against the guideline. Work any hours, from anywhere.
+Transcribe and check Spanish audio. Work any hours.
 $50
 France (Remote)
 Portuguese Freelance AI Data Annotator (Alignment)
-Align every spoken word in Portuguese audio to its exact place in the transcript. Work any hours, from anywhere.
+Align every word in Portuguese audio with the transcript. Work any hours.
 Portuguese Freelance AI Data Annotator (Transcription)
-Transcribe and check Portuguese audio against the guideline. Work any hours, from anywhere.
+Transcribe and check Portuguese audio. Work any hours.
 AI Data Annotation (Fixed Term)
-Listen to audio, check the transcript against what was actually said, and apply the guideline consistently.
+Listen to audio and check the transcript against what was said.
 $260–365 per month
 Contract
 India (Remote)
 8 Sept 2026
 AI Data Annotation (FTC)
-The same transcription work on a full-time footing, for people who want the hours rather than the flexibility.
+The same transcription work, full-time, for people who want steady hours.
 Full-time
 7 Sept 2026
 AI Data Annotation (Remote)
 Transcription review, fully remote, open to candidates based around Bengaluru.
 Bengaluru, Karnataka, India (Remote)
 Freelance AI Data Annotation (Alignment)
-Put every spoken word where it belongs in the timeline. No fixed schedule, no weekly minimum.
+Put every spoken word where it belongs in the timeline. No fixed schedule.
 $17–31 per audio hour
 21 Sept 2026
 Applicants
 200
 AI Data Annotation (Fixed Term Contract)
-Fixed-term transcription work on the Bengaluru posting, fully remote.
+Fixed-term transcription work, posted for Bengaluru, fully remote.
 19 Sept 2026
 Voice rating
 Audio Conversation Rater (Fixed Contract)
-Rate what an AI voice agent said and how it sounded, and defend every score in your own words.
+Rate what an AI voice agent said and how it sounded, and say why.
 $260 per month
 142
 Freelance Audio Conversation Rater
-The same rating work, freelance — 30 to 50 hours a week, on your own schedule.
+The same rating work, freelance: 30 to 50 hours a week, on your own schedule.
 $210–315 per month
 183
 Hindi Freelance AI Data Annotator (Alignment)
-Align every spoken word in Hindi audio to its exact place in the transcript. Work any hours, from anywhere.
+Align every word in Hindi audio with the transcript. Work any hours.
 Hindi Freelance AI Data Annotator (Transcription)
-Transcribe and check Hindi audio against the guideline. Work any hours, from anywhere.
+Transcribe and check Hindi audio. Work any hours.
 22 Sept 2026
 Chinese Freelance AI Data Annotator (Alignment)
-Align every spoken word in Chinese audio to its exact place in the transcript. Work any hours, from anywhere.
+Align every word in Chinese audio with the transcript. Work any hours.
 Chinese Freelance AI Data Annotator (Transcription)
-Transcribe and check Chinese audio against the guideline, paid per hour of audio you deliver.
+Transcribe and check Chinese audio. Paid per audio hour.
 $45 per audio hour
 Singapore · Malaysia (Remote)
-Your language or sector is not listed? Tell us the credential — we open clusters as customers ask for them, and this bench is where we look first.
+Is your language or sector not listed? Send us your details. We check them first when a new project needs people.
 The rate is on the listing
-You see what the work pays before you start. No bidding, no reverse auction.
+You see the pay before you start. No bidding.
 Paid per approved unit
-Per call graded, per rubric authored, per hour of audio accepted. Approval turnaround is under 48 hours.
+Per call graded, rubric written or hour of audio accepted. Work is approved in under 48 hours.
 Your credential is verified once
-Licence or track record checked at intake, then attached to everything you author.
+We check your licence or track record when you join, then attach it to your work.
 Record to earn
-Get paid for your voice, and for the accents we are short on.
-Speech models fail on the accents and rooms they never heard. We pay for exactly those — a phone and a quiet-enough room is the whole equipment list, and no annotation experience is needed.
+Get paid for your voice and your accent.
+Speech models fail on accents and rooms they have never heard. We pay people to record them. No experience needed.
 Start recording
 What we need
-A quiet-enough room and a phone. No studio, no interface.
-Consent recorded on the file — you know exactly what it will be used for.
-Peak level under −1 dBFS with no clipping; the app checks before you submit.
-At least 20 minutes per session, prompts provided.
+A phone and a fairly quiet room. No studio needed.
+Your consent on the file. You know exactly what it is used for.
+Peak level under −1 dBFS, no clipping. The app checks for you.
+At least 20 minutes per session. We give you the prompts.
 What gets rejected
 Clipped or heavily compressed audio
 Background TV or a second conversation
-Read text submitted where spontaneous speech was asked for
+Reading aloud when we asked for natural speech
 Anyone recorded without their consent on the file
 Coverage
-Where the bench is, and where it is thin.
-Blue is where we already work. Outside it, we recruit to order — and the thinner the coverage in your language, the sooner a listing reaches you.
+Where we work, and where we need people.
+Blue marks where we already work. Roles open sooner in languages where we have fewer people.
 German de_DE
 French fr_FR
 Italian it_IT
@@ -116,4 +116,4 @@ Hindi hi_IN
 Chinese zh_CN
 Korean ko_KR
 Japanese ja_JP
-Join the bench
+Join the team

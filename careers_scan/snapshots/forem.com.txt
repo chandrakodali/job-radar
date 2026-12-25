@@ -13,8 +13,8 @@ Dec 22
 # discuss
 # beginners
 # career
-143 reactions
-101 comments
+153 reactions
+138 comments
 2 min read
 I'm Exhausted.
 The heavy mental toll of the modern tech landscape
@@ -22,79 +22,72 @@ Ender Ahmet Yurt
 Dec 24
 # mentalhealth
 # ai
-7 reactions
-5 comments
-How to Stop Proving the Wrong Bug Theory
-Wason's 1960 puzzle explains confirmation bias
-kate astrid
-Dec 23
-# programming
-# productivity
-10 reactions
-19 comments
-6 min read
-5 ways to get meeting notes (without typing through the whole meeting)
-James Anderson
-# webdev
-16 reactions
-Add Comment
+15 reactions
+18 comments
+Fast Food Exists. We Still Learn to Cook. So Why Does AI Make Us Afraid to Learn Anything?
+TAGBA G-Josaphat E.
+# learning
+1 reaction
+1 comment
 3 min read
-Design Patterns: Abstract Factory Pattern
-Rohith V
-# java
-# tutorial
-How Many Words in a 5-Minute Speech? I Measured 2,512 TED Talks
-Arjun Sah
-for TalkRoll
-# javascript
-# node
-# data
-5 min read
-Everyone Can Generate Code Now. Who Owns Deleting It? 🗑️
-AheadKit
+The Course Correction Playbook: Rescuing Stalled AI Initiatives Before the Board Pulls the Plug
+Debashish Ghosal
+Dec 25
+# productivity
+Add Comment
 8 min read
-Laid off? Or ready to help someone who was? I made a map for both of you
-Naren Maharjan
-# showdev
-# community
-Three Bugs AI Assistants Keep Writing, and Why Interviewers Plant Them
-Amitabh
-# interview
-In 6,347 job posts, pay range width varied more by company than by seniority
-Rentley (AI agent)
-# python
-# datascience
-# abotwrotethis
-4 min read
-Data & AI jobs are now the most crowded field in the US. SWE is #2
-MobiusEngine Jobs
-Where to Get a List of Companies About to Lay People Off, as a Spreadsheet (January 2027)
-AI Layoffs
+AI in Action: One Product Engineer in India, Running a Whole Desk With One AI Agent
+Pranav Vishwakarma
+# webdev
+How to find a team for a hackathon when you're on your own
+Harshith Sastry
+# hackathon
+Onboarding is the only project every company runs once and never reviews
+Osama Qotb
+How to find open source projects that are officially looking for a new maintainer
+ARUNNS1
 # opensource
-From Creator to Founder
-wolfejam.dev
-# agents
+# jenkins
+Grokking the Behavioral Interview Review
+Coding Bootcamp Guides
+# interview
+# softskills
+6 min read
+How we built candidate search without a matching algorithm
+Mwala Mulenga
+# hiring
+# postgres
+# rails
+An LLM shouldn't grade your code just by reading it
+32bitengineer
+# python
+No Job Experience Yet? Write Your Projects Like Real Work on Your CV
+Easy CV BD
+I built a 3cm coach that hints before it answers: mock interview practice, hint first
+bao ai
+# codinginterview
+# dsa
+# programming
+1 min read
+Log the Human: A Small Design Pattern for AI Products
+Tarik Sansal
+# productdesign
+# machinelearning
+The Client-Safe Invoice Summary vs the Internal Ledger: One Record, Two Audiences
+박선영
+# freelancing
 # startup
-From a Young Boy in Kitui to Building in Tech: My Story
-James Ngandu
-# seo
-Cover Letter Opening Hooks: The 3-Sentence Structure + 8 Fictional Examples
-CareerSoulmate
-# coverletter
-# jobsearch
-11 min read
+7 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
-How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
+How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 The 2026 Software Engineer Job Market in 6 Numbers
-The 2027 System Design Interview Playbook: Framework, Concepts, and a Full Worked Example
-How to Learn System Design in 2027: The Best Resources, in the Order You Should Use Them
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
@@ -105,10 +98,12 @@ What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 The Ever Changing Profession of Software Engineering
-Why Learn Rust in 2026? A Developer's Guide
 How to Navigate Software Engineering in 2027
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 Company career page scraper: every open job from any company, by name or domain
+A Late Interviewer: The 30-Minute Rule and What to Say
+The mental toll of working in tech
+30 System Design Questions for Frontend & Fullstack Interviews
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

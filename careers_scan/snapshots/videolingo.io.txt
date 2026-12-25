@@ -15,7 +15,7 @@ Replace dialogue while keeping music and effects, or let the original voice fade
 Match the pace of the scene
 VideoLingo measures each spoken line, uses pauses and shortens long translations to fit the scene.
 Knowledge Knows No Bounds 🌱
-19803 Stars
+19805 Stars
 People ❤️ VideoLingo
 Amazing bilingual subtitles quality, perfectly capturing technical details in my programming tutorials
 David Miller
