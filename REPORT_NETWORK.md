@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**27 jobs**, newest first. Updated Thu Dec 24, 8:02 PM CST from 17,065 company job boards and other sources.
+**27 jobs**, newest first. Updated Thu Dec 24, 8:25 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 998 matching jobs that job sites and feeds listed this week, 534 (53%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (9)](#friday-dec-18-9)
 
@@ -62,7 +60,7 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 7:37 AM | [Network Technician](https://jobs.smartrecruiters.com/Brightspeed/744000167886320-network-technician) | Brightspeed | Fayetteville, NC, United States | 60 | 3+ yrs exp |
 | 6:21 AM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167871259-network-engineer) | Jobs for Humanity | New York, NY, United States (remote) | 62 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (59)
 
 <details><summary>Show</summary>
 
@@ -112,7 +110,6 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 9:23 PM | [Network Administrator - Ground System Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201276652950_16&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 53 | rules: 3+ yrs exp; needs: U.S. Citizenship is required |
 | 2:05 PM | [IT System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5eed0337-2122-494b-a487-942b1091baab&ccId=19000101_000001&jobId=9206092068701_90&lang=en_US) | 5Eed0337 2122 494B A487 942B1… | Atlanta, GA | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | 12:14 PM | [Systems Engineer III](https://job-boards.greenhouse.io/astronicscorporation/jobs/4560245009) | Astronics | Kent, Washington, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: U.S… |
-| date only | [Network Security Engineer](https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6662) | UCSF | San Francisco, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Network Administrator](https://foxconnggroup.applytojob.com/apply/Ymiv6NkdA6/Senior-Network-Administrator) | Foxconn Industrial Internet | Houston, TX | 50 | rules: 10+ yrs exp; senior title; E-Verify; asks for 10+ years of exp… |
 | date only | [IT Infrastructure Engineer](https://apply.workable.com/terabase-energy/j/5E8EEB1087/) | Terabase | Berkeley, California, United States | 30 | rules: 7+ yrs exp; network work in the text; asks for 7+ years of exp… |
 | date only | [Systems Engineer](https://careers.belden.com/job/Systems-Engineer/1459984700/) | Belden | US | 60 | rules: 2+ yrs exp; network work in the text; needs: security clearance |
@@ -121,13 +118,8 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 11:00 PM | [Cloud Network Engineer](https://jobs.dayforcehcm.com/en-US/meduit/CANDIDATEPORTAL/jobs/164) | Meduit |  (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 11:00 PM | [Network & Infrastructure Engineering (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17550) | Kgs | Washington, DC, US (remote) | 27 | rules: 10+ yrs exp; network work in the text; needs: Public Trust cle… |
 | 5:16 PM | [Senior Network Security Engineer](https://jobs.lever.co/jobgether/f91db76c-2252-498d-ad0a-c6be8107c2ce) | Jobgether | US (remote) | 42 | rules: 11+ yrs exp; senior title; needs: Security Clearance |
-| 2:03 PM | [Senior Network Engineer SME](https://mtsi-va.eightfold.ai/careers/job/1133917556415) | Mtsi Va | Huntsville, AL, US (onsite) | 50 | rules: 12+ yrs exp; senior title; needs: Security Clearance |
-| date only | [Network Engineer III](https://apply.workable.com/prosync/j/3BFB7D1CDD/) | Prosync | Columbia, Maryland, United States | 38 | rules: 12+ yrs exp; senior title; needs: active Top Secret |
-| date only | [Clearable Network Infrastructure Engineer I, Amazon Dedicated Cloud (…](https://www.amazon.jobs/en/jobs/10632587/clearable-network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Broomfield, Colorado, USA | 63 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
-| date only | [Systems Administrator](https://alogent.bamboohr.com/careers/704) | Alogent | Peachtree Corners, Georgia | 18 | rules: 5+ yrs exp; no future H-1B sponsorship; network work in the te… |
 | date only | [Network Security Engineer](https://apply.workable.com/gritter-francona/j/4933A3B3B8/) | Gritter Francona | Washington, District of Columbia, Unite… | 58 | rules: needs: ability to obtain clearance |
 | date only | [System Engineer (Sr. Network Engineer/CCNP), DP-03-0081](https://jobs.jobvite.com/cyberbatinc/job/ojNeBfwF) | Cyber B.A.T. Inc | Maryland, Maryland, United States | 33 | rules: 5+ yrs exp; senior title; needs: TS/SCI clearance |
-| date only | [Network Dev Engineer III - AMZ10617085](https://www.amazon.jobs/en/jobs/10631409/network-dev-engineer-iii-amz10617085) | Amazon Data Services, Inc. | Arlington, Virginia, USA | 23 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 7:41 PM | [Systems & Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=188ec9b6-28bc-44db-959f-e5f9ded03eff&ccId=19000101_000001&jobId=9202125356917_96&lang=en_US) | 188Ec9B6 28Bc 44Db 959F E5F9D… | Douglassville, PA | 48 | rules: no future H-1B sponsorship; needs: ITAR |
 | 12:34 PM | [Assistant Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ee3716b-b93b-41d4-b702-c8728d7396d2&ccId=19000101_000001&jobId=9201260709835_49&lang=en_US) | 9Ee3716B B93B 41D4 B702 C8728… | Newark, DE | 33 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Cloud Network Engineer](https://apply.workable.com/futurex-1/j/7D4917B149/) | Futurex 1 | Bulverde, Texas, United States | 33 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
