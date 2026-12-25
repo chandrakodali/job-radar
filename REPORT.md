@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**124 jobs**, newest first. Updated Fri Dec 25, 5:59 AM CST from 17,110 company job boards and other sources.
+**124 jobs**, newest first. Updated Fri Dec 25, 6:07 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 36 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,141 matching jobs that job sites and feeds listed this week, 404 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (29)](#monday-dec-21-29) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (22)](#friday-dec-18-22)
 
@@ -167,12 +169,13 @@ Jump to: [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26)
 | 9:55 AM | [Security Engineer, Platform](https://jobs.ashbyhq.com/resend/cde17f7c-4c70-435f-be38-ef5abe94ff22) | Resend | Americas (remote) | 55 |  |
 | 9:08 AM | [Systems Administrator](https://jobs.smartrecruiters.com/JobsForHumanity/744000167903575-systems-administrator) | Jobs for Humanity | Miami, FL, United States (remote) | 40 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (293)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (294)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:16 AM | [People Systems Administrator](https://careers.nebius.com/?gh_jid=5073258101) | Nebius | United States (remote) | 57 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:30 PM | [Senior Azure Cloud/ Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205280891415_1&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… | McLean, VA; Huntsville, AL; Houston, TX | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
 | 12:46 PM | [System Administrator - MC2 (5933)](https://www.smxtech.com/careers/?gh_jid=8241795003) | Smxtech | Patuxent River, MD | 55 | rules: 1+ yrs exp; no future H-1B sponsorship; needs: Clearance Requi… |
 | 12:45 PM | [Network Administrator / Engineer (5931)](https://www.smxtech.com/careers/?gh_jid=8241735003) | Smxtech | Patuxent River, MD | 25 | rules: 7+ yrs exp; no future H-1B sponsorship; needs: Clearance requi… |
