@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**229 jobs**, newest first. Updated Fri Dec 25, 12:53 AM CST from 17,110 company job boards.
+**228 jobs**, newest first. Updated Fri Dec 25, 1:04 AM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 257 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (51)](#friday-dec-18-51)
+Coverage check: of 643 matching jobs that job sites and feeds listed this week, 174 (27%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (50)](#friday-dec-18-50)
 
 ## Thursday, Dec 24 (12)
 
@@ -216,7 +218,7 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Friday, Dec 18 (51)
+## Friday, Dec 18 (50)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -270,9 +272,8 @@ Jump to: [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-4
 | 7:20 AM | [Logistics Support Associate - Overnight, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832050) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 1:28 AM | [Accelerator Software Engineer, Diagnostics and Debug](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b) | Etched | San Jose (onsite) | 85 | 1+ yrs exp; E-Verify |
 | 1:06 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24731) | Egua Fa Us2 Oraclecloud Com | El Paso, TX, United States (onsite) | 80 | entry-level title; repost |
-| 1:00 AM | [Data Engineer](https://jobs.dayforcehcm.com/en-US/titans/CANDIDATEPORTAL/jobs/3839) | Titans | Nashville, TN, US | 68 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1168)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1167)
 
 <details><summary>Show</summary>
 
