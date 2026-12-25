@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**26 jobs**, newest first. Updated Fri Dec 25, 7:26 AM CST from 17,110 company job boards and other sources.
+**25 jobs**, newest first. Updated Fri Dec 25, 8:04 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 12 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (8)](#friday-dec-18-8)
+Coverage check: of 1,030 matching jobs that job sites and feeds listed this week, 542 (52%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8) · [Fri 18 (7)](#friday-dec-18-7)
 
 ## Thursday, Dec 24 (2)
 
@@ -46,7 +48,7 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 80 | 2+ yrs exp |
 | 12:04 AM | [Senior .NET Engineer](https://jobs.lever.co/jobgether/b47ccff9-f394-447b-b968-00b366c1644e) | Jobgether | US (remote) | 57 | 3+ yrs exp; senior title |
 
-## Friday, Dec 18 (8)
+## Friday, Dec 18 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -57,7 +59,6 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 11:45 AM | [IT Infrastructure Engineer](https://jobs.workable.com/view/pBrSAQmF1Vtb9xJhdb7jjg/hybrid-it-infrastructure-engineer-in-berkeley-at-terabase-energy) | Terabase Energy | Berkeley, California (hybrid) | 55 | network work in the text |
 | date only | [EPMS Systems Engineer I](https://apply.workable.com/albireo-energy/j/F2A213A3E4/) | Albireo Energy | Edison, New Jersey, United States +1 mo… | 53 | entry-level title; network work in the text |
 | 9:34 AM (seen) | [Network Support Engineer](https://brainsworkgroup.catsone.com/careers/9549-General/jobs/16828322-Network-Support-Engineer/) | Brainsworkgroup |  | 60 | 1+ yrs exp |
-| 7:37 AM | [Network Technician](https://jobs.smartrecruiters.com/Brightspeed/744000167886320-network-technician) | Brightspeed | Fayetteville, NC, United States | 60 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (56)
 
