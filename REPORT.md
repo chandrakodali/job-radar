@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**109 jobs**, newest first. Updated Fri Dec 25, 4:37 PM CST from 17,065 company job boards and other sources.
+**107 jobs**, newest first. Updated Fri Dec 25, 4:59 PM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-23 repeat listings (same company and title in another place or on another source) are merged into one row.
+22 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 1,300 matching jobs that job sites and feeds listed this week, 466 (35%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (6)](#friday-dec-18-6)
+Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (4)](#friday-dec-18-4)
 
 ## Friday, Dec 25 (2)
 
@@ -148,7 +146,7 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | date only | [Sr. Specialist Partner Prgm Platform Operations](https://jobs.adidas-group.com/job/Gurgaon-Sr_-Specialist-Partner-Prgm-Platform-Operations-HR/1467159433/) | Adidas |  | 43 | 4+ yrs exp; senior title; location unclear |
 | 2:00 AM | [IT Systems Engineer, Senior](https://careers.pge.com/job/Oakland-IT-Systems-Engineer%2C-Senior-CA-94612/1440217700/) | PG&E | Oakland, CA, United States | 45 | 3+ yrs exp; senior title |
 
-## Friday, Dec 18 (6)
+## Friday, Dec 18 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -156,8 +154,6 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 6:38 PM | [Mid-Level DevSecOps Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6b57ff97-b4e8-4dd6-86db-e2294344fdba&ccId=19000101_000001&jobId=9201233023193_2&lang=en_US) | 6B57Ff97 B4E8 4Dd6 86Db E2294… | Reston, VA | 68 | 2+ yrs exp |
 | 5:53 PM | [Software Engineer, Cloud Infrastructure — Platform Foundations](http://block.xyz/careers/jobs/5516018008?gh_jid=5516018008) | Block | New York, NY, United States of America … (remote) | 55 |  |
 | 5:40 PM | [Identity & DevOps Engineer](https://jobs.smartrecruiters.com/DNAnexus/744000167976469-identity-devops-engineer) | DNAnexus | Mountain View, CA, United States (remote) | 50 | 3+ yrs exp |
-| 4:52 PM | [Senior Software Engineer, Service Infrastructure — Compute & Observab…](http://block.xyz/careers/jobs/5515919008?gh_jid=5515919008) | Block | New York, NY, United States of America … (remote) | 45 | senior title, years not stated |
-| 4:38 PM | [Infrastructure Security Engineer](https://careers.upstart.com/jobs?gh_jid=8397860) | Upstart | United States / Remote (remote) | 50 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (287)
 
