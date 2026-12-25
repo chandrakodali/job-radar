@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**229 jobs**, newest first. Updated Fri Dec 25, 6:22 AM CST from 17,110 company job boards.
+**229 jobs**, newest first. Updated Fri Dec 25, 7:00 AM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-254 repeat listings (same company and title in another place or on another source) are merged into one row.
+256 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (41)](#wednesday-dec-23-41) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (48)](#friday-dec-18-48)
+Coverage check: of 669 matching jobs that job sites and feeds listed this week, 184 (27%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Dec 25 (3)
+Jump to: [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (48)](#friday-dec-18-48)
+
+## Friday, Dec 25 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695122) | Inova | Falls Church, VA, United States +1 more | 85 | entry-level title; 1+ yrs exp; repost |
 | 5:32 AM | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624161-data-support-specialist) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text); repost |
 | 5:00 AM (seen) | [Data Entry Administrator](https://team-up.zohorecruit.com/jobs/Careers/616278000024686111/Data-Entry-Administrator) | Team Up |  (remote) | 52 | entry-level title; location unclear |
 | 3:29 AM | [Administrative Support Team Associate, Crossgates - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833162) | Macy's | Albany, NY, United States | 85 | entry-level title; 1+ yrs exp |
@@ -33,7 +36,7 @@ Jump to: [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (12)](#thursday-dec-24-12) ·
 | 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 | 12:46 AM | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503) | Jobgether | New York, NY (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 23 (41)
+## Wednesday, Dec 23 (40)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -42,7 +45,6 @@ Jump to: [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (12)](#thursday-dec-24-12) ·
 | 6:00 PM | [Technology Support Specialist I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752841) | Wheeler Machinery Co | Salt Lake City, UT, United States | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Town Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832984) | Macy's | Kennesaw, GA, United States | 75 | entry-level title |
 | 4:54 PM | [Automation Field Service Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0f9540e8-3f3b-44e3-8943-a43fd7951cc2&ccId=19000101_000001&jobId=9201332155645_266&lang=en_US) | 0F9540E8 3F3B 44E3 8943 A43Fd… | Elk Grove Village, IL | 75 | 1+ yrs exp |
-| 4:13 PM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695118) | Inova | Falls Church, VA, United States +1 more | 85 | entry-level title; 1+ yrs exp |
 | 3:33 PM | [Embedded Service Technician I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=9201276375592_318&lang=en_US) | Dc06B8E7 58C0 4A04 Bed7 F7Fc8… | Tulsa, OK +1 more | 85 | entry-level title; 1+ yrs exp |
 | 2:50 PM | [IT Help Desk Specialist](https://job-boards.greenhouse.io/nextinsurance66/jobs/8234589003) | Nextinsurance66 | Boston, MA | 75 | 1+ yrs exp |
 | 1:51 PM | [Hospitalist Coordinator / St Cloud Hospital](https://elyb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/232948) | Elyb Fa Us2 Oraclecloud Com | Saint Cloud, MN, United States | 85 | 1+ yrs exp; entry level (from the text) |
