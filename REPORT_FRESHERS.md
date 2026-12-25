@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**185 jobs**, newest first. Updated Fri Dec 25, 5:30 PM CST from 17,065 company job boards.
+**183 jobs**, newest first. Updated Fri Dec 25, 5:53 PM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-238 repeat listings (same company and title in another place or on another source) are merged into one row.
+237 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 708 matching jobs that job sites and feeds listed this week, 199 (28%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (4)](#friday-dec-18-4)
+Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (2)](#friday-dec-18-2)
 
 ## Friday, Dec 25 (5)
 
@@ -226,16 +224,14 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Friday, Dec 18 (4)
+## Friday, Dec 18 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:25 PM | [RECOVERY SUPPORT TECHNICIAN I - PRN Weekends any shift](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4745111) | New Horizons of the Treasure … | Fort Pierce, FL, United States | 75 | entry-level title |
 | 6:04 PM | [Support Associate](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) | Supabase | Remote, AMER (remote) | 77 | entry-level title; location unclear; priority company |
-| 5:34 PM | [Associate Front-End Developer](https://trinet.eightfold.ai/careers/job/46021494) | Trinet | Atlanta, GA, US +1 more (onsite) | 90 | entry-level title; 1+ yrs exp |
-| 5:32 PM | [Junior AI Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=176d5db1-da68-4a36-b4e3-b17b4e8ef976&ccId=19000101_000001&jobId=9203161586400_1&lang=en_US) | 176D5Db1 Da68 4A36 B4E3 B17B4… |  | 80 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1010)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (991)
 
 <details><summary>Show</summary>
 
@@ -529,7 +525,7 @@ Jump to: [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) ·
 | 4:34 PM | [Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693818) | Mtsi Va | St. Louis, MO, US (onsite) | 50 | rules: 9+ yrs exp; needs: U.S. Citizenship is required |
 | 4:32 PM | [Backend and API Software Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519039008) | Tax Relief Advocates | Irvine, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:29 PM | [Service & Support Specialist I](https://hcjy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13560) | Cooper Companies | Gilbert, AZ, United States (remote) | 82 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
-| 4:29 PM | [Mobile Building Engineer](https://job-boards.greenhouse.io/lpc/jobs/5335390007) | Lpc | Nashville, TN +1 more | 75 | rules: 2+ yrs exp; E-Verify; no future H-1B sponsorship; asks for 2+ … |
+| 4:29 PM | [Mobile Building Engineer](https://job-boards.greenhouse.io/lpc/jobs/5335390007) | Lpc | Nashville, TN | 75 | rules: 2+ yrs exp; E-Verify; no future H-1B sponsorship; asks for 2+ … |
 | 4:25 PM | [Front-End Software Developer](https://job-boards.greenhouse.io/taxreliefadvocates/jobs/5519031008) | Tax Relief Advocates | Irvine, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:22 PM | [GMP Quality Assurance Associate](https://jobs.smartrecruiters.com/Eurofins/744000168627149-gmp-quality-assurance-associate) | Eurofins | Madison, WI, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
 | 4:21 PM | [IT Helpdesk Technician](https://jobs.ashbyhq.com/sardine/bd0c47e6-4d8a-4c3e-84b4-d941dad09c08) | Sardine | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
