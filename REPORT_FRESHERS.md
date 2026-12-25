@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**224 jobs**, newest first. Updated Fri Dec 25, 9:01 AM CST from 17,065 company job boards.
+**223 jobs**, newest first. Updated Fri Dec 25, 9:24 AM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-252 repeat listings (same company and title in another place or on another source) are merged into one row.
+249 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 669 matching jobs that job sites and feeds listed this week, 184 (27%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (43)](#friday-dec-18-43)
+Jump to: [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (12)](#thursday-dec-24-12) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11) · [Fri 18 (42)](#friday-dec-18-42)
 
 ## Friday, Dec 25 (4)
 
@@ -226,7 +224,7 @@ Jump to: [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (12)](#thursday-dec-24-12) ·
 | 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Friday, Dec 18 (43)
+## Friday, Dec 18 (42)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -272,7 +270,6 @@ Jump to: [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (12)](#thursday-dec-24-12) ·
 | 10:19 AM | [Marcus by Goldman Sachs, Fraud Quality Assurance Team Leader, Analyst…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/188397) | Hdpc Fa Us2 Oraclecloud Com | Richardson, TX, United States; Draper, … | 75 | 1+ yrs exp |
 | 10:12 AM | [LPN New Graduate Program / Home Care](https://jobs.bayada.com/en/jobs?gh_jid=8992795002) | Bayada | Winston Salem, NC 27127 / 36.032619737 … | 75 | entry-level title |
 | 9:31 AM (seen) | [Network Support Engineer](https://brainsworkgroup.catsone.com/careers/9549-General/jobs/16828322-Network-Support-Engineer/) | Brainsworkgroup |  | 60 | 1+ yrs exp |
-| 9:03 AM | [Pathology Support Associate](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/432745) | Ekcm Fa Us6 Oraclecloud Com | Indianapolis, IN, United States (onsite) | 90 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (1151)
 
