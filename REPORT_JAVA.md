@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**44 jobs**, newest first. Updated Fri Dec 25, 1:23 AM CST from 17,110 company job boards and other sources.
+**43 jobs**, newest first. Updated Fri Dec 25, 2:01 AM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 92 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (16)](#friday-dec-18-16)
+Coverage check: of 2,021 matching jobs that job sites and feeds listed this week, 744 (36%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (15)](#friday-dec-18-15)
 
 ## Thursday, Dec 24 (1)
 
@@ -56,7 +58,7 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) �
 | 10:08 AM | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943) | JP Morgan Chase | Palo Alto, CA, United States; Tampa, FL… | 55 | 2+ yrs exp; requires Java |
 | 9:55 AM | [Software Engineer FullStack Azure Sr](https://softtek.eightfold.ai/careers/job/893399326799) | Softtek | MX (remote) | 32 | senior title, years not stated; location unclear; requires Java |
 
-## Friday, Dec 18 (16)
+## Friday, Dec 18 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -75,7 +77,6 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (7)](#wednesday-dec-23-7) �
 | 10:31 AM | [Software Engineer (Java Backend)](https://f24.jobs.personio.de/job/2943428) | F24 Jobs Personio De | Zagreb / HR | 53 | location unclear |
 | 6:37 AM | [Remote Software Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167874189-remote-software-engineer) | Jobs for Humanity | Denver, CO, United States (remote) | 47 | requires Java |
 | 3:00 AM | [Software Engineer](https://jobs.dayforcehcm.com/en-US/ssc/CANDIDATEPORTAL/jobs/47424) | Ssc | Midvale, UT, US | 53 | 2+ yrs exp; requires Java |
-| 2:00 AM | [Senior Software Engineer - Java/ SQL](https://jobs.grainger.com/job/CHICAGO-Senior-Software-Engineer-Java-SQL-IL-60654-4203/1416875700/) | W.W. Grainger | CHICAGO, IL, United States | 55 | 3+ yrs exp; senior title; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
 
