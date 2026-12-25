@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**31 jobs**, newest first. Updated Fri Dec 25, 3:26 PM CST from 17,110 company job boards and other sources.
+**29 jobs**, newest first. Updated Fri Dec 25, 4:03 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (2)](#friday-dec-18-2)
+Coverage check: of 2,183 matching jobs that job sites and feeds listed this week, 791 (36%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
 
 ## Thursday, Dec 24 (1)
 
@@ -56,13 +58,6 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | 10:45 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83428) | BNY | Lake Mary, FL, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 | 10:08 AM | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943) | JP Morgan Chase | Palo Alto, CA, United States; Tampa, FL… | 55 | 2+ yrs exp; requires Java |
 | 9:55 AM | [Software Engineer FullStack Azure Sr](https://softtek.eightfold.ai/careers/job/893399326799) | Softtek | MX (remote) | 32 | senior title, years not stated; location unclear; requires Java |
-
-## Friday, Dec 18 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 3:38 PM | [Software Engineer I, Product Engineering - Discovery & Recommendations](https://job-boards.greenhouse.io/twitch/jobs/8993679002) | Twitch | San Francisco, CA | 70 | entry-level title; 1+ yrs exp; requires Java |
-| 3:32 PM | [Senior Software Engineer, Backend (Code Standards)](https://job-boards.greenhouse.io/affirm/jobs/8230078003) | Affirm | Remote US (remote) | 37 | senior title, years not stated; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
 
