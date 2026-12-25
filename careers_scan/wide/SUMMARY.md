@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-24.
+Updated 2026-12-25.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 25582
-- 2: 143419
-- 3: 406912
-- 4: 119858
-- 5: 38943
+- 1: 25137
+- 2: 143444
+- 3: 407312
+- 4: 119875
+- 5: 38946
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
-- ats: 54139
-- blocked: 3828
-- careers_page_unclear: 378263
-- doc: 1570
-- email: 69114
-- external_board: 9573
-- form: 98317
+- ats: 54141
+- blocked: 3829
+- careers_page_unclear: 378657
+- doc: 1569
+- email: 68970
+- external_board: 9575
+- form: 98042
 - js_only: 621
-- no_careers_page: 56146
-- no_openings: 28649
-- robots_disallowed: 9777
+- no_careers_page: 56159
+- no_openings: 28655
+- robots_disallowed: 9779
 - unreachable: 24717
 
 ## By us
 
 - unknown: 128998
-- non_us: 49470
-- unknown: 381711
-- us: 303533
+- non_us: 49479
+- unknown: 381840
+- us: 303395
 
 ## By via
 
 - unknown: 128998
-- archive: 58600
-- live: 676114
+- archive: 59253
+- live: 675461
 
 ## Tier 1 sites
 
@@ -107,11 +107,8 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Trades Resources (acementorla.org)
 - & volunteer opportunities (reusemn.org)
 - & with Ingonyama (ingonyama.com)
-- '58 Foundations & Waterproofing (58foundations.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
-- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
-- - Top Shelf Electric - (topshelfelectric.com)
 - -CUSTOMER VALUE- (rtizen.com)
 - . (mcmastermse.com)
 - . in Tech, Consulting & Digital. (datamatics.com)
@@ -144,6 +141,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 10xDS (10xds.com)
 - 10zyme (10zyme.com)
 - 1120 Media Group (1120mediagroup.com)
+- 114 Amatoury (coswecare.shop)
 - 11woods (11woods.com)
 - 123AceTheTest (123acethetest.com)
 - 12nets Inc (12nets.com)
@@ -246,3 +244,5 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3P Technology (3ptechnology.com)
 - 3PL Systems (3plsystems.com)
 - 3rd Element Consulting (3rdelementconsulting.com)
+- 3SCube Engineering Consultants (3scube.com)
+- 3sixty (3sixtyaroma.net)
