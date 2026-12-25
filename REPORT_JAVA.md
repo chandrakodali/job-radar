@@ -1,12 +1,10 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**34 jobs**, newest first. Updated Fri Dec 25, 11:03 AM CST from 17,065 company job boards and other sources.
+**34 jobs**, newest first. Updated Fri Dec 25, 11:26 AM CST from 17,110 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 78 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,123 matching jobs that job sites and feeds listed this week, 773 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11) · [Fri 18 (5)](#friday-dec-18-5)
 
@@ -69,7 +67,7 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | 2:58 PM | [Senior Software Engineer, Core Infrastructure - Nashville](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351325) | Oracle | Nashville, TN, United States | 40 | 4+ yrs exp; senior title; requires Java |
 | 1:38 PM | [Software Engineer II](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017575) | American Express | Phoenix, AZ, United States (hybrid) | 45 | 4+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (65)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (64)
 
 <details><summary>Show</summary>
 
@@ -116,7 +114,6 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | 12:49 AM | [Software Engineer III, OneSAF](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201484318719_2&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 45 | rules: 3+ yrs exp; senior title; requires Java; needs: U.S. citizensh… |
 | 8:03 PM (seen) | [Software Developer Backend Focus](https://careers.bitwise.tech/careers/101033-General/jobs/16882892-Software-Developer-Backend-Focus/) | Bitwise |  | 10 | rules: 7+ yrs exp; location unclear; requires Java; needs: SCI cleara… |
 | 3:52 PM | [Software Developer II - Application and Integration](https://fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/24939) | Montenson | Minneapolis, MN, United States (hybrid) | 25 | rules: 8+ yrs exp; no future H-1B sponsorship; requires Java; asks fo… |
-| 3:50 PM | [Applications Software Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9dee4cd7-0ebc-4589-b912-3bc26e52e1f3&ccId=19000101_000001&jobId=9201084643707_1&lang=en_US) | 9Dee4Cd7 0Ebc 4589 B912 3Bc26… | Keyport, WA | 30 | rules: 15+ yrs exp; requires Java; needs: Top Secret Clearance |
 | 12:36 PM | [Back End Developer](https://job-boards.greenhouse.io/coreone/jobs/8977266002) | Coreone | McLean, VA | 30 | rules: 5+ yrs exp; requires Java; needs: TS/SCI Clearance |
 | 12:09 PM | [Corporate Treasury, Payments Platform, Software Engineering, Associat…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/170575) | Goldman Sachs | Dallas, TX, United States | 40 | rules: entry-level title; 5+ yrs exp; requires Java; asks for 5+ year… |
 | 12:03 PM | [Senior Platform Engineer](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4888443101) | Veeam Software | San Jose, CA, USA | 30 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
