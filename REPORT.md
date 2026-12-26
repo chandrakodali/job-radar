@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**103 jobs**, newest first. Updated Fri Dec 25, 11:59 PM CST from 17,110 company job boards and other sources.
+**103 jobs**, newest first. Updated Sat Dec 26, 12:07 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 21 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,408 matching jobs that job sites and feeds listed this week, 506 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14)
 
@@ -146,7 +148,7 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | date only | [Sr. Specialist Partner Prgm Platform Operations](https://jobs.adidas-group.com/job/Gurgaon-Sr_-Specialist-Partner-Prgm-Platform-Operations-HR/1467159433/) | Adidas |  | 43 | 4+ yrs exp; senior title; location unclear |
 | 2:00 AM | [IT Systems Engineer, Senior](https://careers.pge.com/job/Oakland-IT-Systems-Engineer%2C-Senior-CA-94612/1440217700/) | PG&E | Oakland, CA, United States | 45 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (286)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (285)
 
 <details><summary>Show</summary>
 
@@ -346,7 +348,6 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 7:07 PM (seen) | [Senior ML Ops Engineer](https://app.careerpuck.com/job-board/trustly/job/Ws1uQfoh) | Trustly | San Francisco, New York +1 more (hybrid) | 35 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 6:37 PM (seen) | [Senior Build Reliability Engineer (Machine Shop)](https://impulsespace.pinpointhq.com/en/postings/77101b14-ef90-4189-b089-f0b77b6dd1f8) | Impulse Space | Redondo Beach (onsite) | 35 | rules: 7+ yrs exp; senior title; needs: ITAR |
 | 11:04 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/f19cbc7b-5105-485e-a95c-ef31790e8f80) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
-| 12:00 AM | [Information Technology - Azure Administrator 130-2069](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6783) | Ccok | Tulsa, OK, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:23 PM | [Network Administrator - Ground System Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201276652950_16&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 38 | rules: 3+ yrs exp; needs: U.S. Citizenship is required |
 | 8:01 PM | [Data Engineer - Java Fullstack & Cloud Database Engineering](https://careers.capgemini.com/job/New-York-Data-Engineer-Java-Fullstack-&-Cloud-Database-Engineering/1459447233/) | Capgemini | New York, United States | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 8:00 PM | [Industrial Methods & Production Support Engineer](https://careers.capgemini.com/job/Industrial-Methods-&-Production-Support-Engineer/1369281433/) | Capgemini | MA | 38 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
