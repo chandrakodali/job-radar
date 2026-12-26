@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**103 jobs**, newest first. Updated Sat Dec 26, 1:07 AM CST from 17,065 company job boards and other sources.
+**103 jobs**, newest first. Updated Sat Dec 26, 1:29 AM CST from 17,110 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 21 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 1,436 matching jobs that job sites and feeds listed this week, 517 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14)
 
@@ -148,7 +146,7 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | date only | [Sr. Specialist Partner Prgm Platform Operations](https://jobs.adidas-group.com/job/Gurgaon-Sr_-Specialist-Partner-Prgm-Platform-Operations-HR/1467159433/) | Adidas |  | 43 | 4+ yrs exp; senior title; location unclear |
 | 2:00 AM | [IT Systems Engineer, Senior](https://careers.pge.com/job/Oakland-IT-Systems-Engineer%2C-Senior-CA-94612/1440217700/) | PG&E | Oakland, CA, United States | 45 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (285)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (284)
 
 <details><summary>Show</summary>
 
@@ -380,7 +378,6 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 10:24 AM | [Red Hat OpenShift Cloud Platform Engineer](https://job-boards.greenhouse.io/d2consulting/jobs/5515112008) | D2Consulting | Springfield, VA | 33 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 9:31 AM | [Senior Systems Engineer (Texas) - Hybrid Cloud Storage](https://jobs.ashbyhq.com/qumulo/2c87ea37-cffb-48c7-91dc-e881de09ea3c) | Qumulo | Dallas (remote); Houston (remote) (remote) | 20 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 9:14 AM | [Infrastructure Specialist](https://eaton.eightfold.ai/careers/job/687240898200) | Eaton | Raleigh, NC, US (onsite) | 43 | rules: 5+ yrs exp; needs: must be a U.S. person |
-| 8:22 AM | [Software Engineer III – MLOps](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795601) | JP Morgan Chase | Plano, TX, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:21 AM | [Network Engineer](https://jobs.smartrecruiters.com/JobsForHumanity/744000167871259-network-engineer) | Jobs for Humanity | New York, NY, United States (remote) | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 5:07 AM | [Senior DevOps Engineer, Infrastructure](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017529006-senior-devops-engineer-infrastructure) | Cityofnewyork | Brooklyn, NY, United States | 43 | rules: 6+ yrs exp; senior title; E-Verify; asks for 6+ years of exper… |
 | 1:08 AM | [Senior FinOps Analyst](https://jobs.lever.co/jobgether/50752ee7-44e9-4c5d-8c0a-25ba4378593c) | Jobgether | US (remote) | 20 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
