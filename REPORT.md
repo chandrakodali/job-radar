@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**97 jobs**, newest first. Updated Sat Dec 26, 3:29 PM CST from 17,110 company job boards and other sources.
+**97 jobs**, newest first. Updated Sat Dec 26, 3:37 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 19 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,646 matching jobs that job sites and feeds listed this week, 594 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (8)](#saturday-dec-19-8)
 
@@ -140,12 +142,13 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 6:37 PM (seen) | [Cloud Ops Engineer, Payments](https://jobs.jobvite.com/tylertech/job/oMg4Afwq) | Tyler Technologies | 2 Locations | 40 | 3+ yrs exp; location unclear |
 | 6:37 PM (seen) | [Confluent - Senior Application Security Engineer II](https://careers.ibm.com/careers/JobDetail?jobId=149772) | IBM | Multiple Cities (remote) | 27 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (284)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (285)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:34 PM | [Senior Build Reliability Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243567003?gh_jid=8243567003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 6:16 AM | [People Systems Administrator](https://careers.nebius.com/?gh_jid=5073258101) | Nebius | United States (remote) | 57 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:30 PM | [Senior Azure Cloud/ Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205280891415_1&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… | McLean, VA; Huntsville, AL; Houston, TX | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
