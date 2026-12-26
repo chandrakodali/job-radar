@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**97 jobs**, newest first. Updated Sat Dec 26, 11:29 AM CST from 17,110 company job boards and other sources.
+**97 jobs**, newest first. Updated Sat Dec 26, 11:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 19 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,577 matching jobs that job sites and feeds listed this week, 565 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (8)](#saturday-dec-19-8)
 
@@ -146,6 +148,7 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 6:16 AM | [People Systems Administrator](https://careers.nebius.com/?gh_jid=5073258101) | Nebius | United States (remote) | 57 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:30 PM | [Senior Azure Cloud/ Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c86c854-26b4-4d63-afc8-7cd746a5b057&ccId=19000101_000001&jobId=9205280891415_1&lang=en_US) | 5C86C854 26B4 4D63 Afc8 7Cd74… | McLean, VA; Huntsville, AL; Houston, TX | 50 | rules: 5+ yrs exp; senior title; E-Verify; needs: security clearance |
 | 12:46 PM | [System Administrator - MC2 (5933)](https://www.smxtech.com/careers/?gh_jid=8241795003) | Smxtech | Patuxent River, MD | 55 | rules: 1+ yrs exp; no future H-1B sponsorship; needs: Clearance Requi… |
@@ -359,7 +362,6 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 1:57 PM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/343183) | Oracle | Nashville, TN, United States; United St… | 33 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:03 PM | [Senior Platform Engineer](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4888443101) | Veeam Software | San Jose, CA, USA | 38 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 12:02 PM | [Senior Infrastructure Engineer](https://ebhu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/7049) | Cetera Financial Group | Dallas, TX, United States | 38 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| 11:14 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d9b2454b-33aa-41de-b184-3f1948a3d4c6) | Clera | San Mateo (onsite) | 48 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | date only | [Senior Network Administrator](https://foxconnggroup.applytojob.com/apply/Ymiv6NkdA6/Senior-Network-Administrator) | Foxconn Industrial Internet | Houston, TX | 28 | rules: 10+ yrs exp; senior title; E-Verify; asks for 10+ years of exp… |
 | date only | [Senior Security Automation Engineer (AI & Cloud)](https://jobs.lincolnfinancial.com/job/Greensboro-Senior-Security-Automation-Engineer-%28AI-&-Cloud%29-NC-27395/1459886300/) | Lincoln Financial | Greensboro, NC, United States | 28 | rules: 5+ yrs exp; senior title; E-Verify; asks for 5+ years of exper… |
 | date only | [Senior Security Data Platform Engineer](https://jobs.lincolnfinancial.com/job/Greensboro-Senior-Security-Data-Platform-Engineer-NC-27395/1459882200/) | Lincoln Financial | Greensboro, NC, United States | 43 | rules: 5+ yrs exp; senior title; E-Verify; asks for 5+ years of exper… |
