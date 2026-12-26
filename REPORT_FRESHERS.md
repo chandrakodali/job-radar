@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**175 jobs**, newest first. Updated Sat Dec 26, 11:04 AM CST from 17,110 company job boards.
+**175 jobs**, newest first. Updated Sat Dec 26, 12:00 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 238 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (3)](#saturday-dec-19-3)
+Coverage check: of 706 matching jobs that job sites and feeds listed this week, 219 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 26 (3)
+Jump to: [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (2)](#saturday-dec-19-2)
+
+## Saturday, Dec 26 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 2:52 PM | [Robotics & Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=daafa0e1-0802-4a68-a080-88910c9f9b0e&ccId=19000101_000001&jobId=98020542_4&lang=en_US) | Daafa0E1 0802 4A68 A080 88910… | Springfield, MO | 85 | 0-2 yrs exp; entry level (from the text) |
+| 11:38 AM | [Software Engineer, RL Environments](https://jobs.ashbyhq.com/true-talent-solutions-partners/c8955cde-b76e-4e1f-8e3c-71ffe84fb095) | True Talent Solutions Partners | San Francisco (onsite) | 80 | 1+ yrs exp; sponsors visas; staffing/consulting firm: verify it's real |
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States +1 more | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:25 AM | [Administrative Support Team Associate, Summerlin - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833196) | Macy's | Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
@@ -215,20 +218,24 @@ Jump to: [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [
 | 3:27 AM | [Administrative Support Team Associate, Lakeside Shopping Center - Par…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832398) | Macy's | Metairie, LA, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Vendor Stock Support Associate, Ala Moana Center - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832346) | Macy's | Honolulu, HI, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Saturday, Dec 19 (3)
+## Saturday, Dec 19 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:28 PM | [Seasonal Customer Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832297) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 75 | entry-level title; repost |
 | 5:27 PM | [Seasonal Administrative Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832289) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 85 | entry-level title; 1+ yrs exp |
-| 11:48 AM | [Machine Learning Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4bf7b11-dd7a-411d-9fc6-d4f80170736b) | True Talent Solutions Partners | Seattle (onsite) | 73 | 1+ yrs exp; sponsors visas; staffing/consulting firm: verify it's real |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (954)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (956)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:03 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/656d84ca-833b-475e-9f17-27750f569718) | True Talent Solutions Partners | Watertown (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 11:56 AM | [Software Engineer, Security](https://jobs.ashbyhq.com/true-talent-solutions-partners/94b32c70-f184-4267-a07d-80f67f4b942b) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 37 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 11:54 AM | [Forward Deployed Software Engineer, Tactical Edge](https://jobs.ashbyhq.com/true-talent-solutions-partners/c701e53d-7b2b-4e47-9a14-408727a149c8) | True Talent Solutions Partners | New York (onsite) | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
+| 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
+| 11:03 AM | [Founding Applied AI Engineer](https://jobs.ashbyhq.com/Clera/6dadecde-84e4-4e67-9af7-fb4092df839b) | Clera | San Francisco (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 11:00 PM | [SW Test Engineer](https://amdocs.eightfold.ai/careers/job/563431015555030) | Amdocs | Atlanta, GA, US (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:59 AM | [Building Automation Programmer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4c4e624-93d5-4bc6-9e10-e9faac3ecaf1) | True Talent Solutions Partners | Westmont (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 11:52 AM | [Founding Backend Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/484d9991-dafc-4325-ba67-24da5624ec20) | True Talent Solutions Partners | San Francisco (onsite) | 45 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
@@ -624,10 +631,5 @@ Jump to: [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [
 | date only | [IT Systems Engineer](https://apply.workable.com/infotrack-us/j/BE8E14A11C/) | Infotrack Us | New York, New York, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [AI/ML Engineer](https://jobs.jobvite.com/altamiracorps/job/oQKfBfwa) | Altamira Technologies | Fairborn, OH, United States | 45 | rules: 5+ yrs exp; needs: TS/SCI clearance |
 | date only | [Remote Sensing Software Engineer](https://jobs.jobvite.com/altamiracorps/job/oNKfBfw7) | Altamira Technologies | Fairborn, OH, United States | 45 | rules: 8+ yrs exp; needs: TS/SCI clearance |
-| date only | [Controls Engineer - Technical Training Specialist](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125592EXTERNALENGLOBAL) | Quest Global | Grand Rapids, Michigan, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| date only | [Technical Business Analyst, Data Center Supply Solutions (DCSS), AMER…](https://www.amazon.jobs/en/jobs/10627216/technical-business-analyst-data-center-supply-solutions-dcss-amer-data-center-supply-solutions) | Amazon Data Services, Inc. | Seattle, Washington, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| date only | [Java Backend Developer](https://citi.eightfold.ai/careers/job/859039313278) | Citi | Jacksonville, FL, US (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| date only | [Java Developer - Officer](https://citi.eightfold.ai/careers/job/859039769913) | Citi | Jersey City, NJ, US (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Software Engineer](https://careers.capgemini.com/job/Atlanta-Software-Engineer-GA-30301/1468715333/) | Capgemini | Atlanta, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
