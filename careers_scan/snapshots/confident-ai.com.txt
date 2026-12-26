@@ -28,42 +28,38 @@ Never stop sharpening
 Nobody here will nag you to get better. We hire people who are already wired that way — who read, ask questions, seek feedback, and come back sharper every week. Growth here isn't a performance review conversation. It's just how you operate.
 OPEN POSITIONS
 Join our team.
-Go-to-Market
-Founding Growth Engineer
-San Francisco $140K–$200K + equity Go-to-Market
+Developer Relations
+Founding Developer Advocate
+San Francisco $150K–$180K + equity Developer Relations
 Overview
-Confident AI is building the infrastructure that makes AI trustworthy. We help engineering teams evaluate, monitor, and improve the AI systems they ship to production.
-We're hiring a Founding Growth Engineer to build our growth engine from scratch: the funnels, experiments, and instrumentation that acquire and activate users and tell us exactly what's working. This is a build-and-measure role, not a content or community role — you'll make decisions based on what the data says, and you'll work in person in San Francisco directly with the founders.
+Anyone building with AI should be able to tell whether it works. DeepEval is the open-source framework that makes that possible, and our mission is to make evals accessible to everyone building AI, from a student's first agent to a team shipping to millions of users.
+We're hiring a Founding Developer Advocate to take that mission to developers everywhere. You'll grow the DeepEval community through Twitter, video, events, and partnerships with other open-source projects. You'll work in person in San Francisco directly with the founders.
 What you'll be doing
-Design and build a reusable, scalable growth engine from the ground up — the acquisition channels, funnel stages, experiment framework, and feedback loops that let us grow predictably rather than by luck.
-Own the growth funnel end to end, from first touch through sign-up and activation. Map it, instrument it, and find where users leak out.
-Build the instrumentation and attribution layer so every channel, page, and experiment can be measured against real outcomes — activated users, not traffic and vanity metrics.
-Run a weekly cadence of growth experiments across channels: organic and AI search (SEO/AEO), programmatic pages, lifecycle and onboarding flows, referral loops, and product-led triggers. Ship, measure, double down on what compounds, and kill what doesn't.
-Explore video as a growth channel — product demos, short-form clips, and tutorials on YouTube and social — and measure whether it drives sign-ups and activation, not just views.
-Build the tooling yourself: data pipelines, dashboards, automation, scrapers, programmatic content systems, and the AI-agent workflows that let one person operate like a growth team.
-Turn data into decisions. Analyze funnel performance, cohort behavior, and channel efficiency, and reallocate effort toward what the numbers show is actually driving growth.
-Partner closely with the founders. They set direction; you build and scale the system that makes it grow.
+Grow DeepEval's presence on Twitter (X). Share what's new, teach evals in public, and join the conversations AI engineers are already having.
+Make DeepEval easy to find wherever developers look for answers. Be genuinely helpful on Reddit, and own how we show up in AI search (GEO), so that people asking ChatGPT, Claude, or Perplexity how to evaluate their AI get a good answer.
+Make videos developers want to watch: short demos, hands-on tutorials, and longer walkthroughs that take someone from never having written an eval to running them on every change.
+Partner with other open-source projects. Build integrations and examples together, launch them together, and bring evals to the frameworks developers already use.
+Host events in San Francisco and online, including meetups, workshops, hackathons, and livestreams, and speak at other people's.
+Grow and look after the community on GitHub and Discord. Welcome newcomers, answer questions, help first-time contributors land a pull request, and celebrate what people build.
+Bring what you hear back to the team, so the developers using DeepEval shape where it goes next.
 You should be someone who
-Experience in growth engineering, growth or product analytics, or a technical growth role — someone who builds systems and runs experiments rather than managing agencies or content calendars.
-You can code. Comfortable in Python and/or TypeScript/Node, building pipelines, attribution, automation, and internal tooling. You ship your own tools instead of waiting on someone else.
-Deeply data-driven. You're fluent in funnel and cohort analysis, know how to set up event tracking and attribution properly, and are honest about what the data does and doesn't tell you. This is the make-or-break trait for this role.
-Strong experimentation discipline: clear hypotheses, sensible sample sizes, and the willingness to kill your own ideas when the results say so.
-Practical understanding of modern acquisition channels — SEO, AEO/GEO (showing up in AI-generated answers), programmatic content, lifecycle, and product-led growth loops.
-Comfortable owning a growth metric tied to real outcomes — activated users, not stars or pageviews.
-Technical enough to understand a developer product and the engineers who use it, so the funnels you build make sense to the people going through them.
-Comfortable executing within a strategy the founders own, bringing strong opinions while staying in a build-and-execute seat.
-High-agency and comfortable with ambiguity. We're seed-stage; the playbook doesn't fully exist yet. Exceptional early-career candidates are welcome — ceiling matters more than years.
-Excited to work in person with the founding team in San Francisco.
+Can code. You're comfortable in Python, have built something with LLMs, and can write the demo as well as present it.
+Explains hard ideas simply. You can make evals click for someone who has never heard the term, without talking down to someone who has.
+Is comfortable on camera and on stage, and can take a video from idea to published without a production team.
+Knows developer Twitter from the inside: what earns attention, what earns trust, and what makes engineers roll their eyes.
+Cares about open source. You've contributed to, maintained, or helped grow a project or community, and you know that trust comes before promotion.
+Likes bringing people together, whether that's a room of 100 developers or two maintainers who should be talking.
+Is high-agency and comfortable with ambiguity. There's no playbook to inherit, so you'll try things, see what lands, and do more of it. We care more about what you've made than your years of experience.
+Is excited to work in person with the founding team in San Francisco.
 Your work will
-Build the growth engine from scratch — a repeatable, scalable system for acquiring and activating users that outlives any single campaign.
-Own the growth funnel and the metric that comes out of it, from first touch to activation.
-Own instrumentation and attribution, so the company always knows what's driving growth and what isn't.
-Set the data-driven, experiment-first culture that the future growth team is built on.
+Make evals accessible to anyone building AI, whatever their background, budget, or team size.
+Turn DeepEval's users into a community that teaches, contributes, and builds together.
+Make testing AI as normal as testing any other software.
 By joining us, you will
-You're building on a real foundation. Our open-source projects already have serious developer adoption — you're building the engine that turns that into predictable growth, not starting from zero.
-Build it your way: full ownership of the growth stack, the tooling, the data layer, and the experiments. If you can code it and it moves the metric, ship it.
-A seat at the table with the founding team, a high ceiling, and the foundation of a future growth team to build under you as the company scales.
-[ Apply for Founding Growth Engineer → ]
+Be the first person in the role, with the freedom to decide how we show up for developers.
+Work on something developers can pick up for free and use the same day they see your video, post, or talk.
+Work directly with the founders and have a real say in where DeepEval goes next.
+[ Apply for Founding Developer Advocate → ]
 Engineering
 Founding Product Engineer (Frontend)
 San Francisco $175K–$200K base + equity Engineering
@@ -94,26 +90,23 @@ Research
 Open Source Research Engineer
 San Francisco $120K–$180K + equity Research
 Confident AI is building the infrastructure that makes AI trustworthy. We maintain the open-source projects AI engineers use every day: DeepEval for LLM evaluation, and confident-trace for OpenTelemetry-native tracing.
-We're hiring an Open Source Research Engineer to keep those projects at the frontier and make sure developers know it. Half the role is reading new research and shipping it — a novel attack method or a new metric in DeepEval, a new integration in confident-trace. The other half is showing that work to the world through technical content, video tutorials, and social media. You'll work in person in San Francisco directly with the founders.
+We're hiring an Open Source Research Engineer to keep those projects at the frontier. You'll read new research and ship it: a novel attack method or a new metric in DeepEval, a new integration in confident-trace. You'll work in person in San Francisco directly with the founders.
 Track the research frontier in LLM evaluation, red teaming, and agent observability. Read new papers, benchmarks, and attack techniques as they come out and decide what's worth implementing.
 Implement what you find. Ship novel attack methods and vulnerability classes as well as new metrics and evaluation techniques in DeepEval, and new framework and provider integrations across DeepEval and confident-trace.
 Build integrations with the agent frameworks, model providers, and tools AI engineers actually use, so our projects work out of the box wherever they're building.
-Create technical content around the work: blog posts, docs, and written deep dives that explain the research, the implementation, and how to use it in practice.
-Produce video tutorials and walkthroughs — from short feature demos to longer end-to-end guides — that help developers get value from the projects fast.
-Run our social media presence for the open-source projects. Announce releases, share what's new in the research, and engage with the developer and AI safety communities on X, LinkedIn, YouTube, and wherever else they gather.
-Engage in the community. Answer questions on GitHub and Discord, triage issues, and turn what you hear from users into roadmap input for the founders.
+Write up what you ship. Document each implementation and explain the research behind it, so developers can understand it and use it in practice.
+Work in the open on GitHub. Triage issues, review contributions, and turn what you hear from users into roadmap input for the founders.
 Strong Python, with the ability to read a research paper and turn it into a clean, tested, well-documented implementation. TypeScript is a plus for confident-trace and the JS ecosystem.
 Genuine interest in LLM evaluation, AI security and red teaming, and agent observability. You already follow this research and have opinions on it.
 Comfortable working in and contributing to open-source codebases — you understand how to ship a feature that thousands of people will pull tomorrow.
-Can write clear, credible technical content that engineers respect, and can explain a complex idea simply without dumbing it down.
-Comfortable on camera. You'll be producing video tutorials and demos regularly, and you'll be one of the public faces of our open-source projects.
-Comfortable running a social media presence for a technical audience — you know what makes developers stop scrolling and what makes them roll their eyes.
+Can write clear, credible documentation and technical write-ups that engineers respect.
 Fluent with AI coding tools like Claude Code and Cursor as part of your daily workflow.
 High-agency and comfortable with ambiguity. We're seed-stage — you identify what matters, make a plan, and ship. Exceptional early-career candidates are welcome.
+Excited to work in person with the founding team in San Francisco.
 Keep DeepEval and confident-trace at the frontier of what the research says is possible.
-Be the reason developers discover what's new in our projects and understand how to use it.
-Grow the open-source community around our projects.
-Real reach: your implementations and content ship to a large, active developer base the day they land, not into a void.
+Shorten the time between a promising paper and an implementation developers can use.
+Set the quality bar for the metrics, attack methods, and integrations developers rely on.
+Real reach: your implementations ship to a large, active developer base the day they land, not into a void.
 Research with a shipping cadence: you read the papers and you write the code, and both count.
 A seat at the table with the founding team, and direct influence over the roadmap of three open-source projects.
 [ Apply for Open Source Research Engineer → ]

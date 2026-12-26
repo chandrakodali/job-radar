@@ -1,10 +1,10 @@
 # Cloud, DevOps, SRE, platform and infrastructure roles (no job board)
 
-Updated 2026-12-25 19:32 UTC. **92 open roles** at 73 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
+Updated 2026-12-26 07:53 UTC. **91 open roles** at 72 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
 
 **Apply:** the ✉ link opens an email to the company's hiring address with the subject filled in; attach your résumé. Scores and notes use the radar's rules (config.yaml): higher is a better early-career fit; "location unclear" means the page didn't say, so check it. 🆕 = first seen in the last 2 days.
 
-## US or location not stated (92)
+## US or location not stated (91)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
@@ -22,7 +22,6 @@ Updated 2026-12-25 19:32 UTC. **92 open roles** at 73 companies that post jobs o
 | 50 | [Platform Engineer](https://www.paradedb.com/careers/platform-engineer) | ParadeDB | ? | [✉ founders@paradedb.com](mailto:founders@paradedb.com?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20ParadeDB) | Nov 11 |  |
 | 50 | [Platform Engineer (Rust)](https://polars.io/careers/) | Polars | Hybrid | [Careers page](https://polars.io/careers/) | Nov 11 | location unclear |
 | 50 | [Platform Engineer](https://www.promptarmor.com/careers/platform-engineer) | PromptArmor | ? | [✉ careers@promptarmor.com](mailto:careers@promptarmor.com?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20PromptArmor) | Nov 11 |  |
-| 50 | [Platform Engineer](https://www.thirdlayer.inc/careers/platform-engineer) | Thirdlayer | San Francisco, CA, USA | [Careers page](https://www.thirdlayer.inc/careers/platform-engineer) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://www.versionstory.com/company/careers) | Version Story Compare | New York | [✉ careers@versionstory.com](mailto:careers@versionstory.com?subject=Application%3A%20DevOps%20Engineer%20%E2%80%93%20Version%20Story%20Compare) | Nov 11 |  |
 | 47 | [Platform Engineer](https://anchore.com/wp-content/uploads/2026/10/Platform-Engineer-Job-Description-v.09_2026-1.pdf) | Anchore | Remote US | [✉ hr@anchore.com](mailto:hr@anchore.com?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20Anchore) | Nov 11 |  |
 | 47 | [Site Reliability Engineer (SRE) ( Engineering )](https://www.iopipe.com/jobs/) | IOpipe | Remote (US Only) | [Careers page](https://www.iopipe.com/jobs/) | Nov 11 |  |
@@ -58,8 +57,8 @@ Updated 2026-12-25 19:32 UTC. **92 open roles** at 73 companies that post jobs o
 | 42 | [DevOps Engineer](https://www.outsourcingdev.com/careers/) | OutsourcingDev | Remote | [Careers page](https://www.outsourcingdev.com/careers/) | Nov 11 | location unclear |
 | 42 | [Agent Infrastructure Engineer](https://pydantic.dev/jobs/agent-infrastructure-engineer) | Pydantic | Fully remote | [✉ careers@pydantic.dev](mailto:careers@pydantic.dev?subject=Application%3A%20Agent%20Infrastructure%20Engineer%20%E2%80%93%20Pydantic) | Nov 11 | location unclear |
 | 42 | [Cloud Ops Engineer](https://wazuh.com/job/cloud-ops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-ops-engineer/) | Nov 11 | location unclear |
-| 42 | [Cloud DevOps Engineer](https://wazuh.com/job/cloud-devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-devops-engineer/) | Nov 11 | location unclear |
 | 42 | [Cloud Full-Stack Developer](https://wazuh.com/job/full-stack-developer-cloud/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/full-stack-developer-cloud/) | Nov 11 | location unclear |
+| 42 | [Cloud DevOps Engineer](https://wazuh.com/job/cloud-devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-devops-engineer/) | Nov 11 | location unclear |
 | 40 | [Senior DevOps Engineer](https://broadleafcommerce.com/senior-devops-engineer/) | Broadleaf Commerce | ? | [✉ careers@broadleafcommerce.com](mailto:careers@broadleafcommerce.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20Broadleaf%20Commerce) | Nov 13 | 3+ yrs exp; senior title; location unclear |
 | 40 | [Senior Backend / ML Ops Engineer](https://www.drafted.ai/learn/careers/senior-backend-ml-ops-engineer) | Drafted | In person | [Careers page](https://www.drafted.ai/learn/careers/senior-backend-ml-ops-engineer) | Nov 13 | senior title, years not stated |
 | 40 | [Network Systems Engineer](https://efference.ai/careers/wireless-networking-engineer/) | Efference | On-site | [✉ team@efference.ai](mailto:team@efference.ai?subject=Application%3A%20Network%20Systems%20Engineer%20%E2%80%93%20Efference) | Nov 11 |  |
@@ -101,7 +100,7 @@ Updated 2026-12-25 19:32 UTC. **92 open roles** at 73 companies that post jobs o
 | 20 | [Storage Engineer (Senior)](https://www.stackbill.com/company/career.html) | Stackbill Private Limited | ? | [Careers page](https://www.stackbill.com/company/career.html) | Nov 13 | senior title, years not stated; location unclear |
 | 20 | [Virtualization Engineer (Senior)](https://www.stackbill.com/company/career.html) | Stackbill Private Limited | ? | [Careers page](https://www.stackbill.com/company/career.html) | Nov 13 | senior title, years not stated; location unclear |
 
-## Outside the US (9)
+## Outside the US (8)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
@@ -110,7 +109,6 @@ Updated 2026-12-25 19:32 UTC. **92 open roles** at 73 companies that post jobs o
 | 50 | [Software Engineer, Internal Tooling and Infrastructure](https://cortexrobot.ai/careers/software-engineer-internal-tooling-and-infrastructure/) | Cortex AI | Singapore | [✉ jobs@cortexrobot.ai](mailto:jobs@cortexrobot.ai?subject=Application%3A%20Software%20Engineer%2C%20Internal%20Tooling%20and%20Infrastructure%20%E2%80%93%20Cortex%20AI) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://getreliancehealth.com/careers/) | Reliance Health | Nigeria | [Careers page](https://getreliancehealth.com/careers/) | Nov 11 |  |
 | 45 | [Site Reliability Engineer](https://tyk.io/jobs/sre/) | Tyk | APAC | [Apply](https://apply.workable.com/tyk-technologies/j/A0C7C4347A/apply/) | Nov 11 | 3+ yrs exp |
-| 40 | [Senior DevOps Engineer](https://ooakdata.com/careers) | Ooak Data | Paris, France | [✉ contact@ooakdata.com](mailto:contact@ooakdata.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20Ooak%20Data) | Nov 24 | senior title, years not stated |
 | 37 | [Senior DevOps Engineer](https://meteorops.com/job/senior-devops-engineer) | MeteorOps | Remote | [Careers page](https://meteorops.com/job/senior-devops-engineer) | Nov 13 | senior title, years not stated |
 | 37 | [Senior DevOps Engineer (Hybrid, Israel)](https://meteorops.com/job/senior-devops-engineer-hybrid-israel) | MeteorOps | Remote | [Careers page](https://meteorops.com/job/senior-devops-engineer-hybrid-israel) | Dec 02 | senior title, years not stated |
 | 30 | [Senior AI Platform Engineer](https://www.guesty.com/careers-open-positions/co/israel/D2.374/senior-ai-platform-engineer/) | Guesty | Israel | [Careers page](https://www.guesty.com/careers-open-positions/co/israel/D2.374/senior-ai-platform-engineer/) | Nov 13 | 5+ yrs exp; senior title |

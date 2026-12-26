@@ -195,7 +195,7 @@ Yes. The server, the web reader and the iPhone, iPad, Mac and Android apps are a
 How is NewsBlur paid for?
 Readers pay for NewsBlur, with no ads. A free account follows up to 64 sites, and Premium ($36 a year), Premium Archive ($99 a year) and Premium Pro ($29 a month) pay for the servers.
 Is NewsBlur still being developed?
-Yes. NewsBlur 17 came out for iPhone, iPad, Mac and Android in November 2026, and the web reader keeps adding features, like restyling feeds and stories and custom keyboard shortcuts in December 2026.
+Yes. NewsBlur 18 came out for iPhone, iPad, Mac, Android and the web in December 2026 with a redesigned reader, customizable feed and story styles, custom keyboard shortcuts, Listen and AI briefings.
 What is NewsBlur built with?
 The server runs on Django, Celery, Elasticsearch, MongoDB, PostgreSQL, Redis and Node.js. The web reader uses jQuery, Backbone.js and Underscore.js, the iPhone, iPad and Mac apps are written in Swift and Objective-C, and the Android app in Kotlin.
 Keep reading

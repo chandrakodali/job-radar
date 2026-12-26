@@ -6,83 +6,87 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-The worst advice juniors get is "just build something"
-Real projects teach DNS and deployment
-Maame Afua A. P. Fordjour
-Dec 22
-# discuss
-# beginners
+2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between
+Vicente G. Reyes
+Dec 26
+# webdev
+# django
+# shopify
 # career
-156 reactions
-151 comments
-2 min read
-You Reviewed 800 Lines in 4 Minutes. The Diff Is the Wrong Unit 👀
-AheadKit
-Dec 25
-# programming
-# productivity
 1 reaction
 Add Comment
-9 min read
-Keep Your Identity Small: Hacker Spirit in the Post-AI Era
-Perrin Yong
-# ai
-15 min read
-How to Answer "Tell Me About a Time You Resolved a Conflict on Your Team" in an EM Interview
-RainbowRoadPrep
-# engineeringmanager
-# interview
-# leadership
-4 min read
-The outage I'm grateful for
-Kashif Manzer
-# devops
-3 min read
-Germany Tech Hiring Report: 9,167 Open Roles, €86.7k Median Salary and a Market That Is Becoming More Selective
-Farida Osman
-# hiring
-# salary
-6 min read
-I checked 299 active YC startups (1–50 people) — 1,155+ in my open dataset still have no careers page
-Saixb
-# startup
-# opensource
-Storymapping Products People Love - A case study
-Salem Evbogbai
-# productmanagement
-Querying 1,067 Live Remote LLM Coding-Eval & Agent-Benchmarking Contracts via JSON, RSS, or Zero-Auth MCP (Q1 2027)
-AITraining.jobs
-# machinelearning
-Stop spending an hour tailoring every resume
-Sarah Mitchell
-# jobs
-# resume
-A CV that sounds generated gets skipped in 7.4 seconds
-UfooAI
-What Production Bug Humbled You After You Thought You Were Senior?
-Devrim Ozcay | ProdRescue
-I passed a free Microsoft Applied Skills lab at exactly 70% — the timer is the real test
-Medavarapu Saathvik
-# microsoft
-# githubcopilot
-1 min read
-Trust Without Showing Your ID Card: A Bug Hunter Reads Society Protocol
-Wita Rostiyani
-# web3
-# security
-# blockchain
 5 min read
-STAR Answers for "Tell Me About a Failure" Questions: 10 Fictional Examples + a 60-Second Spoken Practice Drill
-CareerSoulmate
+The Underrated Luxury of Having Time to Think.
+Adam - The Developer ✨
+# productivity
+# mentalhealth
+# startup
+10 reactions
+1 comment
+7 min read
+The glory isn't actually that valuable
+Matt Cockayne
+# opensource
+# community
+# burnout
+Interviewers Never Say "Add a Queue." Learn to Hear the Symptom Instead
+Jash Ambaliya
+# systemdesign
+# interview
+# programming
+6 min read
+Forward Deployed Engineer: Jobs, Salary, Skills and How to Become One
+Naveed Ahmed
+# devops
+# ai
+2 min read
+Getting Seen, Getting Named
+Chaesang Jung
+# management
+# leadership
+# google
+CERT-In's "Crafty Falcon" Warning — How AI-Driven Fintech Attacks Work
+Skills 101
+# beginners
+Early Adopters Don’t Win by Being Early
+Akshit Behera
+# learning
+Two of these six hand you a certification you never sat an exam for
+Exametics
+# certification
+# cloud
+# security
+11 min read
+I Wrote a Plan for Missing My Own Deadlines — Because Waiting Is Part of the Job
+Kai Zhou
+# freelance
+Quiet Selling for Developers: Let the Demo Do the Talking
+Daniel Yang
+# indiehackers
+How to Ace a Payments Operations & Reconciliation Analyst Interview (With 2 Worked Case Studies)
+nhatminhdpl-sys
+# fintech
+# payments
+2027 US 1099 vs W-2 vs S-Corp Tax Comparison: Exact Break-Even Math & Embeddable Calculators
+jwrkh0943-ctrl
+# tax
+8 min read
+Track Changes on a Resume: What Can ATS Still See?
+Muhammad Ali Mughal
+# resume
 # jobsearch
-18 min read
+# ats
+ATS Resume Keywords for Engineering Roles: 12 Core Screening Terms + 8 Bonus Signals
+Aieras2026
+# engineering
+3 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
-How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
+How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 The 2026 Software Engineer Job Market in 6 Numbers
@@ -98,9 +102,9 @@ Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 The Ever Changing Profession of Software Engineering
 How to Navigate Software Engineering in 2027
 Company career page scraper: every open job from any company, by name or domain
-A Late Interviewer: The 30-Minute Rule and What to Say
 The mental toll of working in tech
 30 System Design Questions for Frontend & Fullstack Interviews
+How to follow up after an internship application
 I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
