@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**102 jobs**, newest first. Updated Sat Dec 26, 3:29 AM CST from 17,110 company job boards and other sources.
+**102 jobs**, newest first. Updated Sat Dec 26, 3:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 21 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,466 matching jobs that job sites and feeds listed this week, 524 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (13)](#saturday-dec-19-13)
 
@@ -187,6 +189,7 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 2:20 PM | [Senior IT Systems Engineer, AI & Automation](https://jobs.ashbyhq.com/voleon/100efb93-0b3e-43fb-991a-3ebe8374b443) | The Voleon Group | Remote, United States; New York City, N… (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:15 PM | [Senior Infrastructure Engineer](https://www.epirusinc.com/open-roles?gh_jid=6282576004) | Epirus | Torrance, California, United States | 45 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
 | 1:36 PM | [Systems Administrator](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/79155) | Staples | Richmond Hill, ON, Canada | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [1812 - Site Reliability Engineer (SRE)](https://apply.workable.com/sigmadefense/j/46FCE7BA2C/) | Sigma Defense | San Diego, California, United States +1… | 48 | rules: 3+ yrs exp; needs: security clearance |
 | 1:01 PM | [Sr. OpenShift Virtualization Engineer](https://ironbow-com.sandbox.hs-sites.com/job-details?gh_jid=5336042007) | Ironbowtechnologies | United States (remote) | 37 | rules: senior title, years not stated; needs: security clearance |
 | 12:59 PM | [Senior IT Systems Engineer](https://jobs.lever.co/atomcomputing/108aecd8-5449-479d-a448-28ebe9166d70) | Atom Computing | Boulder, CO (hybrid) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:52 PM | [System Administrator (C) - CNIC](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754150) | 33704Aa8 8475 45E8 B8A8 55E4D… | USA (remote) | 47 | rules: needs: Security Clearance |
@@ -407,7 +410,6 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | 11:48 AM | [Application and Cloud Security Engineer](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764911005) | Re:Build Manufacturing | United States - Remote (remote) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Network Engineer III](https://apply.workable.com/prosync/j/3BFB7D1CDD/) | Prosync | Columbia, Maryland, United States | 18 | rules: 12+ yrs exp; senior title; needs: active Top Secret |
 | date only | [System Administrator III](https://apply.workable.com/prosync/j/370258C957/) | Prosync | Annapolis Junction, Maryland, United St… | 18 | rules: 15+ yrs exp; senior title; needs: active Top Secret |
-| date only | [1812 - Site Reliability Engineer (SRE)](https://apply.workable.com/sigmadefense/j/46FCE7BA2C/) | Sigma Defense | San Diego, California, United States | 48 | rules: 3+ yrs exp; needs: security clearance |
 | date only | [Clearable Network Infrastructure Engineer I, Amazon Dedicated Cloud (…](https://www.amazon.jobs/en/jobs/10632587/clearable-network-infrastructure-engineer-i-amazon-dedicated-cloud-nidd) | Amazon Data Services, Inc. | Broomfield, Colorado, USA | 58 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | date only | [System Administrator](https://welker1.bamboohr.com/careers/79) | Welker1 | Sugar Land, Texas | 33 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior ASIC Design Verification Infrastructure and Tools Engineer – G…](https://nvidia.eightfold.ai/careers/job/893396994963) | Nvidia | Santa Clara, CA, US; Austin, TX, US; We… (remote) | 25 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
