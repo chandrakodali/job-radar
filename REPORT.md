@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**104 jobs**, newest first. Updated Fri Dec 25, 7:00 PM CST from 17,110 company job boards and other sources.
+**103 jobs**, newest first. Updated Fri Dec 25, 7:07 PM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 21 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14) · [Fri 18 (1)](#friday-dec-18-1)
+Coverage check: of 1,347 matching jobs that job sites and feeds listed this week, 483 (35%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (3)](#sunday-dec-20-3) · [Sat 19 (14)](#saturday-dec-19-14)
 
 ## Friday, Dec 25 (2)
 
@@ -145,12 +147,6 @@ Jump to: [Fri 25 (2)](#friday-dec-25-2) · [Thu 24 (6)](#thursday-dec-24-6) · [
 | date only | [Software Development Engineer, AmazonAPI Infrastructure](https://www.amazon.jobs/en/jobs/10633909/software-development-engineer-amazonapi-infrastructure) | Amazon.com Services LLC | Seattle, Washington, USA | 53 | 3+ yrs exp |
 | date only | [Sr. Specialist Partner Prgm Platform Operations](https://jobs.adidas-group.com/job/Gurgaon-Sr_-Specialist-Partner-Prgm-Platform-Operations-HR/1467159433/) | Adidas |  | 43 | 4+ yrs exp; senior title; location unclear |
 | 2:00 AM | [IT Systems Engineer, Senior](https://careers.pge.com/job/Oakland-IT-Systems-Engineer%2C-Senior-CA-94612/1440217700/) | PG&E | Oakland, CA, United States | 45 | 3+ yrs exp; senior title |
-
-## Friday, Dec 18 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 7:06 PM | [System Administrator (Internal IT)](https://jobs.smartrecruiters.com/Resultant/744000167980604-system-administrator-internal-it-) | Resultant | Indianapolis, IN, United States (hybrid) | 50 | 4+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (286)
 
