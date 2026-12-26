@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**175 jobs**, newest first. Updated Sat Dec 26, 3:53 PM CST from 17,110 company job boards.
+**176 jobs**, newest first. Updated Sat Dec 26, 4:30 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 238 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (2)](#saturday-dec-19-2)
+Coverage check: of 719 matching jobs that job sites and feeds listed this week, 224 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 26 (4)
+Jump to: [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (2)](#saturday-dec-19-2)
+
+## Saturday, Dec 26 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:22 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/fb2141f5-dcbd-4086-b271-ffe16b34c531) | True Talent Solutions Partners | San Francisco (onsite) | 70 | 1+ yrs exp; no future H-1B sponsorship; staffing/consulting firm: ver… |
 | 2:52 PM | [Robotics & Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=daafa0e1-0802-4a68-a080-88910c9f9b0e&ccId=19000101_000001&jobId=98020542_4&lang=en_US) | Daafa0E1 0802 4A68 A080 88910… | Springfield, MO | 85 | 0-2 yrs exp; entry level (from the text) |
 | 11:38 AM | [Software Engineer, RL Environments](https://jobs.ashbyhq.com/true-talent-solutions-partners/c8955cde-b76e-4e1f-8e3c-71ffe84fb095) | True Talent Solutions Partners | San Francisco (onsite) | 80 | 1+ yrs exp; sponsors visas; staffing/consulting firm: verify it's real |
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States +1 more | 85 | entry-level title; 1+ yrs exp; repost |
@@ -223,12 +226,14 @@ Jump to: [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [
 | 5:28 PM | [Seasonal Customer Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832297) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 75 | entry-level title; repost |
 | 5:27 PM | [Seasonal Administrative Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832289) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (955)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (957)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:23 PM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/47715cce-b8fc-4ccd-9873-71815b13fd29) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
+| 3:32 PM | [Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243566003?gh_jid=8243566003) | Varda Space | El Segundo, California, United States | 80 | rules: entry-level title; E-Verify; needs: ITAR |
 | 12:03 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/656d84ca-833b-475e-9f17-27750f569718) | True Talent Solutions Partners | Watertown (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:56 AM | [Software Engineer, Security](https://jobs.ashbyhq.com/true-talent-solutions-partners/94b32c70-f184-4267-a07d-80f67f4b942b) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 37 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:54 AM | [Forward Deployed Software Engineer, Tactical Edge](https://jobs.ashbyhq.com/true-talent-solutions-partners/c701e53d-7b2b-4e47-9a14-408727a149c8) | True Talent Solutions Partners | New York (onsite) | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
@@ -627,7 +632,5 @@ Jump to: [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [
 | date only | [Controls Software Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125634EXTERNALENGLOBAL) | Quest Global | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Data Center Operations Technician](https://www.amazon.jobs/en/jobs/10635047/data-center-operations-technician) | Amazon Data Services, Inc. | New Florence, Missouri, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [IT Systems Engineer](https://apply.workable.com/infotrack-us/j/BE8E14A11C/) | Infotrack Us | New York, New York, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [AI/ML Engineer](https://jobs.jobvite.com/altamiracorps/job/oQKfBfwa) | Altamira Technologies | Fairborn, OH, United States | 45 | rules: 5+ yrs exp; needs: TS/SCI clearance |
-| date only | [Remote Sensing Software Engineer](https://jobs.jobvite.com/altamiracorps/job/oNKfBfw7) | Altamira Technologies | Fairborn, OH, United States | 45 | rules: 8+ yrs exp; needs: TS/SCI clearance |
 
 </details>
