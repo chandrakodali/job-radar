@@ -18,18 +18,6 @@
   "core_remaining": 0,
   "pending": [
     {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/ca/nevada-city",
-      "label": "Nevada City",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/ca/pinole",
-      "label": "Pinole",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
       "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/ca/rancho-santa-fe",
       "label": "Rancho Santa Fe",
       "count": 1,
