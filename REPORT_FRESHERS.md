@@ -1,18 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**180 jobs**, newest first. Updated Sat Dec 26, 3:47 AM CST from 17,110 company job boards.
+**181 jobs**, newest first. Updated Sat Dec 26, 4:03 AM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 237 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (9)](#saturday-dec-19-9)
+Coverage check: of 667 matching jobs that job sites and feeds listed this week, 204 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Dec 26 (1)
+Jump to: [Sat 26 (2)](#saturday-dec-26-2) · [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (9)](#saturday-dec-19-9)
+
+## Saturday, Dec 26 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 2:52 PM | [Robotics & Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=daafa0e1-0802-4a68-a080-88910c9f9b0e&ccId=19000101_000001&jobId=98020542_4&lang=en_US) | Daafa0E1 0802 4A68 A080 88910… | Springfield, MO | 85 | 0-2 yrs exp; entry level (from the text) |
+| 3:25 AM | [Administrative Support Team Associate, Summerlin - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833196) | Macy's | Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
 ## Friday, Dec 25 (5)
 
@@ -228,7 +231,7 @@ Jump to: [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (5)](#friday-dec-25-5) · [
 | date only | [Tokyo Junior Mainframe Tester](https://careers.capgemini.com/job/Tokyo-Junior-Mainframe-Tester/1468061333/) | Capgemini |  | 58 | entry-level title; location unclear |
 | date only | [London AI Associate](https://careers.capgemini.com/job/London-AI-Associate/1460648933/) | Capgemini |  | 58 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (960)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (959)
 
 <details><summary>Show</summary>
 
