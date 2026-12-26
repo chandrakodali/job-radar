@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**182 jobs**, newest first. Updated Sat Dec 26, 3:24 AM CST from 17,065 company job boards.
+**180 jobs**, newest first. Updated Sat Dec 26, 3:47 AM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 237 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 667 matching jobs that job sites and feeds listed this week, 204 (30%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (11)](#saturday-dec-19-11)
+Jump to: [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (5)](#friday-dec-25-5) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (9)](#saturday-dec-19-9)
 
 ## Saturday, Dec 26 (1)
 
@@ -216,7 +214,7 @@ Jump to: [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (5)](#friday-dec-25-5) · [
 | 3:27 AM | [Administrative Support Team Associate, Lakeside Shopping Center - Par…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832398) | Macy's | Metairie, LA, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Vendor Stock Support Associate, Ala Moana Center - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832346) | Macy's | Honolulu, HI, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Saturday, Dec 19 (11)
+## Saturday, Dec 19 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -229,8 +227,6 @@ Jump to: [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (5)](#friday-dec-25-5) · [
 | date only | [Tokyo Junior Mainframe Developer](https://careers.capgemini.com/job/Tokyo-Junior-Mainframe-Developer/1468061133/) | Capgemini |  | 58 | entry-level title; location unclear |
 | date only | [Tokyo Junior Mainframe Tester](https://careers.capgemini.com/job/Tokyo-Junior-Mainframe-Tester/1468061333/) | Capgemini |  | 58 | entry-level title; location unclear |
 | date only | [London AI Associate](https://careers.capgemini.com/job/London-AI-Associate/1460648933/) | Capgemini |  | 58 | entry-level title; location unclear |
-| 3:25 AM | [Administrative Support Team Associate, Streets of South Point - Full …](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832250) | Macy's | Durham, NC, United States | 85 | entry-level title; 1+ yrs exp |
-| 3:25 AM | [Seasonal Administrative Support Team Associate, Fox Valley](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832235) | Macy's | Aurora, IL, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (960)
 
