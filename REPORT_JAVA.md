@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**29 jobs**, newest first. Updated Sat Dec 26, 2:26 PM CST from 17,110 company job boards and other sources.
+**29 jobs**, newest first. Updated Sat Dec 26, 3:02 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,424 matching jobs that job sites and feeds listed this week, 861 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
 
@@ -57,7 +59,7 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | 10:08 AM | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943) | JP Morgan Chase | Palo Alto, CA, United States; Tampa, FL… | 55 | 2+ yrs exp; requires Java |
 | 9:55 AM | [Software Engineer FullStack Azure Sr](https://softtek.eightfold.ai/careers/job/893399326799) | Softtek | MX (remote) | 32 | senior title, years not stated; location unclear; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (42)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (41)
 
 <details><summary>Show</summary>
 
@@ -100,7 +102,6 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | 2:06 PM (seen) | [San Jose CA United States Senior Software Engineer San Jose CA](https://discovermgs.avature.net/WorkMyWay/JobDetail/San-Jose-CA-United-States-Senior-Software-Engineer-San-Jose-CA/3438) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 2:06 PM (seen) | [Seattle WA United States Senior Software Engineer Seattle WA](https://discovermgs.avature.net/WorkMyWay/JobDetail/Seattle-WA-United-States-Senior-Software-Engineer-Seattle-WA/3437) | Discovermgs Avature Net |  | 15 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 2:06 PM (seen) | [Cleared Senior Software Developer](https://azusasolutions.catsone.com/careers/99566-General/jobs/16844529-Cleared-Senior-Software-Developer/) | Azusasolutions |  | 15 | rules: 8+ yrs exp; senior title; requires Java; needs: active TS/SCI |
-| 3:14 PM | [Senior Backend Engineer, Real-time Data](https://jobs.ashbyhq.com/Clera/1dfba7fb-6a1b-4eb4-bd3c-351af3c38a89) | Clera | remote | 25 | rules: 8+ yrs exp; senior title; location unclear; requires Java; ask… |
 | 11:49 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/f3b78216-c349-4c9f-880e-8ddda5865416) | True Talent Solutions Partners | Remote (remote) | 15 | rules: 6+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 12:49 AM | [Software Engineer III, OneSAF](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=340bcf7f-6e2a-408c-8463-00c0e70177ce&ccId=19000101_000001&jobId=9201484318719_2&lang=en_US) | 340Bcf7F 6E2A 408C 8463 00C0E… | Orlando, FL | 38 | rules: 3+ yrs exp; senior title; requires Java; needs: U.S. citizensh… |
 | 9:59 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&ccId=9201870712342_179&jobId=9201883565905_200&lang=en_US) | 3E0B4A5D 028D 41C6 Be9E A5B22… | Westborough, MA | 23 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
