@@ -1,16 +1,16 @@
 # Auto Radar: latest matches
 
-Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Thu Dec 24, 08:25 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Fri Dec 25, 11:54 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (0)
 
 Nothing posted in the last 24 hours.
 
-## Found in the last 60 days, posted earlier (2250)
+## Found in the last 60 days, posted earlier (2252)
 
-Showing the 400 best of 2250; the rest are in the full history file.
+Showing the 400 best of 2252; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -345,6 +345,7 @@ Showing the 400 best of 2250; the rest are in the full history file.
 | 76 | [Rotational Development Program - Systems Engineer - PS](https://jobs.smartrecruiters.com/BoschGroup/744000167502279-rotational-development-program-systems-engineer-ps) | Bosch | Farmington Hills, MI, United States | Dec 16 | Simulink, MATLAB, Requirements engineering, CAN/CAN FD, Automotive software, Simulation a… | Powertrain/engine/transmission, Vehicle/bench testing | 1+ yrs; no visa sponsorship |
 | 76 | [System Engineer- Vehicle Cockpit Unit](https://jobs.smartrecruiters.com/BoschGroup/744000167508509-system-engineer-vehicle-cockpit-unit-) | Bosch | Plymouth, MI, United States (hybrid) | Dec 16 | C, Requirements engineering, C++, CAN/CAN FD, ECU software, Requirements-based testing, I… | HIL testing, Vector CANoe/CANalyzer, Test automation script… | 1+ yrs |
 | 76 | [Software Engineer, Motion Control](https://careers.withwaymo.com/jobs?gh_jid=8504748) | Waymo | Mountain View, CA, USA | Dec 21 | Functional safety, Embedded software, C++, Controls/algorithms, Code reviews, Vehicle dyn… | HIL testing, State estimation (Kalman) | 4+ yrs |
+| 76 | [Software Development Engineer lI](https://nidec.wd1.myworkdayjobs.com/Nidec/job/North-AmericaUSAIllinoisSt-Charles-IL/Software-Development-Engineer-lI_R0018400) | Nidec | North America/USA/Illinois/St. Charles,… | Dec 21 | Simulink, AUTOSAR Classic, ASPICE, MATLAB, C, CAN/CAN FD, Embedded software, Static analy… | Device drivers/BSP, Hardware design (FPGA/PCB/analog), dSPA… | 4+ yrs |
 | 76 | [Electrical Integration Engineer - Diagnostics Development](https://jobs.lever.co/zoox/3df75a6f-5655-4054-bbe2-686c82b18659) | Zoox | Foster City, CA (onsite) | Dec 21 | Model-based design, ISO 26262, Functional safety, Requirements engineering, CAN/CAN FD, E… | Hardware design (FPGA/PCB/analog), Automotive Ethernet/SOME… | 3+ yrs (MS path) |
 | 76 | [Electrical Integration Engineer - Diagnostic and System Validation](https://jobs.lever.co/zoox/96b83ac2-8729-4b0b-af38-a865725a68b7) | Zoox | Foster City, CA (onsite) | Dec 21 | Model-based design, ISO 26262, Steer-by-wire, Functional safety, CAN/CAN FD, Requirements… | HIL testing, Automotive Ethernet/SOME-IP, UDS/diagnostics, … | 5+ yrs (MS path) |
 | 75 | [Senior Staff Engineer Embedded Software (f/m/div)](https://infineon.eightfold.ai/careers/job/563808971242157) | Infineon | Ilmenau, Thuringia, DE (onsite) | Jun 16 | ISO 26262, Functional safety, ASPICE, MISRA C, C, CAN/CAN FD, Embedded software, Requirem… | Device drivers/BSP, Vector CANoe/CANalyzer, Motor control, … | 6+ yrs; stretch: senior-level title; open 149 days |
@@ -413,7 +414,6 @@ Showing the 400 best of 2250; the rest are in the full history file.
 | 74 | [Control Systems Engineer, Advanced Controls and Integration](https://jobs.lever.co/thea.energy/880c534f-1816-452f-a2e1-a9df1138202d) | Thea Energy | Kearny, NJ (onsite) | Jun 21 | Simulink, MATLAB, Controls/algorithms, Simulation and modeling, Python, Git | – | 2+ yrs; open 149 days |
 | 74 | [Field Application Engineer (PTV)](https://apply.workable.com/vectornorthamerica/j/A1221A51A6/) | Vector North America | Novi, Michigan, United States | Jul 08 | Simulink, AUTOSAR Classic, MIL testing, SIL testing, MATLAB, CAN/CAN FD, ECU software, Em… | HIL testing, NI tools (LabVIEW/TestStand/VeriStand), Vector… | 3+ yrs; open 149 days |
 | 74 | [Senior Embedded Controls Engineer – Scanning Systems](https://jobs.lever.co/aeva/288aa800-56ed-4538-9f2b-ec7d50dbf932) | Aeva | Mountain View, CA (onsite) | Aug 11 | Embedded software, MATLAB, C, Controls/algorithms, Vehicle dynamics/chassis, Python | Motor control, Microcontrollers | 3+ yrs; open 136 days |
-| 74 | [Embedded Software Engineer (Firmware) - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8122134) | DoorDash | San Francisco, CA | Aug 11 | Functional safety, C, CAN/CAN FD, Embedded software, C++, Vehicle dynamics/chassis | Device drivers/BSP, Microcontrollers | 4+ yrs; open 136 days |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1360 in the last 60 days)
 
