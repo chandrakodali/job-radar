@@ -1,6 +1,6 @@
 # Auto Radar: latest matches
 
-Watching **17,146 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,202 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Thu Dec 24, 08:25 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
@@ -8,9 +8,9 @@ Last new match: **Thu Dec 24, 08:25 PM EST**. Score is 0–100 and uses no AI: t
 
 Nothing posted in the last 24 hours.
 
-## Found in the last 60 days, posted earlier (2252)
+## Found in the last 60 days, posted earlier (2250)
 
-Showing the 400 best of 2252; the rest are in the full history file.
+Showing the 400 best of 2250; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -115,7 +115,6 @@ Showing the 400 best of 2252; the rest are in the full history file.
 | 81 | [Application Calibration Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000158833669-application-calibration-engineer) | Bosch | Plymouth, MI, United States | Oct 30 | ADAS, Requirements engineering, Embedded software, MATLAB, Automotive software, Controls/… | Calibration (XCP/INCA/CANape), Vehicle/bench testing | 3+ yrs |
 | 81 | [Embedded Software Control Systems Engineer](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Milford-Michigan-United-States-of-America/Embedded-Software-Control-Systems-Engineer_JR-202614358) | General Motors | Milford, Michigan, United States of Ame… (hybrid) | Nov 04 | Simulink, SIL testing, Embedded software, MATLAB, C, Controls/algorithms, Git | HIL testing, Calibration (XCP/INCA/CANape), Powertrain/engi… | 5+ yrs |
 | 81 | [Controls Engineer - Product Engineering](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Controls-Engineer---Product-Engineering_R2026-4450) | BorgWarner | Arden - North Carolina - USA | Nov 08 | Simulink, Functional safety, MATLAB, Requirements engineering, CAN/CAN FD, V-model, Autom… | – | 5+ yrs |
-| 81 | [Controls Engineer](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Controls-Engineer_R2026-4452) | BorgWarner | Arden - North Carolina - USA | Nov 08 | Simulink, Functional safety, MATLAB, Requirements engineering, CAN/CAN FD, V-model, Autom… | – | 5+ yrs |
 | 81 | [DAT2.X AEB Software Integration Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73257) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Nov 09 | Simulink, ADAS, Functional safety, MATLAB, ECU software, Controls/algorithms, Software in… | HIL testing, dSPACE, Vector CANoe/CANalyzer, Calibration (X… | 1+ yrs |
 | 81 | [Senior Embedded Software Engineer](https://eaton.eightfold.ai/careers/job/687239519335) | Eaton | Raleigh, NC, US (hybrid) | Nov 12 | C, Embedded software, Requirements engineering, C++, Simulink, Model-based design, Requir… | Inverter/power electronics | 3+ yrs |
 | 81 | [DAT Feature and Software Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73264) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Nov 12 | AUTOSAR Classic, ASPICE, Requirements engineering, IBM DOORS/DNG, SWC/RTE design, Jenkins… | Calibration (XCP/INCA/CANape), Test automation scripting | 4+ yrs; sponsors visas |
@@ -414,6 +413,7 @@ Showing the 400 best of 2252; the rest are in the full history file.
 | 74 | [Control Systems Engineer, Advanced Controls and Integration](https://jobs.lever.co/thea.energy/880c534f-1816-452f-a2e1-a9df1138202d) | Thea Energy | Kearny, NJ (onsite) | Jun 21 | Simulink, MATLAB, Controls/algorithms, Simulation and modeling, Python, Git | – | 2+ yrs; open 149 days |
 | 74 | [Field Application Engineer (PTV)](https://apply.workable.com/vectornorthamerica/j/A1221A51A6/) | Vector North America | Novi, Michigan, United States | Jul 08 | Simulink, AUTOSAR Classic, MIL testing, SIL testing, MATLAB, CAN/CAN FD, ECU software, Em… | HIL testing, NI tools (LabVIEW/TestStand/VeriStand), Vector… | 3+ yrs; open 149 days |
 | 74 | [Senior Embedded Controls Engineer – Scanning Systems](https://jobs.lever.co/aeva/288aa800-56ed-4538-9f2b-ec7d50dbf932) | Aeva | Mountain View, CA (onsite) | Aug 11 | Embedded software, MATLAB, C, Controls/algorithms, Vehicle dynamics/chassis, Python | Motor control, Microcontrollers | 3+ yrs; open 136 days |
+| 74 | [Embedded Software Engineer (Firmware) - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8122134) | DoorDash | San Francisco, CA | Aug 11 | Functional safety, C, CAN/CAN FD, Embedded software, C++, Vehicle dynamics/chassis | Device drivers/BSP, Microcontrollers | 4+ yrs; open 136 days |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1360 in the last 60 days)
 
