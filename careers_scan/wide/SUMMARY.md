@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-25.
+Updated 2026-12-26.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,11 +8,11 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 25137
-- 2: 143444
-- 3: 407312
-- 4: 119875
-- 5: 38946
+- 1: 25082
+- 2: 143454
+- 3: 407348
+- 4: 119880
+- 5: 38950
 - 9: 128998
 
 ## By category
@@ -20,29 +20,29 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - unknown: 128998
 - ats: 54141
 - blocked: 3829
-- careers_page_unclear: 378657
-- doc: 1569
-- email: 68970
+- careers_page_unclear: 378692
+- doc: 1570
+- email: 68947
 - external_board: 9575
-- form: 98042
+- form: 98019
 - js_only: 621
-- no_careers_page: 56159
-- no_openings: 28655
-- robots_disallowed: 9779
+- no_careers_page: 56164
+- no_openings: 28656
+- robots_disallowed: 9783
 - unreachable: 24717
 
 ## By us
 
 - unknown: 128998
 - non_us: 49479
-- unknown: 381840
-- us: 303395
+- unknown: 381836
+- us: 303399
 
 ## By via
 
 - unknown: 128998
-- archive: 59253
-- live: 675461
+- archive: 59309
+- live: 675405
 
 ## Tier 1 sites
 
@@ -100,7 +100,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Septic Service in Kansas City (honey-wagonkc.com)
-- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -108,6 +107,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & volunteer opportunities (reusemn.org)
 - & with Ingonyama (ingonyama.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
+- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - -CUSTOMER VALUE- (rtizen.com)
 - . (mcmastermse.com)
@@ -223,6 +223,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
+- 3D Architectural Visualization (yantramstudio.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
@@ -245,4 +246,3 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3PL Systems (3plsystems.com)
 - 3rd Element Consulting (3rdelementconsulting.com)
 - 3SCube Engineering Consultants (3scube.com)
-- 3sixty (3sixtyaroma.net)
