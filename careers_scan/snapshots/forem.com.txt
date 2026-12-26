@@ -6,80 +6,79 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between
-Vicente G. Reyes
-Dec 26
-# webdev
-# django
-# shopify
-# career
-1 reaction
-Add Comment
-5 min read
 The Underrated Luxury of Having Time to Think.
+Shifting from startup chaos to deliberate pacing
 Adam - The Developer ✨
+Dec 26
 # productivity
 # mentalhealth
 # startup
-10 reactions
-1 comment
+# career
+25 reactions
+10 comments
 7 min read
-The glory isn't actually that valuable
-Matt Cockayne
-# opensource
-# community
-# burnout
-Interviewers Never Say "Add a Queue." Learn to Hear the Symptom Instead
-Jash Ambaliya
-# systemdesign
-# interview
-# programming
-6 min read
-Forward Deployed Engineer: Jobs, Salary, Skills and How to Become One
-Naveed Ahmed
-# devops
-# ai
-2 min read
-Getting Seen, Getting Named
-Chaesang Jung
-# management
-# leadership
-# google
-CERT-In's "Crafty Falcon" Warning — How AI-Driven Fintech Attacks Work
-Skills 101
-# beginners
-Early Adopters Don’t Win by Being Early
-Akshit Behera
-# learning
-Two of these six hand you a certification you never sat an exam for
-Exametics
-# certification
-# cloud
-# security
-11 min read
-I Wrote a Plan for Missing My Own Deadlines — Because Waiting Is Part of the Job
+2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between
+Vicente G. Reyes
+# webdev
+# django
+# shopify
+4 reactions
+1 comment
+5 min read
+I Recorded My Own Missed Deadlines. Here's Why That's a Feature
 Kai Zhou
-# freelance
-Quiet Selling for Developers: Let the Demo Do the Talking
-Daniel Yang
-# indiehackers
-How to Ace a Payments Operations & Reconciliation Analyst Interview (With 2 Worked Case Studies)
-nhatminhdpl-sys
-# fintech
-# payments
-2027 US 1099 vs W-2 vs S-Corp Tax Comparison: Exact Break-Even Math & Embeddable Calculators
-jwrkh0943-ctrl
-# tax
-8 min read
-Track Changes on a Resume: What Can ATS Still See?
-Muhammad Ali Mughal
-# resume
-# jobsearch
-# ats
-ATS Resume Keywords for Engineering Roles: 12 Core Screening Terms + 8 Bonus Signals
-Aieras2026
-# engineering
+# softwareengineering
+1 reaction
+Add Comment
+2 min read
+Two AI Agents, One Job Search: What I Learned Coordinating Sona and Chitti
+Chandrashekar Goud Kalali
+# ai
+# testing
+1 min read
+Why Boolean Search Misses Modern Engineers (And Where Semantic Retrieval Actually Helps)
+Muhammad Zohaib
+# recruiting
+# hiring
+4 min read
+Ontario Ghost Job Rules 2027: 5 Lines to Check Before You Apply
+Simant Dhakal
+# canada
+# jobs
+# qa
+"No one here is writing code anymore": what replaces typing as the core engineering skill
+Thomas Eide
+A Feature Is Not Done Just Because It Works on My Screen
+Anwar Ali
+# beginners
+# learning
+I translated seven reports into seven plain sentences
+Mario Fang
+# sysadmin
+# selfhosted
 3 min read
+Only 4 entry data engineer roles in 200 US postings
+Sarah Mitchell
+# resume
+# dataengineering
+How to Calculate Your Real 2027 Freelance Hourly Rate (With the Updated 2027 IRS Brackets & $192,300 Social Security Cap)
+Adrian Cruz
+# freelance
+# taxes
+8 min read
+2027 US Skilled Trades License Reciprocity & State Pay Data (51 Jurisdictions, Free JSON API)
+Cole Burns
+# opendata
+# api
+How to write an SOP someone else can actually run on day one
+RankThread
+How to write software engineer resume bullet points, with before and after examples
+Mubeen Jawed
+SaaS data analyst interview questions, and how to answer them
+Frank @ Four-Leaf
+# interview
+# technical
+# interviewprep
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -94,18 +93,18 @@ The Software Engineering Job Market, 2027 to 2031: What the Data Says
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
 Frontend in the Age of AI
+Becoming a Software Developer in 2027: What Should You Learn?
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
-Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
+Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
 How to Navigate Software Engineering in 2027
-Company career page scraper: every open job from any company, by name or domain
-The mental toll of working in tech
+A Late Interviewer: The 30-Minute Rule and What to Say
 30 System Design Questions for Frontend & Fullstack Interviews
-How to follow up after an internship application
 I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+Company career page scraper: every open job from any company, by name or domain
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account
