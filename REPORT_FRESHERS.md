@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**181 jobs**, newest first. Updated Sat Dec 26, 10:41 AM CST from 17,065 company job boards.
+**175 jobs**, newest first. Updated Sat Dec 26, 11:04 AM CST from 17,110 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-239 repeat listings (same company and title in another place or on another source) are merged into one row.
+238 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 693 matching jobs that job sites and feeds listed this week, 214 (30%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (9)](#saturday-dec-19-9)
+Jump to: [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (11)](#thursday-dec-24-11) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11) · [Sat 19 (3)](#saturday-dec-19-3)
 
 ## Saturday, Dec 26 (3)
 
@@ -217,21 +215,15 @@ Jump to: [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [
 | 3:27 AM | [Administrative Support Team Associate, Lakeside Shopping Center - Par…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832398) | Macy's | Metairie, LA, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Vendor Stock Support Associate, Ala Moana Center - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832346) | Macy's | Honolulu, HI, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Saturday, Dec 19 (9)
+## Saturday, Dec 19 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:28 PM | [Seasonal Customer Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832297) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 75 | entry-level title; repost |
 | 5:27 PM | [Seasonal Administrative Support Associate, Part Time - Aventura](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832289) | Ebwh Fa Us2 Oraclecloud Com | Miami, FL, United States | 85 | entry-level title; 1+ yrs exp |
 | 11:48 AM | [Machine Learning Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c4bf7b11-dd7a-411d-9fc6-d4f80170736b) | True Talent Solutions Partners | Seattle (onsite) | 73 | 1+ yrs exp; sponsors visas; staffing/consulting firm: verify it's real |
-| 11:03 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/507d65f9-1bd4-4447-b595-804892ef9572) | Clera | San Francisco (onsite) | 85 | entry level (from the text); sponsors visas; repost |
-| date only | [Post Merger Integration Associate](https://apply.workable.com/planetart/j/CE6E9A33FB/) | PlanetArt | Calabasas, California, United States | 85 | entry-level title; 1+ yrs exp; repost |
-| date only | [Bangalore LAYER 1 DEVELOPER I 8 TO 12 YEARS I BENGALURU](https://careers.capgemini.com/job/Bangalore-LAYER-1-DEVELOPER-I-8-TO-12-YEARS-I-BENGALURU/1460159033/) | Capgemini |  | 58 | entry-level title; location unclear |
-| date only | [Tokyo Junior Mainframe Developer](https://careers.capgemini.com/job/Tokyo-Junior-Mainframe-Developer/1468061133/) | Capgemini |  | 58 | entry-level title; location unclear |
-| date only | [Tokyo Junior Mainframe Tester](https://careers.capgemini.com/job/Tokyo-Junior-Mainframe-Tester/1468061333/) | Capgemini |  | 58 | entry-level title; location unclear |
-| date only | [London AI Associate](https://careers.capgemini.com/job/London-AI-Associate/1460648933/) | Capgemini |  | 58 | entry-level title; location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (955)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (954)
 
 <details><summary>Show</summary>
 
