@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**169 jobs**, newest first. Updated Sun Dec 27, 4:52 PM CST from 17,114 company job boards.
+**169 jobs**, newest first. Updated Sun Dec 27, 5:30 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-240 repeat listings (same company and title in another place or on another source) are merged into one row.
+239 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 752 matching jobs that job sites and feeds listed this week, 249 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (55)](#monday-dec-21-55) · [Sun 20 (5)](#sunday-dec-20-5)
 
@@ -103,8 +105,8 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:00 PM | [Technical Customer Care Specialist I](https://jobs.dayforcehcm.com/en-US/vitu/CANDIDATEPORTAL/jobs/5157) | Vitu | US | 75 | entry-level title |
 | 9:22 PM | [Administrative Support Associate](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/202934) | Northwell Health | Valley Stream, Nassau, United States +4… | 85 | entry-level title; 0-2 yrs exp |
 | 8:50 PM | [QA Receiving Inspector I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8fc55aea-97a2-4103-914f-6a4acdee552c&ccId=19000101_000001&jobId=9207763870968_107&lang=en_US) | 8Fc55Aea 97A2 4103 914F 6A4Ac… | Fairfield, CA | 85 | entry-level title; 1+ yrs exp |
-| 5:28 PM | [Receiving Support Associate, Part Time - Willowbrook](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832831) | Ebwh Fa Us2 Oraclecloud Com | Wayne, NJ, United States +2 more | 75 | entry-level title |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, South Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832795) | Macy's | Miami Beach, FL, United States | 75 | entry-level title; repost |
+| 5:28 PM | [Receiving Support Associate, Part Time - Willowbrook](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832831) | Ebwh Fa Us2 Oraclecloud Com | Wayne, NJ, United States +1 more | 75 | entry-level title |
 | 4:38 PM | [Data Partnerships Associate](https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d) | Mercor | San Francisco (onsite) | 90 | entry-level title; 0-2 yrs exp |
 | 4:20 PM | [IT Field Desktop Technician](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116564) | Grant Thornton | Philadelphia, PA, United States | 75 | 1+ yrs exp |
 | 4:07 PM | [Security Associate- Full time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28678) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States (onsite) | 90 | entry-level title; 1+ yrs exp |
@@ -217,12 +219,13 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:00 PM | [Information Security Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1389) | Gmppu | Concord, NC, US | 75 | entry-level title |
 | 11:00 PM | [Certified Coder - Marshall Ob-Gyn](https://jobs.dayforcehcm.com/en-US/marshallhealth/CANDIDATEPORTAL/jobs/12807) | Marshallhealth | Huntington, WV, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (799)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (800)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:00 PM | [Automation Engineer Powell Automation Advanced Engineering](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7909) | Powell | Houston, TX, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:11 PM | [iOS Engineer](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) | The New York Times | New York, NY | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:21 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/9402b3c3-8622-411a-b7c9-9aea2f12486b) | True Talent Solutions Partners | Watertown (onsite) | 60 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 12:20 PM | [Solutions Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c43f7e7d-7b4c-4fc9-a193-53dd4e4b121f) | True Talent Solutions Partners | New York; Munich; London +1 more (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -622,6 +625,5 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:14 AM | [QPU Software Engineer](https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008) | QuEra Computing | Boston, MA, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:12 AM | [IT Operations Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017588396-it-operations-engineer) | Harvard University | Cambridge, MA, United States (hybrid) | 80 | rules: 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
 | 11:03 AM | [Project Support Specialist](https://job-boards.greenhouse.io/jensenhughes/jobs/5517610008) | Jensenhughes | Columbia, Maryland, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Security and Loss Prevention Specialist, NA](https://www.amazon.jobs/en/jobs/10635072/security-and-loss-prevention-specialist-na) | Amazon.com Services LLC | Fort Wayne, Indiana, USA +5 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
