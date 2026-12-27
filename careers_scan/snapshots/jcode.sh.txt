@@ -241,105 +241,68 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-20 · 6d ago
-Changes since v1.11.7
+2026-12-27 · today
+Changes since v1.12.0
 Automatically listed from commit messages.
-commit Require transport evidence for checked cached prompts, not for context estimates
-commit Distinguish partial native and mirrored lifecycle coverage from disjoint response reports
-commit Persist coverage gaps without transcript rows through journal, rewind, recovery and fork
-commit Keep omitted responses visible to CLI coverage, replay and productivity totals
-commit Invalidate incomplete runtime, roster and history totals on silent or mirrored agent responses
-commit Align foreground run hooks and streamed prompt counts, preserve missing counters and clear rewound context
-commit Expire hosted identity at inference boundaries without losing request-scoped quota failover
-commit Replace corrected live worker measurements and suppress throughput across silent or partial calls
-commit Release v1.11.8
-commit Replace live TUI call snapshots, withdraw stale cache and keep incomplete turn rates unknown
-commit Preserve absent versus measured-zero OAuth directions in daily and lifetime usage
-commit Sample compaction once per accepted response and retire stale prompt and cache observations
-commit Announce accepted Gemini Interactions before local receipt and usage evidence
-commit Give the remote Done flush test more than a frame of paced text
-commit Keep /usage status and account identity visible on narrow provider cards
-commit Discard live usage and cache state on same-session rewinds
-commit Settle TUI attempt usage independently of accepted prompt and cache state
-commit Run auxiliary validation workflows only on manual dispatch
-commit Limit on-demand CI to five release platform results and native integration tests
-commit Document dispatch-only platform checks and advisory stable CI
-commit Explain manual preflight and report advisory release CI accurately
-commit Negotiate and validate typed phone session actions on reported local sessions
-commit Sync initial phone-created metadata without exposing blank or debug sessions
-commit Create idle local repo, home and saved-fork sessions from phone actions
-commit Exercise laptop session actions through a busy serverless daemon and local tool worker
-fix keep native citation markers out of streamed answers
-fix match rendered citations in WebSocket continuations
-fix reconcile citation details across status and content frames
-fix send one complete hosted input before tool execution
-commit Separate serverless dashboard status decode, index and retirement benchmarks
-commit Carry worker read images into live and saved serverless tool receipts
-commit Join dashboard sessions by borrowed key and sort deterministic row offsets once
-docs update downloads badge
-commit Reuse painted dashboard rows across scrolling, cursor and spinner frames
-commit Wake the dashboard when a read completes and retire old telemetry on its poller
-commit Pool dashboard admin reads and reuse the status response buffer
-commit Propagate per-turn inline HTML renderer support through hosted inference without granting it to the next client
-commit Validate dashboard status UTF-8 once per poll instead of per JSON string
-commit Honor explicit HTML support on direct Mobile Cloud submissions only
-commit Parse each dashboard version once for ordering, labels and freshness
-commit Paint preclipped dashboard lines directly and borrow common column padding
-commit Bound dashboard percentages and keep reload and replay checks lint-clean
-commit Scope synced phone preview requests to one live turn and preserve complete bounded HTML inputs
-commit Keep optional CPU load diagnostics unavailable on Android libc
-commit Recheck laptop presence after a phone session's first upload
-commit Embed reviewed CLI comparisons and refresh only opted-in stable Discord posts
-commit Carry the scoped preview marker through both native serverless agent loops
+commit Model account health as independent quota and cooldown transitions
+commit Rank implicit subscriptions alongside enrolled keys and recheck automatic failover consent
+commit Distinguish fresh OpenAI quota recovery from missing windows, errors and cache refreshes
+commit Retry stalled desktop receipt checks after Stop and explain held follow-ups
+commit Keep automatic OAuth selection intent across onboarding, splits and legacy session restore
+feat scope mobile close requests to idle opted-in views
+commit Opt local TUI viewers into safe mobile session close requests
+commit Bind Mobile close requests to the original idle daemon attachments
+commit Apply ordered native account transitions and only propagate confirmed quota resets
+commit Carry timestamped subscription evidence across vault bootstrap and long-lived relay turns
+commit Treat proven hosted upload timeouts as unsent and recover the draft
+commit Allow bounded progress on authenticated native turn uploads
+commit Retry one verified pre-dispatch upload refusal under the original hosted turn ID
+commit Repaint hosted failures and recovered drafts without waiting for input
+commit Isolate legacy daemon quota invalidation from persisted reset evidence
+commit Reconcile trusted quota evidence with independent tenant blockers before credential selection
+commit Retire superseded dated vault denials across probes, pinned turns and cold starts
+commit Retry model-specific 403s within the consented pool without cooling the whole account
+commit Advertise per-turn quota admission and verify passive proxy persistence
+commit Display both runtime and client patch versions in Activity without clipping
+commit Return a terminal Bash receipt from capable Windows workers
+commit Show model-link losses, deadlines and provider codes separately in Activity
+commit Exercise single Windows terminal receipts on retiring reverse sockets
+commit Keep one actionable unknown-outcome warning after a model worker fails
+commit Do not bury the terminal receipt under a late progress update
+commit Recognize the released worker’s buffered update after a confirmed Bash completion
+commit Explain why a legacy receipt is missing without exposing device data
+commit Point model plan and HTTP 404 failures to the relevant catalog and endpoint
+commit Keep plan, catalog and endpoint hints distinct across gateway generations
+commit Count confirmed model losses, unavailable renewals and missing receipts in passive turn reports
+commit Reconcile newer cross-process quota evidence before refusing a cached native route
+commit Integrate current master and separate live quota relays from receipt-only v3 clients
+commit Broker expiring GitHub OAuth grants for Mobile and relay only current Git access
+commit Integrate verified hosted receipt, worker and Activity fixes after quota and Mobile updates
 docs update weekly stars chart
-commit Let pinned todo hosts match the progress rail and counts to their chrome
-commit Persist enforced OpenAI login quotas and expose exact routing deadlines
-commit Keep serving login identity and quota reset dates through native provider errors
-commit Check implicit subscriptions against current quota and eligible pool members before sending
-commit Preflight hosted vault routes with persisted quota and honor provider reset times independently of retries
-commit Wait for the final serverless socket without blocking terminal input
-commit Isolate account routing fixtures from the TUI usage mirror and model metadata cache
-commit Retain quota deadlines during read-only refreshes and unconfirmed resets
-commit Limit concurrent hosted workers without capping a session’s worker history
-commit Scope local serverless relays to compatible authenticated sessions
-commit Share authenticated interactive daemons and confirm CLI model pins before dispatch
-commit Exercise shared serverless launches and crash recovery in offline PTYs
-commit Retain approved relay failover after a quota rejection without a serving receipt
-commit Keep confirmed hosted follow-up attachments in the local transcript without echoing media
-commit Sync a sanitized stopped-turn notice without advancing the transcript cursor
-commit Require explicit, current, idle phone consent to unpin a quota-rejected account
-commit Sync small validated videos alongside mobile transcript thumbnails
-commit Do not infer reload continuations from a terminally failed user turn
-commit Deliver bounded tool and prompt video attachments to opted-in mobile sessions
-commit Explain exact hosted quota errors when restoring TUI history
-commit Bind accepted manual fallback retries to the saved failed input
-commit Offer an explicit same-model retry when a pinned relay login is spent
-commit Bind managed sandbox authority to verified native serverless turns
-commit Dispatch /model auto-account instead of selecting a model from the preview
-commit Keep new quota recovery clients off relays that ignore retry receipts
-commit Negotiate managed sandbox access on enrolled native serverless turns
-commit Do not infer a reload from an unacknowledged pinned relay prompt
-commit Let serverless chats manage their own sandbox without device fallback
-commit Keep enrolled hosted chat available when the reverse device transport is offline
-commit Retire cold turn records and isolate sandbox releases between conversations
-commit Document explicit managed workspace selection and device-independent chat
-commit Reconcile the scoped env sandbox publication with the shared checkout
-commit Separate sandbox-capable native clients from earlier interactive relay pools
-commit Integrate native sandbox relay discovery alongside current client compatibility
-commit Measure fresh local and pooled serverless terminals in isolated Linux namespaces
-commit Avoid unused daemon broadcasts and grow diagnostic and compaction buffers on demand
-commit Release the local transcript after durable remote metadata updates
-commit Derive displayed selection rows on demand from retained styled spans
-commit Reuse identical immutable tool prefixes within local daemons
-commit Bound interactive worker pools and box cold CLI launch futures
-commit Share the discard-only event sink for live headless workers
-commit Release cached logical assistant rows on idle hibernation
-commit Share prompt and copy text across prepared frames, picker previews and badges
-commit Exercise scripted five-turn PSS with real tools and validated per-session histories
-commit Use shared handles in the observer ring while retaining owned event delivery
-v1.11.7
-2026-12-19 · 7d ago
+commit Count confirmed OpenRouter reservations and committed HTTPS stream loss separately
+commit Show exact cost, login refresh and committed stream EOF hints in Activity
+commit Recover only bare tenant OpenAI HTTPS draft EOF in the owning agent
+commit Keep long mobile histories on journal replay within a pooled ID budget
+commit Bound row buffer growth on long terminal history appends
+commit Check rendered image destinations before invalidating mobile journals
+commit Stream verified mobile ACK prefixes instead of retaining temporary transcripts
+commit Reconnect blank panels to their transient session after daemon exec
+commit Keep interrupted OpenAI drafts from reopening a rotating account pool
+commit Follow verified journal extensions during cold mobile scans without rebuilding the transcript
+commit Preserve original subscription recovery across older quota writers
+commit Retain active quota denials across untyped writes and mark explicit invalidations
+commit Distinguish selected-account quota and worker model access in hosted turn counts
+commit Keep mobile ACKs on journal replay when older writers sample revisions early
+commit Keep unrelated provider caches cold during idle checkpoints and compaction polls
+commit Follow verified nonempty journal appends between scheduling and open
+v1.12.0
+One chat across your phone and computer
 Release highlights.
+highlight If your computer goes offline, follow an eligible hosted OpenAI or Claude reply on your phone and continue in the same chat
+highlight Start a session from your phone in the project or home folder on your connected computer, or fork a saved conversation there
+highlight Give one trusted Cloud chat full shell and file access as your user with jcode server share --session <chat-id> until you press Ctrl+C
+v1.11.7
+2026-12-19 · 8d ago
 highlight Separate incomplete legacy sessions from priced telemetry and require transport evidence
 highlight Preserve missing lifecycle counters as NULL in D1 without changing response rollups
 highlight Preserve private root-worker prices and invalidate hosted serving evidence on every call and retry
@@ -378,13 +341,4 @@ highlight Repair named OAuth renewal failures in the live gateway turn
 highlight Index serverless telemetry once per poll and render visible rows only
 highlight Price current OpenAI and Anthropic models, dated snapshots and service tiers
 highlight Make the sandbox dashboard visible and usable with a minimal desktop PATH
-v1.11.2
-highlight Guide each CLI release through scene review and verified post-publication gallery updates
-highlight Document gateway fallback detection and safe proxy recovery
-highlight Keep recovery switches and transient proxy releases through gateway outages
-highlight Open serverless sessions at a scrollable resume-style account router
-highlight Replay matching example sessions in real CLI releases and export verified Kitty comparisons
-highlight docs: gateway generations must only Want the auth proxy
-highlight Export anonymous session routing facts for serverless dashboard replay
-highlight Defer needrestart restarts for rolling gateways and shared parity proxy
 in maintenance

@@ -14,71 +14,73 @@ Dec 26
 # mentalhealth
 # startup
 # career
-25 reactions
-10 comments
+27 reactions
+17 comments
 7 min read
-2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between
-Vicente G. Reyes
-# webdev
-# django
-# shopify
-4 reactions
-1 comment
-5 min read
-I Recorded My Own Missed Deadlines. Here's Why That's a Feature
-Kai Zhou
-# softwareengineering
-1 reaction
-Add Comment
-2 min read
-Two AI Agents, One Job Search: What I Learned Coordinating Sona and Chitti
-Chandrashekar Goud Kalali
+Work with Purpose
+Danielle Heberling
 # ai
-# testing
-1 min read
-Why Boolean Search Misses Modern Engineers (And Where Semantic Retrieval Actually Helps)
-Muhammad Zohaib
-# recruiting
-# hiring
+# opinion
+Add Comment
 4 min read
-Ontario Ghost Job Rules 2027: 5 Lines to Check Before You Apply
-Simant Dhakal
-# canada
-# jobs
-# qa
-"No one here is writing code anymore": what replaces typing as the core engineering skill
-Thomas Eide
-A Feature Is Not Done Just Because It Works on My Screen
-Anwar Ali
+10 Things I Learned as a Coding Bootcamp Grad
+Coding Bootcamp Guides
+Dec 27
 # beginners
-# learning
-I translated seven reports into seven plain sentences
-Mario Fang
-# sysadmin
-# selfhosted
-3 min read
-Only 4 entry data engineer roles in 200 US postings
-Sarah Mitchell
-# resume
-# dataengineering
-How to Calculate Your Real 2027 Freelance Hourly Rate (With the Updated 2027 IRS Brackets & $192,300 Social Security Cap)
-Adrian Cruz
-# freelance
-# taxes
-8 min read
-2027 US Skilled Trades License Reciprocity & State Pay Data (51 Jurisdictions, Free JSON API)
-Cole Burns
-# opendata
-# api
-How to write an SOP someone else can actually run on day one
-RankThread
-How to write software engineer resume bullet points, with before and after examples
-Mubeen Jawed
-SaaS data analyst interview questions, and how to answer them
-Frank @ Four-Leaf
+# webdev
+# codenewbie
+1 comment
+12 min read
+SDE2 Frontend Interview Questions: What to Actually Prepare in 2027
+Rishabh Srivastava
+# frontend
 # interview
-# technical
-# interviewprep
+# softwareengineering
+5 min read
+I Coded for 6 Years on 4GB RAM. Now I'm Building From My Phone.
+Pawan Kumar
+# opensource
+# programming
+Five lines that cost you the candidate you wanted
+Osama Qotb
+# hiring
+# management
+# jobs
+2 min read
+Linux 7.4's Record Merge Window and AI Bug Fixes — Explained for Students
+Skills 101
+6 min read
+We checked 78 public PDFs on UK recruitment sites: all 78 carried hidden metadata
+RedactLocal
+# privacy
+# security
+# data
+Databricks Interview Process & Questions (2026)
+Kevin Liu
+17 min read
+OpenAI Research Scientist Interview Process
+13 min read
+I Weighed "IaC Is Dead" Against the Case for Infrastructure Engineers in the AI Era
+SeaOtter ( Kentaro Mori )
+# devops
+# infrastructure
+14 min read
+Why 90% of Data Analyst Candidates Fail This A/B Testing Case Study (Interactive Lab + Python)
+DeskKit India
+# dataanalytics
+# datascience
+# sql
+3 min read
+Change request vs bug: handle post-launch website fixes
+Davon Wilson
+# freelance
+10 min read
+I Prepared 14 Bids for Freelance Work. Then the Bottleneck Became a $9.99 Button.
+Kai Zhou
+Interviewing Software Developers in 2026
+Stevie Bennett
+# developers
+# softwaredevelopment
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
