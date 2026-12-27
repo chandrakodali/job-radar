@@ -1,29 +1,12 @@
-We're Hiring
-Build Radar and
+Careers at Skyhook
+We have no open roles right now.
+We'll post new roles here when we're hiring again. If you'd like to introduce yourself anyway, write to careers@skyhook.io .
+What we build
+Our small team builds two products for engineers who run Kubernetes.
+Radar
+We build an open-source Kubernetes UI and MCP server in Go and TypeScript. You can follow development in public through issues, pull requests, and weekly releases.
+Explore Radar on GitHub
 Skyhook Platform
-We are a small team building two Kubernetes products: Radar , an open-source Kubernetes UI and MCP server, and Skyhook Platform , an internal developer platform for teams without a platform team.
-Work on Radar
-Open source under Apache 2.0, built in Go and TypeScript in a public GitHub repo
-A release every week, with issues and pull requests from the community
-An MCP server and AI investigations that agents use on live clusters
-See the code on GitHub
-Work on Skyhook Platform
-Builds, deployments and rollouts that run in customers' own clouds
-GitOps with Argo CD, preview environments and auto-scaling across AWS, GCP, Azure and OCI
-Working directly with the teams who ship on it every day
-Read about Skyhook Platform
-Why Skyhook
-More than just a job
-We're building something meaningful, and we want you to be part of it.
-Remote-Friendly
-Some roles are fully remote, others are hybrid in Tel Aviv. We're flexible.
-Competitive Equity
-Meaningful ownership in a small company building two Kubernetes products.
-Flexible PTO
-Take the time you need. We trust you to manage your own schedule.
-Open Positions
-Find your next role
-We're looking for talented people to join our growing team.
-Don't see the right role?
-We're always looking for exceptional people. Send us your resume and tell us how you'd like to contribute.
-Get in Touch
+We build the internal developer platform teams use to deploy and run services in their own cloud - GitOps, preview environments, and rollouts without a dedicated platform team.
+Explore Skyhook Platform
+Meet the founders

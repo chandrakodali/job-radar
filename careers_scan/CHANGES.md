@@ -1,370 +1,444 @@
 # Careers page changes
 
-Checked 2026-12-27 07:51 UTC: 1757 pages, 35 changed, 9 look like new postings.
+Checked 2026-12-27 18:40 UTC: 1757 pages, 35 changed, 21 look like new postings.
 
-## [Employment Hero](https://employmenthero.com/jobs/)
+## [Balance](https://www.getbalance.com/careers/)
 
-- added: Disability Support Worker
-- added: IM WITH YOU
-- added: Southport, Queensland 4215
-- added: • A$28 – A$40
-- added: Posted 21 hours ago
-- added: Residential Care – Youth Worker
-- added: MANAWISE Care Pty Ltd
-- added: Ipswich, Queensland 4305
-- added: Entry Level
-- added: Townsville, Queensland 4810
-- added: Browns Plains, Queensland 4118
-- added: North Lakes, Queensland 4509
-- added: Mackay, Queensland 4740
-- added: 763 jobs available
-- added: 564 jobs available
-- removed: OSHC Service Coordinator/Responsible Person
-- removed: Patches Therapy Services
-- removed: Cottesloe, Western Australia 6011
-- removed: Mid-level Senior
-- removed: Posted 20 hours ago
+- added: Join Balance
+- added: Join us in shaping the systems that power how businesses buy and sell and grow.
+- added: Open Position
+- added: Filter by:
+- added: No open positions match the selected filters.
+- added: Engineering
+- added: Tech Lead
+- added: Bulgaria · Full-time · Intermediate
+- added: Sales
+- added: Business Development Team Lead
+- added: Tel-Aviv · Full-time · Intermediate
+- added: Strategic Partnerships
+- added: New York · Full-time · Intermediate
+- removed: Please wait while your request is being verified...
+
+## [CANCOM](https://career.cancom.com/)
+
+- added: Show more
+- added: Load Video
+- added: Always unblock Vimeo
+- added: Brilliant as an individual, unbeatable as a team.
+- added: Join us on our journey into the digital future! Thanks to our modern IT solutions, we create new business potential and improve the collaboration of people in all aspects of life.
+- added: 5,300 employees do everything to simplify collaboration in all aspects of life thanks to CANCOM IT solutions. We think innovatively, work agilely and stand for sustainable business. Find out more abou
+- added: This is us
+- added: Discover your career level
+- added: Young Professional
+- added: Professional
+- added: Dive into the special CANCOM spirit!
+- added: Our corporate culture is definitely something special. We have tried to put the “CANCOM spirit” into words. Why don’t you take a look at it and discover more about our values.
+- added: Our corporate culture
+- added: Join our Digital Journey!
+- added: Have a look at our many jobs.
+- removed: Please wait while your request is being verified...
 
 ## [Forem](https://dev.to/t/career)
 
-- added: 27 reactions
-- added: 17 comments
-- added: Work with Purpose
-- added: Danielle Heberling
-- added: # opinion
-- added: 10 Things I Learned as a Coding Bootcamp Grad
-- added: Coding Bootcamp Guides
-- added: Dec 27
-- added: # codenewbie
-- added: 12 min read
-- added: SDE2 Frontend Interview Questions: What to Actually Prepare in 2027
-- added: Rishabh Srivastava
-- added: # frontend
-- added: I Coded for 6 Years on 4GB RAM. Now I'm Building From My Phone.
-- added: Pawan Kumar
-- removed: 25 reactions
-- removed: 10 comments
-- removed: 2026 in Review: Oatopia, Rev6, Two Agencies, and the Things I Built in Between
-- removed: Vicente G. Reyes
-- removed: # django
+- added: DEV.to feels human, while LinkedIn feels like a robot town.
+- added: Comments echo the "Thrilled to announce" fatigue
+- added: EffessDev
+- added: for The Third Cup
+- added: # discuss
+- added: # networking
+- added: # writing
+- added: 36 reactions
+- added: 14 comments
+- added: I changed how I write on DEV for 14 days. Here's the data.
+- added: Kashif Manzer
+- added: Backend Engineer Jobs in Europe: What 917 Job Postings Tell Us About the Market
+- added: Farida Osman
+- added: # backend
+- added: Your hourly rate is a guess until you divide by the hours you actually work
+- removed: The Underrated Luxury of Having Time to Think.
+- removed: Shifting from startup chaos to deliberate pacing
+- removed: Adam - The Developer ✨
+- removed: # mentalhealth
+- removed: 27 reactions
+
+## [Four Growers](https://fourgrowers.com/careers/)
+
+- added: Join Us
+- added: Help us Feed the World & Develop the Future of Agriculture
+- added: Working at Four Growers isn’t a job, it’s a calling.
+- added: When you work here, it means that you’re willing to be a part of a group of ambitious, future-focused professionals who are dedicated to solving the most challenging issues facing food production.
+- added: We are a close-knit team of people who love food, robotics, and understand the importance of making sure everyone has access to fresh produce.
+- added: Sitting at the intersection of hardware and software, we bring together the best and brightest from around the world to create innovative products that redefine the agriculture industry.
+- added: Are you ready for your next challenge?
+- added: Browse the open positions below and apply today!
+- added: Don’t see a job that fits?
+- added: If you’re unable to find a match but are still interested in working with us, please send us a message using careers@fourgrowers.com .
+- removed: Please wait while your request is being verified...
 
 ## [Giveffect](https://www.giveffect.com/careers)
 
-- added: Suspicious activity detected.
-- added: Your IP address (3.42.157.108) has been blocked from the system. If you think this has been done in error, please contact support at support@giveffect.com.
-- removed: Careers
-- removed: Giveffect is a thoughtful nonprofit technology company.
-- removed: *ONLY hiring for individuals who live in NY, NJ, GA, or CA*
-- removed: About Giveffect
-- removed: There are 1.5M nonprofit organizations in the US with over 20 million employees. Yet, this sector is frequently overlooked and under-resourced!
+- added: Careers
+- added: Giveffect is a thoughtful nonprofit technology company.
+- added: *ONLY hiring for individuals who live in NY, NJ, GA, or CA*
+- added: About Giveffect
+- added: There are 1.5M nonprofit organizations in the US with over 20 million employees. Yet, this sector is frequently overlooked and under-resourced!
+- added: Giveffect provides the #1 all-in-one software designed exclusively for nonprofits. Our platform is focused to connect and automate nonprofit organizations by seamlessly integrating fundraising, volunt
+- added: The Giveffect team is passionate about empowering nonprofits in advancing their missions by leveraging powerful technology.
+- added: We are looking to expand our team and hope you'll join us!
+- added: Job Openings
+- added: Nonprofit Solutions Consultant (Sales)
+- added: SEO & Digital Marketing Specialist
+- added: Director of Strategic Partnerships
+- added: Social Media and Content Marketing
+- added: Client Success Representative
+- added: Data Migration Analyst
+- removed: Suspicious activity detected.
+- removed: Your IP address (3.42.157.108) has been blocked from the system. If you think this has been done in error, please contact support at support@giveffect.com.
 
-## [Jcode](https://jcode.sh/careers)
+## [Hack Reactor Remote](https://www.hackreactor.com/learn-to-code/coding-careers/)
 
-- added: 2026-12-27 · today
-- added: Changes since v1.12.0
-- added: commit Model account health as independent quota and cooldown transitions
-- added: commit Rank implicit subscriptions alongside enrolled keys and recheck automatic failover consent
-- added: commit Distinguish fresh OpenAI quota recovery from missing windows, errors and cache refreshes
-- added: commit Retry stalled desktop receipt checks after Stop and explain held follow-ups
-- added: commit Keep automatic OAuth selection intent across onboarding, splits and legacy session restore
-- added: feat scope mobile close requests to idle opted-in views
-- added: commit Opt local TUI viewers into safe mobile session close requests
-- added: commit Bind Mobile close requests to the original idle daemon attachments
-- added: commit Apply ordered native account transitions and only propagate confirmed quota resets
-- added: commit Carry timestamped subscription evidence across vault bootstrap and long-lived relay turns
-- added: commit Treat proven hosted upload timeouts as unsent and recover the draft
-- added: commit Allow bounded progress on authenticated native turn uploads
-- added: commit Retry one verified pre-dispatch upload refusal under the original hosted turn ID
-- removed: 2026-12-20 · 6d ago
-- removed: Changes since v1.11.7
-- removed: commit Require transport evidence for checked cached prompts, not for context estimates
-- removed: commit Distinguish partial native and mirrored lifecycle coverage from disjoint response reports
-- removed: commit Persist coverage gaps without transcript rows through journal, rewind, recovery and fork
+- added: The Next Chapter of Hack Reactor
+- added: For more than a decade, Hack Reactor helped launch thousands of careers in technology. Today, we’re proud to continue that mission through Galvanize , where our focus has evolved to helping organizati
+- added: Explore Enterprise Solutions
+- added: Visit Galvanize.com
+- added: To Our Alumni Community:
+- added: Thank You
+- added: Hack Reactor’s success has always been driven by the incredible community behind it. To every student, graduate, instructor, hiring partner, and advocate who has been part of this journey, thank you.
+- added: Your achievements helped shape one of the most recognized brands in technology education. Whether you’re developing software, leading teams, launching companies, or mentoring others, you remain an imp
+- added: Why We’re Evolving
+- added: The technology workforce has changed significantly in recent years. Organizations across every industry are navigating AI transformation, cybersecurity challenges, cloud adoption, and rapidly changing
+- added: To meet these evolving needs, we have shifted our focus from consumer career-training programs to enterprise workforce development and technology training under the Galvanize brand.
+- added: How Galvanize Helps Organizations
+- added: Galvanize partners with enterprises, government agencies, and mission-driven organizations to build workforce capabilities that support measurable business outcomes.
+- added: OUR Solutions Include:
+- added: AI & Emerging Technology Enablement
+- removed: Please wait while your request is being verified...
 
-## [Ooak Data](https://ooakdata.com/careers)
+## [LionSher](https://lionsher.com/careers/)
 
-- added: Engineering
-- added: Lead ML Engineer
-- added: Paris, France
-- added: Lead Software Engineer
-- added: Senior Data Engineer
-- added: Senior DevOps Engineer
-- added: Senior Software Engineer
-- added: Finance
-- added: Head of Finance
-- added: Operations
-- added: Senior Operations Manager
-- added: People
-- added: Senior Technical Recruiter
-- added: Product
-- added: Head of Product
-- removed: Our open roles could not be loaded just now. See them on Workable .
+- added: Careers
+- added: We’re on the hunt for innovative, driven, and curious individuals. We hire extraordinary talent who are looking to solve tough problems and build amazing products. We are an inclusive culture that pro
+- added: Our Workflow and Benefits
+- added: At LionSher Technologies, we help customers build amazing galleries and sliders for their sites. Our customers depend on our products for not only their passions but their livelihoods.
+- added: With a combined 35M+ downloads, our products are the highest rated and recommended photo gallery and slider plugins in the WordPress ecosystem.
+- added: You’ll work with a team of A-players who value your perspective and input. We work in a collaborative environment, where everyone depends on one another and everyone is a key player.
+- added: Work from Home
+- added: We are a 100% remote company. You can choose to work from home or anywhere that has internet. We value people that are self-motivated to produce results without someone looking over their shoulder.
+- added: Paid Time Off
+- added: We all need time away to recharge, travel, take care of personal stuff, or spend time with family and friends. We offer PTO days and official company holidays. After 1 year, you’ll get Responsible PTO
+- added: Company Retreats
+- added: Our team gets together once a year for a week to share what we’ve learned as well as to hang out and enjoy spending time with the people we work with. All expenses paid.
+- added: Annual Bonuses
+- added: We value our team and their hard work which is why we offer annual performance bonuses.
+- added: Paid Parental Leave
+- removed: Please wait while your request is being verified...
 
-## [PumpGTM](https://pumpgtm.com/solutions/hiring-signals)
+## [Massive Pixel Creation](https://massivepixel.io/careers/)
 
-- added: Hank Case study
-- added: Obsinto Case study
-- added: Adapt
-- added: Rachel Taylor GTM, Adapt
-- added: Dhravya Shah Founder and CEO, Supermemory
-- added: pumpGTM has been the best (and only) outbound tool that has REALLY solved all my pains
-- added: we have really been pumping after that 👀 the whole team is hooked and we have an insane reply rate too.
-- added: Read on X
-- added: “ PumpGTM found exactly the right leads for my business and reaches out to them, automatically ”
-- added: More from Dhravya
-- added: “ And my product is on auto growth. Let me show you my LinkedIn. Everyone is replying back to my messages. And it's all powered by PumpGTM. It's finding the people, messaging them, carrying out the co
-- added: Read the story
-- added: “ I love how easy it is to hook up different accounts . It's been working really good, and I'm gonna keep bringing on new accounts in here, just because of how useful it is. ”
-- added: Eric Sabshon Co-founder and COO, Hank
-- added: More from Eric
-- removed: $5M raised
-- removed: $2M raised
-- removed: ByteAsk $1M raised
-- removed: Docmost 22k+ GitHub stars Case study
-- removed: Keiki Y Combinator Spring 2025
+- added: Services
+- added: Web Development
+- added: React
+- added: Node.js
+- added: Vue
+- added: WordPress
+- added: WooCommerce
+- added: Laravel
+- added: Product Type
+- added: e-Commerce
+- added: Web App
+- added: SaaS App
+- added: Ideation & Evaluation
+- added: UX/UI Design
+- added: MVP Development
+- removed: Please wait while your request is being verified...
 
-## [Saleor](https://saleor.io/)
+## [Moving Atoms](https://movingatoms.ai/careers/)
 
-- added: 711,339
-- added: 3,323,178
-- added: 9 days ago 3.23.56
-- added: 20 days ago 3.22.78
-- added: 3.23.56 9 days ago
-- added: 3.22.78 20 days ago
-- removed: 2,623,563
-- removed: 6,650,468
-- removed: 8 days ago 3.23.56
-- removed: 19 days ago 3.22.78
-- removed: 3.23.56 8 days ago
+- added: Email founders@movingatoms.ai
+- removed: Email [email protected]
+
+## [ownCloud](https://owncloud.com/career/)
+
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798386777 uolcn 1798386777 wo@kr 1798386777 
+- added: Please send us your application via e-mail to moc.d 1798386777 uolcn 1798386777 wo@kr 1798386777 ow 1798386777 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798296737 uolcn 1798296737 wo@kr 1798296737 
+- removed: Please send us your application via e-mail to moc.d 1798296737 uolcn 1798296737 wo@kr 1798296737 ow 1798296737 – We will get back to you as soon as possible.
+
+## [Qovery](https://www.qovery.com/careers)
+
+- added: Recap: Hype or reality? 10 claims about AI and SRE from our SREday NYC talk
+- added: Read the recap
+- removed: Replay: The migration takes 2 weeks. Deciding to do it takes 6 months
+- removed: Watch the replay
+
+## [Revenir](https://www.revenir.ai/careers/)
+
+- added: Revenir is revolutionising VAT and tax reclaims. If you’re passionate about fintech and disrupting financial legacy systems, come and join us.
+- added: At Revenir we are committed to bringing together a diverse and talented team that is driven and committed to helping solve the headache that is VAT reclaims.
+- added: Internally, we encourage an open, collaborative, inclusive and fun working environment. We believe in everyone being able to show up to work as themselves and actively foster an environment where ever
+- added: Benefits
+- added: 💰 Competitive Salary + Equity
+- added: We offer fair compensation, and a share option scheme will be made available to high performers.
+- added: Revenir has proactive pay increases to reflect growing responsibilities.
+- added: 🌍 Hybrid Flexibility
+- added: We expect the team to be in the office on a Monday, Tuesday and Thursday as we believe this is key to creating the best company culture and key to our work.
+- added: Having said that we are outcome-focused, and we know things come up, so we are also flexible on this front.
+- added: Flexible working hours- We trust you to work enough hours to do your job well and get the work done. We do not clock watch at Revenir. However, we do expect you to be online during core working hours.
+- added: 🏖️ Holiday
+- added: 25 days’ a year, plus bank holidays. You can also carry over a max of 5 days. The holiday year runs from 1st January to 31st December.
+- added: ❤️ Wellbeing First
+- added: A culture that respects work-life balance, access to cycle to work scheme and paid sick leave.
+- removed: Please wait while your request is being verified...
+
+## [Skyhook](https://www.skyhook.io/careers)
+
+- added: Careers at Skyhook
+- added: We have no open roles right now.
+- added: We'll post new roles here when we're hiring again. If you'd like to introduce yourself anyway, write to careers@skyhook.io .
+- added: What we build
+- added: Our small team builds two products for engineers who run Kubernetes.
+- added: Radar
+- added: We build an open-source Kubernetes UI and MCP server in Go and TypeScript. You can follow development in public through issues, pull requests, and weekly releases.
+- added: Explore Radar on GitHub
+- added: We build the internal developer platform teams use to deploy and run services in their own cloud - GitOps, preview environments, and rollouts without a dedicated platform team.
+- added: Explore Skyhook Platform
+- added: Meet the founders
+- removed: We're Hiring
+- removed: Build Radar and
+- removed: We are a small team building two Kubernetes products: Radar , an open-source Kubernetes UI and MCP server, and Skyhook Platform , an internal developer platform for teams without a platform team.
+- removed: Work on Radar
+- removed: Open source under Apache 2.0, built in Go and TypeScript in a public GitHub repo
+
+## [SmartHelio](https://smarthelio.com/careers/)
+
+- added: Careers
+- added: O p e n r o l e s i n Z u r i c h a n d B a n g a l o r e — j o i n t h e t e a m b e h i n d s o l a r ' s A I l a y e r .
+- added: join us
+- added: Come, Let's Create Change. Together.
+- added: SmartHelio is first and foremost a global and diverse family, whose each member comes from a different part of the world. What brings us together is our passion and high motivation to make solar energ
+- added: If you are highly motivated to make an impact, passionate about renewable energies, and have a great team spirit, contact us now to join an exciting journey at SmartHelio!
+- added: Join us
+- added: Current Openings
+- added: Performance Engineer - Customer Success Team
+- added: We’re looking for a Performance Engineer. You’ll work directly on solar and storage plant performance, analyzing data, identifying root causes of losses, and translating AI-driven insights into concre
+- added: Noida, India
+- added: Job description
+- added: Business Development Manager (only EU citizen)
+- added: We’re looking for a Business Development Manager to join our team in Lausanne, Switzerland . This is an opportunity to be at the forefront of accelerating the adoption of sustainable energy across the
+- added: Lausanne, Switzerland
+- removed: Please wait while your request is being verified...
+
+## [Swadesi Way](https://swadesiway.com/explore)
+
+- added: Showing 1–12 of 179 results
+- added: Fruits & Veggies (Delhi NCR)
+- added: Organic Strawberry
+- added: ₹ 200.00
+- added: Add Item
+- added: This product has multiple variants. The options may be chosen on the product page
+- added: 200 g
+- added: Organic Strawberry quantity
+- added: Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg
+- added: ₹ 160.00
+- added: 1 kg
+- added: Organic Regular Bananas (Cavendish) (Semi-Ripe) 7pcs/kg quantity
+- added: Organic Fuyu Persimmons (4pcs/ kg)
+- added: ₹ 500.00
+- added: Organic Fuyu Persimmons (4pcs/ kg) quantity
+- removed: Please wait while your request is being verified...
+
+## [Tumult](https://tumult.com/jobs/)
+
+- added: Hype
+- added: Whisk
+- added: Reflect
+- added: Store
+- added: Support
+- added: Forums
+- added: Blog
+- added: About Us
+- added: Tumult is building the next
+- added: generation of apps for web design.
+- added: We capture the bleeding edge of web browser technology into tools used by top creative pros. Knowing a great artist can only become great when using the right tool, we value flexibility, precision, an
+- added: About Tumult
+- added: Tumult is building the next generation of apps for web design. We capture the bleeding edge of web browser technology into tools used by top creative pros. Knowing a great artist can only become great
+- added: Our initial product, Hype , has been used to produce HTML5-based animations, infographics, ebook educational content, games, personal web pages, and everything in between. Hype has won the Macworld Ed
+- added: Founded by two Apple veterans, Tumult is backed by Y Combinator. Aside from this small funding, we’re proud to have bootstrapped a profitable company. Our team is headquartered in San Francisco. The w
+- removed: Please wait while your request is being verified...
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Dad shares ‘complaints’ about his toddler’s restaurant business and it’s too adorable
-- added: Education
-- added: 20 words that are commonly used incorrectly in the English language
-- added: Kids
-- added: Little girl entered a talent show without telling her mom, and the crowd was here for it
-- added: Entire graduating class shows up at their kindergarten teacher’s house for a surprise thanks
-- added: Why didn’t people smile in old-timey photographs? Smiling meant something different back then.
-- added: Identity
-- added: Photographer doesn’t force young girls to smile in photos and the results are powerful
-- added: Heather Wake & Upworthy Staff
-- added: Science
-- added: Former Secret Service agent reveals ‘spy trick’ for getting someone to do exactly what you want
-- added: Tod Perry & Upworthy Staff
-- added: Pets
-- added: Four guys write a letter asking to walk their new neighbor’s dog. The dog writes back.
-- removed: Mom took her teenage son to the ER, and the doctor seriously doubted their relationship
-- removed: Generations
-- removed: 17 Great Depression recipes people still cook today during hard times
-- removed: Finance
-- removed: Frugal people share the best money-saving advice from parents and grandparents they still use
+- added: Mom took her teenage son to the ER, and the doctor seriously doubted their relationship
+- added: Generations
+- added: 17 Great Depression recipes people still cook today during hard times
+- added: Finance
+- added: Frugal people share the best money-saving advice from parents and grandparents they still use
+- added: Comedian nails the differences in how each generation arrives at someone’s home
+- added: Grandma offers wake-up call for grandparents who can’t stop buying the grandkids presents
+- added: 12 times people completely misunderstood what an acronym or emoji actually means
+- added: Annie Reneau & Upworthy Staff
+- added: Ethan Hawke lovingly explains why dogs ‘get life’ more than most humans do
+- added: Cecily Knobler
+- added: Wholesome
+- added: Dad and daughter’s Christmas ‘Magic Potty’ has collected 12,468 pounds of food for families
+- added: Tod Perry
+- added: Nostalgia
+- removed: Dad shares ‘complaints’ about his toddler’s restaurant business and it’s too adorable
+- removed: Education
+- removed: 20 words that are commonly used incorrectly in the English language
+- removed: Kids
+- removed: Little girl entered a talent show without telling her mom, and the crowd was here for it
+
+## [Verve Systems](https://www.vervesys.com/solutions/)
+
+- added: Launch your own
+- added: software brand
+- added: in days, not months
+- added: Verve Systems white-label suite lets you resell enterprise-grade software under your own brand - fully customised, quick deployment and low development cost.
+- added: Explore Solutions
+- added: Free Consultation
+- added: What is white label?
+- added: Your Brand! Our Solution!
+- added: White-labelling means you get fully built, tested software, rebranded as your own product without writing a single line of code.
+- added: Go to market faster
+- added: Launch your branded solution in days, not months
+- added: Zero tech overhead
+- added: No need to build, maintain, or manage infrastructure
+- added: Fully brand-owned experience
+- added: Your logo, domain, design, and customer journey
+- removed: Please wait while your request is being verified...
+
+## [VSHN AG](https://www.vshn.ch/en/jobs/)
+
+- added: About
+- added: Jobs
+- added: Open positions
+- added: We’re in the comfortable situation to have hit the right nerve with our solutions: contrary to “hosters” and “outsourcers” we collaborate intensively with our customers and differently to “consultants
+- added: Why VSHN – The DevOps Company?
+- added: You can find many good reasons for VSHN as an employer here . Another benefit of being an open source company is that our Employee Handbook is also open source!
+- added: Employee benefits
+- added: Employee benefits Canada
+- added: Is it really fun working with us?
+- added: See how our employees rate us on Kununu:
+- added: We are also holders of the Transparent Company Award by Swissdevjobs.ch :
+- added: We are Kununu Top Company 2022.
+- removed: Please wait while your request is being verified...
+
+## [Willings Inc](https://willings-inc.com/en/join-us)
+
+- added: Join us
+- added: “To enrich the lives of others.”
+- added: Everyone has their own definition of work, but at Willings, we define work this way.
+- added: We would like you to take on insane challenges and Remarkable adventures.
+- added: Willings is currently recruiting for all positions.
+- added: For more information, please contact us using the form below.
+- added: Requirements
+- added: Positions
+- added: Sales Consultant (New client development)
+- added: HR Consultant (Support for existing clients and candidates)
+- added: In-house designer (UI/UX of company’s services, design of promotional materials, etc.)
+- added: Project Manager (Planning/Execution of in-house services)
+- added: Full Stack Engineer (Development of in-house services [India office])
+- added: Bridge Operations (Negotiation / Relationship building with IIT [India office])
+- added: Accounting Administrator
+- removed: Please wait while your request is being verified...
 
 ## [Zidisha](https://www.zidisha.org/careers.html)
 
-- added: 309,834
-- added: $21,516,077
-- added: 464,779
-- added: 56 % raised · $16 to go
-- added: 17 % raised · $46 to go
-- added: 0 % raised · $91 to go
-- added: Fresh fruits and vegetables
-- added: Nairobi, Kenya
-- added: By Stacy Food Retail
-- removed: 309,828
-- removed: $21,514,521
-- removed: 464,765
-- removed: 95 % raised · $1 to go
-- removed: Expanding my beef farming
+- added: 15 % raised · $28 to go
+- added: Farming inputs
+- added: Choma, Zambia
+- added: By Veronica Farming
+- added: 37 % raised · $23 to go
+- added: 11 % raised · $37 to go
+- added: PA system, sound speakers & guitars
+- added: Kitwe, Zambia
+- added: By Paul Entertainment
+- added: 17 % raised · $47 to go
+- removed: 20 % raised · $19 to go
+- removed: School fees for my children
+- removed: Mazabuka, Zambia
+- removed: By Rex Education
+- removed: 56 % raised · $16 to go
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-27T07:50:04.594Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-26T18:25:32.462Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-27T18:38:59.108Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-27T07:50:04.594Z"}
 
 ## [Aspora](https://aspora.com/) (minor change)
 
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 27 Dec 2026, 7:48 AM UK time.
-- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 26 Dec 2026, 6:23 PM UK time.
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 27 Dec 2026, 6:37 PM UK time.
+- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 27 Dec 2026, 7:48 AM UK time.
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: backup s3
-- added: red hat virtualization backup
-- added: mysql backup
-- removed: tape backup software
-- removed: server tape backup
-- removed: proxmox backup
-
-## [Balance](https://www.getbalance.com/careers/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Join Balance
-- removed: Join us in shaping the systems that power how businesses buy and sell and grow.
-- removed: Open Position
-- removed: Filter by:
-- removed: No open positions match the selected filters.
-
-## [CANCOM](https://career.cancom.com/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Show more
-- removed: Load Video
-- removed: Always unblock Vimeo
-- removed: Brilliant as an individual, unbeatable as a team.
-- removed: Join us on our journey into the digital future! Thanks to our modern IT solutions, we create new business potential and improve the collaboration of people in all aspects of life.
+- added: backup systems
+- added: active directory backup
+- removed: red hat virtualization backup
+- removed: mysql backup
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-160156
-- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-156693
+- added: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-160589
+- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-160156
 
-## [Cityfurnish](https://cityfurnish.com/pages/careers) (minor change)
+## [ContraForce](https://www.contraforce.com/careers) (minor change)
 
-- added: Code PAYDAY
-- removed: Code RENTXMAS
+- added: We work in small teams with high standards
+- removed: Small teams. High standards.
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% SIREN $0.0144 -28.33% SKYAI $0.1149 +18.86% BTW $0.7232 -17.19% AKE $0.0₃471 -14.67% BEAT $0.0485 +10.68% H $0.0₂445 +8.18% PONS $0.1227 -7.67% CPOOL $0.0248 +7.05% TAO $182.18 +6
-- removed: REF $0.2486 +353.53% SKYAI $0.1119 +34.08% SIREN $0.0144 -28.33% BTW $0.7906 -14.76% AKE $0.0₃471 -14.67% PONS $0.1248 -9.49% H $0.0₂445 +8.18% CPOOL $0.0248 +7.05% VELVET $0.0589 -6.91% TAO $177.67 +
+- added: REF $0.2486 +353.53% SIREN $0.0144 -28.33% BTW $0.5922 -24.88% AKE $0.0₃471 -14.67% PUMP $0.0₂346 +13.47% BEAT $0.049 +12.17% SKYAI $0.1009 -10.49% H $0.0₂445 +8.18% PEARL $1.35 -7.38% CPOOL $0.0248 +
+- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% SKYAI $0.1149 +18.86% BTW $0.7232 -17.19% AKE $0.0₃471 -14.67% BEAT $0.0485 +10.68% H $0.0₂445 +8.18% PONS $0.1227 -7.67% CPOOL $0.0248 +7.05% TAO $182.18 +6
 
-## [Four Growers](https://fourgrowers.com/careers/) (minor change)
+## [Darrow](https://www.darrow.ai/company/careers) (minor change)
 
-- added: Please wait while your request is being verified...
-- removed: Join Us
-- removed: Help us Feed the World & Develop the Future of Agriculture
-- removed: Working at Four Growers isn’t a job, it’s a calling.
-- removed: When you work here, it means that you’re willing to be a part of a group of ambitious, future-focused professionals who are dedicated to solving the most challenging issues facing food production.
-- removed: We are a close-knit team of people who love food, robotics, and understand the importance of making sure everyone has access to fresh produce.
-
-## [Hack Reactor Remote](https://www.hackreactor.com/learn-to-code/coding-careers/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: The Next Chapter of Hack Reactor
-- removed: For more than a decade, Hack Reactor helped launch thousands of careers in technology. Today, we’re proud to continue that mission through Galvanize , where our focus has evolved to helping organizati
-- removed: Explore Enterprise Solutions
-- removed: Visit Galvanize.com
-- removed: To Our Alumni Community:
+- removed: People Generalist, Part-Time
+- removed: People
+- removed: Senior Performance Marketing Manager (AI & Automation)
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,091 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,078 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,109 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,091 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
 ## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: The world’s information
-- removed: Find any information
+- added: Find any information
+- removed: The world’s information
 
-## [LionSher](https://lionsher.com/careers/) (minor change)
+## [loopfour](https://loopfour.ai/careers) (minor change)
 
-- added: Please wait while your request is being verified...
-- removed: Careers
-- removed: We’re on the hunt for innovative, driven, and curious individuals. We hire extraordinary talent who are looking to solve tough problems and build amazing products. We are an inclusive culture that pro
-- removed: Our Workflow and Benefits
-- removed: At LionSher Technologies, we help customers build amazing galleries and sliders for their sites. Our customers depend on our products for not only their passions but their livelihoods.
-- removed: With a combined 35M+ downloads, our products are the highest rated and recommended photo gallery and slider plugins in the WordPress ecosystem.
+- added: Deterministic AI agents
+- added: for finance workflows
+- added: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. Build it yourself, or ha
+- removed: Your finance workflows.
+- removed: Automated exactly your way.
+- removed: Loopfour turns the processes your team runs every month into governed, auditable automation.
 
-## [Massive Pixel Creation](https://massivepixel.io/careers/) (minor change)
+## [Saleor](https://saleor.io/) (minor change)
 
-- added: Please wait while your request is being verified...
-- removed: Services
-- removed: Web Development
-- removed: React
-- removed: Node.js
-- removed: Vue
-
-## [Ollie Order](https://ollieorder.com/) (minor change)
-
-- added: Most reviewed craft beverage management software and ERP as of December 27, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 26, 2026
-
-## [Revenir](https://www.revenir.ai/careers/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Revenir is revolutionising VAT and tax reclaims. If you’re passionate about fintech and disrupting financial legacy systems, come and join us.
-- removed: At Revenir we are committed to bringing together a diverse and talented team that is driven and committed to helping solve the headache that is VAT reclaims.
-- removed: Internally, we encourage an open, collaborative, inclusive and fun working environment. We believe in everyone being able to show up to work as themselves and actively foster an environment where ever
-- removed: Benefits
-- removed: 💰 Competitive Salary + Equity
-
-## [SafeDep](https://safedep.io/) (minor change)
-
-- added: 2026-12-26
-- added: Open Mercato CI Attack Exposes 29 Secrets in Two Minutes
-- added: On 26 December 2026, a maintainer's GitHub account pushed code that printed Open Mercato CI secrets into GitHub Actions logs. SafeDep confirmed that 29 different secrets were readable. The account app
-- removed: pymilvus 3.0.6 Compromised on PyPI: 3.3M Monthly Downloads
-- removed: The Python client for the Milvus vector database gets 3.3 million downloads a month. Version 3.0.6 on PyPI contains a credential stealer that starts on import. A bug crashes it before it sends any dat
-
-## [SmartHelio](https://smarthelio.com/careers/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Careers
-- removed: O p e n r o l e s i n Z u r i c h a n d B a n g a l o r e — j o i n t h e t e a m b e h i n d s o l a r ' s A I l a y e r .
-- removed: join us
-- removed: Come, Let's Create Change. Together.
-- removed: SmartHelio is first and foremost a global and diverse family, whose each member comes from a different part of the world. What brings us together is our passion and high motivation to make solar energ
-
-## [Swadesi Way](https://swadesiway.com/explore) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Showing 1–12 of 181 results
-- removed: Fruits & Veggies (Delhi NCR)
-- removed: Organic Fuyu Persimmons (4pcs/ kg)
-- removed: ₹ 500.00
-- removed: Add Item
+- added: 1,304,126
+- added: 1,846,849
+- removed: 711,339
+- removed: 3,323,178
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 12 subscribed today
-- removed: 10 subscribed today
-
-## [Tumult](https://tumult.com/jobs/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Hype
-- removed: Whisk
-- removed: Reflect
-- removed: Store
-- removed: Support
-
-## [Verve Systems](https://www.vervesys.com/solutions/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Launch your own
-- removed: software brand
-- removed: in days, not months
-- removed: Verve Systems white-label suite lets you resell enterprise-grade software under your own brand - fully customised, quick deployment and low development cost.
-- removed: Explore Solutions
+- added: 25 subscribed today
+- removed: 12 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19840 Stars
-- removed: 19834 Stars
+- added: 19851 Stars
+- removed: 19840 Stars
 
-## [Vivo](https://vivo.gupy.io/) (minor change)
+## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
 
-- added: 77 jobs found for 0 filters applied
-- removed: 78 jobs found for 0 filters applied
-
-## [VSHN AG](https://www.vshn.ch/en/jobs/) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: About
-- removed: Jobs
-- removed: Open positions
-- removed: We’re in the comfortable situation to have hit the right nerve with our solutions: contrary to “hosters” and “outsourcers” we collaborate intensively with our customers and differently to “consultants
-- removed: Why VSHN – The DevOps Company?
-
-## [Willings Inc](https://willings-inc.com/en/join-us) (minor change)
-
-- added: Please wait while your request is being verified...
-- removed: Join us
-- removed: “To enrich the lives of others.”
-- removed: Everyone has their own definition of work, but at Willings, we define work this way.
-- removed: We would like you to take on insane challenges and Remarkable adventures.
-- removed: Willings is currently recruiting for all positions.
+- added: 178
+- removed: 208
 
 ## Pages failing for 3+ checks
 
@@ -409,7 +483,7 @@ Checked 2026-12-27 07:51 UTC: 1757 pages, 35 changed, 9 look like new postings.
 - logica.cloud: no readable text (JavaScript page?)
 - nestjs.com: no readable text (JavaScript page?)
 - onefin.in: no readable text (JavaScript page?)
-- osium.ai: failed (connect)
+- osium.ai: failed (ssl)
 - paylocity.com: no readable text (JavaScript page?)
 - pops.fyi: failed (HTTP 404)
 - ryft.io: failed (dns)
@@ -461,7 +535,7 @@ Checked 2026-12-27 07:51 UTC: 1757 pages, 35 changed, 9 look like new postings.
 - codelikeagirl.com: no readable text (JavaScript page?)
 - codeboarding.org: no readable text (JavaScript page?)
 - codecombat.com: no readable text (JavaScript page?)
-- codingcops.com: failed (HTTP 404)
+- codingcops.com: no readable text (JavaScript page?)
 - cofia.ai: no readable text (JavaScript page?)
 - cohesionplatform.com: no readable text (JavaScript page?)
 - conntour.com: no readable text (JavaScript page?)
@@ -685,7 +759,7 @@ Checked 2026-12-27 07:51 UTC: 1757 pages, 35 changed, 9 look like new postings.
 - talc.ai: no readable text (JavaScript page?)
 - tappityapp.com: no readable text (JavaScript page?)
 - tasker.ai: no readable text (JavaScript page?)
-- terapify.com: failed (HTTP 404)
+- terapify.com: no readable text (JavaScript page?)
 - tryterracotta.com: no readable text (JavaScript page?)
 - terrakotta.ai: no readable text (JavaScript page?)
 - terranox.ai: no readable text (JavaScript page?)

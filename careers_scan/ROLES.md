@@ -1,6 +1,6 @@
 # Cloud, DevOps, SRE, platform and infrastructure roles (no job board)
 
-Updated 2026-12-27 07:51 UTC. **91 open roles** at 72 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
+Updated 2026-12-27 18:40 UTC. **91 open roles** at 72 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
 
 **Apply:** the ✉ link opens an email to the company's hiring address with the subject filled in; attach your résumé. Scores and notes use the radar's rules (config.yaml): higher is a better early-career fit; "location unclear" means the page didn't say, so check it. 🆕 = first seen in the last 2 days.
 
@@ -40,6 +40,7 @@ Updated 2026-12-27 07:51 UTC. **91 open roles** at 72 companies that post jobs o
 | 45 | [infrastructure engineer](https://e2e.com/careers/infrastructure-engineer) | e2e | worldwide | [Careers page](https://e2e.com/careers/infrastructure-engineer) | Nov 25 | location unclear |
 | 45 | [Site Reliability Engineer](https://estuary.dev/about/) | Estuary | ? | [✉ careers@estuary.dev](mailto:careers@estuary.dev?subject=Application%3A%20Site%20Reliability%20Engineer%20%E2%80%93%20Estuary) | Nov 11 | location unclear |
 | 45 | [Infrastructure Engineer](https://www.ehl.markets/careers.html) | Event Horizon Labs | ? | [✉ careers@ehl.markets](mailto:careers@ehl.markets?subject=Application%3A%20Infrastructure%20Engineer%20%E2%80%93%20Event%20Horizon%20Labs) | Nov 11 | location unclear |
+| 45 | [DevOps Engineer](https://www.giveffect.com/careers) | Giveffect | ? | [✉ careers@giveffect.com](mailto:careers@giveffect.com?subject=Application%3A%20DevOps%20Engineer%20%E2%80%93%20Giveffect) | Nov 11 | location unclear |
 | 45 | [DevOps Engineer](https://meduzzen.com/careers/) | Meduzzen | ? | [Careers page](https://meduzzen.com/careers/) | Nov 11 | location unclear |
 | 45 | [Platform / DevOps Engineer](https://muzz.com/us/en/careers/) | Muzz | ? | [✉ careers@muzz.com](mailto:careers@muzz.com?subject=Application%3A%20Platform%20/%20DevOps%20Engineer%20%E2%80%93%20Muzz) | Nov 12 | location unclear |
 | 45 | [Site Reliability Engineer](https://omniti.com/is/hiring/site-reliability-engineer.html) | OmniTI | ? | [✉ careers@omniti.com](mailto:careers@omniti.com?subject=Application%3A%20Site%20Reliability%20Engineer%20%E2%80%93%20OmniTI) | Nov 11 | location unclear |
@@ -83,7 +84,6 @@ Updated 2026-12-27 07:51 UTC. **91 open roles** at 72 companies that post jobs o
 | 35 | [Senior DevOps Engineer (Talent Pool)](https://scalac.io/careers/senior-devops-engineer-talent-pool/) | Scalac | ? | [Careers page](https://scalac.io/careers/senior-devops-engineer-talent-pool/) | Nov 13 | senior title, years not stated; location unclear |
 | 32 | [Senior DevOps Engineer](https://ballerine.com/company/careers) | Ballerine | Remote | [✉ careers@ballerine.com](mailto:careers@ballerine.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20Ballerine) | Nov 13 | senior title, years not stated; location unclear |
 | 32 | [Senior DevOps Engineer](https://kaufland-ecommerce.com/en/careers/) | Kaufland e-commerce | Remote | [✉ jobs@kaufland-ecom.com](mailto:jobs@kaufland-ecom.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20Kaufland%20e-commerce) | Nov 13 | senior title, years not stated; location unclear |
-| 32 | [Senior Cloud Engineer](https://careers.tractian.com/jobs/am9icG9zdDouKyx3EhjyHyhlgfKqczDb) | Tractian | Remote | [Careers page](https://careers.tractian.com/jobs/am9icG9zdDouKyx3EhjyHyhlgfKqczDb) | Nov 13 | senior title, years not stated; location unclear |
 | 30 | [Linux System Administrator](https://www.carmatec.com/careers/) | Carmatec | ? | [Careers page](https://www.carmatec.com/careers/) | Nov 11 | location unclear |
 | 30 | [Production Engineer, European Cell](https://isengardindustries.com/careers.html) | Isengard Industries Inc | ? | [✉ hello@isengardindustries.com](mailto:hello@isengardindustries.com?subject=Application%3A%20Production%20Engineer%2C%20European%20Cell%20%E2%80%93%20Isengard%20Industries%20Inc) | Nov 11 | location unclear |
 | 30 | [Linux Software Engineer](https://linbit.com/jobs/) | LINBIT | ? | [Careers page](https://linbit.com/jobs/) | Nov 11 | location unclear |

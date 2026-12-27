@@ -6,81 +6,81 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-The Underrated Luxury of Having Time to Think.
-Shifting from startup chaos to deliberate pacing
-Adam - The Developer ✨
-Dec 26
-# productivity
-# mentalhealth
-# startup
+DEV.to feels human, while LinkedIn feels like a robot town.
+Comments echo the "Thrilled to announce" fatigue
+EffessDev
+for The Third Cup
+Dec 27
+# discuss
 # career
-27 reactions
-17 comments
-7 min read
+# networking
+# writing
+36 reactions
+14 comments
+2 min read
 Work with Purpose
 Danielle Heberling
+Dec 26
 # ai
 # opinion
 Add Comment
 4 min read
-10 Things I Learned as a Coding Bootcamp Grad
-Coding Bootcamp Guides
-Dec 27
-# beginners
-# webdev
-# codenewbie
-1 comment
-12 min read
-SDE2 Frontend Interview Questions: What to Actually Prepare in 2027
-Rishabh Srivastava
-# frontend
-# interview
-# softwareengineering
-5 min read
-I Coded for 6 Years on 4GB RAM. Now I'm Building From My Phone.
-Pawan Kumar
-# opensource
+I changed how I write on DEV for 14 days. Here's the data.
+Kashif Manzer
 # programming
-Five lines that cost you the candidate you wanted
-Osama Qotb
-# hiring
-# management
-# jobs
-2 min read
-Linux 7.4's Record Merge Window and AI Bug Fixes — Explained for Students
-Skills 101
-6 min read
-We checked 78 public PDFs on UK recruitment sites: all 78 carried hidden metadata
-RedactLocal
-# privacy
-# security
-# data
-Databricks Interview Process & Questions (2026)
-Kevin Liu
-17 min read
-OpenAI Research Scientist Interview Process
-13 min read
-I Weighed "IaC Is Dead" Against the Case for Infrastructure Engineers in the AI Era
-SeaOtter ( Kentaro Mori )
 # devops
-# infrastructure
-14 min read
-Why 90% of Data Analyst Candidates Fail This A/B Testing Case Study (Interactive Lab + Python)
-DeskKit India
-# dataanalytics
-# datascience
-# sql
-3 min read
-Change request vs bug: handle post-launch website fixes
-Davon Wilson
+Backend Engineer Jobs in Europe: What 917 Job Postings Tell Us About the Market
+Farida Osman
+# backend
+# hiring
+# softwareengineering
+Your hourly rate is a guess until you divide by the hours you actually work
+H. G. Books
 # freelance
-10 min read
-I Prepared 14 Bids for Freelance Work. Then the Bottleneck Became a $9.99 Button.
-Kai Zhou
-Interviewing Software Developers in 2026
-Stevie Bennett
-# developers
-# softwaredevelopment
+# productivity
+# beginners
+Track your developer job search with two SQLite tables
+Manish Ghimire
+for Opplaus
+# abotwrotethis
+# sql
+# sqlite
+3 min read
+For two months my notes said I had no distribution. I had two blogs and never opened the dashboard
+Brandon
+# webdev
+How do you ask for help without feeling like you are wasting someone's time?
+Abdullah Naseer
+1 min read
+Four Linux mistakes I see in every beginner week
+Cyber Security Freebies
+# linux
+# cybersecurity
+How Developers Can Use ChatGPT for Realistic Mock Interview Practice
+Muhammad Junaid
+# chatgpt
+1 reaction
+2 comments
+Why Nobody Uses Your Side Project in 2026 (and How to Get Your First 5 Users)
+Alan West
+# sideprojects
+1 comment
+6 min read
+What Comes Next After Software Engineering?
+Mohammad Tejabwala
+Stop Selling AI Services by the Hour. Sell One Fixed Outcome
+FARHAN HABIB FARAZ
+# freelancing
+# business
+Pratyush Shivam: the engineer behind TrustedTrucks and One Shared Record
+Pratyush Shivam
+# blockchain
+# logistics
+# startup
+Think back to this past week , when did Claude actually waste your time, and what were you doing?
+Jason Stefanou
+# claude
+# tooling
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 The Software Entropy in the AI Era
 How I Feel about the Grace Hopper Celebration Getting Cancelled
@@ -95,18 +95,18 @@ The Software Engineering Job Market, 2027 to 2031: What the Data Says
 My Capital One Interview experience. - Full-stack staff engineer.
 Don't Be a Proxy Between Me and Your AI
 Frontend in the Age of AI
-Becoming a Software Developer in 2027: What Should You Learn?
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
+Becoming a Software Developer in 2027: What Should You Learn?
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
-Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 The Ever Changing Profession of Software Engineering
 How to Navigate Software Engineering in 2027
-A Late Interviewer: The 30-Minute Rule and What to Say
-30 System Design Questions for Frontend & Fullstack Interviews
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 Company career page scraper: every open job from any company, by name or domain
+How to follow up after an internship application
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+A Late Interviewer: The 30-Minute Rule and What to Say
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account
