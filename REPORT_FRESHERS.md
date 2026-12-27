@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**174 jobs**, newest first. Updated Sat Dec 26, 11:24 PM CST from 17,110 company job boards.
+**174 jobs**, newest first. Updated Sun Dec 27, 12:00 AM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 239 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 675 matching jobs that job sites and feeds listed this week, 220 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11)
 
@@ -217,12 +219,13 @@ Jump to: [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [
 | 3:27 AM | [Administrative Support Team Associate, Lakeside Shopping Center - Par…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832398) | Macy's | Metairie, LA, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Vendor Stock Support Associate, Ala Moana Center - Full Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832346) | Macy's | Honolulu, HI, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (953)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (951)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:00 AM | [OR Support Technician](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365420) | Lifepoint Health | Marquette, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 8:23 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/60182cb2-c48a-42a8-b9de-cd1ebc50a78d) | True Talent Solutions Partners | Los Angeles +1 more (onsite) | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
 | 7:14 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/a46526a8-37c3-4a76-acab-f24dfbcd6d6d) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 42 | rules: 12+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
 | 6:51 PM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/8f5c0999-3992-4aac-8ce7-179be46330de) | True Talent Solutions Partners | Salt Lake City; San Mateo +3 more (onsite) | 45 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -622,6 +625,5 @@ Jump to: [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [
 | date only | [Data Center Engineering Operations Technician, DCC](https://www.amazon.jobs/en/jobs/10635058/data-center-engineering-operations-technician-dcc) | Amazon Data Services, Inc. | Clinton, Mississippi, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [System Embedded Software Engineer — Security](https://hp.eightfold.ai/careers/job/43826928) | Hp | Spring, TX, US; Taipei City,TW (onsite) | 50 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | date only | [IT Support Engineer - Modern Workplace](https://haasf1team.bamboohr.com/careers/961) | Haasf1Team | Banbury, Oxfordshire | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
-| date only | [CloudOps Engineer - Evinova](https://astrazeneca.eightfold.ai/careers/job/563877691725508) | Astrazeneca | Barcelona, CT, ES (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
