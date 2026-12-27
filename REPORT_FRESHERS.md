@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**174 jobs**, newest first. Updated Sun Dec 27, 11:23 AM CST from 17,114 company job boards.
+**173 jobs**, newest first. Updated Sun Dec 27, 12:00 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 240 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (9)](#sunday-dec-20-9)
+Coverage check: of 727 matching jobs that job sites and feeds listed this week, 240 (33%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (56)](#monday-dec-21-56) · [Sun 20 (9)](#sunday-dec-20-9)
 
 ## Sunday, Dec 27 (3)
 
@@ -146,7 +148,7 @@ Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (57)
+## Monday, Dec 21 (56)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -169,7 +171,6 @@ Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 2:58 PM | [Security Associate Part-Time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28586) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States (onsite) | 80 | entry-level title |
 | 2:45 PM | [Cardiology Medical Coder Certified](https://jobs.ascension.org/us/en/job/AHEAHUUS45224EXTERNALENUS) | Ascension | Glendale, WI, 53212 | 73 | 1+ yrs exp; E-Verify |
 | 2:19 PM | [Graduate Engineer, Utility Coordination](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3634438) | 5C00A810 D595 43Bc B82D 734D2… | USA | 75 | entry-level title; E-Verify; no future H-1B sponsorship |
-| 2:15 PM | [Scientific Implementation Associate](https://jobs.ashbyhq.com/true-talent-solutions-partners/573e9bb9-4fdf-4c7b-9de6-5e8c6ba5d0a6) | True Talent Solutions Partners | New York (onsite) | 85 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 | 2:11 PM | [SAP Master Data Specialist](https://jobs.smartrecruiters.com/Eurofins/744000168306179-sap-master-data-specialist) | Eurofins | West Point, PA, United States | 75 | 1+ yrs exp |
 | 1:58 PM | [IT Help Desk Specialist](https://job-boards.greenhouse.io/lgelectronics/jobs/5517545008) | LG Electronics | Huntsville, AL | 75 | 1+ yrs exp |
 | 1:38 PM | [Coder - ADMIN](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/478267) | Evac Fa Us2 Oraclecloud Com | Lubbock, TX, United States (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
@@ -222,18 +223,22 @@ Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 2:00 PM (seen) | [Solutions Enablement Specialist, Overleaf](https://digitalscience.pinpointhq.com/en/postings/45424f63-dd87-4596-a260-d984b6d21994) | Digitalscience | Boston, US Remote (remote) | 57 | entry level (from the text) |
 | 2:00 PM (seen) | [Mobile Technician](https://holtgrp.pinpointhq.com/en/postings/fa2005f3-dd4e-4036-a86f-ddaba32aa99e) | Holtgrp | HTL - Houston Loop (onsite) | 75 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (950)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (948)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:59 AM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/a7e9a20b-d3ec-423c-b73f-24ec7f3e4fe1) | True Talent Solutions Partners | New York +3 more (onsite) | 65 | rules: 3+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
+| 11:47 AM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ff6a0da0-10cb-48ea-8726-df242e70882b) | True Talent Solutions Partners | San Francisco (onsite) | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
+| 11:47 AM | [Infrastructure & Cloud Engineer](https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
+| 11:45 AM | [AI Field Engineer, AI Natives](https://jobs.ashbyhq.com/true-talent-solutions-partners/9ab1a5cc-4089-45ad-8701-5b1b112ccd38) | True Talent Solutions Partners | United States (Remote); San Mateo; New … (remote) | 37 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
+| 11:20 AM | [Mid-Level Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/0bed018e-8011-44fe-a755-247df9988f2c) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:03 AM | [Full-Stack Software Engineer, Reinforcement Learning](https://jobs.ashbyhq.com/Clera/02712348-8d9a-42ec-b625-e22200df7539) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:25 AM | [Full-Stack Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2085409a-801a-4b28-911b-5b0a943af842) | True Talent Solutions Partners | United States (Remote) (remote) | 52 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 12:00 AM | [OR Support Technician](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365420) | Lifepoint Health | Marquette, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 8:23 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/60182cb2-c48a-42a8-b9de-cd1ebc50a78d) | True Talent Solutions Partners | Los Angeles +1 more (onsite) | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
 | 7:14 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/a46526a8-37c3-4a76-acab-f24dfbcd6d6d) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 42 | rules: 12+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
-| 6:51 PM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/8f5c0999-3992-4aac-8ce7-179be46330de) | True Talent Solutions Partners | Salt Lake City; San Mateo +3 more (onsite) | 45 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 4:23 PM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/47715cce-b8fc-4ccd-9873-71815b13fd29) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 3:32 PM | [Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243566003?gh_jid=8243566003) | Varda Space | El Segundo, California, United States | 80 | rules: entry-level title; E-Verify; needs: ITAR |
 | 12:03 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/656d84ca-833b-475e-9f17-27750f569718) | True Talent Solutions Partners | Watertown (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -624,9 +629,5 @@ Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | date only | [Cybersecurity Specialist](https://apply.edisoncareers.com/job/Rosemead-Cybersecurity-Specialist-CA-91770-3714/1460559700/) | Edison International | Rosemead, CA, United States | 60 | rules: 3+ yrs exp; needs: US Citizenship Required |
 | date only | [Software Development Engineer, Data Analytics Integration AI and Plat…](https://www.amazon.jobs/en/jobs/10634917/software-development-engineer-data-analytics-integration-ai-and-platform-excellence) | Amazon Development Center U.S… | New York, New York, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Solutions Engineer, Splunk (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2035193EXTERNALENGLOBAL) | Cisco | Clayton, Missouri, United States of Ame… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [Expert Mulesoft Programmer Analyst - Propel](https://careers.pge.com/job/Oakland-Expert-Mulesoft-Programmer-Analyst-Propel-CA-94612/1460567100/) | PG&E | Oakland, CA, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| date only | [Cloud Infra & Security Engineer](https://intellipro.applytojob.com/apply/yd5KZxwxeq/Cloud-Infra-Security-Engineer) | IntelliPro Group Inc. | San Mateo, CA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Business Developer, Business Strategy](https://www.amazon.jobs/en/jobs/10634976/business-developer-business-strategy) | Amazon.com Services LLC | Nashville, Tennessee, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [Data Center Engineering Operations Technician, DCC](https://www.amazon.jobs/en/jobs/10635058/data-center-engineering-operations-technician-dcc) | Amazon Data Services, Inc. | Clinton, Mississippi, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
