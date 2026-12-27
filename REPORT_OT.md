@@ -1,10 +1,8 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**4 jobs**, newest first. Updated Sun Dec 27, 2:04 PM CST from 17,069 company job boards.
+**4 jobs**, newest first. Updated Sun Dec 27, 2:27 PM CST from 17,114 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
-
-Coverage check: of 608 matching jobs that job sites and feeds listed this week, 276 (45%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1)
 
@@ -22,7 +20,7 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1)
 |---|---|---|---|---:|---|
 | 9:45 AM | [Controls Engineer](https://kraftheinz.eightfold.ai/careers/job/1970324837664937) | Kraftheinz | Mason City, IA, US (onsite) | 65 | 1+ yrs exp; OT network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (5)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (4)
 
 <details><summary>Show</summary>
 
@@ -32,6 +30,5 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1)
 | date only | [Industrial Security Analyst - Level 3](https://ngc.eightfold.ai/careers/job/1340076109529) | Ngc | Englewood, CO, US (onsite) | 65 | rules: 3+ yrs exp; senior title; needs: security clearance |
 | 3:53 PM | [Computer Systems Analyst OT II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4203685) | Oak Grove Technologies LLC | Butlerville, IN, United States | 70 | rules: 1+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 | 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
-| 9:35 PM | [Process Control Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbce9f8a-eda6-490c-a9d2-d5eb40c08080&ccId=19000101_000001&jobId=9202083408398_31&lang=en_US) | Bbce9F8A Eda6 490C A9D2 D5Eb4… |  | 13 | rules: 5+ yrs exp; location unclear; OT network work in the text; ask… |
 
 </details>
