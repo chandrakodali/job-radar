@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-26.
+Updated 2026-12-27.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,11 +8,11 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 25082
-- 2: 143454
-- 3: 407348
-- 4: 119880
-- 5: 38950
+- 1: 25043
+- 2: 143460
+- 3: 407377
+- 4: 119882
+- 5: 38952
 - 9: 128998
 
 ## By category
@@ -20,29 +20,29 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - unknown: 128998
 - ats: 54141
 - blocked: 3829
-- careers_page_unclear: 378692
-- doc: 1570
-- email: 68947
+- careers_page_unclear: 378719
+- doc: 1571
+- email: 68927
 - external_board: 9575
-- form: 98019
+- form: 98005
 - js_only: 621
-- no_careers_page: 56164
-- no_openings: 28656
-- robots_disallowed: 9783
-- unreachable: 24717
+- no_careers_page: 56166
+- no_openings: 28658
+- robots_disallowed: 9784
+- unreachable: 24718
 
 ## By us
 
 - unknown: 128998
-- non_us: 49479
-- unknown: 381836
-- us: 303399
+- non_us: 49480
+- unknown: 381844
+- us: 303390
 
 ## By via
 
 - unknown: 128998
-- archive: 59309
-- live: 675405
+- archive: 58726
+- live: 675988
 
 ## Tier 1 sites
 
@@ -223,7 +223,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
-- 3D Architectural Visualization (yantramstudio.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
@@ -246,3 +245,4 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3PL Systems (3plsystems.com)
 - 3rd Element Consulting (3rdelementconsulting.com)
 - 3SCube Engineering Consultants (3scube.com)
+- 3sixty (3sixtyaroma.net)
