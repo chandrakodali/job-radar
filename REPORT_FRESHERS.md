@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**174 jobs**, newest first. Updated Sat Dec 26, 6:32 PM CST from 17,110 company job boards.
+**174 jobs**, newest first. Updated Sat Dec 26, 7:02 PM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 239 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 662 matching jobs that job sites and feeds listed this week, 216 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (40)](#wednesday-dec-23-40) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (11)](#sunday-dec-20-11)
 
@@ -223,6 +225,7 @@ Jump to: [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:51 PM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/8f5c0999-3992-4aac-8ce7-179be46330de) | True Talent Solutions Partners | Salt Lake City; San Mateo +3 more (onsite) | 45 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 4:23 PM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/47715cce-b8fc-4ccd-9873-71815b13fd29) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 3:32 PM | [Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243566003?gh_jid=8243566003) | Varda Space | El Segundo, California, United States | 80 | rules: entry-level title; E-Verify; needs: ITAR |
 | 12:03 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/656d84ca-833b-475e-9f17-27750f569718) | True Talent Solutions Partners | Watertown (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -622,6 +625,5 @@ Jump to: [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [
 | date only | [CloudOps Engineer - Evinova](https://astrazeneca.eightfold.ai/careers/job/563877691725508) | Astrazeneca | Barcelona, CT, ES (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Controls Software Engineer](https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125634EXTERNALENGLOBAL) | Quest Global | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Data Center Operations Technician](https://www.amazon.jobs/en/jobs/10635047/data-center-operations-technician) | Amazon Data Services, Inc. | New Florence, Missouri, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| date only | [IT Systems Engineer](https://apply.workable.com/infotrack-us/j/BE8E14A11C/) | Infotrack Us | New York, New York, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
