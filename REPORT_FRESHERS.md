@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**174 jobs**, newest first. Updated Sun Dec 27, 8:24 AM CST from 17,110 company job boards.
+**174 jobs**, newest first. Updated Sun Dec 27, 9:00 AM CST from 17,065 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 240 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 714 matching jobs that job sites and feeds listed this week, 235 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (57)](#monday-dec-21-57) · [Sun 20 (9)](#sunday-dec-20-9)
 
@@ -222,12 +224,13 @@ Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 2:00 PM (seen) | [Solutions Enablement Specialist, Overleaf](https://digitalscience.pinpointhq.com/en/postings/45424f63-dd87-4596-a260-d984b6d21994) | Digitalscience | Boston, US Remote (remote) | 57 | entry level (from the text) |
 | 2:00 PM (seen) | [Mobile Technician](https://holtgrp.pinpointhq.com/en/postings/fa2005f3-dd4e-4036-a86f-ddaba32aa99e) | Holtgrp | HTL - Houston Loop (onsite) | 75 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (950)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (951)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:25 AM | [Full-Stack Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2085409a-801a-4b28-911b-5b0a943af842) | True Talent Solutions Partners | United States (Remote) (remote) | 52 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 12:00 AM | [OR Support Technician](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365420) | Lifepoint Health | Marquette, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 8:23 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/60182cb2-c48a-42a8-b9de-cd1ebc50a78d) | True Talent Solutions Partners | Los Angeles +1 more (onsite) | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
 | 7:14 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/a46526a8-37c3-4a76-acab-f24dfbcd6d6d) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 42 | rules: 12+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
@@ -627,6 +630,5 @@ Jump to: [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | date only | [Business Developer, Business Strategy](https://www.amazon.jobs/en/jobs/10634976/business-developer-business-strategy) | Amazon.com Services LLC | Nashville, Tennessee, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Data Center Engineering Operations Technician, DCC](https://www.amazon.jobs/en/jobs/10635058/data-center-engineering-operations-technician-dcc) | Amazon Data Services, Inc. | Clinton, Mississippi, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [System Embedded Software Engineer — Security](https://hp.eightfold.ai/careers/job/43826928) | Hp | Spring, TX, US; Taipei City,TW (onsite) | 50 | rules: 10+ yrs exp; asks for 10+ years of experience |
-| date only | [IT Support Engineer - Modern Workplace](https://haasf1team.bamboohr.com/careers/961) | Haasf1Team | Banbury, Oxfordshire | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 
 </details>
