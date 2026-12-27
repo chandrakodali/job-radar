@@ -18,18 +18,6 @@
   "core_remaining": 0,
   "pending": [
     {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/ca/rancho-santa-fe",
-      "label": "Rancho Santa Fe",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/co/copper-mountain",
-      "label": "Copper Mountain",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
       "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/ct/derby",
       "label": "Derby",
       "count": 1,
