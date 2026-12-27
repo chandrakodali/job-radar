@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2133 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2132 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -9,21 +9,21 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | Embedded software | 1130 jobs (53%) | 819 (38%) |
-| C++ | 969 jobs (45%) | 656 (31%) |
-| Python | 843 jobs (40%) | 524 (25%) |
+| C++ | 968 jobs (45%) | 655 (31%) |
+| Python | 842 jobs (39%) | 523 (25%) |
 | Controls/algorithms | 708 jobs (33%) | 339 (16%) |
-| C | 702 jobs (33%) | 468 (22%) |
+| C | 701 jobs (33%) | 467 (22%) |
 | CAN/CAN FD | 600 jobs (28%) | 319 (15%) |
 | Functional safety | 534 jobs (25%) | 230 (11%) |
 | Requirements engineering | 483 jobs (23%) | 154 (7%) |
 | MATLAB | 475 jobs (22%) | 266 (12%) |
 | Simulink | 390 jobs (18%) | 209 (10%) |
 | Requirements-based testing | 377 jobs (18%) | 55 (3%) |
-| Git | 352 jobs (17%) | 200 (9%) |
+| Git | 351 jobs (16%) | 199 (9%) |
 | Automotive software | 349 jobs (16%) | 129 (6%) |
 | Agile/Scrum/Jira | 334 jobs (16%) | 152 (7%) |
 | Jenkins/CI | 327 jobs (15%) | 149 (7%) |
-| Code reviews | 310 jobs (15%) | 53 (2%) |
+| Code reviews | 309 jobs (14%) | 52 (2%) |
 | Software integration/build/release | 295 jobs (14%) | 123 (6%) |
 | ISO 26262 | 282 jobs (13%) | 137 (6%) |
 | ECU software | 281 jobs (13%) | 90 (4%) |
@@ -45,7 +45,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Debugging hardware (Lauterbach/JTAG/scope) | 401 jobs (19%) | 243 (11%) |
 | RTOS | 394 jobs (18%) | 246 (12%) |
 | Test automation scripting | 365 jobs (17%) | 145 (7%) |
-| Microcontrollers | 339 jobs (16%) | 182 (9%) |
+| Microcontrollers | 338 jobs (16%) | 181 (8%) |
 | Device drivers/BSP | 332 jobs (16%) | 201 (9%) |
 | Vehicle/bench testing | 327 jobs (15%) | 94 (4%) |
 | Multicore/concurrency | 249 jobs (12%) | 129 (6%) |
