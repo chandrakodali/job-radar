@@ -1,12 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**29 jobs**, newest first. Updated Sat Dec 26, 6:04 PM CST from 17,110 company job boards and other sources.
+**30 jobs**, newest first. Updated Sat Dec 26, 7:04 PM CST from 17,065 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
+Coverage check: of 2,060 matching jobs that job sites and feeds listed this week, 668 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
+
+## Friday, Dec 25 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 6:00 PM | [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote, US (remote) | 35 | no future H-1B sponsorship; requires Java |
 
 ## Thursday, Dec 24 (1)
 
@@ -106,3 +114,5 @@ Jump to: [Thu 24 (1)](#thursday-dec-24-1) · [Wed 23 (8)](#wednesday-dec-23-8) �
 | 8:49 PM | [Back End Software Engineer (HYBRID)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=9201271371616_54&lang=en_US) | 91B491Ae Dad2 4B75 B7Cb 1C424… | Colorado Springs, CO | 30 | rules: 4+ yrs exp; requires Java; needs: U.S. Citizenship is required |
 
 </details>
+
+Sources: Remote jobs from [Remote OK](https://remoteok.com).
