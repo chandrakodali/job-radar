@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**91 jobs**, newest first. Updated Sun Dec 27, 10:29 AM CST from 17,110 company job boards and other sources.
+**91 jobs**, newest first. Updated Sun Dec 27, 10:37 AM CST from 17,065 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 17 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,931 matching jobs that job sites and feeds listed this week, 700 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (1)](#sunday-dec-27-1) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28) · [Sun 20 (2)](#sunday-dec-20-2)
 
@@ -139,12 +141,13 @@ Jump to: [Sun 27 (1)](#sunday-dec-27-1) · [Sat 26 (1)](#saturday-dec-26-1) · [
 | 1:37 PM (seen) | [Senior Infrastructure Engineer](https://app.dover.com/apply/pikkit/709bfeb7-572a-4690-a6e5-d7cd52e60ec7) | Pikkit | New York City, NY (onsite) | 50 | 3+ yrs exp; senior title |
 | 11:03 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/7ef581c8-959c-46fa-8ca0-12b31fe5b408) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (220)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (221)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:36 AM | [Senior Cloud Platform Engineer - Control Plane](https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d) | ClickHouse | United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 6:45 PM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/ff3433f6-f733-4fe1-95b2-8332c5bacc6f) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 5+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 3:34 PM | [Senior Build Reliability Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243567003?gh_jid=8243567003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
