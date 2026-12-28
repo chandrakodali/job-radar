@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**156 jobs**, newest first. Updated Mon Dec 28, 10:30 AM CST from 17,069 company job boards.
+**155 jobs**, newest first. Updated Mon Dec 28, 10:53 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-179 repeat listings (same company and title in another place or on another source) are merged into one row.
+178 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 740 matching jobs that job sites and feeds listed this week, 248 (33%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (43)](#monday-dec-21-43)
+Jump to: [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (42)](#monday-dec-21-42)
 
 ## Monday, Dec 28 (4)
 
@@ -158,7 +156,7 @@ Jump to: [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (4)](#sunday-dec-27-4) · [Sa
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (43)
+## Monday, Dec 21 (42)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -204,7 +202,6 @@ Jump to: [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (4)](#sunday-dec-27-4) · [Sa
 | date only | [Customer Support Associate](https://bellwether.bamboohr.com/careers/269) | Bellwether | Berkeley, California | 75 | entry-level title |
 | date only | [System Software Engineer - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399494207) | Nvidia | Santa Clara, CA, US (onsite) | 73 | entry-level title |
 | 10:56 AM | [Software Engineer Web Microsoft Jr](https://softtek.eightfold.ai/careers/job/893399358463) | Softtek | MX (onsite) | 75 | entry-level title; location unclear |
-| 10:51 AM | [Engineering - Cloud Solutions - Cloud Migration Engineer - Software E…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191633) | Goldman Sachs | Seattle, WA, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (744)
 
