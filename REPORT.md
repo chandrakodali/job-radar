@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**86 jobs**, newest first. Updated Mon Dec 28, 9:37 AM CST from 17,069 company job boards and other sources.
+**85 jobs**, newest first. Updated Mon Dec 28, 10:00 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,122 matching jobs that job sites and feeds listed this week, 768 (36%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (23)](#monday-dec-21-23)
+Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (22)](#monday-dec-21-22)
 
 ## Monday, Dec 28 (1)
 
@@ -108,7 +106,7 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 50 | 3+ yrs exp |
 
-## Monday, Dec 21 (23)
+## Monday, Dec 21 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -134,9 +132,8 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 10:20 AM | [Security Platform Engineer](https://ericsson.eightfold.ai/careers/job/563121777508145) | Ericsson | Plano, TX, US (onsite) | 65 | no future H-1B sponsorship |
 | 10:07 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/orufBfwv) | Nutanix |  | 40 | location unclear |
 | 10:06 AM | [Cloud Data Engineer (Azure)](https://jobs.smartrecruiters.com/Expeditors/744000168268557-cloud-data-engineer-azure-) | Expeditors | Bellevue, WA, United States | 75 | 2+ yrs exp |
-| 9:46 AM | [Systems Reliability Engineer (SRE), Edge](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) | Cloudflare | Hybrid (hybrid) | 65 | 3+ yrs exp; location unclear; no future H-1B sponsorship; priority co… |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (194)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (193)
 
 <details><summary>Show</summary>
 
@@ -329,7 +326,6 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 9:57 AM | [Dir Observability & Cloud Operations](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20854) | ACI Worldwide | Norcross, GA, United States; Omaha, NE,… (hybrid) | 45 | rules: 10+ yrs exp; no future H-1B sponsorship; asks for 10+ years of… |
 | 9:41 AM | [Storage Engineer Mid](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5515873008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 30 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
-| 9:27 AM | [Azure Cloud Administrator](https://jobs.lever.co/jobgether/f1e76d2b-ffdc-4956-bdd7-2662a6d85b8c) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; needs: security clearance |
 | 2:00 AM | [Production Support Engineer I](https://jobs.dayforcehcm.com/en-US/allianthcm/alliantlinkonly/jobs/45737) | Allianthcm | US (remote) | 67 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/14026) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
 | 12:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/pennfostercarrus/PENNFOSTERGROUPCAREERSITE/jobs/4704) | Pennfostercarrus | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
