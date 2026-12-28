@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Mon Dec 28, 11:30 AM CST from 17,114 company job boards and other sources.
+**78 jobs**, newest first. Updated Mon Dec 28, 11:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (12)](#monday-dec-21-12)
+Coverage check: of 2,140 matching jobs that job sites and feeds listed this week, 775 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 28 (3)
+Jump to: [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (12)](#monday-dec-21-12)
+
+## Monday, Dec 28 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:21 PM | [Windows Systems & Infrastructure Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=39644c48-90d0-4034-8ac5-98fb204745ea&ccId=19000101_000001&jobId=9201328005430_9&lang=en_US) | 39644C48 90D0 4034 8Ac5 98Fb2… | US | 65 |  |
+| 11:10 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/b3c237d3-53e2-431c-aac3-817d991ccf54) | Clera | San Francisco (onsite) | 80 | 0-2 yrs exp; repost |
 | date only | [Infrastructure Intermediate Systems Analyst](https://citi.eightfold.ai/careers/job/859039808780) | Citi | Amsterdam, NH, NL (hybrid) | 80 | 2+ yrs exp |
 | 12:00 AM | [Building Infrastructure Project Specialist II](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/10050) | Htseng | Houston, TX, US | 55 | 3+ yrs exp |
 
@@ -125,7 +128,7 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 12:13 PM | [Senior MLOps Engineer](https://johndeere.eightfold.ai/careers/job/137483078068) | John Deere | Santa Clara, CA, US (onsite) | 65 | 3+ yrs exp; senior title |
 | 12:11 PM | [Software Engineer II - AI Infrastructure](https://microsoft.eightfold.ai/careers/job/1970393557076034) | Microsoft | Redmond, WA, US (onsite) | 75 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (186)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (188)
 
 <details><summary>Show</summary>
 
@@ -133,6 +136,8 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 |---|---|---|---|---:|---|
 | 3:29 PM | [CLOUD ENGINEER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9204790670559_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 60 | rules: 3+ yrs exp; needs: Secret Clearance |
 | 2:30 PM | [Senior Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2fb3536-f8be-437c-9f7d-7fc0a8bdb42a&ccId=19000101_000001&jobId=9202089874114_91&lang=en_US) | E2Fb3536 F8Be 437C 9F7D 7Fc0A… | Leavenworth, KS | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| 11:30 AM | [Senior AI Infrastructure & Platform Operations Engineer](https://jobs.smartrecruiters.com/Mirantis/744000169150584-senior-ai-infrastructure-platform-operations-engineer) | Mirantis | Raleigh, NC, United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| 11:15 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/e73e2a6f-ebaa-4c65-acb8-0a3c3a5346dc) | Clera | San Francisco (onsite) | 55 | rules: 10+ yrs exp; sponsors visas; asks for 10+ years of experience |
 | date only | [DevOps Engineer - Mid-Level](https://apply.workable.com/j-mack/j/8539AB862E/) | J Mack | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:41 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:06 AM | [Sr. Linux Administrator](https://jobs.lever.co/jobgether/33bec92d-61bb-49ba-af89-cc9595ce8e25) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; needs: security clearance |
