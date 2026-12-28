@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Mon Dec 28, 1:37 PM CST from 17,069 company job boards and other sources.
+**73 jobs**, newest first. Updated Mon Dec 28, 2:00 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 13 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,172 matching jobs that job sites and feeds listed this week, 791 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (7)](#monday-dec-21-7)
 
@@ -118,7 +116,7 @@ Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 4:55 PM | [Senior Software Engineer - SRE](https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb) | Materialsecurity | Remote (remote) | 52 | senior title, years not stated |
 | 2:02 PM | [Head Observability & Events Platform Engineering](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168304837-head-observability-events-platform-engineering) | SAPITBusinessSysteme | Palo Alto, California, United States (hybrid) | 70 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (187)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (185)
 
 <details><summary>Show</summary>
 
@@ -296,9 +294,7 @@ Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 2:16 PM | [Senior AI Platform Engineer, RevTech Engineering](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) | Elastic | United States | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 2:09 PM | [Senior Network Automation & Observability Engineer II](https://coreweave.com/careers/job?4737823006&board=coreweave&gh_jid=4737823006) | CoreWeave | Dallas, TX | 50 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | 2:00 PM | [Senior Reliability Engineer](https://job-boards.greenhouse.io/machindustries/jobs/4562411009) | Mach Industries | Huntington Beach, California, United St… | 45 | rules: 3+ yrs exp; senior title; E-Verify; no future H-1B sponsorship… |
-| 1:39 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | 40 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 1:34 PM | [Cloud Storage Engineer](https://fa-erqb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3023075) | ADT | Irving, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 12:58 PM | [Production Support Engineer - Austin, TX](https://careers.formlabs.com/job/8506843/apply/?gh_jid=8506843) | Formlabs | Austin, Texas +5 more (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [IT Systems Administrator II](https://innoflightinc.applytojob.com/apply/RmeebcjzFC/IT-Systems-Administrator-II) | Innoflight LLC | San Diego, CA | 35 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
 | date only | [Senior DevOps/Infrastructure Engineer](https://apply.workable.com/appgate/j/50A5A75FBF/) | Appgate | New York, New York, United States | 40 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: s… |
 | date only | [Senior Software Reliability Engineer](https://careers.acuityinc.com/job/Conyers-Senior-Software-Reliability-Engineer-GA-30012/1460520200/) | Acuity | Conyers, GA, US | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
