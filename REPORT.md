@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**88 jobs**, newest first. Updated Mon Dec 28, 6:29 AM CST from 17,114 company job boards and other sources.
+**88 jobs**, newest first. Updated Mon Dec 28, 6:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,077 matching jobs that job sites and feeds listed this week, 747 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (25)](#monday-dec-21-25)
 
@@ -136,7 +138,7 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 9:09 AM | [Data Platform Engineer - W2 position](https://jobs.smartrecruiters.com/SyncreonConsulting/744000168255459-data-platform-engineer-w2-position-) | Syncreon Consulting | Plano, TX, United States | 55 | 3+ yrs exp; staffing/consulting firm: verify it's real |
 | 7:17 AM | [System Administrator (IT & Security Operations)](https://jobs.ashbyhq.com/zeely/2c6e27dc-3156-4616-9200-40d55990cdb1) | Zeely | Remote | 45 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (196)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (194)
 
 <details><summary>Show</summary>
 
@@ -310,8 +312,6 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 12:58 PM | [Production Support Engineer - Austin, TX](https://careers.formlabs.com/job/8506843/apply/?gh_jid=8506843) | Formlabs | Austin, Texas +5 more (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | 12:22 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/41964cba-08a3-4a29-8a4b-804f3e2fe09d) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:50 AM | [Application Deployment Engineer](https://job-boards.greenhouse.io/intradiem/jobs/4737805006) | Intradiem | Remote, US (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [GP-P1-DevSecOps Engineer](https://atlas.bamboohr.com/careers/655) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| date only | [GP-P1-DevOps Engineer (Azure, Bicep and GitHub Actions)](https://atlas.bamboohr.com/careers/656) | Atlas | East Brunswick, New Jersey | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Nuclear Engineering Analyst I - Configuration Management](https://jobs.nexteraenergy.com/job/Palo-Nuclear-Engineering-Analyst-I-Configuration-Management-IA-52324/1460353800/) | NextEra Energy | Palo, IA, United States | 55 | rules: entry-level title; 3+ yrs exp; adjacent title, little DevOps/c… |
 | date only | [Senior Software Engineer, AIOps and Observability](https://nvidia.eightfold.ai/careers/job/893396825392) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | date only | [Junior System Administrator](https://dtprosusa.applytojob.com/apply/Z6PITEn03m/Junior-System-Administrator) | DT Professional Services | Norco, CA | 70 | rules: entry-level title; 2+ yrs exp; needs: Secret Clearance |
