@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Mon Dec 28, 12:37 PM CST from 17,069 company job boards and other sources.
+**75 jobs**, newest first. Updated Mon Dec 28, 1:00 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 13 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,159 matching jobs that job sites and feeds listed this week, 787 (36%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (5)](#monday-dec-28-5) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (9)](#monday-dec-21-9)
+Jump to: [Mon 28 (5)](#monday-dec-28-5) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (8)](#monday-dec-21-8)
 
 ## Monday, Dec 28 (5)
 
@@ -112,7 +110,7 @@ Jump to: [Mon 28 (5)](#monday-dec-28-5) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 50 | 3+ yrs exp |
 
-## Monday, Dec 21 (9)
+## Monday, Dec 21 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -124,7 +122,6 @@ Jump to: [Mon 28 (5)](#monday-dec-28-5) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 4:55 PM | [Senior Software Engineer - SRE](https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb) | Materialsecurity | Remote (remote) | 52 | senior title, years not stated |
 | 2:02 PM | [Head Observability & Events Platform Engineering](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168304837-head-observability-events-platform-engineering) | SAPITBusinessSysteme | Palo Alto, California, United States (hybrid) | 70 |  |
 | 1:31 PM | [DevOps Engineer (Observability)](https://twilio.eightfold.ai/careers/job/1099557914591) | Twilio | GB (remote) | 62 | location unclear; E-Verify |
-| 12:50 PM | [Senior Software Platform Engineer, Apple Pay](https://jobs.apple.com/en-us/details/200679060/senior-software-platform-engineer-apple-pay) | Apple | United States of America | 55 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (185)
 
