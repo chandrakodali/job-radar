@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**86 jobs**, newest first. Updated Mon Dec 28, 9:30 AM CST from 17,114 company job boards and other sources.
+**86 jobs**, newest first. Updated Mon Dec 28, 9:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,122 matching jobs that job sites and feeds listed this week, 768 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (23)](#monday-dec-21-23)
 
@@ -134,7 +136,7 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 10:06 AM | [Cloud Data Engineer (Azure)](https://jobs.smartrecruiters.com/Expeditors/744000168268557-cloud-data-engineer-azure-) | Expeditors | Bellevue, WA, United States | 75 | 2+ yrs exp |
 | 9:46 AM | [Systems Reliability Engineer (SRE), Edge](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) | Cloudflare | Hybrid (hybrid) | 65 | 3+ yrs exp; location unclear; no future H-1B sponsorship; priority co… |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (193)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (194)
 
 <details><summary>Show</summary>
 
@@ -167,6 +169,7 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 10:48 AM | [DevOps/Data Engineer](https://boards.greenhouse.io/capitaltg/jobs/5336720007?gh_jid=5336720007) | Capitaltg | Remote (remote) | 42 | rules: 6+ yrs exp; needs: Public Trust clearance |
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 9:17 AM | [Senior Specialist, Cloud Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27077) | Pearson | United States (hybrid) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
+| 7:36 AM | [Senior Infrastructure Engineer](https://jobs.workable.com/view/vY2ZeaaFxNnSKahKqC8PTt/hybrid-senior-infrastructure-engineer-in-wdm-at-zirous) | Zirous | WDM, Iowa (hybrid) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 40 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:40 AM | [Senior Systems Engineer - FinOps](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141503) | Marriott International | Bethesda, MD, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:37 AM | [Network Engineer II](https://jobs.lever.co/jobgether/348f2de0-3166-4a5b-a529-9393636f626c) | Jobgether | US (remote) | 22 | rules: 8+ yrs exp; needs: Public Trust clearance |
