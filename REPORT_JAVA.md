@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**31 jobs**, newest first. Updated Mon Dec 28, 5:25 AM CST from 17,114 company job boards and other sources.
+**31 jobs**, newest first. Updated Mon Dec 28, 6:02 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,087 matching jobs that job sites and feeds listed this week, 627 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
 
@@ -64,12 +66,13 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 10:08 AM | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943) | JP Morgan Chase | Palo Alto, CA, United States; Tampa, FL… | 55 | 2+ yrs exp; requires Java |
 | 9:55 AM | [Software Engineer FullStack Azure Sr](https://softtek.eightfold.ai/careers/job/893399326799) | Softtek | MX (remote) | 32 | senior title, years not stated; location unclear; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (31)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (32)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:49 AM | [Senior Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000169106119-senior-full-stack-java-engineer) | Miratech1 | US, US, United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 9:18 PM | [Senior Software Engineer, Autonomous Systems](https://jobs.ashbyhq.com/true-talent-solutions-partners/4b3c9a0a-4d05-443f-b423-5aca56d8fca0) | True Talent Solutions Partners | Palo Alto; New York; Denver; Seattle (onsite) | 30 | rules: 8+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 11:00 PM | [Sr Software Engineer](https://jobs.dayforcehcm.com/en-US/ibgllc/candidateportal/jobs/3163) | Ibgllc | Greenwich, CT, US | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Senior Java Microservices Engineer - (Payments)](https://citi.eightfold.ai/careers/job/859039346894) | Citi | Jersey City, NJ, US; Tampa, FL, US (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
