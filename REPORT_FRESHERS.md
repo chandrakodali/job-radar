@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**169 jobs**, newest first. Updated Sun Dec 27, 6:42 PM CST from 17,114 company job boards.
+**169 jobs**, newest first. Updated Sun Dec 27, 7:30 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 239 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 680 matching jobs that job sites and feeds listed this week, 228 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (55)](#monday-dec-21-55) · [Sun 20 (5)](#sunday-dec-20-5)
 
@@ -217,19 +219,21 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:00 PM | [Information Security Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1389) | Gmppu | Concord, NC, US | 75 | entry-level title |
 | 11:00 PM | [Certified Coder - Marshall Ob-Gyn](https://jobs.dayforcehcm.com/en-US/marshallhealth/CANDIDATEPORTAL/jobs/12807) | Marshallhealth | Huntington, WV, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (801)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (802)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:25 PM | [Legal Support Specialist](https://jobs.smartrecruiters.com/Dominos/744000169055494-legal-support-specialist) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 7:19 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/f0609a25-b736-4c7a-a095-509ccde74859) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 42 | rules: 12+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
+| 7:14 PM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/76100e0e-5888-48e1-b606-32b9c54966d1) | True Talent Solutions Partners | Salt Lake City; San Mateo +2 more (onsite) | 45 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 5:00 PM | [Automation Engineer Powell Automation Advanced Engineering](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7909) | Powell | Houston, TX, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:11 PM | [iOS Engineer](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) | The New York Times | New York, NY | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:21 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/9402b3c3-8622-411a-b7c9-9aea2f12486b) | True Talent Solutions Partners | Watertown (onsite) | 60 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 12:20 PM | [Solutions Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c43f7e7d-7b4c-4fc9-a193-53dd4e4b121f) | True Talent Solutions Partners | New York; Munich; London +1 more (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 12:19 PM | [Full Stack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/05720c07-4cef-49d9-a401-6aed86384dfa) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 8+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 12:12 PM | [Software Engineer, Distributed Systems (Core)](https://jobs.ashbyhq.com/true-talent-solutions-partners/6868062e-2dd2-4872-a6bc-7d4ef46024b2) | True Talent Solutions Partners | Remote (remote) | 42 | rules: 7+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
-| 11:59 AM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/a7e9a20b-d3ec-423c-b73f-24ec7f3e4fe1) | True Talent Solutions Partners | New York +2 more (onsite) | 65 | rules: 3+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:47 AM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ff6a0da0-10cb-48ea-8726-df242e70882b) | True Talent Solutions Partners | San Francisco (onsite) | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
 | 11:47 AM | [Infrastructure & Cloud Engineer](https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | 11:45 AM | [AI Field Engineer, AI Natives](https://jobs.ashbyhq.com/true-talent-solutions-partners/9ab1a5cc-4089-45ad-8701-5b1b112ccd38) | True Talent Solutions Partners | United States (Remote); San Mateo; New … (remote) | 37 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
@@ -239,7 +243,6 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 12:00 AM | [OR Support Technician](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365420) | Lifepoint Health | Marquette, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [EPM  Financial Systems Administrator](https://jobs.dayforcehcm.com/en-US/aep/CANDIDATEPORTAL/jobs/6404) | Aep | Blaine, MN, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:23 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/60182cb2-c48a-42a8-b9de-cd1ebc50a78d) | True Talent Solutions Partners | Los Angeles +1 more (onsite) | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
-| 7:14 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/a46526a8-37c3-4a76-acab-f24dfbcd6d6d) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 42 | rules: 12+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
 | 4:23 PM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/47715cce-b8fc-4ccd-9873-71815b13fd29) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 3:32 PM | [Systems Flight Safety Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243566003?gh_jid=8243566003) | Varda Space | El Segundo, California, United States | 80 | rules: entry-level title; E-Verify; needs: ITAR |
 | 11:56 AM | [Software Engineer, Security](https://jobs.ashbyhq.com/true-talent-solutions-partners/94b32c70-f184-4267-a07d-80f67f4b942b) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 37 | rules: 5+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -622,6 +625,5 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:30 AM (seen) | [Technology Specialist 1](https://holtgrp.pinpointhq.com/en/postings/9cb39299-e1ba-4e80-8033-2b85886db26e) | Holtgrp | Grand Prairie (onsite) | 70 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
 | 11:26 AM | [Application Analyst Intermediate - Cadence](https://jobs.lever.co/jobgether/78939dd5-930f-4334-867a-2c45310e401b) | Jobgether | Chicago +2 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:14 AM | [QPU Software Engineer](https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008) | QuEra Computing | Boston, MA, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:12 AM | [IT Operations Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017588396-it-operations-engineer) | Harvard University | Cambridge, MA, United States (hybrid) | 80 | rules: 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
 
 </details>
