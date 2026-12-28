@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**169 jobs**, newest first. Updated Sun Dec 27, 10:55 PM CST from 17,114 company job boards.
+**164 jobs**, newest first. Updated Sun Dec 27, 11:30 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 239 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (55)](#monday-dec-21-55) · [Sun 20 (5)](#sunday-dec-20-5)
+Coverage check: of 704 matching jobs that job sites and feeds listed this week, 236 (33%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (55)](#monday-dec-21-55)
 
 ## Sunday, Dec 27 (4)
 
@@ -207,22 +209,14 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 1:00 AM | [Online Support Specialist](https://jobs.dayforcehcm.com/en-US/nfmstaff/OMNE/jobs/29374) | Nfmstaff | Omaha, NE, US | 75 | 1+ yrs exp |
 | 12:31 AM | [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | Echo | San Francisco, CA | 75 | 1+ yrs exp |
 
-## Sunday, Dec 20 (5)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Entry Level IT Help Desk Technician](https://jobs.dayforcehcm.com/en-US/internu/CANDIDATEPORTAL/jobs/1481) | Internu | Bryn Mawr, PA, US | 85 | entry-level title; 1+ yrs exp |
-| 11:00 PM | [Security Specialist I](https://jobs.dayforcehcm.com/en-US/mymilacron/CANDIDATEPORTAL/jobs/3785) | Mymilacron | Batavia, OH, US | 75 | entry-level title |
-| 11:00 PM | [Community Hab Skill Developer - per diem; 3161-504-H](https://jobs.dayforcehcm.com/en-US/ccbq/CANDIDATEPORTAL/jobs/31731) | Ccbq | Queens, NY, US | 85 | 1+ yrs exp; entry level (from the text) |
-| 11:00 PM | [Information Security Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1389) | Gmppu | Concord, NC, US | 75 | entry-level title |
-| 11:00 PM | [Certified Coder - Marshall Ob-Gyn](https://jobs.dayforcehcm.com/en-US/marshallhealth/CANDIDATEPORTAL/jobs/12807) | Marshallhealth | Huntington, WV, US | 75 | 1+ yrs exp |
-
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (800)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (801)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Network Systems Engineer](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/47219) | VITAS Healthcare | Jacksonville, FL, United States; St Aug… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 11:00 PM | [Business Systems Analyst (ITAM)](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/48346) | VITAS Healthcare | Miramar, FL, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:44 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/be105352-12d2-42eb-baf2-c05fd49a8408) | True Talent Solutions Partners | Los Angeles +1 more (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 8:30 PM (seen) | [Business Analyst - TikTok Local Services](https://lifeattiktok.com/search/7723168870311233797) | TikTok | New York, New York, United States of Am… | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:25 PM | [Legal Support Specialist](https://jobs.smartrecruiters.com/Dominos/744000169055494-legal-support-specialist) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -621,7 +615,5 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:39 AM | [Forward Deployed Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/23b4b9f6-9a6f-4ca7-a2dd-b97808d527f1) | True Talent Solutions Partners | San Francisco (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:37 AM | [Product Solution Consultant](https://boards.eu.greenhouse.io/nice/jobs/5076535101?gh_jid=5076535101) | NiCE | USA - Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:36 AM | [System Integration & Test Engineer](https://jobs.lever.co/atomcomputing/540d6207-3f70-4252-82a2-7e4488b62098) | Atom Computing | Boulder, CO (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 11:30 AM (seen) | [Technology Specialist 1](https://holtgrp.pinpointhq.com/en/postings/9cb39299-e1ba-4e80-8033-2b85886db26e) | Holtgrp | Grand Prairie (onsite) | 70 | rules: entry-level title; 2+ yrs exp; location unclear; asks for 2+ y… |
-| 11:26 AM | [Application Analyst Intermediate - Cadence](https://jobs.lever.co/jobgether/78939dd5-930f-4334-867a-2c45310e401b) | Jobgether | Chicago +2 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
