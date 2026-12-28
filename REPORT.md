@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**90 jobs**, newest first. Updated Sun Dec 27, 7:29 PM CST from 17,114 company job boards and other sources.
+**90 jobs**, newest first. Updated Sun Dec 27, 7:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,910 matching jobs that job sites and feeds listed this week, 675 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (28)](#monday-dec-21-28)
 
@@ -139,12 +141,12 @@ Jump to: [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:18 PM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/c68e0393-c83f-480e-bdbb-4a651a5ce5b5) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 5+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 6:00 PM | [Sr. DevOps Engineer](https://ekpl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2533) | Ekpl Fa Us6 Oraclecloud Com | Burlington, MA, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:47 AM | [Infrastructure & Cloud Engineer](https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | 11:05 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/0e43c634-1dd5-48d2-8172-0847dce5f008) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | 10:36 AM | [Senior Cloud Platform Engineer - Control Plane](https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d) | ClickHouse | United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [EPM  Financial Systems Administrator](https://jobs.dayforcehcm.com/en-US/aep/CANDIDATEPORTAL/jobs/6404) | Aep | Blaine, MN, US (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:45 PM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/ff3433f6-f733-4fe1-95b2-8332c5bacc6f) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 5+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 3:34 PM | [Senior Build Reliability Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243567003?gh_jid=8243567003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 9:45 AM | [DevOps Software Engineer III - CI/CD Release Automation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819919) | JP Morgan Chase | Palo Alto, CA, United States | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
