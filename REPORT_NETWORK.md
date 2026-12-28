@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**18 jobs**, newest first. Updated Sun Dec 27, 11:56 PM CST from 17,114 company job boards and other sources.
+**17 jobs**, newest first. Updated Mon Dec 28, 12:32 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 6 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (8)](#monday-dec-21-8)
+Coverage check: of 713 matching jobs that job sites and feeds listed this week, 355 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (7)](#monday-dec-21-7)
 
 ## Thursday, Dec 24 (2)
 
@@ -33,7 +35,7 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 53 | 3+ yrs exp |
 | 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 70 | location unclear; no future H-1B sponsorship; priority company |
 
-## Monday, Dec 21 (8)
+## Monday, Dec 21 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -44,7 +46,6 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | date only | [Network Support Spec/Bilingual, Network Support Spec/Bilingual, eero …](https://www.amazon.jobs/en/jobs/10634681/network-support-spec-bilingual-network-support-spec-bilingual-eero-cs) | Amazon.com Services LLC | Boise, Idaho, USA | 60 | 1+ yrs exp; network work in the text |
 | 10:22 AM | [Managed Services Consultant, Network Security](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168270943-managed-services-consultant-network-security) | CheckPointSoftwareTechnologie… | Dallas, TX, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship; network work in the text |
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 80 | 2+ yrs exp |
-| 12:04 AM | [Senior .NET Engineer](https://jobs.lever.co/jobgether/b47ccff9-f394-447b-b968-00b366c1644e) | Jobgether | US (remote) | 57 | 3+ yrs exp; senior title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (41)
 
