@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**29 jobs**, newest first. Updated Mon Dec 28, 10:25 AM CST from 17,114 company job boards and other sources.
+**25 jobs**, newest first. Updated Mon Dec 28, 11:01 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-64 repeat listings (same company and title in another place or on another source) are merged into one row.
+60 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (9)](#monday-dec-21-9)
+Coverage check: of 2,130 matching jobs that job sites and feeds listed this week, 641 (30%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (5)](#monday-dec-21-5)
 
 ## Friday, Dec 25 (1)
 
@@ -48,7 +50,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
 | 8:06 AM | [Fullstack Software Engineer](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9) | Lilt Corporate | Indianapolis, IN (hybrid) | 65 | 2+ yrs exp; requires Java |
 
-## Monday, Dec 21 (9)
+## Monday, Dec 21 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -57,10 +59,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 2:56 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342769) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 | 11:59 AM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557140515) | Microsoft | Redmond, WA, US (onsite) | 50 | 4+ yrs exp; senior title; requires Java; repost |
 | 11:33 AM (seen) | [Jr. Software Engineer](https://app.dover.com/apply/ixopay/7226faa9-d1c6-40c1-962f-dcced66b1f6a) | Ixopay | United States (remote) | 52 | entry-level title; 1+ yrs exp; requires Java |
-| date only | [System Software Engineer - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399494207) | Nvidia | Santa Clara, CA, US (onsite) | 43 | requires Java |
-| 10:57 AM | [Software Engineer FullStack Springbt Pr](https://softtek.eightfold.ai/careers/job/893399325601) | Softtek | MX (remote) | 42 | location unclear; requires Java |
-| 10:55 AM | [Software Engineer (Java/AWS/Kotlin)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814647) | JP Morgan Chase | NY, United States | 60 | 3+ yrs exp |
-| 10:45 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83428) | BNY | Lake Mary, FL, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (35)
 
