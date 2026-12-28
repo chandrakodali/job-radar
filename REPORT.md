@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Mon Dec 28, 4:29 PM CST from 17,114 company job boards and other sources.
+**78 jobs**, newest first. Updated Mon Dec 28, 4:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (6)](#monday-dec-21-6)
+Coverage check: of 2,209 matching jobs that job sites and feeds listed this week, 809 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 28 (11)
+Jump to: [Mon 28 (12)](#monday-dec-28-12) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (6)](#monday-dec-21-6)
+
+## Monday, Dec 28 (12)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 4:34 PM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/pangramlabs/a6e868e1-da65-4415-b4c6-c226c912f1d6) | Pangram Labs | New York City (onsite) | 65 | 4+ yrs exp; senior title |
 | 3:21 PM | [Windows Systems & Infrastructure Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=39644c48-90d0-4034-8ac5-98fb204745ea&ccId=19000101_000001&jobId=9201328005430_9&lang=en_US) | 39644C48 90D0 4034 8Ac5 98Fb2… | US | 65 |  |
 | 2:40 PM | [data engineer II, Cloud FinOps & Cost Analytics (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082556515) | Starbucks | Seattle, WA, US (onsite) | 60 | 2+ yrs exp |
 | 2:22 PM | [DevOps Engineer](https://jobs.workable.com/view/gsmsPT2R8c69YQVA2LGJSV/hybrid-devops-engineer-in-leawood-at-euronet-worldwide%2C-inc.) | Euronet Worldwide, Inc. | Leawood, Kansas (hybrid) | 70 |  |
