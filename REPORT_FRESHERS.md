@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**147 jobs**, newest first. Updated Mon Dec 28, 12:30 PM CST from 17,069 company job boards.
+**145 jobs**, newest first. Updated Mon Dec 28, 12:53 PM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-175 repeat listings (same company and title in another place or on another source) are merged into one row.
+173 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 752 matching jobs that job sites and feeds listed this week, 252 (33%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (27)](#monday-dec-21-27)
+Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (25)](#monday-dec-21-25)
 
 ## Monday, Dec 28 (11)
 
@@ -129,7 +127,7 @@ Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 3:18 PM | [Fleet Support Administrator (Denver Int Airport)](https://jobs.smartrecruiters.com/SIXT/744000168618889-fleet-support-administrator-denver-int-airport-) | Sixt | Denver, , United States | 75 | 1+ yrs exp |
 | 2:20 PM | [Security Associate](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28594) | Efuq Fa Us6 Oraclecloud Com | Myrtle Beach, SC, United States (onsite) | 80 | entry-level title; repost |
 | 1:50 PM | [Engineer I, Software Test and Automation - New Grad - 6218](https://jobs.ashbyhq.com/shield/976ac0eb-06e7-498d-aa19-065ae4b6225d) | Shield | San Diego, CA, US; Arlington, VA, US | 75 | entry-level title |
-| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States +1 more (onsite) | 80 | 1+ yrs exp |
+| 1:37 PM | [Test Center Administrator (Merced, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27118) | Pearson | Merced, CA, United States (onsite) | 80 | 1+ yrs exp |
 | 11:51 AM | [Security Analyst](https://jobs.lever.co/thinkahead/423034b4-f106-45f0-a823-27a10c70e646) | AHEAD | United States (remote) | 65 | 1+ yrs exp |
 | 11:46 AM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad422f1a-ff3a-488c-b2e7-550ae6053883) | True Talent Solutions Partners | San Francisco (onsite) | 75 | 0-2 yrs exp; staffing/consulting firm: verify it's real |
 | 11:07 AM | [AI Researcher / Engineer](https://jobs.ashbyhq.com/Clera/f00face0-0366-4970-b76f-25a04ffd0728) | Clera | Remote (United States) (remote) | 82 | 0-2 yrs exp; entry level (from the text) |
@@ -165,7 +163,7 @@ Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (27)
+## Monday, Dec 21 (25)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -194,10 +192,8 @@ Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 1:11 PM | [Automation Engineer](https://job-boards.greenhouse.io/veristainc/jobs/5513044008) | Veristainc | Fishers, IN | 75 | 1+ yrs exp |
 | 1:09 PM | [Building Products Test Technician](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16130) | Intertek | West Palm Beach, FL, United States | 75 | entry level (from the text) |
 | 1:02 PM | [Legal and Compliance Support Associate](https://johndeere.eightfold.ai/careers/job/137485169918) | John Deere | Newmarket, ON, CA (onsite) | 80 | entry-level title |
-| 12:32 PM (seen) | [Entry Level Hardware Developer 2027 -Poughkeepsie, NY](https://careers.ibm.com/careers/JobDetail?jobId=138602) | IBM | Poughkeepsie, United States (hybrid) | 65 | entry-level title |
-| 12:32 PM (seen) | [Entry level Hardware Developer - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=149759) | IBM | Austin, United States (hybrid) | 65 | entry-level title; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (743)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (718)
 
 <details><summary>Show</summary>
 
@@ -225,7 +221,7 @@ Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 11:56 AM | [AI Research Scientist - Safety](https://jobs.smartrecruiters.com/BoschGroup/744000169154480-ai-research-scientist-safety) | Robert Bosch Venture Capital | Sunnyvale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:51 AM | [Implementation Specialist](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad5642c5-423b-4c9c-ae00-20a7544fd9e4) | True Talent Solutions Partners | San Francisco +1 more (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:43 AM | [Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/1fd2f303-a02b-4ee8-a296-b0f3f5d08e42) | True Talent Solutions Partners | New York; San Francisco (onsite) | 45 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
-| 11:40 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/799c6c9d-257a-41ce-a6ba-f207d3afec19) | True Talent Solutions Partners | San Francisco; New York +1 more (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
+| 11:40 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/799c6c9d-257a-41ce-a6ba-f207d3afec19) | True Talent Solutions Partners | San Francisco; New York (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:40 AM | [QA Specialist - Data Center](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7243) | Black Box | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:30 AM (seen) | [Junior Data Scientist](https://lentechinc.applytojob.com/apply/61VyfBHeGU/Junior-Data-Scientist) | Lentech Inc. | Fort Meade, MD | 60 | rules: entry-level title; needs: TS/SCI clearance |
 | 11:30 AM | [Security Engineer, Telco](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169148124-security-engineer-telco) | CheckPointSoftwareTechnologie… | Dallas, TX, United States (remote) | 37 | rules: 8+ yrs exp; no future H-1B sponsorship; asks for 8+ years of e… |
@@ -284,7 +280,7 @@ Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 5:00 PM | [Automation Engineer Powell Automation Advanced Engineering](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7909) | Powell | Houston, TX, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:11 PM | [iOS Engineer](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) | The New York Times | New York, NY | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:21 PM | [Robotics Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/9402b3c3-8622-411a-b7c9-9aea2f12486b) | True Talent Solutions Partners | Watertown (onsite) | 60 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
-| 12:20 PM | [Solutions Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c43f7e7d-7b4c-4fc9-a193-53dd4e4b121f) | True Talent Solutions Partners | New York; Munich; London +1 more (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 12:20 PM | [Solutions Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c43f7e7d-7b4c-4fc9-a193-53dd4e4b121f) | True Talent Solutions Partners | New York; Munich; London (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 12:12 PM | [Software Engineer, Distributed Systems (Core)](https://jobs.ashbyhq.com/true-talent-solutions-partners/6868062e-2dd2-4872-a6bc-7d4ef46024b2) | True Talent Solutions Partners | Remote (remote) | 42 | rules: 7+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:47 AM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/ff6a0da0-10cb-48ea-8726-df242e70882b) | True Talent Solutions Partners | San Francisco (onsite) | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
 | 11:47 AM | [Infrastructure & Cloud Engineer](https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
