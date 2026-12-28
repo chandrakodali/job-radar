@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**141 jobs**, newest first. Updated Mon Dec 28, 2:32 PM CST from 17,069 company job boards.
+**140 jobs**, newest first. Updated Mon Dec 28, 2:56 PM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 166 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 765 matching jobs that job sites and feeds listed this week, 256 (33%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (17)](#monday-dec-28-17) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (17)](#monday-dec-21-17)
+Jump to: [Mon 28 (17)](#monday-dec-28-17) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (16)](#monday-dec-21-16)
 
 ## Monday, Dec 28 (17)
 
@@ -169,7 +167,7 @@ Jump to: [Mon 28 (17)](#monday-dec-28-17) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (17)
+## Monday, Dec 21 (16)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -189,7 +187,6 @@ Jump to: [Mon 28 (17)](#monday-dec-28-17) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 3:25 PM | [Solutions Engineer](https://jobs.ashbyhq.com/dune/bdbaa819-db6e-46d7-9aab-cb2c824dacb5) | Dune | East Coast US & Europe (Remote) (remote) | 72 | 1+ yrs exp |
 | 3:17 PM | [Salesforce Administrator](https://jobs.ashbyhq.com/versemedical/759e012d-08f6-42c8-8ec4-0f802c7ac9e5) | Versemedical | New York City (hybrid) | 80 | 1+ yrs exp |
 | 2:58 PM | [Security Associate Part-Time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28586) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States (onsite) | 80 | entry-level title |
-| 2:45 PM | [Cardiology Medical Coder Certified](https://jobs.ascension.org/us/en/job/AHEAHUUS45224EXTERNALENUS) | Ascension | Glendale, WI, 53212 | 73 | 1+ yrs exp; E-Verify |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (689)
 
