@@ -1,12 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**159 jobs**, newest first. Updated Mon Dec 28, 6:52 AM CST from 17,114 company job boards.
+**159 jobs**, newest first. Updated Mon Dec 28, 7:30 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 236 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (50)](#monday-dec-21-50)
+Coverage check: of 728 matching jobs that job sites and feeds listed this week, 244 (33%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (49)](#monday-dec-21-49)
+
+## Monday, Dec 28 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 6:50 AM | [Technical Services Associate](https://job-boards.greenhouse.io/triumvirateenvironmental/jobs/4738622006) | Triumvirateenvironmental | Albany, NY | 75 | entry-level title |
 
 ## Sunday, Dec 27 (4)
 
@@ -147,7 +155,7 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (50)
+## Monday, Dec 21 (49)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -200,7 +208,6 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 9:02 AM | [Customer Support Engineer 1](https://jobs.ashbyhq.com/Tekion/8a5694f4-046a-4855-9cd1-6c0742bb4e57) | Tekion | Cincinnati Office (onsite) | 90 | entry-level title; 0-2 yrs exp |
 | 8:50 AM | [Representative-Service Desk I](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/433415) | Ekcm Fa Us6 Oraclecloud Com | Indianapolis, IN, United States | 85 | entry-level title; 0-2 yrs exp |
 | 7:30 AM | [Customer Support Specialist I](https://www.equipmentshare.com/careers/openings/?gh_jid=8489115) | Equipmentsharecom | Columbia, MO (Headquarters) | 85 | entry-level title; 1+ yrs exp |
-| 7:22 AM | [Public Health Training/Technical Assistance Associate](https://jobs.smartrecruiters.com/EducationDevelopmentCenter/744000168230094--public-health-training-technical-assistance-associate) | EducationDevelopmentCenter | Waltham, MA, United States (remote) | 67 | entry-level title; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (778)
 
@@ -208,7 +215,11 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:09 PM | [Production Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=792b90a2-d3b4-4f1f-bec0-e1453a7656d8&ccId=19000101_000001&jobId=569287986_5&lang=en_US) | 792B90A2 D3B4 4F1F Bec0 E1453… | Houston, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 1:00 PM | [Technical Wiring Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fdec5e01-7972-4ed7-916b-39eacf46093c&ccId=19000101_000001&jobId=9205283876157_1&lang=en_US) | Fdec5E01 7972 4Ed7 916B 39Eac… | Maple Grove, MN | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
+| 12:35 PM | [Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21e69c09-f44d-402b-b350-5ac63a74c851&ccId=19000101_000001&jobId=9201681152211_1&lang=en_US) | 21E69C09 F44D 402B B350 5Ac63… | Fort Wayne, IN | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Infrastructure Intermediate Systems Analyst](https://citi.eightfold.ai/careers/job/859039808780) | Citi | Amsterdam, NH, NL (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Service Desk Analyst](https://apply.workable.com/qodeworld/j/CBDF7AFAE1/) | qode.world | Florida, Florida, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:41 AM | [AT- Test Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f332d020-ef6b-44a9-abce-3cb4cf7a3b91&ccId=9201201759363_2&jobId=9201267574596_158&lang=en_US) | F332D020 Ef6B 44A9 Abce 3Cb4C… | Burnsville, MN | 45 | rules: 5+ yrs exp; needs: ITAR |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 1:52 AM | [People Systems Administrator](https://jobs.lever.co/jobgether/e3c27d0d-eed6-46d9-8579-5968b36304dd) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -604,9 +615,5 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 12:08 PM | [Site Reliability Engineer, CoreOS](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73971) | Ford Motor Company | Redford, MI, United States (hybrid) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
 | 12:02 PM | [Software Engineer, Marketplace](https://jobs.ashbyhq.com/true-talent-solutions-partners/06184589-4615-4df3-8b9e-6d7efc8305fc) | True Talent Solutions Partners | San Francisco (onsite) | 80 | rules: 2+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:59 AM | [Solutions Engineer, SLED](https://jobs.ashbyhq.com/Serval/89674c69-da44-4847-8f9a-b43bad312fee) | Serval | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 11:59 AM | [Technical Support Specialist](https://jobs.ashbyhq.com/canvas-medical/4e43e06d-0c63-41da-8a17-9d4a14df78ce) | Canvas Medical | Fully Remote (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:54 AM | [Electronics Build & Test Engineer](https://jobs.lever.co/atomcomputing/040dac03-56c1-44fc-861d-11935db5e8a7) | Atom Computing | Boulder, CO (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 11:50 AM | [IT Database Administrator](https://jobs.smartrecruiters.com/SOSi1/3743990017589446-it-database-administrator) | SOSi | Fort Belvoir, VA, United States | 45 | rules: 7+ yrs exp; needs: security clearance |
-| 11:48 AM | [SOLUTIONS ANALYST, MY CHART (1914)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739937) | Cab4161A B9De 40E7 85E8 27920… | USA | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 
 </details>
