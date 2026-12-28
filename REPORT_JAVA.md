@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**31 jobs**, newest first. Updated Mon Dec 28, 2:25 AM CST from 17,114 company job boards and other sources.
+**31 jobs**, newest first. Updated Mon Dec 28, 3:02 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,050 matching jobs that job sites and feeds listed this week, 615 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
 
@@ -64,7 +66,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 10:08 AM | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943) | JP Morgan Chase | Palo Alto, CA, United States; Tampa, FL… | 55 | 2+ yrs exp; requires Java |
 | 9:55 AM | [Software Engineer FullStack Azure Sr](https://softtek.eightfold.ai/careers/job/893399326799) | Softtek | MX (remote) | 32 | senior title, years not stated; location unclear; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (33)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (32)
 
 <details><summary>Show</summary>
 
@@ -102,7 +104,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | date only | [Senior Java Developer](https://appliedmaterials.eightfold.ai/careers/job/790318896949) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Senior Software Engineer, AIOps and Observability](https://nvidia.eightfold.ai/careers/job/893396825392) | Nvidia | Santa Clara, CA, US (onsite) | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | date only | [Mid-Level Software Engineer](https://spacedynamicslaboratory.applytojob.com/apply/Z4fMjBQt1l/MidLevel-Software-Engineer) | Space Dynamics Laboratory | North Logan, UT | 30 | rules: 10+ yrs exp; requires Java; needs: security clearance |
-| 3:05 AM | [Integration Developer - Mid](https://jobs.lever.co/jobgether/8568bbc7-b8e0-4654-af04-58e68b2ffe7d) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; requires Java; needs: Public Trust clearance |
 
 </details>
 
