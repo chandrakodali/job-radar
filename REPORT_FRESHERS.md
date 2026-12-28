@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**159 jobs**, newest first. Updated Mon Dec 28, 5:30 AM CST from 17,069 company job boards.
+**159 jobs**, newest first. Updated Mon Dec 28, 5:53 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 237 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 728 matching jobs that job sites and feeds listed this week, 244 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (50)](#monday-dec-21-50)
 
@@ -204,7 +202,7 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 7:30 AM | [Customer Support Specialist I](https://www.equipmentshare.com/careers/openings/?gh_jid=8489115) | Equipmentsharecom | Columbia, MO (Headquarters) | 85 | entry-level title; 1+ yrs exp |
 | 7:22 AM | [Public Health Training/Technical Assistance Associate](https://jobs.smartrecruiters.com/EducationDevelopmentCenter/744000168230094--public-health-training-technical-assistance-associate) | EducationDevelopmentCenter | Waltham, MA, United States (remote) | 67 | entry-level title; no future H-1B sponsorship |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (787)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (782)
 
 <details><summary>Show</summary>
 
