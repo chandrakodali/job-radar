@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Mon Dec 28, 1:30 PM CST from 17,114 company job boards and other sources.
+**73 jobs**, newest first. Updated Mon Dec 28, 1:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 13 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (8)](#monday-dec-21-8)
+Coverage check: of 2,172 matching jobs that job sites and feeds listed this week, 791 (36%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (7)](#monday-dec-21-7)
 
 ## Monday, Dec 28 (6)
 
@@ -104,7 +106,7 @@ Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 50 | 3+ yrs exp |
 
-## Monday, Dec 21 (8)
+## Monday, Dec 21 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -115,9 +117,8 @@ Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 6:01 PM | [PR Specialist, AI Infrastructure](https://job-boards.greenhouse.io/asteralabs/jobs/4765624005) | Astera Labs | San Jose, California, United States | 60 | 3+ yrs exp |
 | 4:55 PM | [Senior Software Engineer - SRE](https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb) | Materialsecurity | Remote (remote) | 52 | senior title, years not stated |
 | 2:02 PM | [Head Observability & Events Platform Engineering](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168304837-head-observability-events-platform-engineering) | SAPITBusinessSysteme | Palo Alto, California, United States (hybrid) | 70 |  |
-| 1:31 PM | [DevOps Engineer (Observability)](https://twilio.eightfold.ai/careers/job/1099557914591) | Twilio | GB (remote) | 62 | location unclear; E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (186)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (187)
 
 <details><summary>Show</summary>
 
@@ -126,6 +127,7 @@ Jump to: [Mon 28 (6)](#monday-dec-28-6) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 6:49 PM | [IT Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758038) | Bizzell | Tulsa, OK, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:29 PM | [CLOUD ENGINEER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9204790670559_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 60 | rules: 3+ yrs exp; needs: Secret Clearance |
 | 2:30 PM | [Senior Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2fb3536-f8be-437c-9f7d-7fc0a8bdb42a&ccId=19000101_000001&jobId=9202089874114_91&lang=en_US) | E2Fb3536 F8Be 437C 9F7D 7Fc0A… | Leavenworth, KS | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| 1:37 PM (seen) | [System Engineer 3 Linux Administrator](https://unisityllc.catsone.com/careers/118468-General/jobs/16885043-System-Engineer-3--Linux-Administrator/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
 | 1:07 PM (seen) | [System Engineer 3 Network](https://unisityllc.catsone.com/careers/118468-General/jobs/16885026-System-Engineer-3--Network/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
 | 1:07 PM (seen) | [System Engineer 3 Kubernetes](https://unisityllc.catsone.com/careers/118468-General/jobs/16885024-System-Engineer-3--Kubernetes/) | Unisityllc |  | 30 | rules: 5+ yrs exp; needs: security clearance |
 | 12:51 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/0f5a8448-2dc4-4583-a4d2-d4babc28a2f4) | True Talent Solutions Partners | San Francisco +1 more (onsite) | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
