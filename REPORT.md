@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**87 jobs**, newest first. Updated Mon Dec 28, 8:30 AM CST from 17,114 company job boards and other sources.
+**87 jobs**, newest first. Updated Mon Dec 28, 8:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,095 matching jobs that job sites and feeds listed this week, 754 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (24)](#monday-dec-21-24)
 
@@ -141,6 +143,7 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:41 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:06 AM | [Sr. Linux Administrator](https://jobs.lever.co/jobgether/33bec92d-61bb-49ba-af89-cc9595ce8e25) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 27 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 1:52 AM | [People Systems Administrator](https://jobs.lever.co/jobgether/e3c27d0d-eed6-46d9-8579-5968b36304dd) | Jobgether | US (remote) | 57 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
@@ -326,7 +329,6 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 9:57 AM | [Dir Observability & Cloud Operations](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20854) | ACI Worldwide | Norcross, GA, United States; Omaha, NE,… (hybrid) | 45 | rules: 10+ yrs exp; no future H-1B sponsorship; asks for 10+ years of… |
 | 9:41 AM | [Storage Engineer Mid](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5515873008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 30 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 | 9:27 AM | [Azure Cloud Administrator](https://jobs.lever.co/jobgether/f1e76d2b-ffdc-4956-bdd7-2662a6d85b8c) | Jobgether | US (remote) | 57 | rules: 3+ yrs exp; needs: security clearance |
-| 8:06 AM | [GTM Engineer - Systems and Infrastructure](https://jobs.ashbyhq.com/claylabs/6b17834a-f98b-47e7-a87a-303a705b6618) | Clay | New York; San Francisco (hybrid) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 2:00 AM | [Production Support Engineer I](https://jobs.dayforcehcm.com/en-US/allianthcm/alliantlinkonly/jobs/45737) | Allianthcm | US (remote) | 67 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/14026) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
 | 12:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/pennfostercarrus/PENNFOSTERGROUPCAREERSITE/jobs/4704) | Pennfostercarrus | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
