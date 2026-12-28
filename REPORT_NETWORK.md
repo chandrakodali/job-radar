@@ -1,18 +1,21 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**16 jobs**, newest first. Updated Mon Dec 28, 1:50 PM CST from 17,114 company job boards and other sources.
+**17 jobs**, newest first. Updated Mon Dec 28, 2:33 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-7 repeat listings (same company and title in another place or on another source) are merged into one row.
+9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (2)](#monday-dec-28-2) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (3)](#monday-dec-21-3)
+Coverage check: of 741 matching jobs that job sites and feeds listed this week, 363 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 28 (2)
+Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (3)](#monday-dec-21-3)
+
+## Monday, Dec 28 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:41 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758002) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
+| 2:10 PM | [Sr Firewall/Network Engineer](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32495) | Ejvp Fa Us2 Oraclecloud Com | Tulsa, OK, United States (onsite) | 55 | senior title, years not stated |
 | 12:57 PM | [Network/Telecom Admin Data Sr](https://softtek.eightfold.ai/careers/job/893398914859) | Softtek | Aguascalientes, Ags., MX; US (onsite) | 50 | 4+ yrs exp; senior title; network work in the text |
 
 ## Sunday, Dec 27 (1)
@@ -54,7 +57,7 @@ Jump to: [Mon 28 (2)](#monday-dec-28-2) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 85 | entry-level title; 1+ yrs exp |
 | 7:05 PM | [Cloud Network Engineer II (Anchorage, Alaska)](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003818) | GCI | Anchorage, AK, United States | 55 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (36)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (35)
 
 <details><summary>Show</summary>
 
@@ -92,7 +95,6 @@ Jump to: [Mon 28 (2)](#monday-dec-28-2) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 5:45 PM | [Senior IT Network Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8241018003) | Rocket Lab USA | Long Beach, CA | 55 | rules: entry-level title; 9+ yrs exp; senior title; needs: must be a … |
 | 2:09 PM | [Senior Network Automation & Observability Engineer II](https://coreweave.com/careers/job?4737823006&board=coreweave&gh_jid=4737823006) | CoreWeave | Dallas, TX | 50 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
-| 1:39 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | 55 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | date only | [Linux Systems Administrator, Lab Infrastructure](https://nvidia.eightfold.ai/careers/job/893396981810) | Nvidia | Santa Clara, CA, US (onsite) | 23 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 28 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Hiring - Senior Cross Functional Systems Engineer - Dallas/Jersey/Tam…](https://apply.workable.com/stradit/j/452EBE5167/) | Stradit | Dallas, Texas, United States +2 more | 15 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
