@@ -1,4 +1,4 @@
-Showing 1–12 of 179 results
+Showing 1–12 of 180 results
 Fruits & Veggies (Delhi NCR)
 Organic Strawberry
 ₹ 200.00
@@ -16,12 +16,6 @@ Organic Fuyu Persimmons (4pcs/ kg) quantity
 Organic Elaichi Banana (Semi Ripe) 11pcs/kg
 ₹ 240.00
 Organic Elaichi Banana (Semi Ripe) 11pcs/kg quantity
-Organic Kiwi
-Price range: ₹140.00 through ₹360.00
-12 pcs(840g)
-4 pcs (280g)
-8 pcs(560g)
-Organic Kiwi quantity
 Organic Desi Amla
 ₹ 45.00
 250 g
@@ -56,14 +50,12 @@ Organic Desi Coriander (Dhaniya) quantity
 Desi Spinach (Palak) (with little holes & spots)
 Price range: ₹30.00 through ₹55.00
 Desi Spinach (Palak) (with little holes & spots) quantity
-Organic Curry Leaves (Kadi Patta)
-₹ 30.00
-1 Bunch (10 twigs)
-Organic Curry Leaves (Kadi Patta) quantity
 Desi Methi Leaves (with holes & spots)
 Price range: ₹40.00 through ₹70.00
 Desi Methi Leaves (with holes & spots) quantity
 Desi Moringa Fresh Leaves
+₹ 30.00
+1 Bunch (10 twigs)
 Desi Moringa Fresh Leaves quantity
 Organic Kheera (Seedless Cucumber)
 Price range: ₹55.00 through ₹100.00
@@ -118,9 +110,6 @@ Organic Celery quantity
 Chinese Cabbage (1-1.5kg)
 1 pc (1-1.5kg)
 Chinese Cabbage (1-1.5kg) quantity
-Organic Green Peas – Matar
-Price range: ₹135.00 through ₹250.00
-Organic Green Peas - Matar quantity
 Organic Green Lettuce
 Price range: ₹60.00 through ₹110.00
 Organic Green Lettuce quantity
@@ -231,6 +220,7 @@ Unpolished Desi Moong Whole Green
 Price range: ₹110.00 through ₹210.00
 Unpolished Desi Moong Whole Green quantity
 Unpolished Desi Arhar Dal
+Price range: ₹135.00 through ₹250.00
 Unpolished Desi Arhar Dal quantity
 Unpolished Masoor Dal Dhuli – Red Split
 Price range: ₹105.00 through ₹190.00
@@ -290,6 +280,9 @@ Bilona Desi Rathi Cow Ghee quantity
 Desi Rathi Cow Ghee | Cream Ghee
 Price range: ₹750.00 through ₹6,500.00
 Desi Rathi Cow Ghee | Cream Ghee quantity
+Bilona A2 Cow Ghee | Badri (Himalayan)
+Price range: ₹1,125.00 through ₹2,175.00
+Bilona A2 Cow Ghee | Badri (Himalayan) quantity
 Wood-Pressed Sesame Oil
 Price range: ₹305.00 through ₹2,850.00
 Wood-Pressed Sesame Oil quantity
@@ -496,3 +489,4 @@ Wood-pressed Mustard Oil & Bilona Desi Rathi Cow Ghee quantity
 Price range: ₹1,230.00 through ₹2,328.00
 500 ml x 3
 2 Oil and Bilona Desi Rathi Cow Ghee quantity
+Uncategorized

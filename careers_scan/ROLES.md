@@ -1,10 +1,10 @@
 # Cloud, DevOps, SRE, platform and infrastructure roles (no job board)
 
-Updated 2026-12-27 18:40 UTC. **91 open roles** at 72 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
+Updated 2026-12-28 08:55 UTC. **90 open roles** at 71 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
 
 **Apply:** the ✉ link opens an email to the company's hiring address with the subject filled in; attach your résumé. Scores and notes use the radar's rules (config.yaml): higher is a better early-career fit; "location unclear" means the page didn't say, so check it. 🆕 = first seen in the last 2 days.
 
-## US or location not stated (91)
+## US or location not stated (90)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
@@ -33,7 +33,6 @@ Updated 2026-12-27 18:40 UTC. **91 open roles** at 72 companies that post jobs o
 | 45 | [Infrastructure Engineer](https://browser-use.com/careers) | Browser Use | ? | [✉ apply@browser-use.com](mailto:apply@browser-use.com?subject=Application%3A%20Infrastructure%20Engineer%20%E2%80%93%20Browser%20Use) | Nov 11 | location unclear |
 | 45 | [DevOps Engineer](https://www.carmatec.com/careers/) | Carmatec | ? | [Careers page](https://www.carmatec.com/careers/) | Nov 11 | location unclear |
 | 45 | [Databricks Platform Engineer](https://lumenalta.com/remote-jobs) | Clevertech | ? | [Careers page](https://lumenalta.com/remote-jobs) | Dec 21 | location unclear |
-| 45 | [Cloud Developer](https://cloudbase.it/project/cloud-developer/) | Cloudbase Solutions | ? | [Careers page](https://cloudbase.it/project/cloud-developer/) | Nov 11 | location unclear |
 | 45 | [Founding Engineer, Infrastructure](https://cloudglue.dev/careers) | Cloudglue | ? | [Job post](https://www.notion.so/aviaryhq/Founding-Engineer-Infrastructure-6835e276619a42f1b7a94f8075040201) | Nov 11 | location unclear |
 | 45 | [DevOps Engineer](https://coredge.io/career) | Coredge | ? | [Careers page](https://coredge.io/career) | Nov 11 | location unclear |
 | 45 | [Infrastructure Engineer](https://www.daytona.io/careers) | Daytona | ? | [Careers page](https://www.daytona.io/careers) | Nov 11 | location unclear |
@@ -58,8 +57,8 @@ Updated 2026-12-27 18:40 UTC. **91 open roles** at 72 companies that post jobs o
 | 42 | [DevOps Engineer](https://www.outsourcingdev.com/careers/) | OutsourcingDev | Remote | [Careers page](https://www.outsourcingdev.com/careers/) | Nov 11 | location unclear |
 | 42 | [Agent Infrastructure Engineer](https://pydantic.dev/jobs/agent-infrastructure-engineer) | Pydantic | Fully remote | [✉ careers@pydantic.dev](mailto:careers@pydantic.dev?subject=Application%3A%20Agent%20Infrastructure%20Engineer%20%E2%80%93%20Pydantic) | Nov 11 | location unclear |
 | 42 | [Cloud DevOps Engineer](https://wazuh.com/job/cloud-devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-devops-engineer/) | Nov 11 | location unclear |
-| 42 | [Cloud Full-Stack Developer](https://wazuh.com/job/full-stack-developer-cloud/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/full-stack-developer-cloud/) | Nov 11 | location unclear |
 | 42 | [Cloud Ops Engineer](https://wazuh.com/job/cloud-ops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-ops-engineer/) | Nov 11 | location unclear |
+| 42 | [Cloud Full-Stack Developer](https://wazuh.com/job/full-stack-developer-cloud/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/full-stack-developer-cloud/) | Nov 11 | location unclear |
 | 40 | [Senior DevOps Engineer](https://broadleafcommerce.com/senior-devops-engineer/) | Broadleaf Commerce | ? | [✉ careers@broadleafcommerce.com](mailto:careers@broadleafcommerce.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20Broadleaf%20Commerce) | Nov 13 | 3+ yrs exp; senior title; location unclear |
 | 40 | [Senior Backend / ML Ops Engineer](https://www.drafted.ai/learn/careers/senior-backend-ml-ops-engineer) | Drafted | In person | [Careers page](https://www.drafted.ai/learn/careers/senior-backend-ml-ops-engineer) | Nov 13 | senior title, years not stated |
 | 40 | [Network Systems Engineer](https://efference.ai/careers/wireless-networking-engineer/) | Efference | On-site | [✉ team@efference.ai](mailto:team@efference.ai?subject=Application%3A%20Network%20Systems%20Engineer%20%E2%80%93%20Efference) | Nov 11 |  |
@@ -104,10 +103,10 @@ Updated 2026-12-27 18:40 UTC. **91 open roles** at 72 companies that post jobs o
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
-| 50 | [DevOps Engineer](https://cloudbase.it/project/devops-engineer/) | Cloudbase Solutions | ? | [Careers page](https://cloudbase.it/project/devops-engineer/) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://container-registry.com/career/) | Container Registry | Switzerland | [Job post](https://container-registry.notion.site/DevOps-Engineer-Kubernetes-Cloud-e70230fdee53418985edb0af62145150) | Nov 11 |  |
 | 50 | [Software Engineer, Internal Tooling and Infrastructure](https://cortexrobot.ai/careers/software-engineer-internal-tooling-and-infrastructure/) | Cortex AI | Singapore | [✉ jobs@cortexrobot.ai](mailto:jobs@cortexrobot.ai?subject=Application%3A%20Software%20Engineer%2C%20Internal%20Tooling%20and%20Infrastructure%20%E2%80%93%20Cortex%20AI) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://getreliancehealth.com/careers/) | Reliance Health | Nigeria | [Careers page](https://getreliancehealth.com/careers/) | Nov 11 |  |
+| 45 | [DevSecOps Engineer](https://www.guesty.com/careers-open-positions/co/israel/08.773/devsecops-engineer/) 🆕 | Guesty | Israel | [Careers page](https://www.guesty.com/careers-open-positions/co/israel/08.773/devsecops-engineer/) | Dec 28 | 4+ yrs exp |
 | 45 | [Site Reliability Engineer](https://tyk.io/jobs/sre/) | Tyk | APAC | [Apply](https://apply.workable.com/tyk-technologies/j/A0C7C4347A/apply/) | Nov 11 | 3+ yrs exp |
 | 40 | [Senior DevOps Engineer](https://ooakdata.com/careers) | Ooak Data | Paris, France | [✉ contact@ooakdata.com](mailto:contact@ooakdata.com?subject=Application%3A%20Senior%20DevOps%20Engineer%20%E2%80%93%20Ooak%20Data) | Nov 24 | senior title, years not stated |
 | 37 | [Senior DevOps Engineer](https://meteorops.com/job/senior-devops-engineer) | MeteorOps | Remote | [Careers page](https://meteorops.com/job/senior-devops-engineer) | Nov 13 | senior title, years not stated |
@@ -124,7 +123,7 @@ Updated 2026-12-27 18:40 UTC. **91 open roles** at 72 companies that post jobs o
 | 27 | [Infrastructure Software Engineer](https://www.joyent.com/careers/infrastructure-software-engineer-topology-and-observability) | Joyent | Mountain View, CA or Remote | [✉ jobs@joyent.com](mailto:jobs@joyent.com?subject=Application%3A%20Infrastructure%20Software%20Engineer%20%E2%80%93%20Joyent) | Nov 11 | 5+ yrs exp; asks for 5+ years of experience |
 | 25 | [Senior Infrastructure Engineer](https://www.zabbix.com/career/senior_infrastructure_engineer) | Zabbix | ? | [✉ hr@zabbix.com](mailto:hr@zabbix.com?subject=Application%3A%20Senior%20Infrastructure%20Engineer%20%E2%80%93%20Zabbix) | Nov 13 | 5+ yrs exp; senior title; location unclear; asks for 5+ yea… |
 | 22 | [Platform Engineer](https://moderne.ai/careers/platform-engineer) | Moderne | Remote | [✉ careers@moderne.io](mailto:careers@moderne.io?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20Moderne) | Nov 11 | 10+ yrs exp; location unclear; asks for 10+ years of experi… |
-| 22 | [Cloud Cost Optimization Specialist](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
 | 22 | [DevOps Engineer](https://wazuh.com/job/devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/devops-engineer/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
+| 22 | [Cloud Cost Optimization Specialist](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
 
 Full data: [data/roles.csv](data/roles.csv).
