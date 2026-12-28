@@ -1,14 +1,16 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Mon Dec 28, 2:30 PM CST from 17,114 company job boards and other sources.
+**75 jobs**, newest first. Updated Mon Dec 28, 2:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 13 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (8)](#monday-dec-28-8) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (6)](#monday-dec-21-6)
+Coverage check: of 2,177 matching jobs that job sites and feeds listed this week, 794 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 28 (8)
+Jump to: [Mon 28 (9)](#monday-dec-28-9) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (6)](#monday-dec-21-6)
+
+## Monday, Dec 28 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -19,6 +21,7 @@ Jump to: [Mon 28 (8)](#monday-dec-28-8) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 11:10 AM | [DevOps Engineer - Mid-Level](https://jobs.workable.com/view/fRAp98CUByRayXWpRdbPA3/remote-devops-engineer---mid-level-in-united-states-at-j-mack-technologies) | J-Mack Technologies | Remote, US (remote) | 62 |  |
 | date only | [Infrastructure Intermediate Systems Analyst](https://citi.eightfold.ai/careers/job/859039808780) | Citi | Amsterdam, NH, NL (hybrid) | 80 | 2+ yrs exp |
 | date only | [DevOps Engineer](https://apply.workable.com/euronet/j/EC9EB1F0BC/) | Euronet | Leawood, Kansas, United States | 65 |  |
+| date only | [DevOps Engineer](https://apply.workable.com/pavago/j/FD7918512A/) | Pavago | United States (remote) | 57 | 3+ yrs exp |
 | 12:00 AM | [Building Infrastructure Project Specialist II](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/10050) | Htseng | Houston, TX, US | 55 | 3+ yrs exp |
 
 ## Sunday, Dec 27 (1)
@@ -126,6 +129,7 @@ Jump to: [Mon 28 (8)](#monday-dec-28-8) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 6:49 PM | [IT Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758038) | Bizzell | Tulsa, OK, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:29 PM | [CLOUD ENGINEER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9204790670559_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 60 | rules: 3+ yrs exp; needs: Secret Clearance |
 | 2:30 PM | [Senior Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2fb3536-f8be-437c-9f7d-7fc0a8bdb42a&ccId=19000101_000001&jobId=9202089874114_91&lang=en_US) | E2Fb3536 F8Be 437C 9F7D 7Fc0A… | Leavenworth, KS | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
+| 2:12 PM | [DWM Network Engineer I (SCADA) - AIM](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/City/job/34674) | Ehxr Fa Us2 Oraclecloud Com | Atlanta, GA, United States | 50 | rules: entry-level title; 4+ yrs exp; adjacent title, little DevOps/c… |
 | 2:10 PM | [Sr Firewall/Network Engineer](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32495) | Ejvp Fa Us2 Oraclecloud Com | Tulsa, OK, United States (onsite) | 40 | rules: senior title, years not stated; adjacent title, little DevOps/… |
 | 1:54 PM | [Senior Production Support Engineer](https://jobs.ashbyhq.com/Revecore/b9f9bf6c-7637-43fa-a64a-bb19b440babd) | Revecore | US-Remote (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:37 PM (seen) | [System Engineer 3 Linux Administrator](https://unisityllc.catsone.com/careers/118468-General/jobs/16885043-System-Engineer-3--Linux-Administrator/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
@@ -138,6 +142,7 @@ Jump to: [Mon 28 (8)](#monday-dec-28-8) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 11:30 AM | [Senior AI Infrastructure & Platform Operations Engineer](https://jobs.smartrecruiters.com/Mirantis/744000169150584-senior-ai-infrastructure-platform-operations-engineer) | Mirantis | Raleigh, NC, United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 11:15 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/e73e2a6f-ebaa-4c65-acb8-0a3c3a5346dc) | Clera | San Francisco (onsite) | 55 | rules: 10+ yrs exp; sponsors visas; asks for 10+ years of experience |
 | date only | [DevOps Engineer - Mid-Level](https://apply.workable.com/j-mack/j/8539AB862E/) | J Mack | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Reliability Engineer, Product Support Organization, Amazon Prime Air,…](https://www.amazon.jobs/en/jobs/10638168/reliability-engineer-product-support-organization-amazon-prime-air-prime-air) | Amazon.com Services LLC | Seattle, Washington, USA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:41 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:06 AM | [Sr. Linux Administrator](https://jobs.lever.co/jobgether/33bec92d-61bb-49ba-af89-cc9595ce8e25) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 27 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -294,8 +299,6 @@ Jump to: [Mon 28 (8)](#monday-dec-28-8) · [Sun 27 (1)](#sunday-dec-27-1) · [Fr
 | 4:09 PM | [Senior Backend Software Engineer, AI Observability & Evals Platform (…](https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5) | Langchain | New York, NY (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:38 PM | [Senior DevOps/Infrastructure Engineer](https://jobs.workable.com/view/o8VKscjfXwGPuWiHV1VaFq/hybrid-senior-devops%2Finfrastructure-engineer-in-new-york-at-appgate-cybersecurity%2C-inc.) | AppGate Cybersecurity, Inc. | New York, New York (hybrid) | 55 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
 | 3:27 PM | [Security Engineer, Infrastructure Security](https://jobs.ashbyhq.com/baseten/3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) | Baseten | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:16 PM | [Senior AI Platform Engineer, RevTech Engineering](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) | Elastic | United States | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
-| date only | [IT Systems Administrator II](https://innoflightinc.applytojob.com/apply/RmeebcjzFC/IT-Systems-Administrator-II) | Innoflight LLC | San Diego, CA | 35 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: Security Cleara… |
 | date only | [Senior DevOps/Infrastructure Engineer](https://apply.workable.com/appgate/j/50A5A75FBF/) | Appgate | New York, New York, United States | 40 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; needs: s… |
 | date only | [Senior Software Reliability Engineer](https://careers.acuityinc.com/job/Conyers-Senior-Software-Reliability-Engineer-GA-30012/1460520200/) | Acuity | Conyers, GA, US | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Front End Engineer, Amazon Leo - Deployment & Release Engineering](https://www.amazon.jobs/en/jobs/10634823/front-end-engineer-amazon-leo-deployment-release-engineering) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
