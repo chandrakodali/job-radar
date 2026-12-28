@@ -1,12 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**4 jobs**, newest first. Updated Mon Dec 28, 9:32 AM CST from 17,069 company job boards.
+**3 jobs**, newest first. Updated Mon Dec 28, 9:55 AM CST from 17,114 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-Coverage check: of 541 matching jobs that job sites and feeds listed this week, 234 (43%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1)
+Jump to: [Tue 22 (3)](#tuesday-dec-22-3)
 
 ## Tuesday, Dec 22 (3)
 
@@ -15,12 +13,6 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3) · [Mon 21 (1)](#monday-dec-21-1)
 | 6:01 PM | [ICS/OT Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4738323006?gh_jid=4738323006) | Accenture | Washington, DC | 55 | no future H-1B sponsorship |
 | date only | [Sr SCADA & Controls Power Generation Engineer](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Sr-SCADA-&-Controls-Power-Generation-Engineer-FL-33410/1460844500/) | NextEra Energy | Palm Beach Gardens, FL, United States | 55 | senior title, years not stated |
 | 10:31 AM | [Sr. OT Security Analyst](https://jobs.smartrecruiters.com/Carlisle/3743990017586875-sr-ot-security-analyst-) | Carlisle | Remote, U.S.A, , United States (remote) | 57 | 3+ yrs exp; senior title |
-
-## Monday, Dec 21 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 9:45 AM | [Controls Engineer](https://kraftheinz.eightfold.ai/careers/job/1970324837664937) | Kraftheinz | Mason City, IA, US (onsite) | 65 | 1+ yrs exp; OT network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (4)
 
