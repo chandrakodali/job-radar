@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**23 jobs**, newest first. Updated Mon Dec 28, 2:23 PM CST from 17,114 company job boards and other sources.
+**22 jobs**, newest first. Updated Mon Dec 28, 3:02 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-58 repeat listings (same company and title in another place or on another source) are merged into one row.
+53 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (3)](#monday-dec-21-3)
+Coverage check: of 2,190 matching jobs that job sites and feeds listed this week, 663 (30%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (2)](#monday-dec-21-2)
 
 ## Friday, Dec 25 (1)
 
@@ -48,15 +50,14 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
 | 8:06 AM | [Fullstack Software Engineer](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9) | Lilt Corporate | Indianapolis, IN (hybrid) | 65 | 2+ yrs exp; requires Java |
 
-## Monday, Dec 21 (3)
+## Monday, Dec 21 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 5:07 PM | [Sr Software Engineer (Fullstack Java), eBusiness Services](https://jobs.apple.com/en-us/details/200695836/sr-software-engineer-fullstack-java-ebusiness-services) | Apple | United States of America | 55 | senior title, years not stated |
 | 4:12 PM | [Senior Java Consultant](https://ensono.com/company/careers/jobs-board/?gh_jid=4765358005) | Ensono | Remote - United States (remote) | 52 | senior title, years not stated |
-| 2:56 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342769) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (33)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (32)
 
 <details><summary>Show</summary>
 
@@ -94,7 +95,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 10:42 AM | [Asset & Wealth Management-Cloud Engineer - Software Engineer -Associa…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191876) | Goldman Sachs | Dallas, TX, United States | 40 | rules: entry-level title; 5+ yrs exp; requires Java; asks for 5+ year… |
 | 9:13 AM | [Senior Software Engineer, Deploy Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8506755) | DoorDash | New York City, NY | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 2:00 PM | [Sr. Software Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000168304061-sr-software-engineer) | NBCUniversal | New York, NEW YORK, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 
 </details>
 
