@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**169 jobs**, newest first. Updated Sun Dec 27, 5:54 PM CST from 17,114 company job boards.
+**169 jobs**, newest first. Updated Sun Dec 27, 6:19 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 239 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 680 matching jobs that job sites and feeds listed this week, 228 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (55)](#monday-dec-21-55) · [Sun 20 (5)](#sunday-dec-20-5)
 
@@ -217,7 +219,7 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:00 PM | [Information Security Graduate Placement](https://jobs.dayforcehcm.com/en-US/gmppu/CANDIDATEPORTAL/jobs/1389) | Gmppu | Concord, NC, US | 75 | entry-level title |
 | 11:00 PM | [Certified Coder - Marshall Ob-Gyn](https://jobs.dayforcehcm.com/en-US/marshallhealth/CANDIDATEPORTAL/jobs/12807) | Marshallhealth | Huntington, WV, US | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (800)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (801)
 
 <details><summary>Show</summary>
 
@@ -237,6 +239,7 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:03 AM | [Full-Stack Software Engineer, Reinforcement Learning](https://jobs.ashbyhq.com/Clera/02712348-8d9a-42ec-b625-e22200df7539) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:25 AM | [Full-Stack Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2085409a-801a-4b28-911b-5b0a943af842) | True Talent Solutions Partners | United States (Remote) (remote) | 52 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 12:00 AM | [OR Support Technician](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365420) | Lifepoint Health | Marquette, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 11:00 PM | [EPM  Financial Systems Administrator](https://jobs.dayforcehcm.com/en-US/aep/CANDIDATEPORTAL/jobs/6404) | Aep | Blaine, MN, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:23 PM | [Founding Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/60182cb2-c48a-42a8-b9de-cd1ebc50a78d) | True Talent Solutions Partners | Los Angeles +1 more (onsite) | 70 | rules: 2+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
 | 7:14 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/a46526a8-37c3-4a76-acab-f24dfbcd6d6d) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 42 | rules: 12+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
 | 4:23 PM | [Applied AI Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/47715cce-b8fc-4ccd-9873-71815b13fd29) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
@@ -622,6 +625,5 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 11:26 AM | [Application Analyst Intermediate - Cadence](https://jobs.lever.co/jobgether/78939dd5-930f-4334-867a-2c45310e401b) | Jobgether | Chicago +2 more (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:14 AM | [QPU Software Engineer](https://job-boards.greenhouse.io/queracomputinginc/jobs/5518599008) | QuEra Computing | Boston, MA, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:12 AM | [IT Operations Engineer](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017588396-it-operations-engineer) | Harvard University | Cambridge, MA, United States (hybrid) | 80 | rules: 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt… |
-| 11:03 AM | [Project Support Specialist](https://job-boards.greenhouse.io/jensenhughes/jobs/5517610008) | Jensenhughes | Columbia, Maryland, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
