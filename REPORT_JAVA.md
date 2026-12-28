@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**31 jobs**, newest first. Updated Mon Dec 28, 9:26 AM CST from 17,114 company job boards and other sources.
+**30 jobs**, newest first. Updated Mon Dec 28, 10:02 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 64 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (11)](#monday-dec-21-11)
+Coverage check: of 2,126 matching jobs that job sites and feeds listed this week, 640 (30%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (10)](#monday-dec-21-10)
 
 ## Friday, Dec 25 (1)
 
@@ -48,7 +50,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
 | 8:06 AM | [Fullstack Software Engineer](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9) | Lilt Corporate | Indianapolis, IN (hybrid) | 65 | 2+ yrs exp; requires Java |
 
-## Monday, Dec 21 (11)
+## Monday, Dec 21 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -62,14 +64,16 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 10:55 AM | [Software Engineer (Java/AWS/Kotlin)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814647) | JP Morgan Chase | NY, United States | 60 | 3+ yrs exp |
 | 10:45 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/83428) | BNY | Lake Mary, FL, United States | 55 | entry-level title; 3+ yrs exp; requires Java |
 | 10:08 AM | [Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816943) | JP Morgan Chase | Palo Alto, CA, United States; Tampa, FL… | 55 | 2+ yrs exp; requires Java |
-| 9:55 AM | [Software Engineer FullStack Azure Sr](https://softtek.eightfold.ai/careers/job/893399326799) | Softtek | MX (remote) | 32 | senior title, years not stated; location unclear; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (33)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (35)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:55 AM | [Senior Software Development Engineer, Party & Account Services](https://jobs.ashbyhq.com/drivewealth/88e0bd26-04c5-4e58-92ef-d0130c992a65) | DriveWealth | Chicago, IL (hybrid) | 30 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; require… |
+| 9:47 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169136739-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
+| 9:13 AM | [Senior Backend Engineer (EST)](https://jobs.ashbyhq.com/HUMAN/5ce4fb2a-88a9-48a9-bd02-465620499d4c) | Human | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815898) | JP Morgan Chase | Palo Alto, CA, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 5:49 AM | [Senior Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000169106119-senior-full-stack-java-engineer) | Miratech1 | US, US, United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 9:18 PM | [Senior Software Engineer, Autonomous Systems](https://jobs.ashbyhq.com/true-talent-solutions-partners/4b3c9a0a-4d05-443f-b423-5aca56d8fca0) | True Talent Solutions Partners | Palo Alto; New York; Denver; Seattle (onsite) | 30 | rules: 8+ yrs exp; senior title; staffing/consulting firm: verify it'… |
@@ -96,7 +100,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | date only | [Java Backend Developer](https://citi.eightfold.ai/careers/job/859039313278) | Citi | Jacksonville, FL, US (hybrid) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Software Engineer](https://ngc.eightfold.ai/careers/job/1340076118027) | Ngc | Hollywood, MD, US (onsite) | 65 | rules: 0-2 yrs exp; requires Java; needs: Secret Clearance |
 | 10:42 AM | [Asset & Wealth Management-Cloud Engineer - Software Engineer -Associa…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191876) | Goldman Sachs | Dallas, TX, United States | 40 | rules: entry-level title; 5+ yrs exp; requires Java; asks for 5+ year… |
-| 9:59 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000168567956-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 9:13 AM | [Senior Software Engineer, Deploy Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8506755) | DoorDash | New York City, NY | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:00 PM | [Sr. Software Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000168304061-sr-software-engineer) | NBCUniversal | New York, NEW YORK, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
