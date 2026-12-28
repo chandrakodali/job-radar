@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2136 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2137 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,11 +8,11 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1131 jobs (53%) | 819 (38%) |
-| C++ | 971 jobs (45%) | 658 (31%) |
+| Embedded software | 1132 jobs (53%) | 820 (38%) |
+| C++ | 972 jobs (45%) | 659 (31%) |
 | Python | 846 jobs (40%) | 526 (25%) |
 | Controls/algorithms | 709 jobs (33%) | 339 (16%) |
-| C | 703 jobs (33%) | 469 (22%) |
+| C | 704 jobs (33%) | 470 (22%) |
 | CAN/CAN FD | 600 jobs (28%) | 319 (15%) |
 | Functional safety | 535 jobs (25%) | 231 (11%) |
 | Requirements engineering | 484 jobs (23%) | 155 (7%) |
@@ -23,7 +23,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Automotive software | 349 jobs (16%) | 129 (6%) |
 | Agile/Scrum/Jira | 335 jobs (16%) | 153 (7%) |
 | Jenkins/CI | 327 jobs (15%) | 149 (7%) |
-| Code reviews | 309 jobs (14%) | 52 (2%) |
+| Code reviews | 310 jobs (15%) | 53 (2%) |
 | Software integration/build/release | 297 jobs (14%) | 124 (6%) |
 | ADAS | 282 jobs (13%) | 128 (6%) |
 | ISO 26262 | 282 jobs (13%) | 137 (6%) |
@@ -41,9 +41,9 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | HIL testing | 557 jobs (26%) | 194 (9%) |
-| Hardware design (FPGA/PCB/analog) | 450 jobs (21%) | 249 (12%) |
+| Hardware design (FPGA/PCB/analog) | 451 jobs (21%) | 250 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 402 jobs (19%) | 244 (11%) |
-| RTOS | 395 jobs (18%) | 247 (12%) |
+| RTOS | 396 jobs (19%) | 248 (12%) |
 | Test automation scripting | 365 jobs (17%) | 145 (7%) |
 | Microcontrollers | 338 jobs (16%) | 181 (8%) |
 | Device drivers/BSP | 332 jobs (16%) | 201 (9%) |
