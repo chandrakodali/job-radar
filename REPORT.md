@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**87 jobs**, newest first. Updated Mon Dec 28, 9:00 AM CST from 17,114 company job boards and other sources.
+**87 jobs**, newest first. Updated Mon Dec 28, 9:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,106 matching jobs that job sites and feeds listed this week, 757 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (24)](#monday-dec-21-24)
 
@@ -135,12 +137,13 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 9:46 AM | [Systems Reliability Engineer (SRE), Edge](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821) | Cloudflare | Hybrid (hybrid) | 65 | 3+ yrs exp; location unclear; no future H-1B sponsorship; priority co… |
 | 9:09 AM | [Data Platform Engineer - W2 position](https://jobs.smartrecruiters.com/SyncreonConsulting/744000168255459-data-platform-engineer-w2-position-) | Syncreon Consulting | Plano, TX, United States | 55 | 3+ yrs exp; staffing/consulting firm: verify it's real |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (193)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (194)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:30 PM | [Senior Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2fb3536-f8be-437c-9f7d-7fc0a8bdb42a&ccId=19000101_000001&jobId=9202089874114_91&lang=en_US) | E2Fb3536 F8Be 437C 9F7D 7Fc0A… | Leavenworth, KS | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 8:41 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:06 AM | [Sr. Linux Administrator](https://jobs.lever.co/jobgether/33bec92d-61bb-49ba-af89-cc9595ce8e25) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 27 | rules: 8+ yrs exp; asks for 8+ years of experience |
