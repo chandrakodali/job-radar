@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**84 jobs**, newest first. Updated Mon Dec 28, 10:29 AM CST from 17,114 company job boards and other sources.
+**84 jobs**, newest first. Updated Mon Dec 28, 10:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,129 matching jobs that job sites and feeds listed this week, 772 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (19)](#monday-dec-21-19)
 
@@ -132,7 +134,7 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 10:51 AM | [Engineering - Cloud Solutions - Cloud Migration Engineer - Software E…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191633) | Goldman Sachs | Seattle, WA, United States | 75 | entry-level title |
 | 10:48 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215406) | DTCC | Dallas, TX, United States; Jersey City,… | 65 | entry-level title; senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (189)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (188)
 
 <details><summary>Show</summary>
 
@@ -320,7 +322,6 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | date only | [Linux Systems Administrator, Lab Infrastructure](https://nvidia.eightfold.ai/careers/job/893396981810) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Build Systems and Infrastructure Engineer](https://nvidia.eightfold.ai/careers/job/893399493772) | Nvidia | Santa Clara, CA, US; Durham, NC, US; We… (onsite) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:50 AM | [Reliability Engineer II](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4737187006) | Advanced Technology Services | United States- Starkville, Mississippi | 45 | rules: adjacent title, little DevOps/cloud work in the text |
-| 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 2:00 AM | [Production Support Engineer I](https://jobs.dayforcehcm.com/en-US/allianthcm/alliantlinkonly/jobs/45737) | Allianthcm | US (remote) | 67 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/14026) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
 | 12:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/pennfostercarrus/PENNFOSTERGROUPCAREERSITE/jobs/4704) | Pennfostercarrus | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
