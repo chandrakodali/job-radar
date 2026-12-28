@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**160 jobs**, newest first. Updated Mon Dec 28, 3:30 AM CST from 17,069 company job boards.
+**160 jobs**, newest first. Updated Mon Dec 28, 3:53 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 237 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 716 matching jobs that job sites and feeds listed this week, 240 (33%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (51)](#monday-dec-21-51)
 
@@ -205,7 +203,7 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 7:22 AM | [Public Health Training/Technical Assistance Associate](https://jobs.smartrecruiters.com/EducationDevelopmentCenter/744000168230094--public-health-training-technical-assistance-associate) | EducationDevelopmentCenter | Waltham, MA, United States (remote) | 67 | entry-level title; no future H-1B sponsorship |
 | 5:08 AM | [Software Developer, 2027 Leadership Development Program, Uniondale](https://jobs.lever.co/ion/50fd812c-dded-459b-925a-d10c7eeb0a98) | ION Group | Uniondale, New York (onsite) | 80 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (798)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (791)
 
 <details><summary>Show</summary>
 
