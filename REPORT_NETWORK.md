@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Mon Dec 28, 2:56 PM CST from 17,114 company job boards and other sources.
+**17 jobs**, newest first. Updated Mon Dec 28, 3:32 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 749 matching jobs that job sites and feeds listed this week, 365 (48%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (3)](#monday-dec-21-3)
 
@@ -63,6 +65,7 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 |---|---|---|---|---:|---|
 | 2:30 PM | [Senior Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2fb3536-f8be-437c-9f7d-7fc0a8bdb42a&ccId=19000101_000001&jobId=9202089874114_91&lang=en_US) | E2Fb3536 F8Be 437C 9F7D 7Fc0A… | Leavenworth, KS | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 1:27 PM (seen) | [System Engineer 3 Network](https://unisityllc.catsone.com/careers/118468-General/jobs/16885026-System-Engineer-3--Network/) | Unisityllc |  | 15 | rules: 5+ yrs exp; network work in the text; needs: security clearance |
+| 1:20 PM | [Senior Network Engineer](https://jobs.workable.com/view/dXgPpKPtNL4BD9VLtJwHrX/senior-network-engineer-in-crane-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Crane, Indiana (onsite) | 60 | rules: senior title, years not stated; needs: Security Clearance |
 | 11:03 AM (seen) | [Technical ExpertFunctional Expert Network](https://unisityllc.catsone.com/careers/118468-General/jobs/16884966-Technical-ExpertFunctional-Expert-Network/) | Unisityllc |  | 15 | rules: 10+ yrs exp; network work in the text; needs: security clearan… |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:45 PM | [Network Administrator / Engineer (5931)](https://www.smxtech.com/careers/?gh_jid=8241735003) | Smxtech | Patuxent River, MD | 40 | rules: 7+ yrs exp; no future H-1B sponsorship; needs: Clearance requi… |
@@ -92,7 +95,6 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 9:04 AM (seen) | [Systems Administrator II SCA](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16883899-Systems-Administrator-II-SCA/) | Athenatechgrp |  | 25 | rules: location unclear; network work in the text; needs: security cl… |
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 5:45 PM | [Senior IT Network Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8241018003) | Rocket Lab USA | Long Beach, CA | 55 | rules: entry-level title; 9+ yrs exp; senior title; needs: must be a … |
-| 2:09 PM | [Senior Network Automation & Observability Engineer II](https://coreweave.com/careers/job?4737823006&board=coreweave&gh_jid=4737823006) | CoreWeave | Dallas, TX | 50 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | date only | [Linux Systems Administrator, Lab Infrastructure](https://nvidia.eightfold.ai/careers/job/893396981810) | Nvidia | Santa Clara, CA, US (onsite) | 23 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
 | date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 28 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Hiring - Senior Cross Functional Systems Engineer - Dallas/Jersey/Tam…](https://apply.workable.com/stradit/j/452EBE5167/) | Stradit | Dallas, Texas, United States +2 more | 15 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
