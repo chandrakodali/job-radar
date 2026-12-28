@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**164 jobs**, newest first. Updated Mon Dec 28, 12:30 AM CST from 17,069 company job boards.
+**163 jobs**, newest first. Updated Mon Dec 28, 12:53 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 239 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 704 matching jobs that job sites and feeds listed this week, 236 (33%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (55)](#monday-dec-21-55)
+Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (54)](#monday-dec-21-54)
 
 ## Sunday, Dec 27 (4)
 
@@ -149,7 +147,7 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (55)
+## Monday, Dec 21 (54)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -207,7 +205,6 @@ Jump to: [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [
 | 2:53 AM | [QUALITY ASSURANCE ASSISTANT](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e73181dc-2638-4fbd-a793-f7c11c80e014&ccId=19000101_000001&jobId=9207794572170_19&lang=en_US) | E73181Dc 2638 4Fbd A793 F7C11… | North Aurora, IL | 85 | 1+ yrs exp; entry level (from the text) |
 | 2:00 AM | [Production Support Engineer I](https://jobs.dayforcehcm.com/en-US/allianthcm/alliantlinkonly/jobs/45737) | Allianthcm | US (remote) | 82 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Online Support Specialist](https://jobs.dayforcehcm.com/en-US/nfmstaff/OMNE/jobs/29374) | Nfmstaff | Omaha, NE, US | 75 | 1+ yrs exp |
-| 12:31 AM | [ML Research Engineer (Speech BCI)](https://job-boards.greenhouse.io/echo/jobs/4552568009) | Echo | San Francisco, CA | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (798)
 
