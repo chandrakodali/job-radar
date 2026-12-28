@@ -1,12 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Mon Dec 28, 9:27 AM CST from 17,114 company job boards and other sources.
+**18 jobs**, newest first. Updated Mon Dec 28, 10:03 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-6 repeat listings (same company and title in another place or on another source) are merged into one row.
+7 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (7)](#monday-dec-21-7)
+Coverage check: of 734 matching jobs that job sites and feeds listed this week, 361 (49%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7) · [Mon 21 (7)](#monday-dec-21-7)
+
+## Sunday, Dec 27 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 11:00 PM | [Senior Systems & Network Administration Specialist](https://jobs.dayforcehcm.com/en-US/ontrac/specialty/jobs/81238) | Ontrac | Nashville, TN, US; Washington, DC, US; … | 40 | senior title, years not stated; network work in the text |
 
 ## Thursday, Dec 24 (2)
 
@@ -45,7 +53,7 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 10:22 AM | [Managed Services Consultant, Network Security](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168270943-managed-services-consultant-network-security) | CheckPointSoftwareTechnologie… | Dallas, TX, United States (remote) | 37 | 3+ yrs exp; no future H-1B sponsorship; network work in the text |
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 80 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (42)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (39)
 
 <details><summary>Show</summary>
 
@@ -80,9 +88,6 @@ Jump to: [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) �
 | 9:04 AM (seen) | [Systems Administrator II SCA](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16883899-Systems-Administrator-II-SCA/) | Athenatechgrp |  | 25 | rules: location unclear; network work in the text; needs: security cl… |
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; network work in the text; asks for … |
 | 5:45 PM | [Senior IT Network Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8241018003) | Rocket Lab USA | Long Beach, CA | 55 | rules: entry-level title; 9+ yrs exp; senior title; needs: must be a … |
-| 3:53 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130616) | Oak Grove Technologies LLC | Butlerville, IN, United States | 55 | rules: senior title, years not stated; E-Verify; staffing/consulting … |
-| 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
-| 3:16 PM | [NOC Analyst Tier I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2d1195d-4e18-4381-90b5-d30d98e6e78e&ccId=19000101_000001&jobId=9201614479644_16&lang=en_US) | D2D1195D 4E18 4381 90B5 D30D9… | Strongsville, OH | 75 | rules: 1+ yrs exp; needs: Security Clearance |
 | 2:09 PM | [Senior Network Automation & Observability Engineer II](https://coreweave.com/careers/job?4737823006&board=coreweave&gh_jid=4737823006) | CoreWeave | Dallas, TX | 50 | rules: 8+ yrs exp; senior title; priority company; asks for 8+ years … |
 | 1:39 PM | [Senior Network Engineer, Data Center](https://coreweave.com/careers/job?4737856006&board=coreweave&gh_jid=4737856006) | CoreWeave | New York, NY / Sunnyvale, CA / Bellevue… | 55 | rules: 5+ yrs exp; senior title; priority company; asks for 5+ years … |
 | 11:05 AM | [Network Security Engineer](https://gfiber.com/careers/job/?gh_jid=6303288004) | Googlefiber | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
