@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**159 jobs**, newest first. Updated Mon Dec 28, 7:30 AM CST from 17,069 company job boards.
+**158 jobs**, newest first. Updated Mon Dec 28, 7:53 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 236 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 728 matching jobs that job sites and feeds listed this week, 244 (33%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (49)](#monday-dec-21-49)
+Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (48)](#monday-dec-21-48)
 
 ## Monday, Dec 28 (1)
 
@@ -155,7 +153,7 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (4)](#sunday-dec-27-4) · [Sa
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (49)
+## Monday, Dec 21 (48)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -207,7 +205,6 @@ Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Sun 27 (4)](#sunday-dec-27-4) · [Sa
 | 9:43 AM | [Data Engineering Associate](https://eexs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GreenwoodVillageSouth/job/42985) | Greenwood Village South | Des Moines, IA, United States | 75 | entry-level title |
 | 9:02 AM | [Customer Support Engineer 1](https://jobs.ashbyhq.com/Tekion/8a5694f4-046a-4855-9cd1-6c0742bb4e57) | Tekion | Cincinnati Office (onsite) | 90 | entry-level title; 0-2 yrs exp |
 | 8:50 AM | [Representative-Service Desk I](https://ekcm.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/433415) | Ekcm Fa Us6 Oraclecloud Com | Indianapolis, IN, United States | 85 | entry-level title; 0-2 yrs exp |
-| 7:30 AM | [Customer Support Specialist I](https://www.equipmentshare.com/careers/openings/?gh_jid=8489115) | Equipmentsharecom | Columbia, MO (Headquarters) | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (778)
 
