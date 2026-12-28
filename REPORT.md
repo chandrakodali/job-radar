@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Mon Dec 28, 5:29 PM CST from 17,114 company job boards and other sources.
+**77 jobs**, newest first. Updated Mon Dec 28, 5:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,218 matching jobs that job sites and feeds listed this week, 812 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (12)](#monday-dec-28-12) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (5)](#monday-dec-21-5)
 
@@ -120,7 +122,7 @@ Jump to: [Mon 28 (12)](#monday-dec-28-12) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 6:04 PM | [Mid Data Platform Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017575126-mid-data-platform-engineer) | SBTGlobalInc | Plano, TX, United States | 60 | 3+ yrs exp |
 | 6:01 PM | [PR Specialist, AI Infrastructure](https://job-boards.greenhouse.io/asteralabs/jobs/4765624005) | Astera Labs | San Jose, California, United States | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (176)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (177)
 
 <details><summary>Show</summary>
 
@@ -145,6 +147,7 @@ Jump to: [Mon 28 (12)](#monday-dec-28-12) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 11:15 AM | [Founding Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/e73e2a6f-ebaa-4c65-acb8-0a3c3a5346dc) | Clera | San Francisco (onsite) | 55 | rules: 10+ yrs exp; sponsors visas; asks for 10+ years of experience |
 | date only | [DevOps Engineer - Mid-Level](https://apply.workable.com/j-mack/j/8539AB862E/) | J Mack | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Reliability Engineer, Product Support Organization, Amazon Prime Air,…](https://www.amazon.jobs/en/jobs/10638168/reliability-engineer-product-support-organization-amazon-prime-air-prime-air) | Amazon.com Services LLC | Seattle, Washington, USA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Senior System Speed and Reliability Methodology Engineer](https://nvidia.eightfold.ai/careers/job/893399618126) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 8:41 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:06 AM | [Sr. Linux Administrator](https://jobs.lever.co/jobgether/33bec92d-61bb-49ba-af89-cc9595ce8e25) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 27 | rules: 8+ yrs exp; asks for 8+ years of experience |
