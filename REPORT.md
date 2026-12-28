@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Mon Dec 28, 4:00 PM CST from 17,114 company job boards and other sources.
+**77 jobs**, newest first. Updated Mon Dec 28, 4:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,209 matching jobs that job sites and feeds listed this week, 809 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (6)](#monday-dec-21-6)
 
@@ -120,13 +122,14 @@ Jump to: [Mon 28 (11)](#monday-dec-28-11) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 6:01 PM | [PR Specialist, AI Infrastructure](https://job-boards.greenhouse.io/asteralabs/jobs/4765624005) | Astera Labs | San Jose, California, United States | 60 | 3+ yrs exp |
 | 4:55 PM | [Senior Software Engineer - SRE](https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb) | Materialsecurity | Remote (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (180)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (181)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:49 PM | [IT Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758038) | Bizzell | Tulsa, OK, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 3:55 PM | [Reliability Engineer](https://hdpn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6575) | Mauser Packaging Solutions | Newnan, GA, United States (onsite) | 35 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 3:29 PM | [CLOUD ENGINEER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9204790670559_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 60 | rules: 3+ yrs exp; needs: Secret Clearance |
 | 2:30 PM | [Senior Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2fb3536-f8be-437c-9f7d-7fc0a8bdb42a&ccId=19000101_000001&jobId=9202089874114_91&lang=en_US) | E2Fb3536 F8Be 437C 9F7D 7Fc0A… | Leavenworth, KS | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 2:12 PM | [DWM Network Engineer I (SCADA) - AIM](https://ehxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/City/job/34674) | Ehxr Fa Us2 Oraclecloud Com | Atlanta, GA, United States | 50 | rules: entry-level title; 4+ yrs exp; adjacent title, little DevOps/c… |
