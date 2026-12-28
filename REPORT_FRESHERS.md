@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**142 jobs**, newest first. Updated Mon Dec 28, 1:29 PM CST from 17,069 company job boards.
+**141 jobs**, newest first. Updated Mon Dec 28, 1:52 PM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-169 repeat listings (same company and title in another place or on another source) are merged into one row.
+164 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 752 matching jobs that job sites and feeds listed this week, 252 (33%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (21)](#monday-dec-21-21)
+Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (20)](#monday-dec-21-20)
 
 ## Monday, Dec 28 (13)
 
@@ -166,7 +164,7 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (21)
+## Monday, Dec 21 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -190,9 +188,8 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 2:19 PM | [Graduate Engineer, Utility Coordination](https://recruiting.paylocity.com/Recruiting/Jobs/Details/3634438) | 5C00A810 D595 43Bc B82D 734D2… | USA | 75 | entry-level title; E-Verify; no future H-1B sponsorship |
 | 2:11 PM | [SAP Master Data Specialist](https://jobs.smartrecruiters.com/Eurofins/744000168306179-sap-master-data-specialist) | Eurofins | West Point, PA, United States | 75 | 1+ yrs exp |
 | 1:58 PM | [IT Help Desk Specialist](https://job-boards.greenhouse.io/lgelectronics/jobs/5517545008) | LG Electronics | Huntsville, AL | 75 | 1+ yrs exp |
-| 1:38 PM | [Coder - ADMIN](https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/478267) | Evac Fa Us2 Oraclecloud Com | Lubbock, TX, United States (onsite) | 90 | 1+ yrs exp; entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (725)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (705)
 
 <details><summary>Show</summary>
 
@@ -227,7 +224,7 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 12:05 PM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/c9b77a7a-cbb8-494c-9eed-d23125cf0c44) | True Talent Solutions Partners | Palo Alto; New York +1 more (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 12:03 PM | [Software Engineer, GTM Systems](https://jobs.ashbyhq.com/oscilar/cd2e794c-d18d-4a5a-b30b-3781677e6161) | Oscilar | Remote (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:56 AM | [AI Research Scientist - Safety](https://jobs.smartrecruiters.com/BoschGroup/744000169154480-ai-research-scientist-safety) | Robert Bosch Venture Capital | Sunnyvale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 11:51 AM | [Implementation Specialist](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad5642c5-423b-4c9c-ae00-20a7544fd9e4) | True Talent Solutions Partners | San Francisco +1 more (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 11:51 AM | [Implementation Specialist](https://jobs.ashbyhq.com/true-talent-solutions-partners/ad5642c5-423b-4c9c-ae00-20a7544fd9e4) | True Talent Solutions Partners | San Francisco (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:43 AM | [Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/1fd2f303-a02b-4ee8-a296-b0f3f5d08e42) | True Talent Solutions Partners | New York; San Francisco (onsite) | 45 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 11:40 AM | [QA Specialist - Data Center](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7243) | Black Box | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:30 AM (seen) | [Junior Data Scientist](https://lentechinc.applytojob.com/apply/61VyfBHeGU/Junior-Data-Scientist) | Lentech Inc. | Fort Meade, MD | 60 | rules: entry-level title; needs: TS/SCI clearance |
@@ -329,13 +326,13 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 11:47 AM | [Computer Vision ML / Research Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/4104ca5f-7fbc-42ea-8083-808dff75d78a) | True Talent Solutions Partners | San Francisco (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:13 AM | [Founding Data Engineer](https://jobs.ashbyhq.com/Clera/d2a93ead-adb7-431d-a1c4-4c1c48237655) | Clera | San Francisco (onsite) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:02 AM | [QA Engineer](https://jobs.ashbyhq.com/Clera/61a36f28-da94-4389-971a-9d63ae7c569a) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| date only | [IT Field Technician (On-Call) - Arlington Heights, Northwest Chicago …](https://apply.workable.com/geeks-on-site/j/0C290D48BF/) | Geeks On Site | Arlington Heights, Illinois, United Sta… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Software Development Engineer, Leo Telemetry Platform](https://www.amazon.jobs/en/jobs/10637150/software-development-engineer-leo-telemetry-platform) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Software Dev Engineer, Amazon Leo  AI Foundations](https://www.amazon.jobs/en/jobs/10637096/software-dev-engineer-amazon-leo-ai-foundations) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 60 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
 | date only | [Python Test Analyst](https://careers.quality-ai.com/job/Bangalore-Python-Test-Analyst-560045/62648344/) | Qualitest |  | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | date only | [Data Scientist, AI Expert](https://apply.workable.com/weekday-1/j/4731B5EFC9/) | Weekday AI | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [System Analyst](https://www.careers.zurich.com/job/Shen-Zhen-System-Analyst/1381006257/) | Zurich Insurance |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Associate Cybersecurity Analyst - Roy Utah](https://ngc.eightfold.ai/careers/job/1340076123574) | Ngc | Roy, UT, US (onsite) | 60 | rules: entry-level title; 6+ yrs exp; needs: security clearance |
+| date only | [IT Field Technician (On-Call) - Arlington Heights, Northwest Chicago …](https://apply.workable.com/geeks-on-site/j/0C290D48BF/) | Geeks On Site | Arlington Heights, Illinois, United Sta… | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Junior Software QA Tester - Contingent](https://apply.workable.com/aretum/j/28FBA4E8D6/) | Aretum | McLean, Virginia, United States (remote) | 67 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
 | date only | [Solutions Engineer, APO - Federal](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034702EXTERNALENGLOBAL) | Cisco | Herndon, Virginia, United States of Ame… | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | date only | [Application Developer (Reverse Engineer)*](https://jobs.jobvite.com/visionist/job/o4ggBfwV) | Visionist | Laurel, MD, United States | 38 | rules: 6+ yrs exp; needs: security clearance |
@@ -553,12 +550,12 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 12:00 AM | [Data Compliance Administrator](https://jobs.dayforcehcm.com/en-US/protectllc/CANDIDATEPORTAL/jobs/1964) | Protectllc | Mont Belvieu, TX, US | 45 | rules: 5+ yrs exp; needs: U.S. Citizenship required |
 | 12:00 AM | [Fuels Technical Specialist](https://jobs.dayforcehcm.com/en-US/bbch/BBCHCANDIDATEPORTAL/jobs/29856) | Bbch | San Antonio, TX, US; Knoxville, TN, US;… | 65 | rules: 3+ yrs exp; E-Verify; asks for 3+ years of experience |
 | 11:38 PM | [Software Engineer](https://jobs.ashbyhq.com/nowadays/05f3b81e-a218-4904-b18d-73d2267a84b6) | Nowadays | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:00 PM | [Mobile Locksmith Technician - Las Vegas](https://jobs.dayforcehcm.com/en-US/hillman/CANDIDATEPORTAL/jobs/65175) | Hillman | Las Vegas, NV, US +3 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [Business Intelligence Analyst](https://jobs.dayforcehcm.com/en-US/bav/CANDIDATEPORTAL/jobs/12197) | Bav | New York, NY, US | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Service Desk Analyst](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17603) | Kgs | Vienna, VA, US | 60 | rules: 4+ yrs exp; needs: Secret Clearance |
 | 11:00 PM | [Power Platform Developer (Huntsville, AL)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17619) | Kgs | Huntsville, AL, US +1 more | 75 | rules: 2+ yrs exp; needs: Secret clearance |
 | 11:00 PM | [Test Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17631) | Kgs | Vienna, VA, US | 60 | rules: 4+ yrs exp; needs: security clearance |
 | 11:00 PM | [INFRASTRUCTURE TECHNICIAN I](https://jobs.dayforcehcm.com/en-US/glock/CANDIDATEPORTAL/jobs/2475) | Glock | Smyrna, GA, US | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 11:00 PM | [Mobile Locksmith Technician - Las Vegas](https://jobs.dayforcehcm.com/en-US/hillman/CANDIDATEPORTAL/jobs/65175) | Hillman | Las Vegas, NV, US +3 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [DevOps Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17639) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 10:46 PM | [Asset Data Specialist I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02307472-7039-4ed3-bacb-7c30eec440ed&ccId=19000101_000001&jobId=9206196287788_39&lang=en_US) | 02307472 7039 4Ed3 Bacb 7C30E… | FORT SMITH, AR; LITTLE ROCK, AR | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 9:25 PM | [Software Engineer, Membership Experience](https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002) | Chime | San Francisco, CA, USA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
