@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**146 jobs**, newest first. Updated Mon Dec 28, 11:30 AM CST from 17,069 company job boards.
+**145 jobs**, newest first. Updated Mon Dec 28, 11:54 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 175 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 752 matching jobs that job sites and feeds listed this week, 252 (33%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (9)](#monday-dec-28-9) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (28)](#monday-dec-21-28)
+Jump to: [Mon 28 (9)](#monday-dec-28-9) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (6)](#saturday-dec-26-6) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (46)](#tuesday-dec-22-46) · [Mon 21 (27)](#monday-dec-21-27)
 
 ## Monday, Dec 28 (9)
 
@@ -163,7 +161,7 @@ Jump to: [Mon 28 (9)](#monday-dec-28-9) · [Sun 27 (4)](#sunday-dec-27-4) · [Sa
 | 12:28 AM | [Jr Data Center Technician](https://fa-evcg-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234948) | BGIS | Mccarran, NV, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Member Solutions Associate](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19537) | Landmarkcu | Brookfield, WI, US | 75 | entry-level title |
 
-## Monday, Dec 21 (28)
+## Monday, Dec 21 (27)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -194,9 +192,8 @@ Jump to: [Mon 28 (9)](#monday-dec-28-9) · [Sun 27 (4)](#sunday-dec-27-4) · [Sa
 | 1:02 PM | [Legal and Compliance Support Associate](https://johndeere.eightfold.ai/careers/job/137485169918) | John Deere | Newmarket, ON, CA (onsite) | 80 | entry-level title |
 | 12:32 PM (seen) | [Entry Level Hardware Developer 2027 -Poughkeepsie, NY](https://careers.ibm.com/careers/JobDetail?jobId=138602) | IBM | Poughkeepsie, United States (hybrid) | 65 | entry-level title |
 | 12:32 PM (seen) | [Entry level Hardware Developer - Austin, TX - 2027](https://careers.ibm.com/careers/JobDetail?jobId=149759) | IBM | Austin, United States (hybrid) | 65 | entry-level title; repost |
-| 11:31 AM (seen) | [Jr. Software Engineer](https://app.dover.com/apply/ixopay/7226faa9-d1c6-40c1-962f-dcced66b1f6a) | Ixopay | United States (remote) | 67 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (755)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (729)
 
 <details><summary>Show</summary>
 
@@ -241,7 +238,7 @@ Jump to: [Mon 28 (9)](#monday-dec-28-9) · [Sun 27 (4)](#sunday-dec-27-4) · [Sa
 | 8:35 AM | [Test Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917778666) | Mtsi Va | Huntsville, AL, US (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | 8:30 AM (seen) | [Community Support Specialist - Substance Use Recovery](https://compasshealthnetwork.pinpointhq.com/en/postings/0efa86c0-76c7-45fc-9b50-f5cd4125458e) | Compasshealthnetwork | Eldon - Mill Street +2 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 8:30 AM (seen) | [Computer Specialist (Software) I](https://jobs.jobvite.com/metropolitantransportationauthority/job/oX3gBfwB) | Metropolitan Transportation A… | New York, NY | 40 | rules: entry-level title; 6+ yrs exp; asks for 6+ years of experience |
-| 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815898) | JP Morgan Chase | Palo Alto, CA, United States +1 more | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815898) | JP Morgan Chase | Palo Alto, CA, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:41 AM | [AT- Test Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f332d020-ef6b-44a9-abce-3cb4cf7a3b91&ccId=9201201759363_2&jobId=9201267574596_158&lang=en_US) | F332D020 Ef6B 44A9 Abce 3Cb4C… | Burnsville, MN | 45 | rules: 5+ yrs exp; needs: ITAR |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 1:52 AM | [People Systems Administrator](https://jobs.lever.co/jobgether/e3c27d0d-eed6-46d9-8579-5968b36304dd) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
