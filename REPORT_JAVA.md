@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**23 jobs**, newest first. Updated Mon Dec 28, 12:32 PM CST from 17,114 company job boards and other sources.
+**23 jobs**, newest first. Updated Mon Dec 28, 1:02 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-59 repeat listings (same company and title in another place or on another source) are merged into one row.
+58 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,160 matching jobs that job sites and feeds listed this week, 652 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9) · [Mon 21 (3)](#monday-dec-21-3)
 
@@ -39,7 +41,7 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:48 AM | [Senior Java Consultant](https://jobs.lever.co/jobgether/d11c9caf-3cfd-4f5b-a487-4ec14a7d92cb) | Jobgether | Atlanta +2 more (remote) | 52 | senior title, years not stated |
-| 11:34 AM | [Software Engineer III - Java and Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210751458) | JP Morgan Chase | OH, United States +1 more | 60 | 3+ yrs exp; senior title |
+| 11:34 AM | [Software Engineer III - Java and Cloud](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210751458) | JP Morgan Chase | OH, United States | 60 | 3+ yrs exp; senior title |
 | date only | [Full Stack Java Software Engineer II- AWS/ React](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814242) | JP Morgan Chase | Plano, TX, United States | 60 |  |
 | date only | [Java Developer - Officer](https://citi.eightfold.ai/careers/job/859039769913) | Citi | Jersey City, NJ, US (hybrid) | 65 | 3+ yrs exp |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033185EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | 3+ yrs exp; requires Java |
@@ -56,12 +58,13 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 4:12 PM | [Senior Java Consultant](https://ensono.com/company/careers/jobs-board/?gh_jid=4765358005) | Ensono | Remote - United States (remote) | 52 | senior title, years not stated |
 | 2:56 PM | [Senior Platform Software Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/342769) | Oracle | Nashville, TN, United States | 35 | senior title, years not stated; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (35)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (33)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior Java Developer](https://vivsofttechnologiesfa.applytojob.com/apply/71OML0Xr67/Senior-Java-Developer) | VivSoft Technologies | Herndon, VA (remote) | 42 | rules: 7+ yrs exp; senior title; needs: Secret clearance |
 | 9:55 AM | [Senior Software Development Engineer, Party & Account Services](https://jobs.ashbyhq.com/drivewealth/88e0bd26-04c5-4e58-92ef-d0130c992a65) | DriveWealth | Chicago, IL (hybrid) | 30 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; require… |
 | 9:47 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169136739-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 9:13 AM | [Senior Backend Engineer (EST)](https://jobs.ashbyhq.com/HUMAN/5ce4fb2a-88a9-48a9-bd02-465620499d4c) | Human | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
@@ -94,9 +97,6 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 9:13 AM | [Senior Software Engineer, Deploy Platform](https://job-boards.greenhouse.io/doordashusa/jobs/8506755) | DoorDash | New York City, NY | 25 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:00 PM | [Sr. Software Engineer](https://jobs.smartrecruiters.com/NBCUniversal3/744000168304061-sr-software-engineer) | NBCUniversal | New York, NEW YORK, United States (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 12:34 PM (seen) | [Enterprise Software Engineer Java Microservices Agentic AI](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16883432-Enterprise--Software-Engineer---Java-Microservices-Agentic-AI/) | Erias |  | 30 | rules: 7+ yrs exp; needs: Security Clearance |
-| date only | [Senior Software Engineer, AIOps and Observability](https://nvidia.eightfold.ai/careers/job/893396825392) | Nvidia | Santa Clara, CA, US (onsite) | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
-| date only | [Mid-Level Software Engineer](https://spacedynamicslaboratory.applytojob.com/apply/Z4fMjBQt1l/MidLevel-Software-Engineer) | Space Dynamics Laboratory | North Logan, UT | 30 | rules: 10+ yrs exp; requires Java; needs: security clearance |
 
 </details>
 
