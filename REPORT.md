@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**86 jobs**, newest first. Updated Mon Dec 28, 10:07 AM CST from 17,069 company job boards and other sources.
+**84 jobs**, newest first. Updated Mon Dec 28, 10:29 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 18 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,129 matching jobs that job sites and feeds listed this week, 772 (36%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (21)](#monday-dec-21-21)
+Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (19)](#monday-dec-21-19)
 
 ## Monday, Dec 28 (3)
 
@@ -110,7 +108,7 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 50 | 3+ yrs exp |
 
-## Monday, Dec 21 (21)
+## Monday, Dec 21 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -133,10 +131,8 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 10:57 AM | [Cloud Systems Engineer - Infrastructure](https://jobs.workable.com/view/oExqrFu5GTQLvwdcWY2e9A/remote-cloud-systems-engineer---infrastructure-in-philadelphia-at-therapynotes.com) | TherapyNotes.com | Philadelphia, Pennsylvania (remote) (remote) | 62 |  |
 | 10:51 AM | [Engineering - Cloud Solutions - Cloud Migration Engineer - Software E…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191633) | Goldman Sachs | Seattle, WA, United States | 75 | entry-level title |
 | 10:48 AM | [Platform Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215406) | DTCC | Dallas, TX, United States; Jersey City,… | 65 | entry-level title; senior title, years not stated |
-| 10:20 AM | [Security Platform Engineer](https://ericsson.eightfold.ai/careers/job/563121777508145) | Ericsson | Plano, TX, US (onsite) | 65 | no future H-1B sponsorship |
-| 10:07 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/orufBfwv) | Nutanix |  | 40 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (194)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (189)
 
 <details><summary>Show</summary>
 
@@ -300,9 +296,6 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | 4:20 PM | [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381) | Mind Computing | US Only (remote) | 30 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 4:18 PM | [System Administrator 1-IT](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/336981) | Oracle | Kansas City, MO, United States | 55 | rules: entry-level title; adjacent title, little DevOps/cloud work in… |
 | 4:09 PM | [Senior Backend Software Engineer, AI Observability & Evals Platform (…](https://jobs.ashbyhq.com/langchain/0c98c423-15aa-4fe7-b1a2-106404b6d0f5) | Langchain | New York, NY (onsite) | 50 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
-| 3:53 PM | [Senior Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130616) | Oak Grove Technologies LLC | Butlerville, IN, United States | 40 | rules: senior title, years not stated; E-Verify; staffing/consulting … |
-| 3:53 PM | [Computer Systems Administrator I (Network and Computer Systems Admini…](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4203402) | Oak Grove Technologies LLC | Butlerville, IN, United States | 70 | rules: entry-level title; 2+ yrs exp; E-Verify; staffing/consulting f… |
 | 3:38 PM | [Senior DevOps/Infrastructure Engineer](https://jobs.workable.com/view/o8VKscjfXwGPuWiHV1VaFq/hybrid-senior-devops%2Finfrastructure-engineer-in-new-york-at-appgate-cybersecurity%2C-inc.) | AppGate Cybersecurity, Inc. | New York, New York (hybrid) | 55 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
 | 3:27 PM | [Security Engineer, Infrastructure Security](https://jobs.ashbyhq.com/baseten/3a416e0e-0ff8-428a-bbac-9b35bdd4c0d2) | Baseten | Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:16 PM | [Senior AI Platform Engineer, RevTech Engineering](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) | Elastic | United States | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
@@ -328,8 +321,6 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (2)](#sunday-dec-27-2) · [Sa
 | date only | [Senior Build Systems and Infrastructure Engineer](https://nvidia.eightfold.ai/careers/job/893399493772) | Nvidia | Santa Clara, CA, US; Durham, NC, US; We… (onsite) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:50 AM | [Reliability Engineer II](https://job-boards.greenhouse.io/advancedtechnologyservices/jobs/4737187006) | Advanced Technology Services | United States- Starkville, Mississippi | 45 | rules: adjacent title, little DevOps/cloud work in the text |
 | 10:17 AM | [Network Administrator](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4606) | Akamai Technologies | United States (onsite) | 65 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 9:57 AM | [Dir Observability & Cloud Operations](https://ebwg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20854) | ACI Worldwide | Norcross, GA, United States; Omaha, NE,… (hybrid) | 45 | rules: 10+ yrs exp; no future H-1B sponsorship; asks for 10+ years of… |
-| 9:41 AM | [Storage Engineer Mid](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5515873008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 30 | rules: 5+ yrs exp; needs: must be a U.S. citizen |
 | 2:00 AM | [Production Support Engineer I](https://jobs.dayforcehcm.com/en-US/allianthcm/alliantlinkonly/jobs/45737) | Allianthcm | US (remote) | 67 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 12:00 AM | [Sr. Infrastructure Engineer - SATX](https://jobs.dayforcehcm.com/en-US/jcb/CANDIDATEPORTAL/jobs/14026) | Jcb | San Antonio, TX, US | 40 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; asks fo… |
 | 12:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/pennfostercarrus/PENNFOSTERGROUPCAREERSITE/jobs/4704) | Pennfostercarrus | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
