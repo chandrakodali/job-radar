@@ -1,8 +1,10 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**3 jobs**, newest first. Updated Mon Dec 28, 9:55 AM CST from 17,114 company job boards.
+**3 jobs**, newest first. Updated Mon Dec 28, 11:33 AM CST from 17,069 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
+
+Coverage check: of 548 matching jobs that job sites and feeds listed this week, 236 (43%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 22 (3)](#tuesday-dec-22-3)
 
@@ -14,7 +16,7 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3)
 | date only | [Sr SCADA & Controls Power Generation Engineer](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Sr-SCADA-&-Controls-Power-Generation-Engineer-FL-33410/1460844500/) | NextEra Energy | Palm Beach Gardens, FL, United States | 55 | senior title, years not stated |
 | 10:31 AM | [Sr. OT Security Analyst](https://jobs.smartrecruiters.com/Carlisle/3743990017586875-sr-ot-security-analyst-) | Carlisle | Remote, U.S.A, , United States (remote) | 57 | 3+ yrs exp; senior title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (4)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (2)
 
 <details><summary>Show</summary>
 
@@ -22,7 +24,5 @@ Jump to: [Tue 22 (3)](#tuesday-dec-22-3)
 |---|---|---|---|---:|---|
 | 7:35 AM | [Network Engineer](https://jobs.workable.com/view/nwAz5rSqScLSgnRvLcWU9A/hybrid-network-engineer-in-florida-at-qode) | Qode | Florida, Florida (hybrid) | 35 | rules: 8+ yrs exp; OT network work in the text; asks for 8+ years of … |
 | date only | [Industrial Security Analyst - Level 3](https://ngc.eightfold.ai/careers/job/1340076109529) | Ngc | Englewood, CO, US (onsite) | 65 | rules: 3+ yrs exp; senior title; needs: security clearance |
-| 3:53 PM | [Computer Systems Analyst OT II](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4203685) | Oak Grove Technologies LLC | Butlerville, IN, United States | 70 | rules: 1+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
-| 3:53 PM | [Systems Administrator / Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4130549) | Oak Grove Technologies LLC | Butlerville, IN, United States | 30 | rules: 7+ yrs exp; E-Verify; staffing/consulting firm: verify it's re… |
 
 </details>
