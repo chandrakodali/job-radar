@@ -1,8 +1,8 @@
 Saleor Commerce Cloud
 API Calls Hourly
-772,132
+1,659,371
 24h peak
-1,492,663
+2,114,754
 Handling 1B+ requests a month
 Transacting 400k orders a month
 Open Source

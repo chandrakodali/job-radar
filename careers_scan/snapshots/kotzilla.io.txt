@@ -56,9 +56,9 @@ Canal+ story →
 lower ANR rate
 User-perceived ANRs in Android Vitals
 Bankin’ story →
-46%
-faster screen rendering
-Slow screens fixed release after release
+fewer ANRs
+From 0.67 to 0.13 ANRs per 1,000 sessions
+KaraFun story →
 Why Android developers are
 moving beyond Firebase
 Why Kotlin Developers Are Switching from Firebase

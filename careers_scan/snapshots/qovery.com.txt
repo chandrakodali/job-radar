@@ -1,5 +1,5 @@
-Recap: Hype or reality? 10 claims about AI and SRE from our SREday NYC talk
-Read the recap
+Replay: Infrastructure for AI agents, migrated in hours instead of months
+Watch the replay
 Careers
 Remote - EU & NA
 We hire people

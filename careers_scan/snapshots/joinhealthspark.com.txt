@@ -19,7 +19,7 @@ Our AI scribe, built into our own complete EHR. Note templates, outcome measures
 Every visit on the calendar, with reminders sent ⁠
 Calendar invites and visit reminders go out automatically.
 Take HealthSpark on the go
-Built for independent physical therapists, with a native iPhone and Android app and a web app that fits every screen and device.
+Run your practice from the HealthSpark app on iPhone, iPad, Android, and the web.
 Intake form submitted
 Patient
 Diane Mercer

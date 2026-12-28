@@ -9,6 +9,13 @@ Forecast what matters
 Preseen identifies the events that could change your decision. We use the latest evidence to forecast how likely each one is by a specific date.
 One report. Continuously updated.
 The forecasts come together in one report tailored to your team. As new evidence comes in, you see which odds changed, why, and what that means for your options.
+Featured questions
+Questions we are actively forecasting as new evidence arrives.
+Browse all featured questions
+How many Boeing 777X aircraft will be delivered in the first year of deliveries?
+Updated
+21 median
+80% range 8 – 39
 Our results on Metaculus
 1 st
 FutureEval
@@ -100,14 +107,7 @@ Venia Veselovsky
 Theo Summer
 Jordan Berman
 With a team from
-Featured questions
-Questions we are actively forecasting as new evidence arrives.
-Browse all featured questions
-How many Boeing 777X aircraft will be delivered in the first year of deliveries?
-Updated
-21 median
-80% range 8 – 39
 We're hiring
 Contact us
 Fall 2026 Live 306 questions
-1st of 1,168
+1st of 1,296

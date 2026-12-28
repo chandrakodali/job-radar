@@ -1,3 +1,92 @@
 EPAM Careers > Jobs
 Join our
 Team
+FILTERS
+Workplace type
+Remote
+2042
+Hybrid
+1360
+Office
+420
+Open to relocation
+3692
+Yes
+130
+Specializations
+Other
+1390
+Developer
+1098
+Software Architect
+436
+DevOps
+279
+Delivery Manager
+171
+Start typing...
+Skills
+Python
+478
+Amazon Web Services
+392
+Microsoft Azure
+321
+Java
+250
+Solution Architecture
+230
+Seniority
+Senior
+1497
+Lead
+799
+Middle Management
+393
+Associate Management
+356
+Senior Management
+325
+Viewing 1-10 out of 3822 jobs found
+Data DevOps Engineer with Azure, Databricks [Senior/Lead]
+Remote in Ukraine
+Data DevOps & 10 others
+We are looking for a Senior/Lead Data DevOps to join EPAM and contribute to a project for a large customer. As a Senior/Lead Data DevOps in Data Platform, you will focus on maintaining and implementing new features to the data transformation architecture, which is the backbone of the Customer's analytical data platform. As a key figure in our team, you'll implement and deliver high-performance data processing solutions that are efficient and reliable at scale.
+Senior Python Engineer with AI
+Remote in Ukraine: Lviv
+Python.Core & 5 others
+We are looking for a skilled and dedicated Senior Python Engineer with AI to enhance our team's efforts in developing multiple artificial intelligence proofs of concept (AI PoCs). The successful candidate will take charge of development initiatives, improve our systems, and play a key role in crafting innovative solutions utilizing large language models (LLM) and associated technologies.
+Lead Python Developer (AI, LLM)
+Hybrid in Ukraine
+Python.Web & 7 others
+We are seeking a highly skilled Lead Python Developer to spearhead the implementation of a sophisticated chatbot using LangChain or LlamaIndex, with a strong emphasis on leveraging Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG). The ideal candidate will have extensive experience in Python and a deep understanding of tools, embedding strategies, semantic search, vector search, and vector databases. Additionally, the role involves working on various spikes, POCs, and research-oriented tasks.
+Lead SAP CAP Developer
+Hybrid in Croatia
+SAP CAP based Java & 1 others
+We are seeking a highly experienced Lead SAP CAP Developer to strengthen our engineering team. This role offers a chance to work alongside talented professionals in a dynamic setting where innovation and problem-solving are highly valued. You'll contribute directly to designing resilient systems that power essential business functions across the enterprise. If you take pride in crafting high-quality code and are eager to expand your technical skill set, we encourage you to apply!
+Big Data Software Engineer [Lead]
+Data Software Engineering & 8 others
+Come join a project at an industry-leading financial intelligence and analytics powerhouse! Our customer is a renowned financial information and analytics company that provides essential intelligence to businesses, governments, and individuals worldwide. The client offers a wide range of services, including credit ratings, market intelligence, data analysis, and investment research. A company is best known for its credit ratings division which assesses the creditworthiness of companies and governments. Join the project and be at the forefront of shaping the future of financial information and analytics!
+AI Solution Architect
+Python.Core & 7 others
+EPAM is seeking an AI Solution Architect with strong expertise in software engineering and a passion for Generative AI technologies. In this role, you will tackle complex technical challenges and drive the development of our AI capabilities, making a significant impact on both client projects and our internal products. Ready to innovate? Join us now.
+Senior/Lead Machine Learning Engineer
+Machine Learning Engineering
+We are looking for a capable Senior/Lead Machine Learning Engineer to join our remote team. The chosen candidate will have a significant role in the creation, development, and management of our ML pipeline, adopting industry-standard methodologies. In this position, you will focus on building, deploying, maintaining, diagnosing, and improving components within the ML pipeline. Additionally, you will take the lead and contribute to the design and deployment of ML prediction endpoints. Partnering with System Engineers to establish the ML lifecycle management framework and advancing coding practices will be critical. We welcome innovative individuals to become part of our dynamic team!
+Data Solution Architect
+Remote in Türkiye
+Data Solution Architecture
+We are looking for an experienced Data Solution Architect to lead the creation of scalable, impactful data-driven solutions. By collaborating with our team and clients, you will design and implement cutting-edge technologies and architectures to unlock the value of data.
+Security Champion
+Office in United States of America: Georgia, Atlanta
+Security.Operations & 7 others
+As a Security Champion in development teams, the candidate will leverage his/her wide security expertise and influence to enable business line owners of a variety of applications to comply with our client's security policies and guidelines. The position requires a multi-faceted resource with expertise in Information Security and Enterprise Architecture with strong people skills who can lead security remediation efforts. The candidate must be able to influence leaders internally, maintain productive and cordial relationships, and stay organized in managing parallel efforts. The candidate must be local to Atlanta (Sandy Springs) and work onsite when needed. The expectation is a 3-day onsite hybrid position, typically, but not exclusively, Tuesday through Thursday. Req.#1098310529
+Senior/Lead Generative AI Data Scientist
+Data Science & 6 others
+We are seeking a talented and experienced Data Scientist to work on generative AI solutions across various industries and use cases. You will leverage your machine learning expertise to tackle complex business challenges for EPAM's clients, applying the latest advancements in data science and AI to texts, images, videos, and other data types. You will collaborate with cross-functional teams of engineers, scientists, and product managers, playing a key role in advancing generative AI from concept to implementation.
+Let us find a perfect job for you
+Share your CV and pass our review to get a personalized job offer even if you didn't find a job on the site.
+find me a job
+Positions covered by Labor Condition Applications pursuant U.S. law can be found here .
+1 2 3 4
+383

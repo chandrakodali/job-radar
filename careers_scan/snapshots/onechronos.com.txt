@@ -7,14 +7,20 @@ Our mission is to design and operate markets that grow the gross world product b
 Our beachhead is US equities, with other markets to follow.
 Open Roles
 Ready to join our team? Send your resume to [email protected]
-Security Engineer
+Systems Infrastructure Engineer
 NYC / Flexible work arrangements
+Platform Engineer - Developer Infrastructure
+Site-Reliability Engineer - Data
+Quantitative Strategist (Market Design) | OneChronos Markets
+Applied Scientist - Market Design
+Staff Engineer - Data Infrastructure
+Database Architect
+Security Engineer
 Analytics, Macro (Industry Experience) | OneChronos Markets
 NYC
 London
 Business Development (Demand), Equities | OneChronos Markets
 Business Development, US Equities | OneChronos Markets
-Summer 2027 Business Development Internship Program
 Formal Methods Engineer
 London (Hybrid work environment)
 Business Development | Compute Markets

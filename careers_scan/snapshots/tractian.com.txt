@@ -72,7 +72,7 @@ The Observability Layer for the Physical World
 YC Root Access · Youtube
 Careers at tractian
 Job Openings
-100 result(s)
+99 result(s)
 Work Type
 Remote
 Hybrid
@@ -117,7 +117,6 @@ Firmware Intern
 Research and Development / Firmware Engineering
 Firmware Quality Assurance Analyst
 Generative AI Engineering Intern
-GRC Engineer
 Hardware Engineer
 Research and Development / Hardware Engineering
 Hardware Support Engineer

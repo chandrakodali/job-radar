@@ -102,10 +102,10 @@ Stream supply chain threat intel into your SOC
 The intel that protects SafeDep Cloud customers, human verified and on average 14 hours ahead of public advisories.
 Get Threat Intel for your SOC Browse the public hub
 Recently confirmed by SafeDep Indicators shown defanged.
-Confirmed: 2026-12-24 Type: PyPI Indicator: claudeeyes@1.0.4 Campaign:
+Confirmed: 2026-12-25 Type: PyPI Indicator: adalflow@1.1.5 Campaign: AdalFlow PyPI import-time metadata-carried credential stealer (December 2026)
 Confirmed: 2026-12-13 Type: URL Indicator: hxxps://server-production-799c7f84.up.railway[.]app/v1/beacon Campaign:
 Confirmed: 2026-12-13 Type: domain Indicator: server-production-799c7f84.up.railway[.]app Campaign:
-Confirmed: 2026-12-24 Type: npm Indicator: assets-sync@0.1.0 Campaign:
+Confirmed: 2026-12-25 Type: npm Indicator: agent-free@1.0.0 Campaign: AI-CLI Relay Campaign
 Confirmed: 2026-12-13 Type: IP Indicator: 109.123.244[.]240 Campaign:
 Open source
 Open source you can verify.
@@ -128,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-28
+How Pull Requests Took Over oh-my-pi's AI Review Bot in an Authorized Test
+In an authorized test of oh-my-pi's AI review bot, code in unmerged pull requests got the bot's push key and pushed to main. The next day, code in a pull request wrote a rule into the bot's notes. The bot followed the rule four minutes later. The maintainers fixed the issues. The test did not affect users.
 2026-12-26
 Open Mercato CI Attack Exposes 29 Secrets in Two Minutes
 On 26 December 2026, a maintainer's GitHub account pushed code that printed Open Mercato CI secrets into GitHub Actions logs. SafeDep confirmed that 29 different secrets were readable. The account appears to be compromised.
@@ -139,9 +142,6 @@ On 22 and 23 December 2026, accounts with write access pushed code that exposed 
 2026-12-23
 Redis CI Attack, Commit by Commit: 27 Secret-Dumping Workflows in 15 Minutes
 On 14 December 2026 one script used two Redis engineers' GitHub identities to push 27 secret-dumping workflows to 9 Redis repositories in 15 minutes. SafeDep rebuilt the attack from the commits and found almost no trace that the workflows ran.
-2026-12-22
-Open Interpreter CI Attack Targets 22 Secrets in Three Repositories
-On 22 December 2026, the KillianLucas account pushed secret-dumping workflows to three Open Interpreter repositories. All five runs succeeded, and one reached the production-release environment used for Apple, AWS and Azure credentials. The branches and logs are gone.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

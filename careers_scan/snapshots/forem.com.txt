@@ -15,99 +15,105 @@ Dec 27
 # career
 # networking
 # writing
-89 reactions
-61 comments
+112 reactions
+101 comments
 2 min read
-Work with Purpose
-Danielle Heberling
-Dec 26
-# ai
-# opinion
-Add Comment
-4 min read
-Data Science Interview Questions: Worked Answers in SQL, Statistics and ML
-Practon
+The Third Cup: Uneventful Days
+A rare workday without any tech disasters
+xulingfeng
 Dec 28
-# datascience
-# interview
-6 min read
-Ultradian Rhythms for Deep Work: Designing Focus Sessions Around 90-Minute Cycles
-Aura Notch
-# productivity
-# focus
-# workflow
-Is Data Science a Good Career? An Honest Look for Beginners
-# beginners
-# dataanalytics
-What I learned shipping in public for two weeks
-Ayush Mishra
-# aws
-# programming
-1 min read
-The 20-Minute Subscription Audit Every Developer Should Do Before January
-Robert Adamson
-# nocode
-1 reaction
-Avadhesh Singh: why I started Oracticle as a B.Tech student
-Avadhesh Singh
-# startup
-# entrepreneurship
-# buildinpublic
-3 min read
-Why Some AI Agent Investments Fail to Deliver Business Results
-Daniel Carter
-# automation
-# api
-Every Prize Pool I Chase Has a Second Chance Waiting
-Kai Zhou
-# devrel
-How to get a company's open jobs into Google Sheets (Greenhouse, Lever, Ashby)
-vøiddo
-# googlesheets
-# tutorial
-Mutable Default Arguments in Python: Why f(1) Then f(2) Returns [1, 2]
-no by
-# python
-Teaching Playwright to manual testers: when green tests lie
-Jatin Thacker
-# showdev
-# playwright
 # testing
-One in seven people worldwide has a mental disorder, and most of them never get treated
-Pavel Trubetskov
-# mentalhealth
+# programming
+69 reactions
+23 comments
+6 min read
+Trying to Get Hired While AI Writes the Code?
+Lauren Lee👩🏼‍💻
+for CodeNewbie Podcast
+# codenewbie
+# ai
+# beginners
+14 reactions
+5 comments
+4 min read
+Sometimes, the best learning resource is another curious person.
+Comments highlight overcoming peer discouragement
+for Embedded
+50 reactions
+18 comments
+3 min read
+254 remote job posts that name a place. Most never say if you have to live there
+Will Jewell
+# python
+# data
+# regex
+2 comments
+Start with the job, not the model: discovery for AI features
+Deshan Ranchhod
+# productmanagement
+# product
+1 comment
+You Can't Max All Six Stats
+nicolas.vbgh
+# softwaredevelopment
+Add Comment
+How to Delegate Without Becoming a Micromanager
+Vitaly Lyutarevich
 # leadership
-13 min read
-A Weekly Prospecting Routine for Freelance Web Developers and Small Agencies
-Shop Stack Notes
+# management
+# hiring
+8 min read
+Everyone Can Generate Code Now. So What Makes a Junior Developer Worth Hiring in 2027?
+Sayed Risat
 # webdev
+Before the Code: How Student Organizations, Rejection, and Curiosity Led Me to Engineering
+gilbert lu
+# iot
+From a 4-Month School System to Co-Founding Webtinous: What "Production-Grade" Actually Means
+# startup
+# architecture
+60+ Live Events, Weekend Hardware Builds, and Connecting People to Systems at APU
+# esp32
+# hardware
+What should you charge for one more revision?
+MintBench
 # freelance
+# productivity
+# pricing
+1 min read
+Which side project did you give up on this year?
+renan
+# sideprojects
+Eight System Design Warm-Ups, and the One Concept Each One Tests
+Amitabh
+# systemdesign
+# interview
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
-The Software Entropy in the AI Era
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
-How to Become a Tech Conference Speaker (And Why You Might Regret It)
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 The 2026 Software Engineer Job Market in 6 Numbers
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
-My Capital One Interview experience. - Full-stack staff engineer.
-Don't Be a Proxy Between Me and Your AI
-Frontend in the Age of AI
 Becoming a Software Developer in 2027: What Should You Learn?
+My Capital One Interview experience. - Full-stack staff engineer.
+Frontend in the Age of AI
+Don't Be a Proxy Between Me and Your AI
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
+How to Navigate Software Engineering in 2027
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
-How to Navigate Software Engineering in 2027
-Company career page scraper: every open job from any company, by name or domain
-The mental toll of working in tech
-How to follow up after an internship application
-30 System Design Questions for Frontend & Fullstack Interviews
 I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+How to follow up after an internship application
+Company career page scraper: every open job from any company, by name or domain
+No Human Will Ever Write Code Better Than LLMs? Better at What?
+The mental toll of working in tech
+A Late Interviewer: The 30-Minute Rule and What to Say
+O Engenheiro de Software com a mentalidade voltada ao produto
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account
