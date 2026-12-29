@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**132 jobs**, newest first. Updated Mon Dec 28, 9:16 PM CST from 17,069 company job boards.
+**132 jobs**, newest first. Updated Mon Dec 28, 9:39 PM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 161 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 711 matching jobs that job sites and feeds listed this week, 234 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (44)](#tuesday-dec-22-44) · [Mon 21 (1)](#monday-dec-21-1)
 
@@ -182,7 +180,7 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (4)](#sunday-dec-27-4) · [
 |---|---|---|---|---:|---|
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (637)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (636)
 
 <details><summary>Show</summary>
 
