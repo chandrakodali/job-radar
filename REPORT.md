@@ -1,14 +1,16 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Mon Dec 28, 8:59 PM CST from 17,114 company job boards and other sources.
+**75 jobs**, newest first. Updated Mon Dec 28, 9:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (1)](#monday-dec-21-1)
+Coverage check: of 2,086 matching jobs that job sites and feeds listed this week, 761 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 28 (13)
+Jump to: [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (1)](#monday-dec-21-1)
+
+## Monday, Dec 28 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -24,6 +26,7 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | date only | [Infrastructure Intermediate Systems Analyst](https://citi.eightfold.ai/careers/job/859039808780) | Citi | Amsterdam, NH, NL (hybrid) | 80 | 2+ yrs exp |
 | date only | [DevOps Engineer](https://apply.workable.com/euronet/j/EC9EB1F0BC/) | Euronet | Leawood, Kansas, United States | 65 |  |
 | date only | [DevOps Engineer](https://apply.workable.com/pavago/j/FD7918512A/) | Pavago | United States (remote) | 57 | 3+ yrs exp |
+| date only | [Senior Infra & Cloud Security Specialist](https://careers.capgemini.com/job/Senior-Infra-&-Cloud-Security-Specialist/1469525333/) | Capgemini | MA | 43 | senior title, years not stated; location unclear |
 | 12:00 AM | [Building Infrastructure Project Specialist II](https://jobs.dayforcehcm.com/en-US/htseng/CANDIDATEPORTAL/jobs/10050) | Htseng | Houston, TX, US | 55 | 3+ yrs exp |
 
 ## Sunday, Dec 27 (1)
@@ -117,12 +120,14 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [
 |---|---|---|---|---:|---|
 | 9:58 PM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/355080) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 55 | 4+ yrs exp; senior title; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (169)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (171)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:03 AM | [Senior Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759381) | Systech Federal | Chantilly, VA, United States | 45 | rules: 5+ yrs exp; senior title; needs: active TS |
+| 2:57 AM | [Senior FinOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759379) | Systech Federal | Chantilly, VA, United States | 30 | rules: 5+ yrs exp; senior title; needs: active TS/SCI |
 | 11:01 PM | [Production Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759141) | FORTEM TECHNOLOGIES INC | Lindon, UT, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 6:49 PM | [IT Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758038) | Bizzell | Tulsa, OK, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:55 PM | [Reliability Engineer](https://hdpn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6575) | Mauser Packaging Solutions | Newnan, GA, United States (onsite) | 35 | rules: 10+ yrs exp; asks for 10+ years of experience |
