@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Tue Dec 29, 3:29 PM CST from 17,114 company job boards and other sources.
+**69 jobs**, newest first. Updated Tue Dec 29, 3:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
+Coverage check: of 2,304 matching jobs that job sites and feeds listed this week, 870 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (14)
+Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (4)](#tuesday-dec-22-4)
+
+## Tuesday, Dec 29 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:25 PM | [Senior Network Engineer](https://boards.greenhouse.io/sanmar/jobs/5340204007?gh_jid=5340204007) | SanMar | Issaquah, WA | 50 | 4+ yrs exp; senior title; E-Verify |
 | 2:15 PM | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8) | Ncontracts | Remote (remote) | 72 | 2+ yrs exp |
 | 1:46 PM | [Site Design Engineer - Water Infrastructure](https://jobs.smartrecruiters.com/Ramboll3/744000169278169-site-design-engineer-water-infrastructure) | Ramboll | Arlington, Virginia, , United States | 65 |  |
 | 1:33 PM | [Network Platform Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) | Telnyx54 | United States (remote) | 62 |  |
@@ -102,7 +105,7 @@ Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) �
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 | 1:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/crengland/CANDIDATEPORTAL/jobs/5081) | Crengland | Bountiful, UT, US; Salt Lake City, UT, … | 60 | 3+ yrs exp |
 
-## Tuesday, Dec 22 (5)
+## Tuesday, Dec 22 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -110,7 +113,6 @@ Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) �
 | 4:42 PM | [Contracts Specialist, Infrastructure Procurement](https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826) | Cloudflare | Hybrid (hybrid) | 85 | 2+ yrs exp; no future H-1B sponsorship; priority company |
 | 3:51 PM | [Senior Software Engineer (Infrastructure)](https://jobs.ashbyhq.com/triumph-arcade/50b00b4c-8457-40ac-b536-db484a14728d) | Triumph | San Francisco HQ (onsite) | 60 | senior title, years not stated |
 | 3:43 PM | [Senior AI Infrastructure Engineer - Model Training](https://job-boards.greenhouse.io/kodiak/jobs/4555619009) | Kodiak Robotics | Mountain View, CA | 75 | 2+ yrs exp; senior title |
-| 3:34 PM | [Databricks Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac19c2c-cd24-4fd1-8ab6-b1d93b864c78&ccId=19000101_000001&jobId=9201081162478_3&lang=en_US) | 2Ac19C2C Cd24 4Fd1 8Ab6 B1D93… | Huntsville, AL | 70 | E-Verify |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (148)
 
@@ -119,6 +121,7 @@ Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) �
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:59 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=59fca267-6469-44e2-baa7-9b240075615b&ccId=19000101_000001&jobId=9200931451118_53&lang=en_US) | 59Fca267 6469 44E2 Baa7 9B240… | Osseo, WI | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 3:24 PM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Loram1/3743990017657626-infrastructure-engineer) | Loram | Hamel, MN, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 1:54 PM | [Senior Cloud Infrastructure Engineer (Azure & AWS)](https://job-boards.greenhouse.io/pointc/jobs/5513138008) | Point C | United States - Remote (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 1:42 PM | [Senior Network Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244958003) | Telnyx54 | United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 12:54 PM | [Systems Engineer-Server, Storage & Virtualization Platform](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169273539-systems-engineer-server-storage-virtualization-platform) | City of Philadelphia | Philadelphia, PA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -133,7 +136,6 @@ Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) �
 | 10:55 AM | [Sr. AI DevOps Developer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017650576-sr-ai-devops-developer-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 10:55 AM | [Network Administrator](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739112006) | STR | Woburn, MA | 60 | rules: 2+ yrs exp; needs: security clearance |
 | 9:08 AM | [Senior DevSecOps Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739087006) | STR | Atlanta, GA | 55 | rules: senior title, years not stated; needs: Security Clearance |
-| 8:51 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Loram1/3743990017646457-infrastructure-engineer) | Loram | Hamel, MN, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 8:25 AM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/bf6acc5a-dbb7-4596-bf85-2055e5f20d69) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 6+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 7:56 AM | [Senior Backend Platform Engineer](https://job-boards.greenhouse.io/air/jobs/4571156009) | Air | Pittsburgh, Pennsylvania, United States | 45 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 7:53 AM | [System Administrator II (Portland, OR)](https://job-boards.greenhouse.io/its/jobs/8241440003) | Its | Portland, Oregon (onsite) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
