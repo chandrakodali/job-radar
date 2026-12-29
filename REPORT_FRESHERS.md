@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**121 jobs**, newest first. Updated Tue Dec 29, 5:30 AM CST from 17,069 company job boards.
+**120 jobs**, newest first. Updated Tue Dec 29, 5:54 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 155 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 750 matching jobs that job sites and feeds listed this week, 243 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (34)](#tuesday-dec-22-34)
+Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (33)](#tuesday-dec-22-33)
 
 ## Tuesday, Dec 29 (1)
 
@@ -132,7 +130,7 @@ Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · 
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6805) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12130) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 22 (34)
+## Tuesday, Dec 22 (33)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -169,7 +167,6 @@ Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · 
 | 9:56 AM | [Transportation Planner I/GIS Specialist](https://jobs.smartrecruiters.com/AECOM2/744000168565890-transportation-planner-i-gis-specialist) | AECOM | Franklin, TN, United States (hybrid) | 80 | entry level (from the text) |
 | 9:05 AM | [Test Administrator (Wethersfield, CT)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26943) | Pearson | Wethersfield, CT, United States +2 more (onsite) | 80 | 1+ yrs exp |
 | 7:30 AM | [Administrative Support Team Associate, Biltmore Fashion Park - Part T…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/95980) | Macy's | Phoenix, AZ, United States | 85 | entry-level title; 1+ yrs exp |
-| 5:35 AM | [Computer Associate (Software), Level I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580466-computer-associate-software-level-i) | Cityofnewyork | New York, NY, United States | 75 | entry-level title |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (632)
 
