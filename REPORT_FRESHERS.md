@@ -1,19 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**118 jobs**, newest first. Updated Tue Dec 29, 4:00 PM CST from 17,114 company job boards.
+**119 jobs**, newest first. Updated Tue Dec 29, 4:31 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-109 repeat listings (same company and title in another place or on another source) are merged into one row.
+98 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (6)](#tuesday-dec-22-6)
+Coverage check: of 789 matching jobs that job sites and feeds listed this week, 252 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (27)
+Jump to: [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (4)](#tuesday-dec-22-4)
+
+## Tuesday, Dec 29 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:01 PM | [Security Systems Installation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d158bc3-de20-482c-a703-c1941bd5005e&ccId=19000101_000001&jobId=9201084039536_52&lang=en_US) | 4D158Bc3 De20 482C A703 C1941… | Indianapolis, IN | 80 | 1+ yrs exp; E-Verify |
 | 8:30 PM | [Data Entry and Quality Assurance Specialist (Not Remote)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3a4206ed-d24b-487e-870f-b7c6dbaac56b&ccId=2609884488_3025&jobId=9202643526109_245&lang=en_US) | 3A4206Ed D24B 487E 870F B7C6D… | Oneonta, NY | 85 | entry-level title; 1+ yrs exp |
+| 4:23 PM | [Security Associate](https://jobs.gem.com/constellation-institute/am9icG9zdDqr_7nFbFzISZN0Uf9HyVFq) | Constellation Institute | Berkeley; San Francisco (onsite) | 80 | entry-level title |
+| 3:55 PM | [Graduate Support Engineer - Lakewood, CO](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611347) | 446E86C9 9C4F 4C0E 84B8 3C5Ba… | USA | 80 | entry-level title; E-Verify |
 | 3:16 PM | [Tier 1 Engineer, End User Support - Birmingham, AL](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759837) | Magna5 MS LLC | Birmingham, AL, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 2:48 PM | [IT Help Desk Technician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759742) | Corvant | Grapevine, TX, United States +1 more | 75 | 1+ yrs exp |
 | 2:36 PM | [IT Help Desk Associate](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759696) | Corvant | Tampa, FL, United States | 85 | entry-level title; 1+ yrs exp |
@@ -31,6 +35,7 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | date only | [Intermediate Agentic AI Engineer (C11)](https://citi.eightfold.ai/careers/job/859039588746) | Citi | Irving, TX, US; Tampa, FL, US (hybrid) | 80 | 1+ yrs exp |
 | date only | [AI Specialist (On Site)](https://beallsinc.taleo.net/careersection/bealls+outlet+mobile/jobdetail.ftl?job=260000JT&lang=en) | Bealls | US-FL-Bradenton | 75 | entry level (from the text) |
 | date only | [Office Support Specialist I](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008UM&lang=en) | Commonwealth of Massachusetts | Massachusetts-Hathorne | 75 | entry-level title |
+| date only | [Instructional Technology Specialist](https://universityofmary.applytojob.com/apply/vAlxZcicXE/Instructional-Technology-Specialist) | University of Mary | Bismarck, ND | 80 | 1+ yrs exp; likely H-1B cap-exempt (verify) |
 | 10:48 AM | [BIM Modeler / Junior Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017650176-bim-modeler-junior-engineer-korean-bilingual-) | SBTGlobalInc | Taylor, TX, United States | 70 | entry-level title; no future H-1B sponsorship |
 | 10:31 AM | [IT Support Associate I](https://jobs.smartrecruiters.com/Expeditors/744000169256209-it-support-associate-i) | Expeditors | Austin, TX, United States +1 more | 75 | entry-level title |
 | 9:38 AM | [Administrative Support Associate - Peds](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206254) | Northwell Health | Great Neck, Nassau, United States +1 mo… | 85 | entry-level title; 0-2 yrs exp |
@@ -155,7 +160,7 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6805) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12130) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 22 (6)
+## Tuesday, Dec 22 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -163,10 +168,8 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | 8:50 PM | [QA Receiving Inspector I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8fc55aea-97a2-4103-914f-6a4acdee552c&ccId=19000101_000001&jobId=9207763870968_107&lang=en_US) | 8Fc55Aea 97A2 4103 914F 6A4Ac… | Fairfield, CA | 85 | entry-level title; 1+ yrs exp |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, South Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832795) | Macy's | Miami Beach, FL, United States | 75 | entry-level title; repost |
 | 4:38 PM | [Data Partnerships Associate](https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d) | Mercor | San Francisco (onsite) | 90 | entry-level title; 0-2 yrs exp |
-| 4:20 PM | [IT Field Desktop Technician](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/116564) | Grant Thornton | Philadelphia, PA, United States | 75 | 1+ yrs exp |
-| 4:07 PM | [Security Associate- Full time](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28678) | Efuq Fa Us6 Oraclecloud Com | Las Vegas, NV, United States (onsite) | 90 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (576)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (596)
 
 <details><summary>Show</summary>
 
@@ -178,12 +181,32 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | 5:53 PM | [Analyst, ETL Developer & Data - Medicare​](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=149c7964-ca14-4211-b982-ef50dfb8b504&ccId=9200868940886_2&jobId=9201224395111_25&lang=en_US) | 149C7964 Ca14 4211 B982 Ef50D… | Boston, MA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:29 PM | [BUSINESS INTELLIGENCE ANALYST](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207766213168_19&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA | 75 | rules: 2+ yrs exp; needs: Security Clearance |
 | 4:59 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=59fca267-6469-44e2-baa7-9b240075615b&ccId=19000101_000001&jobId=9200931451118_53&lang=en_US) | 59Fca267 6469 44E2 Baa7 9B240… | Osseo, WI | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 4:35 PM | [Data Engineer - Data Infrastructure](https://job-boards.greenhouse.io/obsidiansecurity/jobs/5521532008) | Obsidiansecurity | Palo Alto, California, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:27 PM | [Network Configuration / Performance Analyst -](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201343764498_9&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Huntsville, AL | 60 | rules: 3+ yrs exp; needs: Top Secret Clearance |
 | 4:25 PM | [Financial Data Cleansing Analyst – Navy](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc97b1f5-9462-4451-8243-1b9f1aca2466&ccId=19000101_000001&jobId=9202068306602_51&lang=en_US) | Dc97B1F5 9462 4451 8243 1B9F1… | RMTUS, US | 45 | rules: 6+ yrs exp; needs: Active Secret |
+| 4:23 PM | [Service Operations Security Technician](https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20996) | Diebold Nixdorf | Savannah, GA, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:22 PM | [Data, AI & Cyber Specialist (C) - J4](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759721) | NEMEAN SOLUTIONS LLC | Washington, DC, United States | 45 | rules: 5+ yrs exp; needs: security clearance |
+| 4:22 PM | [GIS Telecom Specialist, Remote (US)](https://jobs.smartrecruiters.com/AECOM2/744000169292319-gis-telecom-specialist-remote-us-) | AECOM | Germantown, MD, United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 4:19 PM | [Security Specialist](https://jobs.gem.com/constellation-institute/am9icG9zdDq6Y0-ZGJg_E7HAfjiXYK3A) | Constellation Institute | SF Bay Area (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:19 PM | [Database Developer/Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=95b1fb83-92bd-4515-841c-8cadfdb3dc44&ccId=19000101_000001&jobId=9201263583943_186&lang=en_US) | 95B1Fb83 92Bd 4515 841C 8Cadf… | Arlington, VA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:16 PM | [CNC Programmer (5-Axis, HBM and VTL)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760033) | ACME INDUSTRIES | Elk Grove Village, IL, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: ITAR |
+| 4:15 PM | [Information Security Analyst 12296](https://jobs.lever.co/datalabusa/6c4fc0ce-9774-47ce-9257-ba0deb94954f) | Datalab USA | Germantown, MD (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 4:15 PM | [Backend Engineer](https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56) | Astra | Remote - US Only (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 4:14 PM | [AI Research Scientist, Adaptive Intelligence](https://jobs.ashbyhq.com/true-talent-solutions-partners/f13977ce-fe9f-4f82-831b-5d41c0096fb6) | True Talent Solutions Partners | San Mateo (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 3:59 PM | [ServiceNow Platform Security Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521522008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| 3:57 PM | [ServiceNow Platform Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521521008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Top Secret clearance |
+| 3:55 PM | [Full Stack Engineer](https://jobs.smartrecruiters.com/Intuitive/744000169289294-full-stack-engineer) | Intuitive Surgical | Sunnyvale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 3:54 PM | [ServiceNow Business Analyst](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521517008) | Lightfeatheriollc | United States | 45 | rules: 5+ yrs exp; needs: security clearance |
 | 3:53 PM | [IT Support Specialist - Lakewood, CO](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752118) | Engineering Economics, Inc. | Lakewood, CO, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
+| 3:52 PM | [Data Scientist](https://job-boards.greenhouse.io/coherehealth/jobs/8239060003) | Cohere Health | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 3:51 PM | [Oracle Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521514008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
+| 3:50 PM | [IT Engineer](https://jobs.ashbyhq.com/fieldguide/b314e505-5e51-45ba-ba81-ef526b606c83) | Fieldguide | HQ; San Francisco, CA (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 3:50 PM | [GCP Cloud/DevOps Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521513008) | Lightfeatheriollc | Washington, DC | 60 | rules: 4+ yrs exp; needs: security clearance |
+| 3:49 PM | [Azure Cloud Security Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521512008) | Lightfeatheriollc | Washington, DC | 60 | rules: 3+ yrs exp; needs: security clearance |
+| 3:48 PM | [(TX) Applications Engineer, Sanding & Deburring](https://jobs.ashbyhq.com/Relling/20f8d7e4-f83e-46c3-a6db-6d5c40c3c9a9) | Relling | Dallas (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 3:47 PM | [Security Analyst](https://jobs.lever.co/anavationllc/01b46969-bffc-45b4-9fe7-e11dc09e73de) | AnaVation | Quantico, VA (onsite) | 80 | rules: 2+ yrs exp; needs: Top Secret clearance |
+| 3:46 PM | [Solutions Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/d5e081f4-9d6f-4de7-944c-e99d1d01bcf8) | True Talent Solutions Partners | New York; Munich; London (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 3:46 PM | [Embedded Firmware Engineer, Motor Control & I/O](https://jobs.ashbyhq.com/Relling/5c059fd2-ecf3-40bb-97d9-d8eadb190c65) | Relling | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:40 PM | [Application Developer - JavaScript](https://www.esri.com/careers/5317763007?gh_jid=5317763007) | Esri | Vienna, Virginia, United States +8 more | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:32 PM | [CMM Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0abfced6-4a75-4be3-81ca-272c3e953300&ccId=19000101_000001&jobId=9206910646490_1&lang=en_US) | 0Abfced6 4A75 4Be3 81Ca 272C3… | Dallas, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:31 PM | [Data Engineer](https://jobs.lever.co/allegiantair/8b483b27-3d7e-4898-b1c9-f69ac3745ed5) | Allegiant Air | Las Vegas, NV; Minneapolis, MN (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
@@ -271,6 +294,8 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | date only | [IT Network Engineer](https://hayselectricalservices.applytojob.com/apply/I3kgiP9LTX/IT-Network-Engineer) | Hays Electrical Services | Houston, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [ICT Test Engineer - IB4](https://foxconnassemblyllc.applytojob.com/apply/WG63x7tL0R/ICT-Test-Engineer-IB4) | Foxconn Industrial Internet | Houston, TX | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Instructional Designer/Developer, Intermediate](https://cmtservicesinc.bamboohr.com/careers/1080) | Cmtservicesinc | Baltimore, Maryland | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Software Development Engineer - Robotics Ground Truth and Data, Fauna](https://www.amazon.jobs/en/jobs/10638298/software-development-engineer-robotics-ground-truth-and-data-fauna) | Amazon.com Services LLC | New York, New York, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Full Stack Engineer](https://apply.workable.com/pavago/j/317947971A/) | Pavago | United States (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 10:55 AM | [Network Administrator](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739112006) | STR | Woburn, MA | 75 | rules: 2+ yrs exp; needs: security clearance |
 | 10:50 AM | [Mid. ERP Consultant (Vertex)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017650316-mid-erp-consultant-vertex-) | SBTGlobalInc | Plano, TX, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:46 AM | [Business Systems Analyst – SCM System Support(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017649946-business-systems-analyst-scm-system-support-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -426,7 +451,6 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | 7:19 PM | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/f0609a25-b736-4c7a-a095-509ccde74859) | True Talent Solutions Partners | Remote; Canada (Remote); United States … (remote) | 42 | rules: 12+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
 | 5:00 PM | [Automation Engineer Powell Automation Advanced Engineering](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7909) | Powell | Houston, TX, United States | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 1:11 PM | [iOS Engineer](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) | The New York Times | New York, NY | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 12:20 PM | [Solutions Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/c43f7e7d-7b4c-4fc9-a193-53dd4e4b121f) | True Talent Solutions Partners | New York; Munich; London (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:47 AM | [Infrastructure & Cloud Engineer](https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | 11:45 AM | [AI Field Engineer, AI Natives](https://jobs.ashbyhq.com/true-talent-solutions-partners/9ab1a5cc-4089-45ad-8701-5b1b112ccd38) | True Talent Solutions Partners | United States (Remote); San Mateo; New … (remote) | 37 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 11:20 AM | [Mid-Level Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/0bed018e-8011-44fe-a755-247df9988f2c) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -455,7 +479,6 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | 5:27 AM | [Data and Compliance Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624136-data-and-compliance-specialist) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:04 AM | [Data Scientist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017623916-data-scientist) | Cityofnewyork | New York City, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:00 AM | [Software Engineering - Delphi Software Engineer 132-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6816) | Ccok | Tulsa, OK, US | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 8:24 PM | [AI Research Scientist, Adaptive Intelligence](https://jobs.ashbyhq.com/true-talent-solutions-partners/4df4dbcc-7ea4-4618-9f13-9a152d331511) | True Talent Solutions Partners | San Mateo (onsite) | 60 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 7:48 PM | [Quality Assurance / Performance Improvement (QA/PI) Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756266) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
 | 5:03 PM | [System Engineer - Production Support](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=275f2b3c-c1d2-4535-aedc-2637a5e2d9c6&ccId=19000101_000001&jobId=9205280882442_1&lang=en_US) | 275F2B3C C1D2 4535 Aedc 2637A… |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 4:00 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/pokemoncareers/jobs/8227864003) | Pokemoncareers | Bellevue, Washington, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -552,25 +575,5 @@ Jump to: [Tue 29 (27)](#tuesday-dec-29-27) · [Mon 28 (26)](#monday-dec-28-26) �
 | 3:42 PM | [Embedded Payroll Partner Support Specialist - Future Opportunities](https://job-boards.greenhouse.io/gusto/jobs/8512366) | Gusto | Atlanta, GA - Hybrid; Denver, CO - Hybr… (hybrid) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:41 PM | [AI Engineer, Customer Experience](https://job-boards.greenhouse.io/boulevard/jobs/4738075006) | Boulevard | Remote - USA (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:30 PM | [Avionics Systems Engineer for MBSE (R0179027) (A)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f7d0583a-068e-4433-ae66-535fa5887aa1&ccId=19000101_000001&jobId=9202172340413_83&lang=en_US) | F7D0583A 068E 4433 Ae66 535Fa… | Houston, TX | 45 | rules: 10+ yrs exp; needs: Must be a U.S. Citizen |
-| 3:28 PM | [IT Support Engineer](https://jobs.ashbyhq.com/frontcareers/4fbcdd59-0ff6-4436-a4d6-e2d3b73c6a2c) | Frontcareers | San Francisco, CA | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 3:23 PM | [Cybersecurity Compliance Analyst](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2429210) | Cummins | Columbus, IN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:23 PM | [Audio Software Systems Engineer](https://ford.eightfold.ai/careers/job/563568454432323) | Ford | Long Beach, CA, US (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:23 PM | [Audio Software Systems Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76026) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 3:15 PM | [Security Operations (SecOps) Engineer](https://jobs.ashbyhq.com/openart/cb22e81e-8cac-4cc1-acb8-bdcbdf4b6b9d) | OpenArt AI | San Carlos, California, USA (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 3:15 PM | [Software Development Engineer](https://jobs.ashbyhq.com/Lambda/0233ed0a-7fcb-4bf9-bbac-2b253395b681) | Lambda | Bellevue Office (hybrid) | 75 | rules: 3+ yrs exp; priority company; asks for 3+ years of experience |
-| 2:54 PM | [Optical Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753348) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 45 | rules: 10+ yrs exp; needs: Security Clearance |
-| 2:41 PM | [Salesforce Business Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755106) | 4Ea86C48 0Ef5 46F6 Aea2 B951E… | USA (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 2:33 PM | [Data Analyst I](https://job-boards.greenhouse.io/c5miinsightllc/jobs/4566994009) | C5Miinsightllc | Huntsville, AL (remote) | 67 | rules: entry-level title; 3+ yrs exp; needs: security clearance |
-| 2:28 PM | [Cyber Security Analyst](https://job-boards.greenhouse.io/lts/jobs/4555411009) | Lts | United States - Remote (remote) | 42 | rules: 15+ yrs exp; asks for 15+ years of experience |
-| 2:07 PM | [Software Engineer - Fullstack](https://jobs.ashbyhq.com/brigit/b6fd9d9c-7f4b-4a37-8589-0ba08983a9e1) | Brigit | New York City (Hybrid) +1 more (hybrid) | 70 | rules: 4+ yrs exp; E-Verify; asks for 4+ years of experience |
-| 2:04 PM | [Web Developer / Web Accessibility Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201722603996_153&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | VA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:02 PM | [Automation Engineer](https://jobs.ashbyhq.com/saronic/4e2aa3a2-d81d-4cd4-b6e5-97e1c453a602) | Saronic | Austin, TX (onsite) | 65 | rules: 3+ yrs exp; needs: ITAR |
-| 1:51 PM | [Specialist Systems Engineer - Aerospace](https://eaton.eightfold.ai/careers/job/687241056527) | Eaton | Kentwood, MI, US (onsite) | 50 | rules: 10+ yrs exp; needs: must be U.S. persons |
-| 1:48 PM | [Data Engineer - Avanade Conversion](https://boards.greenhouse.io/accenturefederalservices/jobs/4738163006?gh_jid=4738163006) | Accenture | Washington, DC | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; asks for 4+ years of e… |
-| 1:46 PM | [Test Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ae877bf9-e66d-4400-a6e8-8cfb2dc974a7&ccId=19000101_000001&jobId=9202641613564_90&lang=en_US) | Ae877Bf9 E66D 4400 A6E8 8Cfb2… |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
-| 1:36 PM | [Systems Administrator](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/79155) | Staples | Richmond Hill, ON, Canada | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 1:35 PM | [Business Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201722603996_131&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | Columbus, OH; OH | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
-| 1:29 PM | [IT Logistics Specialist](https://jobs.ashbyhq.com/saronic/2dbd1c94-02f6-480c-a8d9-7d97caa685c5) | Saronic | Austin, TX (onsite) | 80 | rules: 2+ yrs exp; needs: security clearance |
-| 1:24 PM (seen) | [Mid-Level SharePoint Developer](https://jobs.jobvite.com/actionet/job/oC4gBfwh) | ActioNet |  | 25 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 
 </details>
