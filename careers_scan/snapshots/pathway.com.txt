@@ -1,5 +1,5 @@
 Pathway Careers
 See more news
 & articles on our blog
+Post-Transformer AI Explained: BDH, Mamba, RWKV, LFM 3, and Beyond
 US AI lab Pathway develops method to speed up AI computing
-Pathway zwiększa wydajność procesorów AI nawet o 37% bez wymiany sprzętu

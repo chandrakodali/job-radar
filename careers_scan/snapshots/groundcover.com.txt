@@ -1,4 +1,3 @@
-12 Days of Observability. Tools, guides, and surprises for engineers. Unwrap yours
 Redefining observability
 Together.
 Building something extraordinary starts with the right people. Join a team of passionate

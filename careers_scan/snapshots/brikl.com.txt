@@ -1,5 +1,5 @@
 New in Brikl
-Turbo Store Order Builder Instant digitization Brikl for AI Everything new in v3.0 →
+Turbo Store Order Builder Instant digitization Store Editor Brikl for AI Everything new in v3 →
 Platform
 Why Brikl Marketplace How it works All features
 Proof
@@ -14,43 +14,37 @@ All categories All brands
 Apparel
 T-shirts & tops Outerwear Hoodies & sweatshirts Polos & button-ups Bottoms Sport apparel
 Headwear & bags
-Headwear Bags & accessories Workwear & scrubs Medical & healthcare Baby & kids
+Headwear Bags & accessories Workwear & scrubs Medical & healthcare Scrubs & lab coats Baby & kids
 Hard goods & print
 Drinkware Home & lifestyle Tech & electronics Print products Trade show & signage Pens & writing Toys & plush Pet products
 Log in Start free
 Branded merch. On demand.
 Branded stores and bulk orders from one platform, built for scale. Wholesale prices, no inventory.
 Start free, no credit card Book a demo
-Trusted by 500+ distributors
-4.3 /5 on G2
-We launched a healthcare client store last month and within just over a week, sales were seeing a boost. The turnaround time and quality have been excellent and the automation frees me to focus on new opportunities.
-John Sease · Account Executive, The Vernon Company
-I’ve been doing web stores and e-commerce for three, four years now. Your platform is the easiest and best platform that I have used.
-Scott Eastman · Printasaurus
-This is really easy. There’s a little more effort to put into building this store versus the platform I’m using today. But the payoff to me is really key.
-Roni Roberts · The Image Group
-PPAI Member #803362 · SOC 2 Type II Compliant
-Marketplace
-Source at cost, not at retail.
-8,000+ decorated products from 190+ brands at wholesale cost. Pick a product, set your own markup.
-7–10 business days to the door 12+ decoration methods No minimums
-Explore the catalog →
-The platform
+Store editor Change the storefront and see it live
 Built to do the work for you.
 Turbo Store
 A live store in ten seconds.
-Stores go live in seconds, so any team, school or company can have its own. No setup project, no waiting.
-Learn more →
+Stores go live in seconds, so any team, school or company can have its own.
+Learn more Start free
 Order Builder
 On-demand for bulk orders.
 Place a bulk order in minutes, with no minimums, no inventory and your margin visible as you build.
 Instant digitization
 Any logo, decoration-ready.
-Upload a PNG, get production-ready artwork. No digitizing bill.
+Upload a PNG, get production-ready artwork.
+No digitizing bill.
+Learn more
 MCP New
 Skip the UI entirely.
-Run the business from ChatGPT, Claude, Gemini or Grok. Every action exposed as a tool.
+Run the business from ChatGPT, Claude, Gemini or Grok.
+Every action exposed as a tool.
 See all features →
+Marketplace
+Source at cost, not at retail.
+8,000+ decorated products from 190+ brands at wholesale cost. Pick a product, set your own markup.
+7–10 business days to the door 12+ decoration methods No minimums
+Explore the catalog →
 How it works
 On demand, end to end.
 Source at wholesale
@@ -71,6 +65,7 @@ Who it’s for
 A store for every kind of organization.
 Schools & athletics
 Spiritwear without pre-season bulk buys.
+Learn more →
 Youth & club sports
 A store per team, none of the admin.
 Companies & teams
@@ -127,6 +122,15 @@ Austin, TX
 Exhibiting Spring 2027 · dates TBC
 Vernon National Sales Meeting 2027
 United States · location TBC
+Trusted by 500+ distributors
+4.3 /5 on G2
+We launched a healthcare client store last month and within just over a week, sales were seeing a boost. The turnaround time and quality have been excellent and the automation frees me to focus on new opportunities.
+John Sease · Account Executive, The Vernon Company
+I’ve been doing web stores and e-commerce for three, four years now. Your platform is the easiest and best platform that I have used.
+Scott Eastman · Printasaurus
+This is really easy. There’s a little more effort to put into building this store versus the platform I’m using today. But the payoff to me is really key.
+Roni Roberts · The Image Group
+PPAI Member #803362 · SOC 2 Type II Compliant
 Start selling the same day.
 No credit card. No demo gate. No monthly commitment.
 Start free today Book a demo

@@ -15,8 +15,8 @@ Dec 28
 # career
 # ai
 # beginners
-20 reactions
-16 comments
+31 reactions
+25 comments
 4 min read
 DEV.to feels human, while LinkedIn feels like a robot town.
 Comments echo the "Thrilled to announce" fatigue
@@ -26,74 +26,81 @@ Dec 27
 # discuss
 # networking
 # writing
-118 reactions
-113 comments
+135 reactions
+130 comments
 2 min read
-The Third Cup: Uneventful Days
-A rare workday without any tech disasters
-xulingfeng
-# testing
-# programming
-72 reactions
-31 comments
-6 min read
-Developer Jobs Are Back, But Not for Everyone: What AI Changed
-Diogo Soares
+Reading salaries from the Greenhouse, Lever and Ashby job board APIs
+Ihor Filippov
+for The Startup Café
 Dec 29
-# softwareengineering
-Add Comment
-8 min read
-5 ways to take care of your back at a desk job (without buying a new chair)
-James Anderson
-# productivity
+# api
+# typescript
 # webdev
-1 reaction
+26 reactions
+4 comments
 3 min read
-Eighteen QA projects, 34 links, and the checker that keeps the index honest
-Usif Zac
-# qa
-How to Write an Email to a Hiring Manager, Line by Line
-DearHiringManager Team
-# jobsearch
+I made 71 public repos in 2026. One has 678 stars. The other 70 have 4.
+Rohit Purkait
+# programming
+# opensource
+# github
+Add Comment
+6 min read
+DevOps to AI Infrastructure Engineer: How to Autoscale vLLM on Kubernetes
+Sandip Maity
+# devops
+# kubernetes
+# llm
+Transformation is a delivery problem, not a technology problem
+Mahmoud Gamal ElDeen Diab
+Azure para principiantes absolutos en México: qué es, qué aprender primero y cómo practicar sin gastar de más
+The Strings
+for CloudMasterIT México
+# azure
+# cloud
 5 min read
-Career in Data Science: Roles, Daily Work and How to Pick One
-Practon
+Software engineering has more contract jobs than any other field
+MobiusEngine Jobs
 # datascience
-# dataanalytics
-From a B.Com degree and a BPO job to senior engineer, with no CS degree
-CodeNewbie Story
-shubham shaw
-# codenewbiestory
-# dotnet
-Data Science Bootcamp: How to Judge One Before You Pay
-# bootcamp
-# learning
-I let an AI agent apply to jobs overnight. What it couldn't fix was how I explain things
-NHS, Councils and Universities: How Sponsorship Job Adverts Differ and What to Check in Each
-Hashim Aamir
-Cold Outreach to a CTO: Writing the First Email a Technical Buyer Will Actually Answer
-Ashkan Rajaee
-# sales
-# communication
-# startup
-7 min read
-The job advert is the only spec nobody reviews
-Osama Qotb
 # hiring
-# management
-Rippling AI-Assisted Coding Interview: How to Handle Future-Dated and Back-Dated Employee Changes
-Sahil
+The second invoice reminder: what to send when the first one is ignored
+ShipBlazor
+# freelance
+# productivity
+Should You Take the PMP Exam Before Becoming a Game Project Manager?
+Hao
+# gamedev
+# projectmanagement
+How to Answer "How Do You Decide What Technical Debt to Pay Down?" in an EM Interview
+RainbowRoadPrep
 # interview
-# python
+# management
+# softwareengineering
+The Day the Zoo Came to the Office
+Chaesang Jung
+# google
+# culture
+# parenting
+Avadhesh Singh: why I’m building NextBus for public transport in Jodhpur and Jaipur
+Avadhesh Singh
+# buildinpublic
+# startup
+# india
+What engineers might practice in 2027, given the 2026 AI coding data
+Thomas Eide
+5 Oracle APEX Interview Questions, Answered in 30 Seconds Each
+Interview Sprint Kit
+# oracle
+# sql
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
-CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
+CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
 Want to make DEV your full-time job? We're hiring a Community Manager!
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 The 2026 Software Engineer Job Market in 6 Numbers
-The Software Engineering Job Market, 2027 to 2031: What the Data Says
 Becoming a Software Developer in 2027: What Should You Learn?
+The Software Engineering Job Market, 2027 to 2031: What the Data Says
 My Capital One Interview experience. - Full-stack staff engineer.
 Frontend in the Age of AI
 Don't Be a Proxy Between Me and Your AI
@@ -104,12 +111,12 @@ What an Anthropic hiring manager stopped asking candidates to do
 How to Navigate Software Engineering in 2027
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 The Ever Changing Profession of Software Engineering
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
-How to follow up after an internship application
-Company career page scraper: every open job from any company, by name or domain
-No Human Will Ever Write Code Better Than LLMs? Better at What?
 The mental toll of working in tech
+Company career page scraper: every open job from any company, by name or domain
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 A Late Interviewer: The 30-Minute Rule and What to Say
+No Human Will Ever Write Code Better Than LLMs? Better at What?
+How to follow up after an internship application
 O Engenheiro de Software com a mentalidade voltada ao produto
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in

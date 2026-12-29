@@ -1,49 +1,9 @@
-Ordering
-Mobile Apps
-Web Ordering
-Catering
-Delivery & Shipping
-Menu Management
-Franchises App
-Merchant App
-Merchant Dashboard
-Loyalty
-Loyalty & Rewards
-Gamification
-Marketing
-Guest Engagement Platform
-Push Notifications
-Website Builder & SEO
-Email Marketing
-AI Copilot
-SMS
-Solutions
-Coffee Shops
-Restaurants
-Bakeries
-Smoothie Shops
-Franchises
-Switch to Per Diem
-Resources
+Book a demo
 Pricing
-Case Studies
-Blog
-App Launch
-Features
-E-Book
-Retention Calculator
-More
-About Us
-Help Center
-Webinars
-Partner
-Newsroom
-Releases
-Download App
-to Test It Out
-Customize your experience by
-Ordering Marketing
-Demo
+Sign in Sign up
+Try our demo app
+For
+Square Shopify
 Careers at Per Diem
 Build the future of restaurant technology with us
 Per Diem is building the AI-powered software layer on top of the POS. We help restaurants, coffee shops, cafes, and food brands move faster, reduce manual work, and grow direct customer relationships.
@@ -136,4 +96,3 @@ We’re looking for a Full Stack Engineer who loves building great products from
 View Full Stack Engineer role
 Please do not contact our employees directly to ask about open roles or your application — doing so will be held against you.
 To apply, please only submit your CV to work@tryperdiem.com .
-Book a demo

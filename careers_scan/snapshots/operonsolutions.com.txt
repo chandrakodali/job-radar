@@ -1,27 +1,27 @@
-New AI employees built for your company, live in three weeks. On average, what we deploy saves $2.8M a year. Live in three weeks How we deploy
-Careers
-Build AI employees for the physical economy.
-Our team works directly with engineers at contractors, EPCs, plants and portfolios, and ships AI employees that change how they work every week. If that sounds like your kind of hard problem, we'd like to meet you.
-Why Operon
-0 1
+We’re presenting our paper at the 2027 AIChE Spring Meeting in Oklahoma City Hear us at AIChE 2027 March 23
+Build AI where the work happens
+You’ll work directly with engineers at contractors, EPCs and plants, and ship things that change their week.
+See open roles
 Real problems, real sites
-You'll spend time where the work happens: estimating rooms, control rooms, site trailers. The feedback loop is days, not quarters.
-0 2
+Estimating rooms, control rooms, site trailers. The feedback loop is days, not quarters.
 Hard technical work
-Dense drawings, messy scans, cross-sheet connectivity, and AI employees whose work holds up under audit. The easy version of this problem doesn't exist.
-0 3
+Dense drawings, messy scans, connections across sheets, and AI whose work holds up under audit. The easy version of this problem doesn’t exist.
 Ownership from day one
-Small team, wide scope. You'll own customers, systems and decisions early.
+Small team, wide scope. You’ll own customers, systems and decisions early.
 Open roles
-Every role is an open application. Tell us what you've built and what you'd build here.
-Forward Deployed Engineer (Software)
+Every role is an open application. Tell us what you’ve built and what you’d build here.
+Forward Deployed Engineer, Software
 Embedded with customer engineering teams. Run deployments end to end, translate domain feedback into product, and ship what needs shipping.
-Full-time Apply
+Full-time Apply : Forward Deployed Engineer, Software
 Machine Learning Engineer, Computer Vision
 Train and ship models for symbol detection, line tracing and layout understanding on dense engineering drawings.
+Full-time Apply : Machine Learning Engineer, Computer Vision
 AI Engineer
-Build the production LLM and vision pipelines behind the AI employees: structured output, retrieval, agents, and the evals and observability they need.
+Build the production LLM and vision pipelines behind what we deploy: structured output, retrieval, agents, and the evals and observability they need.
+Full-time Apply : AI Engineer
 Co-founder, Industry
-A founding partner with deep operating background in construction, process plants, industrial software or enterprise sales. Own customers, direction and revenue.
-Start with the work that costs you the most.
-Tell us where your team loses the most hours. Three weeks later, an AI employee built for your company is doing that work.
+A founding partner with a deep operating background in construction, process plants, industrial software or enterprise sales. Own customers, direction and revenue.
+Full-time Apply : Co-founder, Industry
+Where do you need us?
+Tell us the site and the job that slows you down. We usually reply within a day.
+Book a call Send us a message

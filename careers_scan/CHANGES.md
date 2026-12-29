@@ -1,361 +1,392 @@
 # Careers page changes
 
-Checked 2026-12-29 08:54 UTC: 1757 pages, 31 changed, 13 look like new postings.
+Checked 2026-12-29 21:01 UTC: 1757 pages, 44 changed, 13 look like new postings.
 
 ## [Aspora](https://aspora.com/)
 
-- added: £1 = ₹119.60
-- added: INR 1,19,600 .00
-- added: Remitly gives ₹ 190.00 less
-- added: ₹1,19,600
-- added: + ₹1,19,600.00
-- added: ₹ 1,19,600.00
-- added: ₹ 1,19,410.00
-- added: ₹ 1,18,850.00
-- added: ₹ 1,18,843.59
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 29 Dec 2026, 8:50 AM UK time.
-- removed: £1 = ₹119.45
-- removed: INR 1,19,450 .00
-- removed: Remitly gives ₹ 340.00 less
-- removed: ₹1,19,450
-- removed: + ₹1,19,450.00
+- added: £1 = ₹119.19
+- added: INR 1,19,190 .00
+- added: Remitly gives ₹ 380.00 less
+- added: ₹1,19,190
+- added: + ₹1,19,190.00
+- added: ₹ 1,19,190.00
+- added: ₹ 1,18,810.00
+- added: ₹ 1,18,555.08
+- added: ₹ 1,18,360.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 29 Dec 2026, 8:58 PM UK time.
+- removed: £1 = ₹119.60
+- removed: INR 1,19,600 .00
+- removed: Remitly gives ₹ 190.00 less
+- removed: ₹1,19,600
+- removed: + ₹1,19,600.00
 
-## [DemandSphere](https://www.demandsphere.com/careers/)
+## [Brikl](https://www.brikl.com/jobs)
 
-- added: Query Fanouts
-- added: Log API
-- added: Talk to Sales
-- added: Start Free Trial
-- added: Work on Search and AI Search Data
-- added: Most of the team works remotely across time zones. Work is judged on output and ownership.
-- added: We've been building in this space for 17 years. Profitable, independent, and growing, with no fundraising pressure.
-- added: AI Overviews, AI answers, and agentic search change every week, and the product changes with them.
-- added: Our customers work across 200+ markets, and the team is spread across several continents. English and Japanese are both working languages.
-- removed: AI Crawler Monitoring
-- removed: Webhooks & Data Connectors
-- removed: Get a demo
-- removed: Start free trial
-- removed: Build the Future of Search
-
-## [Employment Hero](https://employmenthero.com/jobs/)
-
-- added: Service Advisor – Northern Honda & Geely Epping (Full Time)
-- added: Jowett Motor Group
-- added: Epping, Victoria 3076
-- added: Posted 23 hours ago
-- added: Customer Success Specialist
-- added: Open Group
-- added: Maroochydore, Queensland 4558
-- added: Hopewell Community Care
-- added: Pakenham, Victoria 3810
-- added: Mine Production Operators | UpComing Roles
-- added: Aurenne Group Mining
-- added: Perth, Western Australia 6000
-- added: Mid-level Senior
-- added: Forklift Operator – High Reach
-- added: HOME DELIVERY SERVICES PTY LTD
-- removed: Care Support Staff (Community Aged Care)
-- removed: Western Homecare Pty Ltd
-- removed: Reservoir, Victoria 3073
-- removed: Posted 17 hours ago
-- removed: Guest Experience Agent
+- added: Turbo Store Order Builder Instant digitization Store Editor Brikl for AI Everything new in v3 →
+- added: Headwear Bags & accessories Workwear & scrubs Medical & healthcare Scrubs & lab coats Baby & kids
+- added: Store editor Change the storefront and see it live
+- added: Stores go live in seconds, so any team, school or company can have its own.
+- added: Learn more Start free
+- added: Upload a PNG, get production-ready artwork.
+- added: No digitizing bill.
+- added: Learn more
+- added: Run the business from ChatGPT, Claude, Gemini or Grok.
+- added: Every action exposed as a tool.
+- removed: Turbo Store Order Builder Instant digitization Brikl for AI Everything new in v3.0 →
+- removed: Headwear Bags & accessories Workwear & scrubs Medical & healthcare Baby & kids
+- removed: The platform
+- removed: Stores go live in seconds, so any team, school or company can have its own. No setup project, no waiting.
+- removed: Upload a PNG, get production-ready artwork. No digitizing bill.
 
 ## [EPAM Systems](https://careers.epam.com/en/jobs)
 
-- added: 1352
-- added: 413
-- added: 3680
-- added: 127
-- added: 1385
-- added: 1093
-- added: 435
-- added: 277
-- added: 477
-- added: 389
-- added: 246
-- added: 231
-- added: 1486
-- added: 797
-- added: 390
-- removed: 1360
-- removed: 420
-- removed: 3692
-- removed: 130
-- removed: 1390
-
-## [Folo](https://folo.is/careers.html)
-
-- added: 66.6K
-- added: 68.1K
-- added: 63.8K
-- added: 65.5K
-- added: 66.4K
-- added: 63K
-- added: 62.7K
-- added: 62.4K
-- added: 65.3K
-- removed: 66.5K
-- removed: 63.7K
-- removed: 68K
-- removed: 65.4K
-- removed: 66.2K
+- added: 2019
+- added: 1348
+- added: 3653
+- added: 1382
+- added: 1088
+- added: 436
+- added: 257
+- added: 475
+- added: 386
+- added: 314
+- added: 248
+- added: 232
+- added: 1466
+- added: 794
+- added: 391
+- removed: 2042
+- removed: 1352
+- removed: 3680
+- removed: 1385
+- removed: 1093
 
 ## [Forem](https://dev.to/t/career)
 
-- added: Google tests AI debugging skills in interviews
-- added: 20 reactions
-- added: 16 comments
-- added: 118 reactions
-- added: 113 comments
-- added: 72 reactions
-- added: 31 comments
-- added: Developer Jobs Are Back, But Not for Everyone: What AI Changed
-- added: Diogo Soares
-- added: Dec 29
-- added: # softwareengineering
-- added: 5 ways to take care of your back at a desk job (without buying a new chair)
-- added: James Anderson
-- added: 1 reaction
-- added: Eighteen QA projects, 34 links, and the checker that keeps the index honest
-- removed: 112 reactions
-- removed: 101 comments
-- removed: 69 reactions
-- removed: 23 comments
-- removed: 14 reactions
+- added: 31 reactions
+- added: 25 comments
+- added: 135 reactions
+- added: 130 comments
+- added: Reading salaries from the Greenhouse, Lever and Ashby job board APIs
+- added: Ihor Filippov
+- added: for The Startup Café
+- added: # api
+- added: # typescript
+- added: 26 reactions
+- added: 4 comments
+- added: I made 71 public repos in 2026. One has 678 stars. The other 70 have 4.
+- added: Rohit Purkait
+- added: # opensource
+- added: # github
+- removed: 20 reactions
+- removed: 16 comments
+- removed: 118 reactions
+- removed: 113 comments
+- removed: The Third Cup: Uneventful Days
 
-## [Hubspot](https://www.hubspot.com/careers/jobs?hubs_signup-url=www.hubspot.com%2Fcareers%2Fremote&hubs_signup-cta=careers-location-hero&page=1)
+## [Kaufland e-commerce](https://kaufland-ecommerce.com/en/careers/)
 
-- added: 31 jobs found
-- added: Principal Machine Learning Engineer
-- removed: 32 jobs found
-- removed: Associate, Corporate Development
+- added: Senior Technical Product Manager | B2B Foundation
+- removed: Junior Event Manager
+- removed: Level: Career Starter
+- removed: 2 open jobs
 
 ## [Luxoft](https://career.luxoft.com/)
 
-- added: Business Data Analyst - Counter Party Credit Risk
-- added: Chennai, India
-- added: Business Analysis
-- added: Bengaluru, India
-- removed: Senior Mobile QA Engineer / SDET
-- removed: Remote India, India
-- removed: Automated Testing Others
-- removed: Dubai, United Arab Emirates
+- added: Temenos Architecture and Integration Configuration
+- added: Remote United States, United States of America
+- added: Temenos
+- added: Remote Mexico, Mexico
+- added: Remote Canada, Canada
+- removed: Business Data Analyst - Counter Party Credit Risk
+- removed: Chennai, India
+- removed: Business Analysis
+- removed: Bengaluru, India
 
-## [Perit.AI](https://perit.ai/careers)
+## [MailerLite](https://www.mailerlite.com/jobs)
 
-- added: 17 roles open right now.
-- added: Each listing shows the pay from its posting. 600 people have applied so far.
-- added: 17 roles
-- added: AI Data Annotator, Transcription (Fixed Term)
-- added: ₹20,000–40,000 per month
-- added: Fixed term
-- added: Freelance AI Data Annotation (Transcription)
-- added: Listen to audio and correct the transcript. No fixed schedule.
-- added: ₹800–1,200 per hour
-- added: 28 Dec 2026
-- added: ₹1,600–3,000 per hour
-- added: ₹2,500 per hour
-- added: ₹1,600 per hour
-- added: Transcribe and check Chinese audio. Paid per hour.
-- added: $45 per hour
-- removed: 21 roles open right now.
-- removed: Each listing shows the pay from its posting. 925 people have applied so far.
-- removed: Switzerland · Austria (Remote)
-- removed: France (Remote)
-- removed: AI Data Annotation (Fixed Term)
+- added: Product Manager
 
-## [Saleor](https://saleor.io/)
+## [Operon](https://operonsolutions.com/en/careers)
 
-- added: 812,169
-- added: 11 days ago 3.23.56
-- added: 22 days ago 3.22.78
-- added: 3.23.56 11 days ago
-- added: 3.22.78 22 days ago
-- removed: 1,659,371
-- removed: 10 days ago 3.23.56
-- removed: 21 days ago 3.22.78
-- removed: 3.23.56 10 days ago
-- removed: 3.22.78 21 days ago
+- added: We’re presenting our paper at the 2027 AIChE Spring Meeting in Oklahoma City Hear us at AIChE 2027 March 23
+- added: Build AI where the work happens
+- added: You’ll work directly with engineers at contractors, EPCs and plants, and ship things that change their week.
+- added: See open roles
+- added: Estimating rooms, control rooms, site trailers. The feedback loop is days, not quarters.
+- added: Dense drawings, messy scans, connections across sheets, and AI whose work holds up under audit. The easy version of this problem doesn’t exist.
+- added: Small team, wide scope. You’ll own customers, systems and decisions early.
+- added: Every role is an open application. Tell us what you’ve built and what you’d build here.
+- added: Forward Deployed Engineer, Software
+- added: Full-time Apply : Forward Deployed Engineer, Software
+- added: Full-time Apply : Machine Learning Engineer, Computer Vision
+- added: Build the production LLM and vision pipelines behind what we deploy: structured output, retrieval, agents, and the evals and observability they need.
+- added: Full-time Apply : AI Engineer
+- added: A founding partner with a deep operating background in construction, process plants, industrial software or enterprise sales. Own customers, direction and revenue.
+- added: Full-time Apply : Co-founder, Industry
+- removed: New AI employees built for your company, live in three weeks. On average, what we deploy saves $2.8M a year. Live in three weeks How we deploy
+- removed: Careers
+- removed: Build AI employees for the physical economy.
+- removed: Our team works directly with engineers at contractors, EPCs, plants and portfolios, and ships AI employees that change how they work every week. If that sounds like your kind of hard problem, we'd lik
+- removed: Why Operon
 
-## [Swadesi Way](https://swadesiway.com/explore)
+## [ownCloud](https://owncloud.com/career/)
 
-- added: Showing 1–12 of 181 results
-- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots)
-- added: Price range: ₹150.00 through ₹420.00
-- added: Organic Guava (Fresh Taiwan Pink variety) (Skin has Spots) quantity
-- added: Organic Strawberry
-- added: ₹ 200.00
-- added: Organic Strawberry quantity
-- added: Organic Pomelo
-- added: ₹ 150.00
-- added: Organic Pomelo quantity
-- added: Organic Kiwi
-- added: Price range: ₹140.00 through ₹360.00
-- added: 12 pcs(840g)
-- added: 4 pcs (280g)
-- added: 8 pcs(560g)
-- removed: Showing 1–12 of 180 results
-- removed: Uncategorized
-- removed: About Us
-- removed: Login
-- removed: Shop
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798566621 uolcn 1798566621 wo@kr 1798566621 
+- added: Please send us your application via e-mail to moc.d 1798566621 uolcn 1798566621 wo@kr 1798566621 ow 1798566621 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798476573 uolcn 1798476573 wo@kr 1798476573 
+- removed: Please send us your application via e-mail to moc.d 1798476573 uolcn 1798476573 wo@kr 1798476573 ow 1798476573 – We will get back to you as soon as possible.
+
+## [Tractian](https://careers.tractian.com/)
+
+- added: 100 result(s)
+- added: Tractian Robotics Engineering Intern
+- removed: 99 result(s)
+
+## [Twilio](https://jobs.twilio.com/careers)
+
+- added: {"navbarData": {"desktop": {"nav_left_items": [{"type": "BRANDING", "id": "branding", "product_homepage_url": "https://www.twilio.com/en-us/company/culture", "company_name": "Twilio", "company_logo_ur
+- removed: {"navbarData": {"desktop": {"nav_left_items": [{"type": "BRANDING", "id": "branding", "product_homepage_url": "https://www.twilio.com/en-us/company/culture", "company_name": "Twilio", "company_logo_ur
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Man’s unique gift for naming cats has strangers asking him to name their kittens
-- added: Tech expert shares the one message that actually convinces teens to reconsider their screen time
-- added: Parenting
-- added: Dad shares the unique 7-point checklist his kids must finish before they get screen time
-- added: His boat broke down on the way to Polynesia. He stayed on the island for 32 years.
-- added: Nostalgia
-- added: The Bee Gees perform ‘How Deep Is Your Love’ live and a capella in resurfaced 1998 clip
-- added: Skills
-- added: Mom realizes she’s been using the ‘heavy’ setting on her washer wrong for years, and fellow moms are shook
-- added: Emily Shiffer & Upworthy Staff
-- added: Annie Reneau & Upworthy Staff
-- removed: Entire graduating class shows up at their kindergarten teacher’s house for a surprise thanks
-- removed: Pop Culture
-- removed: Why didn’t people smile in old-timey photographs? Smiling meant something different back then.
-- removed: Identity
-- removed: Photographer doesn’t force young girls to smile in photos and the results are powerful
+- added: Entire graduating class shows up at their kindergarten teacher’s house for a surprise thanks
+- added: Pop Culture
+- added: Why didn’t people smile in old-timey photographs? Smiling meant something different back then.
+- added: Identity
+- added: Photographer doesn’t force young girls to smile in photos and the results are powerful
+- added: Former Secret Service agent reveals ‘spy trick’ for getting someone to do exactly what you want
+- added: Tod Perry & Upworthy Staff
+- added: Four guys write a letter asking to walk their new neighbor’s dog. The dog writes back.
+- added: People Skills
+- added: Expert reveals why chatting about the weather exposes more about people than you think
+- removed: Man’s unique gift for naming cats has strangers asking him to name their kittens
+- removed: Tech expert shares the one message that actually convinces teens to reconsider their screen time
+- removed: Parenting
+- removed: Dad shares the unique 7-point checklist his kids must finish before they get screen time
+- removed: His boat broke down on the way to Polynesia. He stayed on the island for 32 years.
 
 ## [Zidisha](https://www.zidisha.org/careers.html)
 
-- added: 80 % raised · $11 to go
-- added: 3 % raised · $151 to go
-- added: Kefali pharmacy
-- added: Nairobi, Kenya
-- added: By Faith Health
-- added: 7 % raised · $154 to go
-- added: Computer system purchase
-- added: Uasin Gishu, Kenya
-- added: By Brian Cybercafe
-- added: 0 % raised · $190 to go
-- added: Children's clothing sales
-- added: By Pamela Clothing Sales
-- added: 2 % raised · $315 to go
-- added: Snack bar cafe
-- added: Nakuru, Kenya
-- removed: 0 % raised · $9 to go
-- removed: Blessed farm
-- removed: Kiambu, Kenya
-- removed: By Caroline Livestock
-- removed: 90 % raised · $3 to go
+- added: 309,844
+- added: $21,517,470
+- added: 464,864
+- added: 3 % raised · $32 to go
+- added: Mwinga's farm of maize
+- added: Zambia, Zambia
+- added: By Gift Farming
+- added: Fixing my motorcycle
+- added: Lusaka, Zambia
+- added: By Yotamu Transportation
+- added: 2 % raised · $49 to go
+- added: Felix's maize farm
+- added: North Western Province, Zambia
+- added: By Felix Farming
+- added: 0 % raised · $57 to go
+- removed: 309,841
+- removed: $21,516,467
+- removed: 464,893
+- removed: 3 % raised · $151 to go
+- removed: Kefali pharmacy
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-29T08:52:31.918Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-28T23:33:55.072Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-29T21:00:33.156Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-29T08:52:31.918Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: virtual machine backup solutions
-- added: backup sql database
-- added: cohesity vs veeam
-- removed: backup proxmox vm
-- removed: veeam competitors
-- removed: cohesity competitors
+- added: oracle backup and recovery
+- added: microsoft 365 backup solution
+- added: azure backup solutions
+- removed: virtual machine backup solutions
+- removed: backup sql database
+- removed: cohesity vs veeam
 
-## [Bramante](https://bramantebio.com/careers/) (minor change)
+## [BigData Boutique](https://bigdataboutique.com/careers) (minor change)
 
-- added: Holiday schedule: in-stock orders ship Jan 4 · Cambridge, MA In-stock orders ship Jan 4 · Cambridge, MA
-- removed: Order by 1 pm ET for same-day shipping on in-stock items · Cambridge, MA Same-day shipping by 1 pm ET · Cambridge, MA
+- added: Soon: Data, Agents & Me, our new podcast about what's underneath AI agents
+- added: Meet the show
+- removed: Meet us at AWS re:Invent
+- removed: See our events
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-134929
-- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-160616
+- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more →
+- added: Click to read the latest blog post: Cutting Our Monorepo Deploy Time from 54 Minutes to 18
+- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-162103
+- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more →
+- removed: Click to read the latest blog post: Callhome: An Open-Source webhook.site Alternative for Coding Agents
+- removed: Latest: Callhome: An Open-Source webhook.site Alternative for Coding Agents Read more → Latest CVE alert: CVE-2026-134929
+
+## [Cognizant](https://careers.cognizant.com/india-en/) (minor change)
+
+- added: PE-CX-Multi Channel Helpdesk
+- added: Hyderabad, Telangana, India
+- removed: Technology Architect
+- removed: BANGALORE, Karnataka, India
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% SKYAI $0.0408 -47.79% SIREN $0.0144 -28.33% VVV $38.61 +19.04% H $0.0₂470 +17.90% AKE $0.0₃471 -14.67% PUMP $0.0₂344 +11.41% HASH $0.0₂576 -8.51% NEAR $2.24 +7.28% CPOOL $0.0248 +
-- removed: REF $0.2486 +353.53% SKYAI $0.062 -36.42% SIREN $0.0144 -28.33% BTW $0.4758 -20.20% AKE $0.0₃471 -14.67% H $0.0₂444 +13.63% VVV $36.42 +13.39% BEAT $0.0432 -7.35% CPOOL $0.0248 +7.05% ZRO $0.5572 -5.8
+- added: REF $0.2486 +353.53% SKYAI $0.0231 -58.32% SIREN $0.0144 -28.33% AKE $0.0₃471 -14.67% LIT $2.19 -13.48% RAIN $0.0₂148 -8.47% 币安人生 $0.5821 +7.60% ALGO $0.112 +7.07% CPOOL $0.0248 +7.05% ZRO $0.5195 -6.
+- removed: REF $0.2486 +353.53% SKYAI $0.0408 -47.79% SIREN $0.0144 -28.33% VVV $38.61 +19.04% H $0.0₂470 +17.90% AKE $0.0₃471 -14.67% PUMP $0.0₂344 +11.41% HASH $0.0₂576 -8.51% NEAR $2.24 +7.28% CPOOL $0.0248 +
 
-## [HealthSpark](https://joinhealthspark.com/careers) (minor change)
+## [Folo](https://folo.is/careers.html) (minor change)
 
-- added: Start, run, and grow your own physical therapy practice
-- added: Online booking Patients book online with their coverage already checked Insurance verification Know if a patient is covered before you schedule Patient portal Patients can manage visits, update their 
-- removed: The intelligent platform for independent physical therapists
-- removed: Online booking Patients book online with their coverage already checked Insurance verification Know if a patient is covered before you schedule Patient portal Patients can manage visits, update their 
+- added: 66.3K
+- added: 62.9K
+- removed: 66.4K
+- removed: 63K
 
-## [InfraCloud](https://www.improving.com/careers/) (minor change)
+## [groundcover](https://www.groundcover.com/careers) (minor change)
 
-- added: Twelve Months of AI Pair Programming on Real Production Code
-- added: After 12 months of AI pair programming on production code, one engineer shares what saved time, what cost it, and how planning first changed the results.
-- removed: Lessons Learned on the Journey from AI Prototype to Production
-- removed: An AI prototype that works isn't a production system. Three lessons on governed data, batch processing and why specialization doesn't always mean more agents.
+- removed: 12 Days of Observability. Tools, guides, and surprises for engineers. Unwrap yours
+
+## [herdr](https://herdr.dev/careers) (minor change)
+
+- added: Not just looks: 1972 mods add features too →
+- removed: Not just looks: 1812 mods add features too →
 
 ## [Jcode](https://jcode.sh/careers) (minor change)
 
-- added: 2026-12-27 · 2d ago
-- added: 2026-12-19 · 10d ago
-- removed: 2026-12-27 · 1d ago
-- removed: 2026-12-19 · 9d ago
+- added: 4,477
+- added: 7,189
+- removed: 4,486
+- removed: 7,198
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,167 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,146 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,189 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,167 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
 ## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: The world’s information
-- removed: Find any information
+- added: Find any information
+- removed: The world’s information
+
+## [Lucebox](https://www.lucebox.com/careers) (minor change)
+
+- added: The engine is Apache 2.0 and has 70+ contributors. Every benchmark goes on the blog with its setup.
+- removed: The engine is Apache 2.0 and has 90+ contributors. Every benchmark goes on the blog with its setup.
+
+## [Muse Group](https://www.mu.se/vacancies) (minor change)
+
+- removed: Engineering
+
+## [Nimble](https://www.hirenimble.com/careers) (minor change)
+
+- added: Privacy Terms Security Program
 
 ## [Odoo](https://www.odoo.com/jobs) (minor change)
 
-- added: All Countries 190
-- added: Indonesia 13
-- added: 190
-- removed: All Countries 191
-- removed: Indonesia 14
-- removed: 191
+- added: All Countries 189
+- added: Brazil 8
+- added: 189
+- removed: All Countries 190
+- removed: Brazil 9
+- removed: 190
 
-## [Ollie Order](https://ollieorder.com/) (minor change)
+## [Pathway](https://pathway.com/join) (minor change)
 
-- added: Most reviewed craft beverage management software and ERP as of December 29, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 28, 2026
+- added: Post-Transformer AI Explained: BDH, Mamba, RWKV, LFM 3, and Beyond
+- removed: Pathway zwiększa wydajność procesorów AI nawet o 37% bez wymiany sprzętu
 
-## [Plivo](https://www.plivo.com/jobs/) (minor change)
+## [Per Diem](https://tryperdiem.com/careers) (minor change)
 
-- added: ~/plivo 08:14:00
-- removed: ~/plivo 14:01:20
+- added: Sign in Sign up
+- added: Try our demo app
+- added: For
+- added: Square Shopify
+- removed: Ordering
+- removed: Mobile Apps
+- removed: Web Ordering
+- removed: Catering
+- removed: Delivery & Shipping
 
-## [Standout](https://standout.work/companies/standout) (minor change)
+## [Polars](https://pola.rs/careers/) (minor change)
 
-- added: 16 employees
-- added: Team Size 16
-- removed: 15 employees
-- removed: Team Size 15
+- added: downloads 1,050M+
+- removed: downloads 1,040M+
+
+## [Preseen](https://preseen.com/) (minor change)
+
+- added: 1st of 1,321
+- removed: 1st of 1,296
+
+## [Reboot Studio](https://reboot.studio/apply) (minor change)
+
+- added: From leaders to disruptors. There is love for them all.
+- removed: From leaders to disruptors.
+
+## [Saleor](https://saleor.io/) (minor change)
+
+- added: 1,400,798
+- added: 1,659,371
+- removed: 812,169
+- removed: 2,114,754
+
+## [Swadesi Way](https://swadesiway.com/explore) (minor change)
+
+- added: Organic Desi Amla
+- added: Organic Desi Amla quantity
+- added: Organic Ginger
+- added: Organic Ginger quantity
+- removed: Organic Fuyu Persimmons (4pcs/ kg)
+- removed: ₹ 500.00
+- removed: Organic Fuyu Persimmons (4pcs/ kg) quantity
+- removed: Organic Elaichi Banana (Semi Ripe) 11pcs/kg
+- removed: ₹ 240.00
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 34 subscribed today
-- removed: 32 subscribed today
+- added: 31 subscribed today
+- removed: 34 subscribed today
 
-## [VeloDB](https://www.velodb.io/join-us) (minor change)
+## [The Juggernaut](https://www.thejuggernaut.com/) (minor change)
 
-- added: The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location.
-- added: Salaries for candidates outside the U.S. will vary based on local compensation structures.
-- added: • Knowledge of common big data components and their principles, with a preference for experience in cloud-based big data services (such as DataWorks, Flink, and MaxCompute).
-- removed: The successful candidate’s starting salary will be determined based on permissible,non-discriminatory factors such as skills, experience, and geographic location.
-- removed: Salaries for candidates outside the U.S. will vary based on local compensation structures
-- removed: alaries for candidates outside the U.S. will vary based on local compensation structures.
-- removed: • Knowledge of common big data components and their principles, with a preference for experience in cloud-based big data services (such as Dataworks, Flink, and MaxCompute).
+- added: The Juggernaut’s Top 15 History Stories of 2026
+- added: The outrageous history of the Taj Mahal necklace, why Jinnah’s only daughter stayed in India, Tipu Sultan’s link to U.S. independence, and more.
+- removed: In his daughter’s big-screen debut, the superstar revisits the signature songs, roles, and scenes of his career. Is he trying to tell us something?
+- removed: Snigdha Sur
+- removed: What NYC’s Top South Asian Chefs Bring to Thanksgiving
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19863 Stars
-- removed: 19858 Stars
+- added: 19872 Stars
+- removed: 19863 Stars
 
 ## [Vivo](https://vivo.gupy.io/) (minor change)
 
-- added: 74 jobs found for 0 filters applied
-- removed: 76 jobs found for 0 filters applied
+- added: 83 jobs found for 0 filters applied
+- added: Job for Full-time employee: Analista Estratégia Comercial SR - Exclusiva para Pessoas Pretas e Pardas
+- removed: 74 jobs found for 0 filters applied
+- removed: Job for Full-time employee: Assistente Técnico
+- removed: Brasília - DF
+
+## [Watsi](https://watsi.org/universal-fund/join?donation_amount=25) (minor change)
+
+- added: Make a special year-end donation to a patient today 💙
+- added: Make a special year-end donation today 💙
+- removed: Spread joy & good health this holiday season with a Watsi gift card 🎁
+- removed: Spread joy & good health with a Watsi gift card 🎁
+
+## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
+
+- added: 207
+- removed: 217
+
+## [xPay](https://www.xpaycheckout.com/careers) (minor change)
+
+- added: Buyer Support
+
+## [Zeit.io](https://zeit.io/en/blog) (minor change)
+
+- added: E-invoicing 22 ZUGFeRD 18 XRechnung 13 Time tracking 20 Accounting 37 Controlling 6 Self-billing 6 Security 5
+- removed: E-invoicing 22 ZUGFeRD 18 XRechnung 13 Time tracking 19 Accounting 37 Controlling 5 Self-billing 6 Security 5
 
 ## Pages failing for 3+ checks
 
-- assemble.ai: failed (ssl)
+- assemble.ai: failed (connect)
 - depict.ai: no readable text (JavaScript page?)
 - gofmx.com: failed (HTTP 403)
 - tryhelium.com: no readable text (JavaScript page?)
@@ -378,8 +409,8 @@ Checked 2026-12-29 08:54 UTC: 1757 pages, 31 changed, 13 look like new postings.
 - shardeum.org: failed (robots)
 - revoy.com: no readable text (JavaScript page?)
 - aiosmedical.notion.site: no readable text (JavaScript page?)
-- gojob.com: failed (redirects)
-- indeelabs.com: failed (ssl)
+- gojob.com: no readable text (JavaScript page?)
+- indeelabs.com: failed (connect)
 - jetadmin.io: no readable text (JavaScript page?)
 - tagmango.com: no readable text (JavaScript page?)
 - zootools.co: no readable text (JavaScript page?)
@@ -654,7 +685,7 @@ Checked 2026-12-29 08:54 UTC: 1757 pages, 31 changed, 13 look like new postings.
 - sero.so: no readable text (JavaScript page?)
 - sharpe.sh: no readable text (JavaScript page?)
 - siphoxhealth.com: no readable text (JavaScript page?)
-- sonatoria.com: no readable text (JavaScript page?)
+- sonatoria.com: failed (dns)
 - spennyapp.com: no readable text (JavaScript page?)
 - stafbook.com: no readable text (JavaScript page?)
 - stakpak.dev: no readable text (JavaScript page?)
@@ -707,8 +738,6 @@ Checked 2026-12-29 08:54 UTC: 1757 pages, 31 changed, 13 look like new postings.
 - villagelabs.app: no readable text (JavaScript page?)
 - vmware.com: no readable text (JavaScript page?)
 - opensaas.sh: no readable text (JavaScript page?)
-- watsi.org: no readable text (JavaScript page?)
-- waza.co: failed (dns)
 - wealor.ai: failed (HTTP 404)
 - screenshottocode.com: no readable text (JavaScript page?)
 - windwalk.com: no readable text (JavaScript page?)
@@ -723,6 +752,7 @@ Checked 2026-12-29 08:54 UTC: 1757 pages, 31 changed, 13 look like new postings.
 - zolvo.com: no readable text (JavaScript page?)
 - edgetrace.ai: failed (HTTP 404)
 - jinba.io: failed (HTTP 404)
+- userank.com: failed (HTTP 403)
 - toasttab.com: no readable text (JavaScript page?)
 - doublerobotics.com: failed (robots)
 - touchandpay.me: failed (HTTP 404)
