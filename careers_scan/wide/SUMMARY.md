@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-28.
+Updated 2026-12-29.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 24990
-- 2: 143473
-- 3: 407405
-- 4: 119888
-- 5: 38958
+- 1: 24927
+- 2: 143492
+- 3: 407437
+- 4: 119895
+- 5: 38963
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
-- ats: 54142
+- ats: 54143
 - blocked: 3829
-- careers_page_unclear: 378744
-- doc: 1571
-- email: 68907
-- external_board: 9576
-- form: 97985
+- careers_page_unclear: 378769
+- doc: 1570
+- email: 68886
+- external_board: 9577
+- form: 97963
 - js_only: 621
-- no_careers_page: 56170
-- no_openings: 28661
-- robots_disallowed: 9784
-- unreachable: 24724
+- no_careers_page: 56175
+- no_openings: 28668
+- robots_disallowed: 9788
+- unreachable: 24725
 
 ## By us
 
 - unknown: 128998
-- non_us: 49481
-- unknown: 381853
-- us: 303380
+- non_us: 49489
+- unknown: 381844
+- us: 303381
 
 ## By via
 
 - unknown: 128998
-- archive: 58751
-- live: 675963
+- archive: 58711
+- live: 676003
 
 ## Tier 1 sites
 
@@ -96,7 +96,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Opportunities (armaautomotive.com)
 - & Opportunities (classicrefrigeration.com)
 - & Opportunities (nirmalacp.org)
-- & Opportunities in Germany (holzerscientific.com)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Septic Service in Kansas City (honey-wagonkc.com)
@@ -240,9 +239,10 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3IS, Inc. (3iscorp.com)
 - 3llideas.com (3llideas.com)
 - 3N&M INNOVATION (3nminnovation.com)
-- 3P Services: Join Our Global Team (3p-services.com)
 - 3P Technology (3ptechnology.com)
 - 3PL Systems (3plsystems.com)
 - 3rd Element Consulting (3rdelementconsulting.com)
 - 3SCube Engineering Consultants (3scube.com)
 - 3sixty (3sixtyaroma.net)
+- 3T Worldwide-260826 (3tworldwide.com)
+- 3X ENGINEERING (3xeng.com)
