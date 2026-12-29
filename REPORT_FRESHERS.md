@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**124 jobs**, newest first. Updated Tue Dec 29, 10:02 AM CST from 17,069 company job boards.
+**122 jobs**, newest first. Updated Tue Dec 29, 10:25 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 165 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 763 matching jobs that job sites and feeds listed this week, 246 (32%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (11)](#tuesday-dec-29-11) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (29)](#tuesday-dec-22-29)
+Jump to: [Tue 29 (11)](#tuesday-dec-29-11) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (27)](#tuesday-dec-22-27)
 
 ## Tuesday, Dec 29 (11)
 
@@ -140,7 +138,7 @@ Jump to: [Tue 29 (11)](#tuesday-dec-29-11) · [Mon 28 (26)](#monday-dec-28-26) �
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6805) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12130) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 22 (29)
+## Tuesday, Dec 22 (27)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -171,10 +169,8 @@ Jump to: [Tue 29 (11)](#tuesday-dec-29-11) · [Mon 28 (26)](#monday-dec-28-26) �
 | date only | [Software Development Engineer, AWS Data Services, Early Career - 2027…](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) | Amazon.com Services LLC | Seattle, Washington, USA | 75 | entry-level title |
 | date only | [Software Engineer, Full Stack - New College Grad 2027](https://nvidia.eightfold.ai/careers/job/893399525317) | Nvidia | Santa Clara, CA, US (onsite) | 80 | entry-level title |
 | date only | [Junior C#/.NET Developer (Dynamics 365)](https://careers.capgemini.com/job/Atlanta%2C-GA-Junior-C_NET-Developer-%28Dynamics-365%29-GA-30301/1468842233/) | Capgemini | Atlanta, GA, United States | 73 | entry-level title; 1+ yrs exp; no future H-1B sponsorship |
-| 10:23 AM | [Data Entry Specialist](https://jobs.ashbyhq.com/Revecore/386a2ddb-89fb-4db4-b88b-911ccc11592b) | Revecore | Franklin, TN (On-site) (onsite) | 90 | entry-level title; 1+ yrs exp |
-| 10:10 AM | [Junior Software Developer](https://ecyq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8319) | DNV | Corvallis, OR, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (618)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (609)
 
 <details><summary>Show</summary>
 
