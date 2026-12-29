@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**76 jobs**, newest first. Updated Mon Dec 28, 6:37 PM CST from 17,069 company job boards and other sources.
+**75 jobs**, newest first. Updated Mon Dec 28, 7:00 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,063 matching jobs that job sites and feeds listed this week, 752 (36%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (3)](#monday-dec-21-3)
+Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (2)](#monday-dec-21-2)
 
 ## Monday, Dec 28 (13)
 
@@ -113,13 +111,12 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 50 | 3+ yrs exp |
 
-## Monday, Dec 21 (3)
+## Monday, Dec 21 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:58 PM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/355080) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 55 | 4+ yrs exp; senior title; repost |
 | 7:05 PM | [Cloud Network Engineer II (Anchorage, Alaska)](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003818) | GCI | Anchorage, AK, United States | 55 | 4+ yrs exp |
-| 6:40 PM | [Software Engineer, Client Infrastructure](https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8) | Braintrust | Remote; New York City; Seattle; Remote (hybrid) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (172)
 
