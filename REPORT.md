@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Tue Dec 29, 2:29 PM CST from 17,114 company job boards and other sources.
+**69 jobs**, newest first. Updated Tue Dec 29, 2:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (13)](#tuesday-dec-29-13) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
+Coverage check: of 2,286 matching jobs that job sites and feeds listed this week, 863 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (13)
+Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
+
+## Tuesday, Dec 29 (14)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:15 PM | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8) | Ncontracts | Remote (remote) | 72 | 2+ yrs exp |
 | 1:46 PM | [Site Design Engineer - Water Infrastructure](https://jobs.smartrecruiters.com/Ramboll3/744000169278169-site-design-engineer-water-infrastructure) | Ramboll | Arlington, Virginia, , United States | 65 |  |
 | 1:33 PM | [Network Platform Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) | Telnyx54 | United States (remote) | 62 |  |
 | 1:29 PM | [Senior Cloud Support Engineer I](https://jobs.smartrecruiters.com/MicroStrategy1/744000169276759-senior-cloud-support-engineer-i) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 70 | entry-level title; 3+ yrs exp; senior title; repost |
