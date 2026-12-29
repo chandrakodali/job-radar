@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Tue Dec 29, 2:32 AM CST from 17,114 company job boards and other sources.
+**73 jobs**, newest first. Updated Tue Dec 29, 2:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,147 matching jobs that job sites and feeds listed this week, 794 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (23)](#tuesday-dec-22-23)
 
@@ -111,7 +113,7 @@ Jump to: [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 7:13 AM | [Platform Security Engineer](https://jobs.lever.co/jobgether/18ffc670-90e7-4f8a-b7f1-c081dbf22e5a) | Jobgether | US (remote) | 57 | 4+ yrs exp |
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (168)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (170)
 
 <details><summary>Show</summary>
 
@@ -119,6 +121,8 @@ Jump to: [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [
 |---|---|---|---|---:|---|
 | 3:03 AM | [Senior Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759381) | Systech Federal | Chantilly, VA, United States | 45 | rules: 5+ yrs exp; senior title; needs: active TS |
 | 2:57 AM | [Senior FinOps Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759379) | Systech Federal | Chantilly, VA, United States | 30 | rules: 5+ yrs exp; senior title; needs: active TS/SCI |
+| 2:25 AM | [Azure API Senior Developer](https://jobs.lever.co/jobgether/0137752d-4f9c-4345-bdb7-dfaaed1d367b) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; senior title; needs: security clearance |
+| 2:19 AM | [Senior Network Engineer](https://jobs.lever.co/jobgether/03a0485f-9d50-4177-a3d2-bed0e8d14630) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:01 PM | [Production Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759141) | FORTEM TECHNOLOGIES INC | Lindon, UT, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 6:49 PM | [IT Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758038) | Bizzell | Tulsa, OK, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:55 PM | [Reliability Engineer](https://hdpn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6575) | Mauser Packaging Solutions | Newnan, GA, United States (onsite) | 35 | rules: 10+ yrs exp; asks for 10+ years of experience |
