@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Tue Dec 29, 7:37 AM CST from 17,069 company job boards and other sources.
+**73 jobs**, newest first. Updated Tue Dec 29, 7:59 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,212 matching jobs that job sites and feeds listed this week, 827 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (21)](#tuesday-dec-22-21)
 
@@ -118,7 +116,7 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
 | 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 55 | location unclear; no future H-1B sponsorship; priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (168)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (167)
 
 <details><summary>Show</summary>
 
@@ -285,7 +283,6 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 10:02 AM | [Senior Azure Network Engineer – Palo Alto SME](https://jobs.lever.co/jobgether/903fde9d-dd95-402b-9d96-f69e4f457084) | Jobgether | Chicago +2 more (remote) | 42 | rules: 15+ yrs exp; senior title; needs: Secret clearance |
 | 10:02 AM | [System Administrator II (Portland, OR)](https://job-boards.greenhouse.io/its/jobs/8241630003) | Its | Portland, Oregon (onsite) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:37 AM (seen) | [Systems Administrator II SCA](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16883899-Systems-Administrator-II-SCA/) | Athenatechgrp |  | 25 | rules: location unclear; needs: security clearance |
-| 7:26 AM | [Senior Software Engineer, AI Platform and Infrastructure](https://jobs.lever.co/jobgether/ef2433d9-b61c-48c0-a326-0fdd0ff9c6fc) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 4:40 PM | [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382) | Mind Computing | US Only (remote) | 30 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 4:20 PM | [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381) | Mind Computing | US Only (remote) | 30 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
