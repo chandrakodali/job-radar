@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**13 jobs**, newest first. Updated Tue Dec 29, 10:03 AM CST from 17,069 company job boards and other sources.
+**13 jobs**, newest first. Updated Tue Dec 29, 10:26 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 648 matching jobs that job sites and feeds listed this week, 291 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (6)](#tuesday-dec-22-6)
 
@@ -48,7 +46,7 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | entry-level title; senior title, years not stated; network work in th… |
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 53 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (34)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (33)
 
 <details><summary>Show</summary>
 
@@ -85,7 +83,6 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 2:36 PM | [IBM Z System Engineer - Network](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23901) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; network work in the text; asks for 8+ years of exp… |
 | 2:23 PM | [Network Administrator (Network Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752072) | Bb5Fb5F2 6241 4F11 99Fe 95346… | USA | 45 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 11:03 AM | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | Remote - United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| 10:23 AM | [Network Security Engineer](https://jobs.lever.co/jobgether/f26fe4a0-d8d3-4ded-8be3-8ab98f5cec53) | Jobgether | Chicago +2 more (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 28 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Hiring - Senior Cross Functional Systems Engineer - Dallas/Jersey/Tam…](https://apply.workable.com/stradit/j/452EBE5167/) | Stradit | Dallas, Texas, United States +2 more | 15 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 
