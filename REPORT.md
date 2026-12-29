@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Tue Dec 29, 5:07 AM CST from 17,069 company job boards and other sources.
+**73 jobs**, newest first. Updated Tue Dec 29, 5:29 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,184 matching jobs that job sites and feeds listed this week, 812 (37%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (23)](#tuesday-dec-22-23)
+Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (22)](#tuesday-dec-22-22)
 
 ## Tuesday, Dec 29 (1)
 
@@ -91,7 +89,7 @@ Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 | 1:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/crengland/CANDIDATEPORTAL/jobs/5081) | Crengland | Bountiful, UT, US; Salt Lake City, UT, … | 60 | 3+ yrs exp |
 
-## Tuesday, Dec 22 (23)
+## Tuesday, Dec 22 (22)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -117,7 +115,6 @@ Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
 | 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 55 | location unclear; no future H-1B sponsorship; priority company |
 | 7:13 AM | [Platform Security Engineer](https://jobs.lever.co/jobgether/18ffc670-90e7-4f8a-b7f1-c081dbf22e5a) | Jobgether | US (remote) | 57 | 4+ yrs exp |
-| 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (169)
 
