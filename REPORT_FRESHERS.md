@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**119 jobs**, newest first. Updated Tue Dec 29, 4:31 PM CST from 17,069 company job boards.
+**118 jobs**, newest first. Updated Tue Dec 29, 4:54 PM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 98 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 789 matching jobs that job sites and feeds listed this week, 252 (31%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (4)](#tuesday-dec-22-4)
+Jump to: [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (3)](#tuesday-dec-22-3)
 
 ## Tuesday, Dec 29 (30)
 
@@ -160,14 +158,13 @@ Jump to: [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (26)](#monday-dec-28-26) �
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6805) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12130) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 22 (4)
+## Tuesday, Dec 22 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Technical Customer Care Specialist I](https://jobs.dayforcehcm.com/en-US/vitu/CANDIDATEPORTAL/jobs/5157) | Vitu | US | 75 | entry-level title |
 | 8:50 PM | [QA Receiving Inspector I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8fc55aea-97a2-4103-914f-6a4acdee552c&ccId=19000101_000001&jobId=9207763870968_107&lang=en_US) | 8Fc55Aea 97A2 4103 914F 6A4Ac… | Fairfield, CA | 85 | entry-level title; 1+ yrs exp |
 | 5:28 PM | [Seasonal Fulfillment and Receiving Support Associate, South Beach](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832795) | Macy's | Miami Beach, FL, United States | 75 | entry-level title; repost |
-| 4:38 PM | [Data Partnerships Associate](https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d) | Mercor | San Francisco (onsite) | 90 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (596)
 
