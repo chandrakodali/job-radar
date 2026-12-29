@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**73 jobs**, newest first. Updated Tue Dec 29, 8:29 AM CST from 17,114 company job boards and other sources.
+**73 jobs**, newest first. Updated Tue Dec 29, 8:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,217 matching jobs that job sites and feeds listed this week, 830 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (21)](#tuesday-dec-22-21)
 
@@ -116,12 +118,13 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
 | 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 55 | location unclear; no future H-1B sponsorship; priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (168)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (169)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:25 AM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/bf6acc5a-dbb7-4596-bf85-2055e5f20d69) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 6+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 7:56 AM | [Senior Backend Platform Engineer](https://job-boards.greenhouse.io/air/jobs/4571156009) | Air | Pittsburgh, Pennsylvania, United States | 45 | rules: 5+ yrs exp; senior title; needs: security clearance |
 | 7:53 AM | [System Administrator II (Portland, OR)](https://job-boards.greenhouse.io/its/jobs/8241440003) | Its | Portland, Oregon (onsite) | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:03 AM | [Senior Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759381) | Systech Federal | Chantilly, VA, United States | 45 | rules: 5+ yrs exp; senior title; needs: active TS |
