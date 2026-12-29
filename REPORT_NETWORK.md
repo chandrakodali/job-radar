@@ -1,17 +1,27 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Tue Dec 29, 1:26 PM CST from 17,114 company job boards and other sources.
+**14 jobs**, newest first. Updated Tue Dec 29, 2:03 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (4)](#tuesday-dec-22-4)
+Coverage check: of 660 matching jobs that job sites and feeds listed this week, 295 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 28 (3)
+Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (4)](#tuesday-dec-22-4)
+
+## Tuesday, Dec 29 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:33 PM | [Network Platform Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) | Telnyx54 | United States (remote) | 47 | network work in the text |
+| date only | [IT Network Engineer](https://hayselectricalservices.applytojob.com/apply/I3kgiP9LTX/IT-Network-Engineer) | Hays Electrical Services | Houston, TX | 60 | 3+ yrs exp |
+
+## Monday, Dec 28 (4)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 11:00 PM | [VoIP Network Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17702) | Kgs | CO, US (remote) | 62 |  |
 | 6:41 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758002) | Magna5 MS LLC | Gilbert, AZ, United States | 40 | 3+ yrs exp; network work in the text |
 | 2:10 PM | [Sr Firewall/Network Engineer](https://ejvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/32495) | Ejvp Fa Us2 Oraclecloud Com | Tulsa, OK, United States (onsite) | 55 | senior title, years not stated |
 | 12:57 PM | [Network/Telecom Admin Data Sr](https://softtek.eightfold.ai/careers/job/893398914859) | Softtek | Aguascalientes, Ags., MX; US (onsite) | 50 | 4+ yrs exp; senior title; network work in the text |
@@ -44,13 +54,17 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 3:03 PM (seen) | [Network Analyst](https://emergitel.catsone.com/careers/7701-General/jobs/16884305-Network-Analyst-RQ00564/) | Emergitel |  | 45 | location unclear |
 | 2:21 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355180) | Oracle | Nashville, TN, United States | 50 | senior title, years not stated; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (34)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (38)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:27 PM | [Network Configuration / Performance Analyst -](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a514fa2f-d9f3-4d40-99fb-28d956698e2f&ccId=19000101_000001&jobId=9201343764498_9&lang=en_US) | A514Fa2F D9F3 4D40 99Fb 28D95… | Huntsville, AL | 45 | rules: 3+ yrs exp; network work in the text; needs: Top Secret Cleara… |
+| 1:54 PM | [Senior Cloud Infrastructure Engineer (Azure & AWS)](https://job-boards.greenhouse.io/pointc/jobs/5513138008) | Point C | United States - Remote (remote) | 27 | rules: 8+ yrs exp; senior title; network work in the text; asks for 8… |
+| 1:42 PM | [Senior Network Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244958003) | Telnyx54 | United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| 1:08 PM | [Senior Security, Compliance & IT Engineer](https://jobs.ashbyhq.com/ekarobotics/1d7a8035-4f42-4619-801d-23b4483458ba) | Ekarobotics | Boston Area (onsite) | 35 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
+| 12:23 PM | [Senior Dataplane Engineer, VPP / DPU (Security Network)](https://job-boards.greenhouse.io/telnyx54/jobs/8244934003) | Telnyx54 | United States; London, UK; Dublin, Irel… (remote) | 27 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | date only | [FOCUSEDFOX - Target Digital Network Analyst (TDNA)](https://ctcgroup.applytojob.com/apply/bETift5wEe/FOCUSEDFOX-Target-Digital-Network-Analyst-TDNA) | CTC Group | Aurora, CO | 75 | rules: 2+ yrs exp; needs: Active TS/SCI |
 | date only | [Network Security Engineer](https://jobs.jobvite.com/nychdc/job/oxzgBfwH) | New York City Housing Develop… | New York, New York, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:55 AM | [Network Administrator](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739112006) | STR | Woburn, MA | 75 | rules: 2+ yrs exp; needs: security clearance |
