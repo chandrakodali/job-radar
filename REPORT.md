@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Tue Dec 29, 4:29 PM CST from 17,114 company job boards and other sources.
+**67 jobs**, newest first. Updated Tue Dec 29, 4:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,309 matching jobs that job sites and feeds listed this week, 873 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (2)](#tuesday-dec-22-2)
 
@@ -110,13 +112,17 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 | 5:50 PM | [IT Infrastructure Engineer](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5518804008) | Denverbroncosteamllc | Englewood, CO | 60 | 3+ yrs exp |
 | 4:42 PM | [Contracts Specialist, Infrastructure Procurement](https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826) | Cloudflare | Hybrid (hybrid) | 85 | 2+ yrs exp; no future H-1B sponsorship; priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (154)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (156)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:59 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=59fca267-6469-44e2-baa7-9b240075615b&ccId=19000101_000001&jobId=9200931451118_53&lang=en_US) | 59Fca267 6469 44E2 Baa7 9B240… | Osseo, WI | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 4:37 PM (seen) | [Cloud Engineer IIIAzure Infrastructure VMs Storage](https://nssfed.catsone.com/careers/1396-General/jobs/16885728-Cloud-Engineer-IIIAzure-Infrastructure-VMs--Storage/) | Nssfed |  | 50 | rules: needs: must be U.S. Citizen |
+| 4:35 PM | [Data Engineer - Data Infrastructure](https://job-boards.greenhouse.io/obsidiansecurity/jobs/5521532008) | Obsidiansecurity | Palo Alto, California, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 4:26 PM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/85016540-bb4c-4d6f-8040-766a509ec6d5) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| 4:18 PM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/738a74e1-9eff-485b-9a4b-4e614d23b5a9) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 5+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 4:07 PM (seen) | [Cloud Engineer III](https://nssfed.catsone.com/careers/1396-General/jobs/16885720-Cloud-Engineer-III/) | Nssfed |  | 40 | rules: senior title, years not stated; needs: must be U.S. Citizen |
 | 3:51 PM | [Oracle Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521514008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 | 3:50 PM | [GCP Cloud/DevOps Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521513008) | Lightfeatheriollc | Washington, DC | 60 | rules: 4+ yrs exp; needs: security clearance |
@@ -166,7 +172,6 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 | date only | [DevOps Engineer - Mid-Level](https://apply.workable.com/j-mack/j/8539AB862E/) | J Mack | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Reliability Engineer, Product Support Organization, Amazon Prime Air,…](https://www.amazon.jobs/en/jobs/10638168/reliability-engineer-product-support-organization-amazon-prime-air-prime-air) | Amazon.com Services LLC | Seattle, Washington, USA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior System Speed and Reliability Methodology Engineer](https://nvidia.eightfold.ai/careers/job/893399618126) | Nvidia | Santa Clara, CA, US (onsite) | 45 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 8:41 AM | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | Astra | Remote - US Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:06 AM | [Sr. Linux Administrator](https://jobs.lever.co/jobgether/33bec92d-61bb-49ba-af89-cc9595ce8e25) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 27 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 1:52 AM | [People Systems Administrator](https://jobs.lever.co/jobgether/e3c27d0d-eed6-46d9-8579-5968b36304dd) | Jobgether | US (remote) | 57 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
@@ -175,7 +180,6 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 | 11:00 PM | [Network Systems Engineer](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/47219) | VITAS Healthcare | Jacksonville, FL, United States; St Aug… | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Sr DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17676) | Kgs | Chantilly, VA, US; Washington, DC, US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: Public Trust Clearance |
 | 11:00 PM | [Senior DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17672) | Kgs | Chantilly, VA, US; Washington, DC, US (remote) | 42 | rules: 5+ yrs exp; senior title; needs: Public Trust Clearance |
-| 7:18 PM | [Senior Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/c68e0393-c83f-480e-bdbb-4a651a5ce5b5) | True Talent Solutions Partners | Palo Alto (onsite) | 45 | rules: 5+ yrs exp; senior title; staffing/consulting firm: verify it'… |
 | 6:00 PM | [Sr. DevOps Engineer](https://ekpl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2533) | Ekpl Fa Us6 Oraclecloud Com | Burlington, MA, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:47 AM | [Infrastructure & Cloud Engineer](https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
 | 11:05 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/0e43c634-1dd5-48d2-8172-0847dce5f008) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
