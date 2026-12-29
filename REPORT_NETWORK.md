@@ -1,12 +1,14 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Tue Dec 29, 8:27 AM CST from 17,114 company job boards and other sources.
+**13 jobs**, newest first. Updated Tue Dec 29, 9:03 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (7)](#tuesday-dec-22-7)
+Coverage check: of 648 matching jobs that job sites and feeds listed this week, 291 (44%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (6)](#tuesday-dec-22-6)
 
 ## Monday, Dec 28 (3)
 
@@ -35,7 +37,7 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 |---|---|---|---|---:|---|
 | 11:17 AM | [IT Systems Administrator](https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c) | OpenArt AI | San Carlos, California, USA (hybrid) | 50 | 3+ yrs exp; network work in the text |
 
-## Tuesday, Dec 22 (7)
+## Tuesday, Dec 22 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -45,7 +47,6 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 2:21 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355180) | Oracle | Nashville, TN, United States | 50 | senior title, years not stated; repost |
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | entry-level title; senior title, years not stated; network work in th… |
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 53 | 3+ yrs exp |
-| 8:58 AM | [Network Engineer](https://boards.greenhouse.io/cloudflare/jobs/8502280?gh_jid=8502280) | Cloudflare | Hybrid (hybrid) | 70 | location unclear; no future H-1B sponsorship; priority company |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (32)
 
