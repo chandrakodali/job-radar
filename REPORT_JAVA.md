@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**15 jobs**, newest first. Updated Tue Dec 29, 1:53 PM CST from 17,114 company job boards and other sources.
+**15 jobs**, newest first. Updated Tue Dec 29, 2:32 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-34 repeat listings (same company and title in another place or on another source) are merged into one row.
+22 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,155 matching jobs that job sites and feeds listed this week, 659 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (4)](#tuesday-dec-29-4) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
 
@@ -43,7 +45,7 @@ Jump to: [Tue 29 (4)](#tuesday-dec-29-4) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | 9:58 AM | [Senior Software Engineer - Java (ENS/Portal) (All Genders)](https://f24.jobs.personio.de/job/2949708) | F24 Jobs Personio De | Zagreb / HR | 50 | senior title, years not stated; location unclear |
 | 9:07 AM | [Full Stack Developer](https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece) | Jobgether | US (remote) | 47 | requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (30)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (29)
 
 <details><summary>Show</summary>
 
@@ -77,7 +79,6 @@ Jump to: [Tue 29 (4)](#tuesday-dec-29-4) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | 8:34 AM | [Software Engineer – Angular III](https://hudsonmanpower.recruitee.com/o/software-engineer-angular-iii) | Hudsonmanpower | Cincinnati, Ohio, United States; Frisco… | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 4:38 PM | [Senior Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693824) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 8+ yrs exp; senior title; requires Java; needs: U.S. Citizensh… |
 | 4:34 PM | [Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693818) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 9+ yrs exp; requires Java; needs: U.S. Citizenship is required |
-| 2:01 PM (seen) | [Enterprise Software Engineer Java REGEX Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16884285-Enterprise--Software-Engineer--Java-REGEX-Python/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
