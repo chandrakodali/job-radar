@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2141 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2143 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -10,15 +10,15 @@ Make sure each of these is written on the resume in the words employers use: rec
 |---|---:|---:|
 | Embedded software | 1135 jobs (53%) | 822 (38%) |
 | C++ | 974 jobs (45%) | 660 (31%) |
-| Python | 846 jobs (40%) | 526 (25%) |
+| Python | 846 jobs (39%) | 526 (25%) |
 | Controls/algorithms | 710 jobs (33%) | 339 (16%) |
 | C | 705 jobs (33%) | 470 (22%) |
 | CAN/CAN FD | 602 jobs (28%) | 321 (15%) |
-| Functional safety | 536 jobs (25%) | 232 (11%) |
+| Functional safety | 537 jobs (25%) | 233 (11%) |
 | Requirements engineering | 484 jobs (23%) | 155 (7%) |
 | MATLAB | 478 jobs (22%) | 267 (12%) |
 | Simulink | 393 jobs (18%) | 210 (10%) |
-| Requirements-based testing | 377 jobs (18%) | 55 (3%) |
+| Requirements-based testing | 378 jobs (18%) | 55 (3%) |
 | Git | 352 jobs (16%) | 200 (9%) |
 | Automotive software | 350 jobs (16%) | 130 (6%) |
 | Agile/Scrum/Jira | 335 jobs (16%) | 153 (7%) |
@@ -28,7 +28,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | ADAS | 283 jobs (13%) | 129 (6%) |
 | ISO 26262 | 282 jobs (13%) | 137 (6%) |
 | ECU software | 281 jobs (13%) | 90 (4%) |
-| SIL testing | 239 jobs (11%) | 65 (3%) |
+| SIL testing | 240 jobs (11%) | 65 (3%) |
 | Model-based design | 165 jobs (8%) | 81 (4%) |
 | Vehicle dynamics/chassis | 158 jobs (7%) | 67 (3%) |
 | Simulation and modeling | 157 jobs (7%) | 34 (2%) |
@@ -46,9 +46,9 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | RTOS | 396 jobs (18%) | 248 (12%) |
 | Test automation scripting | 365 jobs (17%) | 145 (7%) |
 | Microcontrollers | 338 jobs (16%) | 181 (8%) |
-| Device drivers/BSP | 332 jobs (16%) | 201 (9%) |
-| Vehicle/bench testing | 328 jobs (15%) | 94 (4%) |
-| Multicore/concurrency | 251 jobs (12%) | 131 (6%) |
+| Device drivers/BSP | 332 jobs (15%) | 201 (9%) |
+| Vehicle/bench testing | 329 jobs (15%) | 94 (4%) |
+| Multicore/concurrency | 252 jobs (12%) | 131 (6%) |
 | Perception/computer vision | 247 jobs (12%) | 99 (5%) |
 | Vector CANoe/CANalyzer | 242 jobs (11%) | 128 (6%) |
 | Embedded Linux/kernel | 240 jobs (11%) | 150 (7%) |
