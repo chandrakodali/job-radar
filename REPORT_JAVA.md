@@ -1,21 +1,19 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**15 jobs**, newest first. Updated Tue Dec 29, 11:30 AM CST from 17,069 company job boards and other sources.
+**14 jobs**, newest first. Updated Tue Dec 29, 11:53 AM CST from 17,114 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-42 repeat listings (same company and title in another place or on another source) are merged into one row.
+39 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,119 matching jobs that job sites and feeds listed this week, 645 (30%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (1)](#tuesday-dec-22-1)
+Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
 
 ## Tuesday, Dec 29 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer](https://dth.avature.net/en_US/careers/JobDetail/Software-Development-Engineer/27852) | Delta Global Technology Hub |  | 45 | location unclear; requires Java |
-| 9:40 AM | [Software Engineer III (Full Stack)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800611) | JP Morgan Chase | Jersey City, NJ, United States +1 more | 45 | 3+ yrs exp; senior title; requires Java |
+| 9:40 AM | [Software Engineer III (Full Stack)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800611) | JP Morgan Chase | Jersey City, NJ, United States | 45 | 3+ yrs exp; senior title; requires Java |
 | 5:10 AM | [Java Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017643736-java-developer) | Cityofnewyork | New York City, NY, United States | 65 |  |
 
 ## Friday, Dec 25 (1)
@@ -43,12 +41,6 @@ Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | date only | [Full Stack Developer](https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/) | neurohire.ai | United States (remote) | 57 | 0-2 yrs exp; requires Java |
 | 9:58 AM | [Senior Software Engineer - Java (ENS/Portal) (All Genders)](https://f24.jobs.personio.de/job/2949708) | F24 Jobs Personio De | Zagreb / HR | 50 | senior title, years not stated; location unclear |
 | 9:07 AM | [Full Stack Developer](https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece) | Jobgether | US (remote) | 47 | requires Java |
-
-## Tuesday, Dec 22 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:48 AM | [Senior Java Consultant](https://jobs.lever.co/jobgether/d11c9caf-3cfd-4f5b-a487-4ec14a7d92cb) | Jobgether | Atlanta +2 more (remote) | 52 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (30)
 
