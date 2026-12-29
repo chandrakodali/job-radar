@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**119 jobs**, newest first. Updated Tue Dec 29, 7:31 AM CST from 17,114 company job boards.
+**119 jobs**, newest first. Updated Tue Dec 29, 8:01 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 155 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 750 matching jobs that job sites and feeds listed this week, 243 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (32)](#tuesday-dec-22-32)
 
@@ -167,7 +169,7 @@ Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · 
 | 9:56 AM | [Transportation Planner I/GIS Specialist](https://jobs.smartrecruiters.com/AECOM2/744000168565890-transportation-planner-i-gis-specialist) | AECOM | Franklin, TN, United States (hybrid) | 80 | entry level (from the text) |
 | 9:05 AM | [Test Administrator (Wethersfield, CT)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26943) | Pearson | Wethersfield, CT, United States +2 more (onsite) | 80 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (629)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (616)
 
 <details><summary>Show</summary>
 
@@ -180,6 +182,7 @@ Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · 
 | date only | [Data Center Operations Engineer – Global & Domestic Travel](https://zenlayer.bamboohr.com/careers/447) | Zenlayer | Los Angeles, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [IT Onsite Technician (Boston, IT Support, English)](https://apply.workable.com/d-ploy/j/4F8FCE05CC/) | D Ploy | Boston, Massachusetts, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [24592 - SAP tester](https://careers.quality-ai.com/job/Petach-_-Tikva-24592-SAP-tester/62722844/) | Qualitest |  | 70 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 7:31 AM | [Software Engineer, GTM AI Systems](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101) | Eonio | NYC or remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:17 AM | [System Vulnerability Analyst 1](https://jobs.gem.com/the-swift-group/am9icG9zdDpI7V9zQMrRTh2YJPGhcqQY) | The Swift Group | Annapolis Junction, MD (onsite) | 60 | rules: entry-level title; 13+ yrs exp; needs: security clearance |
 | 4:42 AM | [Analyst - AI QA](https://hardrockdigital.recruitee.com/o/analyst-ai-qa) | Hard Rock Digital | Hollywood, Florida, United States; Las … (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:00 AM | [Quality Assurance Coordinator - Manning - Quality](https://jobs.dayforcehcm.com/en-US/elrio/CANDIDATEPORTAL/jobs/30737) | Elrio | Tucson, AZ, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -572,6 +575,5 @@ Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · 
 | 4:00 AM | [Systems Engineer](https://jobs.lever.co/jobgether/ea55252a-bb43-4722-8a22-b5224503197a) | Jobgether | Ohio (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:21 AM | [DevOps and Security Engineer](https://job-boards.greenhouse.io/instead/jobs/8242293003) | Instead | San Francisco | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 1:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/crengland/CANDIDATEPORTAL/jobs/5081) | Crengland | Bountiful, UT, US; Salt Lake City, UT, … | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 12:00 AM | [Systems Engineering (Aircraft Avionics Engineer)](https://jobs.dayforcehcm.com/en-US/brs/bbncalljobsrollup/jobs/35030) | Brs | Salt Lake City, UT, US; Hill Air Force … | 45 | rules: 5+ yrs exp; needs: Secret clearance |
 
 </details>
