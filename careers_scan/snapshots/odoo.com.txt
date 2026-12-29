@@ -1,7 +1,7 @@
 Want to have an impact while having fun ?
 Your next adventure starts below!
 Countries
-All Countries 191
+All Countries 190
 India 15
 Kenya 13
 United Arab Emirates 11
@@ -13,10 +13,10 @@ Hong Kong 12
 Philippines 8
 Germany 9
 France 5
-Brazil 9
 United States 18
+Brazil 9
 Luxembourg 3
-Indonesia 14
+Indonesia 13
 Mexico 8
 Offices
 All Offices 18
@@ -29,15 +29,15 @@ Direct Sales 4
 Finance 1
 Direct Customer Success 3
 Partnership Recruitment 3
-Business Support 2
 Indirect Sales 1
+Business Support 2
 Marketing 1
 Business Services 1
 Human Resources 1
 Job position
 Filters
 All Countries
-191
+190
 India
 Kenya
 United Arab Emirates
@@ -49,8 +49,8 @@ Hong Kong
 Philippines
 Germany
 France
-Brazil
 United States
+Brazil
 Luxembourg
 Indonesia
 Mexico
@@ -63,8 +63,8 @@ Direct Sales
 Finance
 Direct Customer Success
 Partnership Recruitment
-Business Support
 Indirect Sales
+Business Support
 Marketing
 Business Services
 Human Resources
@@ -87,21 +87,21 @@ Our Sales Team is seeking an enthusiastic Account Executive to take charge of th
 Account Executive
 Senior Accountant
 Administration / Finance
-Customer Care Associate (Direct)
+Customer Care Associate (Indirect)
 Sales / Direct Customer Success
 Build and maintain relationships with multiple customers! We’ll train you on Odoo’s diverse applications, and you’ll use your business understanding to drive adoption and expand your client base.
-Customer Care Associate (Indirect)
 Customer Care Associate, French (Direct)
+Customer Care Associate (Direct)
 Partner Account Executive, French
 Sales / Partnership Recruitment
 Develop, grow, and maintain our network of implementation partners in North America!
 Partner Account Executive, Dutch
-Technical Support Specialist
-Services / Business Support
-Join our Technical Support Team! Empower customers to use all the features and functions of Odoo, become an apps expert (no programming skills needed), create solutions, and gather valuable feedback.
 Channel Account Manager
 Sales / Indirect Sales
 Collaborate with Odoo partners to sell and implement our software, pursue leads, and close deals. You'll become a multi-industry business management expert!
+Technical Support Specialist
+Services / Business Support
+Join our Technical Support Team! Empower customers to use all the features and functions of Odoo, become an apps expert (no programming skills needed), create solutions, and gather valuable feedback.
 Job Events
 Discover and discuss the open positions at Odoo.
 Next events

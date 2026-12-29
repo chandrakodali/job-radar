@@ -29,7 +29,7 @@ Analytics AX
 Server Log Analysis
 Crawler & Bot Detection
 Crawl Budget Analysis
-AI Crawler Monitoring
+Query Fanouts
 Search Intelligence
 BigQuery Data Pipeline
 Data Studio Integration
@@ -39,7 +39,7 @@ APIs
 REST API
 SERP API
 LLM Query API
-Webhooks & Data Connectors
+Log API
 Use Cases
 Be Found in AI Search
 Track Your Brand Across AI Engines
@@ -71,18 +71,18 @@ Help Center
 Partners
 Enterprise
 Pricing
-Get a demo
-Start free trial
+Talk to Sales
+Start Free Trial
 Sign in
 Careers
-Build the Future of Search
+Work on Search and AI Search Data
 DemandSphere is a small, focused team building the platform enterprise brands use to understand their presence across SERPs and AI search. We're based in Tokyo with team members worldwide.
 Tokyo Office
 Founded in Tokyo in 2009. Our engineering and product teams are based here, with deep roots in the Japanese and APAC search ecosystem.
 Remote-First
-Most of the team works remotely across time zones. We care about output and ownership, not hours in an office.
+Most of the team works remotely across time zones. Work is judged on output and ownership.
 Independent
-We've been building in this space for 15+ years. Profitable, independent, and growing - no fundraising pressure, just product focus.
+We've been building in this space for 17 years. Profitable, independent, and growing, with no fundraising pressure.
 What We Value
 How We Work
 Ownership over process
@@ -90,9 +90,9 @@ We're a small team. Everyone owns their area fully - from architecture to deploy
 Data is the product
 We process petabytes of search data daily. If you're excited about data engineering, NLP, or building systems that work at scale, this is the place.
 Search is changing fast
-AI Overviews, LLM answers, agentic search - the landscape shifts weekly. We build for what's next, not what was.
+AI Overviews, AI answers, and agentic search change every week, and the product changes with them.
 Global by default
-Our customers span 200+ markets. Our team spans continents. English and Japanese are both working languages.
+Our customers work across 200+ markets, and the team is spread across several continents. English and Japanese are both working languages.
 Open Roles
 No open positions right now
 We're not actively hiring at the moment, but we're always interested in hearing from exceptional people - especially in engineering, data science, and search.

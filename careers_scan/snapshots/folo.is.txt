@@ -2,48 +2,48 @@ Folo is the AI RSS Reader
 The AI that reads the internet for you,
 cutting through noise to surface the knowledge you actually care about.
 OpenAI News
-66.5K
+66.6K
 The OpenAI blog
 openai.com
+NASA Astronomy Picture of the Day
+68.1K
+science.nasa.gov
 3Blue1Brown - YouTube
-63.7K
+63.8K
 My name is Grant Sanderson. Videos here cover a variety of topics in math, or adjacent fields l…
 youtube.com
-NASA Astronomy Picture of the Day
-68K
-science.nasa.gov
 Magnum Photos
 Magnum is a community of thought, a shared human quality, a curiosity about what is going on in…
 magnumphotos.com
 Twitter @OpenAI
-65.4K
+65.5K
 OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We…
 x.com
 Trending repositories on GitHub today · Git…
-66.2K
+66.4K
 Trending repositories on GitHub today · GitHub
 github.com
 Pavel Durov - Telegram Channel
-62.8K
+63K
 Founder/CEO/Owner of Telegram.Founder of TON/Gram.Half-part troll.
 t.me
 Trump’s Truth - Latest Posts
 Archive of Donald Trump's TRUTH Social posts
 trumpstruth.org
 The GitHub Blog
-62.6K
+62.7K
 Updates, ideas, and inspiration from GitHub to help developers build and design software.
 blog.github.com
 Mark Zuckerberg (@zuck) on Threads
-62.5K
+62.6K
 Mostly superintelligence and MMA takes
 threads.com
 Bluesky (@bsky.app) — Bluesky
-62.3K
+62.4K
 official Bluesky account (check username👆) Bugs, feature requests, feedback: support@bsky.app
 bsky.app
 Ahead of AI
-65.2K
+65.3K
 I write Ahead of AI to help you keep up with machine learning research. I focus on large langua…
 magazine.sebastianraschka.com
 Trusted by teams at

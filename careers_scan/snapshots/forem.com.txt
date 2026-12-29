@@ -6,88 +6,85 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
+Trying to Get Hired While AI Writes the Code?
+Google tests AI debugging skills in interviews
+Lauren Lee👩🏼‍💻
+for CodeNewbie Podcast
+Dec 28
+# codenewbie
+# career
+# ai
+# beginners
+20 reactions
+16 comments
+4 min read
 DEV.to feels human, while LinkedIn feels like a robot town.
 Comments echo the "Thrilled to announce" fatigue
 EffessDev
 for The Third Cup
 Dec 27
 # discuss
-# career
 # networking
 # writing
-112 reactions
-101 comments
+118 reactions
+113 comments
 2 min read
 The Third Cup: Uneventful Days
 A rare workday without any tech disasters
 xulingfeng
-Dec 28
 # testing
 # programming
-69 reactions
-23 comments
+72 reactions
+31 comments
 6 min read
-Trying to Get Hired While AI Writes the Code?
-Lauren Lee👩🏼‍💻
-for CodeNewbie Podcast
-# codenewbie
-# ai
-# beginners
-14 reactions
-5 comments
-4 min read
-Sometimes, the best learning resource is another curious person.
-Comments highlight overcoming peer discouragement
-for Embedded
-50 reactions
-18 comments
-3 min read
-254 remote job posts that name a place. Most never say if you have to live there
-Will Jewell
-# python
-# data
-# regex
-2 comments
-Start with the job, not the model: discovery for AI features
-Deshan Ranchhod
-# productmanagement
-# product
-1 comment
-You Can't Max All Six Stats
-nicolas.vbgh
-# softwaredevelopment
+Developer Jobs Are Back, But Not for Everyone: What AI Changed
+Diogo Soares
+Dec 29
+# softwareengineering
 Add Comment
-How to Delegate Without Becoming a Micromanager
-Vitaly Lyutarevich
-# leadership
-# management
-# hiring
 8 min read
-Everyone Can Generate Code Now. So What Makes a Junior Developer Worth Hiring in 2027?
-Sayed Risat
-# webdev
-Before the Code: How Student Organizations, Rejection, and Curiosity Led Me to Engineering
-gilbert lu
-# iot
-From a 4-Month School System to Co-Founding Webtinous: What "Production-Grade" Actually Means
-# startup
-# architecture
-60+ Live Events, Weekend Hardware Builds, and Connecting People to Systems at APU
-# esp32
-# hardware
-What should you charge for one more revision?
-MintBench
-# freelance
+5 ways to take care of your back at a desk job (without buying a new chair)
+James Anderson
 # productivity
-# pricing
-1 min read
-Which side project did you give up on this year?
-renan
-# sideprojects
-Eight System Design Warm-Ups, and the One Concept Each One Tests
-Amitabh
-# systemdesign
+# webdev
+1 reaction
+3 min read
+Eighteen QA projects, 34 links, and the checker that keeps the index honest
+Usif Zac
+# qa
+How to Write an Email to a Hiring Manager, Line by Line
+DearHiringManager Team
+# jobsearch
+5 min read
+Career in Data Science: Roles, Daily Work and How to Pick One
+Practon
+# datascience
+# dataanalytics
+From a B.Com degree and a BPO job to senior engineer, with no CS degree
+CodeNewbie Story
+shubham shaw
+# codenewbiestory
+# dotnet
+Data Science Bootcamp: How to Judge One Before You Pay
+# bootcamp
+# learning
+I let an AI agent apply to jobs overnight. What it couldn't fix was how I explain things
+NHS, Councils and Universities: How Sponsorship Job Adverts Differ and What to Check in Each
+Hashim Aamir
+Cold Outreach to a CTO: Writing the First Email a Technical Buyer Will Actually Answer
+Ashkan Rajaee
+# sales
+# communication
+# startup
+7 min read
+The job advert is the only spec nobody reviews
+Osama Qotb
+# hiring
+# management
+Rippling AI-Assisted Coding Interview: How to Handle Future-Dated and Back-Dated Employee Changes
+Sahil
 # interview
+# python
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering

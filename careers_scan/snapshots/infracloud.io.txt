@@ -42,12 +42,12 @@ Submit your resume and tell us what you're looking for. We'll keep your informat
 LATEST BLOGS
 Find Out What's Happening At Improving
 Want to learn what it's like to work for Improving? Discover some of our blogs that showcase the company culture.
+Twelve Months of AI Pair Programming on Real Production Code
+After 12 months of AI pair programming on production code, one engineer shares what saved time, what cost it, and how planning first changed the results.
 How to Enforce a Definition of Done for AI Agents
 Code review only catches agent mistakes after they exist. Wire your Definition of Done into agent hooks and fix errors while they are still small.
 Why Machine Learning Still Matters in an LLM-Obsessed World
 Should you train a model or prompt one? Compare machine learning and LLMs on fraud scoring, forecasting, vision and language tasks, with worked examples.
-Lessons Learned on the Journey from AI Prototype to Production
-An AI prototype that works isn't a production system. Three lessons on governed data, batch processing and why specialization doesn't always mean more agents.
 FAQS
 Popular Questions About Working at Improving
 Still have questions about working at Improving? Below, we answer some of the most common inquiries we receive. If you still can't find what you’re looking for, feel free to reach out using the form below and our team will be happy to help.

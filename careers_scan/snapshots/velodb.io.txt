@@ -20,8 +20,8 @@ Qualifications:
 The following represents the expected range of compensation for this role:
 • The estimated base salary range for this role is $144,000 - $360,000/Y.
 • Additionally, this role is eligible to participate in VeloDB’s bonus plan.
-The successful candidate’s starting salary will be determined based on permissible,non-discriminatory factors such as skills, experience, and geographic location.
-Salaries for candidates outside the U.S. will vary based on local compensation structures
+The successful candidate’s starting salary will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location.
+Salaries for candidates outside the U.S. will vary based on local compensation structures.
 Show more
 Marketing Director
 Responsibilities
@@ -37,7 +37,6 @@ Qualifications
 • Strong capability in developing strategic channels and cultivating key customer relationships.
 • Experience in the big data services sector is preferred; established personal connections and networks within the infrastructure technology or open-source communities are a plus.
 • The estimated base salary range for this role is $120,000-$240,000/Y.
-alaries for candidates outside the U.S. will vary based on local compensation structures.
 Database Post-Sales Engineer (SaaS)
 • Responsible for the delivery of the company’s self-developed database SaaS services, integrating user data scenarios to facilitate data migration from various data sources, optimize business processes, and implement effective solutions.
 • Proficient in independently identifying, analyzing, and organizing database system issues, with a strong ability to resolve problems autonomously while maintaining effective communication with both developers and customers to achieve resolutions.
@@ -47,7 +46,7 @@ Database Post-Sales Engineer (SaaS)
 • Over 2 years of experience in database operations and maintenance/post-sales support, with a preference for candidates with cloud-related experience.
 • Mastery of at least one mainstream database framework and the principles of underlying read/write processes, with experience in AP database preferred.
 • Familiarity with the principles and usage of Doris, including experience in building big data platforms based on Doris.
-• Knowledge of common big data components and their principles, with a preference for experience in cloud-based big data services (such as Dataworks, Flink, and MaxCompute).
+• Knowledge of common big data components and their principles, with a preference for experience in cloud-based big data services (such as DataWorks, Flink, and MaxCompute).
 • Demonstrate a serious and responsible work ethic, with clear thinking and strong abilities in communication, learning, and stress management.
 • The estimated base salary range for this role is $96,000-$180,000/Y.
 Solution Architect
