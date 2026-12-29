@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2143 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2144 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -10,13 +10,13 @@ Make sure each of these is written on the resume in the words employers use: rec
 |---|---:|---:|
 | Embedded software | 1135 jobs (53%) | 822 (38%) |
 | C++ | 974 jobs (45%) | 660 (31%) |
-| Python | 846 jobs (39%) | 526 (25%) |
+| Python | 847 jobs (40%) | 526 (25%) |
 | Controls/algorithms | 710 jobs (33%) | 339 (16%) |
 | C | 705 jobs (33%) | 470 (22%) |
 | CAN/CAN FD | 602 jobs (28%) | 321 (15%) |
 | Functional safety | 537 jobs (25%) | 233 (11%) |
 | Requirements engineering | 484 jobs (23%) | 155 (7%) |
-| MATLAB | 478 jobs (22%) | 267 (12%) |
+| MATLAB | 479 jobs (22%) | 267 (12%) |
 | Simulink | 393 jobs (18%) | 210 (10%) |
 | Requirements-based testing | 378 jobs (18%) | 55 (3%) |
 | Git | 352 jobs (16%) | 200 (9%) |
