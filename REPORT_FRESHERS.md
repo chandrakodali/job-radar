@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**132 jobs**, newest first. Updated Mon Dec 28, 8:55 PM CST from 17,114 company job boards.
+**132 jobs**, newest first. Updated Mon Dec 28, 9:16 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 161 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 711 matching jobs that job sites and feeds listed this week, 234 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (4)](#sunday-dec-27-4) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (44)](#tuesday-dec-22-44) · [Mon 21 (1)](#monday-dec-21-1)
 
@@ -180,7 +182,7 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (4)](#sunday-dec-27-4) · [
 |---|---|---|---|---:|---|
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (636)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (637)
 
 <details><summary>Show</summary>
 
@@ -266,6 +268,7 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | date only | [Mobile App Developer - (iOS/Android)](https://apply.workable.com/pavago/j/B99EE091E2/) | Pavago | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Ruby on Rails Developer](https://apply.workable.com/pavago/j/62AF1C647C/) | Pavago | United States (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [2027 Associate Engineer Aeronautical / Engineer Aeronautical](https://ngc.eightfold.ai/careers/job/1340076218163) | Ngc | Palmdale, CA, US; San Diego, CA, US; El… (onsite) | 83 | rules: entry-level title; 2+ yrs exp; needs: security clearance |
+| date only | [2027 Associate Engineer Systems / Engineer Systems](https://ngc.eightfold.ai/careers/job/1340076218527) | Ngc | Palmdale, CA, US; San Diego, CA, US; El… (onsite) | 73 | rules: entry-level title; needs: security clearance |
 | 10:49 AM | [GTM AI Engineer](https://job-boards.greenhouse.io/gomotive/jobs/8992802002) | Gomotive | United States - Remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:30 AM (seen) | [SAP Fiori DeveloperTechnical Consultant](https://ssa.catsone.com/careers/93980-General/jobs/16884926-SAP-Fiori-DeveloperTechnical-Consultant/) | Ssa |  | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:19 AM | [Implementation / Integration Specialist](https://jobs.ashbyhq.com/heritage-holding/2be20d2e-b62d-4a1d-aa00-5f1f57b7193f) | Heritage Holding | Chicago, IL | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -585,6 +588,5 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (4)](#sunday-dec-27-4) · [
 | 9:11 PM | [Security Engineer, Public Sector](https://jobs.ashbyhq.com/Serval/f812e0b8-e69e-4bd3-985c-fb0745c9ac64) | Serval | San Francisco (onsite) | 50 | rules: 5+ yrs exp; needs: TS/SCI clearance |
 | 8:22 PM | [Founding Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2c730932-e8c1-48c5-859c-379ae87407a7) | True Talent Solutions Partners | New York (onsite) | 65 | rules: 3+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 8:14 PM | [Cybersecurity Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752030) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
-| 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 65 | rules: 3+ yrs exp; E-Verify; needs: Secret clearance |
 
 </details>
