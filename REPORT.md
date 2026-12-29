@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**72 jobs**, newest first. Updated Tue Dec 29, 10:30 AM CST from 17,114 company job boards and other sources.
+**72 jobs**, newest first. Updated Tue Dec 29, 10:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 7 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,243 matching jobs that job sites and feeds listed this week, 843 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (19)](#tuesday-dec-22-19)
 
@@ -115,13 +117,14 @@ Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 10:53 AM | [Infrastructure Engineer, Deskside Support](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120965) | Howmet Aerospace | Barberton, OH, United States (onsite) | 80 | 2+ yrs exp |
 | 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (168)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (165)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [System Administrator, CP-02-0087](https://jobs.jobvite.com/cyberbatinc/job/oZxgBfw7) | Cyber B.A.T. Inc | Laurel, Maryland, United States | 30 | rules: 10+ yrs exp; needs: active TS/SCI |
+| date only | [Senior Production Engineer](https://sgi.bamboohr.com/careers/446) | Sgi | Redstone Arsenal, Alabama | 30 | rules: 10+ yrs exp; senior title; needs: Security Clearance |
 | 9:08 AM | [Senior DevSecOps Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739087006) | STR | Atlanta, GA | 55 | rules: senior title, years not stated; needs: Security Clearance |
 | 8:51 AM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Loram1/3743990017646457-infrastructure-engineer) | Loram | Hamel, MN, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 8:25 AM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/bf6acc5a-dbb7-4596-bf85-2055e5f20d69) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 6+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
@@ -280,10 +283,6 @@ Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Mon 28 (14)](#monday-dec-28-14) · 
 | date only | [Configuration Management Engineer](https://appliedmaterials.eightfold.ai/careers/job/790320271055) | Appliedmaterials | Austin, TX, US (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:42 AM | [Asset & Wealth Management-Cloud Engineer - Software Engineer -Associa…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191876) | Goldman Sachs | Dallas, TX, United States | 55 | rules: entry-level title; 5+ yrs exp; asks for 5+ years of experience |
-| 10:41 AM | [Platform Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575262-platform-engineering-expert) | SAPITBusinessSysteme | Herndon, VA, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
-| 10:39 AM | [DevOps Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575534-devops-engineering-expert) | SAPITBusinessSysteme | Herndon, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
-| 10:38 AM | [Application Deployment Engineer](https://jobs.lever.co/jobgether/25d981a5-7ca2-447d-8674-3847b82f3310) | Jobgether | Atlanta +2 more (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 10:36 AM | [Senior DevOps Engineering Specialist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575239-senior-devops-engineering-specialist) | SAPITBusinessSysteme | Herndon, Virginia, United States | 55 | rules: 3+ yrs exp; senior title; no future H-1B sponsorship; needs: T… |
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 4:40 PM | [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382) | Mind Computing | US Only (remote) | 30 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 4:20 PM | [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381) | Mind Computing | US Only (remote) | 30 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
