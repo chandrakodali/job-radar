@@ -1,12 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**126 jobs**, newest first. Updated Tue Dec 29, 4:56 AM CST from 17,114 company job boards.
+**121 jobs**, newest first. Updated Tue Dec 29, 5:30 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-160 repeat listings (same company and title in another place or on another source) are merged into one row.
+155 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (40)](#tuesday-dec-22-40)
+Coverage check: of 750 matching jobs that job sites and feeds listed this week, 243 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [Sat 26 (5)](#saturday-dec-26-5) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (10)](#thursday-dec-24-10) · [Wed 23 (38)](#wednesday-dec-23-38) · [Tue 22 (34)](#tuesday-dec-22-34)
+
+## Tuesday, Dec 29 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 5:22 AM | [Quality Assurance Officer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017643926-quality-assurance-officer) | Cityofnewyork | Kingston, NY, United States | 75 | entry level (from the text) |
 
 ## Monday, Dec 28 (26)
 
@@ -124,7 +132,7 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [
 | 12:00 AM | [Business Intelligence - Health Data Analyst-133-2008](https://jobs.dayforcehcm.com/en-US/ccok/ccok/jobs/6805) | Ccok | Tulsa, OK, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Billing Support Specialist](https://jobs.dayforcehcm.com/en-US/landstar/CANDIDATEPORTAL/jobs/12130) | Landstar | Rockford, IL, US; Jacksonville, FL, US | 75 | 1+ yrs exp |
 
-## Tuesday, Dec 22 (40)
+## Tuesday, Dec 22 (34)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -162,14 +170,8 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [
 | 9:05 AM | [Test Administrator (Wethersfield, CT)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26943) | Pearson | Wethersfield, CT, United States +2 more (onsite) | 80 | 1+ yrs exp |
 | 7:30 AM | [Administrative Support Team Associate, Biltmore Fashion Park - Part T…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/95980) | Macy's | Phoenix, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 5:35 AM | [Computer Associate (Software), Level I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580466-computer-associate-software-level-i) | Cityofnewyork | New York, NY, United States | 75 | entry-level title |
-| 5:10 AM | [Support Engineer 1](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346396) | Oracle | United States | 75 | entry-level title; repost |
-| 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 5:05 AM | [Desktop Support Technician](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017579946-desktop-support-technician) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text) |
-| 5:01 AM (seen) | [Register Your Interest - Accenture's Undergraduate & Graduate Program…](https://accenture.pinpointhq.com/en/postings/054f2860-7401-49f9-8794-6b379f43868c) | Accenture | Multiple cities (onsite) | 60 | entry-level title; location unclear |
-| 5:00 AM | [Overnight Support Specialist - Kensington Campus (Sunday - Thursday, …](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16507) | Pplco | Lancaster, CA, US; Lancaster, CA, US; L… | 85 | entry-level title; 1+ yrs exp |
-| 4:59 AM | [Data Center Technician (shift)](https://microsoft.eightfold.ai/careers/job/1970393557146555) | Microsoft | Middenmeer, NH, NL (onsite) | 80 | entry level (from the text) |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (634)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (632)
 
 <details><summary>Show</summary>
 
@@ -180,6 +182,7 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [
 | date only | [Data Scientist](https://jobs.paccar.com/job/Renton-Data-Scientist-WA-98055/1469535733/) | Paccar | Renton, WA, United States | 50 | rules: 5+ yrs exp; E-Verify; asks for 5+ years of experience |
 | date only | [Data Center Operations Engineer – Global & Domestic Travel](https://zenlayer.bamboohr.com/careers/447) | Zenlayer | Los Angeles, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [IT Onsite Technician (Boston, IT Support, English)](https://apply.workable.com/d-ploy/j/4F8FCE05CC/) | D Ploy | Boston, Massachusetts, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 4:42 AM | [Analyst - AI QA](https://hardrockdigital.recruitee.com/o/analyst-ai-qa) | Hard Rock Digital | Hollywood, Florida, United States; Las … (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:00 AM | [Quality Assurance Coordinator - Manning - Quality](https://jobs.dayforcehcm.com/en-US/elrio/CANDIDATEPORTAL/jobs/30737) | Elrio | Tucson, AZ, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:41 AM | [Spatial ETL and Database Developer](https://jobs.lever.co/jobgether/869e690e-7d87-401a-9926-110236f64f14) | Jobgether | Tennessee (remote) | 42 | rules: 9+ yrs exp; needs: Security clearance |
 | 2:14 AM | [AI FullStack Engineer- .NET](https://jobs.lever.co/jobgether/ae9fe257-7781-44a5-baf0-b7ee6b3688ea) | Jobgether | US (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -312,6 +315,7 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [
 | 11:45 AM | [AI Field Engineer, AI Natives](https://jobs.ashbyhq.com/true-talent-solutions-partners/9ab1a5cc-4089-45ad-8701-5b1b112ccd38) | True Talent Solutions Partners | United States (Remote); San Mateo; New … (remote) | 37 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 11:20 AM | [Mid-Level Machine Learning Engineer](https://jobs.ashbyhq.com/Clera/0bed018e-8011-44fe-a755-247df9988f2c) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:03 AM | [Full-Stack Software Engineer, Reinforcement Learning](https://jobs.ashbyhq.com/Clera/02712348-8d9a-42ec-b625-e22200df7539) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [Information Security Engineer (Onsite)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2030060EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 38 | rules: 5+ yrs exp; needs: TS/SCI Clearance |
 | 8:25 AM | [Full-Stack Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2085409a-801a-4b28-911b-5b0a943af842) | True Talent Solutions Partners | United States (Remote) (remote) | 52 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; needs:… |
 | 12:00 AM | [OR Support Technician](https://ibnjjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/365420) | Lifepoint Health | Marquette, MI, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [EPM  Financial Systems Administrator](https://jobs.dayforcehcm.com/en-US/aep/CANDIDATEPORTAL/jobs/6404) | Aep | Blaine, MN, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -573,7 +577,5 @@ Jump to: [Mon 28 (26)](#monday-dec-28-26) · [Sun 27 (3)](#sunday-dec-27-3) · [
 | 11:38 PM | [Software Engineer](https://jobs.ashbyhq.com/nowadays/05f3b81e-a218-4904-b18d-73d2267a84b6) | Nowadays | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [Business Intelligence Analyst](https://jobs.dayforcehcm.com/en-US/bav/CANDIDATEPORTAL/jobs/12197) | Bav | New York, NY, US | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Service Desk Analyst](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17603) | Kgs | Vienna, VA, US | 60 | rules: 4+ yrs exp; needs: Secret Clearance |
-| 11:00 PM | [Power Platform Developer (Huntsville, AL)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17619) | Kgs | Huntsville, AL, US +1 more | 75 | rules: 2+ yrs exp; needs: Secret clearance |
-| 11:00 PM | [Test Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17631) | Kgs | Vienna, VA, US | 60 | rules: 4+ yrs exp; needs: security clearance |
 
 </details>
