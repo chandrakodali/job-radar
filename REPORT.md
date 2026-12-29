@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Tue Dec 29, 2:59 PM CST from 17,114 company job boards and other sources.
+**69 jobs**, newest first. Updated Tue Dec 29, 3:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,295 matching jobs that job sites and feeds listed this week, 866 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
 
@@ -112,7 +114,7 @@ Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) �
 | 3:43 PM | [Senior AI Infrastructure Engineer - Model Training](https://job-boards.greenhouse.io/kodiak/jobs/4555619009) | Kodiak Robotics | Mountain View, CA | 75 | 2+ yrs exp; senior title |
 | 3:34 PM | [Databricks Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac19c2c-cd24-4fd1-8ab6-b1d93b864c78&ccId=19000101_000001&jobId=9201081162478_3&lang=en_US) | 2Ac19C2C Cd24 4Fd1 8Ab6 B1D93… | Huntsville, AL | 70 | E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (150)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (148)
 
 <details><summary>Show</summary>
 
@@ -260,8 +262,6 @@ Jump to: [Tue 29 (14)](#tuesday-dec-29-14) · [Mon 28 (15)](#monday-dec-28-15) �
 | 6:04 PM | [Senior Hardware Reliability Engineer](https://wing.com/careers/8991995002?gh_jid=8991995002) | Wing | Palo Alto, California | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 5:51 PM | [Security Plant Systems Administrator](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22986) | Hdkk Fa Us6 Oraclecloud Com | Beverly Hills, CA, United States | 25 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:16 PM | [Microsoft System Administrator - Senior](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5518903008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 30 | rules: 10+ yrs exp; senior title; needs: public trust clearance |
-| 2:38 PM | [IBM Z Storage Administrator](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23900) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 2:36 PM | [IBM Z System Engineer - Network](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23901) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 4:40 PM | [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382) | Mind Computing | US Only (remote) | 30 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
