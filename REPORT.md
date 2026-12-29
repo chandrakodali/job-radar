@@ -1,17 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**64 jobs**, newest first. Updated Tue Dec 29, 1:29 PM CST from 17,114 company job boards and other sources.
+**66 jobs**, newest first. Updated Tue Dec 29, 1:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (9)](#tuesday-dec-29-9) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
+Coverage check: of 2,281 matching jobs that job sites and feeds listed this week, 860 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (9)
+Jump to: [Tue 29 (11)](#tuesday-dec-29-11) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
+
+## Tuesday, Dec 29 (11)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:29 PM | [Senior Cloud Support Engineer I](https://jobs.smartrecruiters.com/MicroStrategy1/744000169276759-senior-cloud-support-engineer-i) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 70 | entry-level title; 3+ yrs exp; senior title; repost |
+| 1:25 PM | [Cloud Support Engineer](https://jobs.smartrecruiters.com/MicroStrategy1/744000169276189-cloud-support-engineer) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 65 |  |
 | 12:46 PM | [Engineering - Cloud Security - Security Architecture & Platform Engin…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635) | Goldman Sachs | Seattle, WA, United States | 85 | entry-level title; 2+ yrs exp |
 | 12:27 PM | [CloudOps Engineer (Remote)](https://jobs.lever.co/rainfocus/18437c65-1f98-4017-bb26-6daaff59f03d) | RainFocus | Any State (remote) | 72 | 0-2 yrs exp |
 | 11:39 AM | [Forward Deployed Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/35b7b10a-dcfb-46d1-8293-e1816887e691) | True Talent Solutions Partners | San Francisco (onsite) | 60 | 3+ yrs exp; staffing/consulting firm: verify it's real |
@@ -122,6 +126,7 @@ Jump to: [Tue 29 (9)](#tuesday-dec-29-9) · [Mon 28 (15)](#monday-dec-28-15) · 
 | date only | [Senior Production Engineer](https://sgi.bamboohr.com/careers/446) | Sgi | Redstone Arsenal, Alabama | 30 | rules: 10+ yrs exp; senior title; needs: Security Clearance |
 | date only | [Sr System Administrator, CP-03-0088](https://jobs.jobvite.com/cyberbatinc/job/otCgBfwG) | Cyber B.A.T. Inc | Laurel, Maryland, United States | 30 | rules: 15+ yrs exp; senior title; needs: active TS/SCI |
 | date only | [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, A…](https://www.amazon.jobs/en/jobs/10638667/asic-failure-analysis-and-reliability-engineer-silicon-operations-amz-leo-supply-chain-procurement) | Amazon Kuiper Manufacturing E… | Sunnyvale, California, USA | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
+| date only | [IT Network Engineer](https://hayselectricalservices.applytojob.com/apply/I3kgiP9LTX/IT-Network-Engineer) | Hays Electrical Services | Houston, TX | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:55 AM | [Sr. AI DevOps Developer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017650576-sr-ai-devops-developer-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 10:55 AM | [Network Administrator](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739112006) | STR | Woburn, MA | 60 | rules: 2+ yrs exp; needs: security clearance |
 | 9:08 AM | [Senior DevSecOps Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739087006) | STR | Atlanta, GA | 55 | rules: senior title, years not stated; needs: Security Clearance |
@@ -134,6 +139,7 @@ Jump to: [Tue 29 (9)](#tuesday-dec-29-9) · [Mon 28 (15)](#monday-dec-28-15) · 
 | 2:25 AM | [Azure API Senior Developer](https://jobs.lever.co/jobgether/0137752d-4f9c-4345-bdb7-dfaaed1d367b) | Jobgether | US (remote) | 42 | rules: 12+ yrs exp; senior title; needs: security clearance |
 | 2:19 AM | [Senior Network Engineer](https://jobs.lever.co/jobgether/03a0485f-9d50-4177-a3d2-bed0e8d14630) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:01 PM | [Production Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759141) | FORTEM TECHNOLOGIES INC | Lindon, UT, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
+| 11:00 PM | [VoIP Network Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17702) | Kgs | CO, US (remote) | 47 | rules: adjacent title, little DevOps/cloud work in the text |
 | 6:49 PM | [IT Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758038) | Bizzell | Tulsa, OK, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 3:55 PM | [Reliability Engineer](https://hdpn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6575) | Mauser Packaging Solutions | Newnan, GA, United States (onsite) | 35 | rules: 10+ yrs exp; asks for 10+ years of experience |
 | 3:29 PM | [CLOUD ENGINEER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9204790670559_1&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA; CA-REMOTE, US | 60 | rules: 3+ yrs exp; needs: Secret Clearance |
@@ -261,8 +267,6 @@ Jump to: [Tue 29 (9)](#tuesday-dec-29-9) · [Mon 28 (15)](#monday-dec-28-15) · 
 | 2:23 PM | [Network Administrator (Network Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752072) | Bb5Fb5F2 6241 4F11 99Fe 95346… | USA | 30 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 2:18 PM | [Senior DevOps Engineer](https://job-boards.greenhouse.io/hearst/jobs/4466242009) | Hearst | Los Angeles, CA, United States; New Yor… (remote) | 37 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 1:46 PM | [Senior Infrastructure Operations Engineer](https://job-boards.greenhouse.io/virbiotechnologyinc/jobs/4766635005) | Virbiotechnologyinc | San Francisco, California, United States | 45 | rules: 10+ yrs exp; senior title; E-Verify; no future H-1B sponsorshi… |
-| 1:40 PM | [Azure Disaster Recovery Engineer](https://job-boards.greenhouse.io/neweratech/jobs/8996083002) | Neweratech | Remote (remote) | 37 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
-| 1:10 PM | [DevSecOps Engineer](https://jobs.ashbyhq.com/revel/b70e3744-26d7-439f-bd01-f4e46a1b378c) | Revel | Los Angeles, San Francisco (onsite) | 50 | rules: 5+ yrs exp; needs: must be U.S. persons |
 | date only | [Cyber Infrastructure Support Engineer (2026-0241)](https://acclaimtechnicalservices.applytojob.com/apply/NYDHHpdXIa/Cyber-Infrastructure-Support-Engineer-20260241) | Acclaim Technical Services | Bethesda, MD | 45 | rules: 14+ yrs exp; needs: TS/SCI clearance |
 | date only | [Databricks Platform Engineer](https://lentechinc.applytojob.com/apply/hUrE1MUEvI/Databricks-Platform-Engineer) | Lentech Inc. | Remote (US) (remote) | 62 | rules: needs: MUST BE A US CITIZEN |
 | date only | [Configuration Management Engineer](https://appliedmaterials.eightfold.ai/careers/job/790320271055) | Appliedmaterials | Austin, TX, US (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
