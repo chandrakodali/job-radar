@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**65 jobs**, newest first. Updated Tue Dec 29, 12:07 PM CST from 17,069 company job boards and other sources.
+**61 jobs**, newest first. Updated Tue Dec 29, 12:29 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,257 matching jobs that job sites and feeds listed this week, 849 (37%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (6)](#tuesday-dec-29-6) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (10)](#tuesday-dec-22-10)
+Jump to: [Tue 29 (6)](#tuesday-dec-29-6) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (6)](#tuesday-dec-22-6)
 
 ## Tuesday, Dec 29 (6)
 
@@ -95,7 +93,7 @@ Jump to: [Tue 29 (6)](#tuesday-dec-29-6) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 | 1:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/crengland/CANDIDATEPORTAL/jobs/5081) | Crengland | Bountiful, UT, US; Salt Lake City, UT, … | 60 | 3+ yrs exp |
 
-## Tuesday, Dec 22 (10)
+## Tuesday, Dec 22 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -105,12 +103,8 @@ Jump to: [Tue 29 (6)](#tuesday-dec-29-6) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 3:43 PM | [Senior AI Infrastructure Engineer - Model Training](https://job-boards.greenhouse.io/kodiak/jobs/4555619009) | Kodiak Robotics | Mountain View, CA | 75 | 2+ yrs exp; senior title |
 | 3:34 PM | [Databricks Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac19c2c-cd24-4fd1-8ab6-b1d93b864c78&ccId=19000101_000001&jobId=9201081162478_3&lang=en_US) | 2Ac19C2C Cd24 4Fd1 8Ab6 B1D93… | Huntsville, AL | 70 | E-Verify |
 | 12:56 PM | [Senior Site Reliability Engineer – Cloud Platform & ML Infrastructure](https://jobs.apple.com/en-us/details/200700004/senior-site-reliability-engineer-cloud-platform-ml-infrastructure) | Apple | United States of America | 55 | senior title, years not stated |
-| 12:13 PM | [Senior Automation Engineer, IT](https://job-boards.greenhouse.io/gitlab/jobs/8974523002) | GitLab | Remote, United States (remote) | 37 | senior title, years not stated |
-| 12:10 PM | [Systems Administrator](https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4565994009) | IEM | Jacksonville, Florida, United States; U… (remote) | 42 | 3+ yrs exp |
-| 12:08 PM | [Site Reliability Engineer, CoreOS](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73971) | Ford Motor Company | Redford, MI, United States (hybrid) | 70 | 3+ yrs exp; sponsors visas |
-| 12:08 PM | [Site Reliability Engineer, CoreOS](https://ford.eightfold.ai/careers/job/563568454163027) | Ford | Redford Charter Twp, MI, US (onsite) | 70 | 3+ yrs exp; sponsors visas |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (162)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (159)
 
 <details><summary>Show</summary>
 
@@ -252,7 +246,6 @@ Jump to: [Tue 29 (6)](#tuesday-dec-29-6) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 8:02 PM | [Sr. Quality Assurance & Reliability Engineer](https://jobs.ashbyhq.com/reliable-robotics/07243e65-78c0-44d3-b180-662ec4a58ba4) | Reliable Robotics | Mountain View, CA | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 6:45 PM | [Senior IT Ops Engineer, Endpoints](https://job-boards.greenhouse.io/discord/jobs/8989106002) | Discord | San Francisco Bay Area | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 6:04 PM | [Senior Hardware Reliability Engineer](https://wing.com/careers/8991995002?gh_jid=8991995002) | Wing | Palo Alto, California | 30 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
-| 6:00 PM | [Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749196) | Athenix Cyber & SIGINT Soluti… | Reston, VA, United States | 65 | rules: needs: Active TS/SCI |
 | 5:51 PM | [Security Plant Systems Administrator](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22986) | Hdkk Fa Us6 Oraclecloud Com | Beverly Hills, CA, United States | 25 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:16 PM | [Microsoft System Administrator - Senior](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5518903008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 30 | rules: 10+ yrs exp; senior title; needs: public trust clearance |
 | 2:38 PM | [IBM Z Storage Administrator](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23900) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -266,8 +259,6 @@ Jump to: [Tue 29 (6)](#tuesday-dec-29-6) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 1:07 PM (seen) | [Systems Engineer Avionics Network Switch](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16884261-Systems-Engineer--Avionics-Network-Switch/) | Realtime |  | 30 | rules: no future H-1B sponsorship; needs: security clearance |
 | 12:15 PM | [Senior Cloud Platform Infrastructure Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012185) | Emerson Electric | Round Rock, TX, United States (onsite) | 45 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | 12:07 PM | [Senior Test Site Operations Engineer II](https://job-boards.greenhouse.io/rocketlab/jobs/8237776003) | Rocket Lab USA | Stennis Space Center, MS | 25 | rules: 8+ yrs exp; senior title; needs: must be a U.S. citizen |
-| 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | rules: entry-level title; senior title, years not stated; adjacent ti… |
-| date only | [Cloud Services Software Engineer](https://nvidia.eightfold.ai/careers/job/893398251501) | Nvidia | Santa Clara, CA, US; WA,US; CA,US; Redm… (remote) | 37 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Reliability Engineer, Amazon LEO](https://www.amazon.jobs/en/jobs/10635759/senior-reliability-engineer-amazon-leo) | Amazon Kuiper Manufacturing E… | Redmond, Washington, USA | 30 | rules: 5+ yrs exp; senior title; needs: must be a U.S. citizen |
 | date only | [Cyber Infrastructure Support Engineer (2026-0241)](https://acclaimtechnicalservices.applytojob.com/apply/NYDHHpdXIa/Cyber-Infrastructure-Support-Engineer-20260241) | Acclaim Technical Services | Bethesda, MD | 45 | rules: 14+ yrs exp; needs: TS/SCI clearance |
 | date only | [Databricks Platform Engineer](https://lentechinc.applytojob.com/apply/hUrE1MUEvI/Databricks-Platform-Engineer) | Lentech Inc. | Remote (US) (remote) | 62 | rules: needs: MUST BE A US CITIZEN |
