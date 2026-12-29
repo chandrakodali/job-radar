@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**12 jobs**, newest first. Updated Tue Dec 29, 3:26 PM CST from 17,114 company job boards and other sources.
+**13 jobs**, newest first. Updated Tue Dec 29, 3:27 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (2)](#tuesday-dec-22-2)
+Coverage check: of 660 matching jobs that job sites and feeds listed this week, 295 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (2)
+Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (2)](#tuesday-dec-22-2)
+
+## Tuesday, Dec 29 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:25 PM | [Senior Network Engineer](https://boards.greenhouse.io/sanmar/jobs/5340204007?gh_jid=5340204007) | SanMar | Issaquah, WA | 65 | 4+ yrs exp; senior title; E-Verify |
 | 1:33 PM | [Network Platform Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) | Telnyx54 | United States (remote) | 47 | network work in the text |
 | date only | [IT Network Engineer](https://hayselectricalservices.applytojob.com/apply/I3kgiP9LTX/IT-Network-Engineer) | Hays Electrical Services | Houston, TX | 60 | 3+ yrs exp |
 
