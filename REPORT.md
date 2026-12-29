@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**72 jobs**, newest first. Updated Tue Dec 29, 10:00 AM CST from 17,114 company job boards and other sources.
+**73 jobs**, newest first. Updated Tue Dec 29, 10:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (20)](#tuesday-dec-22-20)
+Coverage check: of 2,243 matching jobs that job sites and feeds listed this week, 843 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (2)
+Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (20)](#tuesday-dec-22-20)
+
+## Tuesday, Dec 29 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Production Engineer - Heavy Engineering](https://careersinternational.zohorecruit.com/jobs/Careers/456931000069514426/Production-Engineer-Heavy-Engineering) | Careersinternational | Sharjah, Ash Shariqah (Sharjah), United… | 45 | location unclear |
+| 10:13 AM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000169253470-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 60 | 4+ yrs exp |
 | 3:10 AM | [Senior Platform Engineer](https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101) | Prolific | New York, Hybrid (hybrid) | 60 | senior title, years not stated |
 
 ## Monday, Dec 28 (14)
@@ -115,7 +118,7 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 10:48 AM | [Cloud Operations Engineer](https://job-boards.greenhouse.io/ncinoinc/jobs/4560541009) | Ncinoinc | US - North Carolina - HQ | 60 | 4+ yrs exp |
 | 10:12 AM | [Cloud Security Engineer](https://jobs.lever.co/jobgether/a5ef10ff-817b-4b0d-b067-ff0b2f9a7db6) | Jobgether | New York, NY +2 more (remote) | 57 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (169)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (168)
 
 <details><summary>Show</summary>
 
@@ -284,7 +287,6 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 10:39 AM | [DevOps Engineering Expert](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575534-devops-engineering-expert) | SAPITBusinessSysteme | Herndon, Virginia, United States | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: TS/SCI clearance |
 | 10:38 AM | [Application Deployment Engineer](https://jobs.lever.co/jobgether/25d981a5-7ca2-447d-8674-3847b82f3310) | Jobgether | Atlanta +2 more (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:36 AM | [Senior DevOps Engineering Specialist](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168575239-senior-devops-engineering-specialist) | SAPITBusinessSysteme | Herndon, Virginia, United States | 55 | rules: 3+ yrs exp; senior title; no future H-1B sponsorship; needs: T… |
-| 10:02 AM | [Senior Azure Network Engineer – Palo Alto SME](https://jobs.lever.co/jobgether/903fde9d-dd95-402b-9d96-f69e4f457084) | Jobgether | Chicago +2 more (remote) | 42 | rules: 15+ yrs exp; senior title; needs: Secret clearance |
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 4:40 PM | [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382) | Mind Computing | US Only (remote) | 30 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 4:20 PM | [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381) | Mind Computing | US Only (remote) | 30 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
