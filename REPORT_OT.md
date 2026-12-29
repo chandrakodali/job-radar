@@ -1,12 +1,20 @@
 # OT Network Engineer jobs in the US: posted in the last 7 days
 
-**4 jobs**, newest first. Updated Tue Dec 29, 3:56 AM CST from 17,114 company job boards.
+**5 jobs**, newest first. Updated Tue Dec 29, 5:32 AM CST from 17,069 company job boards.
 
 US jobs only. OT network engineer jobs (OT/ICS/SCADA network, infrastructure and OT security roles; controls, automation or network titles only when the job is about networks in an OT/industrial setting). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
-2 repeat listings (same company and title in another place or on another source) are merged into one row.
+3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (1)](#monday-dec-28-1) · [Tue 22 (3)](#tuesday-dec-22-3)
+Coverage check: of 492 matching jobs that job sites and feeds listed this week, 199 (40%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Mon 28 (1)](#monday-dec-28-1) · [Tue 22 (3)](#tuesday-dec-22-3)
+
+## Tuesday, Dec 29 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 4:11 AM | [Automation Engineer](https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/33883) | Wood | Barnard Castle, County Durham, United K… (onsite) | 55 | OT network work in the text |
 
 ## Monday, Dec 28 (1)
 
