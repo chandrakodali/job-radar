@@ -1,17 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**66 jobs**, newest first. Updated Tue Dec 29, 4:59 PM CST from 17,114 company job boards and other sources.
+**68 jobs**, newest first. Updated Tue Dec 29, 5:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (1)](#tuesday-dec-22-1)
+Coverage check: of 2,318 matching jobs that job sites and feeds listed this week, 876 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (15)
+Jump to: [Tue 29 (17)](#tuesday-dec-29-17) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (1)](#tuesday-dec-22-1)
+
+## Tuesday, Dec 29 (17)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:07 PM (seen) | [Cloud Engineer III Azure Virtual Desktop AVD Nerdio](https://nssfed.catsone.com/careers/1396-General/jobs/16885738-Cloud-Engineer-III--Azure-Virtual-Desktop-AVD--Nerdio/) | Nssfed |  | 40 | senior title, years not stated |
+| 5:07 PM (seen) | [Configuration & Release Engineer  – Secret](https://jobs.jobvite.com/xceleratesolutions/job/oGLgBfw2) | Xceleratesolutions | Remote , Remote, United States | 45 | 2+ yrs exp |
 | 3:25 PM | [Senior Network Engineer](https://boards.greenhouse.io/sanmar/jobs/5340204007?gh_jid=5340204007) | SanMar | Issaquah, WA | 50 | 4+ yrs exp; senior title; E-Verify |
 | 2:15 PM | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8) | Ncontracts | Remote (remote) | 72 | 2+ yrs exp |
 | 1:46 PM | [Site Design Engineer - Water Infrastructure](https://jobs.smartrecruiters.com/Ramboll3/744000169278169-site-design-engineer-water-infrastructure) | Ramboll | Arlington, Virginia, , United States | 65 |  |
@@ -21,9 +25,9 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 | 12:46 PM | [Engineering - Cloud Security - Security Architecture & Platform Engin…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635) | Goldman Sachs | Seattle, WA, United States | 85 | entry-level title; 2+ yrs exp |
 | 12:27 PM | [CloudOps Engineer (Remote)](https://jobs.lever.co/rainfocus/18437c65-1f98-4017-bb26-6daaff59f03d) | RainFocus | Any State (remote) | 72 | 0-2 yrs exp |
 | 11:39 AM | [Forward Deployed Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/35b7b10a-dcfb-46d1-8293-e1816887e691) | True Talent Solutions Partners | San Francisco (onsite) | 60 | 3+ yrs exp; staffing/consulting firm: verify it's real |
-| 11:07 AM | [DevOps Engineer (Azure)](https://boards.greenhouse.io/abacusinsights/jobs/8999106002?gh_jid=8999106002) | Abacus Insights | United States (remote) | 57 | 4+ yrs exp |
 | date only | [Production Engineer - Heavy Engineering](https://careersinternational.zohorecruit.com/jobs/Careers/456931000069514426/Production-Engineer-Heavy-Engineering) | Careersinternational | Sharjah, Ash Shariqah (Sharjah), United… | 45 | location unclear |
 | date only | [HPC Operations Engineer - EDA Infrastructure](https://nvidia.eightfold.ai/careers/job/893399514968) | Nvidia | Santa Clara, CA, US; Durham, NC, US; Au… (onsite) | 75 | 2+ yrs exp |
+| date only | [VMware VKS / Tanzu Engineer (Kubernetes)](https://apply.workable.com/pgtek/j/08736C30F2/) | Pgtek | United States (remote) | 57 | 4+ yrs exp |
 | 10:48 AM | [Python DevOps Engineer II, Security](https://www.esri.com/careers/5328146007?gh_jid=5328146007) | Esri | Redlands, CA | 70 | 2+ yrs exp |
 | 10:13 AM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000169253470-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 60 | 4+ yrs exp |
 | 3:10 AM | [Senior Platform Engineer](https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101) | Prolific | New York, Hybrid (hybrid) | 60 | senior title, years not stated |
@@ -115,6 +119,8 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:07 PM (seen) | [Senior Azure Virtual Desktop AVD Engineer](https://nssfed.catsone.com/careers/1396-General/jobs/16885737-Senior-Azure-Virtual-Desktop-AVD-Engineer/) | Nssfed |  | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| 5:07 PM (seen) | [DevOps Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oDLgBfwZ) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:59 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=59fca267-6469-44e2-baa7-9b240075615b&ccId=19000101_000001&jobId=9200931451118_53&lang=en_US) | 59Fca267 6469 44E2 Baa7 9B240… | Osseo, WI | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 4:37 PM (seen) | [Cloud Engineer IIIAzure Infrastructure VMs Storage](https://nssfed.catsone.com/careers/1396-General/jobs/16885728-Cloud-Engineer-IIIAzure-Infrastructure-VMs--Storage/) | Nssfed |  | 50 | rules: needs: must be U.S. Citizen |
 | 4:35 PM | [Data Engineer - Data Infrastructure](https://job-boards.greenhouse.io/obsidiansecurity/jobs/5521532008) | Obsidiansecurity | Palo Alto, California, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -266,8 +272,6 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 | 5:51 PM | [Security Plant Systems Administrator](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22986) | Hdkk Fa Us6 Oraclecloud Com | Beverly Hills, CA, United States | 25 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 3:16 PM | [Microsoft System Administrator - Senior](https://job-boards.greenhouse.io/9thwayinsignia/jobs/5518903008) | 9th Way Insignia | Washington, District of Columbia, Unite… | 30 | rules: 10+ yrs exp; senior title; needs: public trust clearance |
 | date only | [System/Network Engineer](https://foxconnassemblyllc.applytojob.com/apply/nzKtqQgWKp/SystemNetwork-Engineer) | Foxconn Industrial Internet | Houston, TX | 38 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 4:40 PM | [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382) | Mind Computing | US Only (remote) | 30 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
-| 4:20 PM | [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381) | Mind Computing | US Only (remote) | 30 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 8:01 PM | [Data Engineer - Java Fullstack & Cloud Database Engineering](https://careers.capgemini.com/job/New-York-Data-Engineer-Java-Fullstack-&-Cloud-Database-Engineering/1459447233/) | Capgemini | New York, United States | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 13 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 
