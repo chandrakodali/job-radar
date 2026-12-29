@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Tue Dec 29, 12:53 PM CST from 17,114 company job boards and other sources.
+**15 jobs**, newest first. Updated Tue Dec 29, 1:30 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-39 repeat listings (same company and title in another place or on another source) are merged into one row.
+40 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
+Coverage check: of 2,149 matching jobs that job sites and feeds listed this week, 656 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (3)
+Jump to: [Tue 29 (4)](#tuesday-dec-29-4) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
+
+## Tuesday, Dec 29 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:46 PM | [Engineering - Cloud Security - Security Architecture & Platform Engin…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635) | Goldman Sachs | Seattle, WA, United States | 70 | entry-level title; 2+ yrs exp; requires Java |
 | date only | [Software Development Engineer](https://dth.avature.net/en_US/careers/JobDetail/Software-Development-Engineer/27852) | Delta Global Technology Hub |  | 45 | location unclear; requires Java |
 | 9:40 AM | [Software Engineer III (Full Stack)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800611) | JP Morgan Chase | Jersey City, NJ, United States | 45 | 3+ yrs exp; senior title; requires Java |
 | 5:10 AM | [Java Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017643736-java-developer) | Cityofnewyork | New York City, NY, United States | 65 |  |
@@ -42,12 +45,14 @@ Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | 9:58 AM | [Senior Software Engineer - Java (ENS/Portal) (All Genders)](https://f24.jobs.personio.de/job/2949708) | F24 Jobs Personio De | Zagreb / HR | 50 | senior title, years not stated; location unclear |
 | 9:07 AM | [Full Stack Developer](https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece) | Jobgether | US (remote) | 47 | requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (31)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (30)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:30 PM (seen) | [Enterprise FullStack Software Engineer Java Vuejs Elasticsearch](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16885484-Enterprise--FullStack-Software-Engineer--Java-Vuejs-Elasticsearch/) | Erias |  | 40 | rules: 4+ yrs exp; location unclear; needs: security clearance |
+| 1:09 PM | [Java Developer (MMIS - 8 years + experience)](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27775) | Conduent | Remote US, United States (hybrid) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:43 AM | [Senior Software Engineer, Data Infrastructure](https://careers.roblox.com/jobs/8042572?gh_jid=8042572) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:02 AM | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000169261335-senior-full-stack-java-engineer-cx-domain-) | Miratech1 | Atlanta, GA, United States +7 more (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:10 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169244379-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
@@ -75,9 +80,6 @@ Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | 4:38 PM | [Senior Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693824) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 8+ yrs exp; senior title; requires Java; needs: U.S. Citizensh… |
 | 4:34 PM | [Software Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917693818) | Mtsi Va | St. Louis, MO, US (onsite) | 35 | rules: 9+ yrs exp; requires Java; needs: U.S. Citizenship is required |
 | 2:01 PM (seen) | [Enterprise Software Engineer Java REGEX Python](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16884285-Enterprise--Software-Engineer--Java-REGEX-Python/) | Erias |  | 25 | rules: 14+ yrs exp; location unclear; needs: security clearance |
-| 12:58 PM | [Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-9?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Lemon.io | Remote, US (Anywhere in the World) (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
-| 12:58 PM | [Software Engineer I](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104127) | Hcyc Fa Us2 Oraclecloud Com | Boston, MA, United States | 35 | rules: entry-level title; 6+ yrs exp; requires Java; asks for 6+ year… |
-| date only | [Software Engineer](https://ngc.eightfold.ai/careers/job/1340076118027) | Ngc | Hollywood, MD, US (onsite) | 65 | rules: 0-2 yrs exp; requires Java; needs: Secret Clearance |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
