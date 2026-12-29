@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**77 jobs**, newest first. Updated Mon Dec 28, 5:59 PM CST from 17,114 company job boards and other sources.
+**76 jobs**, newest first. Updated Mon Dec 28, 6:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Mon 28 (12)](#monday-dec-28-12) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (5)](#monday-dec-21-5)
+Coverage check: of 2,049 matching jobs that job sites and feeds listed this week, 743 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Monday, Dec 28 (12)
+Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (3)](#monday-dec-21-3)
+
+## Monday, Dec 28 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:04 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b) | Adaption Labs | Bay Area; San Francisco; Ireland (hybrid) | 70 |  |
 | 4:34 PM | [Senior DevOps Engineer](https://jobs.ashbyhq.com/pangramlabs/a6e868e1-da65-4415-b4c6-c226c912f1d6) | Pangram Labs | New York City (onsite) | 65 | 4+ yrs exp; senior title |
 | 3:21 PM | [Windows Systems & Infrastructure Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=39644c48-90d0-4034-8ac5-98fb204745ea&ccId=19000101_000001&jobId=9201328005430_9&lang=en_US) | 39644C48 90D0 4034 8Ac5 98Fb2… | US | 65 |  |
 | 2:40 PM | [data engineer II, Cloud FinOps & Cost Analytics (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082556515) | Starbucks | Seattle, WA, US (onsite) | 60 | 2+ yrs exp |
@@ -110,17 +113,15 @@ Jump to: [Mon 28 (12)](#monday-dec-28-12) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 5:08 AM | [Assistant Cloud Administrator for the Division of HPD TECH](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017580036-assistant-cloud-administrator-for-the-division-of-hpd-tech) | Cityofnewyork | New York City, NY, United States | 75 | 1+ yrs exp |
 | 2:08 AM | [Embedded Linux Software Engineer](https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb) | AeroVect | Atlanta - Onsite (onsite) | 50 | 3+ yrs exp |
 
-## Monday, Dec 21 (5)
+## Monday, Dec 21 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:58 PM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/355080) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 55 | 4+ yrs exp; senior title; repost |
 | 7:05 PM | [Cloud Network Engineer II (Anchorage, Alaska)](https://edqv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21003818) | GCI | Anchorage, AK, United States | 55 | 4+ yrs exp |
 | 6:40 PM | [Software Engineer, Client Infrastructure](https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8) | Braintrust | Remote; New York City; Seattle; Remote (hybrid) | 70 |  |
-| 6:04 PM | [Mid Data Platform Engineer](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017575126-mid-data-platform-engineer) | SBTGlobalInc | Plano, TX, United States | 60 | 3+ yrs exp |
-| 6:01 PM | [PR Specialist, AI Infrastructure](https://job-boards.greenhouse.io/asteralabs/jobs/4765624005) | Astera Labs | San Jose, California, United States | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (176)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (173)
 
 <details><summary>Show</summary>
 
@@ -292,9 +293,6 @@ Jump to: [Mon 28 (12)](#monday-dec-28-12) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 2:01 AM | [Senior Systems Administrator](https://jobs.lever.co/jobgether/0f97ab82-3c6c-425c-be80-897d58c19400) | Jobgether | US (remote) | 27 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 11:00 PM | [Network Administrator I](https://jobs.dayforcehcm.com/en-US/ipg/ipg/jobs/7833) | Ipg | Fruitville, FL, US; Venice, FL, US; Bra… | 70 | rules: entry-level title; 1+ yrs exp; adjacent title, little DevOps/c… |
 | 9:55 PM | [IT Systems Administrator](https://ralliant.eightfold.ai/careers/job/1133915017803) | Ralliant | IN (remote) | 22 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
-| 6:08 PM | [Infrastructure Engineer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017575226--infrastructure-engineer-korean-bilingual-) | SBTGlobalInc | Auburn Hills, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:02 PM | [Senior Threat Intelligence Platform Engineer](https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296) | Coinbase | Remote - USA (remote) | 47 | rules: 5+ yrs exp; senior title; E-Verify; asks for 5+ years of exper… |
-| 5:45 PM | [Senior IT Network Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8241018003) | Rocket Lab USA | Long Beach, CA | 40 | rules: entry-level title; 9+ yrs exp; senior title; needs: must be a … |
 | 4:40 PM | [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382) | Mind Computing | US Only (remote) | 30 | rules: 8+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | 4:20 PM | [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381) | Mind Computing | US Only (remote) | 30 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: security cleara… |
 | date only | [Linux Systems Administrator, Lab Infrastructure](https://nvidia.eightfold.ai/careers/job/893396981810) | Nvidia | Santa Clara, CA, US (onsite) | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
