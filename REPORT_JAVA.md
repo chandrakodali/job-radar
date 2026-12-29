@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Tue Dec 29, 11:53 AM CST from 17,114 company job boards and other sources.
+**14 jobs**, newest first. Updated Tue Dec 29, 12:30 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 39 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,143 matching jobs that job sites and feeds listed this week, 652 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
 
@@ -42,12 +44,13 @@ Jump to: [Tue 29 (3)](#tuesday-dec-29-3) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | 9:58 AM | [Senior Software Engineer - Java (ENS/Portal) (All Genders)](https://f24.jobs.personio.de/job/2949708) | F24 Jobs Personio De | Zagreb / HR | 50 | senior title, years not stated; location unclear |
 | 9:07 AM | [Full Stack Developer](https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece) | Jobgether | US (remote) | 47 | requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (30)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (31)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:43 AM | [Senior Software Engineer, Data Infrastructure](https://careers.roblox.com/jobs/8042572?gh_jid=8042572) | Roblox | San Mateo, CA, United States | 30 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 11:02 AM | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000169261335-senior-full-stack-java-engineer-cx-domain-) | Miratech1 | Atlanta, GA, United States +7 more (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 9:10 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169244379-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 2:10 AM | [Senior Full Stack Java Engineer](https://jobs.lever.co/jobgether/fed60d29-996c-4b3a-838d-5cd51bea8834) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
