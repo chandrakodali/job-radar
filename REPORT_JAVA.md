@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**21 jobs**, newest first. Updated Tue Dec 29, 6:25 AM CST from 17,114 company job boards and other sources.
+**22 jobs**, newest first. Updated Tue Dec 29, 6:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 53 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (1)](#tuesday-dec-29-1) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9)
+Coverage check: of 2,068 matching jobs that job sites and feeds listed this week, 624 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (1)
+Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9)
+
+## Tuesday, Dec 29 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Development Engineer](https://dth.avature.net/en_US/careers/JobDetail/Software-Development-Engineer/27852) | Delta Global Technology Hub |  | 45 | location unclear; requires Java |
 | 5:10 AM | [Java Developer](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017643736-java-developer) | Cityofnewyork | New York City, NY, United States | 65 |  |
 
 ## Friday, Dec 25 (1)
