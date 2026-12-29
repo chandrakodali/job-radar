@@ -1,12 +1,10 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**12 jobs**, newest first. Updated Tue Dec 29, 11:03 AM CST from 17,069 company job boards and other sources.
+**12 jobs**, newest first. Updated Tue Dec 29, 11:27 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 9 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 654 matching jobs that job sites and feeds listed this week, 293 (44%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (5)](#tuesday-dec-22-5)
 
@@ -47,7 +45,7 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 2:21 PM | [Senior Network Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355180) | Oracle | Nashville, TN, United States | 50 | senior title, years not stated; repost |
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | entry-level title; senior title, years not stated; network work in th… |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (34)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (32)
 
 <details><summary>Show</summary>
 
@@ -81,10 +79,8 @@ Jump to: [Mon 28 (3)](#monday-dec-28-3) · [Sun 27 (1)](#sunday-dec-27-1) · [Th
 | 8:37 PM | [Senior Citrix Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752157) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:33 PM | [Senior Windows Administrator (Systems Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752137) | CompQsoft, Inc. | Radford, VA, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 8:07 PM | [IT Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751930) | Tanaq Technical Services | Silver Spring, MD, United States | 50 | rules: 3+ yrs exp; E-Verify; network work in the text; needs: Secret … |
-| 4:38 PM | [Mid-Level Systems Administrator #TS999](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4184cb67-fb9d-40ea-8c3c-8a85d93caa67&ccId=19000101_000001&jobId=9201301701555_1&lang=en_US) | 4184Cb67 Fb9D 40Ea 8C3C 8A85D… | Lexington Park, MD | 45 | rules: 3+ yrs exp; network work in the text; needs: Security Clearance |
 | 2:36 PM | [IBM Z System Engineer - Network](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23901) | EXL | Buffalo, New York, United States (hybrid) | 35 | rules: 8+ yrs exp; network work in the text; asks for 8+ years of exp… |
 | 2:23 PM | [Network Administrator (Network Administrator – Senior)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752072) | Bb5Fb5F2 6241 4F11 99Fe 95346… | USA | 45 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
-| 11:03 AM | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | Remote - United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 28 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 | date only | [Hiring - Senior Cross Functional Systems Engineer - Dallas/Jersey/Tam…](https://apply.workable.com/stradit/j/452EBE5167/) | Stradit | Dallas, Texas, United States +2 more | 15 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 
