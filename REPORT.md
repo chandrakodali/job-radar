@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Tue Dec 29, 4:00 PM CST from 17,114 company job boards and other sources.
+**67 jobs**, newest first. Updated Tue Dec 29, 4:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,309 matching jobs that job sites and feeds listed this week, 873 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (2)](#tuesday-dec-22-2)
 
@@ -110,13 +112,18 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 | 5:50 PM | [IT Infrastructure Engineer](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5518804008) | Denverbroncosteamllc | Englewood, CO | 60 | 3+ yrs exp |
 | 4:42 PM | [Contracts Specialist, Infrastructure Procurement](https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826) | Cloudflare | Hybrid (hybrid) | 85 | 2+ yrs exp; no future H-1B sponsorship; priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (148)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (154)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:59 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=59fca267-6469-44e2-baa7-9b240075615b&ccId=19000101_000001&jobId=9200931451118_53&lang=en_US) | 59Fca267 6469 44E2 Baa7 9B240… | Osseo, WI | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 4:07 PM (seen) | [Cloud Engineer III](https://nssfed.catsone.com/careers/1396-General/jobs/16885720-Cloud-Engineer-III/) | Nssfed |  | 40 | rules: senior title, years not stated; needs: must be U.S. Citizen |
+| 3:51 PM | [Oracle Cloud Infrastructure Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521514008) | Lightfeatheriollc | Washington, DC | 45 | rules: 5+ yrs exp; needs: Secret clearance |
+| 3:50 PM | [GCP Cloud/DevOps Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521513008) | Lightfeatheriollc | Washington, DC | 60 | rules: 4+ yrs exp; needs: security clearance |
+| 3:49 PM | [Azure Cloud Security Engineer](https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521512008) | Lightfeatheriollc | Washington, DC | 60 | rules: 3+ yrs exp; needs: security clearance |
+| 3:47 PM | [(TX) Field Deployment Engineer, Aerospace & Defense](https://jobs.ashbyhq.com/Relling/3552f69b-018c-45b2-911f-9e7b8597ba16) | Relling | Dallas (onsite) | 65 | rules: 2+ yrs exp; needs: security clearance |
 | 3:24 PM | [Infrastructure Engineer](https://jobs.smartrecruiters.com/Loram1/3743990017657626-infrastructure-engineer) | Loram | Hamel, MN, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 1:54 PM | [Senior Cloud Infrastructure Engineer (Azure & AWS)](https://job-boards.greenhouse.io/pointc/jobs/5513138008) | Point C | United States - Remote (remote) | 42 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 1:42 PM | [Senior Network Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244958003) | Telnyx54 | United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
@@ -129,6 +136,7 @@ Jump to: [Tue 29 (15)](#tuesday-dec-29-15) · [Mon 28 (15)](#monday-dec-28-15) �
 | date only | [Sr System Administrator, CP-03-0088](https://jobs.jobvite.com/cyberbatinc/job/otCgBfwG) | Cyber B.A.T. Inc | Laurel, Maryland, United States | 30 | rules: 15+ yrs exp; senior title; needs: active TS/SCI |
 | date only | [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, A…](https://www.amazon.jobs/en/jobs/10638667/asic-failure-analysis-and-reliability-engineer-silicon-operations-amz-leo-supply-chain-procurement) | Amazon Kuiper Manufacturing E… | Sunnyvale, California, USA | 30 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [IT Network Engineer](https://hayselectricalservices.applytojob.com/apply/I3kgiP9LTX/IT-Network-Engineer) | Hays Electrical Services | Houston, TX | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| date only | [Senior Systems Development Engineer, RSCI Collaborative Services](https://www.amazon.jobs/en/jobs/10638922/senior-systems-development-engineer-rsci-collaborative-services) | Amazon Development Center U.S… | Herndon, Virginia, USA | 45 | rules: 5+ yrs exp; senior title; needs: Security Clearance |
 | 10:55 AM | [Sr. AI DevOps Developer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017650576-sr-ai-devops-developer-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 9+ yrs exp; senior title; asks for 9+ years of experience |
 | 10:55 AM | [Network Administrator](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739112006) | STR | Woburn, MA | 60 | rules: 2+ yrs exp; needs: security clearance |
 | 9:08 AM | [Senior DevSecOps Engineer](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739087006) | STR | Atlanta, GA | 55 | rules: senior title, years not stated; needs: Security Clearance |
