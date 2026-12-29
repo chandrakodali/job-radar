@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**21 jobs**, newest first. Updated Tue Dec 29, 8:53 AM CST from 17,114 company job boards and other sources.
+**20 jobs**, newest first. Updated Tue Dec 29, 9:30 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 53 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (8)](#tuesday-dec-22-8)
+Coverage check: of 2,104 matching jobs that job sites and feeds listed this week, 637 (30%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (7)](#tuesday-dec-22-7)
 
 ## Tuesday, Dec 29 (2)
 
@@ -41,7 +43,7 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | 9:58 AM | [Senior Software Engineer - Java (ENS/Portal) (All Genders)](https://f24.jobs.personio.de/job/2949708) | F24 Jobs Personio De | Zagreb / HR | 50 | senior title, years not stated; location unclear |
 | 9:07 AM | [Full Stack Developer](https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece) | Jobgether | US (remote) | 47 | requires Java |
 
-## Tuesday, Dec 22 (8)
+## Tuesday, Dec 22 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -52,7 +54,6 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Fri 25 (1)](#friday-dec-25-1) · [T
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2033185EXTERNALENGLOBAL) | Cisco | Research Triangle Park, North Carolina,… | 40 | 3+ yrs exp; requires Java |
 | date only | [Arquiteto de Software - JAVA E/OU PHP](https://spassu.zohorecruit.com/jobs/Careers/678402000032972335/Arquiteto-de-Software-JAVA-E-OU-PHP) | Spassu |  (remote) | 50 | location unclear |
 | 9:42 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818865) | JP Morgan Chase | New York, NY, United States | 60 | 3+ yrs exp; senior title |
-| 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (33)
 
@@ -60,11 +61,11 @@ Jump to: [Tue 29 (2)](#tuesday-dec-29-2) · [Fri 25 (1)](#friday-dec-25-1) · [T
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 9:10 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169244379-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 2:10 AM | [Senior Full Stack Java Engineer](https://jobs.lever.co/jobgether/fed60d29-996c-4b3a-838d-5cd51bea8834) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 12:44 AM | [Senior Software Engineer, Growth](https://jobs.ashbyhq.com/airwallex/bb4b0d82-a68f-4949-9357-dc79a3636ab9) | Airwallex | US - Seattle +1 more (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Senior Java Developer](https://vivsofttechnologiesfa.applytojob.com/apply/71OML0Xr67/Senior-Java-Developer) | VivSoft Technologies | Herndon, VA (remote) | 42 | rules: 7+ yrs exp; senior title; needs: Secret clearance |
 | 9:55 AM | [Senior Software Development Engineer, Party & Account Services](https://jobs.ashbyhq.com/drivewealth/88e0bd26-04c5-4e58-92ef-d0130c992a65) | DriveWealth | Chicago, IL (hybrid) | 30 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; require… |
-| 9:47 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169136739-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
 | 9:13 AM | [Senior Backend Engineer (EST)](https://jobs.ashbyhq.com/HUMAN/5ce4fb2a-88a9-48a9-bd02-465620499d4c) | Human | United States (remote) | 27 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | 8:00 AM | [Software Engineer (Multiple Positions Available)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815898) | JP Morgan Chase | Palo Alto, CA, United States | 30 | rules: 5+ yrs exp; requires Java; asks for 5+ years of experience |
 | 5:49 AM | [Senior Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000169106119-senior-full-stack-java-engineer) | Miratech1 | US, US, United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
