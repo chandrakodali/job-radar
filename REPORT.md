@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**74 jobs**, newest first. Updated Mon Dec 28, 7:30 PM CST from 17,114 company job boards and other sources.
+**74 jobs**, newest first. Updated Mon Dec 28, 7:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 14 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,072 matching jobs that job sites and feeds listed this week, 755 (36%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (6)](#thursday-dec-24-6) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (24)](#tuesday-dec-22-24) · [Mon 21 (1)](#monday-dec-21-1)
 
@@ -117,7 +119,7 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [
 |---|---|---|---|---:|---|
 | 9:58 PM | [Senior Software Engineer, Core Infrastructure](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobearch/job/355080) | Eeho Fa Us2 Oraclecloud Com | Nashville, TN, United States | 55 | 4+ yrs exp; senior title; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (172)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (169)
 
 <details><summary>Show</summary>
 
@@ -263,9 +265,6 @@ Jump to: [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1) · [
 | 11:45 AM | [Network Operations Engineering Senior Associate](https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215466) | DTCC | Tampa, FL, United States | 50 | rules: entry-level title; senior title, years not stated; adjacent ti… |
 | 11:14 AM | [Field / Deployment Engineer](https://jobs.ashbyhq.com/Clera/3977f7dd-bb7c-4f79-843d-5ef35d9a3679) | Clera | San Francisco (onsite) | 35 | rules: 10+ yrs exp; needs: U.S. citizenship required |
 | 11:03 AM | [Senior Network Engineer - 3rd Shift](https://jobs.ashbyhq.com/Vultr/cf232119-75cb-4748-9b15-5ddc57e23e67) | Vultr | Remote - United States (remote) | 27 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
-| date only | [Power Generation Fossil Reliability Engineer](https://jobs.nexteraenergy.com/job/Palm-Beach-Gardens-Power-Generation-Fossil-Reliability-Engineer-FL-33410/1460566600/) | NextEra Energy | Palm Beach Gardens, FL, United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| date only | [Reliability Engineer, Reliability Lab Operations](https://globalfoundries.eightfold.ai/careers/job/563980770506088) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
-| date only | [Reliability Engineer, Power Development](https://globalfoundries.eightfold.ai/careers/job/563980770506124) | Globalfoundries | SG (onsite) | 50 | rules: location unclear; adjacent title, little DevOps/cloud work in … |
 | date only | [IT Systems Engineer](https://apply.workable.com/infotrack-us/j/BE8E14A11C/) | Infotrack Us | New York, New York, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [SiPh Package Reliability Engineer](https://globalfoundries.eightfold.ai/careers/job/563980770987133) | Globalfoundries | Malta, NY, US (onsite) | 35 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevSecOps Engineer (Midlevel)](https://apply.workable.com/node/j/5794860764/) | Node.Digital | Herndon, Virginia, United States | 65 | rules: needs: security clearance |
