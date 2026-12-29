@@ -1,26 +1,30 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**61 jobs**, newest first. Updated Tue Dec 29, 1:00 PM CST from 17,114 company job boards and other sources.
+**64 jobs**, newest first. Updated Tue Dec 29, 1:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-2 repeat listings (same company and title in another place or on another source) are merged into one row.
+3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (7)](#tuesday-dec-29-7) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
+Coverage check: of 2,281 matching jobs that job sites and feeds listed this week, 860 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (7)
+Jump to: [Tue 29 (9)](#tuesday-dec-29-9) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (5)](#tuesday-dec-22-5)
+
+## Tuesday, Dec 29 (9)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:46 PM | [Engineering - Cloud Security - Security Architecture & Platform Engin…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635) | Goldman Sachs | Seattle, WA, United States | 85 | entry-level title; 2+ yrs exp |
 | 12:27 PM | [CloudOps Engineer (Remote)](https://jobs.lever.co/rainfocus/18437c65-1f98-4017-bb26-6daaff59f03d) | RainFocus | Any State (remote) | 72 | 0-2 yrs exp |
 | 11:39 AM | [Forward Deployed Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/35b7b10a-dcfb-46d1-8293-e1816887e691) | True Talent Solutions Partners | San Francisco (onsite) | 60 | 3+ yrs exp; staffing/consulting firm: verify it's real |
 | 11:07 AM | [DevOps Engineer (Azure)](https://boards.greenhouse.io/abacusinsights/jobs/8999106002?gh_jid=8999106002) | Abacus Insights | United States (remote) | 57 | 4+ yrs exp |
 | date only | [Production Engineer - Heavy Engineering](https://careersinternational.zohorecruit.com/jobs/Careers/456931000069514426/Production-Engineer-Heavy-Engineering) | Careersinternational | Sharjah, Ash Shariqah (Sharjah), United… | 45 | location unclear |
+| date only | [HPC Operations Engineer - EDA Infrastructure](https://nvidia.eightfold.ai/careers/job/893399514968) | Nvidia | Santa Clara, CA, US; Durham, NC, US; Au… (onsite) | 75 | 2+ yrs exp |
 | 10:48 AM | [Python DevOps Engineer II, Security](https://www.esri.com/careers/5328146007?gh_jid=5328146007) | Esri | Redlands, CA | 70 | 2+ yrs exp |
 | 10:13 AM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000169253470-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 60 | 4+ yrs exp |
 | 3:10 AM | [Senior Platform Engineer](https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101) | Prolific | New York, Hybrid (hybrid) | 60 | senior title, years not stated |
 
-## Monday, Dec 28 (14)
+## Monday, Dec 28 (15)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -30,6 +34,7 @@ Jump to: [Tue 29 (7)](#tuesday-dec-29-7) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 2:40 PM | [data engineer II, Cloud FinOps & Cost Analytics (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082556515) | Starbucks | Seattle, WA, US (onsite) | 60 | 2+ yrs exp |
 | 2:22 PM | [DevOps Engineer](https://jobs.workable.com/view/gsmsPT2R8c69YQVA2LGJSV/hybrid-devops-engineer-in-leawood-at-euronet-worldwide%2C-inc.) | Euronet Worldwide, Inc. | Leawood, Kansas (hybrid) | 70 |  |
 | 2:07 PM (seen) | [IT Operations Engineer - Onsite Mt Laurel NJ 2nd Shift.](https://bluemantis.pinpointhq.com/en/postings/931a9c03-7530-4e9a-b3a9-eefd11ca5b19) | Bluemantis | Onsite (onsite) | 40 |  |
+| 1:00 PM | [Cloud Services Software Engineer](https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558) | NVIDIA | US Only (remote) | 50 |  |
 | 12:45 PM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/990e99ef-f073-4eb5-9cde-2015f288bf27) | True Talent Solutions Partners | San Francisco (onsite) | 60 | 4+ yrs exp; staffing/consulting firm: verify it's real; repost |
 | 11:10 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/b3c237d3-53e2-431c-aac3-817d991ccf54) | Clera | San Francisco (onsite) | 80 | 0-2 yrs exp; repost |
 | 11:10 AM | [DevOps Engineer - Mid-Level](https://jobs.workable.com/view/fRAp98CUByRayXWpRdbPA3/remote-devops-engineer---mid-level-in-united-states-at-j-mack-technologies) | J-Mack Technologies | Remote, US (remote) | 62 |  |
@@ -104,13 +109,14 @@ Jump to: [Tue 29 (7)](#tuesday-dec-29-7) · [Mon 28 (14)](#monday-dec-28-14) · 
 | 3:43 PM | [Senior AI Infrastructure Engineer - Model Training](https://job-boards.greenhouse.io/kodiak/jobs/4555619009) | Kodiak Robotics | Mountain View, CA | 75 | 2+ yrs exp; senior title |
 | 3:34 PM | [Databricks Platform Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ac19c2c-cd24-4fd1-8ab6-b1d93b864c78&ccId=19000101_000001&jobId=9201081162478_3&lang=en_US) | 2Ac19C2C Cd24 4Fd1 8Ab6 B1D93… | Huntsville, AL | 70 | E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (159)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (160)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 4:59 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=59fca267-6469-44e2-baa7-9b240075615b&ccId=19000101_000001&jobId=9200931451118_53&lang=en_US) | 59Fca267 6469 44E2 Baa7 9B240… | Osseo, WI | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 12:54 PM | [Systems Engineer-Server, Storage & Virtualization Platform](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169273539-systems-engineer-server-storage-virtualization-platform) | City of Philadelphia | Philadelphia, PA, United States | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:37 PM (seen) | [Systems Engineer Avionics Network Switch](https://realtime.catsone.com/careers/42508-Real-Time-Consulting/jobs/16885469-Systems-Engineer--Avionics-Network-Switch/) | Realtime |  | 30 | rules: no future H-1B sponsorship; needs: security clearance |
 | 11:43 AM | [Senior Software Engineer, Data Infrastructure](https://careers.roblox.com/jobs/8042572?gh_jid=8042572) | Roblox | San Mateo, CA, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:29 AM | [Cloud Infrastructure & Telephony Engineer](https://job-boards.greenhouse.io/pointc/jobs/5513129008) | Point C | United States - Remote (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
