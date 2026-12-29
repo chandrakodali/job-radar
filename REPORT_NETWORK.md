@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Tue Dec 29, 5:34 PM CST from 17,069 company job boards and other sources.
+**12 jobs**, newest first. Updated Tue Dec 29, 5:57 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 668 matching jobs that job sites and feeds listed this week, 298 (44%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1) · [Tue 22 (2)](#tuesday-dec-22-2)
+Jump to: [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1)
 
 ## Tuesday, Dec 29 (4)
 
@@ -46,13 +44,6 @@ Jump to: [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [S
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:17 AM | [IT Systems Administrator](https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c) | OpenArt AI | San Carlos, California, USA (hybrid) | 50 | 3+ yrs exp; network work in the text |
-
-## Tuesday, Dec 22 (2)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 5:50 PM | [IT Infrastructure Engineer](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5518804008) | Denverbroncosteamllc | Englewood, CO | 45 | 3+ yrs exp; network work in the text |
-| 5:37 PM | [Network Engineer](https://jobs.workable.com/view/aMTrwzpEifcGdf8U7sXyHg/hybrid-network-engineer-in-san-diego-at-san-diego-county-regional-airport-authority) | San Diego County Regional Air… | San Diego, California (hybrid) | 70 |  |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (35)
 
