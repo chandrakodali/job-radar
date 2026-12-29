@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**20 jobs**, newest first. Updated Tue Dec 29, 12:26 AM CST from 17,114 company job boards and other sources.
+**20 jobs**, newest first. Updated Tue Dec 29, 1:02 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 53 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,003 matching jobs that job sites and feeds listed this week, 604 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8) · [Tue 22 (9)](#tuesday-dec-22-9)
 
@@ -48,12 +50,13 @@ Jump to: [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [
 | 9:26 AM | [Software Security Engineer (all genders)](https://starface.jobs.personio.de/job/2947911) | Starface Jobs Personio De | Karlsruhe - STARFACE, DE | 50 | requires Java |
 | 8:06 AM | [Fullstack Software Engineer](https://jobs.ashbyhq.com/lilt-corporate/d552028e-a952-4293-a3fe-583a221863e9) | Lilt Corporate | Indianapolis, IN (hybrid) | 65 | 2+ yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (31)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (32)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:44 AM | [Senior Software Engineer, Growth](https://jobs.ashbyhq.com/airwallex/bb4b0d82-a68f-4949-9357-dc79a3636ab9) | Airwallex | US - Seattle +1 more (hybrid) | 35 | rules: 5+ yrs exp; senior title; requires Java; asks for 5+ years of … |
 | date only | [Senior Java Developer](https://vivsofttechnologiesfa.applytojob.com/apply/71OML0Xr67/Senior-Java-Developer) | VivSoft Technologies | Herndon, VA (remote) | 42 | rules: 7+ yrs exp; senior title; needs: Secret clearance |
 | 9:55 AM | [Senior Software Development Engineer, Party & Account Services](https://jobs.ashbyhq.com/drivewealth/88e0bd26-04c5-4e58-92ef-d0130c992a65) | DriveWealth | Chicago, IL (hybrid) | 30 | rules: 10+ yrs exp; senior title; no future H-1B sponsorship; require… |
 | 9:47 AM | [Senior Java Full Stack Developer – Equities Trading Platform](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169136739-senior-java-full-stack-developer-equities-trading-platform) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; senior title; staffing/consulting firm: verify it… |
