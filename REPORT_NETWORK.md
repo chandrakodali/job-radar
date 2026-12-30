@@ -1,14 +1,16 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Wed Dec 30, 3:26 PM CST from 17,114 company job boards and other sources.
+**18 jobs**, newest first. Updated Wed Dec 30, 4:03 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (6)](#wednesday-dec-30-6) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2)
+Coverage check: of 563 matching jobs that job sites and feeds listed this week, 226 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (6)
+Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2)
+
+## Wednesday, Dec 30 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -18,6 +20,7 @@ Jump to: [Wed 30 (6)](#wednesday-dec-30-6) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 | 10:46 AM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665151-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | 3+ yrs exp |
 | 10:21 AM | [Network Operations Center (NOC) Engineer II](https://job-boards.greenhouse.io/trace3/jobs/8522290?gh_jid=8522290) | Trace3 | Louisville | 55 | 2+ yrs exp; network work in the text |
 | 7:03 AM (seen) | [Network Analyst Mid](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16882417-Network-Analyst--Mid/) | Athenatechgrp |  | 55 | 2+ yrs exp; location unclear |
+| 3:00 AM | [Network Administrator](https://jobs.dayforcehcm.com/en-US/canyoncounty/CANDIDATEPORTAL/jobs/1032) | Canyoncounty | Caldwell, ID, US | 60 | 4+ yrs exp |
 
 ## Tuesday, Dec 29 (4)
 
