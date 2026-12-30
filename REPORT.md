@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Wed Dec 30, 8:07 AM CST from 17,069 company job boards and other sources.
+**66 jobs**, newest first. Updated Wed Dec 30, 8:29 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,279 matching jobs that job sites and feeds listed this week, 870 (38%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (21)](#wednesday-dec-23-21)
+Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (19)](#wednesday-dec-23-19)
 
 ## Wednesday, Dec 30 (4)
 
@@ -87,7 +85,7 @@ Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 12:16 AM | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Langchain | Remote - Europe; New York, NY (remote) | 52 | senior title, years not stated |
 
-## Wednesday, Dec 23 (21)
+## Wednesday, Dec 23 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -110,8 +108,6 @@ Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | date only | [Site Reliability Engineer – Caching Platforms, Vice-President / Alpha…](https://morganstanley.eightfold.ai/careers/job/549801797735) | Morganstanley | Alpharetta, GA, US (onsite) | 65 | no future H-1B sponsorship |
 | date only | [Platform Engineer](https://apply.workable.com/raydar/j/1F193E0B95/) | Raydar | San Francisco, California, United States | 65 |  |
 | date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628463/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Dallas, Texas, USA | 60 | 3+ yrs exp |
-| 8:28 AM | [Customer Reliability Engineer](https://jobs.ashbyhq.com/Vultr/32789093-2cfc-4a66-a657-3e28bb21c9d3) | Vultr | Remote - United States (remote) | 57 | 4+ yrs exp |
-| 8:21 AM | [Senior AI Cloud Engineer](https://jobs.workable.com/view/hLtnECVd6yGVP2AXAZb4oS/remote-senior-ai-cloud-engineer-in-united-states-at-prominence-advisors) | Prominence Advisors | Remote, US (remote) | 47 | senior title, years not stated; no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (144)
 
