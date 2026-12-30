@@ -1,14 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Wed Dec 30, 9:02 AM CST from 17,069 company job boards and other sources.
+**16 jobs**, newest first. Updated Wed Dec 30, 9:24 AM CST from 17,114 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 26 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,044 matching jobs that job sites and feeds listed this week, 635 (31%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
+Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (7)](#wednesday-dec-23-7)
 
 ## Wednesday, Dec 30 (1)
 
@@ -39,7 +37,7 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
-## Wednesday, Dec 23 (8)
+## Wednesday, Dec 23 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -50,7 +48,6 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | 11:16 AM | [Sr Software Engineer II - Digital Banking](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018295) | American Express | Phoenix, AZ, United States (hybrid) | 40 | senior title, years not stated; requires Java |
 | date only | [Full Stack Developer](https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/) | neurohire.ai | United States (remote) | 57 | 0-2 yrs exp; requires Java |
 | 9:58 AM | [Senior Software Engineer - Java (ENS/Portal) (All Genders)](https://f24.jobs.personio.de/job/2949708) | F24 Jobs Personio De | Zagreb / HR | 50 | senior title, years not stated; location unclear |
-| 9:07 AM | [Full Stack Developer](https://jobs.lever.co/jobgether/210ec97a-6dcd-4d00-9820-980d5d002ece) | Jobgether | US (remote) | 47 | requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (26)
 
