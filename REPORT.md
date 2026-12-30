@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Wed Dec 30, 4:59 PM CST from 17,114 company job boards and other sources.
+**57 jobs**, newest first. Updated Wed Dec 30, 5:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,377 matching jobs that job sites and feeds listed this week, 913 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (1)](#wednesday-dec-23-1)
 
@@ -100,12 +102,13 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19
 |---|---|---|---|---:|---|
 | 6:34 PM | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | Tailscale | Remote (United States) (remote) | 72 | priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (117)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (116)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:27 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201139678044_173&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:37 PM (seen) | [Machine Learning Ops/Data Platform Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oeWhBfwM) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:37 PM (seen) | [Observability/Operations Analyst - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/olWhBfwT) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:07 PM | [Microsoft 365 Systems Administrator](https://job-boards.greenhouse.io/aclu/jobs/8988465002) | Aclu | New York, New York, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -218,8 +221,6 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19
 | 11:07 PM | [Senior Cloud Security Engineer (Wiz)](https://jobs.lever.co/jobgether/46713d48-c865-49a6-ab7d-e839c80ff23f) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; senior title; needs: security clearance |
 | 8:27 PM | [Security Engineer, Platform Security](https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61) | Aaru | NYC (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:57 PM | [(LA) Field Deployment Engineer, Shipyard Automation](https://jobs.ashbyhq.com/Relling/f66018df-371d-42ac-9c0c-5946f6348a24) | Relling | Louisiana | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| 5:08 PM | [IT Operations Engineer](https://job-boards.greenhouse.io/assemblyai/jobs/4766950005) | Assemblyai | San Francisco | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:43 PM | [Senior Cloud Developer](https://jobs.lever.co/anavationllc/c2d88c92-cb19-440d-9ace-1c660bcf6e36) | AnaVation | Quantico, VA; Huntsville, AL (onsite) | 50 | rules: 8+ yrs exp; senior title; needs: Active Top Secret |
 | 2:40 PM | [IBM z/OS Systems Administrator](https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482) | Unisys | US Only (remote) | 40 | rules: adjacent title, little DevOps/cloud work in the text |
 | 1:07 PM | [1812 - Site Reliability Engineer (SRE)](https://jobs.workable.com/view/uAce5GH4HSF5ifY63w9FQm/1812---site-reliability-engineer-(sre)-in-san-diego-at-sigma-defense) | Sigma Defense | San Diego, California (onsite) | 63 | rules: needs: security clearance |
 | 8:01 PM | [Data Engineer - Java Fullstack & Cloud Database Engineering](https://careers.capgemini.com/job/New-York-Data-Engineer-Java-Fullstack-&-Cloud-Database-Engineering/1459447233/) | Capgemini | New York, United States | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
