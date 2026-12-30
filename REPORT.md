@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Wed Dec 30, 2:29 PM CST from 17,114 company job boards and other sources.
+**56 jobs**, newest first. Updated Wed Dec 30, 2:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,345 matching jobs that job sites and feeds listed this week, 898 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (11)](#wednesday-dec-30-11) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (2)](#wednesday-dec-23-2)
 
@@ -99,7 +101,7 @@ Jump to: [Wed 30 (11)](#wednesday-dec-30-11) · [Tue 29 (19)](#tuesday-dec-29-19
 | 6:34 PM | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | Tailscale | Remote (United States) (remote) | 72 | priority company |
 | 3:20 PM | [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484) | eBay | US Only (remote) | 37 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (120)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (121)
 
 <details><summary>Show</summary>
 
@@ -115,6 +117,7 @@ Jump to: [Wed 30 (11)](#wednesday-dec-30-11) · [Tue 29 (19)](#tuesday-dec-29-19
 | date only | [Senior Cloud Software Engineer, BB-03-0088](https://jobs.jobvite.com/cyberbatinc/job/oYQgBfwp) | Cyber B.A.T. Inc | Annapolis Junction, Maryland, United St… | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | date only | [Supplier Quality Engineer, (Infrastructure Reliability & Quality Engi…](https://www.amazon.jobs/en/jobs/10638942/supplier-quality-engineer-infrastructure-reliability-quality-engineer) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Senior Infrastructure Engineer, Kubernetes Platform – EDA](https://nvidia.eightfold.ai/careers/job/893399656048) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
+| date only | [System Administrator,  Level 2 (Enterprise Monitoring)](https://independentsoftware.applytojob.com/apply/zigHTeSzPz/System-Administrator-Level-2-Enterprise-Monitoring) | Independent Software | Annapolis Junction, MD | 25 | rules: 15+ yrs exp; needs: active TS |
 | 10:46 AM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665151-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:39 AM | [SAP NS2 Senior Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000169418714-sap-ns2-senior-observability-devops-engineer) | SAPITBusinessSysteme | Newtown Square, Pennsylvania, United St… (hybrid) | 50 | rules: 7+ yrs exp; senior title; needs: Must be a US Citizen |
 | 10:16 AM | [Senior AWS Developer](https://job-boards.greenhouse.io/appnovation/jobs/9003744002) | Appnovation | New York (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
