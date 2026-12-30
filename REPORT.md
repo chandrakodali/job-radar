@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Wed Dec 30, 5:59 AM CST from 17,114 company job boards and other sources.
+**70 jobs**, newest first. Updated Wed Dec 30, 6:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (23)](#wednesday-dec-23-23)
+Coverage check: of 2,254 matching jobs that job sites and feeds listed this week, 860 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (3)
+Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (23)](#wednesday-dec-23-23)
+
+## Wednesday, Dec 30 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Senior DevOps Engineer](https://careers.quality-ai.com/job/Bucharest-Senior-DevOps-Engineer/62737444/) | Qualitest |  | 55 | 3+ yrs exp; senior title; location unclear |
 | 3:06 AM | [Software Engineer, Platform Engineering](https://jobs.lever.co/jobgether/b9724d88-9abb-485a-a314-0a7259205baf) | Jobgether | US (remote) | 62 |  |
 | 1:37 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/obXPzfwg) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 1:36 AM | [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) | Harper Group | San Francisco (onsite) | 70 |  |
@@ -112,12 +115,13 @@ Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 7:14 AM | [Senior Automation Engineer, IT](https://jobs.lever.co/jobgether/6d9b1903-9774-4aca-a363-8a0d1949d71a) | Jobgether | US (remote) | 37 | senior title, years not stated |
 | 6:55 AM | [Applied AI/ML, Python, Cloud- Software Engineer II](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819477) | JP Morgan Chase | Jersey City, NJ, United States | 70 | 2+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (144)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (145)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:55 AM | [Senior DevOps Engineer (Azure)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Proxify AB | Remote, US (Anywhere in the World) (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:44 AM | [Senior Site Reliability Engineer](https://jobs.lever.co/jobgether/fcf12fd5-d86d-4e88-ae10-f86e1d2ca223) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 11:09 PM | [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207766213168_70&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | CA-REMOTE, US | 45 | rules: 6+ yrs exp; senior title; needs: Secret clearance |
 | 5:07 PM (seen) | [Senior Azure Virtual Desktop AVD Engineer](https://nssfed.catsone.com/careers/1396-General/jobs/16885737-Senior-Azure-Virtual-Desktop-AVD-Engineer/) | Nssfed |  | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
