@@ -42,6 +42,7 @@ LLM Query API
 Log API
 Use Cases
 Be Found in AI Search
+Brand Reputation & AI Perception
 Track Your Brand Across AI Engines
 Search Automation
 Competitive Intelligence

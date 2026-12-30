@@ -6,24 +6,50 @@ Join a diverse team dedicated to impacting change to the everyday lives of its c
 Join us
 Join the team
 Our recent positions
+BI & Advanced Analytics Manager
+Full-time Algiers, Algeria
+Nous recherchons un(e) BI & Advanced Analytics Engineer pour rejoindre notre équipe Data et accompagner les équipes métier dans le pilotage de la performance par la donnée. À la croisée de l'ingénierie data, de la Business Intelligence et de la Data Science, vous concevrez des pipelines d'analyse automatisés, des tableaux de bord décisionnels et des modèles de Machine Learning/IA directement orientés vers des cas d'usage concrets et à fort impact business.
+Commercial Strategy
 Compliance Officer (Financial Services)
 Not specified Algiers, Algeria
 Working closely with the Compliance Manager, you will contribute to ensuring regulatory compliance across Yassir's financial services activities, including digital payments and wallet operations.
 Operations
 Senior Copywriter
-Full-time Algiers, Algeria
 We offer on-demand services such as ride-hailing and last-mile delivery. Building on this infrastructure, we are now introducing financial services to help our users pay, save and borrow digitally.
 Brand & Communication
 Data Scientist
-Commercial Strategy
-Juriste Mid/Senior – Corporate & Commercial Legal Counsel
-Sécuriser les activités de Yassir et de ses filiales, principalement en matière contractuelle, commerciale et technologique, et assurer le suivi juridique administratif. Accompagner les directions opérationnelles, anticiper les risques et proposer des solutions adaptées aux enjeux de l’entreprise, sous la supervision du Legal Lead et deputy legal director
-Finance and Legal
 Role
 Team
 Location
 Description
 Algiers, Algeria
+À propos du poste
+Missions Principales
+1. Ingénierie & Automatisation des Analyses :
+Concevoir, développer et automatiser des scripts et pipelines de traitement et d'analyse de données robustes en Python et SQL.
+Garantir la qualité, la fiabilité et la disponibilité des données exploitées par les équipes métier et analytiques.
+Optimiser les requêtes et les flux de données pour assurer des performances optimales à grande échelle.
+2. Business Intelligence & Reporting :
+Concevoir, déployer et maintenir des tableaux de bord (dashboards) et reportings BI clairs, intuitifs et actionnables pour les différents départements (Direction, Opérations, Produit, Finance, Marketing).
+Travailler en étroite collaboration avec les parties prenantes pour recueillir leurs besoins, définir les KPIs pertinents et accompagner la prise de décision.
+3. Machine Learning & Cas d'usage IA :
+Identifier, concevoir et développer des modèles de Machine Learning et des cas d'usage IA répondant à des problématiques métier précises (prévision, segmentation, détection d'anomalies, automatisation intelligente, etc.).
+Assurer l'évaluation, la mise en production et le suivi des performances des modèles déployés.
+4. Vulgarisation & Accompagnement Métier :
+Traduire des besoins opérationnels en solutions techniques et analytiques adaptées.
+Présenter et vulgariser les résultats d'analyses et les recommandations auprès d'interlocuteurs non techniques afin de faciliter leur adoption.
+Profil Recherché
+Compétences Techniques Requises (Must-have) :
+Python (niveau avancé) : Maîtrise solide pour la manipulation de données, l'automatisation et le développement analytique.
+SQL : Excellente maîtrise de l'extraction, de la transformation et de l'optimisation de requêtes complexes.
+Machine Learning & IA : Solide expérience dans la conception et le déploiement de modèles prédictifs et de cas d'usage IA appliqués au business.
+Reporting / BI : Maîtrise des outils de data visualisation et des bonnes pratiques de création de tableaux de bord décisionnels.
+Compétences Appréciées (Nice-to-have) :
+Expérience sur Google Cloud Platform (GCP) (BigQuery, Cloud Storage, Vertex AI, etc.).
+Qualités & Soft Skills :
+Double aisance sur la partie technique (code, data engineering, ML) et sur la partie analyse métier.
+Grande autonomie, rigueur et souci du détail dans le traitement des données.
+Excellent sens de la communication : capacité à comprendre rapidement un enjeu métier et à expliquer des concepts complexes avec simplicité.
 Yassir is looking for a motivated and detail-oriented Compliance Officer to join its Financial Services team in Algiers.
 🔹 Key Responsibilities:
 Support the implementation and monitoring of the company's compliance framework.
@@ -43,7 +69,10 @@ Strong analytical, organizational and communication skills.
 Fluency in Arabic and French; good working knowledge of English.
 Yassir is the leading super App in the Maghreb region set to changing the way daily services are provided. It currently operates in 45 cities across Algeria, Morocco and Tunisia with recent expansions into France, Canada and Sub-Saharan Africa. It is backed (~$200M in funding) by VCs from Silicon Valley, Europe and other parts of the world.
 Helping usher the continent into a digital economy era. We’re not just about serving people - we’re about creating a marketplace to bring people what they need while infusing social values.
+Juriste Mid/Senior – Corporate & Commercial Legal Counsel
+Finance and Legal
 Finalité du poste
+Sécuriser les activités de Yassir et de ses filiales, principalement en matière contractuelle, commerciale et technologique, et assurer le suivi juridique administratif. Accompagner les directions opérationnelles, anticiper les risques et proposer des solutions adaptées aux enjeux de l’entreprise, sous la supervision du Legal Lead et deputy legal director
 Missions et responsabilités
 - Rédiger, analyser, réviser et négocier tout type de contrat
 - Assurer la rédaction de contrats, notamment commerciaux, de partenariat, de sponsoring, de prestation de services, de sous-traitance, de licence et de cession de droits.
@@ -111,27 +140,6 @@ Calme, patient
 Force de persuasion et ténacité
 Résistant au stress
 Maîtrise de l’outil informatique
-Chef De Produit Marketing (Agence de voyage)
-Marketing
-MISSIONS PRINCIPALES :
-Le Chef de Produit Tourisme est chargé de concevoir, développer et gérer les offres touristiques de l'agence afin de répondre aux attentes des clients, renforcer l'attractivité des produits et contribuer au développement commercial de l'entreprise.
-TÂCHES :
-Concevoir et développer des offres touristiques : séjours, circuits, voyages organisés et packages.
-Identifier les destinations et sélectionner les prestataires touristiques.
-Négocier et gérer les partenariats avec les hôtels, compagnies aériennes et autres fournisseurs.
-Élaborer les offres tarifaires et assurer le suivi de leur rentabilité.
-Réaliser des études de marché et assurer une veille concurrentielle.
-Définir et mettre en œuvre les stratégies marketing et commerciales des offres.
-Collaborer avec les équipes marketing et commerciales pour promouvoir les produits.
-Suivre les performances des offres et proposer des axes d'amélioration.
-COMPÉTENCES LIÉES AU POSTE :
-Licence ou Master en tourisme, marketing, commerce ou domaine équivalent.
-03 ans d'expérience minimum dans un poste similaire, idéalement dans le secteur du tourisme.
-Bonne connaissance du marché touristique et des destinations.
-Maîtrise des techniques de marketing, de vente et de négociation.
-Maîtrise du français, de l'arabe et de l'anglais.
-Créativité, autonomie, organisation et sens commercial.
-Excellent relationnel et capacité à travailler en équipe.
 See more
 About us
 Mission

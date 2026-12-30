@@ -47,7 +47,7 @@ Looking forward to seeing your talent and passion contribute to the exciting wor
 About
 Check out our current job openings on the issues page.
 Topics
-edge edgee golang http rust wasm
+agent-supervision ai-agents edgee golang open-weights reflex-model reflex-models rust
 Resources
 Readme
 Code of conduct

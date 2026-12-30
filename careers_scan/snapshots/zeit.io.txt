@@ -16,7 +16,7 @@ ZUGFeRD 2.6 is here: what changes for your e-invoices
 ZUGFeRD 2.6 (Factur-X 1.10) is backward compatible but brings new code lists and validation rules. Outdated software can reject correct invoices. ZEIT.IO already checks against 2.6 and issues e-invoices that meet the new rules.
 E-Invoice EN16931 ZUGFeRD
 December 20, 2026 · 7 min read
-130 articles found
+129 articles found
 Import customers and suppliers from DATEV
 Upload DATEV's Debitoren/Kreditoren export unchanged: ZEIT.IO turns Debitoren into customers and Kreditoren into suppliers – with account, VAT ID and address. A second upload creates no duplicates.
 Accounting Integrations
