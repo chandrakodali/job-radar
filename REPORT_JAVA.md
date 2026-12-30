@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**15 jobs**, newest first. Updated Wed Dec 30, 10:25 AM CST from 17,114 company job boards and other sources.
+**14 jobs**, newest first. Updated Wed Dec 30, 11:01 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 26 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (6)](#wednesday-dec-23-6)
+Coverage check: of 2,072 matching jobs that job sites and feeds listed this week, 644 (31%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (5)](#wednesday-dec-23-5)
 
 ## Wednesday, Dec 30 (1)
 
@@ -37,7 +39,7 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
-## Wednesday, Dec 23 (6)
+## Wednesday, Dec 23 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -46,9 +48,8 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | 1:59 PM | [Senior Softwareentwickler Java Backend (d/m/w) / Health IT / Hannover…](https://magrathea.jobs.personio.de/job/2949982) | Magrathea Jobs Personio De | Hannover | 43 | senior title, years not stated; location unclear |
 | 1:38 PM | [Software Developer 2](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355370) | Oracle | Austin, TX, United States | 40 | requires Java |
 | 11:16 AM | [Sr Software Engineer II - Digital Banking](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018295) | American Express | Phoenix, AZ, United States (hybrid) | 40 | senior title, years not stated; requires Java |
-| date only | [Full Stack Developer](https://apply.workable.com/neurohire-dot-a-i/j/18DFD3E095/) | neurohire.ai | United States (remote) | 57 | 0-2 yrs exp; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (25)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (24)
 
 <details><summary>Show</summary>
 
@@ -76,7 +77,6 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | 3:24 PM | [Senior Software Engineer II- Full Stack](https://jobs.lever.co/aledade/459b9045-d802-4aec-8e39-df93c9984671) | Aledade | Remote, United States (remote) | 22 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 3:16 PM | [NLM DevSecOps / Platform Engineer - CI/CD, DataOps & DevEx](https://jobs.workable.com/view/ebBA8ai89EeAs1Sj564xSk/hybrid-nlm-devsecops-%2F-platform-engineer---ci%2Fcd%2C-dataops-%26-devex-in-bethesda-at-ripple-effect) | Ripple Effect | Bethesda, Maryland (hybrid) | 35 | rules: 9+ yrs exp; requires Java; asks for 9+ years of experience |
 | 11:10 AM | [Full Stack Engineer](https://jobs.ashbyhq.com/allwyn-corp/2e684096-0742-450a-9c9e-2b58c498532b) | Allwyn Corp | Allwyn US- Remote (remote) | 27 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
-| date only | [Full Stack/Backend Developer](https://apply.workable.com/saalex/j/670F783B3B/) | Saalex | Reston, Virginia, United States +2 more | 50 | rules: requires Java; needs: Security Clearance |
 | date only | [Senior Full Stack Developer](https://citi.eightfold.ai/careers/job/859039503145) | Citi | Irving, TX, US (hybrid) | 35 | rules: 6+ yrs exp; senior title; requires Java; asks for 6+ years of … |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
