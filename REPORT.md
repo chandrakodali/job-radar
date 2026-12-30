@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Wed Dec 30, 4:00 PM CST from 17,114 company job boards and other sources.
+**57 jobs**, newest first. Updated Wed Dec 30, 4:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,368 matching jobs that job sites and feeds listed this week, 909 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (1)](#wednesday-dec-23-1)
 
@@ -123,6 +125,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19
 | 10:16 AM | [Senior AWS Developer](https://job-boards.greenhouse.io/appnovation/jobs/9003744002) | Appnovation | New York (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:55 AM | [Senior DevOps Engineer (Azure)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Proxify AB | Remote, US (Anywhere in the World) (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:44 AM | [Senior Site Reliability Engineer](https://jobs.lever.co/jobgether/fcf12fd5-d86d-4e88-ae10-f86e1d2ca223) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
+| 3:00 AM | [Network Administrator](https://jobs.dayforcehcm.com/en-US/canyoncounty/CANDIDATEPORTAL/jobs/1032) | Canyoncounty | Caldwell, ID, US | 45 | rules: 4+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 12:00 AM | [Infrastructure Engineer (Green Bay, WI)](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1742) | Newcell | Green Bay, WI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:09 PM | [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207766213168_70&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | CA-REMOTE, US | 45 | rules: 6+ yrs exp; senior title; needs: Secret clearance |
 | 5:07 PM (seen) | [Senior Azure Virtual Desktop AVD Engineer](https://nssfed.catsone.com/careers/1396-General/jobs/16885737-Senior-Azure-Virtual-Desktop-AVD-Engineer/) | Nssfed |  | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
@@ -215,7 +218,6 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19
 | 2:37 AM | [Network Engineer II](https://jobs.lever.co/jobgether/348f2de0-3166-4a5b-a529-9393636f626c) | Jobgether | US (remote) | 22 | rules: 8+ yrs exp; needs: Public Trust clearance |
 | 1:08 AM | [Senior Cloud Resilience Engineer](https://jobs.lever.co/jobgether/060fd683-fff5-45c8-9ef8-8f7fde18f1bd) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:07 PM | [Senior Cloud Security Engineer (Wiz)](https://jobs.lever.co/jobgether/46713d48-c865-49a6-ab7d-e839c80ff23f) | Jobgether | US (remote) | 42 | rules: 10+ yrs exp; senior title; needs: security clearance |
-| 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 8:27 PM | [Security Engineer, Platform Security](https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61) | Aaru | NYC (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:57 PM | [(LA) Field Deployment Engineer, Shipyard Automation](https://jobs.ashbyhq.com/Relling/f66018df-371d-42ac-9c0c-5946f6348a24) | Relling | Louisiana | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:08 PM | [IT Operations Engineer](https://job-boards.greenhouse.io/assemblyai/jobs/4766950005) | Assemblyai | San Francisco | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
