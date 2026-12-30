@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**69 jobs**, newest first. Updated Wed Dec 30, 10:30 AM CST from 17,114 company job boards and other sources.
+**69 jobs**, newest first. Updated Wed Dec 30, 10:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,303 matching jobs that job sites and feeds listed this week, 880 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (19)](#wednesday-dec-23-19)
 
@@ -112,7 +114,7 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | date only | [Platform Engineer](https://apply.workable.com/raydar/j/1F193E0B95/) | Raydar | San Francisco, California, United States | 65 |  |
 | date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628463/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Dallas, Texas, USA | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (136)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (137)
 
 <details><summary>Show</summary>
 
@@ -120,6 +122,9 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 |---|---|---|---|---:|---|
 | date only | [Senior Pre Silicon Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893398023901) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Cloud Software Engineer, BB-03-0088](https://jobs.jobvite.com/cyberbatinc/job/oYQgBfwp) | Cyber B.A.T. Inc | Annapolis Junction, Maryland, United St… | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
+| 10:46 AM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665151-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 10:39 AM | [SAP NS2 Senior Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000169418714-sap-ns2-senior-observability-devops-engineer) | SAPITBusinessSysteme | Newtown Square, Pennsylvania, United St… (hybrid) | 50 | rules: 7+ yrs exp; senior title; needs: Must be a US Citizen |
+| 10:16 AM | [Senior AWS Developer](https://job-boards.greenhouse.io/appnovation/jobs/9003744002) | Appnovation | New York (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:55 AM | [Senior DevOps Engineer (Azure)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Proxify AB | Remote, US (Anywhere in the World) (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:44 AM | [Senior Site Reliability Engineer](https://jobs.lever.co/jobgether/fcf12fd5-d86d-4e88-ae10-f86e1d2ca223) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 12:00 AM | [Infrastructure Engineer (Green Bay, WI)](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1742) | Newcell | Green Bay, WI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -245,11 +250,9 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 11:37 AM | [Machine Learning Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/e15ac997-b036-4da6-aad1-bdfc1cb19de7) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 10+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
 | 11:32 AM | [Senior DevSecOps Engineer](https://jobs.ashbyhq.com/intus/2c6cfa16-2990-4119-bf16-3dd60ca5e9c0) | Intus | Remote-USA (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:07 AM (seen) | [Senior Platform Engineer, DevOps](https://nypl.pinpointhq.com/en/postings/56b8b246-45d1-4d6c-9bd0-9a0d6c716371) | Nypl | Crystal Building 40 W20th St (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Senior Infrastructure Engineer](https://apply.workable.com/raydar/j/198FAE6B84/) | Raydar | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Ch…](https://www.amazon.jobs/en/jobs/10636723/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Delivery Consultant - DevOps, AWS Professional Services](https://www.amazon.jobs/en/jobs/10636751/delivery-consultant-devops-aws-professional-services) | Amazon Web Services, Inc. | New York, New York, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevOps Engineer (Level 2 or 3)](https://ngc.eightfold.ai/careers/job/1340076123435) | Ngc | Cincinnati, OH, US (onsite) | 75 | rules: 0-2 yrs exp; needs: security clearance |
-| 10:24 AM | [Senior Linux System Engineer](https://job-boards.greenhouse.io/gallup/jobs/4552479009) | Gallup | Omaha Riverfront | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Network Engineer Senior II](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33226) | Asrcfh | Aberdeen Proving Ground, MD, US | 25 | rules: 9+ yrs exp; senior title; needs: Secret clearance |
 | 11:00 PM | [AWS Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17623) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 11:00 PM | [DevOps Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17639) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
