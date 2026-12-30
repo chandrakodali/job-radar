@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Wed Dec 30, 12:07 PM CST from 17,069 company job boards and other sources.
+**54 jobs**, newest first. Updated Wed Dec 30, 12:29 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,320 matching jobs that job sites and feeds listed this week, 887 (38%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (6)](#wednesday-dec-23-6)
+Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (4)](#wednesday-dec-23-4)
 
 ## Wednesday, Dec 30 (7)
 
@@ -90,7 +88,7 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 12:16 AM | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Langchain | Remote - Europe; New York, NY (remote) | 52 | senior title, years not stated |
 
-## Wednesday, Dec 23 (6)
+## Wednesday, Dec 23 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -98,10 +96,8 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 3:20 PM | [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484) | eBay | US Only (remote) | 37 | senior title, years not stated |
 | 1:15 PM | [senior application developer, FinOps Platform & Cloud Cost Insights (…](https://starbucks.eightfold.ai/careers/job/481082556519) | Starbucks | Seattle, WA, US (onsite) | 50 | 4+ yrs exp; senior title |
 | 12:49 PM | [Platform Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4567488009) | Rothera | Chicago, IL, New York City, NY | 60 | 3+ yrs exp |
-| 12:26 PM | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobs.smartrecruiters.com/SmithsGroup2/744000168798308-customer-reliability-engineer-or-technical-specialist-entry-level-) | Smiths Detection Group | Pasadena, TX, United States | 80 | entry-level title; sponsors visas; repost |
-| 12:20 PM | [Site Reliability Engineer II](https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992) | Pinecone | New York City (hybrid) | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (130)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (125)
 
 <details><summary>Show</summary>
 
@@ -227,11 +223,6 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 12:59 PM | [Senior IT Systems Engineer](https://jobs.lever.co/atomcomputing/108aecd8-5449-479d-a448-28ebe9166d70) | Atom Computing | Boulder, CO (hybrid) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:52 PM | [System Administrator (C) - CNIC](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754150) | 33704Aa8 8475 45E8 B8A8 55E4D… | USA (remote) | 47 | rules: needs: Security Clearance |
 | 12:48 PM | [Cloud Engineer](http://divergehealth.org/jobs/5328532007?gh_jid=5328532007) | Divergehealth | Remote (remote) | 32 | rules: 6+ yrs exp; location unclear; no future H-1B sponsorship; asks… |
-| 12:07 PM (seen) | [Microsoft Teams Rooms Collaboration Deployment Engineer onsite](https://nssfed.catsone.com/careers/1396-General/jobs/16884519-Microsoft-Teams-Rooms--Collaboration-Deployment-Engineer-onsite/) | Nssfed |  | 25 | rules: 4+ yrs exp; location unclear; adjacent title, little DevOps/cl… |
-| 11:59 AM | [Senior Space Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8242617003?gh_jid=8242617003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
-| 11:52 AM | [Senior Software Engineer, Cloud Infrastructure](https://jobs.ashbyhq.com/beaconai/e27db667-7f85-4ee1-be5f-7ffeeb5607cd) | Beacon AI | San Carlos  - Hybrid | 50 | rules: senior title, years not stated; no future H-1B sponsorship; ne… |
-| 11:47 AM | [Reliability Engineer](https://jobs.smartrecruiters.com/AveryDennison/744000168794609-reliability-engineer) | Avery Dennison | Peachtree City, GA, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
-| date only | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Ch…](https://www.amazon.jobs/en/jobs/10636723/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement) | Amazon Kuiper Manufacturing E… | Bellevue, Washington, USA | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Delivery Consultant - DevOps, AWS Professional Services](https://www.amazon.jobs/en/jobs/10636751/delivery-consultant-devops-aws-professional-services) | Amazon Web Services, Inc. | New York, New York, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevOps Engineer (Level 2 or 3)](https://ngc.eightfold.ai/careers/job/1340076123435) | Ngc | Cincinnati, OH, US (onsite) | 75 | rules: 0-2 yrs exp; needs: security clearance |
 | 11:00 PM | [AWS Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17623) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
