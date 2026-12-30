@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Tue Dec 29, 7:37 PM CST from 17,069 company job boards and other sources.
+**68 jobs**, newest first. Updated Tue Dec 29, 7:59 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,148 matching jobs that job sites and feeds listed this week, 812 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (18)](#tuesday-dec-29-18) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
 
@@ -108,7 +106,7 @@ Jump to: [Tue 29 (18)](#tuesday-dec-29-18) · [Mon 28 (15)](#monday-dec-28-15) �
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 | 1:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/crengland/CANDIDATEPORTAL/jobs/5081) | Crengland | Bountiful, UT, US; Salt Lake City, UT, … | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (151)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (149)
 
 <details><summary>Show</summary>
 
@@ -238,8 +236,6 @@ Jump to: [Tue 29 (18)](#tuesday-dec-29-18) · [Mon 28 (15)](#monday-dec-28-15) �
 | 11:37 AM | [Machine Learning Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/e15ac997-b036-4da6-aad1-bdfc1cb19de7) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 10+ yrs exp; sponsors visas; staffing/consulting firm: verify … |
 | 11:32 AM | [Senior DevSecOps Engineer](https://jobs.ashbyhq.com/intus/2c6cfa16-2990-4119-bf16-3dd60ca5e9c0) | Intus | Remote-USA (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:07 AM (seen) | [Senior Platform Engineer, DevOps](https://nypl.pinpointhq.com/en/postings/56b8b246-45d1-4d6c-9bd0-9a0d6c716371) | Nypl | Crystal Building 40 W20th St (onsite) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| date only | [Cloud Forensic Analyst - Incident Response (AWS / Azure / GCP)](https://apply.workable.com/tomorrow-hire/j/0FB7D32FF5/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
-| date only | [Cloud Infrastructure Specialist - Incident Response (AWS / Azure / GC…](https://apply.workable.com/tomorrow-hire/j/38BF729544/) | Tomorrow Hire | United States (remote) | 42 | rules: 5+ yrs exp; needs: Security Clearance |
 | date only | [Network Engineer](https://apply.workable.com/qodeworld/j/D0B05A8A94/) | qode.world | Florida, Florida, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Reliability Engineer](https://jobs.cmc.com/job/Jacksonville-Reliability-Engineer-FL-32234/1460981400/) | Commercial Metals | Jacksonville, FL, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | date only | [Senior Infrastructure Engineer](https://apply.workable.com/raydar/j/198FAE6B84/) | Raydar | United States (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
