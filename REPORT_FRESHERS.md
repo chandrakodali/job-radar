@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**118 jobs**, newest first. Updated Wed Dec 30, 9:31 AM CST from 17,069 company job boards.
+**117 jobs**, newest first. Updated Wed Dec 30, 9:54 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 97 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 746 matching jobs that job sites and feeds listed this week, 234 (31%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (33)](#wednesday-dec-23-33)
+Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (32)](#wednesday-dec-23-32)
 
 ## Wednesday, Dec 30 (8)
 
@@ -130,7 +128,7 @@ Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 | 12:46 AM | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503) | Jobgether | New York, NY (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 23 (33)
+## Wednesday, Dec 23 (32)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -166,7 +164,6 @@ Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | 10:27 AM | [Production Programmer - Entry Level SQL Developer 122326](https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28) | Datalab USA | Germantown, MD (hybrid) | 80 | entry-level title |
 | 10:21 AM | [Administrative Support Team Associate, Olympia Capital - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832899) | Macy's | Olympia, WA, United States | 85 | entry-level title; 1+ yrs exp |
 | 10:21 AM | [Administrative Support Team Associate, Dadeland - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832869) | Macy's | Miami, FL, United States | 85 | entry-level title; 1+ yrs exp |
-| 9:51 AM | [Embedded Software Test Engineer](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016104) | Emerson Electric | Shakopee, MN, United States (hybrid) | 85 | 0-2 yrs exp; entry level (from the text); no future H-1B sponsorship |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (562)
 
