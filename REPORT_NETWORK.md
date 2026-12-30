@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Wed Dec 30, 2:11 PM CST from 17,114 company job boards and other sources.
+**17 jobs**, newest first. Updated Wed Dec 30, 3:02 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 563 matching jobs that job sites and feeds listed this week, 226 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (6)](#wednesday-dec-30-6) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2)
 
@@ -50,7 +52,7 @@ Jump to: [Wed 30 (6)](#wednesday-dec-30-6) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 65 |  |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (30)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (28)
 
 <details><summary>Show</summary>
 
@@ -82,9 +84,7 @@ Jump to: [Wed 30 (6)](#wednesday-dec-30-6) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 | 2:37 AM | [Network Engineer II](https://jobs.lever.co/jobgether/348f2de0-3166-4a5b-a529-9393636f626c) | Jobgether | US (remote) | 37 | rules: 8+ yrs exp; needs: Public Trust clearance |
 | 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 9:37 PM | [Connectivity Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128174846_5&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 12+ yrs exp; senior title; network work in the text; asks for … |
-| 7:42 PM | [Senior Network Transport Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206022671739_77&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
 | 4:51 PM | [Robotics Software Engineer - Network](https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b) | Saronic | Austin, TX (onsite) | 35 | rules: 8+ yrs exp; network work in the text; asks for 8+ years of exp… |
-| 11:00 PM | [NOC Technician I, II, or Sr](https://jobs.dayforcehcm.com/en-US/shentel/CANDIDATEPORTAL/jobs/20287) | Shentel | Winchester, VA, US; York, PA, US; Roano… | 55 | rules: entry-level title; 5+ yrs exp; senior title; asks for 5+ years… |
 | date only | [Hiring - Senior Cross Functional Systems Engineer - Dallas/Jersey/Tam…](https://apply.workable.com/stradit/j/452EBE5167/) | Stradit | Dallas, Texas, United States +2 more | 15 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 
 </details>
