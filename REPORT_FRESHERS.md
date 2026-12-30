@@ -1,14 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**115 jobs**, newest first. Updated Wed Dec 30, 3:24 AM CST from 17,114 company job boards.
+**116 jobs**, newest first. Updated Wed Dec 30, 4:01 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-97 repeat listings (same company and title in another place or on another source) are merged into one row.
+99 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (37)](#wednesday-dec-23-37)
+Coverage check: of 733 matching jobs that job sites and feeds listed this week, 231 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (34)
+Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (37)](#wednesday-dec-23-37)
+
+## Wednesday, Dec 30 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 3:39 AM | [Test Center Administrator (Morgantown, WV)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27145) | Pearson | Morgantown, WV, United States +1 more (onsite) | 80 | 1+ yrs exp |
+| 3:25 AM | [Administrative Support Team Associate, SouthPark Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833773) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
+
+## Tuesday, Dec 29 (33)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -26,7 +35,6 @@ Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) �
 | 12:41 PM | [Junior Developer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739114006) | mthree | Chicago, Illinois, United States | 70 | entry-level title; no future H-1B sponsorship |
 | 12:27 PM | [CloudOps Engineer (Remote)](https://jobs.lever.co/rainfocus/18437c65-1f98-4017-bb26-6daaff59f03d) | RainFocus | Any State (remote) | 72 | 0-2 yrs exp |
 | 12:08 PM | [Jr. Security Admin (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017652516-jr-security-admin-korean-bilingual-) | SBTGlobalInc | Plano, TX, United States | 75 | entry-level title |
-| 11:26 AM | [Test Center Administrator (Norman, OK)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27162) | Pearson | Norman, OK, United States (onsite) | 80 | 1+ yrs exp |
 | 11:23 AM | [Retention and CRM Associate](https://job-boards.greenhouse.io/underdog/jobs/4767416005) | Underdog | United States/Remote (remote) | 82 | entry-level title; 1+ yrs exp |
 | 11:05 AM | [Security Admin EndPoint&Malware Prot Jr](https://softtek.eightfold.ai/careers/job/893399480894) | Softtek | MX (onsite) | 75 | entry-level title; location unclear |
 | date only | [Data Center Technician](https://www.amazon.jobs/en/jobs/10638460/data-center-technician) | Amazon Data Services, Inc. | Floydada, Texas, USA +2 more | 75 | 1+ yrs exp |
@@ -166,6 +174,8 @@ Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) �
 |---|---|---|---|---:|---|
 | date only | [HR Applied AI Engineer](https://micron.eightfold.ai/careers/job/46092273) | Micron | SG (onsite) | 45 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Project Reporting Specialist](https://sigmadesign.applytojob.com/apply/GaxQDmAlYM/Project-Reporting-Specialist) | Sigma Design | Kirkland, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 3:25 AM | [Specialty Nutrition Systems, Long-Term Feeding Account Consultant](https://jobs.lever.co/jobgether/838ac496-6650-462e-aaba-180655530328) | Jobgether | San Francisco Bay Area (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 3:12 AM | [Aviation Safety Data Analyst](https://jobs.lever.co/jobgether/11bfe91c-bda7-44ff-a27a-4d9d4e5427ab) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:04 AM | [CRM Consultant (Creatio)](https://jobs.lever.co/jobgether/b22048e9-cdda-41de-b942-96b890a11b37) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 2:11 AM | [(TVC) Systems Integration & Component Dev. Hydraulic Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&ccId=19000101_000001&jobId=9201052254755_19&lang=en_US) | 13089493 714C 4C78 8508 6D6C1… | Huntsville, AL | 45 | rules: 5+ yrs exp; needs: U.S. Citizenship is required |
 | 1:52 AM | [Windows Configuration Engineer](https://jobs.lever.co/jobgether/b0aebc5e-2055-45f4-80d3-c5ccafa640f1) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -562,7 +572,5 @@ Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) �
 | 6:49 PM | [Sensor Development Test Engineer](https://boards.greenhouse.io/vast/jobs/4738576006?gh_jid=4738576006) | VAST | Long Beach, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:39 PM | [Engineering Applications Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=47265edf-244d-45d7-ad34-fc81d446a318&ccId=19000101_000001&jobId=9201948582125_99&lang=en_US) | 47265Edf 244D 45D7 Ad34 Fc81D… | Greenville, SC; Mayfield Heights, OH | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:37 PM | [Security Operations (SecOps) Engineer](https://jobs.ashbyhq.com/code-metal/287c0012-44c8-42a5-87b3-019a552537ca) | Code Metal | Boston Hub (hybrid) | 65 | rules: 4+ yrs exp; needs: Secret clearance |
-| 6:18 PM | [React Native Front End Engineer](https://jobs.gem.com/bilt/am9icG9zdDrxlej4UATze85TW3TJQcbc) | Bilt | New York (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 6:17 PM | [GEOINT Quality Assurance, Test & Evaluation Engineer JM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206066993757_150&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL | 45 | rules: 5+ yrs exp; needs: Security clearance |
 
 </details>
