@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2141 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2144 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -9,9 +9,9 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Skill | Asked for in | Required in |
 |---|---:|---:|
 | Embedded software | 1132 jobs (53%) | 821 (38%) |
-| C++ | 974 jobs (45%) | 659 (31%) |
-| Python | 847 jobs (40%) | 525 (25%) |
-| Controls/algorithms | 707 jobs (33%) | 338 (16%) |
+| C++ | 977 jobs (46%) | 662 (31%) |
+| Python | 850 jobs (40%) | 528 (25%) |
+| Controls/algorithms | 710 jobs (33%) | 341 (16%) |
 | C | 706 jobs (33%) | 470 (22%) |
 | CAN/CAN FD | 601 jobs (28%) | 319 (15%) |
 | Functional safety | 536 jobs (25%) | 233 (11%) |
@@ -22,7 +22,7 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Git | 352 jobs (16%) | 200 (9%) |
 | Automotive software | 350 jobs (16%) | 130 (6%) |
 | Agile/Scrum/Jira | 334 jobs (16%) | 152 (7%) |
-| Jenkins/CI | 328 jobs (15%) | 149 (7%) |
+| Jenkins/CI | 331 jobs (15%) | 152 (7%) |
 | Code reviews | 308 jobs (14%) | 53 (2%) |
 | Software integration/build/release | 296 jobs (14%) | 123 (6%) |
 | ADAS | 283 jobs (13%) | 129 (6%) |
@@ -48,7 +48,7 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Microcontrollers | 339 jobs (16%) | 181 (8%) |
 | Device drivers/BSP | 333 jobs (16%) | 202 (9%) |
 | Vehicle/bench testing | 329 jobs (15%) | 94 (4%) |
-| Multicore/concurrency | 252 jobs (12%) | 131 (6%) |
+| Multicore/concurrency | 255 jobs (12%) | 134 (6%) |
 | Perception/computer vision | 246 jobs (11%) | 99 (5%) |
 | Vector CANoe/CANalyzer | 242 jobs (11%) | 128 (6%) |
 | Embedded Linux/kernel | 240 jobs (11%) | 150 (7%) |
