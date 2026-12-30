@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**13 jobs**, newest first. Updated Wed Dec 30, 7:26 AM CST from 17,114 company job boards and other sources.
+**13 jobs**, newest first. Updated Wed Dec 30, 8:03 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 545 matching jobs that job sites and feeds listed this week, 218 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1)
 
@@ -51,7 +53,7 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 |---|---|---|---|---:|---|
 | 11:17 AM | [IT Systems Administrator](https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c) | OpenArt AI | San Carlos, California, USA (hybrid) | 50 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (35)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (33)
 
 <details><summary>Show</summary>
 
@@ -85,9 +87,7 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 | 4:51 PM | [Robotics Software Engineer - Network](https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b) | Saronic | Austin, TX (onsite) | 35 | rules: 8+ yrs exp; network work in the text; asks for 8+ years of exp… |
 | 4:28 PM | [SYSTEM ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207709090943_76&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA | 60 | rules: 2+ yrs exp; network work in the text; needs: security clearance |
 | 2:54 PM | [Optical Network Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753348) | CompQsoft, Inc. | FORT GEORGE G MEADE, MD, United States | 45 | rules: 10+ yrs exp; needs: Security Clearance |
-| date only | [Network Engineer](https://apply.workable.com/qodeworld/j/D0B05A8A94/) | qode.world | Florida, Florida, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 9:02 AM | [Resident Network Engineer](https://jobs.ashbyhq.com/Vultr/1d505fc8-4688-4fd1-949e-9896c6a499ac) | Vultr | Remote - United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 7:35 AM | [Network Engineer](https://jobs.workable.com/view/nwAz5rSqScLSgnRvLcWU9A/hybrid-network-engineer-in-florida-at-qode) | Qode | Florida, Florida (hybrid) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:00 PM | [Network Engineer Senior II](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33226) | Asrcfh | Aberdeen Proving Ground, MD, US | 40 | rules: 9+ yrs exp; senior title; needs: Secret clearance |
 | 11:00 PM | [NOC Technician I, II, or Sr](https://jobs.dayforcehcm.com/en-US/shentel/CANDIDATEPORTAL/jobs/20287) | Shentel | Winchester, VA, US; York, PA, US; Roano… | 55 | rules: entry-level title; 5+ yrs exp; senior title; asks for 5+ years… |
 | date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 28 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
