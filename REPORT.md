@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**71 jobs**, newest first. Updated Wed Dec 30, 3:29 AM CST from 17,114 company job boards and other sources.
+**71 jobs**, newest first. Updated Wed Dec 30, 3:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,234 matching jobs that job sites and feeds listed this week, 851 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
 
@@ -114,12 +116,13 @@ Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 5:50 AM | [Forward Deployed Engineer - Infrastructure](https://jobs.ashbyhq.com/thought-machine/971d2ef1-63f8-4c80-86bb-594f4a1110d3) | Thought Machine | United States, New York, New York City (hybrid) | 70 |  |
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (146)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (147)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:44 AM | [Senior Site Reliability Engineer](https://jobs.lever.co/jobgether/fcf12fd5-d86d-4e88-ae10-f86e1d2ca223) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 11:09 PM | [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207766213168_70&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | CA-REMOTE, US | 45 | rules: 6+ yrs exp; senior title; needs: Secret clearance |
 | 5:07 PM (seen) | [Senior Azure Virtual Desktop AVD Engineer](https://nssfed.catsone.com/careers/1396-General/jobs/16885737-Senior-Azure-Virtual-Desktop-AVD-Engineer/) | Nssfed |  | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:07 PM (seen) | [DevOps Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oDLgBfwZ) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
