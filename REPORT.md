@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**66 jobs**, newest first. Updated Wed Dec 30, 8:29 AM CST from 17,114 company job boards and other sources.
+**66 jobs**, newest first. Updated Wed Dec 30, 8:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,279 matching jobs that job sites and feeds listed this week, 870 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (19)](#wednesday-dec-23-19)
 
@@ -109,7 +111,7 @@ Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | date only | [Platform Engineer](https://apply.workable.com/raydar/j/1F193E0B95/) | Raydar | San Francisco, California, United States | 65 |  |
 | date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628463/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Dallas, Texas, USA | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (144)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (145)
 
 <details><summary>Show</summary>
 
@@ -118,6 +120,7 @@ Jump to: [Wed 30 (4)](#wednesday-dec-30-4) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | date only | [Senior Pre Silicon Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893398023901) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 5:55 AM | [Senior DevOps Engineer (Azure)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Proxify AB | Remote, US (Anywhere in the World) (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:44 AM | [Senior Site Reliability Engineer](https://jobs.lever.co/jobgether/fcf12fd5-d86d-4e88-ae10-f86e1d2ca223) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
+| 12:00 AM | [Infrastructure Engineer (Green Bay, WI)](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1742) | Newcell | Green Bay, WI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:09 PM | [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207766213168_70&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | CA-REMOTE, US | 45 | rules: 6+ yrs exp; senior title; needs: Secret clearance |
 | 5:07 PM (seen) | [Senior Azure Virtual Desktop AVD Engineer](https://nssfed.catsone.com/careers/1396-General/jobs/16885737-Senior-Azure-Virtual-Desktop-AVD-Engineer/) | Nssfed |  | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 5:07 PM (seen) | [DevOps Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oDLgBfwZ) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
