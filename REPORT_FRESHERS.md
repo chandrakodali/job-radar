@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**115 jobs**, newest first. Updated Wed Dec 30, 1:26 AM CST from 17,114 company job boards.
+**115 jobs**, newest first. Updated Wed Dec 30, 2:01 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 97 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 720 matching jobs that job sites and feeds listed this week, 228 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (37)](#wednesday-dec-23-37)
 
@@ -158,7 +160,7 @@ Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) �
 | 6:13 AM | [Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832668) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title; repost |
 | 6:13 AM | [Support Stock Associate - Jimmy Fairly, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832534) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (574)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (575)
 
 <details><summary>Show</summary>
 
@@ -167,6 +169,7 @@ Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) �
 | date only | [HR Applied AI Engineer](https://micron.eightfold.ai/careers/job/46092273) | Micron | SG (onsite) | 45 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Project Reporting Specialist](https://sigmadesign.applytojob.com/apply/GaxQDmAlYM/Project-Reporting-Specialist) | Sigma Design | Kirkland, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 2:11 AM | [(TVC) Systems Integration & Component Dev. Hydraulic Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13089493-714c-4c78-8508-6d6c15ef7d01&ccId=19000101_000001&jobId=9201052254755_19&lang=en_US) | 13089493 714C 4C78 8508 6D6C1… | Huntsville, AL | 45 | rules: 5+ yrs exp; needs: U.S. Citizenship is required |
+| 1:52 AM | [Windows Configuration Engineer](https://jobs.lever.co/jobgether/b0aebc5e-2055-45f4-80d3-c5ccafa640f1) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:41 PM | [Solutions Engineer](https://jobs.ashbyhq.com/simple-ai/8f9a0530-db8b-46fe-86bb-a1651ac6f87c) | Simple AI | San Francisco (onsite) | 75 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 7:33 PM | [Quality Assurance Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ca7e295-e84e-4159-97f0-15fc2c9d3a2b&ccId=9200471107142_2&jobId=9205263364042_435&lang=en_US) | 5Ca7E295 E84E 4159 97F0 15Fc2… | Olathe, KS | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 7:31 PM (seen) | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/zUr8NFoW) | Lyft | New York, NY +1 more | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -563,6 +566,5 @@ Jump to: [Tue 29 (34)](#tuesday-dec-29-34) · [Mon 28 (25)](#monday-dec-28-25) �
 | 6:18 PM | [React Native Front End Engineer](https://jobs.gem.com/bilt/am9icG9zdDrxlej4UATze85TW3TJQcbc) | Bilt | New York (onsite) | 50 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 6:17 PM | [GEOINT Quality Assurance, Test & Evaluation Engineer JM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206066993757_150&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL | 45 | rules: 5+ yrs exp; needs: Security clearance |
 | 6:06 PM | [Legal Technology Engineer (Integrations, Automation & AI)](https://job-boards.greenhouse.io/chaosindustries/jobs/5336443007) | CHAOS Industries | Washington, District of Columbia, Unite… | 45 | rules: 6+ yrs exp; needs: Must be a U.S. Person |
-| 5:54 PM | [QA Coordinator](https://job-boards.greenhouse.io/aegisventures/jobs/4738527006) | Aegisventures | Remote within the U.S. (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 
 </details>
