@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-29.
+Updated 2026-12-30.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 24927
-- 2: 143492
-- 3: 407437
-- 4: 119895
-- 5: 38963
+- 1: 24876
+- 2: 143510
+- 3: 407466
+- 4: 119897
+- 5: 38965
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
-- ats: 54143
+- ats: 54144
 - blocked: 3829
-- careers_page_unclear: 378769
-- doc: 1570
-- email: 68886
+- careers_page_unclear: 378791
+- doc: 1571
+- email: 68879
 - external_board: 9577
-- form: 97963
+- form: 97936
 - js_only: 621
-- no_careers_page: 56175
-- no_openings: 28668
-- robots_disallowed: 9788
-- unreachable: 24725
+- no_careers_page: 56176
+- no_openings: 28675
+- robots_disallowed: 9789
+- unreachable: 24726
 
 ## By us
 
 - unknown: 128998
-- non_us: 49489
-- unknown: 381844
-- us: 303381
+- non_us: 49491
+- unknown: 381840
+- us: 303383
 
 ## By via
 
 - unknown: 128998
-- archive: 58711
-- live: 676003
+- archive: 58747
+- live: 675967
 
 ## Tier 1 sites
 
@@ -99,6 +99,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Septic Service in Kansas City (honey-wagonkc.com)
+- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -230,7 +231,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3DUNIVERSUM (3duniversum.com)
 - 3E Tech Corporation . . . Everybody Educates Everybody (3eweb.com)
 - 3ev (3ev.com)
-- 3F Labs (3f.xyz)
 - 3G Associates (3gassociates.org)
 - 3G Main (3gfederal.net)
 - 3hicm (3hicm.com)
