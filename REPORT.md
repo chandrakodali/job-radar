@@ -1,18 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Wed Dec 30, 3:29 PM CST from 17,114 company job boards and other sources.
+**57 jobs**, newest first. Updated Wed Dec 30, 3:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (12)](#wednesday-dec-30-12) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (1)](#wednesday-dec-23-1)
+Coverage check: of 2,362 matching jobs that job sites and feeds listed this week, 906 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (12)
+Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (1)](#wednesday-dec-23-1)
+
+## Wednesday, Dec 30 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 7:06 PM | [Assistant System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0eee8708-c75e-495c-8ca2-fffc1d15c1ec&ccId=19000101_000001&jobId=9205279375458_22&lang=en_US) | 0Eee8708 C75E 495C 8Ca2 Fffc1… | Wixom, MI | 60 | 2+ yrs exp |
+| 3:23 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9) | Bland AI | San Francisco | 75 | 1+ yrs exp |
 | 2:00 PM | [Senior Site Reliability Engineer](https://jobs.gem.com/motion/am9icG9zdDqFXacdNzY9exkIMvrwmCjo) | Motion | Canada; United States (remote) | 57 | 4+ yrs exp; senior title |
 | 1:08 PM | [Research Infrastructure System Administrator](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017668886-research-infrastructure-system-administrator) | Harvard University | Boston, MA, United States (hybrid) | 80 | 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt (verif… |
 | date only | [Senior DevOps Engineer](https://careers.quality-ai.com/job/Bucharest-Senior-DevOps-Engineer/62737444/) | Qualitest |  | 55 | 3+ yrs exp; senior title; location unclear |
@@ -99,7 +102,7 @@ Jump to: [Wed 30 (12)](#wednesday-dec-30-12) · [Tue 29 (19)](#tuesday-dec-29-19
 |---|---|---|---|---:|---|
 | 6:34 PM | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | Tailscale | Remote (United States) (remote) | 72 | priority company |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (119)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (120)
 
 <details><summary>Show</summary>
 
@@ -116,6 +119,7 @@ Jump to: [Wed 30 (12)](#wednesday-dec-30-12) · [Tue 29 (19)](#tuesday-dec-29-19
 | date only | [Supplier Quality Engineer, (Infrastructure Reliability & Quality Engi…](https://www.amazon.jobs/en/jobs/10638942/supplier-quality-engineer-infrastructure-reliability-quality-engineer) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Senior Infrastructure Engineer, Kubernetes Platform – EDA](https://nvidia.eightfold.ai/careers/job/893399656048) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [System Administrator,  Level 2 (Enterprise Monitoring)](https://independentsoftware.applytojob.com/apply/zigHTeSzPz/System-Administrator-Level-2-Enterprise-Monitoring) | Independent Software | Annapolis Junction, MD | 25 | rules: 15+ yrs exp; needs: active TS |
+| date only | [Senior Software Engineer, Infrastructure](https://apply.workable.com/raydar/j/8E23FB5554/) | Raydar | Palo Alto, California, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:46 AM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665151-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:39 AM | [SAP NS2 Senior Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000169418714-sap-ns2-senior-observability-devops-engineer) | SAPITBusinessSysteme | Newtown Square, Pennsylvania, United St… (hybrid) | 50 | rules: 7+ yrs exp; senior title; needs: Must be a US Citizen |
 | 10:16 AM | [Senior AWS Developer](https://job-boards.greenhouse.io/appnovation/jobs/9003744002) | Appnovation | New York (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
