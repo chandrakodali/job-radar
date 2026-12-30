@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**11 jobs**, newest first. Updated Wed Dec 30, 2:54 PM CST from 17,114 company job boards and other sources.
+**10 jobs**, newest first. Updated Wed Dec 30, 3:33 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1)
+Coverage check: of 2,110 matching jobs that job sites and feeds listed this week, 656 (31%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
 
 ## Wednesday, Dec 30 (2)
 
@@ -37,12 +39,6 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 |---|---|---|---|---:|---|
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
-
-## Wednesday, Dec 23 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 3:08 PM | [Software Engineer III- Mainframe](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812298) | JP Morgan Chase | Jersey City, NJ, United States | 45 | 3+ yrs exp; senior title; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (22)
 
