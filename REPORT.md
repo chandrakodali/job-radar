@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Tue Dec 29, 8:29 PM CST from 17,114 company job boards and other sources.
+**69 jobs**, newest first. Updated Tue Dec 29, 8:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (18)](#tuesday-dec-29-18) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
+Coverage check: of 2,153 matching jobs that job sites and feeds listed this week, 815 (37%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (18)
+Jump to: [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
+
+## Tuesday, Dec 29 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:37 PM (seen) | [Cloud Engineer III Azure Government](https://nssfed.catsone.com/careers/1396-General/jobs/16885764-Cloud-Engineer-III-Azure-Government/) | Nssfed |  | 40 | senior title, years not stated |
 | 6:57 PM | [Cloud Administrator (Bilingual – Korean)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017659926-cloud-administrator-bilingual-korean-) | SBTGlobalInc | Irvine, CA, United States | 65 |  |
 | 5:07 PM (seen) | [Cloud Engineer III Azure Virtual Desktop AVD Nerdio](https://nssfed.catsone.com/careers/1396-General/jobs/16885738-Cloud-Engineer-III--Azure-Virtual-Desktop-AVD--Nerdio/) | Nssfed |  | 40 | senior title, years not stated |
 | 5:07 PM (seen) | [Configuration & Release Engineer  – Secret](https://jobs.jobvite.com/xceleratesolutions/job/oGLgBfw2) | Xceleratesolutions | Remote , Remote, United States | 45 | 2+ yrs exp |
