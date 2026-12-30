@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**116 jobs**, newest first. Updated Wed Dec 30, 5:24 AM CST from 17,114 company job boards.
+**117 jobs**, newest first. Updated Wed Dec 30, 5:59 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 99 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (37)](#wednesday-dec-23-37)
+Coverage check: of 733 matching jobs that job sites and feeds listed this week, 231 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (2)
+Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (37)](#wednesday-dec-23-37)
+
+## Wednesday, Dec 30 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:30 AM | [Computer Associate (Software), Level I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662126-computer-associate-software-level-i) | Cityofnewyork | New York, NY, United States | 75 | entry-level title; repost |
 | 3:39 AM | [Test Center Administrator (Morgantown, WV)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27145) | Pearson | Morgantown, WV, United States +1 more (onsite) | 80 | 1+ yrs exp |
 | 3:25 AM | [Administrative Support Team Associate, SouthPark Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833773) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 
@@ -164,7 +167,7 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | 6:13 AM | [Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832668) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title; repost |
 | 6:13 AM | [Support Stock Associate - Jimmy Fairly, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832534) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (578)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (577)
 
 <details><summary>Show</summary>
 
@@ -175,6 +178,12 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | date only | [Data Scientist - Supply Chain & Agentic AI](https://appliedmaterials.eightfold.ai/careers/job/790320383949) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Quality Assurance Engineer](https://apply.workable.com/pavago/j/79BD9AA289/) | Pavago | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Machine Learning Scientist](https://jobs.jobvite.com/reveal/job/o7MgBfwu) | Reveal | Chicago, Illinois, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
+| 5:35 AM | [Helpdesk Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662236-helpdesk-analyst) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:35 AM | [GIS SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662226-gis-specialist) | Cityofnewyork | Brooklyn, NY, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
+| 5:29 AM | [DATA RESEARCH ANALYST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662106-data-research-analyst) | Cityofnewyork | New York City, NY, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 5:29 AM | [Data Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662096-data-analyst) | Cityofnewyork | East Elmhurst, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 5:15 AM | [Space Planner Technology Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017661836-space-planner-technology-specialist) | Cityofnewyork | New York City, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 5:07 AM | [Technical Service Engineer - ENTEC](https://jobs.lever.co/jobgether/bac2a960-1204-4fc4-a0d1-66cdc010bc15) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:06 AM | [Engineer, Cybersecurity](https://jobs.lever.co/jobgether/0be3961c-2d8e-453c-a6e1-8a302ee6b6f7) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:01 AM (seen) | [Business Intelligence Analyst](https://jobs.jobvite.com/nutanix/job/op8YAfwP) | Nutanix |  | 25 | rules: 8+ yrs exp; location unclear; asks for 8+ years of experience |
 | 4:54 AM | [Financial Aid Technology Consultant](https://jobs.lever.co/jobgether/6e3e453e-f9bd-416b-96ed-fe73a40c0f72) | Jobgether | Atlanta (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -545,9 +554,7 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | 8:30 AM (seen) | [Responsible AI Governance & Evaluation  Specialist](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=260000OL&lang=en) | UT Southwestern Medical Center | Texas-Dallas-5323 Harry Hines Blvd | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 8:05 AM | [Full Stack Software Engineer I, Partner Portal & Admin](https://job-boards.greenhouse.io/axon/jobs/8242783003) | Axon | New York-Office(27th St) | 70 | rules: entry-level title; 4+ yrs exp; asks for 4+ years of experience |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 5:35 AM | [Helpdesk Analyst](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619761-helpdesk-analyst) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 5:35 AM | [Desktop Support Technician](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619771-desktop-support-technician) | Cityofnewyork | Queens, NY, United States | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 5:35 AM | [GIS SPECIALIST](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619845-gis-specialist) | Cityofnewyork | Brooklyn, NY, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
 | 5:32 AM | [Quality Assurance Tester](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017619616-quality-assurance-tester) | Cityofnewyork | Corona, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 2:28 AM | [Inpatient Coder](https://jobs.lever.co/jobgether/281782a1-7f89-44f7-8380-85854ddeb45c) | Jobgether | Louisiana (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 2:21 AM | [AI Engineer](https://jobs.lever.co/jobgether/38237c38-9ac2-4407-b3e3-efdb669ee0f3) | Jobgether | South Carolina (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
@@ -566,9 +573,5 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | 10:19 PM | [Automated Test Equipment (ATE) Engineer](https://job-boards.greenhouse.io/echo/jobs/4563102009) | Echo | San Francisco, CA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:14 PM | [Coder](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b3bc545f-6177-4880-8881-2ac6904aec6b&ccId=19000101_000001&jobId=9201880325834_70&lang=en_US) | B3Bc545F 6177 4880 8881 2Ac69… |  | 40 | rules: 10+ yrs exp; location unclear; asks for 10+ years of experience |
 | 9:43 PM | [Data Scientist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755174) | Tanaq Technical Services | Silver Spring, MD, United States | 50 | rules: 7+ yrs exp; E-Verify; needs: Secret clearance |
-| 9:23 PM | [Quality Assurance Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=58758dfc-14f0-4c27-ab28-426c1122d8c0&ccId=19000101_000001&jobId=9201101644466_8&lang=en_US) | 58758Dfc 14F0 4C27 Ab28 426C1… | US; MN | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 9:13 PM | [Endpoint Automation Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755223) | Choice Bank | Golden Valley, MN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 8:42 PM | [Technology Field Technician-Regular](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750579) | Wheeler Machinery Co | Salt Lake City, UT, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 8:27 PM | [Security Engineer, Platform Security](https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61) | Aaru | NYC (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
