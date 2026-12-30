@@ -18,18 +18,6 @@
   "core_remaining": 0,
   "pending": [
     {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/il/hanover-park",
-      "label": "Hanover Park",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
-      "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/il/hillside",
-      "label": "Hillside",
-      "count": 1,
-      "deferred_once": true
-    },
-    {
       "url": "https://tallo.com/talent/job/browse/technology/computer-support-specialist/il/oakbrook-terrace",
       "label": "Oakbrook Terrace",
       "count": 1,
