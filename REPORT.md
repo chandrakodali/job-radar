@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Wed Dec 30, 1:29 PM CST from 17,114 company job boards and other sources.
+**55 jobs**, newest first. Updated Wed Dec 30, 1:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (9)](#wednesday-dec-30-9) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (2)](#wednesday-dec-23-2)
+Coverage check: of 2,339 matching jobs that job sites and feeds listed this week, 895 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (9)
+Jump to: [Wed 30 (10)](#wednesday-dec-30-10) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (2)](#wednesday-dec-23-2)
+
+## Wednesday, Dec 30 (10)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:06 PM | [Assistant System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0eee8708-c75e-495c-8ca2-fffc1d15c1ec&ccId=19000101_000001&jobId=9205279375458_22&lang=en_US) | 0Eee8708 C75E 495C 8Ca2 Fffc1… | Wixom, MI | 60 | 2+ yrs exp |
 | 1:08 PM | [Research Infrastructure System Administrator](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017668886-research-infrastructure-system-administrator) | Harvard University | Boston, MA, United States (hybrid) | 80 | 2+ yrs exp; no future H-1B sponsorship; likely H-1B cap-exempt (verif… |
 | date only | [Senior DevOps Engineer](https://careers.quality-ai.com/job/Bucharest-Senior-DevOps-Engineer/62737444/) | Qualitest |  | 55 | 3+ yrs exp; senior title; location unclear |
 | date only | [Network Engineer II](https://wilsonhcg.avature.net/ctscareers/JobDetail/New-York-New-York-United-States-Network-Engineer-II/184252) | Wilsonhcg Avature Net | New York, New York, United States | 45 |  |
@@ -97,12 +100,14 @@ Jump to: [Wed 30 (9)](#wednesday-dec-30-9) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 6:34 PM | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | Tailscale | Remote (United States) (remote) | 72 | priority company |
 | 3:20 PM | [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484) | eBay | US Only (remote) | 37 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (120)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (122)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:37 PM (seen) | [Machine Learning Ops/Data Platform Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oeWhBfwM) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 1:37 PM (seen) | [Observability/Operations Analyst - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/olWhBfwT) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:07 PM | [Microsoft 365 Systems Administrator](https://job-boards.greenhouse.io/aclu/jobs/8988465002) | Aclu | New York, New York, United States | 30 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 12:58 PM | [Senior Spacecraft Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8246906003?gh_jid=8246906003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 11:22 AM | [Field / Deployment Engineer](https://jobs.ashbyhq.com/Clera/87306352-48df-4ce2-b6bb-fdca2c3119a5) | Clera | San Francisco (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
