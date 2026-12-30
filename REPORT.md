@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Wed Dec 30, 12:29 PM CST from 17,114 company job boards and other sources.
+**54 jobs**, newest first. Updated Wed Dec 30, 12:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,328 matching jobs that job sites and feeds listed this week, 891 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (4)](#wednesday-dec-23-4)
 
@@ -97,7 +99,7 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 1:15 PM | [senior application developer, FinOps Platform & Cloud Cost Insights (…](https://starbucks.eightfold.ai/careers/job/481082556519) | Starbucks | Seattle, WA, US (onsite) | 50 | 4+ yrs exp; senior title |
 | 12:49 PM | [Platform Engineer](https://job-boards.greenhouse.io/rotheramarketsllc/jobs/4567488009) | Rothera | Chicago, IL, New York City, NY | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (125)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (124)
 
 <details><summary>Show</summary>
 
@@ -223,7 +225,6 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | 12:59 PM | [Senior IT Systems Engineer](https://jobs.lever.co/atomcomputing/108aecd8-5449-479d-a448-28ebe9166d70) | Atom Computing | Boulder, CO (hybrid) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:52 PM | [System Administrator (C) - CNIC](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754150) | 33704Aa8 8475 45E8 B8A8 55E4D… | USA (remote) | 47 | rules: needs: Security Clearance |
 | 12:48 PM | [Cloud Engineer](http://divergehealth.org/jobs/5328532007?gh_jid=5328532007) | Divergehealth | Remote (remote) | 32 | rules: 6+ yrs exp; location unclear; no future H-1B sponsorship; asks… |
-| date only | [Delivery Consultant - DevOps, AWS Professional Services](https://www.amazon.jobs/en/jobs/10636751/delivery-consultant-devops-aws-professional-services) | Amazon Web Services, Inc. | New York, New York, USA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevOps Engineer (Level 2 or 3)](https://ngc.eightfold.ai/careers/job/1340076123435) | Ngc | Cincinnati, OH, US (onsite) | 75 | rules: 0-2 yrs exp; needs: security clearance |
 | 11:00 PM | [AWS Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17623) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 11:00 PM | [DevOps Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17639) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
