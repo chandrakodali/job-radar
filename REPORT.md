@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**70 jobs**, newest first. Updated Wed Dec 30, 2:59 AM CST from 17,114 company job boards and other sources.
+**71 jobs**, newest first. Updated Wed Dec 30, 3:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
+Coverage check: of 2,225 matching jobs that job sites and feeds listed this week, 847 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (2)
+Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (25)](#wednesday-dec-23-25)
+
+## Wednesday, Dec 30 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 3:06 AM | [Software Engineer, Platform Engineering](https://jobs.lever.co/jobgether/b9724d88-9abb-485a-a314-0a7259205baf) | Jobgether | US (remote) | 62 |  |
 | 1:37 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/obXPzfwg) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 1:36 AM | [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) | Harper Group | San Francisco (onsite) | 70 |  |
 
