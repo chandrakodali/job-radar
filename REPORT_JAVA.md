@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**12 jobs**, newest first. Updated Wed Dec 30, 1:58 PM CST from 17,114 company job boards and other sources.
+**12 jobs**, newest first. Updated Wed Dec 30, 2:31 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-19 repeat listings (same company and title in another place or on another source) are merged into one row.
+20 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (3)](#wednesday-dec-23-3)
+Coverage check: of 2,103 matching jobs that job sites and feeds listed this week, 654 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (1)
+Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (2)](#wednesday-dec-23-2)
+
+## Wednesday, Dec 30 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:12 PM | [Senior Full Stack Java Engineer - Remote (US)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c85239eb-ea06-47bc-b513-bb00e0a15f72&ccId=19000101_000001&jobId=9201639423993_1&lang=en_US) | C85239Eb Ea06 47Bc B513 Bb00E… | ALABAMA; INDIANA; VERMONT; OREGON; IDAH… | 60 | 4+ yrs exp; senior title |
 | 8:44 AM | [Software Engineer III - Java, AI, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816458) | JP Morgan Chase | GA, United States +1 more | 60 | 3+ yrs exp; senior title |
 
 ## Tuesday, Dec 29 (5)
@@ -37,13 +40,12 @@ Jump to: [Wed 30 (1)](#wednesday-dec-30-1) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
-## Wednesday, Dec 23 (3)
+## Wednesday, Dec 23 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 3:08 PM | [Software Engineer III- Mainframe](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812298) | JP Morgan Chase | Jersey City, NJ, United States | 45 | 3+ yrs exp; senior title; requires Java |
 | 2:51 PM | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355380) | Oracle | Austin, TX, United States | 40 | 4+ yrs exp; senior title; requires Java |
-| 1:59 PM | [Senior Softwareentwickler Java Backend (d/m/w) / Health IT / Hannover…](https://magrathea.jobs.personio.de/job/2949982) | Magrathea Jobs Personio De | Hannover | 43 | senior title, years not stated; location unclear |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (22)
 
