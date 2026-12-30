@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**16 jobs**, newest first. Updated Tue Dec 29, 6:55 PM CST from 17,114 company job boards and other sources.
+**17 jobs**, newest first. Updated Tue Dec 29, 7:33 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-22 repeat listings (same company and title in another place or on another source) are merged into one row.
+25 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
+Coverage check: of 1,914 matching jobs that job sites and feeds listed this week, 588 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (5)
+Jump to: [Tue 29 (6)](#tuesday-dec-29-6) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (8)](#wednesday-dec-23-8)
+
+## Tuesday, Dec 29 (6)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:33 PM (seen) | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/Ocupwdcj) | Lyft | San Francisco, CA +1 more | 35 | requires Java |
 | 4:18 PM | [Senior Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557074346) | Microsoft | Redmond, WA, US; Mountain View, CA, US;… (onsite) | 50 | 4+ yrs exp; senior title; requires Java |
 | 12:46 PM | [Engineering - Cloud Security - Security Architecture & Platform Engin…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635) | Goldman Sachs | Seattle, WA, United States | 70 | entry-level title; 2+ yrs exp; requires Java |
 | date only | [Software Development Engineer](https://dth.avature.net/en_US/careers/JobDetail/Software-Development-Engineer/27852) | Delta Global Technology Hub |  | 45 | location unclear; requires Java |
