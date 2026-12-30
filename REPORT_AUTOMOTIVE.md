@@ -1,8 +1,8 @@
 # Auto Radar: latest matches
 
-Watching **17,150 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,206 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Tue Dec 29, 06:31 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Tue Dec 29, 10:24 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (3)
 
@@ -12,9 +12,9 @@ Last new match: **Tue Dec 29, 06:31 PM EST**. Score is 0–100 and uses no AI: t
 | 68 | [Embedded Firmware Engineer, Motor Control & I/O](https://jobs.ashbyhq.com/Relling/5c059fd2-ecf3-40bb-97d9-d8eadb190c65) | Relling | San Francisco (onsite) | Dec 29 | C, Embedded software, C++, CAN/CAN FD | Device drivers/BSP, Hardware design (FPGA/PCB/analog), Moto… | 3+ yrs |
 | 66 | [Sr Avionics RF Test Systems Engineer](https://boards.greenhouse.io/relativity/jobs/8999083002?gh_jid=8999083002) | Relativity Space | Long Beach, California, United States | Dec 29 | MATLAB, Python | – | 5+ yrs |
 
-## Found in the last 60 days, posted earlier (2256)
+## Found in the last 60 days, posted earlier (2257)
 
-Showing the 400 best of 2256; the rest are in the full history file.
+Showing the 400 best of 2257; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
