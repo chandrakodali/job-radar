@@ -1,19 +1,22 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**117 jobs**, newest first. Updated Tue Dec 29, 7:54 PM CST from 17,114 company job boards.
+**118 jobs**, newest first. Updated Tue Dec 29, 8:31 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 98 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Tue 29 (32)](#tuesday-dec-29-32) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (2)](#tuesday-dec-22-2)
+Coverage check: of 695 matching jobs that job sites and feeds listed this week, 223 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Tuesday, Dec 29 (32)
+Jump to: [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (2)](#tuesday-dec-22-2)
+
+## Tuesday, Dec 29 (33)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:01 PM | [Security Systems Installation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d158bc3-de20-482c-a703-c1941bd5005e&ccId=19000101_000001&jobId=9201084039536_52&lang=en_US) | 4D158Bc3 De20 482C A703 C1941… | Indianapolis, IN | 80 | 1+ yrs exp; E-Verify |
 | 8:30 PM | [Data Entry and Quality Assurance Specialist (Not Remote)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3a4206ed-d24b-487e-870f-b7c6dbaac56b&ccId=2609884488_3025&jobId=9202643526109_245&lang=en_US) | 3A4206Ed D24B 487E 870F B7C6D… | Oneonta, NY | 85 | entry-level title; 1+ yrs exp |
+| 8:21 PM | [Systems Test Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/58606059-2aa1-452e-921d-1f1612c9c6b8) | True Talent Solutions Partners | San Francisco (onsite) | 80 | 0-2 yrs exp; sponsors visas; staffing/consulting firm: verify it's re… |
 | 5:27 PM | [Merchandising Support Associate, Part Time - Century City](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833704) | Ebwh Fa Us2 Oraclecloud Com | Los Angeles, CA, United States +2 more | 75 | entry-level title |
 | 5:27 PM | [Receiving Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833637) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States +… | 75 | entry-level title; repost |
 | 4:23 PM | [Security Associate](https://jobs.gem.com/constellation-institute/am9icG9zdDqr_7nFbFzISZN0Uf9HyVFq) | Constellation Institute | Berkeley; San Francisco (onsite) | 80 | entry-level title |
@@ -165,7 +168,7 @@ Jump to: [Tue 29 (32)](#tuesday-dec-29-32) · [Mon 28 (25)](#monday-dec-28-25) �
 | 11:00 PM | [Technical Customer Care Specialist I](https://jobs.dayforcehcm.com/en-US/vitu/CANDIDATEPORTAL/jobs/5157) | Vitu | US | 75 | entry-level title |
 | 8:50 PM | [QA Receiving Inspector I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8fc55aea-97a2-4103-914f-6a4acdee552c&ccId=19000101_000001&jobId=9207763870968_107&lang=en_US) | 8Fc55Aea 97A2 4103 914F 6A4Ac… | Fairfield, CA | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (586)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (581)
 
 <details><summary>Show</summary>
 
@@ -173,10 +176,12 @@ Jump to: [Tue 29 (32)](#tuesday-dec-29-32) · [Mon 28 (25)](#monday-dec-28-25) �
 |---|---|---|---|---:|---|
 | date only | [HR Applied AI Engineer](https://micron.eightfold.ai/careers/job/46092273) | Micron | SG (onsite) | 45 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Project Reporting Specialist](https://sigmadesign.applytojob.com/apply/GaxQDmAlYM/Project-Reporting-Specialist) | Sigma Design | Kirkland, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 7:41 PM | [Solutions Engineer](https://jobs.ashbyhq.com/simple-ai/8f9a0530-db8b-46fe-86bb-a1651ac6f87c) | Simple AI | San Francisco (onsite) | 75 | rules: 2+ yrs exp; no future H-1B sponsorship; asks for 2+ years of e… |
 | 7:33 PM | [Quality Assurance Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ca7e295-e84e-4159-97f0-15fc2c9d3a2b&ccId=9200471107142_2&jobId=9205263364042_435&lang=en_US) | 5Ca7E295 E84E 4159 97F0 15Fc2… | Olathe, KS | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 7:31 PM (seen) | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/zUr8NFoW) | Lyft | New York, NY +1 more | 45 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:50 PM | [SAP SD Consultant](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017659806-sap-sd-consultant-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 6:46 PM | [IT Business Analyst - Bilingual Korean/ English](https://jobs.smartrecruiters.com/WJCompany/744000169299199-it-business-analyst-bilingual-korean-english) | Woongjin | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 6:44 PM | [Systems Engineer I](https://job-boards.greenhouse.io/rocketlab/jobs/8245055003) | Rocket Lab USA | Tempe, AZ | 75 | rules: entry-level title; needs: must be a U.S. citizen |
 | 6:39 PM | [Logistics MCS (Material Control System) Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017659726-logistics-mcs-material-control-system-engineer-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 6:31 PM (seen) | [Data Scientist](https://app.careerpuck.com/job-board/lyft/job/cuiXuJLW) | Lyft | San Francisco, CA | 60 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:22 PM | [Assembly and Test Technician](https://jobs.ashbyhq.com/anysignal/cb8c44f9-78f3-4d8b-90b2-523bfb368a9f) | Anysignal | Los Angeles, CA (onsite) | 65 | rules: 3+ yrs exp; needs: must be a U.S. citizen |
@@ -569,7 +574,5 @@ Jump to: [Tue 29 (32)](#tuesday-dec-29-32) · [Mon 28 (25)](#monday-dec-28-25) �
 | 5:54 PM | [QA Coordinator](https://job-boards.greenhouse.io/aegisventures/jobs/4738527006) | Aegisventures | Remote within the U.S. (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 5:45 PM | [Applications Engineer, Process Development](https://jobs.ashbyhq.com/Relling/f8a8906f-0e44-433d-b450-ff7722be2616) | Relling | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:37 PM | [Vehicle System Triage Analyst Engineer](https://ford.eightfold.ai/careers/job/563568454392939) | Ford | Long Beach, CA, US (onsite) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
-| 5:37 PM | [Vehicle System Triage Analyst Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75761) | Ford Motor Company | Long Beach, CA, United States (hybrid) | 70 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
-| 5:18 PM | [Web Developer - Hybrid - Richmond, VA](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201722604084_148&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | Richmond, VA | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
