@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**68 jobs**, newest first. Updated Tue Dec 29, 5:37 PM CST from 17,069 company job boards and other sources.
+**67 jobs**, newest first. Updated Tue Dec 29, 5:59 PM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,318 matching jobs that job sites and feeds listed this week, 876 (37%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Tue 29 (17)](#tuesday-dec-29-17) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26) · [Tue 22 (1)](#tuesday-dec-22-1)
+Jump to: [Tue 29 (17)](#tuesday-dec-29-17) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (26)](#wednesday-dec-23-26)
 
 ## Tuesday, Dec 29 (17)
 
@@ -106,12 +104,6 @@ Jump to: [Tue 29 (17)](#tuesday-dec-29-17) · [Mon 28 (15)](#monday-dec-28-15) �
 | 5:50 AM | [Forward Deployed Engineer - Infrastructure](https://jobs.ashbyhq.com/thought-machine/971d2ef1-63f8-4c80-86bb-594f4a1110d3) | Thought Machine | United States, New York, New York City (hybrid) | 70 |  |
 | 5:41 AM | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | Apheris Jobs Personio De | Remote (UTC +/- 2 hrs) (remote) | 57 | location unclear |
 | 1:00 AM | [Infrastructure Security Engineer](https://jobs.dayforcehcm.com/en-US/crengland/CANDIDATEPORTAL/jobs/5081) | Crengland | Bountiful, UT, US; Salt Lake City, UT, … | 60 | 3+ yrs exp |
-
-## Tuesday, Dec 22 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 5:50 PM | [IT Infrastructure Engineer](https://job-boards.greenhouse.io/denverbroncosteamllc/jobs/5518804008) | Denverbroncosteamllc | Englewood, CO | 60 | 3+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (156)
 
