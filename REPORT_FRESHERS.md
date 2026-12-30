@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**116 jobs**, newest first. Updated Wed Dec 30, 4:25 AM CST from 17,114 company job boards.
+**116 jobs**, newest first. Updated Wed Dec 30, 5:01 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 99 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 733 matching jobs that job sites and feeds listed this week, 231 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (37)](#wednesday-dec-23-37)
 
@@ -164,7 +166,7 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | 6:13 AM | [Recovery Support Associate, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832668) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title; repost |
 | 6:13 AM | [Support Stock Associate - Jimmy Fairly, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_832534) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (576)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (578)
 
 <details><summary>Show</summary>
 
@@ -172,6 +174,12 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) 
 |---|---|---|---|---:|---|
 | date only | [HR Applied AI Engineer](https://micron.eightfold.ai/careers/job/46092273) | Micron | SG (onsite) | 45 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [Project Reporting Specialist](https://sigmadesign.applytojob.com/apply/GaxQDmAlYM/Project-Reporting-Specialist) | Sigma Design | Kirkland, WA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Data Scientist - Supply Chain & Agentic AI](https://appliedmaterials.eightfold.ai/careers/job/790320383949) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Quality Assurance Engineer](https://apply.workable.com/pavago/j/79BD9AA289/) | Pavago | United States (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [Machine Learning Scientist](https://jobs.jobvite.com/reveal/job/o7MgBfwu) | Reveal | Chicago, Illinois, United States | 55 | rules: 3+ yrs exp; no future H-1B sponsorship; asks for 3+ years of e… |
+| 5:06 AM | [Engineer, Cybersecurity](https://jobs.lever.co/jobgether/0be3961c-2d8e-453c-a6e1-8a302ee6b6f7) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 5:01 AM (seen) | [Business Intelligence Analyst](https://jobs.jobvite.com/nutanix/job/op8YAfwP) | Nutanix |  | 25 | rules: 8+ yrs exp; location unclear; asks for 8+ years of experience |
+| 4:54 AM | [Financial Aid Technology Consultant](https://jobs.lever.co/jobgether/6e3e453e-f9bd-416b-96ed-fe73a40c0f72) | Jobgether | Atlanta (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:25 AM | [Specialty Nutrition Systems, Long-Term Feeding Account Consultant](https://jobs.lever.co/jobgether/838ac496-6650-462e-aaba-180655530328) | Jobgether | San Francisco Bay Area (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 3:12 AM | [Aviation Safety Data Analyst](https://jobs.lever.co/jobgether/11bfe91c-bda7-44ff-a27a-4d9d4e5427ab) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:04 AM | [CRM Consultant (Creatio)](https://jobs.lever.co/jobgether/b22048e9-cdda-41de-b942-96b890a11b37) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -564,11 +572,5 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (33)](#tuesday-dec-29-33) 
 | 9:13 PM | [Endpoint Automation Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755223) | Choice Bank | Golden Valley, MN, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:42 PM | [Technology Field Technician-Regular](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4750579) | Wheeler Machinery Co | Salt Lake City, UT, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 8:27 PM | [Security Engineer, Platform Security](https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61) | Aaru | NYC (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 8:12 PM | [Environmental Test Engineer, Avionics](https://jobs.lever.co/furientis/33ff0526-dd30-43f3-9171-8e4dfc297426) | Furientis | Los Angeles, CA (onsite) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 7:39 PM | [Data Analyst,  Editorial &  Merchandising Strategy](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=02835ad7-1b2e-4eb2-9773-3454d03b1a3e&ccId=19000101_000001&jobId=9201174024552_107&lang=en_US) | 02835Ad7 1B2E 4Eb2 9773 3454D… | Cerritos, CA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 7:27 PM | [Flight Safety Systems Engineer](https://jobs.lever.co/furientis/09dd0a3f-26e8-40fc-8679-a97d9f0c0866) | Furientis | Los Angeles, CA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
-| 6:49 PM | [Sensor Development Test Engineer](https://boards.greenhouse.io/vast/jobs/4738576006?gh_jid=4738576006) | VAST | Long Beach, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 6:39 PM | [Engineering Applications Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=47265edf-244d-45d7-ad34-fc81d446a318&ccId=19000101_000001&jobId=9201948582125_99&lang=en_US) | 47265Edf 244D 45D7 Ad34 Fc81D… | Greenville, SC; Mayfield Heights, OH | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 6:37 PM | [Security Operations (SecOps) Engineer](https://jobs.ashbyhq.com/code-metal/287c0012-44c8-42a5-87b3-019a552537ca) | Code Metal | Boston Hub (hybrid) | 65 | rules: 4+ yrs exp; needs: Secret clearance |
 
 </details>
