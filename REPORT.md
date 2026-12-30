@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Wed Dec 30, 9:29 AM CST from 17,114 company job boards and other sources.
+**67 jobs**, newest first. Updated Wed Dec 30, 9:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,297 matching jobs that job sites and feeds listed this week, 877 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (19)](#wednesday-dec-23-19)
 
@@ -110,7 +112,7 @@ Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | date only | [Platform Engineer](https://apply.workable.com/raydar/j/1F193E0B95/) | Raydar | San Francisco, California, United States | 65 |  |
 | date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628463/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Dallas, Texas, USA | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (139)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (136)
 
 <details><summary>Show</summary>
 
@@ -248,13 +250,10 @@ Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | date only | [DevOps Engineer (Level 2 or 3)](https://ngc.eightfold.ai/careers/job/1340076123435) | Ngc | Cincinnati, OH, US (onsite) | 75 | rules: 0-2 yrs exp; needs: security clearance |
 | 10:24 AM | [Senior Linux System Engineer](https://job-boards.greenhouse.io/gallup/jobs/4552479009) | Gallup | Omaha Riverfront | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 10:12 AM | [SAP NS2 Digital Adoption Platform DevOps Specialist - Active TS SCI P…](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000168781259-sap-ns2-digital-adoption-platform-devops-specialist-active-ts-sci-polygraph-) | SAPITBusinessSysteme | Herndon, Herndon, United States | 65 | rules: needs: Active TS |
-| 9:24 AM | [Platform Engineer](https://jobs.lever.co/jobgether/cf312b5d-0506-4470-b2cf-b577b14466da) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:10 AM | [Senior Cloud Security Engineer](https://jobs.ashbyhq.com/temporal/40ec7dd8-4b94-43da-b0aa-03af1fc7751c) | Temporal | United States (Remote) (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:00 PM | [Network Engineer Senior II](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33226) | Asrcfh | Aberdeen Proving Ground, MD, US | 25 | rules: 9+ yrs exp; senior title; needs: Secret clearance |
 | 11:00 PM | [AWS Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17623) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 11:00 PM | [DevOps Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17639) | Kgs | Vienna, VA, US | 60 | rules: 3+ yrs exp; needs: security clearance |
 | 8:01 PM | [Data Engineer - Java Fullstack & Cloud Database Engineering](https://careers.capgemini.com/job/New-York-Data-Engineer-Java-Fullstack-&-Cloud-Database-Engineering/1459447233/) | Capgemini | New York, United States | 33 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| date only | [Senior Network Engineer](https://jobs.jobvite.com/swifttrans/job/ox1fBfw8) | Swift Transportation | Phoenix, Arizona, United States | 13 | rules: 5+ yrs exp; senior title; no future H-1B sponsorship; asks for… |
 
 </details>
 
