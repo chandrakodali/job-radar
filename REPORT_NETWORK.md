@@ -1,18 +1,23 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Wed Dec 30, 10:26 AM CST from 17,114 company job boards and other sources.
+**17 jobs**, newest first. Updated Wed Dec 30, 11:03 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1)
+Coverage check: of 551 matching jobs that job sites and feeds listed this week, 221 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (2)
+Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1)
+
+## Wednesday, Dec 30 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Network Engineer II](https://wilsonhcg.avature.net/ctscareers/JobDetail/New-York-New-York-United-States-Network-Engineer-II/184252) | Wilsonhcg Avature Net | New York, New York, United States | 60 |  |
+| 10:49 AM | [Network & Security Administrator – Korean/English Bilingual](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665397-network-security-administrator-korean-english-bilingual) | SBTGlobalInc | Holland, MI, United States | 50 | network work in the text |
+| 10:46 AM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665151-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | 3+ yrs exp |
+| 10:21 AM | [Network Operations Center (NOC) Engineer II](https://job-boards.greenhouse.io/trace3/jobs/8522290?gh_jid=8522290) | Trace3 | Louisville | 55 | 2+ yrs exp; network work in the text |
 | 7:03 AM (seen) | [Network Analyst Mid](https://athenatechgrp.catsone.com/careers/102293-General/jobs/16882417-Network-Analyst--Mid/) | Athenatechgrp |  | 55 | 2+ yrs exp; location unclear |
 
 ## Tuesday, Dec 29 (4)
@@ -52,7 +57,7 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 |---|---|---|---|---:|---|
 | 11:17 AM | [IT Systems Administrator](https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c) | OpenArt AI | San Carlos, California, USA (hybrid) | 50 | 3+ yrs exp; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (31)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (29)
 
 <details><summary>Show</summary>
 
@@ -83,9 +88,7 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 | 9:52 PM | [Communications Network Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128175010_3&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 9:37 PM | [Connectivity Engineer III](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de4c688d-500c-4c2c-88c8-bea24ba06d99&ccId=19000101_000001&jobId=9202128174846_5&lang=en_US) | De4C688D 500C 4C2C 88C8 Bea24… | Fort Meade, MD | 30 | rules: 12+ yrs exp; senior title; network work in the text; asks for … |
 | 7:42 PM | [Senior Network Transport Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fcd5233b-4927-4136-8736-71c84a65b53b&ccId=19000101_000001&jobId=9206022671739_77&lang=en_US) | Fcd5233B 4927 4136 8736 71C84… | Hurlburt Field, FL | 30 | rules: 8+ yrs exp; senior title; network work in the text; needs: Sec… |
-| 5:09 PM | [Network Engineer - Optical Transport](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4753916) | FiberLight LLC | Allen, TX, United States | 45 | rules: 12+ yrs exp; asks for 12+ years of experience |
 | 4:51 PM | [Robotics Software Engineer - Network](https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b) | Saronic | Austin, TX (onsite) | 35 | rules: 8+ yrs exp; network work in the text; asks for 8+ years of exp… |
-| 4:28 PM | [SYSTEM ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&ccId=19000101_000001&jobId=9207709090943_76&lang=en_US) | 267Cfc8F E6D3 499B 8A38 C6Abe… | Norco, CA | 60 | rules: 2+ yrs exp; network work in the text; needs: security clearance |
 | 11:00 PM | [Network Engineer Senior II](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33226) | Asrcfh | Aberdeen Proving Ground, MD, US | 40 | rules: 9+ yrs exp; senior title; needs: Secret clearance |
 | 11:00 PM | [NOC Technician I, II, or Sr](https://jobs.dayforcehcm.com/en-US/shentel/CANDIDATEPORTAL/jobs/20287) | Shentel | Winchester, VA, US; York, PA, US; Roano… | 55 | rules: entry-level title; 5+ yrs exp; senior title; asks for 5+ years… |
 | date only | [Hiring - Senior Cross Functional Systems Engineer - Dallas/Jersey/Tam…](https://apply.workable.com/stradit/j/452EBE5167/) | Stradit | Dallas, Texas, United States +2 more | 15 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
