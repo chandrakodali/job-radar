@@ -1,6 +1,6 @@
 # Auto Radar: latest matches
 
-Watching **17,206 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,150 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
 Last new match: **Tue Dec 29, 06:31 PM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
@@ -419,7 +419,7 @@ Showing the 400 best of 2258; the rest are in the full history file.
 | 74 | [HIL Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211868007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | Simulink, AUTOSAR Classic, ISO 26262, Functional safety, ADAS, MATLAB, CAN/CAN FD, ECU so… | HIL testing, dSPACE, SOTIF (ISO 21448), Cybersecurity (ISO … | open 138 days |
 | 74 | [Senior GNC Engineer](https://jobs.lever.co/espace/2b9dad10-b491-470e-8949-71ebccabc986) | E-Space | Saratoga, CA; Arlington, TX (onsite) | Aug 13 | Simulink, SIL testing, Functional safety, MATLAB, C, C++, Controls/algorithms, Git, Simul… | HIL testing, Perception/computer vision, State estimation (… | 2+ yrs (PhD path); open 138 days |
 
-## Hidden from alerts: clearance/citizenship or rejected by the AI check (1374 in the last 60 days)
+## Hidden from alerts: clearance/citizenship or rejected by the AI check (1375 in the last 60 days)
 
 Jobs that need a security clearance, US citizenship or ITAR status, jobs asking for 10+ years of experience, jobs whose text names none of the resume's tools, and jobs the AI check of the full description against the resume judged a different kind of job. The reason is in the Notes column. Listed so nothing is dropped silently.
 
