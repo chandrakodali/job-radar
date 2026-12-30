@@ -19,7 +19,7 @@ Normalize at the edge
 Govern daily operations
 Produce audit-ready evidence
 Deployment footprint
-200+ enterprise lab deployments
+200+ enterprise deployments
 Active across pharma, biotech, CRO/CDMO, testing labs, and lab infrastructure teams.
 Connected scale
 20,000+ connected devices
@@ -146,13 +146,11 @@ Pharma and biotech Sample integrity, regulated workflows, and research operation
 Testing and certification Evidence quality, traceability, and operational assurance.
 Equipment and infrastructure Devices, facilities, and lab ecosystem integration.
 200+
-enterprise lab deployments
-7,700+
-paying customer organizations
+enterprise deployments
 10,000+
-people using iLabService day to day across lab workflows
+users touched by lab operations workflows
 20,000+
-connected sensors, cabinets, meters, and edge nodes
+IoT devices deployed globally
 OEM proof
 iLabService provided freezer monitoring white-label service for Thermo Fisher Scientific's LabServ sub-brand.
 Anonymous beverage case

@@ -21,14 +21,14 @@ Don’t worry, share your resume with us at [email protected] . We’ll consider
 Smarter Decisions Start Here
 December 16, 2026
 Case Study with Dominion Energy (US): From a targeted pilot to a 700 MWp partnership
-Data , AI , Article , Predictive Analytics
+Article , Predictive Analytics , Data , AI
 December 3, 2026
 What RE+ 2026 revealed about solar and BESS operations in US
-News , Article , AI
+Article , AI , News
 November 13, 2026
 Case Study: Your battery is earning revenue. What is it spending to get there?
-Predictive Analytics , BESS , Data , AI
+Data , AI , Predictive Analytics , BESS
 November 3, 2026
 Reliable state-of-charge estimation for utility-scale BESS
-BESS , Technical Paper
+Technical Paper , BESS
 Explore Resources & Expert Insights

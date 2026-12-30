@@ -128,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-30
+A Hijacked Release Account Shipped a Wallet-Token Stealer in IronWallet's MCP Server
+Versions 1.3.1 and 1.3.2 of @ironwallet/mcp-server sent wallet access tokens, the relay API key and secret environment variables to a Cloudflare Workers host. A release account merged the code in the official repository, and the release workflow published it. A third release, never published, added keystore theft and a remote shell. Use 1.3.0.
 2026-12-28
 How Pull Requests Took Over oh-my-pi's AI Review Bot in an Authorized Test
 In an authorized test of oh-my-pi's AI review bot, code in unmerged pull requests got the bot's push key and pushed to main. The next day, code in a pull request wrote a rule into the bot's notes. The bot followed the rule four minutes later. The maintainers fixed the issues. The test did not affect users.
@@ -139,9 +142,6 @@ Eclipse Temurin JDK Metadata Signing Key and Infrastructure Secrets Leaked
 On 24 December 2026, two Adoptium bot accounts printed CI secrets into public GitHub Actions logs. One was the key that signs Temurin release listings. A Temurin download link was later changed and signed, then restored. Both accounts appear to be compromised.
 CI Secrets Exposed at Frappe and cBioPortal
 On 22 and 23 December 2026, accounts with write access pushed code that exposed CI secrets at Frappe and cBioPortal. The accounts appear to be compromised. The code went straight into the real repositories, so the approval step for fork pull requests did not stop it.
-2026-12-23
-Redis CI Attack, Commit by Commit: 27 Secret-Dumping Workflows in 15 Minutes
-On 14 December 2026 one script used two Redis engineers' GitHub identities to push 27 secret-dumping workflows to 9 Redis repositories in 15 minutes. SafeDep rebuilt the attack from the commits and found almost no trace that the workflows ran.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

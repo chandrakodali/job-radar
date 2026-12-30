@@ -6,87 +6,88 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Trying to Get Hired While AI Writes the Code?
-Google tests AI debugging skills in interviews
-Lauren Lee👩🏼‍💻
-for CodeNewbie Podcast
-Dec 28
-# codenewbie
-# career
-# ai
-# beginners
-38 reactions
-31 comments
-4 min read
 DEV.to feels human, while LinkedIn feels like a robot town.
 Comments echo the "Thrilled to announce" fatigue
 EffessDev
 for The Third Cup
 Dec 27
 # discuss
+# career
 # networking
 # writing
-145 reactions
-135 comments
+158 reactions
+149 comments
 2 min read
-If AI Killed Coding, Why Am I So Busy?
-Shane Duffy
+Trying to Get Hired While AI Writes the Code?
+Google tests AI debugging skills in interviews
+Lauren Lee👩🏼‍💻
+for CodeNewbie Podcast
+Dec 28
+# codenewbie
+# ai
+# beginners
+45 reactions
+37 comments
+4 min read
+5 ways to build a habit in 2027 (that's still alive in February)
+James Anderson
 Dec 30
-Add Comment
-9 min read
-We Audited 24,761 Direct-ATS Job Postings: 55.2% of "Remote" Roles Are US-Only, Only 4.0% Are Worldwide
-Changbo Huang
-# remote
-# data
-# engineering
-3 min read
-My 2026 in review: what ten posts about my own projects taught me
-Sangam Gupta
-# machinelearning
-# generativeai
-The 45-minute talk that prevents silent mismatches with your boss
-Sascha Mirow-Stanitzok
-# management
-# productivity
-How to keep learning fundamentals when AI writes the first draft
-Bhavya Arora
-# learning
-# python
-30 min read
-What Does a Data Engineer Actually Do? A Practical Roadmap for Freshers in 2027
-Angad Gupta
-for CrackTheConcept
-# sql
-# dataengineering
-8 min read
-How I Learned English as a Programmer: Four Years with a Dictionary
-Yuan
-# programming
-Try four IT fields on one login log, in plain Python
-Skill IT Education | IT Training in Hyderabad
-# datascience
-Feeling lost after leaving EdTech (When you still love teaching and tech and finding your groove again)
-Jacqueline Macias
-# education
-"Who tested this?!" I shouted, alone, at my own website
-Sviatoslav Bordovskyi
 # webdev
-# testing
-Data Analyst Tools 2027: Your Numbers Have Bugs Too
-Job Universe
-# database
-12 min read
-PDF or Word for your resume?
-Templuno
-# resume
-# ats
-# jobsearch
+# productivity
+8 reactions
+Add Comment
+3 min read
+In 2026 I wrote for nobody, traveled alone and ended up helping others
+Carlos José Castro Galante
+# yearinreview
+# devjournal
+4 reactions
+3 comments
+8 min read
+Will I Be Next? Being a Developer in the Age of AI
+Dhaval Agr'vat
+# programming
+# developers
+5 reactions
 5 min read
-Four of the seven only looked done
-Matt Cockayne
-# agents
-# process
+From Brittle Scripts to Verifiable Systems: My Four Engineering Goals for 2027
+DEV New Year Challenge Writing Submission 🎉
+Mrbeeeeeef
+# devchallenge
+# newyearchallenge
+8 things I check in a contract before working remotely for a foreign company
+Hlib Derbenov
+# freelance
+# remote
 1 reaction
+4 comments
+My 2027 goal: fewer demos, more systems that survive Monday morning
+Minkyu
+1 comment
+My 2027 goal: help people in Mexico work in what they studied and love
+Dilan Duran
+# buildinpublic
+# mexico
+Day 1/30: How to Start Any SQL Interview Question
+Data & AI Lab
+# sql
+# dataanalyst
+# interviewprep
+2026 retro: building a SaaS in a couple of weeks with an AI coding agent
+Luca
+Take-Home Assignments in Tech Interviews: How to Scope, Build and Submit Them
+Pawfer
+# interview
+# jobsearch
+Stop Your AI Meeting Summary Inventing Action Items: A 5-Line Brief
+Elvin Ling
+6 SQL Traps That Sink Data Analyst Interviews (With Examples)
+# datascience
+6 min read
+Avadhesh Singh: who I am and what I’m building as 2026 ends
+Avadhesh Singh
+# startup
+# india
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know

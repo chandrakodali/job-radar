@@ -1,6 +1,7 @@
 Start, run, and grow your own physical therapy practice
 An all-in-one EHR, with credentialing, billing, and admin handled for you.
-Book a demo Take the tour
+Start free trial Book a demo
+Take the tour
 Bill in‑network, out‑of‑network, or self‑pay
 + more
 Everything you need to run your PT practice
@@ -18,6 +19,7 @@ Visit notes drafted while you treat ⁠
 Our AI scribe, built into our own complete EHR. Note templates, outcome measures, and billing codes on every note.
 Every visit on the calendar, with reminders sent ⁠
 Calendar invites and visit reminders go out automatically.
+Book a demo Take the tour
 Take HealthSpark on the go
 Run your practice from the HealthSpark app on iPhone, iPad, Android, and the web.
 Intake form submitted

@@ -11,11 +11,6 @@ Postular a este cargo
 🖥️ Product Manager
 Producto
 Construir y hacer crecer las verticales de Plutto. Serás responsable de evolucionar la plataforma hacia una solución cada vez más inteligente, que anticipe riesgos y simplifique procesos complejos en compliance y abastecimiento, siendo el puente entre clientes, tech y negocio.
-🤖 Forward Deployed Engineer
-Ser la cara técnica de Plutto con los clientes. Entender lo que cada uno necesita, construir las integraciones que lo hacen posible y asegurar que cada implementación sea un éxito. Hacia adentro, construir herramientas con IA que eliminen trabajo repetitivo del equipo.
-📈 Account Executive
-Ventas
-Liderar el crecimiento comercial de Plutto, gestionando un pipeline de clientes midmarket y corporativos. Construyes y presentas casos de negocio que muestran el impacto de Plutto en reducción de riesgos y eficiencia, y abres y cierras oportunidades con empresas de alto potencial.
 ⭐ Customer Success Specialist
 Customer Success
 Ser el puente entre Plutto y sus clientes, asegurando que obtengan el máximo valor de la plataforma y mantengan una relación sólida y duradera. Combina soporte, capacitación y visión comercial, apoyándose en IA y automatización para impulsar adopción, retención y crecimiento de cuentas existentes.

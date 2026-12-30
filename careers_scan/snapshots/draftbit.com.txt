@@ -13,12 +13,10 @@ Hundreds of templates to start with
 Works with any backend, or create one
 Import, edit & export full code
 Human experts standing by
-Start building for free
-Import an existing app
+Start building for free Import an existing app
 4.8 Avg Rating
 Trusted by 200k+ builders
-What's new
-Branches are live, MCP Server + AI Plugins, Tests, and Import from Anywhere!
+What's new Branches are live, MCP Server + AI Plugins, Tests, and Import from Anywhere!
 1 / 77
 Start with this template
 What is Draftbit?
@@ -34,12 +32,11 @@ templates to start from
 What people say after building with Draftbit
 4.8 average rating. Each quote links to the full review.
 "What helped me the most was the level of freedom it gives you to build a truly professional app without feeling locked into a closed system."
-ServiciosYa
-Read the full review
+ServiciosYa Read the full review
 "Using Draftbit NEXT alongside ChatGPT made the whole process feel collaborative rather than overwhelming, and together they helped me turn an idea into something real and genuinely cool."
-Adam Mitchell Designer at DotComs
+Adam Mitchell Designer at DotComs Read the full review
 "The visual builder let me focus on features and UX, while the clean code export meant I wasn't locked in."
-Chinecherem Emmanuel
+Chinecherem Emmanuel Read the full review
 Apps people have shipped
 These are a few of the apps built in Draftbit that you can download from the App Store today.
 StoryNest
