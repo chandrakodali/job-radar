@@ -1,19 +1,23 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**67 jobs**, newest first. Updated Wed Dec 30, 10:00 AM CST from 17,114 company job boards and other sources.
+**69 jobs**, newest first. Updated Wed Dec 30, 10:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (19)](#wednesday-dec-23-19)
+Coverage check: of 2,303 matching jobs that job sites and feeds listed this week, 880 (38%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (5)
+Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5) · [Wed 23 (19)](#wednesday-dec-23-19)
+
+## Wednesday, Dec 30 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior DevOps Engineer](https://careers.quality-ai.com/job/Bucharest-Senior-DevOps-Engineer/62737444/) | Qualitest |  | 55 | 3+ yrs exp; senior title; location unclear |
 | date only | [Network Engineer II](https://wilsonhcg.avature.net/ctscareers/JobDetail/New-York-New-York-United-States-Network-Engineer-II/184252) | Wilsonhcg Avature Net | New York, New York, United States | 45 |  |
+| 10:07 AM (seen) | [IT Systems Engineer](https://app.careerpuck.com/job-board/ledgebrook/job/Y9rygmEm) | Ledgebrook | Remote - US (remote) | 32 |  |
+| 9:54 AM | [Linux DevOps Engineer - Debugging experience is required](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169413759-linux-devops-engineer-debugging-experience-is-required) | Syncreon Consulting | Dallas, TX, United States (remote) | 57 | staffing/consulting firm: verify it's real |
 | 3:06 AM | [Software Engineer, Platform Engineering](https://jobs.lever.co/jobgether/b9724d88-9abb-485a-a314-0a7259205baf) | Jobgether | US (remote) | 62 |  |
 | 1:37 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/obXPzfwg) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 1:36 AM | [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) | Harper Group | San Francisco (onsite) | 70 |  |
@@ -110,13 +114,14 @@ Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (19)](#tuesday-dec-29-19) 
 | date only | [Platform Engineer](https://apply.workable.com/raydar/j/1F193E0B95/) | Raydar | San Francisco, California, United States | 65 |  |
 | date only | [Delivery Consultant - Migration, Cloud Platform and Migrations](https://www.amazon.jobs/en/jobs/10628463/delivery-consultant-migration-cloud-platform-and-migrations) | Amazon Web Services, Inc. | Dallas, Texas, USA | 60 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (136)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (137)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Senior Pre Silicon Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893398023901) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| date only | [Senior Cloud Software Engineer, BB-03-0088](https://jobs.jobvite.com/cyberbatinc/job/oYQgBfwp) | Cyber B.A.T. Inc | Annapolis Junction, Maryland, United St… | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | 5:55 AM | [Senior DevOps Engineer (Azure)](https://weworkremotely.com/remote-jobs/proxify-ab-senior-devops-engineer-azure-11?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | Proxify AB | Remote, US (Anywhere in the World) (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 3:44 AM | [Senior Site Reliability Engineer](https://jobs.lever.co/jobgether/fcf12fd5-d86d-4e88-ae10-f86e1d2ca223) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; needs: security clearance |
 | 12:00 AM | [Infrastructure Engineer (Green Bay, WI)](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1742) | Newcell | Green Bay, WI, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
