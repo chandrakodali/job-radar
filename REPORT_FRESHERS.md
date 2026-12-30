@@ -1,17 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**115 jobs**, newest first. Updated Wed Dec 30, 6:23 AM CST from 17,114 company job boards.
+**117 jobs**, newest first. Updated Wed Dec 30, 6:23 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 99 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (35)](#wednesday-dec-23-35)
+Coverage check: of 733 matching jobs that job sites and feeds listed this week, 231 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (3)
+Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (35)](#wednesday-dec-23-35)
+
+## Wednesday, Dec 30 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:14 AM | [Logistics Support Associate - Overnight, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833700) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title; repost |
+| 6:13 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833646) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
 | 5:30 AM | [Computer Associate (Software), Level I](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017662126-computer-associate-software-level-i) | Cityofnewyork | New York, NY, United States | 75 | entry-level title; repost |
 | 3:39 AM | [Test Center Administrator (Morgantown, WV)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27145) | Pearson | Morgantown, WV, United States +1 more (onsite) | 80 | 1+ yrs exp |
 | 3:25 AM | [Administrative Support Team Associate, SouthPark Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833773) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
