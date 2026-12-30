@@ -1,14 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Wed Dec 30, 11:03 AM CST from 17,069 company job boards and other sources.
+**16 jobs**, newest first. Updated Wed Dec 30, 11:26 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 551 matching jobs that job sites and feeds listed this week, 221 (40%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2) · [Wed 23 (1)](#wednesday-dec-23-1)
+Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2)
 
 ## Wednesday, Dec 30 (5)
 
@@ -50,12 +48,6 @@ Jump to: [Wed 30 (5)](#wednesday-dec-30-5) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 |---|---|---|---|---:|---|
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 65 |  |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | 3+ yrs exp |
-
-## Wednesday, Dec 23 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:17 AM | [IT Systems Administrator](https://jobs.ashbyhq.com/openart/31bc0271-8721-4a57-8c52-2f5f7940498c) | OpenArt AI | San Carlos, California, USA (hybrid) | 50 | 3+ yrs exp; network work in the text |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (29)
 
