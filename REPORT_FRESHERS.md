@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**117 jobs**, newest first. Updated Tue Dec 29, 9:03 PM CST from 17,069 company job boards.
+**117 jobs**, newest first. Updated Tue Dec 29, 9:26 PM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-98 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 695 matching jobs that job sites and feeds listed this week, 223 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+97 repeat listings (same company and title in another place or on another source) are merged into one row.
 
 Jump to: [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (4)](#saturday-dec-26-4) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (39)](#wednesday-dec-23-39) · [Tue 22 (1)](#tuesday-dec-22-1)
 
@@ -40,7 +38,7 @@ Jump to: [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (25)](#monday-dec-28-25) �
 | date only | [Instructional Technology Specialist](https://universityofmary.applytojob.com/apply/vAlxZcicXE/Instructional-Technology-Specialist) | University of Mary | Bismarck, ND | 80 | 1+ yrs exp; likely H-1B cap-exempt (verify) |
 | 10:48 AM | [BIM Modeler / Junior Engineer (Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017650176-bim-modeler-junior-engineer-korean-bilingual-) | SBTGlobalInc | Taylor, TX, United States | 70 | entry-level title; no future H-1B sponsorship |
 | 10:31 AM | [IT Support Associate I](https://jobs.smartrecruiters.com/Expeditors/744000169256209-it-support-associate-i) | Expeditors | Austin, TX, United States +1 more | 75 | entry-level title |
-| 9:38 AM | [Administrative Support Associate - Peds](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206254) | Northwell Health | Great Neck, Nassau, United States +1 mo… | 85 | entry-level title; 0-2 yrs exp |
+| 9:38 AM | [Administrative Support Associate - Peds](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206254) | Northwell Health | Great Neck, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 | 9:21 AM | [Avionics Test Engineer I](https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002) | Relativity Space | Long Beach, California, United States | 75 | entry-level title |
 | 9:13 AM | [Quality Assurance Coordinator](https://efuq.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28787) | Efuq Fa Us6 Oraclecloud Com | Orlando, FL, United States (onsite) | 80 | 1+ yrs exp |
 | 8:07 AM | [Associate, Full-Stack Engineer](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/84983) | BNY | New York, NY, United States | 85 | entry-level title; 0-2 yrs exp |
