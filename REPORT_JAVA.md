@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**10 jobs**, newest first. Updated Wed Dec 30, 7:27 PM CST from 17,114 company job boards and other sources.
+**11 jobs**, newest first. Updated Wed Dec 30, 8:02 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
+Coverage check: of 1,876 matching jobs that job sites and feeds listed this week, 590 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (2)
+Jump to: [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
+
+## Wednesday, Dec 30 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 8:12 PM | [Senior Full Stack Java Engineer - Remote (US)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c85239eb-ea06-47bc-b513-bb00e0a15f72&ccId=19000101_000001&jobId=9201639423993_1&lang=en_US) | C85239Eb Ea06 47Bc B513 Bb00E… | ALABAMA; INDIANA; VERMONT; OREGON; IDAH… | 60 | 4+ yrs exp; senior title |
+| 7:24 PM | [Delivery Driver(08902) - 1348 suite 103 Java Lane](https://jobs.smartrecruiters.com/Dominos/744000169472759-delivery-driver-08902-1348-suite-103-java-lane) | Domino's | Burlington, NC, United States | 65 |  |
 | 8:44 AM | [Software Engineer III - Java, AI, AWS](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816458) | JP Morgan Chase | GA, United States +1 more | 60 | 3+ yrs exp; senior title |
 
 ## Tuesday, Dec 29 (5)
@@ -38,7 +41,7 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (21)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (20)
 
 <details><summary>Show</summary>
 
@@ -63,7 +66,6 @@ Jump to: [Wed 30 (2)](#wednesday-dec-30-2) · [Tue 29 (5)](#tuesday-dec-29-5) ·
 | date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o5ggBfwW) | Visionist | Columbia, MD, United States; Laurel, MD… | 23 | rules: 6+ yrs exp; requires Java; needs: security clearance |
 | 9:20 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Coupa | USA Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 12:41 AM | [EMS Application Developer (Gridgeo & RTOC)](https://jobs.lever.co/jobgether/f4894e1f-f07a-48ff-9406-af706ac7858c) | Jobgether | US (remote) | 27 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
-| 6:35 PM | [Sr. Full Stack Developer](https://jobs.smartrecruiters.com/WJCompany/744000168821157-sr-full-stack-developer) | Woongjin | Plano, TX, United States | 30 | rules: 9+ yrs exp; senior title; requires Java; asks for 9+ years of … |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
