@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**18 jobs**, newest first. Updated Thu Dec 31, 1:55 AM CST from 17,114 company job boards.
+**18 jobs**, newest first. Updated Thu Dec 31, 2:32 AM CST from 17,069 company job boards.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 439 matching jobs that job sites and feeds listed this week, 155 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2)
 
