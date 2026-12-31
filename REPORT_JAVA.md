@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**14 jobs**, newest first. Updated Thu Dec 31, 1:25 PM CST from 17,114 company job boards and other sources.
+**14 jobs**, newest first. Updated Thu Dec 31, 2:02 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,056 matching jobs that job sites and feeds listed this week, 648 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (1)](#thursday-dec-24-1)
 
@@ -47,12 +49,13 @@ Jump to: [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (3)](#wednesday-dec-30-3) �
 |---|---|---|---|---:|---|
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (20)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:12 PM | [Mid-Level Software Engineer (C# / Java)- Bilingual (Korean/ English)](https://jobs.smartrecruiters.com/WJCompany/744000169542568-mid-level-software-engineer-c-java-bilingual-korean-english-) | Woongjin | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Backend Developer (Java)](https://appliedmaterials.eightfold.ai/careers/job/790319339794) | Appliedmaterials | Rehovot, Center District, IL (onsite) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | 12:56 AM | [Senior Java Engineer - Internal Platforms](https://jobs.lever.co/jobgether/9c9cb913-66d7-41b9-b35c-e08ee9a930a8) | Jobgether | New York, NY (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [Senior Software Engineer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17747) | Kgs | Montgomery, AL, US; Montgomery, AL, US | 30 | rules: 7+ yrs exp; senior title; requires Java; needs: Secret Clearan… |
