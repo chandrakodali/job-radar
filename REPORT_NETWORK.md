@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**18 jobs**, newest first. Updated Wed Dec 30, 7:25 PM CST from 17,114 company job boards and other sources.
+**18 jobs**, newest first. Updated Wed Dec 30, 7:26 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 429 matching jobs that job sites and feeds listed this week, 151 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (2)](#thursday-dec-24-2)
 
@@ -51,13 +53,14 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 65 |  |
 | 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 55 | 3+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (26)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (27)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 10:27 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201139678044_173&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 7:16 PM | [Senior Network Engineer](https://jobs.smartrecruiters.com/Dominos/744000169459862-senior-network-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | date only | [Senior ADP/LAN Administrator](https://aarcorp.taleo.net/careersection/aar_mobile/jobdetail.ftl?job=19156&lang=en) | AAR | United States-Texas-Fort Hood | 45 | rules: 7+ yrs exp; senior title; needs: Secret clearance |
 | 2:00 AM | [Senior Systems Engineer](https://jobs.dayforcehcm.com/en-US/eci/candidateportal/jobs/1122) | Eci | San Francisco, CA, US; Los Angeles, CA,… | 30 | rules: 6+ yrs exp; senior title; network work in the text; asks for 6… |
 | 12:00 AM | [Infrastructure Engineer (Green Bay, WI)](https://jobs.dayforcehcm.com/en-US/newcell/CANDIDATEPORTAL/jobs/1742) | Newcell | Green Bay, WI, US | 30 | rules: 5+ yrs exp; network work in the text; asks for 5+ years of exp… |
