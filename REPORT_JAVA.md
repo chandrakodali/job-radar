@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**13 jobs**, newest first. Updated Thu Dec 31, 12:18 PM CST from 17,114 company job boards and other sources.
+**14 jobs**, newest first. Updated Thu Dec 31, 1:01 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 31 (3)](#thursday-dec-31-3) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (1)](#thursday-dec-24-1)
+Coverage check: of 2,051 matching jobs that job sites and feeds listed this week, 645 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 31 (3)
+Jump to: [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (1)](#thursday-dec-24-1)
+
+## Thursday, Dec 31 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer II, AWS Compliance & Security Assurance…](https://www.amazon.jobs/en/jobs/10639823/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
+| date only | [Software Development Engineer II - Amazon MSK, Managed Streaming Kafk…](https://www.amazon.jobs/en/jobs/10640266/software-development-engineer-ii-amazon-msk-managed-streaming-kafka-msk) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
 | 10:43 AM | [Software Engineer II - Java](https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff) | Meridian Link | US Remote (remote) | 52 | 3+ yrs exp |
 | 8:01 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786857) | JP Morgan Chase | Jersey City, NJ, United States +1 more | 60 | 3+ yrs exp; senior title; repost |
 
