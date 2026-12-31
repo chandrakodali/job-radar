@@ -1,19 +1,22 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Thu Dec 31, 1:29 PM CST from 17,114 company job boards and other sources.
+**55 jobs**, newest first. Updated Thu Dec 31, 1:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (1)](#thursday-dec-24-1)
+Coverage check: of 2,377 matching jobs that job sites and feeds listed this week, 952 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 31 (2)
+Jump to: [Thu 31 (3)](#thursday-dec-31-3) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (1)](#thursday-dec-24-1)
+
+## Thursday, Dec 31 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:20 AM | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/ca1bca04-699f-4d45-9ff2-772800890a48) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas; repost |
 | 11:19 AM | [Data Infrastructure Engineer, Query Engine](https://jobs.ashbyhq.com/Clera/6089413a-ba3a-4e12-9984-69a740cb7ca8) | Clera | San Mateo (onsite) | 70 | 4+ yrs exp; sponsors visas |
+| date only | [Data Platform Engineer, Senior](https://careers.pge.com/job/Oakland-Data-Platform-Engineer%2C-Senior-CA-94612/1462081400/) | PG&E | Oakland, CA, United States | 60 | 3+ yrs exp; senior title |
 
 ## Wednesday, Dec 30 (13)
 
@@ -97,12 +100,13 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (13)](#wednesday-dec-30-13)
 |---|---|---|---|---:|---|
 | 4:00 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/pokemoncareers/jobs/8227864003) | Pokemoncareers | Bellevue, Washington, United States | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (115)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (116)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:24 PM | [DevOps Engineer](https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb) | Hudu | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:06 PM | [IT System Administrator](https://jobs.ashbyhq.com/sift/5146a96c-297c-4331-9031-2161b7efd8c8) | Sift | Remote - USA (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevSecOps Engineer](https://careers.quality-ai.com/job/Noida-DevSecOps-Engineer-201309/62745944/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | date only | [AI Platform Engineer](https://apply.workable.com/raydar/j/EEC0D1DBFE/) | Raydar | Chicago, Illinois, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
