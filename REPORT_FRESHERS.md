@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**102 jobs**, newest first. Updated Thu Dec 31, 6:23 AM CST from 17,114 company job boards.
+**103 jobs**, newest first. Updated Thu Dec 31, 7:00 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 134 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29) · [Tue 29 (31)](#tuesday-dec-29-31) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (8)](#thursday-dec-24-8)
+Coverage check: of 725 matching jobs that job sites and feeds listed this week, 225 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 31 (2)
+Jump to: [Thu 31 (3)](#thursday-dec-31-3) · [Wed 30 (29)](#wednesday-dec-30-29) · [Tue 29 (31)](#tuesday-dec-29-31) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (8)](#thursday-dec-24-8)
+
+## Thursday, Dec 31 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:55 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24617) | Egua Fa Us2 Oraclecloud Com | El Paso, TX, United States (onsite) | 80 | entry-level title; repost |
 | 3:24 AM | [Administrative Support Team Associate, Biltmore Fashion Park - Part T…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833948) | Macy's | Phoenix, AZ, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:24 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833936) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 
@@ -150,7 +153,7 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29)
 | date only | [Software Development Engineer, Machine Learning/Automated Reasoning, …](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | Amazon.com Services LLC | Seattle, Washington, USA | 75 | entry-level title |
 | 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (492)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (494)
 
 <details><summary>Show</summary>
 
@@ -166,6 +169,9 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29)
 | date only | [Founding IT Engineer](https://apply.workable.com/continuum-resource-network/j/6ABDC88197/) | Continuum Resource Network | San Francisco, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Data Center Controls Technician, AWS Controls Engineering](https://www.amazon.jobs/en/jobs/10639901/data-center-controls-technician-aws-controls-engineering) | Amazon Data Services, Inc. | Manassas, Virginia, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [DevSecOps Engineer](https://careers.quality-ai.com/job/Noida-DevSecOps-Engineer-201309/62745944/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
+| 6:44 AM | [Software Developer/Software Engineer in Test](https://jobs.lever.co/jobgether/d2790a8f-b4a0-48d6-9dca-5db555fe1d11) | Jobgether | Indiana (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 6:18 AM | [Security Consultant](https://jobs.lever.co/jobgether/19035f32-9bfa-4870-8b0d-3855117cd7e9) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| 6:12 AM | [Salesforce Developer](https://jobs.lever.co/jobgether/5b996714-821c-4163-ae7f-2b31be6e885b) | Jobgether | Colorado (remote) | 42 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 6:00 AM (seen) | [C++/Systems Software Engineer (2-5 years of experience)](https://jobs.jobvite.com/nutanix/job/oGhgBfwy) | Nutanix |  | 50 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 5:25 AM | [Cybersecurity Program Coordinator (Per-Diem)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675101-cybersecurity-program-coordinator-per-diem-) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 4:48 AM | [AI Governance/Model Assurance Specialist - Secret](https://jobs.lever.co/jobgether/180e176a-0218-4ff4-9ad5-d96fd40c21a2) | Jobgether | Virginia (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -553,8 +559,5 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29)
 | 10:08 AM | [SOC Analyst](https://jobs.ashbyhq.com/horizon3ai/e03315b4-1b46-4b70-9c95-a4c548464aa8) | Horizon3.ai | Remote, US (remote) | 57 | rules: 3+ yrs exp; needs: Security Clearance |
 | 9:49 AM | [Infrastructure Solutions Engineering (AI & Automation)](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169136840-infrastructure-solutions-engineering-ai-automation-) | Syncreon Consulting | New York, NY, United States | 40 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 9:47 AM | [Associate Information Security Engineer](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/398667) | Mayo Clinic | Rochester, MN, United States | 65 | rules: entry-level title; 3+ yrs exp; no future H-1B sponsorship; ask… |
-| 9:41 AM | [AI Engineer (Security)](https://www.bridgewaybentech.com/job-posting?gh_jid=8995175002) | Bridgeway | Tampa, Fl (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 9:35 AM | [Private Wealth Service & Support Specialist- Charlotte, NC](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51012) | Citizens Financial Group | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:23 AM | [Mainframe Systems Analyst - Dallas, TX](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27169) | Photon | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
