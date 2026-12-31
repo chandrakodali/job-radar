@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**54 jobs**, newest first. Updated Thu Dec 31, 1:00 PM CST from 17,114 company job boards and other sources.
+**54 jobs**, newest first. Updated Thu Dec 31, 1:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,377 matching jobs that job sites and feeds listed this week, 952 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (1)](#thursday-dec-24-1)
 
@@ -97,7 +99,7 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (13)](#wednesday-dec-30-13)
 |---|---|---|---|---:|---|
 | 4:00 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/pokemoncareers/jobs/8227864003) | Pokemoncareers | Bellevue, Washington, United States | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (117)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (118)
 
 <details><summary>Show</summary>
 
@@ -132,6 +134,7 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (13)](#wednesday-dec-30-13)
 | date only | [Senior Infrastructure Engineer, Kubernetes Platform – EDA](https://nvidia.eightfold.ai/careers/job/893399656048) | Nvidia | CA,US; TX,US; NC,US; US (remote) | 37 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [System Administrator,  Level 2 (Enterprise Monitoring)](https://independentsoftware.applytojob.com/apply/zigHTeSzPz/System-Administrator-Level-2-Enterprise-Monitoring) | Independent Software | Annapolis Junction, MD | 25 | rules: 15+ yrs exp; needs: active TS |
 | date only | [Senior Software Engineer, Infrastructure](https://apply.workable.com/raydar/j/8E23FB5554/) | Raydar | Palo Alto, California, United States | 45 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
+| date only | [Tech Ops Engineer II - AMZ10513210, AWS Controls Engineering](https://www.amazon.jobs/en/jobs/10639358/tech-ops-engineer-ii-amz10513210-aws-controls-engineering) | Amazon Data Services, Inc. | New Albany, Ohio, USA | 18 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | 10:46 AM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665151-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 45 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 10:39 AM | [SAP NS2 Senior Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000169418714-sap-ns2-senior-observability-devops-engineer) | SAPITBusinessSysteme | Newtown Square, Pennsylvania, United St… (hybrid) | 50 | rules: 7+ yrs exp; senior title; needs: Must be a US Citizen |
 | 10:16 AM | [Senior AWS Developer](https://job-boards.greenhouse.io/appnovation/jobs/9003744002) | Appnovation | New York (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
