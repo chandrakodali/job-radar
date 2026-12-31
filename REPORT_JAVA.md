@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**12 jobs**, newest first. Updated Thu Dec 31, 12:27 AM CST from 17,114 company job boards and other sources.
+**12 jobs**, newest first. Updated Thu Dec 31, 1:03 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,931 matching jobs that job sites and feeds listed this week, 606 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (1)](#thursday-dec-31-1) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
 
@@ -45,12 +47,13 @@ Jump to: [Thu 31 (1)](#thursday-dec-31-1) · [Wed 30 (3)](#wednesday-dec-30-3) �
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (20)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (21)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:56 AM | [Senior Java Engineer - Internal Platforms](https://jobs.lever.co/jobgether/9c9cb913-66d7-41b9-b35c-e08ee9a930a8) | Jobgether | New York, NY (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 5:10 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017672386-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Senior Cloud Software Engineer, BB-03-0088](https://jobs.jobvite.com/cyberbatinc/job/oYQgBfwp) | Cyber B.A.T. Inc | Annapolis Junction, Maryland, United St… | 30 | rules: 12+ yrs exp; senior title; requires Java; asks for 12+ years o… |
 | 1:30 PM (seen) | [Enterprise FullStack Software Engineer Java Vuejs Elasticsearch](https://careers.eriasventures.com/careers/89065-Erias-Ventures/jobs/16885484-Enterprise--FullStack-Software-Engineer--Java-Vuejs-Elasticsearch/) | Erias |  | 40 | rules: 4+ yrs exp; location unclear; needs: security clearance |
