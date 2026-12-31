@@ -1,12 +1,21 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**53 jobs**, newest first. Updated Thu Dec 31, 11:29 AM CST from 17,114 company job boards and other sources.
+**54 jobs**, newest first. Updated Thu Dec 31, 11:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (1)](#thursday-dec-24-1)
+Coverage check: of 2,357 matching jobs that job sites and feeds listed this week, 942 (39%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (1)](#thursday-dec-24-1)
+
+## Thursday, Dec 31 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 11:20 AM | [Platform Engineer (Kubernetes)](https://jobs.ashbyhq.com/Clera/ca1bca04-699f-4d45-9ff2-772800890a48) | Clera | San Francisco (onsite) | 85 | 2+ yrs exp; sponsors visas; repost |
+| 11:19 AM | [Data Infrastructure Engineer, Query Engine](https://jobs.ashbyhq.com/Clera/6089413a-ba3a-4e12-9984-69a740cb7ca8) | Clera | San Mateo (onsite) | 70 | 4+ yrs exp; sponsors visas |
 
 ## Wednesday, Dec 30 (13)
 
@@ -26,7 +35,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | 1:37 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/obXPzfwg) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 1:36 AM | [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) | Harper Group | San Francisco (onsite) | 70 |  |
 
-## Tuesday, Dec 29 (20)
+## Tuesday, Dec 29 (19)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -35,7 +44,6 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | 5:07 PM (seen) | [Cloud Engineer III Azure Virtual Desktop AVD Nerdio](https://nssfed.catsone.com/careers/1396-General/jobs/16885738-Cloud-Engineer-III--Azure-Virtual-Desktop-AVD--Nerdio/) | Nssfed |  | 40 | senior title, years not stated |
 | 5:07 PM (seen) | [Configuration & Release Engineer  – Secret](https://jobs.jobvite.com/xceleratesolutions/job/oGLgBfw2) | Xceleratesolutions | Remote , Remote, United States | 45 | 2+ yrs exp |
 | 3:25 PM | [Senior Network Engineer](https://boards.greenhouse.io/sanmar/jobs/5340204007?gh_jid=5340204007) | SanMar | Issaquah, WA | 50 | 4+ yrs exp; senior title; E-Verify |
-| 2:15 PM | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8) | Ncontracts | Remote (remote) | 72 | 2+ yrs exp |
 | 1:46 PM | [Site Design Engineer - Water Infrastructure](https://jobs.smartrecruiters.com/Ramboll3/744000169278169-site-design-engineer-water-infrastructure) | Ramboll | Arlington, Virginia, , United States | 65 |  |
 | 1:33 PM | [Network Platform Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) | Telnyx54 | United States (remote) | 62 |  |
 | 1:29 PM | [Senior Cloud Support Engineer I](https://jobs.smartrecruiters.com/MicroStrategy1/744000169276759-senior-cloud-support-engineer-i) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 70 | entry-level title; 3+ yrs exp; senior title; repost |
