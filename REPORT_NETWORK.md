@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**18 jobs**, newest first. Updated Thu Dec 31, 9:25 AM CST from 17,114 company job boards.
+**18 jobs**, newest first. Updated Thu Dec 31, 10:03 AM CST from 17,069 company job boards.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 454 matching jobs that job sites and feeds listed this week, 161 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (1)](#thursday-dec-24-1)
 
@@ -51,12 +53,14 @@ Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 |---|---|---|---|---:|---|
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (29)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (30)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 10:04 AM | [Senior Network Engineer](https://jobs.lever.co/jobgether/8e3c468e-8a7c-4e57-a682-aa0947dc3afd) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
+| 9:20 AM | [Infrastructure Engineer I](https://jobs.lever.co/jobgether/baf32fb5-fa04-4dce-ab31-c77044307155) | Jobgether | US (remote) | 37 | rules: entry-level title; 5+ yrs exp; network work in the text; asks … |
 | 8:08 AM | [Senior Dataplane Engineer, VPP / DPU (Security Network)](https://jobs.lever.co/jobgether/f8fab0a4-799e-4dbb-a070-0a2fc17f34bf) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
 | 8:03 AM | [Network Security Engineer Level 2](https://job-boards.greenhouse.io/neweratech/jobs/8997844002) | Neweratech | Kinston, NC | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Member IT Services - Senior Cloud and Infrastructure Engineer](https://jobs.dayforcehcm.com/en-US/mohawkmedbuy/CANDIDATEPORTAL/jobs/3189) | Mohawkmedbuy | Burlington, ON, CA; Toronto, ON, CA | 30 | rules: 6+ yrs exp; senior title; network work in the text; asks for 6… |
@@ -77,7 +81,6 @@ Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 | 10:55 AM | [Network Administrator](https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739112006) | STR | Woburn, MA | 75 | rules: 2+ yrs exp; needs: security clearance |
 | 9:28 AM | [Systems Engineer Intermediate](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5516074008) | Data Systems Analysts | Charlottesville, VA | 50 | rules: 4+ yrs exp; E-Verify; network work in the text; needs: Securit… |
 | 9:20 AM | [Sr Avionics RF Test Systems Engineer](https://boards.greenhouse.io/relativity/jobs/8999083002?gh_jid=8999083002) | Relativity Space | Long Beach, California, United States | 30 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
-| 2:19 AM | [Senior Network Engineer](https://jobs.lever.co/jobgether/03a0485f-9d50-4177-a3d2-bed0e8d14630) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 2:30 PM | [Senior Network Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e2fb3536-f8be-437c-9f7d-7fc0a8bdb42a&ccId=19000101_000001&jobId=9202089874114_91&lang=en_US) | E2Fb3536 F8Be 437C 9F7D 7Fc0A… | Leavenworth, KS | 45 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 1:27 PM (seen) | [System Engineer 3 Network](https://unisityllc.catsone.com/careers/118468-General/jobs/16885026-System-Engineer-3--Network/) | Unisityllc |  | 15 | rules: 5+ yrs exp; network work in the text; needs: security clearance |
 | 1:20 PM | [Senior Network Engineer](https://jobs.workable.com/view/dXgPpKPtNL4BD9VLtJwHrX/senior-network-engineer-in-crane-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Crane, Indiana (onsite) | 60 | rules: senior title, years not stated; needs: Security Clearance |
