@@ -1,14 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Thu Dec 31, 12:08 AM CST from 17,069 company job boards and other sources.
+**56 jobs**, newest first. Updated Thu Dec 31, 12:30 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 2,247 matching jobs that job sites and feeds listed this week, 895 (39%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5)
+Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (4)](#thursday-dec-24-4)
 
 ## Wednesday, Dec 30 (13)
 
@@ -87,7 +85,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | date only | [Senior DevOps/OpenShift Engineer– Remote position for a U.S Citizen w…](https://jobs.jobvite.com/calnet/job/oLhgBfwD) | CALNET Inc. | North Capital Region, Virginia, United … | 55 | senior title, years not stated |
 | 10:25 AM | [Infrastructure Engineer, Hardware](https://job-boards.greenhouse.io/riverai/jobs/4568832009) | Riverai | Palo Alto, CA; Austin, TX | 65 |  |
 
-## Thursday, Dec 24 (5)
+## Thursday, Dec 24 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -95,7 +93,6 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | 10:00 AM | [Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-network-development-engineer-it-cloud-infrastructure-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 8:41 AM | [OBSv2 to AWS S3 Migration Platform Engineer](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86223) | eClerx | Dallas, Texas, United States | 65 |  |
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
-| 12:16 AM | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Langchain | Remote - Europe; New York, NY (remote) | 52 | senior title, years not stated |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (117)
 
