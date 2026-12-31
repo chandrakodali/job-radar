@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2147 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2148 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,13 +8,13 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1133 jobs (53%) | 822 (38%) |
+| Embedded software | 1134 jobs (53%) | 822 (38%) |
 | C++ | 978 jobs (46%) | 663 (31%) |
 | Python | 851 jobs (40%) | 529 (25%) |
 | Controls/algorithms | 709 jobs (33%) | 340 (16%) |
 | C | 707 jobs (33%) | 471 (22%) |
-| CAN/CAN FD | 603 jobs (28%) | 321 (15%) |
-| Functional safety | 536 jobs (25%) | 233 (11%) |
+| CAN/CAN FD | 604 jobs (28%) | 321 (15%) |
+| Functional safety | 537 jobs (25%) | 233 (11%) |
 | Requirements engineering | 485 jobs (23%) | 155 (7%) |
 | MATLAB | 478 jobs (22%) | 266 (12%) |
 | Simulink | 392 jobs (18%) | 209 (10%) |
@@ -26,10 +26,10 @@ Make sure each of these is written on the resume in the words employers use: rec
 | Code reviews | 310 jobs (14%) | 53 (2%) |
 | Software integration/build/release | 297 jobs (14%) | 122 (6%) |
 | ADAS | 283 jobs (13%) | 129 (6%) |
-| ISO 26262 | 282 jobs (13%) | 137 (6%) |
+| ISO 26262 | 283 jobs (13%) | 137 (6%) |
 | ECU software | 281 jobs (13%) | 90 (4%) |
 | SIL testing | 238 jobs (11%) | 64 (3%) |
-| Model-based design | 164 jobs (8%) | 80 (4%) |
+| Model-based design | 165 jobs (8%) | 80 (4%) |
 | Vehicle dynamics/chassis | 157 jobs (7%) | 67 (3%) |
 | Simulation and modeling | 156 jobs (7%) | 34 (2%) |
 | SWC/RTE design | 155 jobs (7%) | 22 (1%) |
@@ -40,20 +40,20 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| HIL testing | 557 jobs (26%) | 194 (9%) |
+| HIL testing | 558 jobs (26%) | 194 (9%) |
 | Hardware design (FPGA/PCB/analog) | 453 jobs (21%) | 252 (12%) |
 | Debugging hardware (Lauterbach/JTAG/scope) | 402 jobs (19%) | 244 (11%) |
 | RTOS | 395 jobs (18%) | 249 (12%) |
 | Test automation scripting | 364 jobs (17%) | 146 (7%) |
 | Microcontrollers | 342 jobs (16%) | 184 (9%) |
 | Device drivers/BSP | 332 jobs (15%) | 201 (9%) |
-| Vehicle/bench testing | 328 jobs (15%) | 94 (4%) |
+| Vehicle/bench testing | 329 jobs (15%) | 94 (4%) |
 | Multicore/concurrency | 255 jobs (12%) | 134 (6%) |
 | Perception/computer vision | 246 jobs (11%) | 99 (5%) |
 | Vector CANoe/CANalyzer | 242 jobs (11%) | 128 (6%) |
 | Embedded Linux/kernel | 240 jobs (11%) | 150 (7%) |
 | Powertrain/engine/transmission | 234 jobs (11%) | 119 (6%) |
-| Cybersecurity (ISO 21434) | 219 jobs (10%) | 79 (4%) |
+| Cybersecurity (ISO 21434) | 220 jobs (10%) | 79 (4%) |
 | Calibration (XCP/INCA/CANape) | 179 jobs (8%) | 111 (5%) |
 | LIN | 177 jobs (8%) | 78 (4%) |
 | Inverter/power electronics | 173 jobs (8%) | 102 (5%) |
