@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Wed Dec 30, 8:00 PM CST from 17,114 company job boards and other sources.
+**57 jobs**, newest first. Updated Wed Dec 30, 8:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,210 matching jobs that job sites and feeds listed this week, 878 (39%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5)
 
@@ -95,13 +97,14 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 12:16 AM | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Langchain | Remote - Europe; New York, NY (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (117)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (118)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 10:27 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201139678044_173&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 7:42 PM | [Senior Information Technology & Cloud Engineer](https://jobs.ashbyhq.com/apex-technology-inc/dccc8f6f-3c93-41d7-8f3a-719af43d5311) | Apex | Los Angeles (onsite) | 50 | rules: 8+ yrs exp; senior title; needs: Must be a US Citizen |
 | 7:08 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000169456476-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:33 PM | [Infrastructure Engineer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017672686--infrastructure-engineer-korean-bilingual-) | SBTGlobalInc | Auburn Hills, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:37 PM (seen) | [Machine Learning Ops/Data Platform Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oeWhBfwM) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
