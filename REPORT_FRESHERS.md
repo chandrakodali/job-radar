@@ -1,12 +1,10 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**109 jobs**, newest first. Updated Thu Dec 31, 1:29 PM CST from 17,069 company job boards.
+**109 jobs**, newest first. Updated Thu Dec 31, 1:52 PM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 122 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 750 matching jobs that job sites and feeds listed this week, 232 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (13)](#thursday-dec-31-13) · [Wed 30 (32)](#wednesday-dec-30-32) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (2)](#thursday-dec-24-2)
 
@@ -159,7 +157,7 @@ Jump to: [Thu 31 (13)](#thursday-dec-31-13) · [Wed 30 (32)](#wednesday-dec-30-3
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Ridgedale](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833102) | Macy's | Minnetonka, MN, United States | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Cumberland Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833095) | Macy's | Atlanta, GA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (526)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (524)
 
 <details><summary>Show</summary>
 
