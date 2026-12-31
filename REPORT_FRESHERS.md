@@ -1,18 +1,23 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**101 jobs**, newest first. Updated Wed Dec 30, 5:25 PM CST from 17,114 company job boards.
+**100 jobs**, newest first. Updated Wed Dec 30, 6:00 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-133 repeat listings (same company and title in another place or on another source) are merged into one row.
+136 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33) · [Mon 28 (24)](#monday-dec-28-24) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (4)](#wednesday-dec-23-4)
+Coverage check: of 677 matching jobs that job sites and feeds listed this week, 213 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (22)
+Jump to: [Wed 30 (25)](#wednesday-dec-30-25) · [Tue 29 (31)](#tuesday-dec-29-31) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9) · [Wed 23 (3)](#wednesday-dec-23-3)
+
+## Wednesday, Dec 30 (25)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:12 PM | [Customer Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2ece07c0-2796-43a3-9f3b-31034cc9c3f0&ccId=19000101_000001&jobId=9200925914479_112&lang=en_US) | 2Ece07C0 2796 43A3 9F3B 31034… | St. Paul, MN | 75 | 1+ yrs exp |
+| 5:26 PM | [Receiving Support Associate, Part Time - Boca Raton](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833858) | Ebwh Fa Us2 Oraclecloud Com | Boca Raton, FL, United States +2 more | 75 | entry-level title; repost |
+| 5:26 PM | [Merchandising Support Associate, Full Time - Bloomie's Mosaic](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833838) | Ebwh Fa Us2 Oraclecloud Com | Fairfax, VA, United States +1 more | 75 | entry-level title |
+| 5:26 PM | [Merchandising Support Associate, Part Time - Lenox Square](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833827) | Ebwh Fa Us2 Oraclecloud Com | Atlanta, GA, United States +2 more | 75 | entry-level title |
 | 3:49 PM | [Automation Technician I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=abf58c45-a620-4bbe-ba8e-f3afd9ee8077&ccId=19000101_000001&jobId=9205413017390_84&lang=en_US) | Abf58C45 A620 4Bbe Ba8E F3Afd… | Winsted, MN | 70 | entry-level title; no future H-1B sponsorship |
 | 3:23 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9) | Bland AI | San Francisco | 75 | 1+ yrs exp |
 | 1:43 PM | [CarBucks Document Support Specialist I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=599580e5-9519-48a5-9c10-965bfb756ed0&ccId=19000101_000001&jobId=9201253773801_159&lang=en_US) | 599580E5 9519 48A5 9C10 965Bf… | Greenville, SC | 75 | entry-level title |
@@ -35,7 +40,7 @@ Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33
 | 3:25 AM | [Administrative Support Team Associate, SouthPark Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833773) | Macy's | Charlotte, NC, United States | 85 | entry-level title; 1+ yrs exp |
 | 1:00 AM | [Rotational Engineer- AI Champion](https://jobs.dayforcehcm.com/en-US/watlow/WATLOWCAREERSITE/jobs/20363) | Watlow | St. Louis, MO, US | 75 | entry-level title |
 
-## Tuesday, Dec 29 (33)
+## Tuesday, Dec 29 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -44,8 +49,6 @@ Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33
 | 9:01 PM | [Security Systems Installation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4d158bc3-de20-482c-a703-c1941bd5005e&ccId=19000101_000001&jobId=9201084039536_52&lang=en_US) | 4D158Bc3 De20 482C A703 C1941… | Indianapolis, IN | 80 | 1+ yrs exp; E-Verify |
 | 8:30 PM | [Data Entry and Quality Assurance Specialist (Not Remote)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3a4206ed-d24b-487e-870f-b7c6dbaac56b&ccId=2609884488_3025&jobId=9202643526109_245&lang=en_US) | 3A4206Ed D24B 487E 870F B7C6D… | Oneonta, NY | 85 | entry-level title; 1+ yrs exp |
 | 8:21 PM | [Systems Test Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/58606059-2aa1-452e-921d-1f1612c9c6b8) | True Talent Solutions Partners | San Francisco (onsite) | 80 | 0-2 yrs exp; sponsors visas; staffing/consulting firm: verify it's re… |
-| 5:27 PM | [Merchandising Support Associate, Part Time - Century City](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833704) | Ebwh Fa Us2 Oraclecloud Com | Los Angeles, CA, United States +1 more | 75 | entry-level title |
-| 5:27 PM | [Receiving Support Associate, Part Time - Huntington](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833637) | Ebwh Fa Us2 Oraclecloud Com | Huntington Station, NY, United States +… | 75 | entry-level title; repost |
 | 4:23 PM | [Security Associate](https://jobs.gem.com/constellation-institute/am9icG9zdDqr_7nFbFzISZN0Uf9HyVFq) | Constellation Institute | Berkeley; San Francisco (onsite) | 80 | entry-level title |
 | 3:55 PM | [Graduate Support Engineer - Lakewood, CO](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4611347) | 446E86C9 9C4F 4C0E 84B8 3C5Ba… | USA | 80 | entry-level title; E-Verify |
 | 3:16 PM | [Tier 1 Engineer, End User Support - Birmingham, AL](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759837) | Magna5 MS LLC | Birmingham, AL, United States | 85 | 1+ yrs exp; entry level (from the text) |
@@ -73,13 +76,12 @@ Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33
 | 5:00 AM | [Overnight Support Specialist - Cloverfield Services Center (Tuesday -…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16559) | Pplco | Santa Monica, CA, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Automation Implementation Specialist](https://jobs.dayforcehcm.com/en-US/pregis/CANDIDATEPORTAL/jobs/36572) | Pregis | Indianapolis, IN, US | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Monday, Dec 28 (24)
+## Monday, Dec 28 (23)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 8:54 PM | [IT Support Specialist I – SRC Holdings Corp.](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9c1df8e-d363-4b5e-84c5-e14b4540c1e6&ccId=19000101_000001&jobId=9202983114718_73&lang=en_US) | E9C1Df8E D363 4B5E 84C5 E14B4… | Springfield, MO | 75 | entry-level title |
 | 7:51 PM | [IT Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a4b7ca19-ec92-4a75-a412-338c7cd84256&ccId=19000101_000001&jobId=9201270645550_63&lang=en_US) | A4B7Ca19 Ec92 4A75 A412 338C7… | Mechanicsburg, PA | 75 | 1+ yrs exp |
-| 5:25 PM | [Merchandising Support Associate, Full Time - Sherman Oaks](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833514) | Ebwh Fa Us2 Oraclecloud Com | Sherman Oaks, CA, United States | 75 | entry-level title |
 | 5:05 PM | [Junior Engineer, Product Mangement](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&ccId=19000101_000001&jobId=9207477132141_4&lang=en_US) | 93255B69 Ce44 4514 81D7 Ad6C3… | Princeton, NJ | 85 | entry-level title; 0-2 yrs exp |
 | 4:59 PM | [Fleet Support Administrator](https://jobs.smartrecruiters.com/SIXT/744000169178949-fleet-support-administrator) | Sixt | Honolulu, , United States | 75 | 1+ yrs exp |
 | 2:47 PM | [Client Support Specialist](https://jobs.lever.co/lyrahealth/c42365ae-c138-4f3b-9bc4-48e756a8ee44) | Lyrahealth | United States (remote) | 72 | 1+ yrs exp |
@@ -140,16 +142,15 @@ Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33
 | 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 | 12:46 AM | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503) | Jobgether | New York, NY (remote) | 72 | 1+ yrs exp |
 
-## Wednesday, Dec 23 (4)
+## Wednesday, Dec 23 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:20 PM | [Customer Support Specialist I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=56dad57d-81b7-4889-9f75-7ef29807fa05&ccId=19000101_000001&jobId=9201517499649_3&lang=en_US) | 56Dad57D 81B7 4889 9F75 7Ef29… | TX +1 more | 80 | entry-level title; 0-2 yrs exp; location unclear |
 | 6:35 PM | [Software Developer (C#/.Net)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014844) | Emerson Electric | Round Rock, TX, United States (hybrid) | 85 | 0-2 yrs exp; entry level (from the text); no future H-1B sponsorship |
 | 6:00 PM | [Technology Support Specialist I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4752841) | Wheeler Machinery Co | Salt Lake City, UT, United States | 75 | entry-level title |
-| 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Town Center](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_832984) | Macy's | Kennesaw, GA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (520)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (510)
 
 <details><summary>Show</summary>
 
@@ -160,6 +161,7 @@ Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33
 | 7:25 PM | [Technology Evaluation and Assessment Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4763778) | Command Post Technologies, In… | Hybrid Remote - Tupelo, MS, United Stat… | 45 | rules: 8+ yrs exp; needs: security clearance |
 | 7:06 PM | [Assistant System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0eee8708-c75e-495c-8ca2-fffc1d15c1ec&ccId=19000101_000001&jobId=9205279375458_22&lang=en_US) | 0Eee8708 C75E 495C 8Ca2 Fffc1… | Wixom, MI | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:54 PM | [Quality Assurance Aviation/Aerospace Inspector](https://recruiting.paylocity.com/Recruiting/Jobs/Details/608961) | General MRO Aerospace INC | Medley, FL, United States | 80 | rules: 2+ yrs exp; E-Verify; asks for 2+ years of experience |
+| 5:33 PM | [Infrastructure Engineer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017672686--infrastructure-engineer-korean-bilingual-) | SBTGlobalInc | Auburn Hills, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:13 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&ccId=19000101_000001&jobId=9201891389144_106&lang=en_US) | 3E0B4A5D 028D 41C6 Be9E A5B22… | Chesterfield, MO | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:10 PM | [Full Stack (JAVA) Developer (korean Billinual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017672386-full-stack-java-developer-korean-billinual-) | SBTGlobalInc | Plano, TX, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:02 PM | [Application Engineer - Bilingual in Korean (MI)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017672126-application-engineer-bilingual-in-korean-mi-) | SBTGlobalInc | Lansing, MI, United States +2 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -226,6 +228,8 @@ Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33
 | date only | [Battery Cell Test Engineer](https://ensurge.bamboohr.com/careers/94) | Ensurge | San Jose, California | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Voice Systems Administrator](https://independentsoftware.applytojob.com/apply/TC5dk9n2kP/Voice-Systems-Administrator) | Independent Software | Columbia, MD | 45 | rules: 12+ yrs exp; needs: active TS |
 | date only | [Junior Service Desk Technician](https://apply.workable.com/ignite-33/j/B4CC0078DF/) | Ignite 33 | Washington, District of Columbia, Unite… | 85 | rules: entry-level title; 0-2 yrs exp; needs: US CITIZENSHIP REQUIRED |
+| date only | [Applications Development Intermediate Programmer Analyst - UI Develop…](https://citi.eightfold.ai/careers/job/859038250373) | Citi | Tampa, FL, US (hybrid) | 73 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| date only | [AI Data Engineer - Head Office](https://orag.bamboohr.com/careers/5156) | Orag | Richmond, British Columbia | 38 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:46 AM | [Network Administrator (Korean bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665151-network-administrator-korean-bilingual-) | SBTGlobalInc | Queen Creek, AZ, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:35 AM | [EMI/EMC Test Engineer](https://job-boards.greenhouse.io/k2spacecorporation/jobs/5521811008) | K2 Space | Los Angeles, CA | 75 | rules: 1+ yrs exp; needs: ITAR |
 | 10:26 AM | [Business Support Specialist IIIa  (Provider Networks and Contracts)](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42483) | GuideWell Mutual | FL, United States (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -552,8 +556,5 @@ Jump to: [Wed 30 (22)](#wednesday-dec-30-22) · [Tue 29 (33)](#tuesday-dec-29-33
 | 11:00 PM | [Network Systems Engineer](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/47219) | VITAS Healthcare | Jacksonville, FL, United States; St Aug… | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:00 PM | [Business Systems Analyst (ITAM)](https://ejrz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/48346) | VITAS Healthcare | Miramar, FL, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Systems Engineer (Automotive)](https://jobs.dayforcehcm.com/en-US/JTEKT/CANDIDATEPORTAL/jobs/21411) | Jtekt | Plymouth, MI, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:00 PM | [UI Developer](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17647) | Kgs | Vienna, VA, US | 60 | rules: 4+ yrs exp; needs: security clearance |
-| 11:00 PM | [DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17656) | Kgs | Washington, DC, US (remote) | 42 | rules: 5+ yrs exp; needs: Public Trust Clearance |
-| 11:00 PM | [Logistics Business Analyst](https://jobs.dayforcehcm.com/en-US/bav/CANDIDATEPORTAL/jobs/12233) | Bav | Florence, NJ, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
