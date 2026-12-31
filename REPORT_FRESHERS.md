@@ -1,14 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**107 jobs**, newest first. Updated Thu Dec 31, 9:00 AM CST from 17,069 company job boards.
+**106 jobs**, newest first. Updated Thu Dec 31, 9:23 AM CST from 17,114 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 135 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Coverage check: of 737 matching jobs that job sites and feeds listed this week, 228 (30%) were already found on the employers' own boards; the rest are listed from those sources.
-
-Jump to: [Thu 31 (5)](#thursday-dec-31-5) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (31)](#tuesday-dec-29-31) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (8)](#thursday-dec-24-8)
+Jump to: [Thu 31 (5)](#thursday-dec-31-5) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (31)](#tuesday-dec-29-31) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (7)](#thursday-dec-24-7)
 
 ## Thursday, Dec 31 (5)
 
@@ -144,7 +142,7 @@ Jump to: [Thu 31 (5)](#thursday-dec-31-5) · [Wed 30 (31)](#wednesday-dec-30-31)
 | 5:00 AM (seen) | [Data Entry Administrator](https://team-up.zohorecruit.com/jobs/Careers/616278000024686111/Data-Entry-Administrator) | Team Up |  (remote) | 52 | entry-level title; location unclear |
 | 3:29 AM | [Administrative Support Team Associate, Crossgates - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833162) | Macy's | Albany, NY, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Thursday, Dec 24 (8)
+## Thursday, Dec 24 (7)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -155,7 +153,6 @@ Jump to: [Thu 31 (5)](#thursday-dec-31-5) · [Wed 30 (31)](#wednesday-dec-30-31)
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | PayPal | GT (remote) | 77 | 1+ yrs exp; entry level (from the text); location unclear; repost |
 | date only | [Mobile Health Technician](https://bodyspec.applytojob.com/apply/b1uR1lgWKa/Mobile-Health-Technician) | BodySpec | Seattle, WA | 75 | entry level (from the text) |
 | date only | [Software Development Engineer, Machine Learning/Automated Reasoning, …](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | Amazon.com Services LLC | Seattle, Washington, USA | 75 | entry-level title |
-| 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (498)
 
