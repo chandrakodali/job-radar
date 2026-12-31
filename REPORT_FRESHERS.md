@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**102 jobs**, newest first. Updated Thu Dec 31, 5:23 AM CST from 17,114 company job boards.
+**102 jobs**, newest first. Updated Thu Dec 31, 6:00 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 134 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 725 matching jobs that job sites and feeds listed this week, 225 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29) · [Tue 29 (31)](#tuesday-dec-29-31) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (8)](#thursday-dec-24-8)
 
@@ -150,13 +152,14 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29)
 | date only | [Software Development Engineer, Machine Learning/Automated Reasoning, …](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) | Amazon.com Services LLC | Seattle, Washington, USA | 75 | entry-level title |
 | 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (491)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (492)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:07 PM | [Desktop Support / Vulnerability Remediation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201727722523_151&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | NC | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:37 AM | [Support Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ea774d00-96ec-4432-b137-9f604cbb5c8e&ccId=19000101_000001&jobId=9201629417060_1&lang=en_US) | Ea774D00 96Ec 4432 B137 9F604… | Middleton, FL | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | date only | [Leader, Software Engineering - Enterprise AI Platforms and Infrastruc…](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034298EXTERNALENGLOBAL) | Cisco | Dallas, Texas, United States of America… | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Systems Modeling & Simulation Engineer - Operations Analysis](https://ngc.eightfold.ai/careers/job/1340076174279) | Ngc | San Diego, CA, US (onsite) | 80 | rules: 2+ yrs exp; needs: Secret clearance |
 | date only | [Tenna Support Specialist](https://hayselectricalservices.applytojob.com/apply/bhpEHRUzXR/Tenna-Support-Specialist) | Hays Electrical Services | Houston, TX | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -165,6 +168,8 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29)
 | date only | [Founding IT Engineer](https://apply.workable.com/continuum-resource-network/j/6ABDC88197/) | Continuum Resource Network | San Francisco, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Data Center Controls Technician, AWS Controls Engineering](https://www.amazon.jobs/en/jobs/10639901/data-center-controls-technician-aws-controls-engineering) | Amazon Data Services, Inc. | Manassas, Virginia, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [DevSecOps Engineer](https://careers.quality-ai.com/job/Noida-DevSecOps-Engineer-201309/62745944/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
+| 6:00 AM (seen) | [C++/Systems Software Engineer (2-5 years of experience)](https://jobs.jobvite.com/nutanix/job/oGhgBfwy) | Nutanix |  | 50 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
+| 5:25 AM | [Cybersecurity Program Coordinator (Per-Diem)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017675101-cybersecurity-program-coordinator-per-diem-) | Cityofnewyork | New York City, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 4:48 AM | [AI Governance/Model Assurance Specialist - Secret](https://jobs.lever.co/jobgether/180e176a-0218-4ff4-9ad5-d96fd40c21a2) | Jobgether | Virginia (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 4:45 AM | [Automation Tester](https://jobs.lever.co/jobgether/37bd4d98-bf8d-4573-8227-a278f24e5906) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; needs: security clearance |
 | 3:10 AM | [Security Engineer](https://jobs.lever.co/jobgether/1059cfa6-3ecd-4b6b-ba69-136eaa27ae93) | Jobgether | Maine (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
@@ -553,8 +558,5 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (29)](#wednesday-dec-30-29)
 | 9:41 AM | [AI Engineer (Security)](https://www.bridgewaybentech.com/job-posting?gh_jid=8995175002) | Bridgeway | Tampa, Fl (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:35 AM | [Private Wealth Service & Support Specialist- Charlotte, NC](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/51012) | Citizens Financial Group | Charlotte, NC, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 9:23 AM | [Mainframe Systems Analyst - Dallas, TX](https://fa-ertb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27169) | Photon | United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:19 AM | [AI FullStack Engineer- .NET](https://jobs.smartrecruiters.com/TMSLLC/744000169131529-ai-fullstack-engineer-net) | Tmsllc | Raritan, NJ, United States (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 8:35 AM | [Test Engineer](https://mtsi-va.eightfold.ai/careers/job/1133917778666) | Mtsi Va | Huntsville, AL, US (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
-| 8:30 AM (seen) | [Computer Specialist (Software) I](https://jobs.jobvite.com/metropolitantransportationauthority/job/oX3gBfwB) | Metropolitan Transportation A… | New York, NY | 40 | rules: entry-level title; 6+ yrs exp; asks for 6+ years of experience |
 
 </details>
