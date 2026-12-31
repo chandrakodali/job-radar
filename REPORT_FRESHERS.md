@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**109 jobs**, newest first. Updated Thu Dec 31, 1:52 PM CST from 17,114 company job boards.
+**109 jobs**, newest first. Updated Thu Dec 31, 2:33 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 122 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 750 matching jobs that job sites and feeds listed this week, 232 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (13)](#thursday-dec-31-13) · [Wed 30 (32)](#wednesday-dec-30-32) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (2)](#thursday-dec-24-2)
 
@@ -157,13 +159,14 @@ Jump to: [Thu 31 (13)](#thursday-dec-31-13) · [Wed 30 (32)](#wednesday-dec-30-3
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Ridgedale](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833102) | Macy's | Minnetonka, MN, United States | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Cumberland Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833095) | Macy's | Atlanta, GA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (524)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (519)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:07 PM | [Desktop Support / Vulnerability Remediation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201727722523_151&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | NC | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 7:57 PM | [Jr Programmer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756156) | CU*Answers | Grand Rapids, MI, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 7:21 PM | [IT Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766364) | Little Creek Casino Resort | Shelton, WA, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 6:06 PM | [IT Support Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765759) | Hadco Metal Trading Co LLC | Claremore, OK, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:38 PM | [Systems Engineer l](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b01b1ef-1960-4219-8f3f-6c0652a81377&ccId=19000101_000001&jobId=9201332565258_152&lang=en_US) | 4B01B1Ef 1960 4219 8F3F 6C065… | Longmont, CO | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -562,6 +565,5 @@ Jump to: [Thu 31 (13)](#thursday-dec-31-13) · [Wed 30 (32)](#wednesday-dec-30-3
 | 1:00 PM | [Technical Wiring Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fdec5e01-7972-4ed7-916b-39eacf46093c&ccId=19000101_000001&jobId=9205283876157_1&lang=en_US) | Fdec5E01 7972 4Ed7 916B 39Eac… | Maple Grove, MN | 50 | rules: 5+ yrs exp; E-Verify; needs: ITAR |
 | 12:57 PM | [Gallery Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42430) | RH | Detroit, MI, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 12:51 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/0f5a8448-2dc4-4583-a4d2-d4babc28a2f4) | True Talent Solutions Partners | San Francisco +1 more (onsite) | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
-| 12:45 PM | [Cloud Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/990e99ef-f073-4eb5-9cde-2015f288bf27) | True Talent Solutions Partners | San Francisco (onsite) | 60 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 
 </details>
