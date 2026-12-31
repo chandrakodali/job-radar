@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Thu Dec 31, 12:37 AM CST from 17,069 company job boards and other sources.
+**56 jobs**, newest first. Updated Thu Dec 31, 1:00 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,254 matching jobs that job sites and feeds listed this week, 899 (39%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (4)](#thursday-dec-24-4)
 
@@ -96,7 +94,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | 8:41 AM | [OBSv2 to AWS S3 Migration Platform Engineer](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86223) | eClerx | Dallas, Texas, United States | 65 |  |
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (117)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (116)
 
 <details><summary>Show</summary>
 
@@ -213,7 +211,6 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 50 | rules: adjacent title, little DevOps/cloud work in the text |
 | 9:17 AM | [Senior Specialist, Cloud Engineer](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27077) | Pearson | United States (hybrid) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 7:36 AM | [Senior Infrastructure Engineer](https://jobs.workable.com/view/vY2ZeaaFxNnSKahKqC8PTt/hybrid-senior-infrastructure-engineer-in-wdm-at-zirous) | Zirous | WDM, Iowa (hybrid) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 5:58 AM | [Tier 2 Network Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5874300-92af-4404-8c7d-f22dacd18835&ccId=19000101_000001&jobId=9201276411197_44&lang=en_US) | D5874300 92Af 4404 8C7D F22Da… | US | 40 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 5:40 AM | [Senior Systems Engineer - FinOps](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26141503) | Marriott International | Bethesda, MD, United States | 30 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
 | 2:37 AM | [Network Engineer II](https://jobs.lever.co/jobgether/348f2de0-3166-4a5b-a529-9393636f626c) | Jobgether | US (remote) | 22 | rules: 8+ yrs exp; needs: Public Trust clearance |
 | 1:08 AM | [Senior Cloud Resilience Engineer](https://jobs.lever.co/jobgether/060fd683-fff5-45c8-9ef8-8f7fde18f1bd) | Jobgether | US (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
