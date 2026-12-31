@@ -1,17 +1,20 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Thu Dec 31, 7:26 AM CST from 17,114 company job boards.
+**18 jobs**, newest first. Updated Thu Dec 31, 8:02 AM CST from 17,069 company job boards.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (1)](#thursday-dec-24-1)
+Coverage check: of 449 matching jobs that job sites and feeds listed this week, 159 (35%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Wednesday, Dec 30 (7)
+Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1) · [Thu 24 (1)](#thursday-dec-24-1)
+
+## Wednesday, Dec 30 (8)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:00 PM | [Security / Firewall Network Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17727) | Kgs | Chantilly, VA, US (remote) | 57 | 3+ yrs exp |
 | 7:06 PM | [Assistant System Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0eee8708-c75e-495c-8ca2-fffc1d15c1ec&ccId=19000101_000001&jobId=9205279375458_22&lang=en_US) | 0Eee8708 C75E 495C 8Ca2 Fffc1… | Wixom, MI | 60 | 2+ yrs exp; network work in the text |
 | date only | [Network Engineer II](https://wilsonhcg.avature.net/ctscareers/JobDetail/New-York-New-York-United-States-Network-Engineer-II/184252) | Wilsonhcg Avature Net | New York, New York, United States | 60 |  |
 | 10:49 AM | [Network & Security Administrator – Korean/English Bilingual](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017665397-network-security-administrator-korean-english-bilingual) | SBTGlobalInc | Holland, MI, United States | 50 | network work in the text |
@@ -50,12 +53,14 @@ Jump to: [Wed 30 (7)](#wednesday-dec-30-7) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 |---|---|---|---|---:|---|
 | 10:48 AM | [Network Engineer](https://gsb.lat/o/network-engineer) | Gsbsolutions1 | Raleigh, North Carolina, United States | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (27)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (29)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 8:08 AM | [Senior Dataplane Engineer, VPP / DPU (Security Network)](https://jobs.lever.co/jobgether/f8fab0a4-799e-4dbb-a070-0a2fc17f34bf) | Jobgether | US (remote) | 27 | rules: 5+ yrs exp; senior title; network work in the text; asks for 5… |
+| 8:03 AM | [Network Security Engineer Level 2](https://job-boards.greenhouse.io/neweratech/jobs/8997844002) | Neweratech | Kinston, NC | 40 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Member IT Services - Senior Cloud and Infrastructure Engineer](https://jobs.dayforcehcm.com/en-US/mohawkmedbuy/CANDIDATEPORTAL/jobs/3189) | Mohawkmedbuy | Burlington, ON, CA; Toronto, ON, CA | 30 | rules: 6+ yrs exp; senior title; network work in the text; asks for 6… |
 | 10:27 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201139678044_173&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:16 PM | [Senior Network Engineer](https://jobs.smartrecruiters.com/Dominos/744000169459862-senior-network-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
