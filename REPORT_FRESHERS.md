@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**101 jobs**, newest first. Updated Wed Dec 30, 11:53 PM CST from 17,114 company job boards.
+**101 jobs**, newest first. Updated Thu Dec 31, 12:31 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 134 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 701 matching jobs that job sites and feeds listed this week, 219 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (29)](#wednesday-dec-30-29) · [Tue 29 (31)](#tuesday-dec-29-31) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (9)](#thursday-dec-24-9)
 
@@ -144,7 +146,7 @@ Jump to: [Wed 30 (29)](#wednesday-dec-30-29) · [Tue 29 (31)](#tuesday-dec-29-31
 | 9:04 AM | [Administrative Support Associate (Mandarin/Cantonese)- Urology](https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/206172) | Northwell Health | Lake Success, Nassau, United States | 85 | entry-level title; 0-2 yrs exp |
 | 12:46 AM | [Forensic Regulatory Data Analyst](https://jobs.lever.co/jobgether/d6f471f9-5c4d-4080-82af-8a60fbfaa503) | Jobgether | New York, NY (remote) | 72 | 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (502)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (500)
 
 <details><summary>Show</summary>
 
@@ -158,6 +160,7 @@ Jump to: [Wed 30 (29)](#wednesday-dec-30-29) · [Tue 29 (31)](#tuesday-dec-29-31
 | date only | [Security Industry Specialist (SIS), Compliance Assessments (L5), Comp…](https://www.amazon.jobs/en/jobs/10639822/security-industry-specialist-sis-compliance-assessments-l5-compliance-operations) | Amazon Web Services, Inc. | Herndon, Virginia, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Founding IT Engineer](https://apply.workable.com/continuum-resource-network/j/6ABDC88197/) | Continuum Resource Network | San Francisco, California, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | date only | [Data Center Controls Technician, AWS Controls Engineering](https://www.amazon.jobs/en/jobs/10639901/data-center-controls-technician-aws-controls-engineering) | Amazon Data Services, Inc. | Manassas, Virginia, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| date only | [DevSecOps Engineer](https://careers.quality-ai.com/job/Noida-DevSecOps-Engineer-201309/62745944/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 11:00 PM | [Software Engineer](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018597) | American Express | Phoenix, AZ, United States (hybrid) | 50 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:48 PM | [Quality Assurance Specialist-Hybrid](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4764629) | Klamath Tribal Health & Famil… | Klamath Falls, OR, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:27 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201139678044_173&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
@@ -549,6 +552,5 @@ Jump to: [Wed 30 (29)](#wednesday-dec-30-29) · [Tue 29 (31)](#tuesday-dec-29-31
 | 7:41 AM | [AT- Test Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f332d020-ef6b-44a9-abce-3cb4cf7a3b91&ccId=9201201759363_2&jobId=9201267574596_158&lang=en_US) | F332D020 Ef6B 44A9 Abce 3Cb4C… | Burnsville, MN | 45 | rules: 5+ yrs exp; needs: ITAR |
 | 3:00 AM | [Desktop Support Specialist](https://jobs.dayforcehcm.com/en-US/canyoncounty/CANDIDATEPORTAL/jobs/1028) | Canyoncounty | Caldwell, ID, US | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 2:38 AM | [Network Engineer](https://jobs.lever.co/jobgether/2214c6e0-6f7e-4a3f-a6a3-d34ea22e090b) | Jobgether | Atlanta (remote) | 42 | rules: 8+ yrs exp; asks for 8+ years of experience |
-| 1:52 AM | [People Systems Administrator](https://jobs.lever.co/jobgether/e3c27d0d-eed6-46d9-8579-5968b36304dd) | Jobgether | US (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
