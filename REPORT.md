@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Thu Dec 31, 3:00 PM CST from 17,114 company job boards and other sources.
+**56 jobs**, newest first. Updated Thu Dec 31, 3:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,389 matching jobs that job sites and feeds listed this week, 958 (40%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (1)](#thursday-dec-24-1)
 
@@ -99,12 +101,13 @@ Jump to: [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (13)](#wednesday-dec-30-13)
 |---|---|---|---|---:|---|
 | 4:00 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/pokemoncareers/jobs/8227864003) | Pokemoncareers | Bellevue, Washington, United States | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (116)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (119)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:51 PM | [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | Remote - US: Select locations (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:24 PM | [DevOps Engineer](https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb) | Hudu | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:06 PM | [IT System Administrator](https://jobs.ashbyhq.com/sift/5146a96c-297c-4331-9031-2161b7efd8c8) | Sift | Remote - USA (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [DevSecOps Engineer](https://careers.quality-ai.com/job/Noida-DevSecOps-Engineer-201309/62745944/) | Qualitest |  | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
@@ -118,6 +121,8 @@ Jump to: [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (13)](#wednesday-dec-30-13)
 | 4:11 AM | [Observability/Operations Analyst - Secret](https://jobs.lever.co/jobgether/76ba52cf-a230-46b7-a75e-85b2ba3f47a0) | Jobgether | Virginia (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:00 PM | [Member IT Services - Senior Cloud and Infrastructure Engineer](https://jobs.dayforcehcm.com/en-US/mohawkmedbuy/CANDIDATEPORTAL/jobs/3189) | Mohawkmedbuy | Burlington, ON, CA; Toronto, ON, CA | 45 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 11:00 PM | [Security / Firewall Network Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17727) | Kgs | Chantilly, VA, US (remote) | 42 | rules: 3+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
+| 11:00 PM | [Cybersecurity Cloud Engineer (AWS Infrastructure)](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33488) | Asrcfh | Fort Meade, MD, US | 45 | rules: 5+ yrs exp; needs: Security Clearance |
+| 11:00 PM | [Infrastructure Security Engineer (AWS Cloud)](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33484) | Asrcfh | Fort Meade, MD, US | 45 | rules: 5+ yrs exp; needs: Security Clearance |
 | 10:27 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201139678044_173&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 7:42 PM | [Senior Information Technology & Cloud Engineer](https://jobs.ashbyhq.com/apex-technology-inc/dccc8f6f-3c93-41d7-8f3a-719af43d5311) | Apex | Los Angeles (onsite) | 50 | rules: 8+ yrs exp; senior title; needs: Must be a US Citizen |
 | 7:08 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000169456476-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
