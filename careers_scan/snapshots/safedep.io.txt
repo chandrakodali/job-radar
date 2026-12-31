@@ -128,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2026-12-31
+Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown
+One operator published 15 fake cryptocurrency wallet MCP servers on PyPI in four waves between 30 and 31 December 2026. After each takedown, the next wave was harder to detect. The operator read what the malware scanners sent back and added rules that skip those scanners. The operator's own test machine also sent its data to the same ntfy topics. That machine ran the tests inside an AI agent workspace.
 2026-12-30
 A Hijacked Release Account Shipped a Wallet-Token Stealer in IronWallet's MCP Server
 Versions 1.3.1 and 1.3.2 of @ironwallet/mcp-server sent wallet access tokens, the relay API key and secret environment variables to a Cloudflare Workers host. A release account merged the code in the official repository, and the release workflow published it. A third release, never published, added keystore theft and a remote shell. Use 1.3.0.
@@ -140,8 +143,6 @@ On 26 December 2026, a maintainer's GitHub account pushed code that printed Open
 2026-12-24
 Eclipse Temurin JDK Metadata Signing Key and Infrastructure Secrets Leaked
 On 24 December 2026, two Adoptium bot accounts printed CI secrets into public GitHub Actions logs. One was the key that signs Temurin release listings. A Temurin download link was later changed and signed, then restored. Both accounts appear to be compromised.
-CI Secrets Exposed at Frappe and cBioPortal
-On 22 and 23 December 2026, accounts with write access pushed code that exposed CI secrets at Frappe and cBioPortal. The accounts appear to be compromised. The code went straight into the real repositories, so the approval step for fork pull requests did not stop it.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

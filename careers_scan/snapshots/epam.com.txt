@@ -8,9 +8,9 @@ Remote
 Hybrid
 1328
 Office
-412
+410
 Open to relocation
-3620
+3618
 Yes
 127
 Specializations
@@ -38,16 +38,16 @@ Solution Architecture
 232
 Seniority
 Senior
-1449
+1448
 Lead
-780
+779
 Middle Management
 392
 Associate Management
 355
 Senior Management
 324
-Viewing 1-10 out of 3747 jobs found
+Viewing 1-10 out of 3745 jobs found
 Data DevOps Engineer with Azure, Databricks [Senior/Lead]
 Remote in Ukraine
 Data DevOps & 10 others

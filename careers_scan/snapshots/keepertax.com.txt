@@ -28,14 +28,14 @@ Quarterly taxes
 Quarterly taxes, estimated and paid on time
 Keeper works out what you owe each quarter and schedules the payment, so you avoid penalties.
 Tax pro calls
-Expert advice from real CPAs
+Expert advice from real tax pros
 Book a call about anything from S-Corps to the home office deduction.
 Tax strategies
 Personalized tax moves that shrink your bill
 Keeper reads last year’s return and flags strategies like a backdoor Roth or maxing out your 401k.
 Tax filing
-Every return reviewed by a tax pro
-Upload your forms and Keeper builds the return from your books. A tax pro reviews it before you file.
+Every return signed by a tax pro
+Upload your forms and Keeper builds the return from your books. A tax pro signs it before it’s filed.
 Set it up once. Keeper handles the rest.
 From your first expense to filing day, here’s what Keeper does for you all year.
 Day one
@@ -49,7 +49,7 @@ Quarterly taxes, handled
 See what you owe as you earn, and schedule each payment before it’s due.
 By April 15
 File with a tax pro
-Your return is built from your books, and a tax pro reviews it before it’s filed.
+Your return is built from your books, and a tax pro signs it before it’s filed.
 Try Keeper free
 Keep more of what you earn.
 Estimate your bill, then see how Keeper helps lower it.
@@ -113,7 +113,7 @@ Connect unlimited accounts
 Track income
 Track mileage
 Federal + up to 2 state returns
-Reviewed & signed by a tax pro
+Signed by a tax pro
 Most popular
 Premium
 Year-round bookkeeping, quarterly taxes, tax filing, and expert guidance.
@@ -141,5 +141,5 @@ Anything ordinary and necessary for your work: software, supplies, a share of yo
 Yes. Keeper tracks your side income and expenses all year and files your full return, W-2 and Schedule C together. One app, one return.
 Linking is how Keeper finds write-offs without you typing anything. Connections are read-only and bank-grade encrypted. You can also upload statements or add expenses by hand.
 QuickBooks is built for businesses with employees, inventory and an accountant on staff. Keeper is built for a business of one: it does the bookkeeping for you, knows which expenses are deductible, and files the return. Your QuickBooks history imports in a click.
-A licensed tax professional (CPA or IRS Enrolled Agent) on Keeper’s team reviews and signs every return before it’s filed. Premium members get a dedicated accountant year-round.
+A tax preparer with an IRS-issued Preparer Tax Identification Number (PTIN) signs every return before it’s filed. Keeper’s tax pros include CPAs and IRS enrolled agents. Premium members get a dedicated accountant year-round.
 14 days, full access, cancel anytime. Keeper usually finds its first write-offs within minutes of linking an account, so you’ll know quickly whether it’s worth it.

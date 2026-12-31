@@ -6,17 +6,28 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
+Embracing the Delulu in 2027
+Gen-X and AI craftsmanship discussed
+Jen Looper
+for Her AI Studio
+Dec 30
+# career
+# motivation
+# newyearchallenge
+# devchallenge
+6 reactions
+6 comments
+5 min read
 DEV.to feels human, while LinkedIn feels like a robot town.
 Comments echo the "Thrilled to announce" fatigue
 EffessDev
 for The Third Cup
 Dec 27
 # discuss
-# career
 # networking
 # writing
-158 reactions
-149 comments
+166 reactions
+156 comments
 2 min read
 Trying to Get Hired While AI Writes the Code?
 Google tests AI debugging skills in interviews
@@ -26,17 +37,9 @@ Dec 28
 # codenewbie
 # ai
 # beginners
-45 reactions
-37 comments
+46 reactions
+41 comments
 4 min read
-5 ways to build a habit in 2027 (that's still alive in February)
-James Anderson
-Dec 30
-# webdev
-# productivity
-8 reactions
-Add Comment
-3 min read
 In 2026 I wrote for nobody, traveled alone and ended up helping others
 Carlos José Castro Galante
 # yearinreview
@@ -44,76 +47,70 @@ Carlos José Castro Galante
 4 reactions
 3 comments
 8 min read
-Will I Be Next? Being a Developer in the Age of AI
-Dhaval Agr'vat
+Somebody asked for one of my 92 projects. I hadn't touched it in a month.
+Mevlana
+Dec 31
+# retrospective
+Add Comment
+What is skill debt? The coding skills you hand to AI
+Unprompted
+for Unprompted
 # programming
-# developers
-5 reactions
-5 min read
-From Brittle Scripts to Verifiable Systems: My Four Engineering Goals for 2027
+# productivity
+My 2027 Goals: Raising Sovereign Agents, Living With a Walking Robot for 30 Days, and Begging Google for One Front Door
 DEV New Year Challenge Writing Submission 🎉
-Mrbeeeeeef
-# devchallenge
-# newyearchallenge
-8 things I check in a contract before working remotely for a foreign company
-Hlib Derbenov
-# freelance
-# remote
-1 reaction
-4 comments
-My 2027 goal: fewer demos, more systems that survive Monday morning
-Minkyu
-1 comment
-My 2027 goal: help people in Mexico work in what they studied and love
-Dilan Duran
-# buildinpublic
-# mexico
-Day 1/30: How to Start Any SQL Interview Question
-Data & AI Lab
-# sql
-# dataanalyst
-# interviewprep
-2026 retro: building a SaaS in a couple of weeks with an AI coding agent
-Luca
-Take-Home Assignments in Tech Interviews: How to Scope, Build and Submit Them
-Pawfer
+NextArk DAO
+From 12 Zero-Dependency Experiments in 2026 to One Cohesive Agent Runtime in 2027
+pack petter
+3 min read
+Best Free Resume Builders in 2027 (5 PDFs Tested)
+David Hyland
+# job
+21 reactions
+7 min read
+At 35, After Losing My Job Three Times in 2026, My 2027 Goal Is Small: Earn My First $1 From a Client Abroad
+Ying Li
+# devresolutions2027
+How to Prepare for a Technical Interview
+Coding Bootcamp Guides
 # interview
-# jobsearch
-Stop Your AI Meeting Summary Inventing Action Items: A 5-Line Brief
-Elvin Ling
-6 SQL Traps That Sink Data Analyst Interviews (With Examples)
-# datascience
-6 min read
-Avadhesh Singh: who I am and what I’m building as 2026 ends
-Avadhesh Singh
-# startup
-# india
+# algorithms
+14 min read
+From an OPPO A96 in Gujrat to Real Engineering Craft: My Concrete Goals for 2027
+Haseeb Hussain
+"Why are you leaving your current job?" — a 3-sentence answer for developers
+Clewerton Roque
+My 2027 Developer Goals: From Building Projects to Creating Products That Matter
+Nekruz Sadriddinzoda
+2027 goals from a 6 GB GPU: small models, public builds and the first prize money
+Gabriel Luis Azurduy
+# machinelearning
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
 Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era
-Want to make DEV your full-time job? We're hiring a Community Manager!
 Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)
 Becoming a Software Developer in 2027: What Should You Learn?
 The 2026 Software Engineer Job Market in 6 Numbers
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
-My Capital One Interview experience. - Full-stack staff engineer.
 Frontend in the Age of AI
 Don't Be a Proxy Between Me and Your AI
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
+My Capital One Interview experience. - Full-stack staff engineer.
 Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
-What an Anthropic hiring manager stopped asking candidates to do
 How to Navigate Software Engineering in 2027
+Developer Jobs Are Back, But Not for Everyone: What AI Changed
+What an Anthropic hiring manager stopped asking candidates to do
 Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
+Want to make DEV your full-time job? We're hiring a Community Manager!
 The Ever Changing Profession of Software Engineering
 30 System Design Questions for Frontend & Fullstack Interviews
-Company career page scraper: every open job from any company, by name or domain
-How to follow up after an internship application
 The mental toll of working in tech
-A Late Interviewer: The 30-Minute Rule and What to Say
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 No Human Will Ever Write Code Better Than LLMs? Better at What?
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+Company career page scraper: every open job from any company, by name or domain
+A Late Interviewer: The 30-Minute Rule and What to Say
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

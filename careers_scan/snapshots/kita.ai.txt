@@ -1,5 +1,5 @@
 Come build the credit layer for the rest of the world.
-Lenders use Kita to reach a credit decision in under a minute. We’ve assessed more than $130 million in loans across Southeast Asia, Latin America and the US, with a lean team in San Francisco.
+Kita spun out of Stanford’s AI labs and raised a $4.5 million seed round led by BoxGroup and Y Combinator (W26). Lenders across the US, Southeast Asia and Latin America have used Kita to process more than $140 million in loans.
 Open roles
-Chief of Staff Founders’ Office · San Francisco / Manila Founding Engineer Engineering · San Francisco Founding GTM Go-To-Market · San Francisco Senior Underwriting Consultant Product Advisory · Remote, United States AI Engineer Intern Engineering · San Francisco
+Chief of Staff Founders’ Office · San Francisco / Manila · Full-time Founding AI Engineer Engineering · San Francisco · Full-time · $150,000–$220,000 a year plus 0.5%–1.5% equity Founding GTM Go-To-Market · San Francisco · Full-time Senior Underwriting Consultant Product Advisory · Remote, United States · Fractional contract AI Engineer Intern Engineering · San Francisco · Summer 2027 · Internship · $6,000–$8,000 per month AI Engineer Co-op Intern Engineering · San Francisco · Spring 2027 · Full-time co-op · $6,000–$8,000 per month
 Don’t see your role? Write to hiring@kita.ai .

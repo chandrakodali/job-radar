@@ -1,26 +1,52 @@
-How we work
-You work with the founders and own a problem from the first customer call to production. The team is small, so what you ship is in front of customers the same week.
-Open roles
-Applications go through our Work at a Startup listing. The founders read every one.
-Go-to-Market San Francisco, CA Full-time, on-site
-Founding Sales Development Representative
-$70K to $150K base plus OTE
-US work authorization required
-Our first sales hire. You build the pipeline from scratch. There is no region cap, no inbound queue, and no playbook. You own the outbound cycle from prospecting through demos and hand qualified discovery calls to the founders every week.
-Own the complete outbound cycle: cold email, calls, LinkedIn, networking
-Run discovery calls with CFOs, controllers, and AP managers to learn where their close and payables work gets stuck
-Two to four years of B2B outbound to mid-market or enterprise, fluent in AP, AR, ERP, and month-end close
-Based in San Francisco. You set your own week and are measured on qualified meetings booked
-Apply on Work at a Startup
-Engineering Remote (India) Full-time
-Software Engineer
-₹15 to 20 LPA
-Prior backend experience required
-A backend role working directly with the founders. You ship fast, solve real customer problems, and build the AI agent workflows behind invoices, approvals, matching, and reconciliation. The work is not limited to tickets.
-Build backend services, APIs, and ERP / email / third-party integrations
-Design AI agent workflows with guardrails, retries, logging, and fallbacks
-Strong TypeScript and Node.js, PostgreSQL, async workflows, and queues
-You scope and ship your own work, often from a one-line customer problem rather than a written spec
-Open application
-If neither role fits, tell us what you would want to own.
-Email team@procindex.com
+Why we started ProcIndex
+Construction and manufacturing carry some of the most demanding accounting in any industry. An invoice has to match a purchase order and a receipt. Every line carries a job and a cost code. A subcontractor is paid once the right lien waiver is on file, retainage is tracked to the cent, and customer payments need to reach the ERP the day they clear.
+The systems these teams run were built to record that work. The work itself still lands on accountants who key invoices, chase waivers and match bank lines late into the close.
+We started ProcIndex in 2025 to hand that work to agents. They do it inside your ERP, record every step with the evidence behind it, and give finance teams room to grow with the business instead of with the backlog.
+Full-cycle agents on one thin finance harness
+Accounts payable
+Captures every invoice, matches it to the purchase order and receipt, codes it to the job and cost code, checks the lien waiver and posts it to your ERP.
+Accounts receivable
+Applies customer payments the morning they arrive, follows up on overdue invoices on your schedule and turns every short pay into a claim someone owns.
+Vendor management
+Answers vendor questions about invoice and payment status in your team’s voice and collects the lien waivers and documents each payment needs.
+Reconciliation
+Matches bank, general ledger and intercompany activity every day, so accounts stay reconciled through the month instead of at the end of it.
+Month-end close
+Tracks close tasks and owners, rolls reconciliations forward, prepares accrual and prepaid schedules, and surfaces blockers early so the books close on schedule.
+98.1% of invoices processed without human intervention, across all customers, January to October 2026.
+Works with the ERP you already run
+ProcIndex connects to your ERP and keeps it as the system of record. There is nothing to migrate and no second ledger to keep in sync. The agents read your vendors, purchase orders, jobs and coding, and post straight back to the books.
+CMiC
+Sage 100 Contractor
+Sage 300 CRE
+Trimble Viewpoint Vista
+Sage Intacct
+NetSuite
+QuickBooks
+Microsoft Dynamics
+SAP
+Oracle
+and more
+Built for finance controls
+ProcIndex is SOC 2 Type II. The agents work under the approval policies, matching tolerances and routing rules your team sets, and every match, approval and posting is recorded with the document behind it, ready for your auditors.
+How we secure your data Request the SOC 2 report
+Founders
+Neha Suresh
+Co-founder and CEO
+Led engineering at Zoho and was on the founding engineering team of Zoho Books, building its accounting platform for the Middle East and India. Carnegie Mellon alum.
+Akash Thakur
+Co-founder and CTO
+Previously at Apple. Leads the engineering behind the ProcIndex agents.
+ProcIndex on Y Combinator
+Company
+Legal name
+Cosmoverse, Inc., doing business as ProcIndex
+Headquarters
+San Francisco, California, United States
+Email
+team@procindex.com
+Elsewhere
+LinkedIn Y Combinator Crunchbase G2
+See the agents work on your own invoices.
+A 30-minute walkthrough on your ERP, your approvals and your exceptions.
+Book a demo Contact the team

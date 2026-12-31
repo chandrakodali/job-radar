@@ -6,7 +6,7 @@ Join a diverse team dedicated to impacting change to the everyday lives of its c
 Join us
 Join the team
 Our recent positions
-BI & Advanced Analytics Manager
+BI & Advanced Analytics Engineer
 Full-time Algiers, Algeria
 Nous recherchons un(e) BI & Advanced Analytics Engineer pour rejoindre notre équipe Data et accompagner les équipes métier dans le pilotage de la performance par la donnée. À la croisée de l'ingénierie data, de la Business Intelligence et de la Data Science, vous concevrez des pipelines d'analyse automatisés, des tableaux de bord décisionnels et des modèles de Machine Learning/IA directement orientés vers des cas d'usage concrets et à fort impact business.
 Commercial Strategy

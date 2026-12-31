@@ -4,8 +4,8 @@ See open roles
 Our story
 Stirling PDF is the open core PDF editor.
 It started as a 24-hour experiment over one weekend: one engineer, four features, released on GitHub.
-Today it has more than 46 million downloads and runs inside 60,000 companies. While we serve everyone, we focus on people and organizations in regulated industries.
-46M+
+Today it has more than 66 million downloads and runs inside 60,000 companies. While we serve everyone, we focus on people and organizations in regulated industries.
+66M+
 Downloads
 60,000
 Companies running Stirling PDF

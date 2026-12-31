@@ -106,4 +106,4 @@ You keep ownership of the source code, schematics, documents, and data you submi
 Meet Embedder, your team's
 autonomous firmware engineer
 Latest updates View all →
-Rattled: Formal verification for Embedded Software → Embedder is Supporting Infineon to Bring Agentic AI Software Migration and Development to AURIX™ RC1 → Embedder Integrates Perforce QAC to Check AI-Written Embedded Code Against MISRA C:2025 →
+Rattled: Formal Verification for Embedded Software → Embedder is Supporting Infineon to Bring Agentic AI Software Migration and Development to AURIX™ RC1 → Embedder Integrates Perforce QAC to Check AI-Written Embedded Code Against MISRA C:2025 →
