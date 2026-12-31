@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-30.
+Updated 2026-12-31.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,11 +8,11 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 24876
-- 2: 143510
-- 3: 407466
-- 4: 119897
-- 5: 38965
+- 1: 24803
+- 2: 143535
+- 3: 407507
+- 4: 119902
+- 5: 38967
 - 9: 128998
 
 ## By category
@@ -20,29 +20,29 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - unknown: 128998
 - ats: 54144
 - blocked: 3829
-- careers_page_unclear: 378791
+- careers_page_unclear: 378828
 - doc: 1571
-- email: 68879
-- external_board: 9577
-- form: 97936
+- email: 68863
+- external_board: 9579
+- form: 97904
 - js_only: 621
-- no_careers_page: 56176
-- no_openings: 28675
-- robots_disallowed: 9789
+- no_careers_page: 56179
+- no_openings: 28679
+- robots_disallowed: 9791
 - unreachable: 24726
 
 ## By us
 
 - unknown: 128998
-- non_us: 49491
-- unknown: 381840
-- us: 303383
+- non_us: 49495
+- unknown: 381834
+- us: 303385
 
 ## By via
 
 - unknown: 128998
-- archive: 58747
-- live: 675967
+- archive: 58822
+- live: 675892
 
 ## Tier 1 sites
 
@@ -99,7 +99,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Septic Service in Kansas City (honey-wagonkc.com)
-- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -107,7 +106,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & volunteer opportunities (reusemn.org)
 - & with Ingonyama (ingonyama.com)
 - (410) 679-4950, 413 Pulaski Hwy, Joppa, MD 21085 (jamsys.com)
-- (All) (usvisf.com)
 - +91 90871 16687 (mdsdigitalhub.com)
 - -CUSTOMER VALUE- (rtizen.com)
 - . (mcmastermse.com)
@@ -203,7 +201,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3 Day Weekends 4 L 1 (mastercourseportal.wixsite.com)
 - 3 Percent Media (3percentmedia.com)
 - 300Feetout (300feetout.com)
-- 301 Moved Permanently (stars-edu.com)
 - 305Coders (305coders.com)
 - 30K (30k.com)
 - 314e (314e.com)
@@ -246,3 +243,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3sixty (3sixtyaroma.net)
 - 3T Worldwide-260826 (3tworldwide.com)
 - 3X ENGINEERING (3xeng.com)
+- 3x Your Pipeline. Not Your Headcount. (usecascade.ai)
+- 3XCODE (3xcode.com)
+- 4 Bilingual STEM & AI Roles in Utah (clubability.org)
