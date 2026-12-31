@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**13 jobs**, newest first. Updated Thu Dec 31, 10:55 AM CST from 17,114 company job boards and other sources.
+**13 jobs**, newest first. Updated Thu Dec 31, 11:32 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-17 repeat listings (same company and title in another place or on another source) are merged into one row.
+8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
+Coverage check: of 2,030 matching jobs that job sites and feeds listed this week, 638 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 31 (2)
+Jump to: [Thu 31 (3)](#thursday-dec-31-3) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (1)](#thursday-dec-24-1)
+
+## Thursday, Dec 31 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer II, AWS Compliance & Security Assurance…](https://www.amazon.jobs/en/jobs/10639823/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
+| 10:43 AM | [Software Engineer II - Java](https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff) | Meridian Link | US Remote (remote) | 52 | 3+ yrs exp |
 | 8:01 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786857) | JP Morgan Chase | Jersey City, NJ, United States +1 more | 60 | 3+ yrs exp; senior title; repost |
 
 ## Wednesday, Dec 30 (3)
@@ -39,12 +42,11 @@ Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (3)](#wednesday-dec-30-3) �
 |---|---|---|---|---:|---|
 | 6:00 PM | [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote, US (remote) | 35 | no future H-1B sponsorship; requires Java |
 
-## Thursday, Dec 24 (2)
+## Thursday, Dec 24 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
-| date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (19)
 
