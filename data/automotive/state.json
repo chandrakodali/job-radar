@@ -13505,7 +13505,7 @@
   "workday:rockwellautomation|wd1|external_rockwell_automation": 100,
   "workday:sensata|wd1|sensata-careers": 35,
   "workday:stoneridge|wd5|careers": 3,
-  "workday:terex|wd1|terexcareers": 80,
+  "workday:terex|wd1|terexcareers": 200,
   "workday:toyota|wd503|tmna": 92,
   "workday:valeo|wd3|valeo_jobs": 60,
   "workday:woodward|wd5|woodward": 111
@@ -18491,7 +18491,7 @@
    "since": "2026-11-11"
   }
  },
- "found_cursor": 3032,
+ "found_cursor": 32,
  "last_digest": "2026-12-31",
  "missed_companies": {},
  "missing_once": {
@@ -26632,7 +26632,7 @@
   "workday:spectrumhealth|wd5|CorewellHealthCareers": "2026-11-20T20:40+00:00",
   "workday:spgi|wd5|aM_Careers": "2026-11-20T20:40+00:00",
   "workday:stoneridge|wd5|Careers": "2026-12-27T04:25+00:00",
-  "workday:terex|wd1|terexcareers": "2026-12-25T22:25+00:00",
+  "workday:terex|wd1|terexcareers": "2026-12-31T23:53+00:00",
   "workday:toyota|wd503|tmna": "2026-12-26T22:20+00:00",
   "workday:upbound|wd501|Acima": "2026-11-20T20:40+00:00",
   "workday:valeo|wd3|valeo_jobs": "2026-12-27T01:35+00:00",
@@ -89482,7 +89482,7 @@
   "zoho:stackand:311383000018775968": "2026-11-15"
  },
  "source_last": {},
- "term_cursor": 31,
+ "term_cursor": 41,
  "text_retries": {
   "avature:harmanglobal.avature.net|en_US/careers:32174": 2,
   "avature:harmanglobal.avature.net|en_US/careers:32516": 2,
