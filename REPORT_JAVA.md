@@ -1,18 +1,21 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**12 jobs**, newest first. Updated Thu Dec 31, 7:54 AM CST from 17,114 company job boards and other sources.
+**13 jobs**, newest first. Updated Thu Dec 31, 8:32 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
-15 repeat listings (same company and title in another place or on another source) are merged into one row.
+17 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 31 (1)](#thursday-dec-31-1) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
+Coverage check: of 2,000 matching jobs that job sites and feeds listed this week, 626 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Thursday, Dec 31 (1)
+Jump to: [Thu 31 (2)](#thursday-dec-31-2) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
+
+## Thursday, Dec 31 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Software Development Engineer II, AWS Compliance & Security Assurance…](https://www.amazon.jobs/en/jobs/10639823/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance) | Amazon.com Services LLC | Seattle, Washington, USA | 40 | 3+ yrs exp; requires Java |
+| 8:01 AM | [Full-Stack Java React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210786857) | JP Morgan Chase | Jersey City, NJ, United States +1 more | 60 | 3+ yrs exp; senior title; repost |
 
 ## Wednesday, Dec 30 (3)
 
