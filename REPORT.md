@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**53 jobs**, newest first. Updated Thu Dec 31, 10:59 AM CST from 17,114 company job boards and other sources.
+**53 jobs**, newest first. Updated Thu Dec 31, 11:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,357 matching jobs that job sites and feeds listed this week, 942 (39%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (1)](#thursday-dec-24-1)
 
@@ -91,7 +93,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 |---|---|---|---|---:|---|
 | 4:00 PM | [Cloud Security Engineer](https://job-boards.greenhouse.io/pokemoncareers/jobs/8227864003) | Pokemoncareers | Bellevue, Washington, United States | 60 | 4+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (120)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (121)
 
 <details><summary>Show</summary>
 
@@ -118,6 +120,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20
 | 12:58 PM | [Senior Spacecraft Build Reliability Engineer, Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8246906003?gh_jid=8246906003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 11:22 AM | [Field / Deployment Engineer](https://jobs.ashbyhq.com/Clera/87306352-48df-4ce2-b6bb-fdca2c3119a5) | Clera | San Francisco (onsite) | 55 | rules: adjacent title, little DevOps/cloud work in the text |
 | 11:05 AM | [SAP NS2 Associate Observability DevOps Engineer](https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000169421081-sap-ns2-associate-observability-devops-engineer) | SAPITBusinessSysteme | Herndon, Virginia, United States (hybrid) | 90 | rules: entry-level title; 2+ yrs exp; needs: Must be a US Citizen |
+| 11:00 AM | [DevOps Engineer (US Remote)](https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601) | Motorola Solutions | US Only (remote) | 55 | rules: needs: security clearance |
 | date only | [Senior Pre Silicon Reliability Engineer](https://nvidia.eightfold.ai/careers/job/893398023901) | Nvidia | Yokne'am Illit, North District, IL (onsite) | 30 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | date only | [Senior Cloud Software Engineer, BB-03-0088](https://jobs.jobvite.com/cyberbatinc/job/oYQgBfwp) | Cyber B.A.T. Inc | Annapolis Junction, Maryland, United St… | 45 | rules: 12+ yrs exp; senior title; asks for 12+ years of experience |
 | date only | [Supplier Quality Engineer, (Infrastructure Reliability & Quality Engi…](https://www.amazon.jobs/en/jobs/10638942/supplier-quality-engineer-infrastructure-reliability-quality-engineer) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 45 | rules: 8+ yrs exp; asks for 8+ years of experience |
