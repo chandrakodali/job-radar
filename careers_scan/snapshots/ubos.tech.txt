@@ -71,65 +71,65 @@ Introducing Bard Gemini: The Revolutionary AI-Powered App by Google
 Are you ready to experience the future of AI technology? Look no...
 Featured Templates
 View More
-Customer service
-Multi-language AI Translator
-141
-1572
+AI Agents
+AI Chatbot Starter Kit
+1355
+10716
 FREE
 Install
-Google Auth
-Unified Authorization Template
-183
-847
-AI Assistants
-AI-Powered Essay Outline Generator
-120
-2626
-Image to text with Claude 3
-156
-2020
-AI Chatbot Starter Kit v0.1
-1671
-AI Agents
+Data Analysis
+Pharmacy Admin Panel
+258
+3200
+Customer service
+Customer Relationship Management (CRM)
+192
+2757
+AI Engineering
+Python Bug Fixer
+125
+3014
 AI Voice Assistant (Voice-Text-Voice)
 184
-3094
+3104
+AI Assistants
+Talk with Claude 3
+162
+2638
 Featured MCP Servers
-Cross-System Agent Communication Server
-by mkc909
-MCP server that enables communication and coordination between different Roo modes/roles across multiple systems
-🔗 1
+PocketBase MCP Server
+by imatrixme
+pocketbase-mcp-server
+🔗 0
+⭐ 1
+⚖️ MIT License
+Archy Architectural Diagram Builder
+by phxdev1
+🔗 3
+⭐ 5
+⚖️ Apache License 2.0
+Andy’s Test API MCP Server
+by AndyManastorm
+Model Context Protocol Servers
+⭐ 0
+Joern MCP Server
+by sfncat
+A simple Joern MCP Server.
 ⭐ 2
 ⚖️ Apache 2.0
-YARR Media Stack
-by jmagar
-model context protocol ARR server
-🔗 2
-Zonos TTS Integration
-by PhialsBasement
-MCP server that allows Claude to have a voice.
-🔗 5
-⭐ 7
-Browserbase Server
-by lingxingchi
-Allow LLMs to control a browser with Browserbase and Stagehand
-🔗 0
-⭐ 0
-FruGPT
-by mehdi89
-ClickUp MCP Server
-by Nazruden
-A Model Context Protocol server implementation for ClickUp integration, enabling AI assistants to interact with ClickUp workspaces.
-⚖️ MIT License
-MCP OI-Wiki
-by ShwStone
-🌟 Wiki of OI / ICPC for LLMs. （面向大模型的某大型游戏线上攻略，内含炫酷算术魔法）
-⭐ 19
-Minecraft Docker MCP
-by rgbkrk
-Model Context Protocol for Minecraft Server Management
-🔗 3
-⭐ 4
+Feishu Project MCP Service
+by im47cn
+一个可以读取飞书项目需求、评论需求、流转需求等的MCP。
+Code Executor
+by bazinga012
+The MCP Code Executor is an MCP server that allows LLMs to execute Python code within a specified Conda environment.
+🔗 12
+⭐ 52
+MCP Client Chatbot
+by NSP-MO
+OpenManus
+by kgh1379
+No fortress, purely open ground. OpenManus is Coming.
 Sign up for our newsletter
 Stay up to date with the roadmap progress, announcements and exclusive discounts feel free to sign up with your email.
 Sign In

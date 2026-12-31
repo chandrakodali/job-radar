@@ -1,109 +1,14 @@
-Enterprise AI Platform For
-Embedded Software Teams
-Embedder AIP helps your engineering team accomplish more across silicon platforms and product variants, shortening development cycles and accelerating time to market.
-TRY FREE Get a Demo Get a Demo
-Embedder is an AI platform for firmware implementation, platform migration, and automated testing that verifies every change on real hardware.
-Implementation & Migration
-New firmware or a new MCU, running on your board
-Embedder brings up new and custom boards and ports existing firmware to a new MCU or SDK version, including a move from one chip vendor to another. It works from the datasheet, your schematic, and the code already in your repository, and verifies each module on the target before it starts the next.
-Datasheet Intelligence
-A device library built with the silicon vendors
-Embedder draws on a library of device knowledge, from datasheets and reference manuals to errata and register descriptions, that we build and validate together with the world's leading silicon vendors. Every value Embedder writes cites the section it came from, so reviewers can check it against the source.
-Schematic Ingestion
-Code that matches the board you built
-Embedder reads your schematic and resolves the netlist against the datasheet: pin muxing, pull-ups, bus addresses, and errata workarounds. When you move from a dev kit to your own board, or change the board or MCU later, it updates the firmware to match.
-Hardware Verification
-Know it works on the hardware before you ship
-Embedder debugs your firmware on the physical board and checks every change against the reference manual and against how the hardware behaves. It drives your debug probe, serial console, logic analyzer, and power profiler together in one session. Each finding comes with the serial trace, register dump, or signal capture behind it.
-Serial & Debug
-Diagnosed against what the chip did
-Embedder reads serial output and drives GDB sessions, inspecting registers and memory and correlating runtime state with the code under review.
-Signal Observation
-Timing confirmed on the wire
-Embedder reads logic analyzer captures and oscilloscope waveforms and flags timing violations and protocol errors. A change is accepted on how the signals behave.
-Power Profiling
-Power savings confirmed by measurement
-Embedder drives power profilers across a workload, ties the high-draw windows back to what the firmware was doing, and re-measures on real silicon after each change.
-Automated Testing
-Tests written, run, and re-run on real silicon
-Embedder writes tests from your requirements and hardware docs and runs them on your boards with your probes and instruments, or on simulators and virtual targets before the hardware is ready. When a test fails, it finds the cause, fixes it, and runs the test again. Each hardware test keeps its commands, captures, and pass/fail result for review.
-Parallel Testing Agents
-A full test campaign without tying up your engineers
-Embedder splits a firmware test campaign across specialized agents that run cases concurrently and merge the pass/fail results into one report.
-Closed-Loop Validation
-Failures fixed and re-verified before you review
-Embedder runs static analysis, build, flash, and test in one loop. When a check fails, it fixes the fault and runs it again, so what you review has already passed on hardware.
-Remote Bridge
-Run the test where the hardware lives
-Embedder runs tests on boards that stay on the lab bench. A remote bridge connects your session to the bench machine, so builds go out and results come back without anyone moving hardware.
-ENTERPRISE
-Your IP stays under your control
-Embedder runs where your security policy requires and gives admins control of the rollout across every firmware team.
-Security & IP Protection
-Embedder works on your most sensitive IP: schematics, source code, and live bench access. Deploy it on-premise or in your own cloud, backed by audited controls.
-Custom Deployments
-On-Prem / BYOC
-Run Embedder fully on-premise or in your own cloud, so your schematics and source code never leave infrastructure you control.
-Audited Controls
-SOC 2 Type II
-Independently attested security, availability, and confidentiality controls across our infrastructure, code, and customer data handling.
-Certified & Compliant
-ISO 27001
-A formal ISMS covering risk, access, and incident response, with data minimization and DPA support.
-Admin & Governance
-Run every team from one workspace. Admins see usage across the organization, set spend limits per member, and share bench hardware with the teams that need it.
-Usage Analytics
-Every team's usage in one view
-Active time, tokens, and credits for every team, member, and session, with the trend behind each number.
-Spend Limits
-Credit limits for every member
-Give everyone a default allowance, then set custom daily, weekly, or monthly limits for the people who need more.
-Shared Bridges
-Lab hardware, shared across teams
-Bridges put bench machines and HIL racks on Embedder, so the teams you grant access can use their probes and flash tools from anywhere.
-Product FAQ
-FAQ
-Hardware fit, verified workflows, data handling, and deployment.
-01 Coverage
-Which platforms and peripherals does Embedder support?
-Embedder works across chip vendors from one tool. Its catalog covers 600+ platforms from 14 chip and board manufacturers, including ST, NXP, Nordic, Espressif, Infineon, Renesas, Silicon Labs, TI, Microchip, XMOS, and Raspberry Pi, plus 6,000+ peripherals: sensors, radios, power, drivers, converters, displays, memory, connectors, and more. Enterprise teams can add custom platforms and peripherals from their own documentation and target details.
-Which debug probes and lab instruments does Embedder work with?
-Embedder flashes and debugs through SEGGER J-Link and J-Trace, ST-Link and CMSIS-DAP via OpenOCD, probe-rs, TI XDS, and XMOS xTAG. On the bench it drives Saleae and DSLogic logic analyzers, Digilent WaveForms devices, Nordic PPK2 and Joulescope power analyzers, PicoScope and Siglent oscilloscopes, and SCPI scopes from Rigol, Tektronix, Keysight, Rohde & Schwarz, Teledyne LeCroy, and GW Instek. It also works with CAN adapters and Bluetooth LE devices, and hardware scripts and MCP servers extend it to custom rigs.
-Which EDA tools do you support for schematics?
-Altium, KiCad, Eagle, PADS, Xpedition, and EasyEDA, plus EDIF exports. Embedder parses native design files into board context, including components, pins, nets, buses, device addresses, and power topology, so the firmware reflects the board you built. Startup includes Altium and KiCad schematics and EDIF exports; Enterprise adds Xpedition, PADS, Eagle, and EasyEDA.
-What languages and RTOSes does Embedder work with?
-C, C++, and Rust across bare-metal and RTOS projects. Embedder works with the stacks already in your repository, including FreeRTOS, Zephyr, nRF Connect SDK, ESP-IDF, STM32Cube, MCUXpresso, Renesas FSP, and PlatformIO.
-Does Embedder support embedded Linux?
-Yes. Embedder works on embedded Linux as well as microcontroller firmware. Linux targets such as Raspberry Pi computers and Compute Modules use the same repository, documentation, toolchain, and hardware context as MCU projects, and teams can build, deploy, and test on the board from the same loop. Enterprise teams can add other application processors from their own documentation and target details.
-02 Workflow
-What is Embedder?
-Embedder is an autonomous firmware engineer: an AI agent that writes firmware from your datasheets and schematics, then builds, flashes, tests, and fixes it on your board. It runs as a VS Code extension and a CLI.
-How is Embedder different from a general AI coding assistant?
-Embedder is built for firmware work. It works from the datasheets, reference manuals, errata, and schematics for your hardware, and it connects to your build tools, debug probes, and bench instruments. It flashes the board, observes what the firmware does, diagnoses failures, and reruns the check after each fix, so the result is a reviewable change backed by evidence from the target hardware.
-How does Embedder work?
-Embedder brings your codebase, hardware documentation, schematics, toolchain, and live board into one engineering loop. It carries a task from understanding the requirement through implementation and physical verification, using each build, serial log, debugger state, or instrument capture to guide the next step. The result is a reviewable change backed by evidence from the target hardware.
-How do I get started?
-Install the Embedder extension from the VS Code Marketplace or Open VSX and open your firmware project. It also runs in Cursor and Windsurf, and a CLI is available for the terminal. The Free plan costs $0 for individual developers.
-How does testing work?
-Embedder writes and runs checks at the layer that proves the change: host tests, target builds, flash-and-observe checks over serial, GDB checks, or instrument captures. When a check fails, it diagnoses the cause, proposes a fix, and reruns the check on the board. Reusable hardware scripts live in your repository and run from chat, VS Code, or the CLI, and each hardware case keeps its commands, captures, and pass/fail evidence with the project. If your project uses a static analyzer such as Coverity, Parasoft C/C++test, Perforce QAC, cppcheck, or clang-tidy, Embedder can run it and report MISRA or CERT findings for review.
-Can Embedder work before the hardware is available?
-Yes. Embedder can build, run, and test firmware on simulators and virtual targets, so bring-up and testing can start before silicon or boards arrive. When the hardware is ready, the same checks run on the physical board. Silicon vendors can work with us to add a new chip's documentation, so Embedder supports the part from launch.
-Do I have to change my toolchain?
-No. Embedder works in your existing repository with the compiler, build system, flasher, debugger, and RTOS you already use. The VS Code extension is the primary interface and also runs in Cursor and Windsurf. The CLI brings the same project context to the terminal and your own test pipelines, and its daemon picks up work from GitHub and Slack, including pull request review and autofix.
-Does Embedder work with code we already have?
-Yes. Embedder works in your existing repository, including vendor HALs and SDKs, RTOS code, legacy firmware, and C or C++ produced by code generation tools. It can write the drivers that code needs for your board, integrate them, and verify the result on the target.
-Can engineers use hardware that isn't on their desk?
-Yes. A bridge runs on the Linux or macOS machine attached to the hardware, such as a bench PC or HIL rack, and makes its serial ports, debug probes, and flash tools available in Embedder. Team admins claim the bridge in the Embedder app, and the team can then select it from chat to flash, debug, and test from anywhere.
-03 Trust & Deployment
-How do engineers stay in control?
-Engineers define the task and can review or edit a plan before any code changes. Every edit lands as a pending change to keep or undo. Approval modes decide which commands and actions run without asking, project rules can require approval but never grant it, and protected files stay off-limits even when approvals are skipped. Hardware access stays arbitrated throughout.
-How does Embedder keep hardware-specific code grounded?
-Embedder indexes the datasheets, reference manuals, errata, SVD files, and schematics for your hardware, works from them, and cites the sections behind hardware-specific decisions. Every file edit is checked against the part's SVD, flagging unknown peripherals, registers, and addresses, writes to read-only registers, and reads from write-only ones. Behavior the documents can't settle, such as clocks, timing, and power sequencing, is verified on the target hardware.
-Can the agent damage my hardware?
-Embedder treats hardware access as a controlled operation. Flashing and erasing ask for approval unless you choose otherwise, and an exclusive hardware lease queues sessions and subagents so only one drives a board or probe at a time. You can inspect or release the queue whenever you need to.
-How is our code and hardware data handled?
-You keep ownership of the source code, schematics, documents, and data you submit. In Embedder's cloud, that content is processed to provide the service, including by the AI model providers that run your requests. Enterprise teams can also deploy single-tenant, in their own VPC, or on-premises, including air-gapped installs with local models, so the work stays inside infrastructure they control.
-Meet Embedder, your team's
-autonomous firmware engineer
-Latest updates View all →
-Rattled: Formal Verification for Embedded Software → Embedder is Supporting Infineon to Bring Agentic AI Software Migration and Development to AURIX™ RC1 → Embedder Integrates Perforce QAC to Check AI-Written Embedded Code Against MISRA C:2025 →
+Embedder supports Infineon in bringing agentic AI migration to AURIX™ RC1 Embedder × Infineon: AI migration to AURIX™ RC1 At CES 2027, January 6–9
+We’re building the engineering intelligence layer for the organizations that make the physical world
+Firmware is the layer the modern world runs on, and the slowest to build. Embedder is the enterprise AI platform for that work. Its agents learn from your documentation, code, and hardware, and test what they write on real boards, so engineering knowledge compounds instead of retiring with the people who hold it.
+Our investors
+We’re hiring
+Forward Deployed Engineer
+Work side by side with our customers’ engineers to turn their hardest problems into solutions.
+Applied AI Researcher
+Build the core technology that teaches AI agents to understand hardware the way engineers do.
+Technical Sales Person
+Bring Embedder to the companies that build the physical world, from the first demo to rollout.
+If any of these sound like you, we’d like to hear from you
+Deploy Autonomous Firmware Engineers
+Book Demo

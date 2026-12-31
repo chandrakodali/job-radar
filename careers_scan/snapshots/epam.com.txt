@@ -4,50 +4,50 @@ Team
 FILTERS
 Workplace type
 Remote
-2007
+1998
 Hybrid
-1328
+1326
 Office
 410
 Open to relocation
-3618
+3607
 Yes
 127
 Specializations
 Other
-1375
+1368
 Developer
-1064
+1063
 Software Architect
 435
 DevOps
-257
+256
 Delivery Manager
 171
 Start typing...
 Skills
 Python
-470
+467
 Amazon Web Services
-385
+384
 Microsoft Azure
-305
+303
 Java
-247
+246
 Solution Architecture
 232
 Seniority
 Senior
-1448
+1439
 Lead
-779
+777
 Middle Management
 392
 Associate Management
 355
 Senior Management
 324
-Viewing 1-10 out of 3745 jobs found
+Viewing 1-10 out of 3734 jobs found
 Data DevOps Engineer with Azure, Databricks [Senior/Lead]
 Remote in Ukraine
 Data DevOps & 10 others
@@ -89,4 +89,4 @@ Share your CV and pass our review to get a personalized job offer even if you di
 find me a job
 Positions covered by Labor Condition Applications pursuant U.S. law can be found here .
 1 2 3 4
-375
+374

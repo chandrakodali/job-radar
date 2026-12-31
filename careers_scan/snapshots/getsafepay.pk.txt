@@ -45,6 +45,7 @@ Seamlessly tap into worldwide commerce by instantly accessing popular local paym
 Empowering innovators: streamlined payment solutions
 Accelerate your development with intuitive, robust APIs
 Maximize your team's productivity with our unified payment ecosystem. We've navigated the complex web of gateways, payments, and rails distilling it into a single, powerful platform. This allows your developers to focus on what truly matters: building exceptional experiences for your customers.
+Explore the docs
 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
 const safepay = require ( '@sfpy/node-core' ) ( '12aslkad23887234234' , { authType : 'secret' host : 'https://api.getsafepay.com' } ) ;
 safepay . payments . session . setup ( { "merchant_api_key" : "sec_faed47eb-0044-4968-b7e9-2fb7d7853eb9" , "intent" : "CYBERSOURCE" , "mode" : "payment" , "currency" : "PKR" , "amount" : 600000 } ) . then ( payment => console . log ( payment . tracker . token ) ) . catch ( error => console . error ( error ) ) ;

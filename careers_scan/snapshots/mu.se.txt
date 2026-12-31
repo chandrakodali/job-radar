@@ -56,9 +56,6 @@ Product Management
 Remote
 Commercial Brand Manager, Musical Instruments
 Full Stack Producer (Music Notation, Audio ML)
-Global Commodity Buyer, Indirect Materials
-Production
-Europe, Remote
 Global Finance Lead
 Finance
 Group Chief Financial Officer
@@ -66,6 +63,7 @@ Cyprus or Europe
 Information Security Specialist
 Licensing Coordinator
 Licensing
+Europe, Remote
 Licensing Manager
 Operational Accountant
 Product Owner
@@ -73,6 +71,7 @@ Ultimate Guitar Core
 Product Owner, Dealer portal
 Product Owner, MuseHub
 Project Manager (Production & Warehouse Operations)
+Production
 Europe
 Publishing Partnerships Operations Coordinator
 Senior IBM Programmer

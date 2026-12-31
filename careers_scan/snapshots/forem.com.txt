@@ -6,85 +6,89 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Embracing the Delulu in 2027
-Gen-X and AI craftsmanship discussed
-Jen Looper
-for Her AI Studio
-Dec 30
-# career
-# motivation
-# newyearchallenge
-# devchallenge
-6 reactions
-6 comments
-5 min read
-DEV.to feels human, while LinkedIn feels like a robot town.
-Comments echo the "Thrilled to announce" fatigue
-EffessDev
-for The Third Cup
-Dec 27
-# discuss
-# networking
-# writing
-166 reactions
-156 comments
-2 min read
 Trying to Get Hired While AI Writes the Code?
 Google tests AI debugging skills in interviews
 Lauren Lee👩🏼‍💻
 for CodeNewbie Podcast
 Dec 28
 # codenewbie
+# career
 # ai
 # beginners
-46 reactions
-41 comments
+53 reactions
+69 comments
 4 min read
-In 2026 I wrote for nobody, traveled alone and ended up helping others
-Carlos José Castro Galante
-# yearinreview
-# devjournal
-4 reactions
-3 comments
-8 min read
-Somebody asked for one of my 92 projects. I hadn't touched it in a month.
-Mevlana
+Embracing the Delulu in 2027
+Gen-X and AI craftsmanship discussed
+Jen Looper
+for Her AI Studio
+Dec 30
+# motivation
+# newyearchallenge
+# devchallenge
+16 reactions
+12 comments
+5 min read
+Coffee, Code, and a Few Thoughts Before 2027 ☕
+Wei's debut post on building DocOps
+Wei Chen
+for The Third Cup
 Dec 31
-# retrospective
+# discuss
+# community
+# softwareengineering
+30 reactions
+13 comments
+2 min read
+Reflecting on 2026: The Adventures of Blink
+Ben Link
+# yearinreview
+# development
+1 reaction
 Add Comment
-What is skill debt? The coding skills you hand to AI
-Unprompted
-for Unprompted
-# programming
+Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead
+𝗝𝗼𝗵𝗻
+for Necoz
 # productivity
-My 2027 Goals: Raising Sovereign Agents, Living With a Walking Robot for 30 Days, and Begging Google for One Front Door
-DEV New Year Challenge Writing Submission 🎉
-NextArk DAO
-From 12 Zero-Dependency Experiments in 2026 to One Cohesive Agent Runtime in 2027
-pack petter
+# learning
+13 reactions
 3 min read
-Best Free Resume Builders in 2027 (5 PDFs Tested)
-David Hyland
-# job
-21 reactions
-7 min read
-At 35, After Losing My Job Three Times in 2026, My 2027 Goal Is Small: Earn My First $1 From a Client Abroad
-Ying Li
-# devresolutions2027
-How to Prepare for a Technical Interview
-Coding Bootcamp Guides
-# interview
-# algorithms
-14 min read
-From an OPPO A96 in Gujrat to Real Engineering Craft: My Concrete Goals for 2027
-Haseeb Hussain
-"Why are you leaving your current job?" — a 3-sentence answer for developers
-Clewerton Roque
-My 2027 Developer Goals: From Building Projects to Creating Products That Matter
-Nekruz Sadriddinzoda
-2027 goals from a 6 GB GPU: small models, public builds and the first prize money
-Gabriel Luis Azurduy
-# machinelearning
+I never believed in portfolios. Then I saw a clay frog.
+Supriya
+# showdev
+# webdev
+2 reactions
+2 comments
+8 min read
+I scraped 23,906 late-2026 posts to see what people actually recommend learning in 2027
+MUHAMMED DERRİC
+# programming
+# datascience
+7 comments
+My 2026 Stats: 0.83% False-Positive Rate, 18 Failed Solvers, and 0 Paid Users (My 2027 Goals)
+DEV New Year Challenge Writing Submission 🎉
+Raja Rajak
+5 reactions
+My 2027 goal: AI agents that have to prove their work
+Camilo Girardelli
+2027: Less Chasing Numbers, More Building Things That Matter
+Sneha Kumari
+5 ways to practice saying tech words out loud (before the standup does it for you)
+James Anderson
+15 reactions
+3 comments
+Como ter um portfólio antes de ter clientes pagantes
+Bruno Andrade
+# freelance
+# portfolio
+# braziliandevs
+2 problemas graves pra quem tá iniciando
+My 2027 Engineering Goals: Inspect First, Ship Zero Upload Demos, and Go Deeper Upstream
+Aryan
+# opensource
+We organised 16,000 free courses into 131 paths — here's the filtering problem nobody talks about
+البوصلة ELPOSLA
+for Elposla
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
@@ -93,24 +97,24 @@ Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of D
 Becoming a Software Developer in 2027: What Should You Learn?
 The 2026 Software Engineer Job Market in 6 Numbers
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
+My Capital One Interview experience. - Full-stack staff engineer.
 Frontend in the Age of AI
 Don't Be a Proxy Between Me and Your AI
 The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
-My Capital One Interview experience. - Full-stack staff engineer.
 Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 How to Navigate Software Engineering in 2027
 Developer Jobs Are Back, But Not for Everyone: What AI Changed
 What an Anthropic hiring manager stopped asking candidates to do
-Junior Share of Anthropic's Tech Hires Fell From 27% to 9%. Interviews Now Grade Judgment
 Want to make DEV your full-time job? We're hiring a Community Manager!
+How to find freelance clients with Claude Code: 5 lists to build
 The Ever Changing Profession of Software Engineering
 30 System Design Questions for Frontend & Fullstack Interviews
-The mental toll of working in tech
-No Human Will Ever Write Code Better Than LLMs? Better at What?
+A Late Interviewer: The 30-Minute Rule and What to Say
 I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 Company career page scraper: every open job from any company, by name or domain
-A Late Interviewer: The 30-Minute Rule and What to Say
+The mental toll of working in tech
+No Human Will Ever Write Code Better Than LLMs? Better at What?
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

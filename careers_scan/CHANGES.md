@@ -1,359 +1,476 @@
 # Careers page changes
 
-Checked 2026-12-31 08:40 UTC: 1757 pages, 32 changed, 15 look like new postings.
+Checked 2026-12-31 20:46 UTC: 1757 pages, 43 changed, 21 look like new postings.
 
 ## [Aspora](https://aspora.com/)
 
-- added: £1 = ₹118.97
-- added: INR 1,18,970 .00
-- added: Remitly gives ₹ 300.00 less
-- added: ₹1,18,970
-- added: + ₹1,18,970.00
-- added: ₹ 1,18,970.00
-- added: ₹ 1,18,326.27
-- added: ₹ 1,18,210.00
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 31 Dec 2026, 8:37 AM UK time.
-- removed: £1 = ₹119.07
-- removed: INR 1,19,070 .00
-- removed: Remitly gives ₹ 400.00 less
-- removed: ₹1,19,070
-- removed: + ₹1,19,070.00
+- added: £1 = ₹118.63
+- added: INR 1,18,630 .00
+- added: Remitly gives ₹ 460.00 less
+- added: ₹1,18,630
+- added: + ₹1,18,630.00
+- added: ₹ 1,18,630.00
+- added: ₹ 1,18,170.00
+- added: ₹ 1,17,968.13
+- added: ₹ 1,17,670.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 31 Dec 2026, 8:43 PM UK time.
+- removed: £1 = ₹118.97
+- removed: INR 1,18,970 .00
+- removed: Remitly gives ₹ 300.00 less
+- removed: ₹1,18,970
+- removed: + ₹1,18,970.00
+
+## [Cognizant](https://careers.cognizant.com/india-en/)
+
+- added: Network Engineer (L2 & L3)
+- added: Bengaluru, Karnataka, India / KOLKATA, West Bengal, India / CHENNAI, Tamil Nadu, India / Hyderabad, Telangana, India / PUNE, Maharashtra, India
+- added: Sr Developer
+- added: CHENNAI, Tamil Nadu, India
+- added: Work from Home
+- added: Requirement for NetApp storage and Cohesity backup
+- added: Bengaluru, Karnataka, India / CHENNAI, Tamil Nadu, India / Hyderabad, Telangana, India / KOLKATA, West Bengal, India / PUNE, Maharashtra, India
+- removed: Service Desk Analyst
+- removed: COIMBATORE, Tamil Nadu, India
+- removed: Director - HRBP
+- removed: BANGALORE, Karnataka, India
+- removed: Technology & Engineering
 
 ## [Coingape](https://coingape.com/careers/)
 
-- added: $51,209
-- added: ▲ 5.31%
-- added: $1,647
-- added: ▲ 4.80%
-- added: $477
-- added: ▲ 3.72%
-- added: $61
-- added: ▲ 1.49%
-- added: $0.7662
-- added: ▲ 1.08%
-- added: $0.9996
-- added: $0.1288
-- added: ▲ 3.41%
-- added: $0.0480
-- added: ▲ 2.67%
-- removed: $48,386
-- removed: ▲ 1.02%
-- removed: $1,561
-- removed: ▲ 1.85%
-- removed: $455
+- added: $50,871
+- added: ▲ 4.58%
+- added: $1,633
+- added: ▲ 3.77%
+- added: $473
+- added: ▲ 2.81%
+- added: ▲ 0.67%
+- added: $0.7583
+- added: ▲ 0.38%
+- added: $0.1293
+- added: ▲ 2.85%
+- removed: Voting is now live for Crypto Impact Awards 2026
+- removed: Vote Now
+- removed: $51,209
+- removed: ▲ 5.31%
+- removed: $1,647
 
-## [Employment Hero](https://employmenthero.com/jobs/)
+## [Darrow](https://www.darrow.ai/company/careers)
 
-- added: Head Chef
-- added: The Windsor Hotel
-- added: Melbourne CBD, Victoria 3000
-- added: Management
-- added: Posted 21 hours ago
-- added: Yardsman and Truck Drivers Builders Mitre10
-- added: APG
-- added: Austral, New South Wales 2179
-- added: Posted 22 hours ago
-- added: Room Attendant
-- added: Smiths Beach Resort
-- added: Yallingup, Western Australia 6282
-- added: Casual
-- added: Illawarra Fire Service Technician
-- added: Fire Service Plus
-- removed: Construction Labourer / Site Safety Officer
-- removed: Gilmore Construction & Refurbishment Pty Ltd
-- removed: Adelaide, South Australia 5000
-- removed: Posted 23 hours ago
-- removed: Inspector – Test & Tag
+- added: Senior Manager, Capital Markets
+- added: Senior Customer Success Manager
+- added: Director Of Sales
+- added: Senior Performance Marketing Manager (AI & Automation)
+- removed: AI Engineer
+- removed: R&D
+- removed: Director of Sales
+
+## [Embedder](https://embedder.com/company)
+
+- added: Embedder supports Infineon in bringing agentic AI migration to AURIX™ RC1 Embedder × Infineon: AI migration to AURIX™ RC1 At CES 2027, January 6–9
+- added: We’re building the engineering intelligence layer for the organizations that make the physical world
+- added: Firmware is the layer the modern world runs on, and the slowest to build. Embedder is the enterprise AI platform for that work. Its agents learn from your documentation, code, and hardware, and test w
+- added: Our investors
+- added: We’re hiring
+- added: Forward Deployed Engineer
+- added: Work side by side with our customers’ engineers to turn their hardest problems into solutions.
+- added: Applied AI Researcher
+- added: Build the core technology that teaches AI agents to understand hardware the way engineers do.
+- added: Technical Sales Person
+- added: Bring Embedder to the companies that build the physical world, from the first demo to rollout.
+- added: If any of these sound like you, we’d like to hear from you
+- added: Deploy Autonomous Firmware Engineers
+- added: Book Demo
+- removed: Enterprise AI Platform For
+- removed: Embedded Software Teams
+- removed: Embedder AIP helps your engineering team accomplish more across silicon platforms and product variants, shortening development cycles and accelerating time to market.
+- removed: TRY FREE Get a Demo Get a Demo
+- removed: Embedder is an AI platform for firmware implementation, platform migration, and automated testing that verifies every change on real hardware.
 
 ## [EPAM Systems](https://careers.epam.com/en/jobs)
 
-- added: 410
-- added: 3618
-- added: 1448
-- added: 779
-- added: Viewing 1-10 out of 3745 jobs found
-- removed: 412
-- removed: 3620
-- removed: 1449
-- removed: 780
-- removed: Viewing 1-10 out of 3747 jobs found
+- added: 1998
+- added: 1326
+- added: 3607
+- added: 1368
+- added: 1063
+- added: 256
+- added: 467
+- added: 384
+- added: 303
+- added: 246
+- added: 1439
+- added: 777
+- added: Viewing 1-10 out of 3734 jobs found
+- added: 374
+- removed: 2007
+- removed: 1328
+- removed: 3618
+- removed: 1375
+- removed: 1064
 
-## [Folo](https://folo.is/careers.html)
+## [Fintoc](https://www.fintoc.com/careers?pais=cl)
 
-- added: 66.8K
-- added: 68.4K
-- added: 64K
-- added: 66.6K
-- added: 65.8K
-- added: 63.2K
-- added: 62.9K
-- added: 65.5K
-- added: 62.6K
-- removed: 66.7K
-- removed: 63.9K
-- removed: 68.3K
-- removed: 66.5K
-- removed: 65.7K
+- added: Product Lead, Business Accounts
 
 ## [Forem](https://dev.to/t/career)
 
-- added: Embracing the Delulu in 2027
-- added: Gen-X and AI craftsmanship discussed
-- added: Jen Looper
-- added: for Her AI Studio
-- added: # motivation
-- added: 6 reactions
-- added: 6 comments
-- added: 166 reactions
-- added: 156 comments
-- added: 46 reactions
-- added: 41 comments
-- added: Somebody asked for one of my 92 projects. I hadn't touched it in a month.
-- added: Mevlana
-- added: Dec 31
-- added: # retrospective
-- removed: 158 reactions
-- removed: 149 comments
-- removed: 45 reactions
-- removed: 37 comments
-- removed: 5 ways to build a habit in 2027 (that's still alive in February)
+- added: 53 reactions
+- added: 69 comments
+- added: 16 reactions
+- added: 12 comments
+- added: Coffee, Code, and a Few Thoughts Before 2027 ☕
+- added: Wei's debut post on building DocOps
+- added: Wei Chen
+- added: # community
+- added: # softwareengineering
+- added: 30 reactions
+- added: 13 comments
+- added: Reflecting on 2026: The Adventures of Blink
+- added: Ben Link
+- added: # development
+- added: 1 reaction
+- removed: 6 reactions
+- removed: 6 comments
+- removed: DEV.to feels human, while LinkedIn feels like a robot town.
+- removed: Comments echo the "Thrilled to announce" fatigue
+- removed: EffessDev
+
+## [Golpo](https://video.golpoai.com/careers)
+
+- added: Contact support
+- added: Email us to request a change to your subscription:
+- added: support@golpoai.com
 
 ## [Guesty](https://www.guesty.com/careers/)
 
-- added: 49 open positions
-- added: Accounting Technical Program Manager
-- added: Instructional Designer – Training & Customer Education
-- removed: 47 open positions
+- added: AI Platform Engineer
+- removed: Senior AI Platform Engineer
 
-## [Keeper](https://keepertax.com/)
+## [Kaufland e-commerce](https://kaufland-ecommerce.com/en/careers/)
 
-- added: Expert advice from real tax pros
-- added: Every return signed by a tax pro
-- added: Upload your forms and Keeper builds the return from your books. A tax pro signs it before it’s filed.
-- added: Your return is built from your books, and a tax pro signs it before it’s filed.
-- added: Signed by a tax pro
-- added: A tax preparer with an IRS-issued Preparer Tax Identification Number (PTIN) signs every return before it’s filed. Keeper’s tax pros include CPAs and IRS enrolled agents. Premium members get a dedicate
-- removed: Expert advice from real CPAs
-- removed: Every return reviewed by a tax pro
-- removed: Upload your forms and Keeper builds the return from your books. A tax pro reviews it before you file.
-- removed: Your return is built from your books, and a tax pro reviews it before it’s filed.
-- removed: Reviewed & signed by a tax pro
+- added: Staff Product & Brand Designer
+- added: PHP Engineer
+- added: JOB OFFERS: 12
+- added: 4 open jobs
+- removed: Senior Technical Product Manager | B2B Foundation
+- removed: JOB OFFERS: 11
+
+## [NewsBlur](https://www.newsblur.com/about/careers)
+
+- added: Press kit
+- added: App icon and badge
+- added: Badge SVG
+- added: Mark SVG
+- added: 512×512 PNG
+- added: Window Light Mark
+- added: SVG
+- added: 64×64 Favicon
+- added: 16×16 Favicon
+- added: Wordmark for light backgrounds
+- added: Wordmark for dark backgrounds
+- added: Product screenshots (2026)
+- added: NewsBlur press kit and coverage
+- added: Logos and icons on GitHub
+- removed: Press
+- removed: Logos, screenshots, fast facts and coverage.
+
+## [ownCloud](https://owncloud.com/career/)
+
+- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798746479 uolcn 1798746479 wo@kr 1798746479 
+- added: Please send us your application via e-mail to moc.d 1798746479 uolcn 1798746479 wo@kr 1798746479 ow 1798746479 – We will get back to you as soon as possible.
+- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798656473 uolcn 1798656473 wo@kr 1798656473 
+- removed: Please send us your application via e-mail to moc.d 1798656473 uolcn 1798656473 wo@kr 1798656473 ow 1798656473 – We will get back to you as soon as possible.
+
+## [ParadeDB](https://www.paradedb.com/careers)
+
+- added: Database Engineer — Indexing & Query Execution San Francisco or remote (United States) View role
+- added: Distributed Systems Engineer — Storage & Query San Francisco or remote (United States) View role
+- added: Platform Engineer — Cloud Control Plane San Francisco or remote (United States) View role
+- removed: Database Engineer — Storage & Query Execution San Francisco or remote (United States) View role
+- removed: Platform Engineer — Postgres Platform San Francisco or remote (United States) View role
 
 ## [ProcIndex](https://procindex.com/careers)
 
-- added: Why we started ProcIndex
-- added: Construction and manufacturing carry some of the most demanding accounting in any industry. An invoice has to match a purchase order and a receipt. Every line carries a job and a cost code. A subcontr
-- added: The systems these teams run were built to record that work. The work itself still lands on accountants who key invoices, chase waivers and match bank lines late into the close.
-- added: We started ProcIndex in 2025 to hand that work to agents. They do it inside your ERP, record every step with the evidence behind it, and give finance teams room to grow with the business instead of wi
-- added: Full-cycle agents on one thin finance harness
-- added: Accounts payable
-- added: Captures every invoice, matches it to the purchase order and receipt, codes it to the job and cost code, checks the lien waiver and posts it to your ERP.
-- added: Accounts receivable
-- added: Applies customer payments the morning they arrive, follows up on overdue invoices on your schedule and turns every short pay into a claim someone owns.
-- added: Vendor management
-- added: Answers vendor questions about invoice and payment status in your team’s voice and collects the lien waivers and documents each payment needs.
-- added: Reconciliation
-- added: Matches bank, general ledger and intercompany activity every day, so accounts stay reconciled through the month instead of at the end of it.
-- added: Month-end close
-- added: Tracks close tasks and owners, rolls reconciliations forward, prepares accrual and prepaid schedules, and surfaces blockers early so the books close on schedule.
-- removed: How we work
-- removed: You work with the founders and own a problem from the first customer call to production. The team is small, so what you ship is in front of customers the same week.
-- removed: Open roles
-- removed: Applications go through our Work at a Startup listing. The founders read every one.
-- removed: Go-to-Market San Francisco, CA Full-time, on-site
+- added: The operating layer for modern finance teams.
+- added: Leading construction and manufacturing companies no longer scale back-office headcount to key job-coded invoices, chase lien waivers, or reconcile subledgers at month-end. They run ProcIndex directly 
+- added: Book a demo Security & SOC 2 →
+- added: 98.1%
+- added: Invoices processed end to end without human intervention across customer volume.
+- added: SOC 2 Type II
+- added: Audited enterprise security with full document-to-GL audit lineage on every entry.
+- added: Zero migration
+- added: Executes natively inside CMiC, Vista, Sage, NetSuite, SAP, and Oracle.
+- added: Manual back-office accounting is already behind.
+- added: ERPs were built to store the general ledger, not run the work around it. Every month, skilled controllers still lose hundreds of hours to invoice coding, 3-way matching, waiver compliance, short-pay d
+- added: The finance teams pulling ahead have stopped treating that backlog as a staffing problem. They deploy autonomous agents inside their existing ERP to close faster, stop overbilling before cash leaves, 
+- added: Accounts payable & lien waivers
+- added: Job coding, 3-way PO and receipt matching, retainage, and draw-gated waiver holds executed before payment releases.
+- added: Accounts receivable & reconciliation
+- removed: Why we started ProcIndex
+- removed: Construction and manufacturing carry some of the most demanding accounting in any industry. An invoice has to match a purchase order and a receipt. Every line carries a job and a cost code. A subcontr
+- removed: The systems these teams run were built to record that work. The work itself still lands on accountants who key invoices, chase waivers and match bank lines late into the close.
+- removed: We started ProcIndex in 2025 to hand that work to agents. They do it inside your ERP, record every step with the evidence behind it, and give finance teams room to grow with the business instead of wi
+- removed: Full-cycle agents on one thin finance harness
 
-## [Saleor](https://saleor.io/)
+## [Sapient Intelligence](https://sapient.inc/en/careers)
 
-- added: 559,591
-- added: 1,747,793
-- added: 13 days ago 3.23.56
-- added: 24 days ago 3.22.78
-- added: 3.23.56 13 days ago
-- added: 3.22.78 24 days ago
-- removed: 1,678,614
-- removed: 12 days ago 3.23.56
-- removed: 23 days ago 3.22.78
-- removed: 3.23.56 12 days ago
-- removed: 3.22.78 23 days ago
+- added: 5 open roles
+- added: Beijing
+- added: Singapore · Beijing · Palo Alto
+- added: careers@sapient.inc
+- removed: PRAXIST, our autonomous research system, is now live. Learn More
+- removed: Careers
+- removed: Shape the future of intelligence with us
+- removed: Our
+- removed: Locations
 
-## [Swadesi Way](https://swadesiway.com/explore)
+## [Slint](https://slint.dev/careers)
 
-- added: Showing 1–12 of 181 results
-- added: Organic Strawberry
-- added: ₹ 200.00
-- added: Organic Strawberry quantity
-- added: Organic Desi Amla
-- added: Organic Desi Amla quantity
-- added: Organic Potato
-- added: ₹ 75.00
-- added: Organic Potato quantity
-- added: Organic Tomato
-- added: Price range: ₹45.00 through ₹80.00
-- added: Organic Tomato quantity
-- added: Organic Lehsun/Garlic
-- added: Organic Lehsun/Garlic quantity
-- added: Organic Desi Coriander (Dhaniya)
-- removed: Showing 1–12 of 182 results
-- removed: Organic Orange
-- removed: Organic Orange quantity
-- removed: About Us
-- removed: Login
+- added: New · Sequoia PGP adopts Slint →
+- added: Help build the next‑gen UI toolkit.
+- added: Competitive pay
+- added: Flexible hours, hybrid work
+- added: Support in attending conferences
+- added: Open positions
+- added: Rust · Europe / Germany
+- added: What you'll do
+- added: What we're looking for
+- added: Strong experience with Rust
+- added: Care about clean, readable code
+- added: Versatile and comfortable working across most areas of the framework
+- added: Productive and autonomous. We're a small team without the bandwidth to hand-hold, so you get up to speed quickly and work independently
+- added: A strong product and API design sense that aligns with our vision for Slint
+- added: Fluent in English
+- removed: Careers
+- removed: Join us to develop the next generation GUI toolkit. Slint has been named as one of the fastest growing OSS startups in 2022 and was awarded the prestigious Embedded Award at the Embedded World tradesh
+- removed: Why Join?
+- removed: We offer competitive salaries and benefits packages. We also understand that work-life balance is important, so we offer flexible work schedules and the ability to work remotely. But what really sets 
+- removed: We offer a variety of career paths within our company, from software engineering and user experience design to sales and marketing. We encourage our employees to explore different areas of the company
 
-## [Synadia](https://www.synadia.com/careers)
+## [Spott](https://spott.io/careers)
 
-- added: Product Marketing Manager North America - Remote
-- removed: Product Marketing Manager Remote
+- added: Happy New Year from all of us at Spott. We wish you a 2027 full of great placements.
+- added: Solutions
+- added: How you earn
+- added: Permanent placement Executive search Contract and freelance Temp and staffing
+- added: What you want to fix
+- added: Less admin A database you can search Numbers per recruiter More clients
+- added: Your size
+- added: Boutiques Growing agencies Large agencies Spott for enterprise groups
+- added: Your sector
+- added: Healthcare and life sciences Finance Technology Engineering
+- added: Product
+- added: Workspace
+- added: ATS Jobs and pipeline CRM Sequences Presenting candidates
+- added: Capture
+- added: Note Taker and calls Email and calendar Suggested updates Sourcing Job advertising
+- removed: We build the tool recruiters open first .
+- removed: Pass the final check with a founder. Even after 41 people, they want to meet you.
+- removed: Own full-cycle recruiting at a YC-backed AI startup, scaling the team from 30 to 60 globally. Use our AI-native platform and work closely with founders.
+- removed: Own the success of our smaller accounts: get them live fast and help them get more out of Spott every month.
+- removed: Own the full US sales cycle, from pipeline generation to signed contract, and shape our sales strategy alongside a founder.
+
+## [ubos](https://ubos.tech/news/hiring-alert-founding-front%e2%80%91end-engineer-wanted-at-yc%e2%80%91backed-100x-bot-startup/)
+
+- added: AI Chatbot Starter Kit
+- added: 1355
+- added: 10716
+- added: Data Analysis
+- added: Pharmacy Admin Panel
+- added: 258
+- added: 3200
+- added: Customer Relationship Management (CRM)
+- added: 192
+- added: 2757
+- added: AI Engineering
+- added: Python Bug Fixer
+- added: 125
+- added: 3014
+- added: 3104
+- removed: Multi-language AI Translator
+- removed: 141
+- removed: 1572
+- removed: Google Auth
+- removed: Unified Authorization Template
 
 ## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: Turns out dogs love ‘baby talk’ after all and we’ve got science to prove it
-- added: Mary Tyler Moore’s ‘brazen’ housewife fashion on ‘The Dick Van Dyke Show’ challenged ’60s norms
-- added: Harvard conflict experts share the ‘Third Story’ technique for stopping an argument before it happens
-- added: In 1967, Neil Diamond wrote a broken-heart ballad. 14 years later, a reggae cover shot it to No. 1.
-- added: Nostalgia
-- added: A Coke commercial became a hit twice. Listen for the word that disappeared on the radio.
-- added: X-ray analysis of ‘Mona Lisa’ reveals the hidden layers of Leonardo da Vinci’s artistic genius
-- added: Annie Reneau
-- added: Technology
-- added: Apple’s first American Siri found out who she was the same way the rest of us did
-- added: Mark Wales
-- added: Dog trainer reveals the simple word you should say when your pup does something right
-- added: Patrick Hamilton
-- added: Life Hacks
-- added: Woman comes up with creative hack to combat dangerous (and obnoxious) LED car headlights
-- removed: Family
-- removed: Dad shares ‘complaints’ about his toddler’s restaurant business and it’s too adorable
-- removed: Education
-- removed: 20 words that are commonly used incorrectly in the English language
-- removed: Kids
-
-## [Yassir](https://yassir.com/career/)
-
-- added: BI & Advanced Analytics Engineer
-- removed: BI & Advanced Analytics Manager
+- added: Man’s unique gift for naming cats has strangers asking him to name their kittens
+- added: Tech expert shares the one message that actually convinces teens to reconsider their screen time
+- added: Parenting
+- added: Dad shares the unique 7-point checklist his kids must finish before they get screen time
+- added: His boat broke down on the way to Polynesia. He stayed on the island for 32 years.
+- added: The Bee Gees perform ‘How Deep Is Your Love’ live and a capella in resurfaced 1998 clip
+- added: Skills
+- added: Mom realizes she’s been using the ‘heavy’ setting on her washer wrong for years, and fellow moms are shook
+- added: Emily Shiffer & Upworthy Staff
+- added: Family
+- added: Dad shares ‘complaints’ about his toddler’s restaurant business and it’s too adorable
+- added: Annie Reneau & Upworthy Staff
+- added: Education
+- added: 20 words that are commonly used incorrectly in the English language
+- added: Kids
+- removed: Turns out dogs love ‘baby talk’ after all and we’ve got science to prove it
+- removed: Mary Tyler Moore’s ‘brazen’ housewife fashion on ‘The Dick Van Dyke Show’ challenged ’60s norms
+- removed: People Skills
+- removed: Harvard conflict experts share the ‘Third Story’ technique for stopping an argument before it happens
+- removed: In 1967, Neil Diamond wrote a broken-heart ballad. 14 years later, a reggae cover shot it to No. 1.
 
 ## [Zidisha](https://www.zidisha.org/careers.html)
 
-- added: 309,849
-- added: $21,517,868
-- added: 464,877
-- added: 0 % raised · $56 to go
-- added: Veronica's poultry project
-- added: Makueni, Kenya
-- added: By Veronicah Livestock
-- added: 0 % raised · $131 to go
-- added: Nancy's tailoring shop
-- added: Voi, Kenya
-- added: By Nancy Sewing
-- removed: 309,844
-- removed: $21,517,470
-- removed: 464,864
-- removed: 2 % raised · $365 to go
-- removed: Equipment for cleaning service
+- added: 309,861
+- added: $21,519,297
+- added: 464,896
+- added: 10 % raised · $51 to go
+- added: 2 % raised · $365 to go
+- added: Equipment for cleaning service
+- added: Kasarani, Kenya
+- added: By Meshack Outside the Box
+- added: 1 % raised · $462 to go
+- added: Expansion of a concrete block manufacturing business
+- added: Abuja, Nigeria
+- added: By Evalsam Outside the Box
+- removed: 309,849
+- removed: $21,517,868
+- removed: 464,877
+- removed: 3 % raised · $32 to go
+- removed: Fixing my motorcycle
+
+## [Andon Labs](https://andonlabs.com/join) (minor change)
+
+- added: 6 open roles
+- added: the six areas of work we are currently most interested in.
+- removed: 8 open roles
+- removed: Agent behavior analyst San Francisco · $120k–$180k
+- removed: Member of operations staff San Francisco · $120k–$180k
+- removed: the eight areas of work we are currently most interested in.
+- removed: Agent behavior analyst
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2026-12-31T08:38:57.193Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-30T20:29:32.050Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2026-12-31T20:44:45.571Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2026-12-31T08:38:57.193Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: server tape backup
-- added: docker backup
-- added: docker volume backup
-- removed: microsoft 365 backup
-- removed: zerto vs veeam
-- removed: saas backup solutions
+- added: offsite backup solutions
+- added: windows server backup software
+- added: microsoft 365 backup solution
+- removed: server tape backup
+- removed: docker backup
+- removed: docker volume backup
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-162742
-- removed: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-162405
-
-## [Cognizant](https://careers.cognizant.com/india-en/) (minor change)
-
-- added: Requirement for (L2 & L3): 1. Linux, 2. Oracle DBA
-- added: Bengaluru, Karnataka, India / KOLKATA, West Bengal, India / PUNE, Maharashtra, India / Hyderabad, Telangana, India / CHENNAI, Tamil Nadu, India
-- removed: SPE-CX-Multi Channel Helpdesk
-- removed: Gurgaon, Haryana, India
+- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-141517
+- removed: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-162742
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% SIREN $0.0144 -28.33% BTW $0.3127 -24.81% M $0.4422 -16.54% AKE $0.0₃471 -14.67% LIT $2.48 +12.39% BEAT $0.0547 +12.11% ZRO $0.5954 +12.00% ATOM $1.01 +11.38% DASH $36.31 +11.30% 
-- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% BEAT $0.0553 +27.70% SKYAI $0.0178 -22.43% AKE $0.0₃471 -14.67% BTW $0.377 -13.48% DASH $32.90 +13.30% TAO $151.69 -12.84% ZEC $952.12 +12.28% NEAR $2.50 +10
+- added: REF $0.2486 +353.53% M $0.3372 -30.94% SIREN $0.0144 -28.33% BTW $0.3158 -17.12% AKE $0.0₃471 -14.67% BEAT $0.0487 -13.34% HYPE $70.92 +9.36% ZEC $1.03k +8.04% PONS $0.1093 -7.53% WLD $0.2275 -7.31% C
+- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% BTW $0.3127 -24.81% M $0.4422 -16.54% AKE $0.0₃471 -14.67% LIT $2.48 +12.39% BEAT $0.0547 +12.11% ZRO $0.5954 +12.00% ATOM $1.01 +11.38% DASH $36.31 +11.30% 
 
-## [Embedder](https://embedder.com/company) (minor change)
+## [Daytona](https://www.daytona.io/careers) (minor change)
 
-- added: Rattled: Formal Verification for Embedded Software → Embedder is Supporting Infineon to Bring Agentic AI Software Migration and Development to AURIX™ RC1 → Embedder Integrates Perforce QAC to Check AI
-- removed: Rattled: Formal verification for Embedded Software → Embedder is Supporting Infineon to Bring Agentic AI Software Migration and Development to AURIX™ RC1 → Embedder Integrates Perforce QAC to Check AI
+- added: Join us at Compute 2027 on Feb 03–04 at Chase Center, SF
 
-## [Jcode](https://jcode.sh/careers) (minor change)
+## [dbt Labs](https://www.getdbt.com/about-us/careers) (minor change)
 
-- added: 2026-12-27 · 4d ago
-- added: 2026-12-19 · 12d ago
-- removed: 2026-12-27 · 3d ago
-- removed: 2026-12-19 · 11d ago
-
-## [Kita](https://www.kita.ai/careers) (minor change)
-
-- added: Kita spun out of Stanford’s AI labs and raised a $4.5 million seed round led by BoxGroup and Y Combinator (W26). Lenders across the US, Southeast Asia and Latin America have used Kita to process more 
-- added: Chief of Staff Founders’ Office · San Francisco / Manila · Full-time Founding AI Engineer Engineering · San Francisco · Full-time · $150,000–$220,000 a year plus 0.5%–1.5% equity Founding GTM Go-To-Ma
-- removed: Lenders use Kita to reach a credit decision in under a minute. We’ve assessed more than $130 million in loans across Southeast Asia, Latin America and the US, with a lean team in San Francisco.
-- removed: Chief of Staff Founders’ Office · San Francisco / Manila Founding Engineer Engineering · San Francisco Founding GTM Go-To-Market · San Francisco Senior Underwriting Consultant Product Advisory · Remot
+- removed: Staff Program Manager, Knowledge Management
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,247 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,232 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,267 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,247 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+
+## [Locale](https://www.shoplocale.com/pages/careers) (minor change)
+
+- removed: Mon
+- removed: January 4
 
 ## [loopfour](https://loopfour.ai/careers) (minor change)
 
-- added: Your finance workflows.
-- added: Automated exactly your way.
-- added: Loopfour turns the processes your team runs every month into governed, auditable automation.
-- removed: Deterministic AI agents
-- removed: for finance workflows
-- removed: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. Build it yourself, or ha
+- added: Deterministic AI agents
+- added: for finance workflows
+- added: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. Build it yourself, or ha
+- removed: Your finance workflows.
+- removed: Automated exactly your way.
+- removed: Loopfour turns the processes your team runs every month into governed, auditable automation.
 
-## [Ollie Order](https://ollieorder.com/) (minor change)
+## [Lucebox](https://www.lucebox.com/careers) (minor change)
 
-- added: Most reviewed craft beverage management software and ERP as of December 31, 2026
-- removed: Most reviewed craft beverage management software and ERP as of December 30, 2026
+- added: The engine is Apache 2.0 and has 90+ contributors. Every benchmark goes on the blog with its setup.
+- removed: The engine is Apache 2.0 and has 70+ contributors. Every benchmark goes on the blog with its setup.
 
-## [ReactWise](https://www.reactwise.com/careers) (minor change)
+## [Muse Group](https://www.mu.se/vacancies) (minor change)
 
-- added: AVAILABLE ON
-- added: Microsoft Marketplace →
+- removed: Global Commodity Buyer, Indirect Materials
 
-## [SafeDep](https://safedep.io/) (minor change)
+## [Netdata](https://www.netdata.cloud/join-us/) (minor change)
 
-- added: 2026-12-31
-- added: Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown
-- added: One operator published 15 fake cryptocurrency wallet MCP servers on PyPI in four waves between 30 and 31 December 2026. After each takedown, the next wave was harder to detect. The operator read what 
-- removed: CI Secrets Exposed at Frappe and cBioPortal
-- removed: On 22 and 23 December 2026, accounts with write access pushed code that exposed CI secrets at Frappe and cBioPortal. The accounts appear to be compromised. The code went straight into the real reposit
+- removed: The only agent that thinks for itself
+- removed: Autonomous Monitoring with self-learning AI built-in, operating independently across your entire stack.
+- removed: Metrics, Logs & Traces
+- removed: Machine learning & MCP
+- removed: 5% of one CPU core, about 200 MB RAM
 
-## [Stirling PDF](https://www.stirling.com/careers) (minor change)
+## [Odoo](https://www.odoo.com/jobs) (minor change)
 
-- added: Today it has more than 66 million downloads and runs inside 60,000 companies. While we serve everyone, we focus on people and organizations in regulated industries.
-- added: 66M+
-- removed: Today it has more than 46 million downloads and runs inside 60,000 companies. While we serve everyone, we focus on people and organizations in regulated industries.
-- removed: 46M+
+- added: All Countries 187
+- added: India 14
+- added: Spain 7
+- added: 187
+- removed: All Countries 189
+- removed: India 15
+- removed: Spain 8
+- removed: 189
+
+## [Preseen](https://preseen.com/) (minor change)
+
+- added: 1st of 1,374
+- removed: 1st of 1,321
+
+## [RUUF](https://ruuf.cl/trabaja-en-ruuf) (minor change)
+
+- removed: Coordinador/a de Pedidos y Abastecimiento
+- removed: Operations
+- removed: Ver detalle
+
+## [Safepay](https://getsafepay.pk/) (minor change)
+
+- added: Explore the docs
+
+## [Saleor](https://saleor.io/) (minor change)
+
+- added: 1,087,571
+- added: 1,443,264
+- removed: 559,591
+- removed: 1,747,793
+
+## [Swadesi Way](https://swadesiway.com/explore) (minor change)
+
+- added: About Us
+- added: Login
+- removed: Organic Kheera (Seedless Cucumber)
+- removed: Organic Kheera (Seedless Cucumber) quantity
+- removed: Desi Lauki (Bottle Gourd)
+- removed: 600 g
+- removed: Desi Lauki (Bottle Gourd) quantity
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 26 subscribed today
-- removed: 25 subscribed today
+- added: 20 subscribed today
+- removed: 26 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19891 Stars
-- removed: 19887 Stars
+- added: 19898 Stars
+- removed: 19891 Stars
 
-## [Vivo](https://vivo.gupy.io/) (minor change)
+## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
 
-- added: 87 jobs found for 0 filters applied
-- removed: 85 jobs found for 0 filters applied
+- added: 202
+- removed: 207
 
 ## Pages failing for 3+ checks
 
@@ -382,7 +499,7 @@ Checked 2026-12-31 08:40 UTC: 1757 pages, 32 changed, 15 look like new postings.
 - shardeum.org: failed (robots)
 - revoy.com: no readable text (JavaScript page?)
 - aiosmedical.notion.site: no readable text (JavaScript page?)
-- gojob.com: failed (redirects)
+- gojob.com: no readable text (JavaScript page?)
 - indeelabs.com: failed (ssl)
 - jetadmin.io: no readable text (JavaScript page?)
 - tagmango.com: no readable text (JavaScript page?)
@@ -409,7 +526,6 @@ Checked 2026-12-31 08:40 UTC: 1757 pages, 32 changed, 15 look like new postings.
 - ryft.io: failed (dns)
 - samora.ai: no readable text (JavaScript page?)
 - getspine.ai: no readable text (JavaScript page?)
-- ubos.tech: failed (HTTP 404)
 - wideframe.com: failed (HTTP 404)
 - zama.ai: no readable text (JavaScript page?)
 - 100x.bot: no readable text (JavaScript page?)
@@ -726,6 +842,7 @@ Checked 2026-12-31 08:40 UTC: 1757 pages, 32 changed, 15 look like new postings.
 - edgetrace.ai: failed (HTTP 404)
 - jinba.io: failed (HTTP 404)
 - userank.com: failed (HTTP 403)
+- suitecrm.com: failed (timeout)
 - toasttab.com: no readable text (JavaScript page?)
 - doublerobotics.com: failed (robots)
 - touchandpay.me: failed (HTTP 404)

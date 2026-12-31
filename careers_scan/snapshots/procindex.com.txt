@@ -1,52 +1,39 @@
-Why we started ProcIndex
-Construction and manufacturing carry some of the most demanding accounting in any industry. An invoice has to match a purchase order and a receipt. Every line carries a job and a cost code. A subcontractor is paid once the right lien waiver is on file, retainage is tracked to the cent, and customer payments need to reach the ERP the day they clear.
-The systems these teams run were built to record that work. The work itself still lands on accountants who key invoices, chase waivers and match bank lines late into the close.
-We started ProcIndex in 2025 to hand that work to agents. They do it inside your ERP, record every step with the evidence behind it, and give finance teams room to grow with the business instead of with the backlog.
-Full-cycle agents on one thin finance harness
-Accounts payable
-Captures every invoice, matches it to the purchase order and receipt, codes it to the job and cost code, checks the lien waiver and posts it to your ERP.
-Accounts receivable
-Applies customer payments the morning they arrive, follows up on overdue invoices on your schedule and turns every short pay into a claim someone owns.
-Vendor management
-Answers vendor questions about invoice and payment status in your team’s voice and collects the lien waivers and documents each payment needs.
-Reconciliation
-Matches bank, general ledger and intercompany activity every day, so accounts stay reconciled through the month instead of at the end of it.
+The operating layer for modern finance teams.
+Leading construction and manufacturing companies no longer scale back-office headcount to key job-coded invoices, chase lien waivers, or reconcile subledgers at month-end. They run ProcIndex directly inside their ERP.
+Book a demo Security & SOC 2 →
+98.1%
+Invoices processed end to end without human intervention across customer volume.
+SOC 2 Type II
+Audited enterprise security with full document-to-GL audit lineage on every entry.
+Zero migration
+Executes natively inside CMiC, Vista, Sage, NetSuite, SAP, and Oracle.
+Manual back-office accounting is already behind.
+ERPs were built to store the general ledger, not run the work around it. Every month, skilled controllers still lose hundreds of hours to invoice coding, 3-way matching, waiver compliance, short-pay disputes, and close tie-outs.
+The finance teams pulling ahead have stopped treating that backlog as a staffing problem. They deploy autonomous agents inside their existing ERP to close faster, stop overbilling before cash leaves, and grow revenue without growing overhead.
+Accounts payable & lien waivers
+Job coding, 3-way PO and receipt matching, retainage, and draw-gated waiver holds executed before payment releases.
+Accounts receivable & reconciliation
+Same-day cash application, short-pay recovery, and continuous bank and subledger matching every morning.
 Month-end close
-Tracks close tasks and owners, rolls reconciliations forward, prepares accrual and prepaid schedules, and surfaces blockers early so the books close on schedule.
-98.1% of invoices processed without human intervention, across all customers, January to October 2026.
-Works with the ERP you already run
-ProcIndex connects to your ERP and keeps it as the system of record. There is nothing to migrate and no second ledger to keep in sync. The agents read your vendors, purchase orders, jobs and coding, and post straight back to the books.
+Automated accruals, tie-outs, and auditor-ready evidence on every posting so the close stops slipping.
+Enterprise ERP coverage
+Direct bi-directional execution. Your ERP stays the system of record.
 CMiC
-Sage 100 Contractor
-Sage 300 CRE
 Trimble Viewpoint Vista
+Sage 300 CRE
+Sage 100 Contractor
 Sage Intacct
 NetSuite
-QuickBooks
-Microsoft Dynamics
 SAP
 Oracle
-and more
-Built for finance controls
-ProcIndex is SOC 2 Type II. The agents work under the approval policies, matching tolerances and routing rules your team sets, and every match, approval and posting is recorded with the document behind it, ready for your auditors.
-How we secure your data Request the SOC 2 report
-Founders
-Neha Suresh
-Co-founder and CEO
-Led engineering at Zoho and was on the founding engineering team of Zoho Books, building its accounting platform for the Middle East and India. Carnegie Mellon alum.
-Akash Thakur
-Co-founder and CTO
-Previously at Apple. Leads the engineering behind the ProcIndex agents.
-ProcIndex on Y Combinator
-Company
-Legal name
-Cosmoverse, Inc., doing business as ProcIndex
-Headquarters
-San Francisco, California, United States
-Email
-team@procindex.com
-Elsewhere
-LinkedIn Y Combinator Crunchbase G2
-See the agents work on your own invoices.
-A 30-minute walkthrough on your ERP, your approvals and your exceptions.
-Book a demo Contact the team
+Microsoft Dynamics
+QuickBooks
+Enterprise controls
+Built for controller oversight, external audits, and multi-entity governance.
+Policy-enforced execution
+Every invoice, payment hold, and journal entry runs against your exact approval thresholds, matching tolerances, and ERP permissions.
+Complete audit lineage
+Every posted record links back to the source PDF, purchase order, receiving ticket, lien waiver, and approval timestamp.
+See what your ERP looks like on autopilot.
+Review a live run on your own invoices, approval policies, and close schedule.
+Book a demo Security & SOC 2

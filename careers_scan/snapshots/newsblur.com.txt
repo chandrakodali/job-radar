@@ -177,9 +177,21 @@ Swift (iOS/macOS)
 Kotlin (Android)
 All of NewsBlur is open source under the MIT license, from the server to every app. Read the code, report a bug or send a pull request on GitHub, or run your own copy with Docker . See how NewsBlur compares with other open source readers .
 View on GitHub
+Press kit
+App icon and badge
+Badge SVG
+Mark SVG
+512×512 PNG
+Window Light Mark
+SVG
+64×64 Favicon
+16×16 Favicon
+Wordmark for light backgrounds
+Wordmark for dark backgrounds
+Product screenshots (2026)
+NewsBlur press kit and coverage
+Logos and icons on GitHub
 More about NewsBlur
-Press
-Logos, screenshots, fast facts and coverage.
 Contact us
 Support by email, and the forum for questions and ideas.
 Integrations

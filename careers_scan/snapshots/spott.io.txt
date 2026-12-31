@@ -1,4 +1,35 @@
-We build the tool recruiters open first .
+Happy New Year from all of us at Spott. We wish you a 2027 full of great placements.
+Solutions
+How you earn
+Permanent placement Executive search Contract and freelance Temp and staffing
+What you want to fix
+Less admin A database you can search Numbers per recruiter More clients
+Your size
+Boutiques Growing agencies Large agencies Spott for enterprise groups
+Your sector
+Healthcare and life sciences Finance Technology Engineering
+Product
+Workspace
+ATS Jobs and pipeline CRM Sequences Presenting candidates
+Capture
+Note Taker and calls Email and calendar Suggested updates Sourcing Job advertising
+Find and act
+Ask Spott Search and matching Enrichment Automations Company portal
+Back office
+Placements Contract and temp Timesheets and invoicing GDPR and consent Dashboards and targets
+Platform
+Integrations API and MCP Security and access control Mobile app All features
+Switch to Spott
+How the switch works Getting your data out Onboarding and change management
+Switch from
+Bullhorn Loxo JobAdder Vincere Recruit CRM Recruiterflow See more
+Resources
+Blog Playbook Developers Product updates
+Customers
+Pricing
+Sign in
+Book a demo Start for free
+We build the workspace recruiters open first .
 Spott is the AI-native ATS and CRM for agency recruiters. We work on it from
 Leuven, New York and Sydney, rewriting the software behind a $700B industry
 instead of bolting AI onto what came before.
@@ -22,6 +53,8 @@ other.
 The above two only ever work if you have the full context about
 the job to be done and the goals we're working towards. As such
 we strive for transparency in teams and across teams.
+Why did you
+join Spott?
 Where this team worked before Spott.
 Y Combinator
 Salesforce
@@ -39,7 +72,7 @@ The role, your work, and the full process for your role. No surprises later.
 Meet the people you'd work with
 + a case or a piece of real work
 A founder, then an offer
-Pass the final check with a founder. Even after 41 people, they want to meet you.
+Pass the final check with a founder. Even after 55 people, they want to meet you.
 Where we're hiring.
 Search for a role, or filter by location and team.
 Search roles
@@ -47,50 +80,45 @@ Filter by location
 Filter by team
 Nothing open in that combination right now.
 Customer Success Manager (London)
-Sales
+Operations
 Full-time
 Help UK recruitment agencies go live on Spott and get more out of it every month.
 London, United Kingdom
 Business Development Representative (FR)
+Sales
 Be the first voice French-speaking agencies hear from Spott, and the reason they want a demo.
 Leuven, Belgium
 Recruiter
 People
-Own full-cycle recruiting at a YC-backed AI startup, scaling the team from 30 to 60 globally. Use our AI-native platform and work closely with founders.
+Build the team that builds Spott, from our HQ in Leuven to Sydney, and from London to the US.
 Customer Success Specialist
-Operations
-Own the success of our smaller accounts: get them live fast and help them get more out of Spott every month.
-Senior Account Executive (NYC)
-Own the full US sales cycle, from pipeline generation to signed contract, and shape our sales strategy alongside a founder.
-New York, NY
+Get every new Spott customer up and running fast, and help them get more out of Spott every month.
 BDR Manager (US)
-Build and lead our US BDR team, turning recruitment agencies into qualified meetings. Hire, coach, and own the outbound pipeline from our New York office.
-Enterprise Account Executive (UK)
-Own complex deals with the UK's largest recruitment agencies, managing long sales cycles and multiple stakeholders to close high-value contracts.
-Enterprise Account Executive
-Own Spott's biggest agency deals in Benelux, managing complex, multi-stakeholder sales cycles to close contracts with 50+ user agencies.
+500+ agencies in 30+ countries run on Spott. Build the US team that books the next 500.
+New York, NY
+Senior Account Executive (NYC)
+500+ agencies already switched to Spott. You’ll win over the ones still stuck on old tools.
 Business Development Representative (UK)
 Own outbound sales for UK recruitment agencies. Generate qualified meetings through creative outreach and help shape our UK playbook.
+Enterprise Account Executive
+Own Spott's biggest agency deals in Benelux, managing complex, multi-stakeholder sales cycles to close contracts with 50+ user agencies.
 Business Development Representative
 Own outbound for Benelux recruitment agencies: research, reach out, and book qualified meetings to fuel our sales pipeline.
-Account Executive (NYC)
-Own the full US sales motion from first conversation to signed contract, working closely with a founder to build how Spott sells.
-Account Executive (UK)
-Own the full sales cycle for UK recruitment agencies, from first demo to signed deal. Work with BDRs and solutions engineers to close and onboard customers.
 Account Executive (German Speaking)
 Own the full sales cycle for German-speaking recruitment agencies, from first demo to signed deal, and help build Spott's playbook in the DACH region.
+Enterprise Account Executive (UK)
+Own complex deals with the UK's largest recruitment agencies, managing long sales cycles and multiple stakeholders to close high-value contracts.
+Account Executive (UK)
+Own the full sales cycle for UK recruitment agencies, from first demo to signed deal. Work with BDRs and solutions engineers to close and onboard customers.
+Account Executive (NYC)
+Own the full US sales motion from first conversation to signed contract, working closely with a founder to build how Spott sells.
 Growth Manager, NYC
 Marketing
 Own US growth through events, partnerships, and community building, making Spott the go-to AI recruitment platform for agencies.
 Account Executive EMEA
 Own the full sales motion at Spott, the YC-backed AI-native recruitment platform. Bring our ATS & CRM to more agencies and help them close more placements.
 Outp(l)ace everyone.
-You can’t win tomorrow’s placements
-with yesterday’s tools.
-Try Spott for free
-Book a demo
-Ask Spott
-is here :
-the AI assistant that
-knows your whole desk
-See it in action
+You can’t win tomorrow’s placements with yesterday’s tools.
+Start for free Book a demo
+Trusted by 800+ agencies
+Migrated off Bullhorn Migrated off JobAdder Migrated off HubSpot Migrated off Bullhorn Migrated off Bullhorn Migrated off Carerix

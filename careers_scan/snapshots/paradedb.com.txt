@@ -29,5 +29,6 @@ Time together
 Two company offsites a year and a travel stipend for remote teammates to visit San Francisco.
 Open positions
 If you take pride in the craft of building critical infrastructure exceptionally well, we’d love to meet you.
-Database Engineer — Storage & Query Execution San Francisco or remote (United States) View role
-Platform Engineer — Postgres Platform San Francisco or remote (United States) View role
+Database Engineer — Indexing & Query Execution San Francisco or remote (United States) View role
+Distributed Systems Engineer — Storage & Query San Francisco or remote (United States) View role
+Platform Engineer — Cloud Control Plane San Francisco or remote (United States) View role

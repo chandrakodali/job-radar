@@ -58,29 +58,20 @@ Price range: ₹40.00 through ₹70.00
 Desi Methi Leaves (with holes & spots) quantity
 Desi Moringa Fresh Leaves
 Desi Moringa Fresh Leaves quantity
-Organic Kheera (Seedless Cucumber)
-Price range: ₹55.00 through ₹100.00
-Organic Kheera (Seedless Cucumber) quantity
 Desi Radish / Mooli
 Price range: ₹40.00 through ₹75.00
 Desi Radish / Mooli quantity
-Desi Lauki (Bottle Gourd)
-₹ 50.00
-600 g
-Desi Lauki (Bottle Gourd) quantity
 Organic Cabbage – Green
 ₹ 80.00
 Organic Cabbage - Green quantity
 Organic Cauliflower (Gobhi)
 Price range: ₹50.00 through ₹90.00
 Organic Cauliflower (Gobhi) quantity
-Organic Green Capsicum / Shimla Mirch
-₹ 55.00
-Organic Green Capsicum / Shimla Mirch quantity
 Organic Mustard Leaves – Sarson Saag (with little holes & spots)
 Price range: ₹35.00 through ₹60.00
 Organic Mustard Leaves - Sarson Saag (with little holes & spots) quantity
 Organic Kumbhkat Lemon
+₹ 50.00
 Organic Kumbhkat Lemon quantity
 Organic Beetroot
 Organic Beetroot quantity
@@ -94,6 +85,7 @@ Organic Big Round Brinjal quantity
 Organic Bok Choy (with little holes & spots)
 Organic Bok Choy (with little holes & spots) quantity
 Organic Brinjal – Small
+₹ 55.00
 Organic Brinjal - Small quantity
 Organic Broccoli
 Price range: ₹110.00 through ₹200.00
@@ -108,9 +100,6 @@ Organic Celery quantity
 Chinese Cabbage (1-1.5kg)
 1 pc (1-1.5kg)
 Chinese Cabbage (1-1.5kg) quantity
-Organic Green Peas – Matar
-Price range: ₹135.00 through ₹250.00
-Organic Green Peas - Matar quantity
 Organic Green Lettuce
 Price range: ₹60.00 through ₹110.00
 Organic Green Lettuce quantity
@@ -122,9 +111,6 @@ Organic Iceberg Lettuce quantity
 Desi Raw Papaya (Green)
 ₹ 60.00
 Desi Raw Papaya (Green) quantity
-Organic Pudina / Mint Leaves
-₹ 25.00
-Organic Pudina / Mint Leaves quantity
 Organic Dill leaves
 Organic Dill leaves quantity
 Organic Sem Phali
@@ -221,6 +207,7 @@ Unpolished Desi Moong Whole Green
 Price range: ₹110.00 through ₹210.00
 Unpolished Desi Moong Whole Green quantity
 Unpolished Desi Arhar Dal
+Price range: ₹135.00 through ₹250.00
 Unpolished Desi Arhar Dal quantity
 Unpolished Masoor Dal Dhuli – Red Split
 Price range: ₹105.00 through ₹190.00
@@ -348,6 +335,7 @@ Stone-Ground Turmeric Powder
 Price range: ₹60.00 through ₹105.00
 Stone-Ground Turmeric Powder quantity
 Stone-Ground Cinnamon Powder (Dalchini)
+Price range: ₹55.00 through ₹100.00
 Stone-Ground Cinnamon Powder (Dalchini) quantity
 Black Pepper Whole | Naturally Processed
 Price range: ₹80.00 through ₹145.00
@@ -490,3 +478,5 @@ Price range: ₹1,230.00 through ₹2,328.00
 500 ml x 3
 2 Oil and Bilona Desi Rathi Cow Ghee quantity
 Uncategorized
+About Us
+Login
