@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Wed Dec 30, 7:00 PM CST from 17,114 company job boards and other sources.
+**57 jobs**, newest first. Updated Wed Dec 30, 7:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 2 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5)
+Coverage check: of 2,204 matching jobs that job sites and feeds listed this week, 875 (39%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (20)](#tuesday-dec-29-20) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3) · [Thu 24 (5)](#thursday-dec-24-5)
 
 ## Wednesday, Dec 30 (13)
 
@@ -26,7 +28,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19
 | 1:37 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/obXPzfwg) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 1:36 AM | [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) | Harper Group | San Francisco (onsite) | 70 |  |
 
-## Tuesday, Dec 29 (19)
+## Tuesday, Dec 29 (20)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -48,6 +50,7 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19
 | date only | [VMware VKS / Tanzu Engineer (Kubernetes)](https://apply.workable.com/pgtek/j/08736C30F2/) | Pgtek | United States (remote) | 57 | 4+ yrs exp |
 | 10:48 AM | [Python DevOps Engineer II, Security](https://www.esri.com/careers/5328146007?gh_jid=5328146007) | Esri | Redlands, CA | 70 | 2+ yrs exp |
 | 10:13 AM | [IT Infrastructure – Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000169253470-it-infrastructure-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 60 | 4+ yrs exp |
+| 10:00 AM | [Senior Software Engineer - Distributed Systems Engineer, EDA Infrastr…](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576) | NVIDIA | US Only (remote) | 40 | senior title, years not stated |
 | 3:10 AM | [Senior Platform Engineer](https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101) | Prolific | New York, Hybrid (hybrid) | 60 | senior title, years not stated |
 
 ## Monday, Dec 28 (15)
@@ -94,13 +97,14 @@ Jump to: [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19
 | 8:00 AM | [DevOps Engineer (Remote)](https://weworkremotely.com/remote-jobs/crowdstrike-devops-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs) | CrowdStrike | USA Only (remote) | 67 | E-Verify |
 | 12:16 AM | [Senior Software Engineer, Database Reliability](https://jobs.ashbyhq.com/langchain/d8a8c75c-0456-440c-982e-3061133ad7f3) | Langchain | Remote - Europe; New York, NY (remote) | 52 | senior title, years not stated |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (116)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (117)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 10:27 PM | [Network Engineer - Contract To Hire](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=958067c6-26d0-41f1-8d53-18b1e4c9dc0c&ccId=19000101_000003&jobId=9201139678044_173&lang=en_US) | 958067C6 26D0 41F1 8D53 18B1E… | Salt Lake City, UT | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 7:08 PM | [Data Platform Engineer](https://jobs.smartrecruiters.com/Dominos/744000169456476-data-platform-engineer) | Domino's | Ann Arbor, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:33 PM | [Infrastructure Engineer(Korean Bilingual)](https://jobs.smartrecruiters.com/SBTGlobalInc/3743990017672686--infrastructure-engineer-korean-bilingual-) | SBTGlobalInc | Auburn Hills, MI, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:37 PM (seen) | [Machine Learning Ops/Data Platform Engineer - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/oeWhBfwM) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:37 PM (seen) | [Observability/Operations Analyst - Secret (Remote)](https://jobs.jobvite.com/xceleratesolutions/job/olWhBfwT) | Xceleratesolutions | Remote , McLean, Virginia | 30 | rules: 5+ yrs exp; asks for 5+ years of experience |
