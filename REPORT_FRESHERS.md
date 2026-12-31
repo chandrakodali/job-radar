@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**107 jobs**, newest first. Updated Thu Dec 31, 12:23 PM CST from 17,114 company job boards.
+**107 jobs**, newest first. Updated Thu Dec 31, 12:24 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 121 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 750 matching jobs that job sites and feeds listed this week, 232 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (12)](#thursday-dec-31-12) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4) · [Thu 24 (2)](#thursday-dec-24-2)
 
@@ -155,15 +157,19 @@ Jump to: [Thu 31 (12)](#thursday-dec-31-12) · [Wed 30 (31)](#wednesday-dec-30-3
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Ridgedale](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833102) | Macy's | Minnetonka, MN, United States | 75 | entry-level title |
 | 5:27 PM | [Seasonal Fulfillment and Receiving Support Associate, Cumberland Mall](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833095) | Macy's | Atlanta, GA, United States | 75 | entry-level title |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (515)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (520)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 9:07 PM | [Desktop Support / Vulnerability Remediation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201727722523_151&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | NC | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 6:06 PM | [IT Support Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765759) | Hadco Metal Trading Co LLC | Claremore, OK, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
+| 5:38 PM | [Systems Engineer l](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b01b1ef-1960-4219-8f3f-6c0652a81377&ccId=19000101_000001&jobId=9201332565258_152&lang=en_US) | 4B01B1Ef 1960 4219 8F3F 6C065… | Longmont, CO | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:34 PM | [SOC Support Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=244a96b2-61cf-4805-839d-558c7cbe4e3c&ccId=19000101_000001&jobId=9201264761300_1&lang=en_US) | 244A96B2 61Cf 4805 839D 558C7… |  | 75 | rules: 2+ yrs exp; needs: Must be a U.S. citizen |
 | 2:27 PM | [Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7ec4dd6d-8d16-4303-8c2b-a76d9376f7aa&ccId=19000101_000001&jobId=9201253723766_1&lang=en_US) | 7Ec4Dd6D 8D16 4303 8C2B A76D9… | Johnston, IA | 65 | rules: 3+ yrs exp; sponsors visas; asks for 3+ years of experience |
+| 12:23 PM | [Salesforce Developer](https://genedx.com/careers/openings?gh_jid=4767726005) | Genedx | Remote (remote) | 52 | rules: 4+ yrs exp; location unclear; asks for 4+ years of experience |
+| 12:06 PM | [IT System Administrator](https://jobs.ashbyhq.com/sift/5146a96c-297c-4331-9031-2161b7efd8c8) | Sift | Remote - USA (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:44 AM | [Applications Engineer (Analytics Solutions Focus)](https://job-boards.greenhouse.io/bpcs/jobs/8523434) | Blueprint Technologies | Remote (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:41 AM | [Computer Vision ML / Research Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/25e8f05a-2e21-4f3d-96d3-712beaf01687) | True Talent Solutions Partners | San Francisco (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:38 AM | [Machine Learning Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/b2595f02-7259-44e5-9a91-73310735f17a) | True Talent Solutions Partners | San Francisco (onsite) | 55 | rules: 4+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
@@ -189,6 +195,7 @@ Jump to: [Thu 31 (12)](#thursday-dec-31-12) · [Wed 30 (31)](#wednesday-dec-30-3
 | date only | [AI Platform Engineer](https://apply.workable.com/raydar/j/EEC0D1DBFE/) | Raydar | Chicago, Illinois, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [SMTS Application Engineering](https://globalfoundries.eightfold.ai/careers/job/563980771291342) | Globalfoundries | Santa Clara, CA, US; Austin, TX, US (onsite) | 50 | rules: 7+ yrs exp; asks for 7+ years of experience |
 | date only | [Operations Data Analyst, Expert](https://careers.pge.com/job/Oakland-Operations-Data-Analyst%2C-Expert-CA-94612/1462064200/) | PG&E | Oakland, CA, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
+| date only | [QA Analyst, Origination](https://greenboxcapital.bamboohr.com/careers/179) | Greenboxcapital | Remote | 55 | rules: 3+ yrs exp; location unclear; asks for 3+ years of experience |
 | 10:19 AM | [Cloud Engineer](https://boards.greenhouse.io/accenturefederalservices/jobs/4739294006?gh_jid=4739294006) | Accenture | Chantilly, VA; Colorado Springs, CO | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: active Top Secr… |
 | 10:08 AM | [Cloud Security Information Analyst](https://jobs.lever.co/jobgether/e6a36824-bccb-478b-958e-584f33ff3fea) | Jobgether | US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 10:05 AM | [Cybersecurity Engineer](https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42572) | GuideWell Mutual | FL, United States (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -556,10 +563,5 @@ Jump to: [Thu 31 (12)](#thursday-dec-31-12) · [Wed 30 (31)](#wednesday-dec-30-3
 | 12:03 PM | [Software Engineer, GTM Systems](https://jobs.ashbyhq.com/oscilar/cd2e794c-d18d-4a5a-b30b-3781677e6161) | Oscilar | Remote (remote) | 57 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 11:56 AM | [AI Research Scientist - Safety](https://jobs.smartrecruiters.com/BoschGroup/744000169154480-ai-research-scientist-safety) | Robert Bosch Venture Capital | Sunnyvale, CA, United States | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:43 AM | [Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/1fd2f303-a02b-4ee8-a296-b0f3f5d08e42) | True Talent Solutions Partners | New York; San Francisco (onsite) | 45 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
-| 11:40 AM | [QA Specialist - Data Center](https://eoje.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/7243) | Black Box | United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 11:30 AM (seen) | [Junior Data Scientist](https://lentechinc.applytojob.com/apply/61VyfBHeGU/Junior-Data-Scientist) | Lentech Inc. | Fort Meade, MD | 60 | rules: entry-level title; needs: TS/SCI clearance |
-| 11:29 AM | [Associate Application Engineer, AC Power](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20292774) | Vertiv | Delaware, OH, United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
-| 11:23 AM | [IT Field Engineer](https://job-boards.greenhouse.io/forgen/jobs/5338505007) | Forgen | Denton, Texas +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 11:20 AM | [Test Technician](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20294004) | Vertiv | Delaware, OH, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
