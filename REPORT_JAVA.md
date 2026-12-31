@@ -1,10 +1,12 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**12 jobs**, newest first. Updated Thu Dec 31, 1:26 AM CST from 17,114 company job boards and other sources.
+**12 jobs**, newest first. Updated Thu Dec 31, 2:02 AM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 15 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 1,938 matching jobs that job sites and feeds listed this week, 608 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (1)](#thursday-dec-31-1) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (2)](#thursday-dec-24-2)
 
@@ -45,7 +47,7 @@ Jump to: [Thu 31 (1)](#thursday-dec-31-1) · [Wed 30 (3)](#wednesday-dec-30-3) �
 | 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 | date only | [Java Backend Engineer](https://paypal.eightfold.ai/careers/job/274923957845) | Paypal | GT (remote) | 67 | 1+ yrs exp; location unclear; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (21)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (20)
 
 <details><summary>Show</summary>
 
@@ -70,7 +72,6 @@ Jump to: [Thu 31 (1)](#thursday-dec-31-1) · [Wed 30 (3)](#wednesday-dec-30-3) �
 | date only | [Senior Java Microservices Engineer - (Payments)](https://citi.eightfold.ai/careers/job/859039346894) | Citi | Jersey City, NJ, US; Tampa, FL, US (hybrid) | 50 | rules: 8+ yrs exp; senior title; asks for 8+ years of experience |
 | date only | [Cloud Software Engineer](https://jobs.jobvite.com/visionist/job/o5ggBfwW) | Visionist | Columbia, MD, United States; Laurel, MD… | 23 | rules: 6+ yrs exp; requires Java; needs: security clearance |
 | 9:20 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://weworkremotely.com/remote-jobs/coupa-sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs) | Coupa | USA Only (remote) | 42 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 12:41 AM | [EMS Application Developer (Gridgeo & RTOC)](https://jobs.lever.co/jobgether/f4894e1f-f07a-48ff-9406-af706ac7858c) | Jobgether | US (remote) | 27 | rules: 8+ yrs exp; requires Java; asks for 8+ years of experience |
 | 9:06 AM | [Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547) | Coupa Software | San Francisco Bay Area, United States (remote) | 35 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
 </details>
