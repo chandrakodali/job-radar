@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**58 jobs**, newest first. Updated Fri Jan 1, 6:07 AM CST from 17,069 company job boards and other sources.
+**58 jobs**, newest first. Updated Fri Jan 1, 6:29 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,267 matching jobs that job sites and feeds listed this week, 944 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3)
 
@@ -103,7 +101,7 @@ Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | date only | [Senior DevOps/OpenShift Engineer– Remote position for a U.S Citizen w…](https://jobs.jobvite.com/calnet/job/oLhgBfwD) | CALNET Inc. | North Capital Region, Virginia, United … | 55 | senior title, years not stated |
 | 10:25 AM | [Infrastructure Engineer, Hardware](https://job-boards.greenhouse.io/riverai/jobs/4568832009) | Riverai | Palo Alto, CA; Austin, TX | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (120)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (119)
 
 <details><summary>Show</summary>
 
@@ -226,7 +224,6 @@ Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 3:34 PM | [Senior Build Reliability Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243567003?gh_jid=8243567003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
 | 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 9:45 AM | [DevOps Software Engineer III - CI/CD Release Automation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819919) | JP Morgan Chase | Palo Alto, CA, United States | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 6:16 AM | [People Systems Administrator](https://careers.nebius.com/?gh_jid=5073258101) | Nebius | United States (remote) | 57 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 7:36 AM | [Senior Infrastructure Engineer](https://jobs.workable.com/view/vY2ZeaaFxNnSKahKqC8PTt/hybrid-senior-infrastructure-engineer-in-wdm-at-zirous) | Zirous | WDM, Iowa (hybrid) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 1:07 PM | [1812 - Site Reliability Engineer (SRE)](https://jobs.workable.com/view/uAce5GH4HSF5ifY63w9FQm/1812---site-reliability-engineer-(sre)-in-san-diego-at-sigma-defense) | Sigma Defense | San Diego, California (onsite) | 63 | rules: needs: security clearance |
 
