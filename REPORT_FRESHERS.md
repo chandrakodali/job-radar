@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**109 jobs**, newest first. Updated Thu Dec 31, 10:25 PM CST from 17,114 company job boards.
+**109 jobs**, newest first. Updated Thu Dec 31, 11:01 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-127 repeat listings (same company and title in another place or on another source) are merged into one row.
+128 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 698 matching jobs that job sites and feeds listed this week, 216 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-32) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4)
 
@@ -55,7 +57,7 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 10:03 AM | [Junior Developer](https://job-boards.greenhouse.io/mthreerecruitingportal/jobs/4739248006) | mthree | Chicago, Illinois, United States | 70 | entry-level title; no future H-1B sponsorship; repost |
 | 10:01 AM | [Test Center Administrator (Lake Forest, CA)](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/27180) | Pearson | Lake Forest, CA, United States +3 more (onsite) | 80 | 1+ yrs exp |
 | 9:43 AM | [Software Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355446) | Oracle | Austin, TX, United States | 75 | 1+ yrs exp |
-| 9:09 AM | [Fire Alarm - Low Voltage Systems Technician Trainee](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5521286008) | VSC Fire & Security | Baltimore, Maryland, United States | 75 | entry-level title |
+| 9:09 AM | [Fire Alarm - Low Voltage Systems Technician Trainee](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5521286008) | VSC Fire & Security | Baltimore, Maryland, United States +1 m… | 75 | entry-level title |
 | 9:02 AM | [Security Specialist - Campus Middle School](https://enmv.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1015178) | Enmv Fa Us2 Oraclecloud Com | CO, United States | 75 | entry-level title |
 | 6:14 AM | [Logistics Support Associate - Overnight, Part Time - 59th Street](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833700) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title; repost |
 | 6:13 AM | [Merchandising Support Rotator Associate - Polo, Full Time - 59th Stre…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833646) | Ebwh Fa Us2 Oraclecloud Com | New York, NY, United States | 75 | entry-level title |
@@ -152,12 +154,14 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 5:00 AM (seen) | [Data Entry Administrator](https://team-up.zohorecruit.com/jobs/Careers/616278000024686111/Data-Entry-Administrator) | Team Up |  (remote) | 52 | entry-level title; location unclear |
 | 3:29 AM | [Administrative Support Team Associate, Crossgates - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833162) | Macy's | Albany, NY, United States | 85 | entry-level title; 1+ yrs exp |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (537)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (539)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
+| 5:10 PM | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233103824_1&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 75 | rules: entry level (from the text); needs: Top Secret clearance |
 | date only | [Security Specialist (P4) – Physical Security Technology](https://micron.eightfold.ai/careers/job/44400492) | Micron | GJ,IN (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 9:07 PM | [Desktop Support / Vulnerability Remediation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201727722523_151&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | NC | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:31 PM | [ServiceNow Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=39644c48-90d0-4034-8ac5-98fb204745ea&ccId=19000101_000001&jobId=9201331231799_1&lang=en_US) | 39644C48 90D0 4034 8Ac5 98Fb2… | San Diego, CA, US | 45 | rules: 5+ yrs exp; needs: active Top Secret |
@@ -556,7 +560,5 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 6:05 PM | [ERP ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=baef69f2-e9b3-433d-8173-41ed3a0b89ef&ccId=19000101_000001&jobId=9201637695148_24&lang=en_US) | Baef69F2 E9B3 433D 8173 41Ed3… | W PALM BEACH, FL | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:56 PM | [Salesforce Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201727722788_127&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | Denver, CO | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 5:51 PM | [Business Analyst](https://boards.greenhouse.io/hippo70/jobs/8996342002?gh_jid=8996342002) | Hippo70 | Austin, Texas, United States; Dallas, T… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 5:20 PM | [Data Center  Operations Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&ccId=19000101_000001&jobId=9203203822046_993&lang=en_US) | D5856577 2C4F 400C Bcf3 4F80A… | Union City, GA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:59 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557073452) | Microsoft | Redmond, WA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
