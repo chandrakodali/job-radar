@@ -10,85 +10,88 @@ Trying to Get Hired While AI Writes the Code?
 Google tests AI debugging skills in interviews
 Lauren Lee👩🏼‍💻
 for CodeNewbie Podcast
-Dec 28
+Dec 28 '26
 # codenewbie
 # career
 # ai
 # beginners
 53 reactions
-69 comments
+75 comments
 4 min read
-Embracing the Delulu in 2027
-Gen-X and AI craftsmanship discussed
-Jen Looper
-for Her AI Studio
-Dec 30
-# motivation
-# newyearchallenge
-# devchallenge
-16 reactions
-12 comments
-5 min read
 Coffee, Code, and a Few Thoughts Before 2027 ☕
 Wei's debut post on building DocOps
 Wei Chen
 for The Third Cup
-Dec 31
+Dec 31 '26
 # discuss
 # community
 # softwareengineering
 30 reactions
-13 comments
+15 comments
 2 min read
-Reflecting on 2026: The Adventures of Blink
-Ben Link
-# yearinreview
-# development
-1 reaction
-Add Comment
 Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead
+Blames willpower for a calendar problem
 𝗝𝗼𝗵𝗻
 for Necoz
 # productivity
 # learning
-13 reactions
+24 reactions
+4 comments
 3 min read
-I never believed in portfolios. Then I saw a clay frog.
-Supriya
-# showdev
-# webdev
+Reflecting on 2026: The Adventures of Blink
+Ben Link
+# yearinreview
+# development
 2 reactions
-2 comments
-8 min read
-I scraped 23,906 late-2026 posts to see what people actually recommend learning in 2027
-MUHAMMED DERRİC
-# programming
-# datascience
-7 comments
-My 2026 Stats: 0.83% False-Positive Rate, 18 Failed Solvers, and 0 Paid Users (My 2027 Goals)
+Add Comment
+5 min read
+I explained a zero for 55 days. Three rules for 2027.
 DEV New Year Challenge Writing Submission 🎉
-Raja Rajak
-5 reactions
-My 2027 goal: AI agents that have to prove their work
-Camilo Girardelli
-2027: Less Chasing Numbers, More Building Things That Matter
-Sneha Kumari
-5 ways to practice saying tech words out loud (before the standup does it for you)
-James Anderson
-15 reactions
-3 comments
-Como ter um portfólio antes de ter clientes pagantes
-Bruno Andrade
-# freelance
-# portfolio
-# braziliandevs
-2 problemas graves pra quem tá iniciando
-My 2027 Engineering Goals: Inspect First, Ship Zero Upload Demos, and Go Deeper Upstream
-Aryan
+Scott
+Jan 1
+# newyearchallenge
+# devchallenge
+# testing
+2026: The Year I Took Charge of My Own Path
+Frances Coronel
+# essays
 # opensource
-We organised 16,000 free courses into 131 paths — here's the filtering problem nobody talks about
-البوصلة ELPOSLA
-for Elposla
+1 comment
+14 min read
+2027 US Minimum Wage Dataset: 16 States Raised Jan 1, Plus Local City Overrides
+Matthew Schaible
+# data
+# webdev
+# javascript
+My Goals for 2027: First Prize, Real Users, No Shortcuts on Honesty
+iyao
+Avadhesh Singh: building from Jodhpur, and why I think small cities are a good place to start
+Avadhesh Singh
+# startup
+# india
+# buildinpublic
+Avadhesh Singh: being a B.Tech student and a startup founder at the same time
+# studentlife
+Remote DevOps Salaries in 2027: What 177 Real US Job Postings Pay
+CloudJobRoles
+# devops
+# sre
+# aws
+How to Count Key Depressions per Hour for SSC Typing and Data Entry Practice
+Examresource
+# typing
+# python
+I Sold Nothing in December. Here's What I'm Building in 2027.
+Jinrov Workshop
+5 SQL Performance Interview Questions, Answered in 30 Seconds Each
+Interview Sprint Kit
+# oracle
+# sql
+# interview
+The break didn't fix it: quiet burnout in the first week back
+Kanishka Bedia
+# mentalhealth
+# burnout
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know

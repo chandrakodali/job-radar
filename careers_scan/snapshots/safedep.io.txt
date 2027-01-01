@@ -128,6 +128,9 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
+2027-01-01
+ProjectDiscovery Supply Chain Attack: Signed Stealer in Nuclei Templates v10.5.6 and Attacker Code in nuclei-action@v3
+An attacker used a pull request to steal the classic PAT of ProjectDiscovery's pdteamx account from the nuclei-templates CI. With the token, the attacker published Nuclei Templates v10.5.6 with a signed credential stealer, changed the v3 branch of nuclei-action and pushed to httpx. The attacker's templates also appear to have run on a ProjectDiscovery Cloud worker. One of the attacker's templates printed the template signing key into the log of a signing run. The attack was still active at the time of writing.
 2026-12-31
 Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown
 One operator published 15 fake cryptocurrency wallet MCP servers on PyPI in four waves between 30 and 31 December 2026. After each takedown, the next wave was harder to detect. The operator read what the malware scanners sent back and added rules that skip those scanners. The operator's own test machine also sent its data to the same ntfy topics. That machine ran the tests inside an AI agent workspace.
@@ -140,9 +143,6 @@ In an authorized test of oh-my-pi's AI review bot, code in unmerged pull request
 2026-12-26
 Open Mercato CI Attack Exposes 29 Secrets in Two Minutes
 On 26 December 2026, a maintainer's GitHub account pushed code that printed Open Mercato CI secrets into GitHub Actions logs. SafeDep confirmed that 29 different secrets were readable. The account appears to be compromised.
-2026-12-24
-Eclipse Temurin JDK Metadata Signing Key and Infrastructure Secrets Leaked
-On 24 December 2026, two Adoptium bot accounts printed CI secrets into public GitHub Actions logs. One was the key that signs Temurin release listings. A Temurin download link was later changed and signed, then restored. Both accounts appear to be compromised.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

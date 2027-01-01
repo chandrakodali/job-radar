@@ -55,13 +55,13 @@ We care deeply for our employees and provide paid time off to encourage their vo
 And much more such as Summer Fridays, a Calm subscription, and others!
 Our knowledge, shared
 Visit the blog Visit resource center
+December 31, 2026
+Why demand for code is infinite: How AI creates more developer jobs
+Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.
+Read article
 December 30, 2026
 Building shared coding guidelines for AI (and people too)
 Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.
-Read article
 December 28, 2026
 Is that allowed? Authentication and authorization in Model Context Protocol
 Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.
-December 25, 2026
-AI is becoming a second brain at the expense of your first one
-The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether.

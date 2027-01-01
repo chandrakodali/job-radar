@@ -67,6 +67,9 @@ Organic Cabbage - Green quantity
 Organic Cauliflower (Gobhi)
 Price range: ₹50.00 through ₹90.00
 Organic Cauliflower (Gobhi) quantity
+Organic Green Capsicum / Shimla Mirch
+₹ 55.00
+Organic Green Capsicum / Shimla Mirch quantity
 Organic Mustard Leaves – Sarson Saag (with little holes & spots)
 Price range: ₹35.00 through ₹60.00
 Organic Mustard Leaves - Sarson Saag (with little holes & spots) quantity
@@ -85,7 +88,6 @@ Organic Big Round Brinjal quantity
 Organic Bok Choy (with little holes & spots)
 Organic Bok Choy (with little holes & spots) quantity
 Organic Brinjal – Small
-₹ 55.00
 Organic Brinjal - Small quantity
 Organic Broccoli
 Price range: ₹110.00 through ₹200.00
@@ -100,6 +102,9 @@ Organic Celery quantity
 Chinese Cabbage (1-1.5kg)
 1 pc (1-1.5kg)
 Chinese Cabbage (1-1.5kg) quantity
+Organic Green Peas – Matar
+Price range: ₹135.00 through ₹250.00
+Organic Green Peas - Matar quantity
 Organic Green Lettuce
 Price range: ₹60.00 through ₹110.00
 Organic Green Lettuce quantity
@@ -207,7 +212,6 @@ Unpolished Desi Moong Whole Green
 Price range: ₹110.00 through ₹210.00
 Unpolished Desi Moong Whole Green quantity
 Unpolished Desi Arhar Dal
-Price range: ₹135.00 through ₹250.00
 Unpolished Desi Arhar Dal quantity
 Unpolished Masoor Dal Dhuli – Red Split
 Price range: ₹105.00 through ₹190.00

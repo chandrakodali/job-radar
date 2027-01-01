@@ -3,6 +3,7 @@ Use Case
 Effortlessly run background jobs
 Hatchet enables you to run background jobs at scale. Hatchet’s engine implements a performant, push-based scheduler which can handle thousands of runs per second across hundreds of workers.
 Get started Read the docs
+Looking for something different? Let us know .
 Feature
 Simple and composable
 Background tasks are simple functions. Write idiomatic TypeScript, Python, or Go (no DSLs, no YAML). Trigger tasks from anywhere in your application, and compose them into more complex workflows as your system grows.

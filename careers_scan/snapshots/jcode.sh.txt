@@ -242,7 +242,7 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-27 · 4d ago
+2026-12-27 · 5d ago
 Changes since v1.12.0
 Automatically listed from commit messages.
 test verify the candidate revision before canary turns
@@ -349,7 +349,7 @@ highlight If your computer goes offline, follow an eligible hosted OpenAI or Cla
 highlight Start a session from your phone in the project or home folder on your connected computer, or fork a saved conversation there
 highlight Give one trusted Cloud chat full shell and file access as your user with jcode server share --session <chat-id> until you press Ctrl+C
 v1.11.7
-2026-12-19 · 12d ago
+2026-12-19 · 13d ago
 highlight Separate incomplete legacy sessions from priced telemetry and require transport evidence
 highlight Preserve missing lifecycle counters as NULL in D1 without changing response rollups
 highlight Preserve private root-worker prices and invalidate hosted serving evidence on every call and retry
