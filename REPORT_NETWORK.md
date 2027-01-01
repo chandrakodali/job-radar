@@ -1,10 +1,12 @@
 # Network Engineer jobs in the US: posted in the last 7 days
 
-**17 jobs**, newest first. Updated Thu Dec 31, 10:27 PM CST from 17,114 company job boards.
+**17 jobs**, newest first. Updated Thu Dec 31, 11:03 PM CST from 17,069 company job boards.
 
 US jobs only. Network engineer jobs (network engineer/administrator/analyst, NOC, wireless, firewall, SD-WAN; systems or infrastructure titles only when the job is mostly networking). OT/industrial network jobs are in the OT radar. Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. "date only" means the board gives the day but not the time.
 
 3 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 368 matching jobs that job sites and feeds listed this week, 117 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (4)](#tuesday-dec-29-4) · [Mon 28 (4)](#monday-dec-28-4) · [Sun 27 (1)](#sunday-dec-27-1)
 
@@ -45,12 +47,13 @@ Jump to: [Wed 30 (8)](#wednesday-dec-30-8) · [Tue 29 (4)](#tuesday-dec-29-4) ·
 |---|---|---|---|---:|---|
 | 11:00 PM | [Senior Systems & Network Administration Specialist](https://jobs.dayforcehcm.com/en-US/ontrac/specialty/jobs/81238) | Ontrac | Nashville, TN, US; Washington, DC, US; … | 40 | senior title, years not stated; network work in the text |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (31)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (32)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 45 | rules: 3+ yrs exp; network work in the text; needs: Top Secret cleara… |
 | 7:33 PM | [MDE (Network & Systems)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=13506473-8528-417a-b040-407867621d8b&ccId=19000101_000001&jobId=9206115680151_1&lang=en_US) | 13506473 8528 417A B040 40786… | Vandenberg, CA | 45 | rules: 3+ yrs exp; network work in the text; needs: security clearance |
 | 6:33 PM | [IT Systems Administrator](https://jobs.smartrecruiters.com/Eurofins/744000169556209-it-systems-administrator) | Eurofins | St. Louis, MO, United States (remote) | 22 | rules: 5+ yrs exp; no future H-1B sponsorship; network work in the te… |
 | 10:04 AM | [Senior Network Engineer](https://jobs.lever.co/jobgether/8e3c468e-8a7c-4e57-a682-aa0947dc3afd) | Jobgether | US (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
