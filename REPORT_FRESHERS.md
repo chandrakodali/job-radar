@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**105 jobs**, newest first. Updated Fri Jan 1, 12:23 PM CST from 17,114 company job boards.
+**105 jobs**, newest first. Updated Fri Jan 1, 1:01 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 125 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 758 matching jobs that job sites and feeds listed this week, 237 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3)
 
@@ -148,7 +150,7 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:25 AM | [Administrative Support Team Associate, Summerlin - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833196) | Macy's | Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (546)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (547)
 
 <details><summary>Show</summary>
 
@@ -160,6 +162,7 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 4:28 PM | [AI Developer Integration VBP](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034547964_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 45 | rules: 6+ yrs exp; needs: Must be a US citizen |
 | 4:27 PM | [AI Policy Analyst VBP](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034565768_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 45 | rules: 6+ yrs exp; needs: Must be a US citizen |
 | 4:21 PM | [Systems Analyst VBP](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034640820_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 45 | rules: 6+ yrs exp; needs: Must be a US citizen |
+| 1:02 PM | [AI-Native Founding Engineer](https://jobs.gem.com/aoniclife/am9icG9zdDrZemskcaf3SdKh34qb1_Vf) | Aoniclife | San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 12:02 PM | [AI Field Engineer, AI Natives](https://jobs.ashbyhq.com/true-talent-solutions-partners/2ac58927-2ffb-4ce9-84b3-13bb8316d614) | True Talent Solutions Partners | United States (Remote); San Mateo; New … (remote) | 37 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
 | 11:48 AM | [Software Engineer, RL Environments](https://jobs.ashbyhq.com/true-talent-solutions-partners/faeb3668-407e-47e7-aff5-2ef88e23a84c) | True Talent Solutions Partners | San Francisco (onsite) | 65 | rules: 4+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:45 AM | [Founding Backend Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/5326daed-3405-47e2-94a2-4adbd48a2e99) | True Talent Solutions Partners | San Francisco (onsite) | 45 | rules: 10+ yrs exp; staffing/consulting firm: verify it's real; asks … |
@@ -553,6 +556,5 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 6:17 AM | [System Vulnerability Analyst 1](https://jobs.gem.com/the-swift-group/am9icG9zdDpI7V9zQMrRTh2YJPGhcqQY) | The Swift Group | Annapolis Junction, MD (onsite) | 60 | rules: entry-level title; 13+ yrs exp; needs: security clearance |
 | 4:42 AM | [Analyst - AI QA](https://hardrockdigital.recruitee.com/o/analyst-ai-qa) | Hard Rock Digital | Hollywood, Florida, United States; Las … (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 3:00 AM | [Quality Assurance Coordinator - Manning - Quality](https://jobs.dayforcehcm.com/en-US/elrio/CANDIDATEPORTAL/jobs/30737) | Elrio | Tucson, AZ, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 2:41 AM | [Spatial ETL and Database Developer](https://jobs.lever.co/jobgether/869e690e-7d87-401a-9926-110236f64f14) | Jobgether | Tennessee (remote) | 42 | rules: 9+ yrs exp; needs: Security clearance |
 
 </details>
