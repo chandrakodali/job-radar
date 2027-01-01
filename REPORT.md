@@ -1,12 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Thu Dec 31, 11:59 PM CST from 17,114 company job boards and other sources.
+**58 jobs**, newest first. Updated Fri Jan 1, 12:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
-7 repeat listings (same company and title in another place or on another source) are merged into one row.
+8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3)
+Coverage check: of 2,219 matching jobs that job sites and feeds listed this week, 922 (41%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3)
+
+## Friday, Jan 1 (1)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 12:00 AM | [Infrastructure Engineer](https://job-boards.greenhouse.io/tenstreet/jobs/8521458) | Tenstreet | Tulsa, Oklahoma +1 more | 60 | 3+ yrs exp |
 
 ## Thursday, Dec 31 (6)
 
