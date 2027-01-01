@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**109 jobs**, newest first. Updated Thu Dec 31, 5:55 PM CST from 17,114 company job boards.
+**109 jobs**, newest first. Updated Thu Dec 31, 5:55 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-126 repeat listings (same company and title in another place or on another source) are merged into one row.
+127 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 763 matching jobs that job sites and feeds listed this week, 236 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-32) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4)
 
@@ -13,6 +15,7 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 8:32 PM | [Data Entry Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=9203240636276_50&lang=en_US) | 553B3B64 Bbe3 4Ed0 B7C0 Bdb1B… | Kennesaw, GA | 70 | entry-level title; no future H-1B sponsorship |
+| 5:27 PM | [Administrative Support Team Associate, Biltmore Fashion Park - Part T…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834000) | Macy's | Phoenix, AZ, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 5:13 PM | [CNC Programmer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e04ed61-e902-48f2-8473-fcd6c45e1e70&ccId=19000101_000001&jobId=9200887603578_1&lang=en_US) | 7E04Ed61 E902 48F2 8473 Fcd6C… | Sun Prairie, WI | 75 | entry level (from the text) |
 | 3:39 PM | [Early Careers: Applied AI Engineer](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587) | Fortinet | Sunnyvale, CA, United States (hybrid) | 75 | entry-level title; no future H-1B sponsorship |
 | 2:25 PM | [Payment Technologies Programmer Analyst](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765193) | CU*Answers | Grand Rapids, MI, United States | 75 | 1+ yrs exp |
@@ -24,7 +27,6 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 10:25 AM | [IT Operations Center Specialist](https://jobs.smartrecruiters.com/BoydGaming/3743990017676696-it-operations-center-specialist) | Boyd Gaming | Las Vegas, , United States | 75 | 1+ yrs exp |
 | 10:02 AM | [Systems Engineer, Flight Controls](https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4572670009) | Betatechnologiesinc | South Burlington, Vermont, United States | 80 | 1+ yrs exp; E-Verify |
 | 6:55 AM | [Data Entry Associate](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24617) | Egua Fa Us2 Oraclecloud Com | El Paso, TX, United States (onsite) | 80 | entry-level title; repost |
-| 3:24 AM | [Administrative Support Team Associate, Biltmore Fashion Park - Part T…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833948) | Macy's | Phoenix, AZ, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:24 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833936) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9572) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
