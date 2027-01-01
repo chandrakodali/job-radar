@@ -1,17 +1,20 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**55 jobs**, newest first. Updated Fri Jan 1, 2:59 PM CST from 17,114 company job boards and other sources.
+**56 jobs**, newest first. Updated Fri Jan 1, 3:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (1)](#friday-dec-25-1)
+Coverage check: of 2,329 matching jobs that job sites and feeds listed this week, 965 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Jan 1 (1)
+Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (1)](#friday-dec-25-1)
+
+## Friday, Jan 1 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:45 PM | [Senior Platform Operations Engineer](https://jobs.ashbyhq.com/EliseAI/0c2a4c4a-acb8-4fb1-9945-86e1fcd64657) | EliseAI | New York City (onsite) | 65 | 3+ yrs exp; senior title |
 | 12:00 AM | [Infrastructure Engineer](https://job-boards.greenhouse.io/tenstreet/jobs/8521458) | Tenstreet | Tulsa, Oklahoma +1 more | 60 | 3+ yrs exp |
 
 ## Thursday, Dec 31 (6)
