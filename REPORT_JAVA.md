@@ -1,17 +1,20 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**15 jobs**, newest first. Updated Fri Jan 1, 2:25 PM CST from 17,114 company job boards and other sources.
+**16 jobs**, newest first. Updated Fri Jan 1, 3:02 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1)
+Coverage check: of 2,040 matching jobs that job sites and feeds listed this week, 667 (32%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Jan 1 (2)
+Jump to: [Fri 1 (3)](#friday-jan-1-3) · [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1)
+
+## Friday, Jan 1 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 2:37 PM | [Founding Senior Software Engineer / Healthcare](https://jobs.ashbyhq.com/EliseAI/73e01340-fef0-490b-8aec-11aa07806b9d) | EliseAI | New York City (onsite) | 65 | 1+ yrs exp; senior title; requires Java |
 | 11:37 AM | [Senior Software Engineer](https://jobs.ashbyhq.com/EliseAI/623e129d-500d-4ec9-99ec-a4798d76621f) | EliseAI | New York City (onsite) | 65 | 1+ yrs exp; senior title; requires Java |
 | date only | [Senior Software Engineer, Alerts - ThousandEyes (Hybrid)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032826EXTERNALENGLOBAL) | Cisco | Austin, Texas, United States of America | 40 | 4+ yrs exp; senior title; requires Java |
 
