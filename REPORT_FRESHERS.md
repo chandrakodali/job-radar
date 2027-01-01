@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**109 jobs**, newest first. Updated Thu Dec 31, 7:25 PM CST from 17,114 company job boards.
+**109 jobs**, newest first. Updated Thu Dec 31, 8:02 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 127 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 686 matching jobs that job sites and feeds listed this week, 212 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-32) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4)
 
@@ -162,7 +164,10 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 9:07 PM | [Desktop Support / Vulnerability Remediation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201727722523_151&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | NC | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 8:31 PM | [ServiceNow Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=39644c48-90d0-4034-8ac5-98fb204745ea&ccId=19000101_000001&jobId=9201331231799_1&lang=en_US) | 39644C48 90D0 4034 8Ac5 98Fb2… | San Diego, CA, US | 45 | rules: 5+ yrs exp; needs: active Top Secret |
 | 7:57 PM | [Jr Programmer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756156) | CU*Answers | Grand Rapids, MI, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 7:43 PM | [Store Operations Support Specialist (St. Louis, MO)](https://jobs.smartrecruiters.com/Dominos/744000169588201-store-operations-support-specialist-st-louis-mo-) | Domino's | St. Louis, MO, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:21 PM | [IT Technician I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766364) | Little Creek Casino Resort | Shelton, WA, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 6:53 PM | [Weekend CNC/Automation Technician](https://eaton.eightfold.ai/careers/job/687241200822) | Eaton | El Paso, TX, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 6:48 PM | [Weekend Test Engineering Technician](https://eaton.eightfold.ai/careers/job/687241185304) | Eaton | El Paso, TX, US (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:33 PM | [IT Systems Administrator](https://jobs.smartrecruiters.com/Eurofins/744000169556209-it-systems-administrator) | Eurofins | St. Louis, MO, United States (remote) | 37 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: must be a U.S. … |
 | 6:32 PM | [Forward Deployed Data Collection Specialist](https://jobs.ashbyhq.com/rhoda-ai/461bf234-41d3-4d0c-b264-3651a1081fac) | Rhoda AI | Sunnyvale, CA (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 6:32 PM | [System Administrator 2-IT - Storage Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348052) | Oracle | Lee's Summit, MO, United States | 70 | rules: 2+ yrs exp; asks for 2+ years of experience |
@@ -555,8 +560,5 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 5:51 PM | [Business Analyst](https://boards.greenhouse.io/hippo70/jobs/8996342002?gh_jid=8996342002) | Hippo70 | Austin, Texas, United States; Dallas, T… | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 5:20 PM | [Data Center  Operations Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&ccId=19000101_000001&jobId=9203203822046_993&lang=en_US) | D5856577 2C4F 400C Bcf3 4F80A… | Union City, GA | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 4:59 PM | [Software Engineer](https://microsoft.eightfold.ai/careers/job/1970393557073452) | Microsoft | Redmond, WA, US (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 4:47 PM | [Business Systems Specialist I](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757541) | Trust Consulting Services Inc | Fort Belvoir, VA, United States | 50 | rules: entry-level title; 5+ yrs exp; staffing/consulting firm: verif… |
-| 4:30 PM | [AI Engineer, Data/Pipeline](https://avathon.com/company/careers-job-listing/?gh_jid=4767296005) | Avathon | Henderson, Nevada, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 4:11 PM | [IT Business Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82c90207-af7d-495b-b437-aa9a4c72f4e8&ccId=19000101_000001&jobId=9201329207391_1&lang=en_US) | 82C90207 Af7D 495B B437 Aa9A4… | Eden Prairie, MN | 45 | rules: 7+ yrs exp; asks for 7+ years of experience |
 
 </details>
