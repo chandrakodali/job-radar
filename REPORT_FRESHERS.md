@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**105 jobs**, newest first. Updated Fri Jan 1, 1:24 PM CST from 17,114 company job boards.
+**105 jobs**, newest first. Updated Fri Jan 1, 2:01 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 125 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 758 matching jobs that job sites and feeds listed this week, 237 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3)
 
@@ -148,12 +150,13 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:25 AM | [Administrative Support Team Associate, Summerlin - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833196) | Macy's | Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (547)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (549)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 7:12 PM | [Systems Administrator / Information Assurance Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767072) | RSC2 INC | Fort Detrick, MD, United States | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | 5:10 PM | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233103824_1&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 75 | rules: entry level (from the text); needs: Top Secret clearance |
 | 4:31 PM | [DATA ANALYST/SCIENTIST](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034506702_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 60 | rules: 4+ yrs exp; needs: Must be a US citizen |
@@ -170,6 +173,7 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 11:05 AM | [QA Engineer](https://jobs.ashbyhq.com/Clera/a50d6e13-bc34-46c7-8255-0c99a106567b) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | date only | [Security Specialist (P4) – Physical Security Technology](https://micron.eightfold.ai/careers/job/44400492) | Micron | GJ,IN (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Founding Security Engineer (8+ years)](https://apply.workable.com/continuum-resource-network/j/443CD59785/) | Continuum Resource Network | San Francisco, California, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| date only | [Software Development Engineer, Textract Engineering](https://www.amazon.jobs/en/jobs/10635424/software-development-engineer-textract-engineering) | Amazon Development Center U.S… | Bellevue, Washington, USA | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 10:26 AM | [Electronic Systems Product Engineer - Calibration Tuning](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238) | Cummins | Columbus, IN, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 9:44 AM | [Process Integration Engineer](https://jobs.gem.com/atomica/am9icG9zdDrH6hGgipBCe-RVUl1bpQ7e) | Atomica | Goleta, CA (onsite) | 65 | rules: 3+ yrs exp; needs: ITAR |
 | 9:12 AM | [Technical Support Engineer - US West - Infra](https://coreweave.com/careers/job?4739530006&board=coreweave&gh_jid=4739530006) | CoreWeave | San Francisco, CA | 55 | rules: 5+ yrs exp; priority company; asks for 5+ years of experience |
@@ -552,7 +556,5 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 7:58 AM | [System Engineer Electronics - Power Distribution (a)](https://swissdrones.jobs.personio.com/job/2955534) | Swissdrones Jobs Personio Com | Buchs | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
 | 7:31 AM | [Software Engineer, GTM AI Systems](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101) | Eonio | NYC or remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 6:17 AM | [System Vulnerability Analyst 1](https://jobs.gem.com/the-swift-group/am9icG9zdDpI7V9zQMrRTh2YJPGhcqQY) | The Swift Group | Annapolis Junction, MD (onsite) | 60 | rules: entry-level title; 13+ yrs exp; needs: security clearance |
-| 4:42 AM | [Analyst - AI QA](https://hardrockdigital.recruitee.com/o/analyst-ai-qa) | Hard Rock Digital | Hollywood, Florida, United States; Las … (remote) | 72 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 3:00 AM | [Quality Assurance Coordinator - Manning - Quality](https://jobs.dayforcehcm.com/en-US/elrio/CANDIDATEPORTAL/jobs/30737) | Elrio | Tucson, AZ, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 
 </details>
