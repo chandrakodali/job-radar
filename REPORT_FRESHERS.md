@@ -1,12 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**109 jobs**, newest first. Updated Fri Jan 1, 3:24 AM CST from 17,114 company job boards.
+**109 jobs**, newest first. Updated Fri Jan 1, 4:02 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-128 repeat listings (same company and title in another place or on another source) are merged into one row.
+129 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-32) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (4)](#friday-dec-25-4)
+Coverage check: of 722 matching jobs that job sites and feeds listed this week, 224 (31%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (3)](#friday-dec-25-3)
+
+## Friday, Jan 1 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 3:25 AM | [Merchandising Support Associate, Full Time - Palm Beach Gardens (TEMP)](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834036) | Ebwh Fa Us2 Oraclecloud Com | Palm Beach Gardens, FL, United States +… | 75 | entry-level title |
+| 3:25 AM | [Administrative Support Team Associate, Meridian - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_834057) | Macy's | Okemos, MI, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Thursday, Dec 31 (15)
 
@@ -28,7 +37,7 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 3:24 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833936) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9572) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 30 (32)
+## Wednesday, Dec 30 (31)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -39,7 +48,6 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 7:55 PM | [EDI Specialist](https://job-boards.greenhouse.io/dentalxchange/jobs/5519954008) | Dentalxchange | Remote USA (remote) | 72 | 1+ yrs exp |
 | 6:54 PM | [Ophthalmic Tester / Pre-Test Technician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9004176002) | Ecpcareers | Tyler, TX | 75 | 1+ yrs exp |
 | 5:26 PM | [Receiving Support Associate, Part Time - Boca Raton](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833858) | Ebwh Fa Us2 Oraclecloud Com | Boca Raton, FL, United States +2 more | 75 | entry-level title; repost |
-| 5:26 PM | [Merchandising Support Associate, Full Time - Bloomie's Mosaic](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833838) | Ebwh Fa Us2 Oraclecloud Com | Fairfax, VA, United States +1 more | 75 | entry-level title |
 | 5:26 PM | [Merchandising Support Associate, Part Time - Lenox Square](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833827) | Ebwh Fa Us2 Oraclecloud Com | Atlanta, GA, United States +2 more | 75 | entry-level title |
 | 3:49 PM | [Automation Technician I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=abf58c45-a620-4bbe-ba8e-f3afd9ee8077&ccId=19000101_000001&jobId=9205413017390_84&lang=en_US) | Abf58C45 A620 4Bbe Ba8E F3Afd… | Winsted, MN | 70 | entry-level title; no future H-1B sponsorship |
 | 3:23 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9) | Bland AI | San Francisco | 75 | 1+ yrs exp |
@@ -143,14 +151,13 @@ Jump to: [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (32)](#wednesday-dec-30-3
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:25 AM | [Administrative Support Team Associate, Summerlin - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833196) | Macy's | Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
-## Friday, Dec 25 (4)
+## Friday, Dec 25 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10635294/data-center-technician-night-role) | Amazon Data Services, Inc. | Sparks, Nevada, USA | 75 | 1+ yrs exp; repost |
 | 5:32 AM | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624161-data-support-specialist) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text); repost |
 | 5:00 AM (seen) | [Data Entry Administrator](https://team-up.zohorecruit.com/jobs/Careers/616278000024686111/Data-Entry-Administrator) | Team Up |  (remote) | 52 | entry-level title; location unclear |
-| 3:29 AM | [Administrative Support Team Associate, Crossgates - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833162) | Macy's | Albany, NY, United States | 85 | entry-level title; 1+ yrs exp |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (540)
 
