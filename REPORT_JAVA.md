@@ -1,12 +1,14 @@
 # Java developer jobs in the US: posted in the last 7 days
 
-**15 jobs**, newest first. Updated Thu Dec 31, 10:52 PM CST from 17,114 company job boards and other sources.
+**14 jobs**, newest first. Updated Thu Dec 31, 11:29 PM CST from 17,069 company job boards and other sources.
 
 US jobs only: Java in the title, or backend/software/full-stack roles whose requirements need Java (marked "requires Java"). Jobs asking for 5+ years, or needing a clearance or US citizenship, are left out (listed at the end). Senior titles that state no years are kept and marked. JavaScript-only roles are not included. "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1) · [Thu 24 (1)](#thursday-dec-24-1)
+Coverage check: of 1,888 matching jobs that job sites and feeds listed this week, 605 (32%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (4)](#thursday-dec-31-4) · [Wed 30 (3)](#wednesday-dec-30-3) · [Tue 29 (5)](#tuesday-dec-29-5) · [Fri 25 (1)](#friday-dec-25-1)
 
 ## Friday, Jan 1 (1)
 
@@ -46,12 +48,6 @@ Jump to: [Fri 1 (1)](#friday-jan-1-1) · [Thu 31 (4)](#thursday-dec-31-4) · [We
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 6:00 PM | [Full Stack Software Engineer](https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530) | SkyCell AG | Remote, US (remote) | 35 | no future H-1B sponsorship; requires Java |
-
-## Thursday, Dec 24 (1)
-
-| Posted | Role | Company | Location | Score | Notes |
-|---|---|---|---|---:|---|
-| 11:00 PM | [Full-Stack React Software Engineer III](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817157) | JP Morgan Chase | Jersey City, NJ, United States | 38 | 3+ yrs exp; senior title; requires Java |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (20)
 
