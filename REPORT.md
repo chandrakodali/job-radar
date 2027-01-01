@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Thu Dec 31, 6:29 PM CST from 17,114 company job boards and other sources.
+**57 jobs**, newest first. Updated Thu Dec 31, 6:37 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 7 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,172 matching jobs that job sites and feeds listed this week, 897 (41%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (15)](#monday-dec-28-15) · [Sun 27 (1)](#sunday-dec-27-1) · [Fri 25 (3)](#friday-dec-25-3)
 
@@ -95,12 +97,14 @@ Jump to: [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13)
 | date only | [Senior DevOps/OpenShift Engineer– Remote position for a U.S Citizen w…](https://jobs.jobvite.com/calnet/job/oLhgBfwD) | CALNET Inc. | North Capital Region, Virginia, United … | 55 | senior title, years not stated |
 | 10:25 AM | [Infrastructure Engineer, Hardware](https://job-boards.greenhouse.io/riverai/jobs/4568832009) | Riverai | Palo Alto, CA; Austin, TX | 65 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (118)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (120)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 6:33 PM | [IT Systems Administrator](https://jobs.smartrecruiters.com/Eurofins/744000169556209-it-systems-administrator) | Eurofins | St. Louis, MO, United States (remote) | 22 | rules: 5+ yrs exp; no future H-1B sponsorship; needs: must be a U.S. … |
+| 6:32 PM | [System Administrator 2-IT - Storage Engineer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/348052) | Eeho Fa Us2 Oraclecloud Com | Lee's Summit, MO, United States | 50 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
 | 2:51 PM | [Infrastructure Software Engineer, Fleet Automation](https://jobs.dropbox.com/listing/8522670?gh_jid=8522670) | Dropbox | Remote - US: Select locations (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 1:24 PM | [DevOps Engineer](https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb) | Hudu | United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 12:06 PM | [IT System Administrator](https://jobs.ashbyhq.com/sift/5146a96c-297c-4331-9031-2161b7efd8c8) | Sift | Remote - USA (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
