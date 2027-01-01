@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**107 jobs**, newest first. Updated Fri Jan 1, 10:25 AM CST from 17,114 company job boards.
+**107 jobs**, newest first. Updated Fri Jan 1, 10:56 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 127 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 746 matching jobs that job sites and feeds listed this week, 232 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (1)](#friday-dec-25-1)
 
@@ -155,7 +157,7 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 |---|---|---|---|---:|---|
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10635294/data-center-technician-night-role) | Amazon Data Services, Inc. | Sparks, Nevada, USA | 75 | 1+ yrs exp; repost |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (541)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (545)
 
 <details><summary>Show</summary>
 
@@ -163,8 +165,12 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 |---|---|---|---|---:|---|
 | 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | 5:10 PM | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233103824_1&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 75 | rules: entry level (from the text); needs: Top Secret clearance |
+| 4:28 PM | [AI Developer Integration VBP](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034547964_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 45 | rules: 6+ yrs exp; needs: Must be a US citizen |
+| 4:27 PM | [AI Policy Analyst VBP](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034565768_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 45 | rules: 6+ yrs exp; needs: Must be a US citizen |
+| 4:21 PM | [Systems Analyst VBP](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034640820_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 45 | rules: 6+ yrs exp; needs: Must be a US citizen |
 | date only | [Security Specialist (P4) – Physical Security Technology](https://micron.eightfold.ai/careers/job/44400492) | Micron | GJ,IN (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | date only | [Founding Security Engineer (8+ years)](https://apply.workable.com/continuum-resource-network/j/443CD59785/) | Continuum Resource Network | San Francisco, California, United States | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
+| 10:26 AM | [Electronic Systems Product Engineer - Calibration Tuning](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238) | Cummins | Columbus, IN, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 9:44 AM | [Process Integration Engineer](https://jobs.gem.com/atomica/am9icG9zdDrH6hGgipBCe-RVUl1bpQ7e) | Atomica | Goleta, CA (onsite) | 65 | rules: 3+ yrs exp; needs: ITAR |
 | 9:12 AM | [Technical Support Engineer - US West - Infra](https://coreweave.com/careers/job?4739530006&board=coreweave&gh_jid=4739530006) | CoreWeave | San Francisco, CA | 55 | rules: 5+ yrs exp; priority company; asks for 5+ years of experience |
 | 5:34 AM | [IT Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683126-it-support-specialist) | Cityofnewyork | New York City, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
@@ -557,9 +563,5 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 11:00 PM | [Functional Support Analyst-D2C/eComm](https://jobs.dayforcehcm.com/en-US/carhartt/candidateportal/jobs/7048) | Carhartt | Dearborn, MI, US | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 11:00 PM | [Software Engineer](https://jobs.dayforcehcm.com/en-US/verisma/candidateportal/jobs/13677) | Verisma |  (remote) | 67 | rules: 2+ yrs exp; location unclear; asks for 2+ years of experience |
 | 11:00 PM | [Computer Engineer](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33315) | Asrcfh | Oklahoma City, OK, US | 75 | rules: 0-2 yrs exp; needs: security clearance |
-| 11:00 PM | [Business Analyst](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33357) | Asrcfh | Quantico, VA, US | 60 | rules: 3+ yrs exp; needs: Secret Clearance |
-| 11:00 PM | [Cybersecurity – Penetration Tester](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/33341) | Asrcfh | Quantico, VA, US | 45 | rules: 5+ yrs exp; needs: Secret Clearance |
-| 11:00 PM | [Technical Service Engineer - ENTEC](https://jobs.dayforcehcm.com/en-US/ravagoamericas/CANDIDATEPORTAL/jobs/16870) | Ravagoamericas | MO, US; MN, US; KS, US; WI, US (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 9:07 PM | [IT Support Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a31998e9-af2b-4a06-856f-1af546ce5871&ccId=19000101_000001&jobId=9201441354601_1&lang=en_US) | A31998E9 Af2B 4A06 856F 1Af54… | Oklahoma City, OK | 53 | rules: 4+ yrs exp; asks for 4+ years of experience |
 
 </details>
