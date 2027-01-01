@@ -1,12 +1,14 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**108 jobs**, newest first. Updated Fri Jan 1, 5:24 AM CST from 17,114 company job boards.
+**107 jobs**, newest first. Updated Fri Jan 1, 6:01 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 129 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (2)](#friday-dec-25-2)
+Coverage check: of 722 matching jobs that job sites and feeds listed this week, 224 (31%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (23)](#monday-dec-28-23) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3) · [Fri 25 (1)](#friday-dec-25-1)
 
 ## Friday, Jan 1 (2)
 
@@ -149,12 +151,11 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 | 3:25 AM | [Administrative Support Team Associate, Summerlin - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833196) | Macy's | Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
-## Friday, Dec 25 (2)
+## Friday, Dec 25 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | date only | [Data Center Technician Night Role](https://www.amazon.jobs/en/jobs/10635294/data-center-technician-night-role) | Amazon Data Services, Inc. | Sparks, Nevada, USA | 75 | 1+ yrs exp; repost |
-| 5:32 AM | [Data Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017624161-data-support-specialist) | Cityofnewyork | New York City, NY, United States | 85 | 1+ yrs exp; entry level (from the text); repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (539)
 
@@ -165,6 +166,9 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | 5:10 PM | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233103824_1&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 75 | rules: entry level (from the text); needs: Top Secret clearance |
 | date only | [Security Specialist (P4) – Physical Security Technology](https://micron.eightfold.ai/careers/job/44400492) | Micron | GJ,IN (onsite) | 50 | rules: 8+ yrs exp; asks for 8+ years of experience |
+| 5:34 AM | [IT Support Specialist](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017683126-it-support-specialist) | Cityofnewyork | New York City, NY, United States | 60 | rules: 4+ yrs exp; asks for 4+ years of experience |
+| 5:33 AM | [Junior Engineer (Design)](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682971-junior-engineer-design-) | Cityofnewyork | New York City, NY, United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
+| 5:24 AM | [Quality Assurance Coordinators](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017682696-quality-assurance-coordinators) | Cityofnewyork | Queens, NY, United States | 45 | rules: 6+ yrs exp; asks for 6+ years of experience |
 | 12:00 AM | [Infrastructure Engineer](https://job-boards.greenhouse.io/tenstreet/jobs/8521471) | Tenstreet | Bentonville, Arkansas +1 more | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 11:00 PM | [Control System Technician (2 Vacancies)](https://fa-exkk-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1982) | Arlington County VA | Arlington, VA, United States (onsite) | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 9:07 PM | [Desktop Support / Vulnerability Remediation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=9201727722523_151&lang=en_US) | E9667F95 65A1 47E2 A3Ef 53654… | NC | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
@@ -559,8 +563,5 @@ Jump to: [Fri 1 (2)](#friday-jan-1-2) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 7:44 PM | [Software Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/12e62c10-1e56-4b95-8044-43d906356455) | True Talent Solutions Partners | Salt Lake City; San Mateo +1 more (onsite) | 75 | rules: 2+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 7:38 PM | [Remote Hands Data Center Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d5856577-2c4f-400c-bcf3-4f80afedad61&ccId=19000101_000001&jobId=9203185563429_341&lang=en_US) | D5856577 2C4F 400C Bcf3 4F80A… | Hillsboro, OR; Portland, OR | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 7:06 PM | [Production Control Clerk / Data Analyst](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=681d5b8e-72d4-432f-a659-5a8e4b91db49&ccId=19000101_000001&jobId=9201488164959_170&lang=en_US) | 681D5B8E 72D4 432F A659 5A8E4… | Jacksonville, NC | 75 | rules: 2+ yrs exp; needs: security clearance |
-| 6:49 PM | [IT Systems Administrator](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758038) | Bizzell | Tulsa, OK, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 6:41 PM | [Tier 2 Systems Engineer - Gilbert, AZ](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758002) | Magna5 MS LLC | Gilbert, AZ, United States | 55 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 6:05 PM | [ERP ADMINISTRATOR](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=baef69f2-e9b3-433d-8173-41ed3a0b89ef&ccId=19000101_000001&jobId=9201637695148_24&lang=en_US) | Baef69F2 E9B3 433D 8173 41Ed3… | W PALM BEACH, FL | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
