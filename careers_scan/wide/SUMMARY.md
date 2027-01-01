@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2026-12-31.
+Updated 2027-01-01.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 24803
-- 2: 143535
-- 3: 407507
-- 4: 119902
-- 5: 38967
+- 1: 24752
+- 2: 143549
+- 3: 407539
+- 4: 119903
+- 5: 38971
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
 - ats: 54144
-- blocked: 3829
-- careers_page_unclear: 378828
+- blocked: 3830
+- careers_page_unclear: 378855
 - doc: 1571
-- email: 68863
+- email: 68845
 - external_board: 9579
-- form: 97904
+- form: 97885
 - js_only: 621
-- no_careers_page: 56179
-- no_openings: 28679
-- robots_disallowed: 9791
+- no_careers_page: 56180
+- no_openings: 28684
+- robots_disallowed: 9794
 - unreachable: 24726
 
 ## By us
 
 - unknown: 128998
-- non_us: 49495
-- unknown: 381834
-- us: 303385
+- non_us: 49496
+- unknown: 381838
+- us: 303380
 
 ## By via
 
 - unknown: 128998
-- archive: 58822
-- live: 675892
+- archive: 59281
+- live: 675433
 
 ## Tier 1 sites
 
@@ -220,6 +220,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
+- 3D Architectural Visualization (yantramstudio.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
@@ -245,4 +246,3 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3X ENGINEERING (3xeng.com)
 - 3x Your Pipeline. Not Your Headcount. (usecascade.ai)
 - 3XCODE (3xcode.com)
-- 4 Bilingual STEM & AI Roles in Utah (clubability.org)
