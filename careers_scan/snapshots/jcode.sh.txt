@@ -242,109 +242,27 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2026-12-27 · 5d ago
-Changes since v1.12.0
+2027-01-01 · today
+Changes since v1.12.2
 Automatically listed from commit messages.
-test verify the candidate revision before canary turns
-feat scope mobile close requests to idle opted-in views
-feat distinguish provider, Jcode and unclear failures
-perf release hidden transcript bodies during remote startup
-refactor group attachment events and their control tests
-fix report malformed session directories without dropping presence
-fix pin the selected error and guard stale rows
-fix check optional task metrics and replay identifiers
-refactor centralize snapshot fallback and verify preview parity
-fix require green exact-commit CI before tagging and publishing
-refactor isolate dynamic system context assembly
-refactor separate route labels, profiles and reasoning support
-fix handle incomplete account, cost and rejection evidence
-refactor isolate catalog ranking and guard startup cache reads
-test group compaction boundaries and mobile media cases
-fix distinguish unavailable metrics and invalid command results
-fix upgrade QuickJS bindings for RUSTSEC-2026-0709
-fix validate optional mobile and usage records
-refactor isolate turn recovery and cancellation checks
-refactor separate server startup and check lease ownership
-refactor handle optional layout bounds and isolate Mermaid cases
-refactor separate tool transcripts and check receipt delivery
-refactor isolate client updates and provider refresh handling
-fix validate session startup and hosted recovery observations
-fix verify handoffs and isolate hosted event delivery
-fix separate account verification and validate sandbox inputs
-fix validate worker bindings and remote execution receipts
-refactor separate foreground receipts and shell progress parsing
-test parse cloud runtime commands on the larger clap stack
-refactor isolate server arguments, startup and interrupt handling
-fix preserve deferred input and validate hosted reload state
-refactor separate model requests and guard missing display state
-fix keep Astra Persistent switches compatible with tool replay
-commit Bump version to 1.12.0
-commit Keep sharing fork transcripts when one session fills the payload index
-commit Name the cause of hosted errors in compact Sessions rows
-commit Handle QuickJS queued-job errors after the 0.15 bindings upgrade
-commit Keep one Bash task and its exit receipt across agent handoffs
-commit Recognize provider content blocks across Jcode display clients
-commit Recover legacy hosted Bash receipts on the original worker without replay
-commit Keep turn receipts ahead of typed provider stop reasons
-commit Render provider content blocks in the terminal transcript
-commit Isolate hosted worker reattachment from cached tool restrictions
-commit Identify provider content blocks in human run and connect output
-commit Keep device handoffs out of partial Bash results even on terminal workers
-commit Preserve unknown hosted Bash outcomes across observer loss
-commit Gate separate Firefox identity setup and fill proofs on explicit phone support
-commit Add an isolated single-order sandbox with durable reservation and receipt reconciliation
-commit Exercise independent card and identity grants with isolated Firefox fixtures
-commit Suggest public product IDs and resolve listings only in a new private Firefox session
-commit Exercise isolated Firefox item startup and sandbox checkout recovery offline
-commit Test large startup previews when journal replay clears compaction
-commit Require the paired phone to sign an exact test-only order before simulated checkout
-commit Keep offline extension command receipts in one tab for repeatable fill checks
-commit Check independent dummy address and card autofill and explicit final submission in real Firefox
-commit Add the private-checkout skill for shopping and explain where payments and data go
-commit Connect the published Private Firefox checkout to the same files on local master
-commit Keep background Bash commands running across a server reload
-commit Preserve original turn start for mobile gateway reattachment
-commit Recover interrupted headless sessions missing from swarm state, and never start one another server owns
-commit Deliver background completions saved by a reload when a terminal or headless session reattaches
-commit Integrate upstream downloads badge before Mobile TestFlight source verification
-commit Deliver kept background completions to terminals that reattach without asking for history
-commit Accept that a reload's kept completion reaches a reattaching terminal
-commit Connect the published Mobile clock patch to the same gateway changes on refactored master
-commit Guide public shopping work after a reviewed Private Firefox return
-commit Connect the published private return guidance to the identical skill on master
-commit Check the live Firefox hold, expiration of pre-return input and a confirmed scroll offline
-commit Connect the published held-tab regression to the identical test on master
-commit Integrate Mobile Cloud default reporting on refactored master
-commit Keep all raw telemetry: add four bulk databases and stop deleting events
-telemetry keep user dashboards complete when the main database spills
-telemetry document rows restored after the full bulk database
-commit Give linked Mobile sandboxes ephemeral GitHub access for the current shell call
-commit Reconcile published Mobile GitHub relay with refactored master
-commit Show in-progress native tool calls in Mobile continuity history
-commit Keep the original executor’s mobile tool timeline visible during a gateway roll
-commit Reconcile published live Mobile tool history with the refactored gateway
-commit Integrate selected Mobile sign-in metadata with the refactored gateway
-commit Reconcile opt-in Mobile tool purposes on the refactored gateway
-commit Integrate verified mobile tool receipt data with the refactored serverless gateway
-commit Accept same-chat media with revision and history checks on the refactored gateway
-commit Integrate the published mobile media endpoint without changing ongoing gateway work
-commit Hand off a live Cloud Bash receipt by authenticated turn and call ID
-commit Exercise live Cloud Bash handoff through the mobile and native agent loops
-commit Reconcile the published mobile Bash handoff with the refactored gateway and its verified worker path
-commit Keep validated serverless read videos in live and synced mobile replies
-commit Opt local TUI viewers into safe mobile session close requests
-commit Bind Mobile close requests to the original idle daemon attachments
-commit Model account health as independent quota and cooldown transitions
-commit Treat proven hosted upload timeouts as unsent and recover the draft
-commit Rank implicit subscriptions alongside enrolled keys and recheck automatic failover consent
-commit Distinguish fresh OpenAI quota recovery from missing windows, errors and cache refreshes
-commit Allow bounded progress on authenticated native turn uploads
-commit Retry one verified pre-dispatch upload refusal under the original hosted turn ID
-commit Retry stalled desktop receipt checks after Stop and explain held follow-ups
-commit Keep automatic OAuth selection intent across onboarding, splits and legacy session restore
-v1.12.0
-One chat across your phone and computer
+commit Rehearse a negotiated phone migration and rollback with two real gateways
+commit Keep restarting fallback gateways below newer healthy routes
+commit Bind compatible transport authentication to its selected profile
+commit Use the approved Jcode account after login and preserve it on unrelated 401s
+v1.12.2
+Keep Cloud work moving through planned updates
 Release highlights.
+highlight Compatible Cloud turns can move to a new runtime after a tool finishes, without repeating the command or resending your message
+highlight Cloud shows the current and target runtime, the connection protocol needed, and what is keeping a turn on its original server
+highlight Cloud starts a verified client update only when a newer connection protocol is required. A routine runtime change no longer triggers the startup installer
+v1.12.1
+Keep the same reply through a brief disconnect
+highlight If a device running your model briefly loses its Cloud connection, Jcode can rejoin the original request for up to 30 seconds without sending your prompt again
+highlight New Cloud sessions can use an existing authorized Cloud login when you have not chosen a model or provider and have no local credentials configured
+highlight On a compatible shared computer, Jcode can reconnect to a running Bash command or collect its result after a short outage without starting it twice
+v1.12.0
+2026-12-27 · 5d ago
+One chat across your phone and computer
 highlight If your computer goes offline, follow an eligible hosted OpenAI or Claude reply on your phone and continue in the same chat
 highlight Start a session from your phone in the project or home folder on your connected computer, or fork a saved conversation there
 highlight Give one trusted Cloud chat full shell and file access as your user with jcode server share --session <chat-id> until you press Ctrl+C
@@ -370,22 +288,4 @@ highlight Normalize ACP prompts at request boundaries and require full coverage 
 highlight Report measured simple completion retries separately
 highlight Preserve prompt coverage and exact response estimates in harness and SDK snapshots
 highlight Sum normalized prompts and recorded estimates only for covered history turns
-v1.11.4
-highlight Preserve cache write counts and TTLs through the harness and both SDKs
-highlight Keep usage accounts, cost caveats and key status visible on narrow terminals
-highlight feat(telemetry): value bounded v2 usage at current rates without D1 writes
-highlight Keep CLI usage JSON aligned with text when provider quotas fail
-highlight Keep OAuth usage backup recovery read-only until a locked ledger update
-highlight Calculate sync coverage from disjoint v2 usage and require every used rate
-highlight Normalize inclusive input by transport for contexts, usage reports, and mixed-provider session totals
-highlight Repair stale base-model price guesses on explicit telemetry variants
-v1.11.3
-highlight Use one checked per-request API value calculation for OAuth, native rates and catalog pricing
-highlight Share repeated local session payloads across fork reloads and bound raw parsing memory
-highlight Allow weak reuse of identical copy-on-write message payloads
-highlight Optimize the installed serverless dashboard without slowing other selfdev builds
-highlight Repair named OAuth renewal failures in the live gateway turn
-highlight Index serverless telemetry once per poll and render visible rows only
-highlight Price current OpenAI and Anthropic models, dated snapshots and service tiers
-highlight Make the sandbox dashboard visible and usable with a minimal desktop PATH
 in maintenance

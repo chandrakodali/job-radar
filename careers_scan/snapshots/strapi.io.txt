@@ -1,4 +1,3 @@
-✨ Strapi MCP is now Generally Available - let your agents manage your Strapi content ✨
 Careers
 Come into the open
 Strapi is a limitless product built in the open by a diverse and vibrant team and community from around the world.

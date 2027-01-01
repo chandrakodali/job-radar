@@ -1,10 +1,10 @@
 # Cloud, DevOps, SRE, platform and infrastructure roles (no job board)
 
-Updated 2027-01-01 08:58 UTC. **94 open roles** at 72 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
+Updated 2027-01-01 21:05 UTC. **92 open roles** at 70 companies that post jobs only on their own website, so job sites and the radar can't see them. Roles at companies on Greenhouse, Lever, Ashby and other tracking systems from the same company lists appear in the radar's [REPORT.md](../REPORT.md).
 
 **Apply:** the ✉ link opens an email to the company's hiring address with the subject filled in; attach your résumé. Scores and notes use the radar's rules (config.yaml): higher is a better early-career fit; "location unclear" means the page didn't say, so check it. 🆕 = first seen in the last 2 days.
 
-## US or location not stated (94)
+## US or location not stated (92)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
@@ -15,7 +15,6 @@ Updated 2027-01-01 08:58 UTC. **94 open roles** at 72 companies that post jobs o
 | 55 | [Infrastructure Engineer (Argentina)](https://openrelay.inc/careers/infrastructure-engineer-argentina) | OpenRelay | ? | [Careers page](https://openrelay.inc/careers/infrastructure-engineer-argentina) | Nov 11 | 2+ yrs exp; location unclear |
 | 50 | [Founding Infrastructure Engineer](https://cocoindex.io/careers/founding-infrastructure-engineer/) | Coco Index | ? | [✉ hi@cocoindex.io](mailto:hi@cocoindex.io?subject=Application%3A%20Founding%20Infrastructure%20Engineer%20%E2%80%93%20Coco%20Index) | Nov 11 |  |
 | 50 | [AI and Data Infrastructure Engineer](https://dipole.com/careers/ai-and-data-infrastructure-engineer-dc02de) | Dipole Labs | ? | [Careers page](https://dipole.com/careers/ai-and-data-infrastructure-engineer-dc02de) | Nov 11 |  |
-| 50 | [# sre](https://dev.to/t/sre) | Forem | ? | [Careers page](https://dev.to/t/sre) | Dec 17 |  |
 | 50 | [Platform Engineer](https://www.freestyle.sh/careers) | Freestyle | San Francisco, CA | [✉ jobs@freestyle.sh](mailto:jobs@freestyle.sh?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20Freestyle) | Nov 11 |  |
 | 50 | [Infrastructure & Reliability Engineer](https://www.freestyle.sh/careers) | Freestyle | San Francisco, CA | [✉ jobs@freestyle.sh](mailto:jobs@freestyle.sh?subject=Application%3A%20Infrastructure%20%26%20Reliability%20Engineer%20%E2%80%93%20Freestyle) | Nov 11 |  |
 | 50 | [IT Infrastructure Engineer](https://isengardindustries.com/careers.html) | Isengard Industries Inc | St. Petersburg, FL · Full-time | [✉ hello@isengardindustries.com](mailto:hello@isengardindustries.com?subject=Application%3A%20IT%20Infrastructure%20Engineer%20%E2%80%93%20Isengard%20Industries%20Inc) | Nov 11 |  |
@@ -34,7 +33,6 @@ Updated 2027-01-01 08:58 UTC. **94 open roles** at 72 companies that post jobs o
 | 45 | [Infrastructure Engineer](https://browser-use.com/careers) | Browser Use | ? | [✉ apply@browser-use.com](mailto:apply@browser-use.com?subject=Application%3A%20Infrastructure%20Engineer%20%E2%80%93%20Browser%20Use) | Nov 11 | location unclear |
 | 45 | [DevOps Engineer](https://www.carmatec.com/careers/) | Carmatec | ? | [Careers page](https://www.carmatec.com/careers/) | Nov 11 | location unclear |
 | 45 | [Databricks Platform Engineer](https://lumenalta.com/remote-jobs) | Clevertech | ? | [Careers page](https://lumenalta.com/remote-jobs) | Dec 21 | location unclear |
-| 45 | [Cloud Developer](https://cloudbase.it/project/cloud-developer/) | Cloudbase Solutions | ? | [Careers page](https://cloudbase.it/project/cloud-developer/) | Nov 11 | location unclear |
 | 45 | [Founding Engineer, Infrastructure](https://cloudglue.dev/careers) | Cloudglue | ? | [Job post](https://www.notion.so/aviaryhq/Founding-Engineer-Infrastructure-6835e276619a42f1b7a94f8075040201) | Nov 11 | location unclear |
 | 45 | [DevOps Engineer](https://coredge.io/career) | Coredge | ? | [Careers page](https://coredge.io/career) | Nov 11 | location unclear |
 | 45 | [infrastructure engineer](https://e2e.com/careers/infrastructure-engineer) | e2e | worldwide | [Careers page](https://e2e.com/careers/infrastructure-engineer) | Nov 25 | location unclear |
@@ -103,11 +101,10 @@ Updated 2027-01-01 08:58 UTC. **94 open roles** at 72 companies that post jobs o
 | 20 | [Storage Engineer (Senior)](https://www.stackbill.com/company/career.html) | Stackbill Private Limited | ? | [Careers page](https://www.stackbill.com/company/career.html) | Nov 13 | senior title, years not stated; location unclear |
 | 20 | [Virtualization Engineer (Senior)](https://www.stackbill.com/company/career.html) | Stackbill Private Limited | ? | [Careers page](https://www.stackbill.com/company/career.html) | Nov 13 | senior title, years not stated; location unclear |
 
-## Outside the US (10)
+## Outside the US (9)
 
 | Score | Role | Company | Location | Apply | Since | Notes |
 |---:|---|---|---|---|---|---|
-| 50 | [DevOps Engineer](https://cloudbase.it/project/devops-engineer/) | Cloudbase Solutions | ? | [Careers page](https://cloudbase.it/project/devops-engineer/) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://container-registry.com/career/) | Container Registry | Switzerland | [Job post](https://container-registry.notion.site/DevOps-Engineer-Kubernetes-Cloud-e70230fdee53418985edb0af62145150) | Nov 11 |  |
 | 50 | [Software Engineer, Internal Tooling and Infrastructure](https://cortexrobot.ai/careers/software-engineer-internal-tooling-and-infrastructure/) | Cortex AI | Singapore | [✉ jobs@cortexrobot.ai](mailto:jobs@cortexrobot.ai?subject=Application%3A%20Software%20Engineer%2C%20Internal%20Tooling%20and%20Infrastructure%20%E2%80%93%20Cortex%20AI) | Nov 11 |  |
 | 50 | [DevOps Engineer](https://getreliancehealth.com/careers/) | Reliance Health | Nigeria | [Careers page](https://getreliancehealth.com/careers/) | Nov 11 |  |
@@ -130,7 +127,7 @@ Updated 2027-01-01 08:58 UTC. **94 open roles** at 72 companies that post jobs o
 | 27 | [Senior Cloud Engineer](https://careers.tractian.com/jobs/am9icG9zdDouKyx3EhjyHyhlgfKqczDb) | Tractian | Remote | [Careers page](https://careers.tractian.com/jobs/am9icG9zdDouKyx3EhjyHyhlgfKqczDb) | Nov 13 | 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 25 | [Senior Infrastructure Engineer](https://www.zabbix.com/career/senior_infrastructure_engineer) | Zabbix | ? | [✉ hr@zabbix.com](mailto:hr@zabbix.com?subject=Application%3A%20Senior%20Infrastructure%20Engineer%20%E2%80%93%20Zabbix) | Nov 13 | 5+ yrs exp; senior title; location unclear; asks for 5+ yea… |
 | 22 | [Platform Engineer](https://moderne.ai/careers/platform-engineer) | Moderne | Remote | [✉ careers@moderne.io](mailto:careers@moderne.io?subject=Application%3A%20Platform%20Engineer%20%E2%80%93%20Moderne) | Nov 11 | 10+ yrs exp; location unclear; asks for 10+ years of experi… |
-| 22 | [DevOps Engineer](https://wazuh.com/job/devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/devops-engineer/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
 | 22 | [Cloud Cost Optimization Specialist](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/cloud-cost-optimization-specialist/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
+| 22 | [DevOps Engineer](https://wazuh.com/job/devops-engineer/) | Wazuh | Remote | [Careers page](https://wazuh.com/job/devops-engineer/) | Nov 11 | 5+ yrs exp; location unclear; asks for 5+ years of experien… |
 
 Full data: [data/roles.csv](data/roles.csv).

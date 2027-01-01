@@ -129,8 +129,8 @@ Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
 2027-01-01
-ProjectDiscovery Supply Chain Attack: Signed Stealer in Nuclei Templates v10.5.6 and Attacker Code in nuclei-action@v3
-An attacker used a pull request to steal the classic PAT of ProjectDiscovery's pdteamx account from the nuclei-templates CI. With the token, the attacker published Nuclei Templates v10.5.6 with a signed credential stealer, changed the v3 branch of nuclei-action and pushed to httpx. The attacker's templates also appear to have run on a ProjectDiscovery Cloud worker. One of the attacker's templates printed the template signing key into the log of a signing run. The attack was still active at the time of writing.
+ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed
+On 1 January 2027, a pull request exposed the classic PAT of ProjectDiscovery's pdteamx account in the nuclei-templates CI. Pushes made with the token published Nuclei Templates v10.5.6 with a signed credential stealer, made nuclei-action@v3 and projectdiscovery/actions@v1 print workflow secrets, and printed the template signing key in a CI log. SafeDep Threat Intel published the first public technical report at 05:30 UTC. ProjectDiscovery later said the activity was its own red team.
 2026-12-31
 Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown
 One operator published 15 fake cryptocurrency wallet MCP servers on PyPI in four waves between 30 and 31 December 2026. After each takedown, the next wave was harder to detect. The operator read what the malware scanners sent back and added rules that skip those scanners. The operator's own test machine also sent its data to the same ntfy topics. That machine ran the tests inside an AI agent workspace.

@@ -55,13 +55,13 @@ We care deeply for our employees and provide paid time off to encourage their vo
 And much more such as Summer Fridays, a Calm subscription, and others!
 Our knowledge, shared
 Visit the blog Visit resource center
+January 1, 2027
+No Dumb Questions: What is an MCP server and why do I care?
+Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter.
+Read article
 December 31, 2026
 Why demand for code is infinite: How AI creates more developer jobs
 Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.
-Read article
 December 30, 2026
 Building shared coding guidelines for AI (and people too)
 Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious.
-December 28, 2026
-Is that allowed? Authentication and authorization in Model Context Protocol
-Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.

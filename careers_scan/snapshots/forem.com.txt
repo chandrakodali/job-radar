@@ -6,92 +6,82 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Trying to Get Hired While AI Writes the Code?
-Google tests AI debugging skills in interviews
-Lauren Lee👩🏼‍💻
-for CodeNewbie Podcast
-Dec 28 '26
-# codenewbie
+How to Ship Your Side Project With a Full-Time Job (2027)
+The struggle to resume interrupted coding sessions
+Samuel Adekunle
+Jan 1
 # career
-# ai
-# beginners
-53 reactions
-75 comments
-4 min read
-Coffee, Code, and a Few Thoughts Before 2027 ☕
-Wei's debut post on building DocOps
-Wei Chen
-for The Third Cup
-Dec 31 '26
-# discuss
-# community
-# softwareengineering
-30 reactions
-15 comments
-2 min read
-Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead
-Blames willpower for a calendar problem
-𝗝𝗼𝗵𝗻
-for Necoz
 # productivity
-# learning
-24 reactions
+# sideprojects
+# techwithsam
+6 reactions
 4 comments
-3 min read
-Reflecting on 2026: The Adventures of Blink
-Ben Link
-# yearinreview
-# development
+6 min read
+I hate bragging about myself, so I asked AI to help
+Danielle Heberling
+# ai
+# opensource
 2 reactions
 Add Comment
+4 min read
+Reflecting on 2026: The Adventures of Blink
+Ben Link
+Dec 31 '26
+# yearinreview
+# development
 5 min read
-I explained a zero for 55 days. Three rules for 2027.
-DEV New Year Challenge Writing Submission 🎉
-Scott
-Jan 1
-# newyearchallenge
-# devchallenge
-# testing
-2026: The Year I Took Charge of My Own Path
-Frances Coronel
-# essays
-# opensource
-1 comment
-14 min read
-2027 US Minimum Wage Dataset: 16 States Raised Jan 1, Plus Local City Overrides
-Matthew Schaible
-# data
+Dumb Up, not Down
+Jamie Mitchell
+# architecture
+# writing
+# communication
+My 2027 predictions as a full-stack developer, and how I'll check them
+Manthan Bhatt
+# discuss
 # webdev
-# javascript
-My Goals for 2027: First Prize, Real Users, No Shortcuts on Honesty
-iyao
-Avadhesh Singh: building from Jodhpur, and why I think small cities are a good place to start
-Avadhesh Singh
-# startup
-# india
-# buildinpublic
-Avadhesh Singh: being a B.Tech student and a startup founder at the same time
-# studentlife
-Remote DevOps Salaries in 2027: What 177 Real US Job Postings Pay
-CloudJobRoles
-# devops
-# sre
-# aws
-How to Count Key Depressions per Hour for SSC Typing and Data Entry Practice
-Examresource
-# typing
-# python
-I Sold Nothing in December. Here's What I'm Building in 2027.
-Jinrov Workshop
-5 SQL Performance Interview Questions, Answered in 30 Seconds Each
-Interview Sprint Kit
-# oracle
-# sql
+2027: A Fresh Start, A Better Developer, and a Lot of Code to Write
+Elvis Manzi Rurangirwa
+# programming
+# beginners
+2 comments
+7 min read
+How I went from zero to 160+ merged PRs: Open Source Journey
+Soumya Chakraborty
+# github
+# node
+Two people give you the same correct answer. What do you ask next?
+Suraj H
 # interview
-The break didn't fix it: quiet burnout in the first week back
-Kanishka Bedia
-# mentalhealth
-# burnout
+Security, infrastructure, and inference: my view of engineering work after 2026
+Abdallah Zakzouk
+# aiops
+# security
+The path to AI FDE #85: The role landscape: FDE, solutions engineer, consultant, product engineer
+Dhanush Kumar Sivaji
+# agents
+# python
+8 min read
+IA substitui dev. E o engenheiro AWS?
+CloudMasterIT Brasil
+# aws
+# tutorial
+2 min read
+My 2027 goal: earn my first real dollar from software I built — and report it honestly
+Ryan
+# devchallenge
+# newyearchallenge
+1 min read
+35 days, two shipped things, zero orders: my 2026, honestly logged
+Nep
+The half-life of a skill: what to learn in 2027 when nobody knows what lasts
+Bhavishya Singla
+# learning
+# skills
+Day 3/30: GROUP BY, HAVING and Conditional Aggregation
+Data & AI Lab
+# sql
+# dataanalyst
+# interviewprep
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
@@ -100,24 +90,24 @@ Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of D
 Becoming a Software Developer in 2027: What Should You Learn?
 The 2026 Software Engineer Job Market in 6 Numbers
 The Software Engineering Job Market, 2027 to 2031: What the Data Says
+The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 My Capital One Interview experience. - Full-stack staff engineer.
 Frontend in the Age of AI
 Don't Be a Proxy Between Me and Your AI
-The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in the AI Era
 Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
+What an Anthropic hiring manager stopped asking candidates to do
 How to Navigate Software Engineering in 2027
 Developer Jobs Are Back, But Not for Everyone: What AI Changed
-What an Anthropic hiring manager stopped asking candidates to do
 Want to make DEV your full-time job? We're hiring a Community Manager!
 How to find freelance clients with Claude Code: 5 lists to build
 The Ever Changing Profession of Software Engineering
 30 System Design Questions for Frontend & Fullstack Interviews
-A Late Interviewer: The 30-Minute Rule and What to Say
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
-Company career page scraper: every open job from any company, by name or domain
 The mental toll of working in tech
+Company career page scraper: every open job from any company, by name or domain
+A Late Interviewer: The 30-Minute Rule and What to Say
 No Human Will Ever Write Code Better Than LLMs? Better at What?
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

@@ -1,4 +1,6 @@
+The Yoneda platform is available on desktop and laptop screens only.
 yoneda.
 Open Yoneda on a computer
-You need a computer to use Yoneda Desktop. You can read our research papers on this device.
+The Yoneda platform is available on desktop and laptop screens only. Smartphone and tablet access is unavailable for now.
+Our public research papers are still available on this device.
 Read research
