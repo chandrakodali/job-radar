@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Sat Jan 2, 10:59 AM CST from 17,114 company job boards and other sources.
+**56 jobs**, newest first. Updated Sat Jan 2, 11:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1)
+Coverage check: of 2,117 matching jobs that job sites and feeds listed this week, 894 (42%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1)
 
 ## Friday, Jan 1 (4)
 
@@ -70,7 +72,7 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 10:00 AM | [Senior Software Engineer - Distributed Systems Engineer, EDA Infrastr…](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576) | NVIDIA | US Only (remote) | 40 | senior title, years not stated |
 | 3:10 AM | [Senior Platform Engineer](https://job-boards.eu.greenhouse.io/prolific/jobs/5088033101) | Prolific | New York, Hybrid (hybrid) | 60 | senior title, years not stated |
 
-## Monday, Dec 28 (14)
+## Monday, Dec 28 (13)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -81,7 +83,6 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 2:22 PM | [DevOps Engineer](https://jobs.workable.com/view/gsmsPT2R8c69YQVA2LGJSV/hybrid-devops-engineer-in-leawood-at-euronet-worldwide%2C-inc.) | Euronet Worldwide, Inc. | Leawood, Kansas (hybrid) | 70 |  |
 | 2:07 PM (seen) | [IT Operations Engineer - Onsite Mt Laurel NJ 2nd Shift.](https://bluemantis.pinpointhq.com/en/postings/931a9c03-7530-4e9a-b3a9-eefd11ca5b19) | Bluemantis | Onsite (onsite) | 40 |  |
 | 1:00 PM | [Cloud Services Software Engineer](https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558) | NVIDIA | US Only (remote) | 50 |  |
-| 11:10 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/b3c237d3-53e2-431c-aac3-817d991ccf54) | Clera | San Francisco (onsite) | 80 | 0-2 yrs exp; repost |
 | 11:10 AM | [DevOps Engineer - Mid-Level](https://jobs.workable.com/view/fRAp98CUByRayXWpRdbPA3/remote-devops-engineer---mid-level-in-united-states-at-j-mack-technologies) | J-Mack Technologies | Remote, US (remote) | 62 |  |
 | date only | [Infrastructure Intermediate Systems Analyst](https://citi.eightfold.ai/careers/job/859039808780) | Citi | Amsterdam, NH, NL (hybrid) | 80 | 2+ yrs exp |
 | date only | [DevOps Engineer](https://apply.workable.com/euronet/j/EC9EB1F0BC/) | Euronet | Leawood, Kansas, United States | 65 |  |
