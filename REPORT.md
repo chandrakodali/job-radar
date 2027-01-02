@@ -1,12 +1,10 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Sat Jan 2, 3:37 AM CST from 17,069 company job boards and other sources.
+**57 jobs**, newest first. Updated Sat Jan 2, 4:00 AM CST from 17,114 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
-
-Coverage check: of 2,073 matching jobs that job sites and feeds listed this week, 878 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1)
 
@@ -97,7 +95,7 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 |---|---|---|---|---:|---|
 | 2:37 AM (seen) | [Photolithography Infrastructure Engineer](https://careers.ibm.com/careers/JobDetail?jobId=149748) | IBM | Albany, United States (hybrid) | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (122)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (121)
 
 <details><summary>Show</summary>
 
@@ -224,7 +222,6 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 9:45 AM | [DevOps Software Engineer III - CI/CD Release Automation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819919) | JP Morgan Chase | Palo Alto, CA, United States | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:36 AM | [Senior Infrastructure Engineer](https://jobs.workable.com/view/vY2ZeaaFxNnSKahKqC8PTt/hybrid-senior-infrastructure-engineer-in-wdm-at-zirous) | Zirous | WDM, Iowa (hybrid) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
-| 1:07 PM | [1812 - Site Reliability Engineer (SRE)](https://jobs.workable.com/view/uAce5GH4HSF5ifY63w9FQm/1812---site-reliability-engineer-(sre)-in-san-diego-at-sigma-defense) | Sigma Defense | San Diego, California (onsite) | 63 | rules: needs: security clearance |
 
 </details>
 
