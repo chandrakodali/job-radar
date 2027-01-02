@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**108 jobs**, newest first. Updated Sat Jan 2, 6:54 AM CST from 17,114 company job boards.
+**108 jobs**, newest first. Updated Sat Jan 2, 7:31 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 127 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 2 (2)](#saturday-jan-2-2) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (30)](#wednesday-dec-30-30) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (2)](#saturday-dec-26-2)
+Coverage check: of 718 matching jobs that job sites and feeds listed this week, 223 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Jan 2 (2)
+Jump to: [Sat 2 (3)](#saturday-jan-2-3) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (30)](#wednesday-dec-30-30) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1)
+
+## Saturday, Jan 2 (3)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| date only | [Software Engineer](https://apply.workable.com/talentpluto/j/1220639FBC/) | Talentpluto | San Francisco, California, United States | 70 | 1+ yrs exp; staffing/consulting firm: verify it's real |
 | 3:24 AM | [Receiving Support Associate, Part Time - Willowbrook](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834173) | Ebwh Fa Us2 Oraclecloud Com | Wayne, NJ, United States +3 more | 75 | entry-level title; repost |
 | 3:24 AM | [Receiving Support Associate, Full Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834143) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States | 75 | entry-level title |
 
@@ -149,12 +152,11 @@ Jump to: [Sat 2 (2)](#saturday-jan-2-2) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 
 | 3:27 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fu…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833298) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Seasonal Receiving Support Associate, Part Time - Palm Beach Gardens](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833289) | Ebwh Fa Us2 Oraclecloud Com | Palm Beach Gardens, FL, United States | 75 | entry-level title |
 
-## Saturday, Dec 26 (2)
+## Saturday, Dec 26 (1)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 2:52 PM | [Robotics & Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=daafa0e1-0802-4a68-a080-88910c9f9b0e&ccId=19000101_000001&jobId=98020542_4&lang=en_US) | Daafa0E1 0802 4A68 A080 88910… | Springfield, MO | 85 | 0-2 yrs exp; entry level (from the text) |
-| 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (552)
 
