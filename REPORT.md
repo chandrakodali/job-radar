@@ -1,12 +1,14 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Sat Jan 2, 11:59 AM CST from 17,114 company job boards and other sources.
+**55 jobs**, newest first. Updated Sat Jan 2, 12:07 PM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1)
+Coverage check: of 2,119 matching jobs that job sites and feeds listed this week, 895 (42%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (18)](#tuesday-dec-29-18) · [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1)
 
 ## Friday, Jan 1 (4)
 
@@ -46,7 +48,7 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 1:37 AM (seen) | [Systems Reliability Engineer II](https://jobs.jobvite.com/nutanix/job/obXPzfwg) | Nutanix |  | 35 | 4+ yrs exp; location unclear |
 | 1:36 AM | [Platform Engineer](https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b) | Harper Group | San Francisco (onsite) | 70 |  |
 
-## Tuesday, Dec 29 (19)
+## Tuesday, Dec 29 (18)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -61,7 +63,6 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 1:25 PM | [Cloud Support Engineer](https://jobs.smartrecruiters.com/MicroStrategy1/744000169276189-cloud-support-engineer) | MicroStrategy1 | Tysons Corner, VIRGINIA, United States | 65 |  |
 | 12:46 PM | [Engineering - Cloud Security - Security Architecture & Platform Engin…](https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191635) | Goldman Sachs | Seattle, WA, United States | 85 | entry-level title; 2+ yrs exp |
 | 12:27 PM | [CloudOps Engineer (Remote)](https://jobs.lever.co/rainfocus/18437c65-1f98-4017-bb26-6daaff59f03d) | RainFocus | Any State (remote) | 72 | 0-2 yrs exp |
-| 11:39 AM | [Forward Deployed Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/35b7b10a-dcfb-46d1-8293-e1816887e691) | True Talent Solutions Partners | San Francisco (onsite) | 60 | 3+ yrs exp; staffing/consulting firm: verify it's real |
 | date only | [Production Engineer - Heavy Engineering](https://careersinternational.zohorecruit.com/jobs/Careers/456931000069514426/Production-Engineer-Heavy-Engineering) | Careersinternational | Sharjah, Ash Shariqah (Sharjah), United… | 45 | location unclear |
 | date only | [HPC Operations Engineer - EDA Infrastructure](https://nvidia.eightfold.ai/careers/job/893399514968) | Nvidia | Santa Clara, CA, US; Durham, NC, US; Au… (onsite) | 75 | 2+ yrs exp |
 | date only | [VMware VKS / Tanzu Engineer (Kubernetes)](https://apply.workable.com/pgtek/j/08736C30F2/) | Pgtek | United States (remote) | 57 | 4+ yrs exp |
@@ -100,6 +101,8 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:56 AM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/6efe6a59-070b-492c-97d2-1348692406d2) | True Talent Solutions Partners | Palo Alto; New York (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 11:43 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/8a72ee10-de10-499e-99be-c86d905b48c8) | True Talent Solutions Partners | San Francisco; New York +1 more (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:23 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/38f657d0-7ed5-494a-a559-c402e4373ec7) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | 11:17 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/81182474-80d5-460c-b959-799f2a2624fa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 1:04 AM | [Senior Robotics Software Engineer, Runtime & Reliability](https://jobs.ashbyhq.com/Relling/5cd1d353-bba2-4d1c-bd7a-a4c60ac489d3) | Relling | San Francisco (onsite) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
@@ -196,8 +199,6 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 1:37 PM (seen) | [System Engineer 3 Linux Administrator](https://unisityllc.catsone.com/careers/118468-General/jobs/16885043-System-Engineer-3--Linux-Administrator/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
 | 1:07 PM (seen) | [System Engineer 3 Network](https://unisityllc.catsone.com/careers/118468-General/jobs/16885026-System-Engineer-3--Network/) | Unisityllc |  | 15 | rules: 5+ yrs exp; needs: security clearance |
 | 1:07 PM (seen) | [System Engineer 3 Kubernetes](https://unisityllc.catsone.com/careers/118468-General/jobs/16885024-System-Engineer-3--Kubernetes/) | Unisityllc |  | 30 | rules: 5+ yrs exp; needs: security clearance |
-| 12:51 PM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/0f5a8448-2dc4-4583-a4d2-d4babc28a2f4) | True Talent Solutions Partners | San Francisco +1 more (onsite) | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; staffing/consulting fi… |
-| 12:05 PM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/c9b77a7a-cbb8-494c-9eed-d23125cf0c44) | True Talent Solutions Partners | Palo Alto; New York (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:44 AM | [Strategic Accounts Storage Engineer](https://jobs.ashbyhq.com/Vultr/d2f35517-fa6d-473b-a52f-b017aa78a6ed) | Vultr | Remote - United States (remote) | 27 | rules: 8+ yrs exp; asks for 8+ years of experience |
 | 11:37 AM | [Senior DevOps Engineer](https://jobs.workable.com/view/trkBqhUxpEuNNo5ZzAiAp9/senior-devops-engineer-in-charleston-at-resource-management-concepts%2C-inc.) | Resource Management Concepts,… | Charleston, South Carolina (onsite) | 60 | rules: senior title, years not stated; needs: TS/SCI clearance |
 | 11:30 AM | [Senior AI Infrastructure & Platform Operations Engineer](https://jobs.smartrecruiters.com/Mirantis/744000169150584-senior-ai-infrastructure-platform-operations-engineer) | Mirantis | Raleigh, NC, United States (remote) | 42 | rules: 7+ yrs exp; senior title; asks for 7+ years of experience |
