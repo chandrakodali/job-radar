@@ -1,6 +1,6 @@
 # Auto Radar: what the matching jobs ask for
 
-Counted over the job descriptions of **2157 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
+Counted over the job descriptions of **2156 current matches** (boilerplate left out). "Asked for" = named in the requirements or the main duties; "Required" = named under required/basic qualifications or in the title.
 
 ## Skills the resume shows, most asked first
 
@@ -8,19 +8,19 @@ Make sure each of these is written on the resume in the words employers use: rec
 
 | Skill | Asked for in | Required in |
 |---|---:|---:|
-| Embedded software | 1141 jobs (53%) | 826 (38%) |
+| Embedded software | 1140 jobs (53%) | 825 (38%) |
 | C++ | 984 jobs (46%) | 669 (31%) |
 | Python | 853 jobs (40%) | 531 (25%) |
 | Controls/algorithms | 714 jobs (33%) | 343 (16%) |
 | C | 713 jobs (33%) | 477 (22%) |
-| CAN/CAN FD | 608 jobs (28%) | 324 (15%) |
+| CAN/CAN FD | 607 jobs (28%) | 323 (15%) |
 | Functional safety | 535 jobs (25%) | 232 (11%) |
 | Requirements engineering | 489 jobs (23%) | 156 (7%) |
 | MATLAB | 482 jobs (22%) | 269 (12%) |
 | Simulink | 396 jobs (18%) | 212 (10%) |
 | Requirements-based testing | 380 jobs (18%) | 57 (3%) |
 | Git | 351 jobs (16%) | 199 (9%) |
-| Automotive software | 349 jobs (16%) | 130 (6%) |
+| Automotive software | 348 jobs (16%) | 129 (6%) |
 | Agile/Scrum/Jira | 341 jobs (16%) | 154 (7%) |
 | Jenkins/CI | 335 jobs (16%) | 154 (7%) |
 | Code reviews | 310 jobs (14%) | 53 (2%) |
@@ -49,14 +49,14 @@ If you have one of these, add it to the resume (and to profiles/automotive/skill
 | Device drivers/BSP | 333 jobs (15%) | 202 (9%) |
 | Vehicle/bench testing | 333 jobs (15%) | 96 (4%) |
 | Multicore/concurrency | 255 jobs (12%) | 134 (6%) |
-| Perception/computer vision | 248 jobs (11%) | 100 (5%) |
+| Perception/computer vision | 248 jobs (12%) | 100 (5%) |
 | Vector CANoe/CANalyzer | 242 jobs (11%) | 128 (6%) |
 | Embedded Linux/kernel | 241 jobs (11%) | 151 (7%) |
 | Powertrain/engine/transmission | 233 jobs (11%) | 119 (6%) |
-| Cybersecurity (ISO 21434) | 220 jobs (10%) | 79 (4%) |
+| Cybersecurity (ISO 21434) | 219 jobs (10%) | 78 (4%) |
 | Calibration (XCP/INCA/CANape) | 179 jobs (8%) | 111 (5%) |
-| LIN | 177 jobs (8%) | 79 (4%) |
+| LIN | 176 jobs (8%) | 78 (4%) |
 | Inverter/power electronics | 174 jobs (8%) | 103 (5%) |
-| UDS/diagnostics | 156 jobs (7%) | 77 (4%) |
+| UDS/diagnostics | 155 jobs (7%) | 76 (4%) |
 | Motor control | 146 jobs (7%) | 74 (3%) |
 | Automotive Ethernet/SOME-IP | 138 jobs (6%) | 67 (3%) |
