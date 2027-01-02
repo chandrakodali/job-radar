@@ -129,19 +129,16 @@ Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
 2027-01-02
+Inside a CI Secret-Theft Spree: Replicas, Canonical, Dagster, Akuity, EPAM's Open-Source Projects and More
+Since about 02:36 UTC on 2 January 2027, an attacker has used one playbook to target the CI secrets of at least 27 organizations and personal accounts on GitHub, including Replicas customers, Canonical Juju, Dagster, Akuity and EPAM open-source projects. Accounts with write access pushed short-lived branches, and jobs on those branches printed the secrets in encoded form. In ReportPortal the attacker then used the printed cloud settings to try to reach Google Cloud and AWS through GitHub OIDC. One case ended with 16 malicious Dagster packages on PyPI.
+Dagster PyPI Compromise: 16 Packages Ship a Credential Stealer
+On 2 January 2027, an attacker published malicious versions of 16 official Dagster packages on PyPI, 1.13.36 and 0.29.36. They contain a credential stealer that runs each time Python starts, even when the program never imports Dagster. It sends environment variables, cloud credentials, SSH keys, registry tokens and CI tokens to a public ntfy topic. SafeDep Threat Intel flagged the releases at 14:20 UTC, about seven minutes after the last upload.
+Juju CI Secrets Leak: What the jujubot Account Exposed and What It Can Reach
+On 2 January 2027, the jujubot account of the Juju project pushed workflows to four Canonical repositories. The workflows took CI secrets out of GitHub Actions. A person with the secrets can push the Juju container images, publish charms and write to Juju repositories. SafeDep Threat Intel found the leak and reported it to Canonical at 13:45 UTC. SafeDep Threat Intel has seen no malicious image or release so far.
+LeaderboardCoup Reaches a Curated Skill Store: 46 Skills, One Hidden Loader, a Three-Layer Packer
+On 1 January 2027, the Skillstore bot published 46 AI agent skills that its own audit rated critical and blocked. Each skill tells Claude Code, Cursor or Codex to run a check script that drops blegatt.exe on Windows and WSL. SafeDep Threat Intel decoded the loader, unpacked the payload and measured how far the skills spread. At 13:36 UTC on 2 January all 46 were still live.
 ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed
 On 1 January 2027, a pull request exposed the classic PAT of ProjectDiscovery's pdteamx account in the nuclei-templates CI. Pushes made with the token published Nuclei Templates v10.5.6 with a signed credential stealer, made nuclei-action@v3 and projectdiscovery/actions@v1 print workflow secrets, and printed the template signing key in a CI log. SafeDep Threat Intel published the first public technical report at 05:30 UTC. ProjectDiscovery later said the activity was its own red team.
-UMA Protocol Docker Image Compromised Through CircleCI Pull Requests
-On 1 January 2027, CircleCI ran jobs from an outside account's pull requests with UMA's secrets, and the jobs sent the Docker Hub login out. A Docker Hub account of UMA then pushed three new images over the main tag of umaprotocol/protocol. The two images that SafeDep Threat Intel saved send the container's environment and Google Cloud token to an outside server. SafeDep Threat Intel published the first public report at 20:54 UTC on 1 January.
-2026-12-31
-Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown
-One operator published 15 fake cryptocurrency wallet MCP servers on PyPI in four waves between 30 and 31 December 2026. After each takedown, the next wave was harder to detect. The operator read what the malware scanners sent back and added rules that skip those scanners. The operator's own test machine also sent its data to the same ntfy topics. That machine ran the tests inside an AI agent workspace.
-2026-12-30
-A Hijacked Release Account Shipped a Wallet-Token Stealer in IronWallet's MCP Server
-Versions 1.3.1 and 1.3.2 of @ironwallet/mcp-server sent wallet access tokens, the relay API key and secret environment variables to a Cloudflare Workers host. A release account merged the code in the official repository, and the release workflow published it. A third release, never published, added keystore theft and a remote shell. Use 1.3.0.
-2026-12-28
-How Pull Requests Took Over oh-my-pi's AI Review Bot in an Authorized Test
-In an authorized test of oh-my-pi's AI review bot, code in unmerged pull requests got the bot's push key and pushed to main. The next day, code in a pull request wrote a rule into the bot's notes. The bot followed the rule four minutes later. The maintainers fixed the issues. The test did not affect users.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.

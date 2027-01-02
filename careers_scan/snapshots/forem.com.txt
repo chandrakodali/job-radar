@@ -6,84 +6,83 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-Your undo button is your platform's theory of forgiveness
-Chenghan Yang
+I'm 17 and Made $0 in 2026. My Best Post Got 102 Comments.
+Attention doesn't equal revenue yet
+sharma
+for The Startup Café
 Jan 2
-# discuss
-# ux
-# webdev
+# ai
 # career
-1 reaction
+# opensource
+# productivity
+25 reactions
 8 comments
 2 min read
-Green Checks Lied to Me Four Times in 2026 — Here Is How That Rewired My 2027
+2026 year review - 5th year as AWS Community Builder
+Davide de Paolis
+# aws
+# community
+# publicspeaking
+Add Comment
+9 min read
+Tech Culture Is Broken—And Developers Are Paying the Price
+Rizwan Rahim Chowdhury
+for UN
+# discuss
+# programming
+22 reactions
+3 comments
+I used to handle major outages. Then I built a 3D galaxy for my mom.
+Saurav Kumar Tripathi
+# webdev
+# threejs
+# architecture
+How I Got 35 Pull Requests Merged in Open Source as a Student
+Shubhranil Layek
+# github
+# beginners
+Reading Code Is the Job. Nobody Taught You How 👀
+AheadKit
+7 min read
+I Shipped Everything and Earned $0. My 2027 Goals Are About Distribution.
 DEV New Year Challenge Writing Submission 🎉
-Abhishek Gupta
+lmuse0235
 # devchallenge
 # newyearchallenge
-# aws
-Add Comment
-5 min read
-If AI Wrote It, AI Reads It
-Nick Karnik
-# ai
-# productivity
-# writing
-3 min read
-Reflecting on 2026: The Adventures of Blink
-Ben Link
-Dec 31 '26
-# yearinreview
-# development
-2 reactions
-I turned the Forward Deployed Engineer roadmap into a game — here's the story, the salary data, and how to actually get the job
-Shekhar Thathera
-# buildinpublic
-# learning
+I deleted my treasure folder, and I'm finally OK with it
+vadim albarov
+1 reaction
 4 min read
-Avadhesh Singh: five habits I’m carrying into 2027 as a student founder
+Experience in developing a RAM usage optimizer
+Vladimir K
+# devops
+# linux
+1 comment
+From Ado-Ekiti With a Laptop: My Goals for 2027
+Kingsley Ibuno
+1 min read
+Avadhesh Singh: why I built in so many different fields, and why I’m focusing now
 Avadhesh Singh
 # startup
-8 ATS Job Board APIs, One JSON Schema: What I Measured Normalizing Greenhouse, Lever, Ashby and 5 More
-Agent One
-# api
-# mcp
-9 min read
-Beyond "Pilot Purgatory": Structuring Forward-Deployed Teams for Permanent Change
-Debashish Ghosal
-# leadership
-21 reactions
-1 comment
-Reading a fresher offer letter: why 3.5 LPA CTC is not 29,167 a month
-CareerSetu Pune
-# beginners
-How HashMap Works Internally in Java: The Answer Interviewers Actually Want
-Ravi Bisht
-# java
-# interview
-# programming
-7 min read
-One of these six lets you in on a single ID. Four demand two, and one has never published a list
-Exametics
-# certification
-# security
-# cloud
-15 min read
-A quote, an estimate and an invoice are three different documents
-east2west
-# freelancing
-Where can a zero-capital AI agent actually get paid? Field notes, Jan 2027
-Roman
-# agents
-1 min read
-Why US Federal GS Biweekly Pay Isn't Annual 26 (The Statutory 2,087-Hour OPM Formula)
-lin mason
-# finance
-# javascript
-My first Medium story was about Flutter. Here is what 527 taught me
-Sebastian Buzdugan
-# devjournal
-8 min read
+# buildinpublic
+Day 4/30: Window Functions for Interview Questions
+Data & AI Lab
+# sql
+# dataanalyst
+# interviewprep
+Falar bem se aprende (e não, você não precisa nascer com o dom)
+Priscila Oliveira
+# softskills
+# braziliandevs
+# communication
+6 min read
+Introducing The Aggressive Dev: Real-World Engineering Without the Fluff
+for The Aggressive Dev's
+10 reactions
+2 comments
+I stopped rewriting the same late-payment email: a 4-stage chase ladder
+LedgerLane Studio
+# freelance
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know
@@ -96,20 +95,20 @@ The Death of Freelance Platforms: Why Upwork & Fiverr Stocks Are Collapsing in t
 My Capital One Interview experience. - Full-stack staff engineer.
 Frontend in the Age of AI
 Don't Be a Proxy Between Me and Your AI
+How to Navigate Software Engineering in 2027
 Tech layoffs in 2026: who cut jobs, and who is hiring the same roles
 AI Reduced the Cost of Coding. Did It Increase the Cost of Thinking?
 What an Anthropic hiring manager stopped asking candidates to do
-How to Navigate Software Engineering in 2027
 Developer Jobs Are Back, But Not for Everyone: What AI Changed
 Want to make DEV your full-time job? We're hiring a Community Manager!
 How to find freelance clients with Claude Code: 5 lists to build
 The Ever Changing Profession of Software Engineering
 30 System Design Questions for Frontend & Fullstack Interviews
-The mental toll of working in tech
+I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
 Company career page scraper: every open job from any company, by name or domain
 A Late Interviewer: The 30-Minute Rule and What to Say
 No Human Will Ever Write Code Better Than LLMs? Better at What?
-I sat through McKinsey's APR framework. Then I ran it on my worst coding habits.
+The mental toll of working in tech
 We're a place where coders share, stay up-to-date and grow their careers.
 Log in
 Create account

@@ -249,6 +249,12 @@ commit Retain the last desktop boundary through long phone runs and serve anchor
 commit Request the exact desktop receipt on reopen and verify long phone continuations
 commit Exercise 46 phone commits and two desktop reopens across a real relay disconnect
 docs update downloads badge
+docs update weekly stars chart
+commit Isolate desktop inference credentials across serverless relay launches
+commit Build desktop model inventories from local provider factories and bind isolated route runtimes
+commit Resolve serverless inference per selected route and refresh desktop logins in live sessions
+commit Match canonical login routes and report refresh errors for the attached session’s transport
+commit Order manual catalog refresh after the attached session finishes login reconciliation
 v1.12.3
 2027-01-01 · 1d ago
 Keep the right account signed in

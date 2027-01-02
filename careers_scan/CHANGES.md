@@ -1,262 +1,200 @@
 # Careers page changes
 
-Checked 2027-01-02 08:34 UTC: 1757 pages, 25 changed, 9 look like new postings.
+Checked 2027-01-02 19:12 UTC: 1757 pages, 18 changed, 7 look like new postings.
 
 ## [Aspora](https://aspora.com/)
 
-- added: £1 = ₹118.61
-- added: INR 1,18,610 .00
-- added: Remitly gives ₹ 575.36 less
-- added: ₹1,18,610
-- added: + ₹1,18,610.00
-- added: ₹ 1,18,610.00
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 2 Jan 2027, 8:30 AM UK time.
-- removed: £1 = ₹118.63
-- removed: INR 1,18,630 .00
-- removed: Remitly gives ₹ 595.36 less
-- removed: ₹1,18,630
-- removed: + ₹1,18,630.00
+- added: £1 = ₹118.77
+- added: INR 1,18,770 .00
+- added: Remitly gives ₹ 735.36 less
+- added: ₹1,18,770
+- added: + ₹1,18,770.00
+- added: ₹ 1,18,770.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 2 Jan 2027, 7:09 PM UK time.
+- removed: £1 = ₹118.61
+- removed: INR 1,18,610 .00
+- removed: Remitly gives ₹ 575.36 less
+- removed: ₹1,18,610
+- removed: + ₹1,18,610.00
 
 ## [Coingape](https://coingape.com/careers/)
 
-- added: $46,928
-- added: ▼ 4.91%
-- added: $1,526
-- added: ▼ 4.73%
-- added: $446
-- added: ▼ 3.54%
-- added: $57
-- added: ▼ 4.44%
-- added: $0.7180
-- added: ▼ 3.28%
-- added: ▼ 0.00%
-- added: $0.1193
-- added: ▼ 4.95%
-- added: $0.0437
-- added: ▼ 5.92%
-- removed: $49,481
-- removed: ▼ 2.81%
-- removed: $1,619
-- removed: ▼ 0.95%
-- removed: $464
-
-## [dbt Labs](https://www.getdbt.com/about-us/careers)
-
-- added: People Systems Engineer, AI Transformation
-- added: Senior Systems Engineer, People Systems - Payroll, Time & Absence
-- removed: Senior People Systems Engineer
-- removed: Senior Systems Engineer
-
-## [Employment Hero](https://employmenthero.com/jobs/)
-
-- added: Community Support Worker
-- added: Ready Enable Pty Ltd
-- added: Inner West Council, New South Wales
-- added: • A$41 – A$55
-- added: Casual
-- added: Housekeeping Supervisor – Surfers Paradise
-- added: Ozone Complete Property Services Pty Ltd
-- added: Surfers Paradise, Queensland 4217
-- added: • A$28 – A$42
-- added: Housekeeping Room Attendants – Surfers Paradise
-- added: • A$27 – A$41
-- added: Housekeeping Room Attendants – Brisbane
-- added: Brisbane, Queensland 4000
-- added: Housekeeping Supervisor – Brisbane
-- added: Assistant Housekeeping Manager – Melbourne CBD
-- removed: Services Manager
-- removed: Julyardi Aboriginal Corporation
-- removed: South Hedland, Western Australia 6722
-- removed: • A$120k – A$130k
-- removed: Administration Assistant
-
-## [Folo](https://folo.is/careers.html)
-
-- added: 65.1K
-- added: 68.5K
-- added: 66.7K
-- added: 65.9K
-- added: 64.2K
-- added: 63.3K
-- added: 63.1K
-- added: 65.7K
-- added: 62.7K
-- removed: 68.4K
-- removed: 65K
-- removed: 66.6K
-- removed: 64.1K
-- removed: 65.8K
+- added: $47,128
+- added: ▼ 5.48%
+- added: $449
+- added: ▼ 2.97%
+- added: $58
+- added: ▼ 5.18%
+- added: $0.7201
+- added: ▼ 3.77%
+- added: ▲ 0.00%
+- added: $0.1182
+- added: ▼ 7.44%
+- added: $0.0439
+- added: ▼ 5.70%
+- removed: $46,928
+- removed: ▼ 4.91%
+- removed: $446
+- removed: ▼ 3.54%
+- removed: $57
 
 ## [Forem](https://dev.to/t/career)
 
-- added: Your undo button is your platform's theory of forgiveness
-- added: Chenghan Yang
-- added: Jan 2
-- added: # ux
-- added: 1 reaction
-- added: 8 comments
-- added: Green Checks Lied to Me Four Times in 2026 — Here Is How That Rewired My 2027
-- added: DEV New Year Challenge Writing Submission 🎉
-- added: Abhishek Gupta
-- added: If AI Wrote It, AI Reads It
-- added: Nick Karnik
-- added: 3 min read
-- added: I turned the Forward Deployed Engineer roadmap into a game — here's the story, the salary data, and how to actually get the job
-- added: Shekhar Thathera
-- added: # buildinpublic
-- removed: How to Ship Your Side Project With a Full-Time Job (2027)
-- removed: The struggle to resume interrupted coding sessions
-- removed: Samuel Adekunle
-- removed: Jan 1
-- removed: # sideprojects
+- added: I'm 17 and Made $0 in 2026. My Best Post Got 102 Comments.
+- added: Attention doesn't equal revenue yet
+- added: sharma
+- added: for The Startup Café
+- added: # opensource
+- added: 25 reactions
+- added: 2026 year review - 5th year as AWS Community Builder
+- added: Davide de Paolis
+- added: # community
+- added: # publicspeaking
+- added: Tech Culture Is Broken—And Developers Are Paying the Price
+- added: Rizwan Rahim Chowdhury
+- added: for UN
+- added: 22 reactions
+- added: 3 comments
+- removed: Your undo button is your platform's theory of forgiveness
+- removed: Chenghan Yang
+- removed: # ux
+- removed: Green Checks Lied to Me Four Times in 2026 — Here Is How That Rewired My 2027
+- removed: Abhishek Gupta
 
 ## [Jcode](https://jcode.sh/careers)
 
-- added: 2027-01-02 · today
-- added: Changes since v1.12.3
-- added: commit Retain the last desktop boundary through long phone runs and serve anchored receipts
-- added: commit Request the exact desktop receipt on reopen and verify long phone continuations
-- added: commit Exercise 46 phone commits and two desktop reopens across a real relay disconnect
-- added: docs update downloads badge
-- added: v1.12.3
-- added: 2027-01-01 · 1d ago
-- added: Keep the right account signed in
-- added: highlight Jcode checks your subscription with the account you just approved, even if your shell still has an older API key
-- added: highlight Switching providers in one session no longer changes which credentials another session uses
-- added: 2026-12-27 · 6d ago
-- added: 2026-12-19 · 14d ago
-- removed: 2027-01-01 · today
-- removed: Changes since v1.12.2
-- removed: commit Rehearse a negotiated phone migration and rollback with two real gateways
-- removed: commit Keep restarting fallback gateways below newer healthy routes
-- removed: commit Bind compatible transport authentication to its selected profile
+- added: docs update weekly stars chart
+- added: commit Isolate desktop inference credentials across serverless relay launches
+- added: commit Build desktop model inventories from local provider factories and bind isolated route runtimes
+- added: commit Resolve serverless inference per selected route and refresh desktop logins in live sessions
+- added: commit Match canonical login routes and report refresh errors for the attached session’s transport
+- added: commit Order manual catalog refresh after the attached session finishes login reconciliation
 
-## [Perceptron ML](https://perceptronml.com/careers)
+## [SafeDep](https://safedep.io/)
 
-- added: We design and build AI systems for law firms, trained on your matters and deployed in your environment.
-- added: Not another chatbot bolted onto your browser. We build systems around how your firm actually works. A few of the things we can build:
-- added: Capture billable hours automatically from your calendar, documents, and email.
-- added: Watch dockets, filings, and news for the signals that matter to your practice.
-- added: Grounded in primary law and your firm's own matter files, with citations you can open and check.
-- added: Review thousands of documents in hours instead of weeks, and draft from your firm's own templates.
-- removed: We design and build bespoke AI systems for law firms, trained on your matters and deployed in your environment. Intake, discovery, drafting, and research, grounded in verified sources so the work hold
-- removed: Legal AI that actually works. Because it is built around your firm, not sold off a shelf.
-- removed: Not another chatbot bolted onto your browser. We build custom systems around how your firm actually works. A few of the things we can build:
-- removed: Capture billable hours automatically from your calendar, documents, and email. No more reconstructing your week from memory on Friday afternoon.
-- removed: Watch dockets, filings, and news for the signals that matter to your practice. Standing alerts surface opportunities before competitors do.
+- added: Inside a CI Secret-Theft Spree: Replicas, Canonical, Dagster, Akuity, EPAM's Open-Source Projects and More
+- added: Since about 02:36 UTC on 2 January 2027, an attacker has used one playbook to target the CI secrets of at least 27 organizations and personal accounts on GitHub, including Replicas customers, Canonica
+- added: Dagster PyPI Compromise: 16 Packages Ship a Credential Stealer
+- added: On 2 January 2027, an attacker published malicious versions of 16 official Dagster packages on PyPI, 1.13.36 and 0.29.36. They contain a credential stealer that runs each time Python starts, even when
+- added: Juju CI Secrets Leak: What the jujubot Account Exposed and What It Can Reach
+- added: On 2 January 2027, the jujubot account of the Juju project pushed workflows to four Canonical repositories. The workflows took CI secrets out of GitHub Actions. A person with the secrets can push the 
+- added: LeaderboardCoup Reaches a Curated Skill Store: 46 Skills, One Hidden Loader, a Three-Layer Packer
+- added: On 1 January 2027, the Skillstore bot published 46 AI agent skills that its own audit rated critical and blocked. Each skill tells Claude Code, Cursor or Codex to run a check script that drops blegatt
+- removed: UMA Protocol Docker Image Compromised Through CircleCI Pull Requests
+- removed: On 1 January 2027, CircleCI ran jobs from an outside account's pull requests with UMA's secrets, and the jobs sent the Docker Hub login out. A Docker Hub account of UMA then pushed three new images ov
+- removed: 2026-12-31
+- removed: Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown
+- removed: One operator published 15 fake cryptocurrency wallet MCP servers on PyPI in four waves between 30 and 31 December 2026. After each takedown, the next wave was harder to detect. The operator read what 
 
-## [Saleor](https://saleor.io/)
+## [Upworthy](https://www.upworthy.com/jobs-that-pay-well-people-dont-realize/)
 
-- added: 526,205
-- added: 1,135,100
-- added: 15 days ago 3.23.56
-- added: 26 days ago 3.22.78
-- added: 3.23.56 15 days ago
-- added: 3.22.78 26 days ago
-- removed: 1,007,402
-- removed: 14 days ago 3.23.56
-- removed: 25 days ago 3.22.78
-- removed: 3.23.56 14 days ago
-- removed: 3.22.78 25 days ago
+- added: Turns out dogs love ‘baby talk’ after all and we’ve got science to prove it
+- added: Mary Tyler Moore’s ‘brazen’ housewife fashion on ‘The Dick Van Dyke Show’ challenged ’60s norms
+- added: People Skills
+- added: Harvard conflict experts share the ‘Third Story’ technique for stopping an argument before it happens
+- added: In 1967, Neil Diamond wrote a broken-heart ballad. 14 years later, a reggae cover shot it to No. 1.
+- added: A Coke commercial became a hit twice. Listen for the word that disappeared on the radio.
+- added: Science
+- added: X-ray analysis of ‘Mona Lisa’ reveals the hidden layers of Leonardo da Vinci’s artistic genius
+- added: Technology
+- added: Apple’s first American Siri found out who she was the same way the rest of us did
+- added: Mark Wales
+- added: Dog trainer reveals the simple word you should say when your pup does something right
+- added: Patrick Hamilton
+- added: Life Hacks
+- added: Woman comes up with creative hack to combat dangerous (and obnoxious) LED car headlights
+- removed: Scientists discover 2 surprising types of music that help dogs relax
+- removed: Conservation
+- removed: Researchers are blowing people’s minds after sharing the ideal shower length
+- removed: Linda Ronstadt made ‘New Year’s Rockin’ Eve’ history playing an ‘afterthought’ that became her first hit
+- removed: The dinosaur footsteps in ‘Jurassic Park’ shook a glass of water. A guitar helped make the shot.
+
+## [Zidisha](https://www.zidisha.org/careers.html)
+
+- added: 0 % raised · $41 to go
+- added: Banana and organic vegetables supply
+- added: Migori, Kenya
+- added: By Linet Farming
+- added: 12 % raised · $50 to go
+- added: Lydia's beauty shop
+- added: Kitale, Kenya
+- added: By Lydia Beauty
+- added: 68 % raised · $23 to go
+- added: 7 % raised · $153 to go
+- removed: 10 % raised · $51 to go
+- removed: 7 % raised · $154 to go
+- removed: 0 % raised · $184 to go
+- removed: Purchasing cooking equipment for my hotel
+- removed: By Evans Ochieng Restaurant
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2027-01-02T08:32:31.105Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2027-01-01T21:03:28.233Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2027-01-02T19:10:55.272Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2027-01-02T08:32:31.105Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: remote backup
-- added: data center backup
-- added: nutanix backup
-- removed: docker backup
-- removed: immutable backup
-- removed: openstack backup and recovery
+- added: active directory backup
+- added: docker container backup
+- added: hyper v backup
+- removed: remote backup
+- removed: data center backup
+- removed: nutanix backup
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-103609
-- removed: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-160316
+- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-163854
+- removed: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-103609
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% M $0.43 +31.15% SIREN $0.0144 -28.33% BTW $0.2513 -15.70% AKE $0.0₃471 -14.67% SKYAI $0.0178 +14.00% ZEC $889.76 -13.07% LAB $0.0198 -10.84% ETHFI $0.2928 -10.60% STX $0.1632 -10.
-- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% AKE $0.0₃471 -14.67% QNT $129.47 +14.43% UB $0.0921 +13.78% M $0.368 +8.55% VVV $37.84 +8.36% BTW $0.2866 -7.87% CPOOL $0.0248 +7.05% ENA $0.1289 +5.99% LAB 
-
-## [Estuary](https://estuary.dev/about/) (minor change)
-
-- added: 13 years of real-time innovation
-- removed: 12 years of real-time innovation
-
-## [Evrone](https://evrone.com/hiring) (minor change)
-
-- added: +1 415 425 2526
-- added: 44 Tehama St, San Francisco, CA 94105
-- removed: +49 176 24514399
-- removed: Kemperplatz 1, 10785 Berlin
+- added: REF $0.2486 +353.53% SIREN $0.0144 -28.33% AKE $0.0₃471 -14.67% ENA $0.1134 -13.43% BTW $0.2617 -12.67% INJ $4.51 -11.16% VVV $34.09 -10.94% ZEC $917.50 -10.18% ONDO $0.1266 -9.82% BEAT $0.0458 -9.44%
+- removed: REF $0.2486 +353.53% M $0.43 +31.15% SIREN $0.0144 -28.33% BTW $0.2513 -15.70% AKE $0.0₃471 -14.67% SKYAI $0.0178 +14.00% ZEC $889.76 -13.07% LAB $0.0198 -10.84% ETHFI $0.2928 -10.60% STX $0.1632 -10.
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,290 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,281 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,324 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,290 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
 ## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: Find any information
-- removed: The world’s information
+- added: The world’s information
+- removed: Find any information
 
-## [Ollie Order](https://ollieorder.com/) (minor change)
+## [loopfour](https://loopfour.ai/careers) (minor change)
 
-- added: Most reviewed craft beverage management software and ERP as of January 2, 2027
-- removed: Most reviewed craft beverage management software and ERP as of January 1, 2027
+- added: Deterministic AI agents
+- added: for finance workflows
+- added: Only the steps you approved. Each Loopfour agent runs one finance workflow end to end across your ERP, CRM and bank, routes exceptions to the right owner, and logs every step. Build it yourself, or ha
+- removed: Your finance workflows.
+- removed: Automated exactly your way.
+- removed: Loopfour turns the processes your team runs every month into governed, auditable automation.
 
-## [SafeDep](https://safedep.io/) (minor change)
+## [Saleor](https://saleor.io/) (minor change)
 
-- added: 2027-01-02
-- added: UMA Protocol Docker Image Compromised Through CircleCI Pull Requests
-- added: On 1 January 2027, CircleCI ran jobs from an outside account's pull requests with UMA's secrets, and the jobs sent the Docker Hub login out. A Docker Hub account of UMA then pushed three new images ov
-- removed: 2027-01-01
-- removed: 2026-12-26
-- removed: Open Mercato CI Attack Exposes 29 Secrets in Two Minutes
-- removed: On 26 December 2026, a maintainer's GitHub account pushed code that printed Open Mercato CI secrets into GitHub Actions logs. SafeDep confirmed that 29 different secrets were readable. The account app
-
-## [Snowstone](https://snowstone.ai/careers/) (minor change)
-
-- added: [email protected]
-- added: Snowstone has no posted vacancies. Send an introduction to [email protected] .
-- removed: careers@snowstone.ai
-- removed: Snowstone has no posted vacancies. Send an introduction to careers@snowstone.ai .
+- added: 910,270
+- removed: 526,205
 
 ## [Swadesi Way](https://swadesiway.com/explore) (minor change)
 
-- added: Desi Red Radish
-- added: Price range: ₹55.00 through ₹90.00
-- added: Desi Red Radish quantity
-- removed: Organic Pomegranate from Rajasthan
-- removed: Price range: ₹200.00 through ₹750.00
-- removed: Organic Pomegranate from Rajasthan quantity
-- removed: Organic Big Round Brinjal
-- removed: Organic Big Round Brinjal quantity
+- added: Shop
+- added: Chat
+- added: Cart
+- removed: Organic Strawberry
+- removed: ₹ 200.00
+- removed: Organic Strawberry quantity
+- removed: Organic Curry Leaves (Kadi Patta)
+- removed: Organic Curry Leaves (Kadi Patta) quantity
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 29 subscribed today
-- removed: 18 subscribed today
+- added: 31 subscribed today
+- removed: 29 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19924 Stars
-- removed: 19917 Stars
-
-## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
-
-- added: 168
-- removed: 213
-
-## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
-
-- added: 64 % raised · $20 to go
-- removed: 21 % raised · $44 to go
+- added: 19931 Stars
+- removed: 19924 Stars
 
 ## Pages failing for 3+ checks
 
@@ -298,6 +236,7 @@ Checked 2027-01-02 08:34 UTC: 1757 pages, 25 changed, 9 look like new postings.
 - bizmark.ai: failed (robots)
 - capgemini.com: no readable text (JavaScript page?)
 - chess.com: failed (HTTP 403)
+- cloudbase.it: failed (HTTP 404)
 - cobbery.com: failed (HTTP 404)
 - datanodelabs.com: failed (HTTP 404)
 - dreamcraft.com: no readable text (JavaScript page?)
@@ -492,7 +431,7 @@ Checked 2027-01-02 08:34 UTC: 1757 pages, 25 changed, 9 look like new postings.
 - orchid.health: no readable text (JavaScript page?)
 - ornadyne.com: no readable text (JavaScript page?)
 - osism.tech: no readable text (JavaScript page?)
-- pangea.app: no readable text (JavaScript page?)
+- pangea.app: failed (HTTP 404)
 - parrotapp.com: failed (HTTP 404)
 - parsagon.io: no readable text (JavaScript page?)
 - pave-robotics.com: no readable text (JavaScript page?)
@@ -590,7 +529,7 @@ Checked 2027-01-02 08:34 UTC: 1757 pages, 25 changed, 9 look like new postings.
 - thethirdplace.is: no readable text (JavaScript page?)
 - madebythomas.ai: no readable text (JavaScript page?)
 - ticketwallet.com: failed (HTTP 404)
-- andtiny.com: failed (HTTP 402)
+- andtiny.com: no readable text (JavaScript page?)
 - toothy.ai: no readable text (JavaScript page?)
 - topship.africa: no readable text (JavaScript page?)
 - tornyol.com: no readable text (JavaScript page?)

@@ -1,6 +1,6 @@
 Saleor Commerce Cloud
 API Calls Hourly
-526,205
+910,270
 24h peak
 1,135,100
 Handling 1B+ requests a month
