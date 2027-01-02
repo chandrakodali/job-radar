@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**56 jobs**, newest first. Updated Sat Jan 2, 11:30 AM CST from 17,114 company job boards and other sources.
+**56 jobs**, newest first. Updated Sat Jan 2, 11:37 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,117 matching jobs that job sites and feeds listed this week, 894 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (13)](#monday-dec-28-13) · [Sun 27 (1)](#sunday-dec-27-1)
 
@@ -100,6 +102,8 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:23 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/38f657d0-7ed5-494a-a559-c402e4373ec7) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
+| 11:17 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/81182474-80d5-460c-b959-799f2a2624fa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 1:04 AM | [Senior Robotics Software Engineer, Runtime & Reliability](https://jobs.ashbyhq.com/Relling/5cd1d353-bba2-4d1c-bd7a-a4c60ac489d3) | Relling | San Francisco (onsite) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 7:12 PM | [Systems Administrator / Information Assurance Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767072) | RSC2 INC | Fort Detrick, MD, United States | 45 | rules: 3+ yrs exp; needs: Security Clearance |
 | 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 45 | rules: 3+ yrs exp; needs: Top Secret clearance |
@@ -213,12 +217,10 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 | 11:00 PM | [Senior DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/candidateportal/jobs/17672) | Kgs | Chantilly, VA, US; Washington, DC, US (remote) | 42 | rules: 5+ yrs exp; senior title; needs: Public Trust Clearance |
 | 6:00 PM | [Sr. DevOps Engineer](https://ekpl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2533) | Ekpl Fa Us6 Oraclecloud Com | Burlington, MA, United States | 40 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 11:47 AM | [Infrastructure & Cloud Engineer](https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c) | AnaVation | Chantilly, VA (onsite) | 50 | rules: 5+ yrs exp; needs: security clearance |
-| 11:05 AM | [Founding Engineer, Infrastructure](https://jobs.ashbyhq.com/Clera/0e43c634-1dd5-48d2-8172-0847dce5f008) | Clera | San Francisco (onsite) | 55 | rules: 9+ yrs exp; sponsors visas; asks for 9+ years of experience |
 | 10:36 AM | [Senior Cloud Platform Engineer - Control Plane](https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d) | ClickHouse | United States (remote) | 42 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 1:00 AM | [Senior Network Engineer](https://jobs.dayforcehcm.com/en-US/cosm/CANDIDATEPORTAL/jobs/6107) | Cosm | Inglewood, CA, US | 23 | rules: 10+ yrs exp; senior title; asks for 10+ years of experience |
 | 11:00 PM | [EPM  Financial Systems Administrator](https://jobs.dayforcehcm.com/en-US/aep/CANDIDATEPORTAL/jobs/6404) | Aep | Blaine, MN, US (remote) | 27 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 3:34 PM | [Senior Build Reliability Engineer, Spacecraft Re-Entry Vehicles](https://job-boards.greenhouse.io/vardaspace/jobs/8243567003?gh_jid=8243567003) | Varda Space | El Segundo, California, United States | 60 | rules: entry-level title; 5+ yrs exp; senior title; E-Verify; needs: … |
-| 11:15 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
 | 9:45 AM | [DevOps Software Engineer III - CI/CD Release Automation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819919) | JP Morgan Chase | Palo Alto, CA, United States | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 | 7:36 AM | [Senior Infrastructure Engineer](https://jobs.workable.com/view/vY2ZeaaFxNnSKahKqC8PTt/hybrid-senior-infrastructure-engineer-in-wdm-at-zirous) | Zirous | WDM, Iowa (hybrid) | 38 | rules: 5+ yrs exp; senior title; asks for 5+ years of experience |
 
