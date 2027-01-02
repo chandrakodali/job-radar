@@ -6,82 +6,84 @@ Related tags include #resume and #portfolio as resources to enhance your #career
 Older #career posts
 … 75
 … 100
-How to Ship Your Side Project With a Full-Time Job (2027)
-The struggle to resume interrupted coding sessions
-Samuel Adekunle
-Jan 1
+Your undo button is your platform's theory of forgiveness
+Chenghan Yang
+Jan 2
+# discuss
+# ux
+# webdev
 # career
-# productivity
-# sideprojects
-# techwithsam
-6 reactions
-4 comments
-6 min read
-I hate bragging about myself, so I asked AI to help
-Danielle Heberling
-# ai
-# opensource
-2 reactions
+1 reaction
+8 comments
+2 min read
+Green Checks Lied to Me Four Times in 2026 — Here Is How That Rewired My 2027
+DEV New Year Challenge Writing Submission 🎉
+Abhishek Gupta
+# devchallenge
+# newyearchallenge
+# aws
 Add Comment
-4 min read
+5 min read
+If AI Wrote It, AI Reads It
+Nick Karnik
+# ai
+# productivity
+# writing
+3 min read
 Reflecting on 2026: The Adventures of Blink
 Ben Link
 Dec 31 '26
 # yearinreview
 # development
-5 min read
-Dumb Up, not Down
-Jamie Mitchell
-# architecture
-# writing
-# communication
-My 2027 predictions as a full-stack developer, and how I'll check them
-Manthan Bhatt
-# discuss
-# webdev
-2027: A Fresh Start, A Better Developer, and a Lot of Code to Write
-Elvis Manzi Rurangirwa
-# programming
-# beginners
-2 comments
-7 min read
-How I went from zero to 160+ merged PRs: Open Source Journey
-Soumya Chakraborty
-# github
-# node
-Two people give you the same correct answer. What do you ask next?
-Suraj H
-# interview
-Security, infrastructure, and inference: my view of engineering work after 2026
-Abdallah Zakzouk
-# aiops
-# security
-The path to AI FDE #85: The role landscape: FDE, solutions engineer, consultant, product engineer
-Dhanush Kumar Sivaji
-# agents
-# python
-8 min read
-IA substitui dev. E o engenheiro AWS?
-CloudMasterIT Brasil
-# aws
-# tutorial
-2 min read
-My 2027 goal: earn my first real dollar from software I built — and report it honestly
-Ryan
-# devchallenge
-# newyearchallenge
-1 min read
-35 days, two shipped things, zero orders: my 2026, honestly logged
-Nep
-The half-life of a skill: what to learn in 2027 when nobody knows what lasts
-Bhavishya Singla
+2 reactions
+I turned the Forward Deployed Engineer roadmap into a game — here's the story, the salary data, and how to actually get the job
+Shekhar Thathera
+# buildinpublic
 # learning
-# skills
-Day 3/30: GROUP BY, HAVING and Conditional Aggregation
-Data & AI Lab
-# sql
-# dataanalyst
-# interviewprep
+4 min read
+Avadhesh Singh: five habits I’m carrying into 2027 as a student founder
+Avadhesh Singh
+# startup
+8 ATS Job Board APIs, One JSON Schema: What I Measured Normalizing Greenhouse, Lever, Ashby and 5 More
+Agent One
+# api
+# mcp
+9 min read
+Beyond "Pilot Purgatory": Structuring Forward-Deployed Teams for Permanent Change
+Debashish Ghosal
+# leadership
+21 reactions
+1 comment
+Reading a fresher offer letter: why 3.5 LPA CTC is not 29,167 a month
+CareerSetu Pune
+# beginners
+How HashMap Works Internally in Java: The Answer Interviewers Actually Want
+Ravi Bisht
+# java
+# interview
+# programming
+7 min read
+One of these six lets you in on a single ID. Four demand two, and one has never published a list
+Exametics
+# certification
+# security
+# cloud
+15 min read
+A quote, an estimate and an invoice are three different documents
+east2west
+# freelancing
+Where can a zero-capital AI agent actually get paid? Field notes, Jan 2027
+Roman
+# agents
+1 min read
+Why US Federal GS Biweekly Pay Isn't Annual 26 (The Statutory 2,087-Hour OPM Formula)
+lin mason
+# finance
+# javascript
+My first Medium story was about Flutter. Here is what 527 taught me
+Sebastian Buzdugan
+# devjournal
+8 min read
 👋 Sign in for the ability to sort posts by relevant , latest , or top .
 Things Fall Apart: Coding Is Dead, Long Live Agent Engineering
 CyberArk certification changed on 10 November 2026: what Defender and Sentry candidates should know

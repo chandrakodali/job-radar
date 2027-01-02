@@ -242,16 +242,21 @@ Get Jcode Desktop
 Changelog
 Releases and changelog . Full history on GitHub releases .
 Unreleased
-2027-01-01 · today
-Changes since v1.12.2
+2027-01-02 · today
+Changes since v1.12.3
 Automatically listed from commit messages.
-commit Rehearse a negotiated phone migration and rollback with two real gateways
-commit Keep restarting fallback gateways below newer healthy routes
-commit Bind compatible transport authentication to its selected profile
-commit Use the approved Jcode account after login and preserve it on unrelated 401s
+commit Retain the last desktop boundary through long phone runs and serve anchored receipts
+commit Request the exact desktop receipt on reopen and verify long phone continuations
+commit Exercise 46 phone commits and two desktop reopens across a real relay disconnect
+docs update downloads badge
+v1.12.3
+2027-01-01 · 1d ago
+Keep the right account signed in
+Release highlights.
+highlight Jcode checks your subscription with the account you just approved, even if your shell still has an older API key
+highlight Switching providers in one session no longer changes which credentials another session uses
 v1.12.2
 Keep Cloud work moving through planned updates
-Release highlights.
 highlight Compatible Cloud turns can move to a new runtime after a tool finishes, without repeating the command or resending your message
 highlight Cloud shows the current and target runtime, the connection protocol needed, and what is keeping a turn on its original server
 highlight Cloud starts a verified client update only when a newer connection protocol is required. A routine runtime change no longer triggers the startup installer
@@ -261,13 +266,13 @@ highlight If a device running your model briefly loses its Cloud connection, Jco
 highlight New Cloud sessions can use an existing authorized Cloud login when you have not chosen a model or provider and have no local credentials configured
 highlight On a compatible shared computer, Jcode can reconnect to a running Bash command or collect its result after a short outage without starting it twice
 v1.12.0
-2026-12-27 · 5d ago
+2026-12-27 · 6d ago
 One chat across your phone and computer
 highlight If your computer goes offline, follow an eligible hosted OpenAI or Claude reply on your phone and continue in the same chat
 highlight Start a session from your phone in the project or home folder on your connected computer, or fork a saved conversation there
 highlight Give one trusted Cloud chat full shell and file access as your user with jcode server share --session <chat-id> until you press Ctrl+C
 v1.11.7
-2026-12-19 · 13d ago
+2026-12-19 · 14d ago
 highlight Separate incomplete legacy sessions from priced telemetry and require transport evidence
 highlight Preserve missing lifecycle counters as NULL in D1 without changing response rollups
 highlight Preserve private root-worker prices and invalidate hosted serving evidence on every call and retry
@@ -279,13 +284,4 @@ highlight Keep hosted dashboard previews out of replayed measurements and cost c
 v1.11.6
 highlight Preserve missing counters and ambiguous attempt receipts in provider diagnostics
 highlight Track native cache layout across reverse inference, agent attempts and inline usage
-v1.11.5
-highlight Settle TUI usage from observed requests and restore only covered session receipts
-highlight Replace stale usage on a silent final attempt and publish late cache TTLs
-highlight Share the terminal CLI receipt shape and document pricing coverage across wrappers
-highlight Replace stale SDK usage after silent legacy provider attempts
-highlight Normalize ACP prompts at request boundaries and require full coverage for turn usage
-highlight Report measured simple completion retries separately
-highlight Preserve prompt coverage and exact response estimates in harness and SDK snapshots
-highlight Sum normalized prompts and recorded estimates only for covered history turns
 in maintenance

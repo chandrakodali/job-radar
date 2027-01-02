@@ -5,45 +5,45 @@ OpenAI News
 66.9K
 The OpenAI blog
 openai.com
-NASA Astronomy Picture of the Day
-68.4K
-science.nasa.gov
 Andrej Karpathy - YouTube
-65K
+65.1K
 youtube.com
+NASA Astronomy Picture of the Day
+68.5K
+science.nasa.gov
 Trending repositories on GitHub today · Git…
-66.6K
+66.7K
 Trending repositories on GitHub today · GitHub
 github.com
-Magnum Photos
-64.1K
-Magnum is a community of thought, a shared human quality, a curiosity about what is going on in…
-magnumphotos.com
 Twitter @OpenAI
-65.8K
+65.9K
 OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We…
 x.com
+Magnum Photos
+64.2K
+Magnum is a community of thought, a shared human quality, a curiosity about what is going on in…
+magnumphotos.com
 Pavel Durov - Telegram Channel
-63.2K
+63.3K
 Founder/CEO/Owner of Telegram.Founder of TON/Gram.Half-part troll.
 t.me
 Trump’s Truth - Latest Posts
 Archive of Donald Trump's TRUTH Social posts
 trumpstruth.org
 The GitHub Blog
-63K
+63.1K
 Updates, ideas, and inspiration from GitHub to help developers build and design software.
 blog.github.com
 Mark Zuckerberg (@zuck) on Threads
-62.9K
+63K
 Mostly superintelligence and MMA takes
 threads.com
 Ahead of AI
-65.6K
+65.7K
 I write Ahead of AI to help you keep up with machine learning research. I focus on large langua…
 magazine.sebastianraschka.com
 Bluesky (@bsky.app) — Bluesky
-62.6K
+62.7K
 official Bluesky account (check username👆) Bugs, feature requests, feedback: support@bsky.app
 bsky.app
 Trusted by teams at

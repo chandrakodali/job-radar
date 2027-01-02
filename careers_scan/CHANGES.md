@@ -1,255 +1,262 @@
 # Careers page changes
 
-Checked 2027-01-01 21:05 UTC: 1757 pages, 24 changed, 9 look like new postings.
-
-## [80,000 Hours](https://80000hours.org/about/work-with-us/)
-
-- added: Open roles
-- added: Finance and Technical Operations Associate
-- removed: Operations roles
+Checked 2027-01-02 08:34 UTC: 1757 pages, 25 changed, 9 look like new postings.
 
 ## [Aspora](https://aspora.com/)
 
-- added: Remitly gives ₹ 595.36 less
-- added: ₹ 1,18,034.64
-- added: ₹ 1,17,988.02
-- added: ₹ 1,17,800.00
-- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 1 Jan 2027, 9:01 PM UK time.
-- removed: Remitly gives ₹ 505.54 less
-- removed: ₹ 1,18,124.46
-- removed: ₹ 1,18,077.56
-- removed: ₹ 1,17,900.00
-- removed: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 1 Jan 2027, 8:55 AM UK time.
+- added: £1 = ₹118.61
+- added: INR 1,18,610 .00
+- added: Remitly gives ₹ 575.36 less
+- added: ₹1,18,610
+- added: + ₹1,18,610.00
+- added: ₹ 1,18,610.00
+- added: Based on sending £1,000 from the UK. *Aspora is shown with zero fee; other providers include their fees. Last updated 2 Jan 2027, 8:30 AM UK time.
+- removed: £1 = ₹118.63
+- removed: INR 1,18,630 .00
+- removed: Remitly gives ₹ 595.36 less
+- removed: ₹1,18,630
+- removed: + ₹1,18,630.00
 
 ## [Coingape](https://coingape.com/careers/)
 
-- added: $49,481
-- added: ▼ 2.81%
-- added: $1,619
-- added: ▼ 0.95%
-- added: $464
-- added: ▼ 1.97%
-- added: ▼ 2.37%
-- added: $0.7500
-- added: ▼ 1.28%
-- added: $0.9997
-- added: ▲ 0.01%
-- added: $0.1291
-- added: ▼ 0.86%
-- added: $0.0467
-- added: ▼ 2.80%
-- removed: $50,871
-- removed: ▲ 4.58%
-- removed: $1,633
-- removed: ▲ 3.77%
-- removed: $473
+- added: $46,928
+- added: ▼ 4.91%
+- added: $1,526
+- added: ▼ 4.73%
+- added: $446
+- added: ▼ 3.54%
+- added: $57
+- added: ▼ 4.44%
+- added: $0.7180
+- added: ▼ 3.28%
+- added: ▼ 0.00%
+- added: $0.1193
+- added: ▼ 4.95%
+- added: $0.0437
+- added: ▼ 5.92%
+- removed: $49,481
+- removed: ▼ 2.81%
+- removed: $1,619
+- removed: ▼ 0.95%
+- removed: $464
+
+## [dbt Labs](https://www.getdbt.com/about-us/careers)
+
+- added: People Systems Engineer, AI Transformation
+- added: Senior Systems Engineer, People Systems - Payroll, Time & Absence
+- removed: Senior People Systems Engineer
+- removed: Senior Systems Engineer
+
+## [Employment Hero](https://employmenthero.com/jobs/)
+
+- added: Community Support Worker
+- added: Ready Enable Pty Ltd
+- added: Inner West Council, New South Wales
+- added: • A$41 – A$55
+- added: Casual
+- added: Housekeeping Supervisor – Surfers Paradise
+- added: Ozone Complete Property Services Pty Ltd
+- added: Surfers Paradise, Queensland 4217
+- added: • A$28 – A$42
+- added: Housekeeping Room Attendants – Surfers Paradise
+- added: • A$27 – A$41
+- added: Housekeeping Room Attendants – Brisbane
+- added: Brisbane, Queensland 4000
+- added: Housekeeping Supervisor – Brisbane
+- added: Assistant Housekeeping Manager – Melbourne CBD
+- removed: Services Manager
+- removed: Julyardi Aboriginal Corporation
+- removed: South Hedland, Western Australia 6722
+- removed: • A$120k – A$130k
+- removed: Administration Assistant
+
+## [Folo](https://folo.is/careers.html)
+
+- added: 65.1K
+- added: 68.5K
+- added: 66.7K
+- added: 65.9K
+- added: 64.2K
+- added: 63.3K
+- added: 63.1K
+- added: 65.7K
+- added: 62.7K
+- removed: 68.4K
+- removed: 65K
+- removed: 66.6K
+- removed: 64.1K
+- removed: 65.8K
 
 ## [Forem](https://dev.to/t/career)
 
-- added: How to Ship Your Side Project With a Full-Time Job (2027)
-- added: The struggle to resume interrupted coding sessions
-- added: Samuel Adekunle
-- added: # sideprojects
-- added: # techwithsam
-- added: 6 reactions
-- added: 6 min read
-- added: I hate bragging about myself, so I asked AI to help
-- added: Danielle Heberling
-- added: Dumb Up, not Down
-- added: Jamie Mitchell
-- added: # architecture
-- added: # writing
-- added: # communication
-- added: My 2027 predictions as a full-stack developer, and how I'll check them
-- removed: Trying to Get Hired While AI Writes the Code?
-- removed: Google tests AI debugging skills in interviews
-- removed: Lauren Lee👩🏼‍💻
-- removed: for CodeNewbie Podcast
-- removed: Dec 28 '26
+- added: Your undo button is your platform's theory of forgiveness
+- added: Chenghan Yang
+- added: Jan 2
+- added: # ux
+- added: 1 reaction
+- added: 8 comments
+- added: Green Checks Lied to Me Four Times in 2026 — Here Is How That Rewired My 2027
+- added: DEV New Year Challenge Writing Submission 🎉
+- added: Abhishek Gupta
+- added: If AI Wrote It, AI Reads It
+- added: Nick Karnik
+- added: 3 min read
+- added: I turned the Forward Deployed Engineer roadmap into a game — here's the story, the salary data, and how to actually get the job
+- added: Shekhar Thathera
+- added: # buildinpublic
+- removed: How to Ship Your Side Project With a Full-Time Job (2027)
+- removed: The struggle to resume interrupted coding sessions
+- removed: Samuel Adekunle
+- removed: Jan 1
+- removed: # sideprojects
 
 ## [Jcode](https://jcode.sh/careers)
 
-- added: 2027-01-01 · today
-- added: Changes since v1.12.2
-- added: commit Rehearse a negotiated phone migration and rollback with two real gateways
-- added: commit Keep restarting fallback gateways below newer healthy routes
-- added: commit Bind compatible transport authentication to its selected profile
-- added: commit Use the approved Jcode account after login and preserve it on unrelated 401s
-- added: v1.12.2
-- added: Keep Cloud work moving through planned updates
-- added: highlight Compatible Cloud turns can move to a new runtime after a tool finishes, without repeating the command or resending your message
-- added: highlight Cloud shows the current and target runtime, the connection protocol needed, and what is keeping a turn on its original server
-- added: highlight Cloud starts a verified client update only when a newer connection protocol is required. A routine runtime change no longer triggers the startup installer
-- added: v1.12.1
-- added: Keep the same reply through a brief disconnect
-- added: highlight If a device running your model briefly loses its Cloud connection, Jcode can rejoin the original request for up to 30 seconds without sending your prompt again
-- added: highlight New Cloud sessions can use an existing authorized Cloud login when you have not chosen a model or provider and have no local credentials configured
-- removed: Changes since v1.12.0
-- removed: test verify the candidate revision before canary turns
-- removed: feat scope mobile close requests to idle opted-in views
-- removed: feat distinguish provider, Jcode and unclear failures
-- removed: perf release hidden transcript bodies during remote startup
+- added: 2027-01-02 · today
+- added: Changes since v1.12.3
+- added: commit Retain the last desktop boundary through long phone runs and serve anchored receipts
+- added: commit Request the exact desktop receipt on reopen and verify long phone continuations
+- added: commit Exercise 46 phone commits and two desktop reopens across a real relay disconnect
+- added: docs update downloads badge
+- added: v1.12.3
+- added: 2027-01-01 · 1d ago
+- added: Keep the right account signed in
+- added: highlight Jcode checks your subscription with the account you just approved, even if your shell still has an older API key
+- added: highlight Switching providers in one session no longer changes which credentials another session uses
+- added: 2026-12-27 · 6d ago
+- added: 2026-12-19 · 14d ago
+- removed: 2027-01-01 · today
+- removed: Changes since v1.12.2
+- removed: commit Rehearse a negotiated phone migration and rollback with two real gateways
+- removed: commit Keep restarting fallback gateways below newer healthy routes
+- removed: commit Bind compatible transport authentication to its selected profile
 
-## [Mahaana Wealth](https://www.mahaana.com/careers)
+## [Perceptron ML](https://perceptronml.com/careers)
 
-- added: Careers
-- added: Join us in digitizing the wealth management space.
-- added: Current openings
-- added: Sales Karachi, On-site
-- added: Corporate Training Specialist / Financial Educator As Mahaana’s Corporate Training Specialist and Financial Educator, you will drive trust and lead generation through financial literacy…
-- added: View job
-- added: Engineering Karachi, On-site
-- added: Senior Software Engineer As Mahaana’s Senior Software Engineer, you will help build and deliver software using a modern, AI-assisted development workflow. You…
-- added: Product Karachi, On-site
-- added: Technical Business Analyst We are looking for a Technical Business Analyst to own the quality of our requirements and confirm that what we deliver meets them. In…
-- added: Business Development / Partnerships Manager As Mahaana’s Business Development and Partnerships Manager, you will scale our B2B revenue through corporate partnerships, building on…
-- added: Marketing Karachi, On-site
-- added: Performance Marketing Specialist As Mahaana’s Performance Marketing Specialist, you will own all paid acquisition channels and drive customer growth while maintaining…
-- added: Social Media Manager / Community Manager As Mahaana’s Social Media and Community Manager, you will be the voice of our brand across all social platforms, creating engaging…
-- added: Product Marketing Manager As Mahaana’s Product Marketing Manager, you will bridge product and market, owning positioning, messaging, and go-to-market strategy for…
-- removed: Join us in digitizing the wealth management space
-- removed: CAREERS AT MAHAANA
-- removed: Job openings
-- removed: View Job
-- removed: Senior Software Engineer
+- added: We design and build AI systems for law firms, trained on your matters and deployed in your environment.
+- added: Not another chatbot bolted onto your browser. We build systems around how your firm actually works. A few of the things we can build:
+- added: Capture billable hours automatically from your calendar, documents, and email.
+- added: Watch dockets, filings, and news for the signals that matter to your practice.
+- added: Grounded in primary law and your firm's own matter files, with citations you can open and check.
+- added: Review thousands of documents in hours instead of weeks, and draft from your firm's own templates.
+- removed: We design and build bespoke AI systems for law firms, trained on your matters and deployed in your environment. Intake, discovery, drafting, and research, grounded in verified sources so the work hold
+- removed: Legal AI that actually works. Because it is built around your firm, not sold off a shelf.
+- removed: Not another chatbot bolted onto your browser. We build custom systems around how your firm actually works. A few of the things we can build:
+- removed: Capture billable hours automatically from your calendar, documents, and email. No more reconstructing your week from memory on Friday afternoon.
+- removed: Watch dockets, filings, and news for the signals that matter to your practice. Standing alerts surface opportunities before competitors do.
 
-## [ownCloud](https://owncloud.com/career/)
+## [Saleor](https://saleor.io/)
 
-- added: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798836804 uolcn 1798836804 wo@kr 1798836804 
-- added: Please send us your application via e-mail to moc.d 1798836804 uolcn 1798836804 wo@kr 1798836804 ow 1798836804 – We will get back to you as soon as possible.
-- removed: Join our team and use the opportunity to develop your creative ideas. Fun at work, flexibility and above average compensation guaranteed. Apply here moc.d 1798746479 uolcn 1798746479 wo@kr 1798746479 
-- removed: Please send us your application via e-mail to moc.d 1798746479 uolcn 1798746479 wo@kr 1798746479 ow 1798746479 – We will get back to you as soon as possible.
-
-## [Session](https://getsession.com/about)
-
-- added: Professional coaching, made accessible to all.
-- added: We started Session because the best leaders we worked with all had one thing in common: someone to think out loud with. Good coaching shouldn’t be reserved for the top floor.
-- added: Today we match leaders and teams with vetted business coaches all over the world, run strengths-based leadership programs, and build the platform that holds it all together.
-- added: Our vision is a world with great leadership and sustainable organizations. We’d love to help you build yours.
-- added: Pernille, Mikkel and Aske Hippe Brun Founders of Session
-- added: countries our coaches are based in
-- added: vetted coaches
-- added: 200+
-- added: sessions delivered
-- added: 2,300+
-- added: Our values
-- added: The same five values guide how we coach, how we build the product and how we treat each other.
-- added: Read our guide to the values →
-- added: Strengths focus
-- added: We look for strengths in people, systems and structures, and build on them.
-- removed: Sign in
-- removed: Session in a
-- removed: Nutshell
-- removed: Session offers online business coaching all over the world as well as strengths-based leadership- and organizational development with a global team of coaches and consultants. Session’s software platf
-- removed: What we do
-
-## [Zidisha](https://www.zidisha.org/careers.html)
-
-- added: 309,863
-- added: $21,519,581
-- added: 464,910
-- added: 21 % raised · $44 to go
-- added: 9 % raised · $119 to go
-- added: 0 % raised · $155 to go
-- added: Foodstuffs for my eatery business
-- added: By Sharon Restaurant
-- removed: 309,861
-- removed: $21,519,297
-- removed: 464,896
-- removed: 0 % raised · $56 to go
-- removed: 0 % raised · $131 to go
+- added: 526,205
+- added: 1,135,100
+- added: 15 days ago 3.23.56
+- added: 26 days ago 3.22.78
+- added: 3.23.56 15 days ago
+- added: 3.22.78 26 days ago
+- removed: 1,007,402
+- removed: 14 days ago 3.23.56
+- removed: 25 days ago 3.22.78
+- removed: 3.23.56 14 days ago
+- removed: 3.22.78 25 days ago
 
 ## [Asha Health](https://careers.asha.health/) (minor change)
 
-- added: {"message":"I am alive","env":"production","timestamp":"2027-01-01T21:03:28.233Z"}
-- removed: {"message":"I am alive","env":"production","timestamp":"2027-01-01T08:57:10.056Z"}
+- added: {"message":"I am alive","env":"production","timestamp":"2027-01-02T08:32:31.105Z"}
+- removed: {"message":"I am alive","env":"production","timestamp":"2027-01-01T21:03:28.233Z"}
 
 ## [Bacula Systems](https://www.baculasystems.com/company/careers/) (minor change)
 
-- added: docker backup
-- added: immutable backup
-- added: openstack backup and recovery
-- removed: offsite backup
-- removed: bare metal restore
-- removed: ndmp backup
+- added: remote backup
+- added: data center backup
+- added: nutanix backup
+- removed: docker backup
+- removed: immutable backup
+- removed: openstack backup and recovery
 
 ## [Casco](https://casco.com/careers) (minor change)
 
-- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-160316
-- removed: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-160018
+- added: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-103609
+- removed: Latest: Cutting Our Monorepo Deploy Time from 54 Minutes to 18 Read more → Latest CVE alert: CVE-2026-160316
 
 ## [DappRadar](https://dappradar.com/careers) (minor change)
 
-- added: REF $0.2486 +353.53% SIREN $0.0144 -28.33% AKE $0.0₃471 -14.67% QNT $129.47 +14.43% UB $0.0921 +13.78% M $0.368 +8.55% VVV $37.84 +8.36% BTW $0.2866 -7.87% CPOOL $0.0248 +7.05% ENA $0.1289 +5.99% LAB 
-- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% M $0.3307 -23.00% AKE $0.0₃471 -14.67% SKYAI $0.0153 -14.38% WLD $0.2343 -8.82% AERO $0.3952 -7.97% UB $0.0879 +7.19% CPOOL $0.0248 +7.05% MORPHO $1.46 -6.66
+- added: REF $0.2486 +353.53% M $0.43 +31.15% SIREN $0.0144 -28.33% BTW $0.2513 -15.70% AKE $0.0₃471 -14.67% SKYAI $0.0178 +14.00% ZEC $889.76 -13.07% LAB $0.0198 -10.84% ETHFI $0.2928 -10.60% STX $0.1632 -10.
+- removed: REF $0.2486 +353.53% SIREN $0.0144 -28.33% AKE $0.0₃471 -14.67% QNT $129.47 +14.43% UB $0.0921 +13.78% M $0.368 +8.55% VVV $37.84 +8.36% BTW $0.2866 -7.87% CPOOL $0.0248 +7.05% ENA $0.1289 +5.99% LAB 
+
+## [Estuary](https://estuary.dev/about/) (minor change)
+
+- added: 13 years of real-time innovation
+- removed: 12 years of real-time innovation
 
 ## [Evrone](https://evrone.com/hiring) (minor change)
 
-- added: +49 176 24514399
-- added: Kemperplatz 1, 10785 Berlin
-- removed: +1 415 425 2526
-- removed: 44 Tehama St, San Francisco, CA 94105
+- added: +1 415 425 2526
+- added: 44 Tehama St, San Francisco, CA 94105
+- removed: +49 176 24514399
+- removed: Kemperplatz 1, 10785 Berlin
 
 ## [Langfuse](https://langfuse.com/careers) (minor change)
 
-- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,281 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
-- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,273 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- added: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,290 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
+- removed: Langfuse is the most widely adopted open-source LLM engineering platform , used by 50,000+ companies , with 39,281 GitHub stars , 65M+ SDK installs per month , and 38 M+ Docker pulls . Trusted by 21 o
 
-## [Preseen](https://preseen.com/) (minor change)
+## [Leadbay](https://leadbay.ai/) (minor change)
 
-- added: 1st of 1,390
-- removed: 1st of 1,378
+- added: Find any information
+- removed: The world’s information
+
+## [Ollie Order](https://ollieorder.com/) (minor change)
+
+- added: Most reviewed craft beverage management software and ERP as of January 2, 2027
+- removed: Most reviewed craft beverage management software and ERP as of January 1, 2027
 
 ## [SafeDep](https://safedep.io/) (minor change)
 
-- added: ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed
-- added: On 1 January 2027, a pull request exposed the classic PAT of ProjectDiscovery's pdteamx account in the nuclei-templates CI. Pushes made with the token published Nuclei Templates v10.5.6 with a signed 
-- removed: ProjectDiscovery Supply Chain Attack: Signed Stealer in Nuclei Templates v10.5.6 and Attacker Code in nuclei-action@v3
-- removed: An attacker used a pull request to steal the classic PAT of ProjectDiscovery's pdteamx account from the nuclei-templates CI. With the token, the attacker published Nuclei Templates v10.5.6 with a sign
+- added: 2027-01-02
+- added: UMA Protocol Docker Image Compromised Through CircleCI Pull Requests
+- added: On 1 January 2027, CircleCI ran jobs from an outside account's pull requests with UMA's secrets, and the jobs sent the Docker Hub login out. A Docker Hub account of UMA then pushed three new images ov
+- removed: 2027-01-01
+- removed: 2026-12-26
+- removed: Open Mercato CI Attack Exposes 29 Secrets in Two Minutes
+- removed: On 26 December 2026, a maintainer's GitHub account pushed code that printed Open Mercato CI secrets into GitHub Actions logs. SafeDep confirmed that 29 different secrets were readable. The account app
 
-## [Saleor](https://saleor.io/) (minor change)
+## [Snowstone](https://snowstone.ai/careers/) (minor change)
 
-- added: 1,007,402
-- removed: 567,388
-- removed: 1,227,520
-
-## [Stack Exchange](https://stackoverflow.co/company/careers) (minor change)
-
-- added: January 1, 2027
-- added: No Dumb Questions: What is an MCP server and why do I care?
-- added: Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Eco
-- removed: December 28, 2026
-- removed: Is that allowed? Authentication and authorization in Model Context Protocol
-- removed: Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works.
-
-## [Strapi](https://strapi.io/careers) (minor change)
-
-- removed: ✨ Strapi MCP is now Generally Available - let your agents manage your Strapi content ✨
+- added: [email protected]
+- added: Snowstone has no posted vacancies. Send an introduction to [email protected] .
+- removed: careers@snowstone.ai
+- removed: Snowstone has no posted vacancies. Send an introduction to careers@snowstone.ai .
 
 ## [Swadesi Way](https://swadesiway.com/explore) (minor change)
 
-- added: Papaya (Semi-ripe)
-- added: Papaya (Semi-ripe) quantity
-- removed: Desi Red Radish
-- removed: Price range: ₹55.00 through ₹90.00
-- removed: Desi Red Radish quantity
+- added: Desi Red Radish
+- added: Price range: ₹55.00 through ₹90.00
+- added: Desi Red Radish quantity
+- removed: Organic Pomegranate from Rajasthan
+- removed: Price range: ₹200.00 through ₹750.00
+- removed: Organic Pomegranate from Rajasthan quantity
+- removed: Organic Big Round Brinjal
+- removed: Organic Big Round Brinjal quantity
 
 ## [The Centre for Effective Altruism](https://www.effectivealtruism.org/careers) (minor change)
 
-- added: 18 subscribed today
-- removed: 16 subscribed today
+- added: 29 subscribed today
+- removed: 18 subscribed today
 
 ## [VideoLingo](https://videolingo.io/careers.html) (minor change)
 
-- added: 19917 Stars
-- removed: 19900 Stars
+- added: 19924 Stars
+- removed: 19917 Stars
 
-## [Yoneda Research](https://www.y0n3da.xyz/careers) (minor change)
+## [WikiHow](https://www.wikihow.com/wikiHow:Jobs) (minor change)
 
-- added: The Yoneda platform is available on desktop and laptop screens only.
-- added: The Yoneda platform is available on desktop and laptop screens only. Smartphone and tablet access is unavailable for now.
-- added: Our public research papers are still available on this device.
-- removed: You need a computer to use Yoneda Desktop. You can read our research papers on this device.
+- added: 168
+- removed: 213
+
+## [Zidisha](https://www.zidisha.org/careers.html) (minor change)
+
+- added: 64 % raised · $20 to go
+- removed: 21 % raised · $44 to go
 
 ## Pages failing for 3+ checks
 
@@ -264,7 +271,7 @@ Checked 2027-01-01 21:05 UTC: 1757 pages, 24 changed, 9 look like new postings.
 - kaagaz.app: no readable text (JavaScript page?)
 - nodus-compute.ai: failed (robots)
 - nuvocargo.com: failed (HTTP 404)
-- opencitylabs.it: failed (HTTP 404)
+- opencitylabs.it: failed (HTTP 403)
 - princeps.dev: failed (HTTP 404)
 - risely.ai: failed (dns)
 - superbar.ai: failed (HTTP 404)
@@ -530,7 +537,7 @@ Checked 2027-01-01 21:05 UTC: 1757 pages, 24 changed, 9 look like new postings.
 - rejoyhealth.com: no readable text (JavaScript page?)
 - relvy.ai: no readable text (JavaScript page?)
 - rgilabs.com: no readable text (JavaScript page?)
-- rio.dev: no readable text (JavaScript page?)
+- rio.dev: failed (ssl)
 - riverbank.sh: no readable text (JavaScript page?)
 - rocketable.com: no readable text (JavaScript page?)
 - roomstorm.com: no readable text (JavaScript page?)
@@ -606,6 +613,7 @@ Checked 2027-01-01 21:05 UTC: 1757 pages, 24 changed, 9 look like new postings.
 - villagelabs.app: no readable text (JavaScript page?)
 - vmware.com: no readable text (JavaScript page?)
 - opensaas.sh: no readable text (JavaScript page?)
+- watsi.org: no readable text (JavaScript page?)
 - wealor.ai: failed (HTTP 404)
 - screenshottocode.com: no readable text (JavaScript page?)
 - windwalk.com: no readable text (JavaScript page?)

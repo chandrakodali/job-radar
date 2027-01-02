@@ -128,9 +128,11 @@ See pricing
 Research
 The research behind our threat intel
 We publish what we find, with the code and the indicators.
-2027-01-01
+2027-01-02
 ProjectDiscovery Supply Chain Incident: What Nuclei Templates v10.5.6 and nuclei-action@v3 Exposed
 On 1 January 2027, a pull request exposed the classic PAT of ProjectDiscovery's pdteamx account in the nuclei-templates CI. Pushes made with the token published Nuclei Templates v10.5.6 with a signed credential stealer, made nuclei-action@v3 and projectdiscovery/actions@v1 print workflow secrets, and printed the template signing key in a CI log. SafeDep Threat Intel published the first public technical report at 05:30 UTC. ProjectDiscovery later said the activity was its own red team.
+UMA Protocol Docker Image Compromised Through CircleCI Pull Requests
+On 1 January 2027, CircleCI ran jobs from an outside account's pull requests with UMA's secrets, and the jobs sent the Docker Hub login out. A Docker Hub account of UMA then pushed three new images over the main tag of umaprotocol/protocol. The two images that SafeDep Threat Intel saved send the container's environment and Google Cloud token to an outside server. SafeDep Threat Intel published the first public report at 20:54 UTC on 1 January.
 2026-12-31
 Four Waves in Eight Hours: A PyPI Wallet Stealer That Rewrote Itself After Each Takedown
 One operator published 15 fake cryptocurrency wallet MCP servers on PyPI in four waves between 30 and 31 December 2026. After each takedown, the next wave was harder to detect. The operator read what the malware scanners sent back and added rules that skip those scanners. The operator's own test machine also sent its data to the same ntfy topics. That machine ran the tests inside an AI agent workspace.
@@ -140,9 +142,6 @@ Versions 1.3.1 and 1.3.2 of @ironwallet/mcp-server sent wallet access tokens, th
 2026-12-28
 How Pull Requests Took Over oh-my-pi's AI Review Bot in an Authorized Test
 In an authorized test of oh-my-pi's AI review bot, code in unmerged pull requests got the bot's push key and pushed to main. The next day, code in a pull request wrote a rule into the bot's notes. The bot followed the rule four minutes later. The maintainers fixed the issues. The test did not affect users.
-2026-12-26
-Open Mercato CI Attack Exposes 29 Secrets in Two Minutes
-On 26 December 2026, a maintainer's GitHub account pushed code that printed Open Mercato CI secrets into GitHub Actions logs. SafeDep confirmed that 29 different secrets were readable. The account appears to be compromised.
 All research on the blog
 Ship code. Not malware.
 Start free with the open source tools or a public repository, then roll out across your organization at your own pace.
