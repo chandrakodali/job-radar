@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**108 jobs**, newest first. Updated Sat Jan 2, 11:22 AM CST from 17,114 company job boards.
+**108 jobs**, newest first. Updated Sat Jan 2, 12:00 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 126 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Sat 2 (3)](#saturday-jan-2-3) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (30)](#wednesday-dec-30-30) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1)
+Coverage check: of 744 matching jobs that job sites and feeds listed this week, 233 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Saturday, Jan 2 (3)
+Jump to: [Sat 2 (4)](#saturday-jan-2-4) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (30)](#wednesday-dec-30-30) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (21)](#monday-dec-28-21) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1)
+
+## Saturday, Jan 2 (4)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:50 AM | [Scientific Implementation Associate](https://jobs.ashbyhq.com/true-talent-solutions-partners/f5b3bdca-d5e5-49c1-badc-0e469e76784e) | True Talent Solutions Partners | New York (onsite) | 85 | entry-level title; 1+ yrs exp; staffing/consulting firm: verify it's … |
 | date only | [Software Engineer](https://apply.workable.com/talentpluto/j/1220639FBC/) | Talentpluto | San Francisco, California, United States | 70 | 1+ yrs exp; staffing/consulting firm: verify it's real |
 | 3:24 AM | [Receiving Support Associate, Part Time - Willowbrook](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834173) | Ebwh Fa Us2 Oraclecloud Com | Wayne, NJ, United States +3 more | 75 | entry-level title; repost |
 | 3:24 AM | [Receiving Support Associate, Full Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834143) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States | 75 | entry-level title |
@@ -116,7 +119,7 @@ Jump to: [Sat 2 (3)](#saturday-jan-2-3) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 
 | 5:00 AM | [Overnight Support Specialist - Cloverfield Services Center (Tuesday -…](https://jobs.dayforcehcm.com/en-US/pplco/CANDIDATEPORTAL/jobs/16559) | Pplco | Santa Monica, CA, US | 75 | 1+ yrs exp |
 | 12:00 AM | [Automation Implementation Specialist](https://jobs.dayforcehcm.com/en-US/pregis/CANDIDATEPORTAL/jobs/36572) | Pregis | Indianapolis, IN, US | 85 | 1+ yrs exp; entry level (from the text) |
 
-## Monday, Dec 28 (22)
+## Monday, Dec 28 (21)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -130,7 +133,6 @@ Jump to: [Sat 2 (3)](#saturday-jan-2-3) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 
 | 2:01 PM | [Associate Analyst - Purchasing and Inventory](https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/37236) | Eklm Fa Us2 Oraclecloud Com | Reno, NV, United States (onsite) | 80 | entry-level title |
 | 12:16 PM | [Backend Engineer - Intercom](https://job-boards.greenhouse.io/verkada/jobs/5328023007) | Verkada | San Mateo, CA United States | 85 | 1+ yrs exp; priority company |
 | 11:27 AM | [Gallery Housekeeping Support Associate](https://hcqq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5004/job/42410) | RH | Indianapolis, IN, United States | 75 | entry-level title |
-| 11:10 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/b3c237d3-53e2-431c-aac3-817d991ccf54) | Clera | San Francisco (onsite) | 80 | 0-2 yrs exp |
 | 11:04 AM | [Software Engineer, Video Pipeline](https://jobs.ashbyhq.com/Clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3) | Clera | San Francisco (onsite) | 85 | entry level (from the text); sponsors visas; repost |
 | date only | [Data Center Project Engineer](https://www.amazon.jobs/en/jobs/10638095/data-center-project-engineer) | Amazon Data Services, Inc. | Herndon, Virginia, USA | 70 | entry level (from the text); no future H-1B sponsorship |
 | date only | [(1124905) IT Quality Test Engineer](https://apply.workable.com/dsn/j/B9FD4CA3B1/) | Dsn | Chicago, Illinois, United States +1 more | 75 | 1+ yrs exp |
@@ -162,6 +164,13 @@ Jump to: [Sat 2 (3)](#saturday-jan-2-3) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 11:56 AM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/6efe6a59-070b-492c-97d2-1348692406d2) | True Talent Solutions Partners | Palo Alto; New York (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 11:45 AM | [Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/e71bd341-c5ac-4fb9-b300-9d46e8466204) | True Talent Solutions Partners | New York; San Francisco (onsite) | 60 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
+| 11:43 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/8a72ee10-de10-499e-99be-c86d905b48c8) | True Talent Solutions Partners | San Francisco; New York +1 more (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
+| 11:17 AM | [Founding Cloud Infrastructure Engineer](https://jobs.ashbyhq.com/Clera/81182474-80d5-460c-b959-799f2a2624fa) | Clera | San Mateo (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
+| 11:07 AM | [Data Scientist](https://jobs.ashbyhq.com/Clera/02a4da93-494e-4d6d-b76b-23c983c1838d) | Clera | San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
+| 11:05 AM | [Founding Software Engineer](https://jobs.ashbyhq.com/Clera/0d2ff4c2-ba8d-4663-a5d4-24621f5a3c1d) | Clera | San Francisco Bay Area (onsite) | 55 | rules: 5+ yrs exp; sponsors visas; asks for 5+ years of experience |
+| 11:04 AM | [Mid-Level Software Engineer](https://jobs.ashbyhq.com/Clera/fc0a74f8-9b77-468f-b8be-0670016c3a61) | Clera | United States (Remote) (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | date only | [Software Engineer](https://careers.cisco.com/global/en/job/CISCISGLOBAL2034476EXTERNALENGLOBAL) | Cisco | Milpitas, California, United States of … | 60 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 12:00 AM | [HR Data Analyst](https://jobs.dayforcehcm.com/en-US/bru/BMCCareers/jobs/17642) | Bru | San Antonio, TX, US | 45 | rules: 5+ yrs exp; asks for 5+ years of experience |
 | 11:30 PM (seen) | [Smart Home Systems Technician](https://bettertalentinc.catsone.com/careers/113790-General/jobs/16886430-Smart-Home-Systems-Technician/) | Bettertalentinc |  | 40 | rules: 3+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
@@ -555,12 +564,5 @@ Jump to: [Sat 2 (3)](#saturday-jan-2-3) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 
 | 10:02 AM (seen) | [Community Support Specialist - Substance Use Recovery](https://compasshealthnetwork.pinpointhq.com/en/postings/bd26338b-5345-48e1-96ba-b68d483a81ff) | Compasshealthnetwork | Warrensburg - Burkharth Road +1 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 9:58 AM | [CNO Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4739102006?gh_jid=4739102006) | Accenture | Washington, DC | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
 | 9:54 AM | [Network Infrastructure Technician](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169250032-network-infrastructure-technician) | City of Philadelphia | Philadelphia, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
-| 9:37 AM | [AI Solution Engineer](https://jobs.lever.co/pingwind/1e3167e1-cdb6-4e8d-beea-6aa1e4e433e1) | PingWind | Mclean, VA (hybrid) | 65 | rules: 4+ yrs exp; asks for 4+ years of experience |
-| 9:37 AM | [EHR Automation and Telehealth Administrator](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000169246994-ehr-automation-and-telehealth-administrator) | SaludFamilyHealthCenters | Fort Lupton, CO, United States (hybrid) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
-| 9:28 AM | [Systems Engineer Intermediate](https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5516074008) | Data Systems Analysts | Charlottesville, VA | 65 | rules: 4+ yrs exp; E-Verify; needs: Security Clearance |
-| 9:20 AM | [Security Consultant](https://job-boards.greenhouse.io/jensenhughes/jobs/5520768008) | Jensenhughes | Remote - United States (remote) | 42 | rules: 6+ yrs exp; asks for 6+ years of experience |
-| 8:46 AM | [External Reporting Controller, Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210764545) | JP Morgan Chase | Newark, DE, United States | 70 | rules: entry-level title; 3+ yrs exp; asks for 3+ years of experience |
-| 8:36 AM | [Aviation Safety Data Analyst](https://jobs.smartrecruiters.com/SGS/744000169240421-aviation-safety-data-analyst) | Société Générale de Surveilla… | Remote, REMOTE, United States (remote) | 42 | rules: 5+ yrs exp; asks for 5+ years of experience |
-| 8:25 AM | [Software Engineer, Infrastructure](https://jobs.ashbyhq.com/true-talent-solutions-partners/bf6acc5a-dbb7-4596-bf85-2055e5f20d69) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 6+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 
 </details>
