@@ -1,6 +1,6 @@
 # Wide sweep summary
 
-Updated 2027-01-01.
+Updated 2027-01-02.
 
 Crawls swept: CC-MAIN-2026-39, CC-MAIN-2026-43, CC-MAIN-2026-47.
 
@@ -8,41 +8,41 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 
 ## By tier
 
-- 1: 24752
-- 2: 143549
-- 3: 407539
-- 4: 119903
-- 5: 38971
+- 1: 24706
+- 2: 143565
+- 3: 407563
+- 4: 119907
+- 5: 38973
 - 9: 128998
 
 ## By category
 
 - unknown: 128998
 - ats: 54144
-- blocked: 3830
-- careers_page_unclear: 378855
+- blocked: 3831
+- careers_page_unclear: 378878
 - doc: 1571
-- email: 68845
+- email: 68825
 - external_board: 9579
-- form: 97885
+- form: 97875
 - js_only: 621
-- no_careers_page: 56180
-- no_openings: 28684
+- no_careers_page: 56184
+- no_openings: 28685
 - robots_disallowed: 9794
-- unreachable: 24726
+- unreachable: 24727
 
 ## By us
 
 - unknown: 128998
-- non_us: 49496
-- unknown: 381838
-- us: 303380
+- non_us: 49502
+- unknown: 381831
+- us: 303381
 
 ## By via
 
 - unknown: 128998
-- archive: 59281
-- live: 675433
+- archive: 58850
+- live: 675864
 
 ## Tier 1 sites
 
@@ -99,6 +99,7 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - & Other Opportunities (teachpsych.com)
 - & Other Opportunities (teachpsych.org)
 - & Septic Service in Kansas City (honey-wagonkc.com)
+- & Shape Tamil Learning (playwithtamil.com)
 - & Technical Education (smithcoedu.com)
 - & Technical Education (smithcoedu.net)
 - & Technical Education (stmaryk12.net)
@@ -175,7 +176,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 20med (20medtx.com)
 - 21Twelve Interactive (21twelveinteractive.com)
 - 24 DATA, Inc. (24data.com)
-- 247 MEP Estimating (247mepestimating.com)
 - 247-host (247-host.com)
 - 24Bitgames (24bitgames.com)
 - 24HourBusiness.org (24hourbusiness.org)
@@ -220,7 +220,6 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3AT Dev (3atdev.com)
 - 3bymesa fabricación e ingenieria magnéticos (3bymesa.com)
 - 3C Software (3csoftware.com)
-- 3D Architectural Visualization (yantramstudio.com)
 - 3D Productions (3d-productions.net)
 - 3dEYE (3deye.ai)
 - 3Di Systems - 3Di Systems (3disystems.com)
@@ -246,3 +245,4 @@ sweep found 215 of 481 known apply-by-email sites (44.7%)
 - 3X ENGINEERING (3xeng.com)
 - 3x Your Pipeline. Not Your Headcount. (usecascade.ai)
 - 3XCODE (3xcode.com)
+- 4 Bilingual STEM & AI Roles in Utah (clubability.org)
