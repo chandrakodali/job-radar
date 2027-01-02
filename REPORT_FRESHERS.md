@@ -1,10 +1,12 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**108 jobs**, newest first. Updated Sat Jan 2, 12:23 PM CST from 17,114 company job boards.
+**108 jobs**, newest first. Updated Sat Jan 2, 1:00 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 126 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 744 matching jobs that job sites and feeds listed this week, 233 (31%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Sat 2 (4)](#saturday-jan-2-4) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (30)](#wednesday-dec-30-30) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (21)](#monday-dec-28-21) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (1)](#saturday-dec-26-1)
 
@@ -162,6 +164,7 @@ Jump to: [Sat 2 (4)](#saturday-jan-2-4) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 12:02 PM | [Full Stack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/b3c93b0b-3fee-4e5e-9219-8d9b686de2fc) | True Talent Solutions Partners | San Francisco (onsite) | 50 | rules: 8+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
 | 11:56 AM | [Infrastructure Engineer, Foundation](https://jobs.ashbyhq.com/true-talent-solutions-partners/6efe6a59-070b-492c-97d2-1348692406d2) | True Talent Solutions Partners | Palo Alto; New York (onsite) | 45 | rules: 7+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:45 AM | [Fullstack Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/e71bd341-c5ac-4fb9-b300-9d46e8466204) | True Talent Solutions Partners | New York; San Francisco (onsite) | 60 | rules: 4+ yrs exp; staffing/consulting firm: verify it's real; asks f… |
 | 11:43 AM | [Infrastructure Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/8a72ee10-de10-499e-99be-c86d905b48c8) | True Talent Solutions Partners | San Francisco; New York +1 more (onsite) | 50 | rules: 5+ yrs exp; sponsors visas; staffing/consulting firm: verify i… |
@@ -561,6 +564,5 @@ Jump to: [Sat 2 (4)](#saturday-jan-2-4) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 
 | 10:13 AM | [IT Support Technician - Telehealth and Remote Patient Monitoring](https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000169253739-it-support-technician-telehealth-and-remote-patient-monitoring) | SaludFamilyHealthCenters | Fort Lupton, CO, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 10:02 AM (seen) | [Community Support Specialist - Substance Use Recovery](https://compasshealthnetwork.pinpointhq.com/en/postings/bd26338b-5345-48e1-96ba-b68d483a81ff) | Compasshealthnetwork | Warrensburg - Burkharth Road +1 more (onsite) | 50 | rules: 4+ yrs exp; asks for 4+ years of experience |
 | 9:58 AM | [CNO Developer](https://boards.greenhouse.io/accenturefederalservices/jobs/4739102006?gh_jid=4739102006) | Accenture | Washington, DC | 40 | rules: 5+ yrs exp; no future H-1B sponsorship; asks for 5+ years of e… |
-| 9:54 AM | [Network Infrastructure Technician](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169250032-network-infrastructure-technician) | City of Philadelphia | Philadelphia, PA, United States | 75 | rules: 2+ yrs exp; asks for 2+ years of experience |
 
 </details>
