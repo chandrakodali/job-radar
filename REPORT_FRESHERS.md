@@ -1,17 +1,20 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**107 jobs**, newest first. Updated Fri Jan 1, 5:23 PM CST from 17,114 company job boards.
+**108 jobs**, newest first. Updated Fri Jan 1, 6:00 PM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
 126 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3)
+Coverage check: of 666 matching jobs that job sites and feeds listed this week, 203 (30%) were already found on the employers' own boards; the rest are listed from those sources.
 
-## Friday, Jan 1 (4)
+Jump to: [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3)
+
+## Friday, Jan 1 (5)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 5:26 PM | [Merchandising Support Associate - SKIMS, Part Time - Boca Raton](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834115) | Ebwh Fa Us2 Oraclecloud Com | Boca Raton, FL, United States | 75 | entry-level title |
 | 4:39 PM | [Product Solutions Analyst / Housing](https://jobs.ashbyhq.com/EliseAI/8f89198d-91ef-4573-a5b0-98ac242978fc) | EliseAI | New York City (onsite) | 80 | 1+ yrs exp |
 | 2:36 PM | [Associate Solutions Engineer / Healthcare](https://jobs.ashbyhq.com/EliseAI/dc9307ff-1924-4ba3-87c9-59cf56679d81) | EliseAI | New York City (onsite) | 90 | entry-level title; 0-2 yrs exp |
 | 3:25 AM | [Merchandising Support Associate, Full Time - Palm Beach Gardens (TEMP)](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834036) | Ebwh Fa Us2 Oraclecloud Com | Palm Beach Gardens, FL, United States +… | 75 | entry-level title |
@@ -158,6 +161,7 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (15)](#thursday-dec-31-15) · [
 |---|---|---|---|---:|---|
 | 7:12 PM | [Systems Administrator / Information Assurance Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767072) | RSC2 INC | Fort Detrick, MD, United States | 60 | rules: 3+ yrs exp; needs: Security Clearance |
 | 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 60 | rules: 3+ yrs exp; needs: Top Secret clearance |
+| 5:44 PM | [Software Engineer (Full Stack and Mobile)](https://jobs.ashbyhq.com/EliseAI/d0f56380-d10a-4774-a6f0-5c6edadf72ce) | EliseAI | New York City; San Francisco (onsite) | 80 | rules: 2+ yrs exp; asks for 2+ years of experience |
 | 5:10 PM | [Embedded Software Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233103824_1&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 75 | rules: entry level (from the text); needs: Top Secret clearance |
 | 4:38 PM | [Solutions Engineer (Product Expert) / Housing](https://jobs.ashbyhq.com/EliseAI/953b4019-ed70-407f-969b-19211c5b3746) | EliseAI | New York City; San Francisco (onsite) | 65 | rules: 3+ yrs exp; asks for 3+ years of experience |
 | 4:31 PM | [DATA ANALYST/SCIENTIST](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=143ad7a2-63a5-4e78-bb9e-f11b63c50548&ccId=19000101_000001&jobId=9201034506702_1&lang=en_US) | 143Ad7A2 63A5 4E78 Bb9E F11B6… | Virginia Beach, VA | 60 | rules: 4+ yrs exp; needs: Must be a US citizen |
@@ -555,6 +559,5 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 8:14 AM | [Docker Support Engineer](https://jobs.lever.co/servicerocket/6d3dc5d7-ffdd-4e99-83f2-eed66c754a0f) | Servicerocket | Remote (US), United States (remote) | 57 | rules: 3+ yrs exp; needs: security clearance |
 | 8:14 AM | [Applications Analyst I - Dermatology](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3045229) | Ejis Fa Us6 Oraclecloud Com | United States | 85 | rules: entry-level title; 2+ yrs exp; asks for 2+ years of experience |
 | 7:58 AM | [System Engineer Electronics - Power Distribution (a)](https://swissdrones.jobs.personio.com/job/2955534) | Swissdrones Jobs Personio Com | Buchs | 40 | rules: 5+ yrs exp; location unclear; asks for 5+ years of experience |
-| 7:31 AM | [Software Engineer, GTM AI Systems](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101) | Eonio | NYC or remote (remote) | 57 | rules: 3+ yrs exp; asks for 3+ years of experience |
 
 </details>
