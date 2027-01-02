@@ -1,12 +1,21 @@
 # IT entry-level jobs in the US (0–1 year, any area of IT): posted in the last 7 days
 
-**108 jobs**, newest first. Updated Sat Jan 2, 2:54 AM CST from 17,114 company job boards.
+**108 jobs**, newest first. Updated Sat Jan 2, 3:32 AM CST from 17,069 company job boards.
 
 US jobs only, any area of IT, kept only when they show they're entry level: an entry-level title (junior, associate, new grad, I/1...), entry-level wording in the text, or 0–1 years asked. Jobs asking for 2+ years, or needing a clearance or US citizenship, are left out (listed at the end). "date only" means the board gives the day but not the time.
 
-126 repeat listings (same company and title in another place or on another source) are merged into one row.
+127 repeat listings (same company and title in another place or on another source) are merged into one row.
 
-Jump to: [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (31)](#wednesday-dec-30-31) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (3)](#saturday-dec-26-3)
+Coverage check: of 705 matching jobs that job sites and feeds listed this week, 218 (30%) were already found on the employers' own boards; the rest are listed from those sources.
+
+Jump to: [Sat 2 (2)](#saturday-jan-2-2) · [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [Wed 30 (30)](#wednesday-dec-30-30) · [Tue 29 (30)](#tuesday-dec-29-30) · [Mon 28 (22)](#monday-dec-28-22) · [Sun 27 (2)](#sunday-dec-27-2) · [Sat 26 (2)](#saturday-dec-26-2)
+
+## Saturday, Jan 2 (2)
+
+| Posted | Role | Company | Location | Score | Notes |
+|---|---|---|---|---:|---|
+| 3:24 AM | [Receiving Support Associate, Part Time - Willowbrook](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834173) | Ebwh Fa Us2 Oraclecloud Com | Wayne, NJ, United States +3 more | 75 | entry-level title; repost |
+| 3:24 AM | [Receiving Support Associate, Full Time - Short Hills](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_834143) | Ebwh Fa Us2 Oraclecloud Com | Short Hills, NJ, United States | 75 | entry-level title |
 
 ## Friday, Jan 1 (5)
 
@@ -38,7 +47,7 @@ Jump to: [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 3:24 AM | [Administrative Support Team Associate, Woodlands Mall - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833936) | Macy's | The Woodlands, TX, United States | 85 | entry-level title; 1+ yrs exp |
 | 12:00 AM | [Mergers and Acquisitions Integration Associate](https://jobs.dayforcehcm.com/en-US/hightower/CANDIDATEPORTAL/jobs/9572) | Hightower | Chicago, IL, US | 75 | entry-level title |
 
-## Wednesday, Dec 30 (31)
+## Wednesday, Dec 30 (30)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
@@ -48,7 +57,6 @@ Jump to: [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 8:30 PM | [Security Operations Center Specialist](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/178691) | Ekaw Fa Us2 Oraclecloud Com | Seattle, WA, United States | 85 | 1+ yrs exp; entry level (from the text) |
 | 7:55 PM | [EDI Specialist](https://job-boards.greenhouse.io/dentalxchange/jobs/5519954008) | Dentalxchange | Remote USA (remote) | 72 | 1+ yrs exp |
 | 6:54 PM | [Ophthalmic Tester / Pre-Test Technician](https://www.eyecare-partners.com/careers/current-job-openings/?gh_jid=9004176002) | Ecpcareers | Tyler, TX | 75 | 1+ yrs exp |
-| 5:26 PM | [Receiving Support Associate, Part Time - Boca Raton](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833858) | Ebwh Fa Us2 Oraclecloud Com | Boca Raton, FL, United States +2 more | 75 | entry-level title; repost |
 | 5:26 PM | [Merchandising Support Associate, Part Time - Lenox Square](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833827) | Ebwh Fa Us2 Oraclecloud Com | Atlanta, GA, United States +2 more | 75 | entry-level title |
 | 3:49 PM | [Automation Technician I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=abf58c45-a620-4bbe-ba8e-f3afd9ee8077&ccId=19000101_000001&jobId=9205413017390_84&lang=en_US) | Abf58C45 A620 4Bbe Ba8E F3Afd… | Winsted, MN | 70 | entry-level title; no future H-1B sponsorship |
 | 3:23 PM | [Internal Platform Engineer](https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9) | Bland AI | San Francisco | 75 | 1+ yrs exp |
@@ -143,13 +151,12 @@ Jump to: [Fri 1 (5)](#friday-jan-1-5) · [Thu 31 (15)](#thursday-dec-31-15) · [
 | 3:27 AM | [Administrative Support Team Associate, Scottsdale Fashion Square - Fu…](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833298) | Macy's | Scottsdale, AZ, United States | 85 | entry-level title; 1+ yrs exp |
 | 3:27 AM | [Seasonal Receiving Support Associate, Part Time - Palm Beach Gardens](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/REQ_833289) | Ebwh Fa Us2 Oraclecloud Com | Palm Beach Gardens, FL, United States | 75 | entry-level title |
 
-## Saturday, Dec 26 (3)
+## Saturday, Dec 26 (2)
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
 | 2:52 PM | [Robotics & Automation Technician](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=daafa0e1-0802-4a68-a080-88910c9f9b0e&ccId=19000101_000001&jobId=98020542_4&lang=en_US) | Daafa0E1 0802 4A68 A080 88910… | Springfield, MO | 85 | 0-2 yrs exp; entry level (from the text) |
 | 7:00 AM | [Perioperative Support Specialist 1](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/695115) | Inova | Falls Church, VA, United States | 85 | entry-level title; 1+ yrs exp; repost |
-| 3:25 AM | [Administrative Support Team Associate, Summerlin - Part Time](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/REQ_833196) | Macy's | Las Vegas, NV, United States | 85 | entry-level title; 1+ yrs exp; repost |
 
 ## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (552)
 
