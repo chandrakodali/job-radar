@@ -1,16 +1,16 @@
 # Auto Radar: latest matches
 
-Watching **17,150 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
+Watching **17,206 company job boards** for automotive embedded software roles in the US: embedded and controls software, model-based development (MATLAB/Simulink), AUTOSAR, ADAS and steering features, MIL/SIL/HIL testing. Automotive employers' boards are also searched by keyword for the tools on the resume, so jobs with vague titles are found too.
 
-Last new match: **Fri Jan 01, 01:01 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
+Last new match: **Sat Jan 02, 04:54 AM EST**. Score is 0–100 and uses no AI: the full job text is read section by section. "Has" lists the resume's skills the job asks for; "Missing" lists skills the job requires that the resume does not show. The score weighs how much of what the job asks the resume covers, the title, years required (the MS path counts), the industry, word overlap with the resume, freshness and location. Visa sponsorship moves it by 2 points at most. Full history: [data/automotive/matches.csv](data/automotive/matches.csv).
 
 ## Posted in the last 24 hours (0)
 
 Nothing posted in the last 24 hours.
 
-## Found in the last 60 days, posted earlier (2270)
+## Found in the last 60 days, posted earlier (2274)
 
-Showing the 400 best of 2270; the rest are in the full history file.
+Showing the 400 best of 2274; the rest are in the full history file.
 
 | Score | Role | Company | Location | Posted | Has | Missing | Notes |
 |---:|---|---|---|---|---|---|---|
@@ -231,6 +231,7 @@ Showing the 400 best of 2270; the rest are in the full history file.
 | 78 | [Staff Motor Controls Calibration and Integration Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75749) | Ford Motor Company | Palo Alto, CA, United States (hybrid) | Dec 21 | Simulink, Functional safety, MATLAB, C, Embedded software, Requirements-based testing, Co… | Hardware design (FPGA/PCB/analog), Motor control, Powertrai… | 5+ yrs; stretch: senior-level title; sponsors visas |
 | 78 | [Actuation Controls Engineer II/III](https://specteraerospace.bamboohr.com/careers/164) | Specter Aerospace | Boston, Massachusetts | Dec 22 | Simulink, MATLAB, C, Embedded software, C++, Controls/algorithms, CAN/CAN FD, Simulation … | Device drivers/BSP, Motor control, Microcontrollers, Debugg… | 5+ yrs |
 | 78 | [Calibration HIL Integration Engineer](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75364) | Ford Motor Company | Dearborn, MI, United States (hybrid) | Dec 23 | Simulink, Model-based design, MATLAB, SIL testing, CAN/CAN FD, Embedded software, ECU sof… | HIL testing, Powertrain/engine/transmission |  |
+| 78 | [Senior Autonomy Validation Engineer](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Senior-Autonomy-Validation-Engineer_R0000410052) | Caterpillar | Mossville, Illinois | Dec 28 | Simulink, SIL testing, Model-based design, MATLAB, Requirements engineering, CAN/CAN FD, … | HIL testing, dSPACE, Perception/computer vision, Vehicle/be… | sponsors visas |
 | 78 | [Sr. Functional Safety Engineer](https://jobs.ashbyhq.com/marianaminerals/c51022ce-a8b8-410f-8310-07c21aaded62) | Mariana Minerals | San Francisco HQ; Houston, TX; Ann Arbo… (onsite) | Dec 29 | Functional safety, Steer-by-wire, SIL testing, ISO 26262, Requirements-based testing, CAN… | – | 6+ yrs |
 | 77 | [Firmware Validation & Integration Engineer](https://job-boards.greenhouse.io/doordashusa/jobs/8010514) | DoorDash | San Francisco, CA; Oakland, CA | Jun 17 | Simulink, Stateflow, MATLAB, CAN/CAN FD, C++, Jenkins/CI, Controls/algorithms, Git, Vehic… | – | 5+ yrs; open 149 days |
 | 77 | [Mission Systems Integration Engineer](https://jobs.ashbyhq.com/odys-aviation/b966c0db-8539-4f43-89a8-b0e154dba8f7) | Odys Aviation | Long Beach CA (onsite) | Jul 01 | SIL testing, C, Requirements engineering, C++, CAN/CAN FD, Simulink, Model-based design, … | HIL testing | 2+ yrs; open 149 days |
@@ -413,7 +414,6 @@ Showing the 400 best of 2270; the rest are in the full history file.
 | 74 | [HIL Engineer](https://job-boards.greenhouse.io/altentechnologyusa/jobs/5211868007) | ALTEN Technology USA | Auburn Hills, Michigan, United States | Aug 13 | Simulink, AUTOSAR Classic, ISO 26262, Functional safety, ADAS, MATLAB, CAN/CAN FD, ECU so… | HIL testing, dSPACE, SOTIF (ISO 21448), Cybersecurity (ISO … | open 141 days |
 | 74 | [Senior GNC Engineer](https://jobs.lever.co/espace/2b9dad10-b491-470e-8949-71ebccabc986) | E-Space | Saratoga, CA; Arlington, TX (onsite) | Aug 13 | Simulink, SIL testing, Functional safety, MATLAB, C, C++, Controls/algorithms, Git, Simul… | HIL testing, Perception/computer vision, State estimation (… | 2+ yrs (PhD path); open 141 days |
 | 74 | [Embedded Software Engineer - AI Focus](https://careers.itw.com/global/en/job/ITWITWUSJR9697EXTERNALENUS) | Illinois Tool Works | Appleton, Wisconsin, United States of A… | Aug 25 | C, Embedded software, C++, Unit testing, Jenkins/CI, Controls/algorithms, Code reviews, A… | Hardware design (FPGA/PCB/analog), Motor control, Microcont… | 4+ yrs; open 129 days |
-| 74 | [Embedded Software Engineer](https://ats.rippling.com/proper-voltage/jobs/e9df3a0d-1ddb-4b32-882d-75bfd87ee4e3) | Proper Voltage | Carlsbad, CA (onsite) | Aug 31 | Functional safety, C, CAN/CAN FD, Embedded software, ISO 26262, MISRA C, Unit testing, Re… | Hardware design (FPGA/PCB/analog), Microcontrollers, Debugg… | 2+ yrs; open 123 days; no visa sponsorship |
 
 ## Hidden from alerts: clearance/citizenship or rejected by the AI check (1385 in the last 60 days)
 
