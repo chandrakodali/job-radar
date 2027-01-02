@@ -1,10 +1,12 @@
 # DevOps / SRE / Cloud / Platform jobs in the US: posted in the last 7 days
 
-**57 jobs**, newest first. Updated Sat Jan 2, 1:00 AM CST from 17,114 company job boards and other sources.
+**57 jobs**, newest first. Updated Sat Jan 2, 1:07 AM CST from 17,069 company job boards and other sources.
 
 US jobs only. Jobs asking for 5+ years, needing a clearance or US citizenship, or with an adjacent title (sysadmin, network, systems) but little DevOps/cloud work are left out (listed at the end). Senior titles that state no years are kept and marked. "(seen)" means the board gives no posting time, so the time the radar first saw it is shown; "date only" means the board gives the day but not the time.
 
 8 repeat listings (same company and title in another place or on another source) are merged into one row.
+
+Coverage check: of 2,058 matching jobs that job sites and feeds listed this week, 872 (42%) were already found on the employers' own boards; the rest are listed from those sources.
 
 Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [Wed 30 (13)](#wednesday-dec-30-13) · [Tue 29 (19)](#tuesday-dec-29-19) · [Mon 28 (14)](#monday-dec-28-14) · [Sun 27 (1)](#sunday-dec-27-1)
 
@@ -95,12 +97,13 @@ Jump to: [Fri 1 (4)](#friday-jan-1-4) · [Thu 31 (6)](#thursday-dec-31-6) · [We
 |---|---|---|---|---:|---|
 | 2:37 AM (seen) | [Photolithography Infrastructure Engineer](https://careers.ibm.com/careers/JobDetail?jobId=149748) | IBM | Albany, United States (hybrid) | 50 |  |
 
-## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (121)
+## Left out: 5+ years, clearance/citizenship, or adjacent titles with little DevOps work (122)
 
 <details><summary>Show</summary>
 
 | Posted | Role | Company | Location | Score | Notes |
 |---|---|---|---|---:|---|
+| 1:04 AM | [Senior Robotics Software Engineer, Runtime & Reliability](https://jobs.ashbyhq.com/Relling/5cd1d353-bba2-4d1c-bd7a-a4c60ac489d3) | Relling | San Francisco (onsite) | 50 | rules: 6+ yrs exp; senior title; asks for 6+ years of experience |
 | 7:12 PM | [Systems Administrator / Information Assurance Specialist](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4767072) | RSC2 INC | Fort Detrick, MD, United States | 45 | rules: 3+ yrs exp; needs: Security Clearance |
 | 6:51 PM | [Systems Administrator](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cc7b1562-35f8-45ea-ae99-92d84e0c5d46&ccId=19000101_000001&jobId=9201233052705_77&lang=en_US) | Cc7B1562 35F8 45Ea Ae99 92D84… | Arlington, VA | 45 | rules: 3+ yrs exp; needs: Top Secret clearance |
 | 12:46 PM | [Current Product Reliability Engineer](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2435070) | Cummins | United States | 60 | rules: 2+ yrs exp; adjacent title, little DevOps/cloud work in the te… |
